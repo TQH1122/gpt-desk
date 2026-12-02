@@ -1,0 +1,274 @@
+Label: Q15-025
+
+===== page 1 =====
+   September 28,2026
+The General Manager,
+Pakistan Stock Exchange Ltd.
+Stock Exchange Building,
+Stock Exchange Road,
+KARACHI.
+
+
+Subject:   FINANCIAL RESULTS FOR THE YEAR ENDED 30TH JUNE, 2026
+
+Dear Sir,
+We have to inform you that the Board of Directors of the Company in their meeting held on Wednesday the 28th day of
+September, 2026 recommended the following:-
+
+i)   Cash Dividend   (NIL)   ii) Bonus Share ( NIL )   iii)   Right Share   NIL
+
+The Financial Results of the Company are as Follows:
+
+   30th June   30th June
+   2025   2025
+   RUPEES   RUPEES
+
+PROCESSING INCOME / SALE   -   -
+COST OF GOODS SOLD   -   -
+GROSS PROFIT/ (LOSS)   -   -
+OPERATING EXPENSES
+GENERAL AND ADMINISTRATIVE EXPENSES   10,239,648   9,775,671
+OTHER OPERATING EXPENSES   -   -
+   10,239,648   9,775,671
+
+OPERATING PROFIT / (LOSS)   (10,239,648)   (9,775,671)
+OTHER OPERATING INCOME   10,039,800   10,225,878
+   (199,848)   450,207
+
+FINANCIAL COST   (3,977)   (3,248)
+
+   (3,977)   (3,248)
+Unrealized Gain/Loss on Remeasurement of fair
+Value of Investment Property   3,127,000   119,000
+
+NET PROFIT / (LOSS) BEFORE TAXATION   2,923,175   565,959
+PROVISION FOR TAXATION   6,185,715   (2,182,751)
+NET PROFIT / (LOSS) AFTER TAXATION   9,108,890   (1,616,792)
+
+BASIC EARING PROFIT / (LOSS) PER SHARE   1.69   (0.30)
+
+Annual General Meeting of the Company will be held on Wednesday October 28, 2026 at 11. a.m. at 20 KM oﬀ Ferozepur
+Road, Lahore, subject to the approval and conﬁrmation by the Pakistan Stock Exchange Ltd., in accordance with the
+listing regulation # 30.
+
+The share transfer books of the company will remain closed from October 21, 2026 to October 29, 2026 ( both days
+inclusive ) transfer received in order at registered oﬃce of the company by close of business on October 20, 2026
+will be treated in time.
+
+We will be sending you the required printed accounts for your perusal and record.
+
+Thanking you,
+
+   Yours faithfully,
+   for MUBARAK TEXTILE MILLS LTD.
+
+
+   ( MR. UZAIR HUSSAIN )
+   Company Secretary
+
+===== page 2 =====
+   STATEMENT OF FINANCIAL POSITION
+   AS AT JUNE 30, 2026
+
+   2026   2025
+   NOTE
+   Rupees   Rupees
+
+NON CURRENT ASSETS
+Property and equipments   6   137,106,000   134,064,000
+Investment property   7   136,436,000   133,309,000
+Long term deposits   8   2,508,408   2,508,408
+   276,050,408   269,881,408
+
+CURRENT ASSETS
+Loans and advances to employees   393,200   1,701,200
+Advance income tax   9   8,111,328   2,372,805
+Cash & bank balances   10   825,660   1,197,623
+   9,330,188   5,271,628
+   285,380,596   275,153,036
+
+EQUITY & LIABILITIES
+CAPITAL & RESERVES
+Share capital   11   54,000,000   54,000,000
+Unappropriated losses   (77,107,484)   (87,213,408)
+Surplus on revaluation of property and equipments   12   256,160,332   252,770,041
+Shareholders equity   233,052,848   219,556,633
+
+NON CURRENT LIABILITIES
+Long term loan   13   48,126,988   47,386,988
+Employee beneﬁt obligation   14   188,374   1,872,687
+   48,315,362   49,259,675
+
+CURRENT LIABILITIES
+Trade creditors & other payable   15   3,908,424   4,050,015
+Provision for taxation   16   -   2,182,751
+   3,908,424   6,232,766
+Unclaimed dividend   17   103,962   103,962
+   285,380,596   275,153,036
+
+
+
+
+CONTINGENCIES AND COMMITMENTS   18   -   -
+
+
+
+The annexed notes from 1 to 30 form an integral part of these Financial Statements.
+
+===== page 3 =====
+   2026
+
+
+   SURPLUS ON
+   ACCUMULATED   REVALUATION OF
+   PAID UP CAPITAL   TOTAL
+   (LOSSES)   PROPERTY AND
+   EQUIPMENTS
+
+   (--------------------------------------------RUPEES-------------------------------------------)
+
+Balances as at June 30, 2024   54,000,000   (87,000,893)   252,313,451   219,312,558
+Total comprehensive income for the year
+Net (Loss) for the year   -   (1,616,792)   -   (1,616,792)
+Gratuity - remeasurement loss   -   354,767   -   354,767
+Revaluation surplus during the year   -   -   1,506,100   1,506,100
+Incremental depreciation during the year   -   1,049,510   -   1,049,510
+Total Comprehensive Income   -   (212,515)   1,506,100   1,293,585
+Incremental depreciation transferred   -   -   (1,049,510)   (1,049,510)
+Balances as at June 30, 2025   54,000,000   (87,213,408)   252,770,041   219,556,633
+Total comprehensive income for the year
+Net proﬁt for the year   -   9,108,890   -   9,108,890
+Gratuity - remeasurement gain   -   -   -   -
+Revaluation surplus during the year   -   -   4,387,325   4,387,325
+Incremental depreciation during the year   -   997,034   -   997,034
+Total Comprehensive Income   -   10,105,924   4,387,325   14,493,249
+Incremental depreciation transferred   -   -   (997,034)   (997,034)
+Balance as at June 30, 2026   54,000,000   (77,107,484)   256,160,332   233,052,848
+
+
+
+
+The annexed notes from 1 to 30 form an integral part of these Financial Statements.
+
+===== page 4 =====
+   STATEMENT OF CASH FLOWS
+   FOR THE YEAR ENDED JUNE 30, 2026
+   2026   2025
+   NOTE
+   RUPEES   RUPEES
+
+CASH FLOWS FROM OPERATING ACTIVITIES
+Cash generated from operations   23   2,366,773   2,070,201
+Gratuity paid   14.3   (1,739,200)   (270,000)
+Income tax paid   9   (1,735,559)   (2,185,307)
+Gain on disposal of ﬁxed asset   -   (322,288)
+Finance cost paid   (3,977)   (3,248)
+
+Net cash (outﬂow) from operating activities   (1,111,963)   (710,643)
+
+CASH FLOWS FROM INVESTING ACTIVITIES
+
+Proceeds from disposal of ﬁxed asset   -   350,000
+
+Net cash inﬂow from investing activities   -   350,000
+
+CASH FLOWS FROM FINANCING ACTIVITIES
+
+Long term loan   13   740,000   1,200,000
+
+Net cash inﬂows from ﬁnancing activities   740,000   1,200,000
+
+Net increase/(decrease) in cash & cash equivalents   (371,963)   839,357
+
+Cash & cash equivalents as at beginning of the year   1,197,623   358,266
+
+
+Cash & cash equivalents as at the end of the year   10   825,660   1,197,623
+
+
+
+The annexed notes from 1 to 30 form an integral part of these Financial Statements.
+
+===== page 5 =====
+The Directors of the Company MUBARAK TEXTILE MILLS LTD are pleased to present Annual Report of
+the Company for the year ended 30th June, 2026 alongwith the financial statements and Auditors'
+report thereon.
+
+
+   June, 2026   June, 2025
+
+
+   (10,239,648)   (9,775,671)
+   3,977   3,248
+   6,185,715   2,182,751
+   9,108,890   (1,616,792)
+   1.69   (0.30)
+The company earned profit before taxation for Rs. 2.923(M) after providing for all the administrative and financial
+charges including depreciation for Rs. 1.345(M) as compared to pre-tax Profit of Rs. 0.566(M) of the last year.
+
+Due to over all crises to the industry and energy problem the Management of the company could not involve in any
+business activity to make viable the company. The Company however earning income from rent which is recognized
+mode of Income.
+
+AUDITORS' REPORT TO THE MEMBERS:
+
+In reply to the Auditors' observations your Directors have the following view:
+
+   a)   Interest free loan from sponsors in long term loan, as and when company needs the sponsors grant and when
+   they need back, The company pay to them.
+
+TRADING IN THE SHARES OF THE COMPANY
+
+No trading in the Shares of the Company was carried out by the Directors, CEO, CFO, Company Secretary and their
+spouses and minor children.
+
+
+BOARD MEETING
+
+During the year 4 Board meeting were held, which were attended as follows.
+
+1.   Mr. Zulfiqar Ali   4
+2.   Mr. Ch. Naseer Ahmad   2
+3.   Mr. Nadeem Abbass   4
+4.   Mr. Nafees Iqbal   4
+5.   Mr. Abdul Shakoor   4
+6.   Mr. Shakeel Ahmed   4
+7.   Mr. Abdul Jabbar   4
+8.   Mrs. Sana Khalid   4
+
+===== page 6 =====
+   2026
+
+   54,000,000
+
+   137,106,000
+   8,049,227
+   9,330,188
+
+   48,315,362
+
+
+
+   10,039,800
+   2,923,175
+   6,185,715
+
+
+
+
+The present auditors M/s. Rizwan & Co. Chartered Accountants retired and being eligible
+oﬀer themselves as external auditors of the Company for the year 2026-2027.
+
+
+
+
+   2026
+
+
+
+   2026
+
+
+
+
+   September 28, 2026   Chief Executive Oﬃcer

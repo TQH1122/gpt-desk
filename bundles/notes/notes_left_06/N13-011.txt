@@ -1,0 +1,479 @@
+Label: N13-011
+Company: JS Rental REIT
+Report year (YEAR): 2023
+
+A lion’s share of these returns was contributed during the last quarter of the year (4QCY23 return: 35%
+ QoQ), where in December 2023 the market at one point crossed 66,000 levels but cooled off in last few
+ sessions to close at the 62,451 mark. The December frenzy market a multi-year high of market monthly
+ return and all-time high turnover. Relatively higher volumes were also witnessed in other months of
+ 2HCY23, taking average traded volumes for the year up 41% in terms of shares traded and up 4% in
+ terms of US$ value on a YoY basis.
+
+ Foreign investors participation (FIPI) also registered a 9-year high of US$73mn in CY23 compared to a
+ net outflow of US$47mn witnessed in CY22. Within FIPI, major inflows were seen in Banks and Power
+ sectors. Among Local investors’ segment, Corporates ranked highest with net buying of US$126mn,
+ followed by Retailers with US$24mn. Mutual Funds were net sellers with net selling of US$131mn during
+ the year.
+
+ Sector-wise returns showed Banks (+85%) Chemicals (+85%) and Power (+105%) among higher return
+ sectors during the year, including dividends in their respective total returns. Cements (+81%) and Autos
+ (+62%) were among other outperformers. Pharmaceuticals (+3%) and Technology (+3%) were among
+ key underperformers this year.
+
+ Review of Funds’ Performance
+ The Fund’s net assets value per unit as of December 31, 2023, was Rs. 14.3825, which translating into a
+ return was 43.8% against the benchmark return of 46.5%. Net Assets of the fund as of December 31,
+ 2023, were Rs. 87.58 million. The total expense ratio of the Fund, which includes 0.02% of government
+ levies, is 0.72%..
+
+ Auditors
+ The Board of Directors based on the recommendation of the Audit Committee has approved the
+ appointment of M/s. Grant Thorton Anjum Rahman., Chartered Accountants, as auditors of the Fund, for
+ the ensuing financial year 2024.
+
+ Board of Directors
+ The Board of Directors of the Management Company comprises of three independent directors, four
+ non-executive directors and the CEO who is a deemed director. The Board is comprised of all male
+ members except one female member. The Board includes a mix of Directors with the right expertise and
+ necessary experience required to fulfill their essential oversight roles. The names of the directors are:
+
+ S. No Name of Director Category
+
+ 1 Mr. Shahab Anwar Khawaja Chairman and Independent Director
+ 2 Mr. Imtiaz Gadar Chief Executive Officer
+ 3 Mr. Maximilian Felix Scheder Independent Director
+ 4 Ms. Rabiya Javeri Agha Independent Director
+ 5 Mr. Amin Muhammad Virani Non-Executive Director
+ 6 Mr. Fahad Viquar Siddiqui Non-Executive Director
+ 7 Mr. Waqas Anis Non-Executive Director
+ 8 Mr. Syed Jafar Raza Rizvi Non-Executive Director
+
+
+
+
+06 JS GLOBAL CAPITAL LIMITED BANKING SECTOR EXCHANGE TRADED FUND
+----
+Statement of Assets and Liabilities
+ As At December 31, 2023
+
+ 2023
+ Note --- Rupees ---
+
+Assets
+Bank balances 4 1,829,604
+Investments 5 85,631,040
+Deposits and prepayments 6 257,543
+Other receivables 7 759,054
+Total assets 88,477,241
+
+Liabilities
+Payable to JS Global Capital Limited - Management Company 8 470,747
+Payable to Central Depository Company of Pakistan Limited - Trustee 9 18,208
+Payable to Securities and Exchange Commission of Pakistan 10 5,788
+Accrued expenses and other liabilities 11 393,230
+Total liabilities 887,973
+
+Contingencies and commitments 12
+
+Net assets 87,589,268
+
+Unit holders' funds 87,589,268
+
+Number of units in issue 13 6,090,000
+
+Net assets value per unit 14.3825
+
+The annexed notes from 1 to 28 form an integral part of these financial statements
+
+
+
+
+ For JS Global Capital limited
+ Management
+
+
+
+ Imtiaz Gadar Fahad Muslim Syed Jafar Raza
+ Chief Executive Officer Chief Financial Officer Director
+
+
+
+ 22 JS GLOBAL CAPITAL LIMITED BANKING SECTOR EXCHANGE TRADED FUND
+----
+Notes to the Financial Statements
+ For the period ended December 31, 2023 Annual
+ (Since incorporation till December 31, 2023) Report
+
+
+3.10 Revenue recognition
+
+ - Gains / (losses) arising on sale of investments are recorded at the date at which the transaction takes
+ place. 
+ 
+ - Unrealised gains / (losses) arising on re-measurement of investments classified as ‘financial assets at fair
+ value through profit or loss’ are recorded in the period in which these arise. 
+ 
+ - Profit on bank deposits is recognised on an accrual basis. 
+ 
+ - Dividend income is recognised when the right to receive the dividend is established.
+
+3.11 Expenses 
+ 
+ All expenses including management fee and trustee fee are recognised in the income statement on an accrual
+ basis. 
+ 
+3.12 Foreign currency translation 
+ 
+ Transactions denominated in foreign currencies are accounted for in Pakistan Rupees at the exchange rates
+ prevailing at the dates of the transactions. Foreign exchange gains and losses resulting from the settlement
+ of such transactions and from the translation at period end exchange rates for monetary assets and liabilities
+ denominated in foreign currencies are recognised in the income statement.
+
+3.13 Taxation 
+ 
+ The income of the Fund is exempt from income tax under clause 99 of Part I of the Second Schedule to the
+ Income Tax Ordinance, 2001 subject to the condition that not less than ninety percent of its accounting income
+ for the year, as reduced by capital gains, whether realised or unrealised, is distributed as cash dividend to the
+ unit holders.
+ 
+ The Fund is also exempt from the provisions of section 113 (minimum tax) under clause 11A of part IV of the
+ Second Schedule to the Income Tax Ordinance, 2001.
+ 
+3.14 Earnings per unit 
+ 
+ Earnings per unit is calculated by dividing the net income of the period before taxation of the Fund by the
+ weighted average number of units outstanding during the period. The determination of earning per unit is not
+ practicable as disclosed in note 17.
+
+ 2023
+4 BANK BALANCES Note --- Rupees ---
+
+ Savings accounts 4.1 1,829,604
+
+4.1 This represents balance maintained with JS Bank (related party) carrying profit at the rate of 20.6% per annum.
+
+ 2023
+5 INVESTMENTS Note --- Rupees ---
+
+ At fair value through profit or loss
+ Equity securities - listed 5.2 85,631,040
+ JS GLOBAL CAPITAL LIMITED BANKING SECTOR EXCHANGE TRADED FUND
+ 31
+----
+Notes to the Financial Statements
+ For the period ended December 31, 2023 Annual
+ (Since incorporation till December 31, 2023) Report
+
+
+ For this purpose, the Mutual Funds Association of Pakistan (MUFAP) on behalf of various mutual funds
+ (including the Funds being managed by the Management Company) had filed a petition in the Honourable
+ Sindh High Court (SHC) challenging the abovementioned interpretation of the Federal Board of Revenue (FBR)
+ which was decided by the SHC in favour of FBR. A petition was filed in the Supreme Court of Pakistan by
+ other CISs (managed by the Management Company and other Asset Management Companies) whereby the
+ Supreme Court granted the petitioners leave to appeal from the initial judgment of the SHC. Pending resolution
+ of the matter, the amount of withholding tax deducted on dividend income and profit on bank deposits has been
+ shown as other receivables as at December 31, 2023 as, in the opinion of the management, the amount of tax
+ deducted at source will be refunded.
+
+ 2023
+8 PAYABLE TO JS INVESTMENTS LIMITED - MANAGEMENT COMPANY Note --- Rupees ---
+
+ Remuneration of the Management Company 8.1 128,909
+ Sindh Sales Tax on remuneration of the Management Company 8.2 16,758
+ Other payable to the Management Company 325,080
+ 470,747
+
+8.1 As per regulation 61 of the NBFC Regulations, 2008, the Management Company is entitled to a remuneration
+ equal to an amount not exceeding the maximum rate of management fee as disclosed in the Offering Document
+ subject to the total expense ratio limit. Keeping in view the maximum allowable threshold, the Management
+ Company has charged its remuneration at the rate of 0.8% per annum of average net assets of the Fund during
+ the period from September 11, 2023 to December 31, 2023. The remuneration is payable to the Management
+ Company monthly in arrears. 
+ 
+8.2 Sales tax at the rate of 13% on value of management fee is applied under the provisions of Sindh Sales Tax
+ on Services Act, 2011. During the period from September 11, 2023 to December 31, 2023, an amount of Rs.
+ 16,758 was charged on account of sales tax on management fees.
+
+ 2023
+9 PAYABLE TO CENTRAL DEPOSITORY COMPANY OF PAKISTAN LIMITED Note --- Rupees ---
+ - TRUSTEE
+
+ Remuneration payable to the Trustees 9.1 16,113
+ Sindh sales tax payable on Trustee's remuneration 9.2 2,095
+ 18,208
+
+9.1 As per the Trust Deed and Offering Document, the tariff structure applicable to the Fund in respect of the trustee
+ fee for the period is 0.1% of the average daily net assets.
+ 
+9.2 Sales tax at the rate of 13% on the remuneration of the Trustee is applied under the provisions of Sindh Sales
+ Tax on Services Act, 2011. 
+
+ 2023
+10 PAYABLE TO THE SECURITIES AND EXCHANGE COMMISSION OF PAKISTAN Note --- Rupees ---
+
+ Annual fee payable 10.1 5,788
+
+10.1 In accordance with the NBFC Regulations 2008, a Collective Investment Scheme (CIS) is required to pay
+ annual fee to the Securities and Exchange Commission of Pakistan (SECP) at the rate of 0.02% of the average
+ annual net assets of the Fund.
+
+ JS GLOBAL CAPITAL LIMITED BANKING SECTOR EXCHANGE TRADED FUND
+ 33
+----
+Notes to the Financial Statements
+ For the period ended December 31, 2023
+ (Since incorporation till December 31, 2023)
+
+
+ 2023
+11 ACCRUED EXPENSES AND OTHER LIABILITIES --- Rupees ---
+
+ Auditors' remuneration payable 125,000
+ Legal and professional 125,000
+ PSX payable 12,302
+ Registrar and other fee payable 72,132
+ Printing and stationery 58,796
+ 393,230
+ 
+12 CONTINGENCIES AND COMMITMENTS
+
+ There were no contingencies and commitments as at December 31, 2023.
+
+ 2023
+13 NUMBER OF UNITS IN ISSUE --Number of units--
+
+ Total units in issue at beginning of the period -
+ Units issued during the period 7,210,000
+ Units redeemed during the period (1,120,000)
+ Total units in issue at end of the period 6,090,000
+
+ 2023
+14 AUDITORS’ REMUNERATION -----Rupees-----
+
+ Annual audit fee 100,000
+ Out of pocket expenses 25,000
+ 125,000
+15 TOTAL EXPENSE RATIO 
+ 
+ The total expense ratio (TER) of the Fund for the current year ended December 31, 2023 is 0.13% which
+ includes 0.01% representing government levies on the Fund such as sales taxes, annual fee payable to the
+ SECP, e.t.c. This ratio is within the maximum limit of 2.50% prescribed under the NBFC Regulations for a
+ collective investment scheme categorised as an “Index” scheme. 
+ 
+16 NET ASSET VALUE PER UNIT 
+ 
+ The net asset value (NAV) per unit, as disclosed in the condensed interim statement of assets and liabilities is
+ calculated by dividing the net assets of the Fund by the number of units in issue at the period end. 
+
+17 TAXATION 
+ 
+ The income of the Fund is exempt from income tax under clause (99) of Part I of the Second Schedule to the
+ Income Tax Ordinance, 2001 subject to the condition that not less than 90% of the accounting income for the
+ year as reduced by capital gains, whether realised or unrealised, is distributed amongst the unit holders as
+ cash dividend. Furthermore, as per Regulation 63 of the Non-Banking Finance Companies and Notified Entities
+ Regulations, 2008, the Fund is required to distribute not less than 90% of its accounting income for the year
+ derived from sources other than capital gains as reduced by such expenses as are chargeable thereon to the
+ unit holders. Since there is no profit earned by the Fund for the period ending September 30, 2023, therefore,
+ no provision for taxation has been made in these condensed interim financial statements during the period.
+ The Fund is also exempt from the provisions of Section 113 (minimum tax) under clause 11A of Part IV of the
+ Second Schedule to the Income Tax Ordinance, 2001.
+ 
+
+34 JS GLOBAL CAPITAL LIMITED BANKING SECTOR EXCHANGE TRADED FUND
+----
+Notes to the Financial Statements
+ For the period ended December 31, 2023 Annual
+ (Since incorporation till December 31, 2023) Report
+
+
+18 EARNINGS PER UNIT 
+ 
+ Earnings per unit (EPU) has not been disclosed as in the opinion of the management, determination of cumulative
+ weighted average number of outstanding units for calculating EPU is not practicable. 
+ 
+19 RELATED PARTY TRANSACTIONS 
+ 
+19.1 Following are the name of associated companies, related parties and associated undertakings; 
+ 
+ Name of Related parties Relationship Aggregate shareholding
+ by related parties in the
+ Company
+
+ JS Global Capital Limited Management Company 0%
+ Jahangir Siddiqui and Co. Limited Group Company 0%
+ JS Bank Limited Parent company 0%
+ BankIslami Pakistan Limited Group Company 0%
+ JS Investments Limited Group Company 0%
+ 
+19.2 Transactions with the connected persons are carried out in normal course of business at contracted rates and
+ thus determined in accordance with the market terms.
+ 
+19.3 Remuneration of the Trustee is determined in accordance with the provisions of the Trust Deed.
+
+ 2023
+19.4 Details of transactions with related parties / connected persons during the period are as follows: --- Rupees ---
+
+ JS Global Capital Limited - Management Company
+ Remuneration - Management Fee 128,909
+ Sindh Sales Tax on Management Fee 16,758
+
+ Central Depository Company of Pakistan Limited - Trustee
+ Remuneration - Trustee Fee 16,114
+ Sindh Sales Tax on Trustee Fee 2,095
+ Registrar Fee 58,400
+ Other Charges 29,269
+
+19.5 Balances outstanding as at period end are as follows
+
+ JS Global Capital Limited - Management Company
+ Management fee payable 128,909
+ Sindh Sales Tax on Management Fee payable 16,758
+ Other payable 325,080
+
+ Central Depository Company of Pakistan Limited - Trustee
+ Remuneration - Trustee Fee 16,114
+ Sindh Sales Tax on Trustee Fee 2,095
+ Registrar fee payable 72,132
+
+19.6
+ Other balances due to / from related parties / connected persons are included in the respective notes to these
+ condensed interim financial statements.
+ 
+
+ JS GLOBAL CAPITAL LIMITED BANKING SECTOR EXCHANGE TRADED FUND
+ 35
+----
+Notes to the Financial Statements
+ For the period ended December 31, 2023 Annual
+ (Since incorporation till December 31, 2023) Report
+
+
+ Concentration of credit risk exists when changes in economic or industry factors affect the group of counterparties
+ whose aggregate credit exposure is significant in relation to the Fund’s total credit exposure. The Fund’s
+ portfolio of financial assets is broadly diversified and transactions are entered into with diverse credit worthy
+ counterparties thereby mitigating any significant concentration of credit risk.
+ 
+20.5 Financial instruments by category
+ 
+ At fair value
+ At fair value
+ As at December 31, 2023 through profit or At amortised cost Total
+ through OCI
+ loss
+ - - - - - - - - - - - - - - - - - - - - (Rupees) - - - - - - - - - - - - - - - - - - - -
+
+
+ Financial assets
+ Bank balances - - 1,829,604 1,829,604
+ Investments - 85,631,040 - 85,631,040
+ Deposits and prepayments - - 257,543 257,543
+ Other receivables - - 759,054 759,054
+ - 85,631,040 2,846,201 88,477,241
+
+
+ Financial liabilities
+ Payable to JS Global Capital
+ Limited - Management Company - - 470,747 470,747
+ Payable to Central Depository
+ Company of Pakistan Limited - Trustee - - 18,208 18,208
+ Payable to Securities and Exchange
+ Commission of Pakistan - - 5,788 5,788
+ Accrued expenses and other liabilities - - 393,230 393,230
+ Total liabilities - - 887,973 887,973
+
+
+21 FAIR VALUE MEASUREMENT 
+ 
+ Fair value is the price that would be received to sell an asset or paid to transfer a liability in an orderly transaction
+ between market participants at the measurement date. Consequently, differences can arise between carrying
+ values and the fair value estimates. 
+ 
+ Underlying the definition of fair value is the presumption that the Fund is a going concern without any intention
+ or requirement to curtail materially the scale of its operations or to undertake a transaction on adverse terms.
+ 
+ Financial assets which are tradeable in an open market are revalued at market prices prevailing on the
+ reporting date. The estimated fair value of all other financial assets and financial liabilities is considered not to
+ be significantly different from the respective book values as the items are either short-term in nature or repriced
+ periodically.
+ 
+21.1 Fair value hierarchy 
+ 
+ International Financial Reporting Standard 13, ‘Fair Value Measurement’ requires the Fund to classify assets
+ using a fair value hierarchy that reflects the significance of the inputs used in making the measurements. The
+ fair value hierarchy has the following levels: 
+ 
+ Level 1: quoted prices (unadjusted) in active markets for identical assets or liabilities; 
+ 
+ Level 2: inputs other than quoted prices included within level 1 that are observable for the asset or liability
+ either directly (i.e. as prices) or indirectly (i.e. derived from prices); and
+ 
+ Level 3: inputs for the asset or liability that are not based on observable market data (i.e. unobservable inputs).
+ 
+ As at December 31, 2023 the Fund held the following financial instruments measured at fair value:
+
+
+ JS GLOBAL CAPITAL LIMITED BANKING SECTOR EXCHANGE TRADED FUND
+ 39
+----
+Notes to the Financial Statements
+ For the period ended December 31, 2023
+ (Since incorporation till December 31, 2023)
+
+
+ 2023
+ Level 1 Level 2 Level 3 Total
+ - - - - - - - - - - (Rupees) - - - - - - - - - -
+
+ At fair value through profit or loss
+ Equity securities - listed 85,631,040 - - 85,631,040
+ 85,631,040 - - 85,631,040
+
+22 UNIT HOLDERS’ FUND RISK MANAGEMENT
+
+ The unit holders’ fund is represented by redeemable units. These units are entitled to dividends and to
+ payment of a proportionate share based on the Fund’s Net Asset Value per unit on the redemption date.
+ The relevant movements are shown on the ‘Statement of Movement in Unit Holders’ Fund’.
+
+ The Fund has no restriction on the subscription and redemption of units.
+
+ The Fund’s objectives when managing unit holders’ funds are to safeguard its ability to
+ continue as a going concern so that it can continue to provide returns to the unit holders and
+ to maintain a strong base of assets to meet unexpected losses or opportunities.
+
+ In accordance with the risk management policies as stated in note 14, the Fund endeavours to invest the
+ subscriptions received in appropriate investment avenues while maintaining sufficient liquidity to meet redemptions,
+ such liquidity being augmented by disposal of investments or short-term borrowings, where necessary.
+
+23 PATTERN OF UNIT HOLDING
+
+ 2023
+ Category
+ Investor Number of units Investment Percentage of
+ Number of held Amount Total Investment
+
+ Financial Institutions 1 2,900,000 41,709,250 47.62%
+ Mutual Funds 1 1,518,500 21,839,826 24.93%
+ Joint Stock Companies 1 1,002,000 14,411,265 16.45%
+ Individuals 36 669,500 9,629,084 10.99%
+ Total 39 6,090,000 87,589,425 100.00%
+
+24 INVESTMENT COMMITTEE MEMBERS AND FUND MANAGER
+
+24.1 Following are the details in respect of members of the Investment Committee of the Fund:
+
+ Name Designation Qualification Overall experience
+ Imtiaz Gadar Chief Executive Officer CFA / MBA Thirty three years
+ Tanzeel ur Rehman Chief Operating Officer MBA Twenty one years
+ Fahad Muslim Chief Financial Officer ACCA / M.Com Twenty one years
+
+ Mr. Tanzeel ur Rehman is the Fund Manager of the Fund.
+
+25 SUBSEQUENT EVENTS
+
+25.1 The Board of Directors recommended final cash dividend for the year ended December 31, 2023, at the rate of
+ Rs. 1.1084 per share, amounting to Rs. 6.75 million in its meeting held on February 14, 2024.
+
+
+
+
+40 JS GLOBAL CAPITAL LIMITED BANKING SECTOR EXCHANGE TRADED FUND

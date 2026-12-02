@@ -1,0 +1,870 @@
+Label: N07-001
+Company: Archroma Pakistan Limited
+Report year (YEAR): 2025
+
+Organizational
+ Overview
+
+
+
+
+ Presence in Pakistan (BCR 1.03)
+
+
+
+
+ Sales Offices
+
+
+ Registered Office
+
+ Innovation &
+ application labs
+
+ Production sites
+
+
+
+
+15 Archroma Pakistan Limited
+----
+Financial
+Statements
+Statement of Financial Position
+As at 30 September 2025
+ Note 30 September 30 September
+ 2025 2024
+ASSETS (Rupees in ‘000) (Rupees in ‘000)
+Non-current assets
+Property, plant and equipment 4 2,524,103 2,338,149
+Long term deposits and prepayments 13,205 13,205
+Deferred taxation - net 14 - 294,706
+Employee benefits 15 27,977 -
+ 2,565,285 2,646,060
+Current assets
+Stores and spares 5 93,689 78,093
+Stock-in-trade 6 4,511,178 4,709,255
+Trade receivables 7 5,700,521 4,977,952
+Advances 8 14,086 13,075
+Trade deposits and short-term prepayments 9 82,193 83,979
+Other receivables 10 101,045 139,165
+Sales tax 11 1,216,330 1,368,937
+Taxation - net 32.4 458,206 127,184
+Cash and cash equivalents 12 985,207 159,529
+ 13,162,455 11,657,169
+TOTAL ASSETS 15,727,740 14,303,229
+EQUITY AND LIABILITIES
+Share capital and reserves
+Authorised capital
+63,000,000 (September 30, 2024: 63,000,000) ordinary shares of Rs.10 each 13.1 630,000 630,000
+
+Issued, subscribed and paid-up share capital
+34,563,341 (September 30, 2024: 34,563,341) ordinary shares of Rs.10 each 13.2 345,633 345,633
+Capital reserve
+Amalgamation reserve 93,545 93,545
+Revenue reserves
+General reserve 2,747,000 2,747,000
+Unappropriated profit 1,223,800 591,389
+ 3,970,800 3,338,389
+TOTAL EQUITY 4,409,978 3,777,567
+LIABILITIES
+Non-current liabilities
+Deferred taxation - net 14 158,292 -
+Employee benefit obligations 15 18,809 200,271
+Lease liabilities 16 151,599 118,509
+Liabilities against diminishing musharika financing 17 243,698 141,834
+ 572,398 460,614
+Current liabilities
+Trade and other payables 18 7,113,651 5,787,855
+Unclaimed dividend 85,794 68,860
+Unpaid dividend 19 18,579 21,453
+Mark-up accrued 20 56,847 164,577
+Short-term borrowings - secured 21 3,325,939 3,938,588
+Current portion of lease liabilities 16 49,267 24,130
+Current portion of liabilities against diminishing musharika financing 17 95,287 59,585
+ 10,745,364 10,065,048
+TOTAL LIABILITIES 11,317,762 10,525,662
+TOTAL EQUITY AND LIABILITIES 15,727,740 14,303,229
+Contingencies and commitments 22
+The annexed notes, from 1 to 44 form an integral part of these financial statements.
+
+
+
+
+ Irfan Chawla Naveed Kamil Altaf Jamal Khan
+ Chief Executive Officer Director Chief Financial Officer
+
+
+
+205 Archroma Pakistan Limited
+ 205
+----
+Financial
+Statements
+Notes to and forming part of the Financial Statements
+For the year ended 30 September 2025
+
+6.3 The Company follows a Group-wide uniform policy for the valuation of slow moving stock which apply a minimum write off
+ rate by ageing classes which are as follows:
+
+ Ageing class Write off rates
+ Less than 12 months 0%
+ 12 - 24 months 50%
+ Greater than 24 months 100%
+
+6.4 Provision against slow moving and obsolete stock amounts to Rs. 222.23 million (2024: 270.6 million) which includes raw &
+ packing material of Rs.175.60 million (2024: Rs. 220.11 million), finished goods of Rs. 39.89 million (2024: 33.22 million) and
+ work-in-process of Rs.6.74 million (2024: Rs. 17.27 million). 
+ 
+6.5 This includes imported finished goods amounting to Rs. 45.94 million (2024: Rs. 97.92 million).
+
+7. TRADE RECEIVABLES Note 30 September 30 September
+ 2025 2024
+ (Rupees in ‘000) (Rupees in ‘000)
+
+ Related parties - secured (foreign)
+
+ - Archroma (Thailand) Company Limited 119,466 108,525
+ - Archroma Singapore,Pte Ltd. 64,286 -
+ - Archroma Chemicals China Limited 14,654 11,876
+ - PT Archroma Specialties Indonesia 7,213 -
+ - PT Archroma Indonesia 6,986 10,203
+ - Archroma Japan KK 4,362 18,855
+ - Archroma Turkey Chemical Industry and Trade 1,069 159,540
+ 7.2 218,036 308,999
+ Others
+ - Unsecured (local) 5,662,171 4,882,324
+ - Secured (foreign) 361,366 318,788
+ 7.3 6,241,573 5,510,111
+ Less: Impairment loss on trade receivables 7.1 (541,052) (532,159)
+ 5,700,521 4,977,952
+
+7.1 Movement of impairment loss on trade receivables:
+ Balance as at October 1 532,159 487,175
+ Charge for the year 8,893 44,984
+ Balance as at September 30 7.3 541,052 532,159
+ 
+7.2 The aging of the trade receivables from related parties as at the reporting date is as under:
+
+ 30 September 30 September
+ 2025 2024
+ (Rupees in ‘000) (Rupees in ‘000)
+
+ Not past due 218,036 308,999
+
+
+
+
+229 Archroma Pakistan Limited
+ 229
+----
+2025
+ ANNUAL REPORT
+Notes to and forming part of the Financial Statements
+For the year ended 30 September 2025
+
+7.3 The aging of the total trade receivables including related parties as at the reporting date is as under:
+
+ 2025
+ Weighted Impairment Net
+ Credit Gross
+ average loss loss on trade receivables
+ impaired receivables
+ rate receivables
+ % ---------------------- (Rupees in '000) ---------------------
+
+ Not past due No 0.00% 5,253,134 - 5,253,134
+ Past due 1 - 30 days No 1.44% 376,170 5,429 370,741
+ Past due 31 - 60 days No 5.87% 57,479 3,373 54,106
+ Past due 61 - 90 days No 17.99% 23,407 4,210 19,197
+ Past due 91 - 180 days Yes 91.67% 14,419 13,218 1,201
+ Past due 181 - 360 days Yes 93.12% 31,129 28,987 2,142
+ Over 360 days Yes 100.00% 485,835 485,835 -
+ 6,241,573 541,052 5,700,521
+
+ 2024
+ Weighted Impairment Net
+ Credit Gross
+ average loss loss on trade receivables
+ impaired receivables
+ rate receivables
+ % ---------------------- (Rupees in '000) ---------------------
+
+ Not past due No 0.00% 4,695,215 - 4,695,215
+ Past due 1 - 30 days No 0.72% 136,799 989 135,810
+ Past due 31 - 60 days No 1.15% 72,707 839 71,868
+ Past due 61 - 90 days No 3.03% 32,927 998 31,929
+ Past due 91 - 180 days No 24.46% 47,807 11,692 36,115
+ Past due 181 - 360 days Yes 81.88% 38,704 31,689 7,015
+ Over 360 days Yes 100.00% 485,952 485,952 -
+ 5,510,111 532,159 4,977,952
+
+7.4 Majority of trade receivables of the Company are located in Pakistan. The exposure to credit risk from trade receivables at 30
+ September by geographic region are as follows:
+
+ 2025
+ Regions Sales Gross receivables Impairment Net
+ during the Foreign Local Total loss on trade
+ year trade trade Trade
+ receivables receivables receivables
+ --------------------------------------------------Rupees in ‘000--------------------------------------------------
+
+ Domestic 21,302,371 - 5,662,171 5,662,171 541,052 5,121,119
+ Asia 2,688,693 578,333 - 578,333 - 578,333
+ Europe 3,415,593 1,069 - 1,069 - 1069
+ Others - - - - - -
+ 27,406,657 579,402 5,662,171 6,241,573 541,052 5,700,521
+
+
+ Archroma Pakistan Limited 230
+ 230
+----
+Financial
+Statements
+Notes to and forming part of the Financial Statements
+For the year ended 30 September 2025
+
+
+ 2024
+ Regions Sales Gross receivables Impairment Net
+ during the Foreign Local Total loss on trade Receivable
+ year trade trade Trade Receivable
+ receivables receivables receivables
+ --------------------------------------------------Rupees in ‘000--------------------------------------------------
+
+ Domestic 19,761,769 - 4,882,324 4,882,324 532,159 4,350,165
+ Asia 3,306,255 468,247 - 468,247 - 468,247
+ Europe 1,650,271 159,540 - 159,540 159,540
+ Others 54,828 - - - - -
+ 24,773,123 627,787 4,882,324 5,510,111 532,159 4,977,952
+
+7.5 The maximum aggregate amount due from the related parties at the end of any month during the year are as follows:
+ 
+ Month 2025 Month 2024
+ (Rupees in '000) (Rupees in '000)
+
+ - Archroma Turkey Chemical Industry and Trade June 899,457 October 652,113
+ - Archroma (Thailand) Company Limited June 167,728 July 139,238
+ - Archroma Chemical China Ltd. January 45,281 November 50,788
+ - Archroma Japan KK May 37,933 October 45,044
+ - PT Archroma Indonesia June 12,118 September 10,217
+ - Archroma Singapore Pte Limited August 63,965 - -
+ - PT Archroma Specialties - Indonesia September 7,193 - -
+
+8. ADVANCES 30 September 30 September
+ 2025 2024
+ (Rupees in ‘000) (Rupees in ‘000)
+
+
+
+ Advances for supplies and services - Unsecured 14,086 13,075
+
+9. TRADE DEPOSITS AND SHORT-TERM PREPAYMENTS
+
+ Trade deposits
+ Deposits 4,834 6,505
+ Margin on import letters of credit 1,121 13,039
+ 5,955 19,544
+ Short-term prepayments
+ Prepaid insurance 48,865 46,361
+ Prepaid IT services and others 27,373 18,074
+ 76,238 64,435
+ 82,193 83,979
+
+
+
+
+231 Archroma Pakistan Limited
+ 231
+----
+2025
+ ANNUAL REPORT
+Notes to and forming part of the Financial Statements
+For the year ended 30 September 2025
+
+
+10. OTHER RECEIVABLES Note 30 September 30 September
+ 2025 2024
+ (Rupees in ‘000) (Rupees in ‘000)
+
+
+
+ Indenting commission due from related parties 10.1 23,768 95,123
+ Receivables from employees 10.2 - 18,097
+ Rent receivables - 16,898
+ Receivable from provident fund - related party 28,904 4,094
+ Others 10.3 48,373 4,953
+ 101,045 139,165
+
+10.1 Indenting commission due from related parties:
+
+ Archroma Singapore Pte Limited 13,592 67,661
+ Archroma Management GmbH 10,176 24,654
+ Archroma (Thailand) Company Limited - 1,700
+ Archroma Indonesia Private Limited - 1,108
+ 10.1.1 23,768 95,123
+
+10.1.1 The aging of the indenting commission due from related parties as at the reporting date is as under:
+
+ Note 30 September 30 September
+ 2025 2024
+ (Rupees in ‘000) (Rupees in ‘000)
+
+ Not past due 10.1.2 23,768 95,123
+
+10.1.2 The maximum aggregate amount due from the related parties at the end of any month during the year is the same as the
+ amount due as as at the year end. 
+
+10.2 This represents amount receivable on account of excess payment on behalf of employee on their entitlement. The amount
+ is settled when the car is delivered to the employee. 
+ 
+10.3 This amount represents the Sindh Sales Tax paid under the reverse charge mechanism on royalty payments made to the
+ Parent Companyand is claimable as input tax.
+
+11. SALES TAX Note 30 September 30 September
+ 2025 2024
+ (Rupees in ‘000) (Rupees in ‘000)
+
+ Tax refunds due from Government - Sales Tax 11.1 1,136,099 1,136,099
+ Sales tax receivable 11.2 80,231 232,838
+ 1,216,330 1,368,937
+
+11.1
+ Under S.R.O 1125 (1)/2011, the Company’s local sales to export oriented sectors were taxed at reduced or zero rates. In this
+ respect sales tax refundable of Rs. 1.216 billion (2024: Rs. 1.369 billion) including sales tax legacy receivable of Rs. 1.14 billion
+ (2024: Rs. 1.14 billion) have been accumulated over time. Sales tax contingencies are disclosed in note 22 of these financial
+ statements. 
+ 
+
+ Archroma Pakistan Limited 232
+ 232
+----
+Financial
+Statements
+Notes to and forming part of the Financial Statements
+For the year ended 30 September 2025
+
+
+ Note 2024
+ Net balance at Recognized Recognized Net balance at
+ at 1 October in profit or in OCI 30 September
+ 2023 loss 2024
+ --------------------------- (Rupees in 000) ---------------------------
+
+
+ Taxable temporary differences:
+ Property, plant and equipment 300,546 126,732 - 427,278
+ Deductible temporary differences:
+ Allowance for impairment loss against trade receivables (144,646) (62,896) - (207,542)
+ Excess of minimum turnover tax carried forward - (183,539) - (183,539)
+ Obligation under finance lease (98,924) (35,259) - (134,183)
+ Employee retirement benefits - net 16,663 11,400 (100,257) (72,194)
+ Unrealized tax depreciation losses carried forward 14.2 - (71,250) - (71,250)
+ Business losses other than depreciation carried forward 14.2 - (47,364) - (47,364)
+ Other long term employee benefits (3,092) (2,820) - (5,912)
+ (229,999) (391,728) (100,257) (721,984)
+
+
+ 70,547 (264,996) (100,257) (294,706)
+
+14.2 In the year ended 30 September 2024, the Company incurred a taxable loss, leading to the recognition of deferred tax
+ assets of Rs. 118 million on business losses and unrealized tax depreciation, in accordance with the requirements of IAS 12.
+ Furthermore, a deferred tax asset of Rs. 183 million was also recognized on minimum tax carried forward under Section 113
+ of the Income Tax Ordinance, 2001.
+
+ During the current financial year, the Company earned sufficient taxable profits, resulting in the complete utilization of the
+ previously recognized deferred tax assets, including unabsorbed tax losses, unabsorbed depreciation and excess minimum
+ tax. Accordingly, these deferred tax assets have been fully reversed in the current year.
+
+15. EMPLOYEE BENEFITS Note 30 September 30 September
+ 2025 2024
+ (Rupees in ‘000)
+
+
+ Net defined benefit - asset
+ Employee retirement benefits - gratuity 27.1.3 27,977 -
+
+
+ Net defined benefit - liability
+ Employee retirement benefits - gratuity 27.1.3 - 185,113
+ Other long term employee benefits - long service award 15.1 & 27.3.4 18,809 15,158
+ 18,809 200,271
+
+
+
+
+235 Archroma Pakistan Limited
+ 235
+----
+Financial
+Statements
+Notes to and forming part of the Financial Statements
+For the year ended 30 September 2025
+
+
+
+
+17.2 Maturity Analysis Due within one year Due after one year but
+ Total as at 30 September
+ within 5 years
+ 2025 2024 2025 2024 2025 2024
+ -------------------------------------------------- (Rupees in '000) --------------------------------------------------
+
+ Liabilities against diminishing
+ musharika financing 95,287 59,585 243,698 141,834 338,985 201,419
+
+ During the year, the Company has obtained various vehicles and laptops under diminishing musharika financing
+ arrangement entered into with a Modaraba having various maturity dates up to 10 September 2030 with monthly principal
+ repayments. The financing is secured against the respective vehicles and laptop. The rate of profit on the borrowing ranges
+ from 3 months KIBOR + 0.50% per annum to 3 months KIBOR + 0.9% per annum.
+
+18. TRADE AND OTHER PAYABLES Note 30 September 30 September
+ 2025 2024
+ (Rupees in ‘000)
+
+ Trade payables:
+ Foreign: 326,246 460,722
+ - Related parties 2,573,375 2,119,273
+ - Others 1,677,737 1,072,639
+ Local 18.1 1,810,800 1,354,657
+ Accrued liabilities and provisions 264,106 259,636
+ Royalty payable to Archroma Management GmbH 102,350 106,114
+ Workers' Welfare Fund 79,545 89,657
+ Export rebates / Commission 18.3 3,436 -
+ Workers' Profit Participation Fund 18.2 8,465 25,954
+ Advance from customers 267,591 299,203
+ Others 7,113,651 5,787,855
+
+18.1 This includes gratuity of contractual employees amounting to Rs. 160.63 million (2024: Rs. 134.60 million) and employees
+ compensated absences amounting to Rs. 96.16 million (2024: Rs. 100.20 million) and certain other provisions amounting to
+ Rs. 278.77 million (2024 Rs. 218.04 million). As detailed in note 22.1.3, this also includes provision for certain contingencies
+ amounting to Rs. 904.97 million (2024: Rs. 843.96 million). 
+
+18.2 The amount of Rs. 25.95 million outstanding in relation to advance from customers at the beginning of the year has been
+ recognised as revenue for the year ended 30 September 2025, while new advances amounting to Rs. 8.47 million were
+ further received during the year which will be recognized as revenue in the next year.
+
+18.3 Workers' Profit Participation Fund Note 30 September 30 September
+ 2025 2024
+ (Rupees in ‘000)
+
+ As at 1 October - 33,098
+ Allocation for the year 28 101,436 -
+ 101,436 33,098
+ Less: adjustments - (24,230)
+ 101,436 8,868
+ Markup on funds utilised in the Company's business 30 - 1,771
+ 101,436 10,639
+ Less: Amounts paid to and on behalf of the Fund (98,000) (10,639)
+ As at 30 September 3,436 -
+
+
+237 Archroma Pakistan Limited
+ 237
+----
+2025
+ ANNUAL REPORT
+Notes to and forming part of the Financial Statements
+For the year ended 30 September 2025
+
+18.4 Workers’ Welfare Fund 
+ 
+ During the year, the Company recognized the expense amounting to Rs. 37.82 million, and payments made during the year
+ amounted to Rs. 41.59 million .
+
+19. UNPAID DIVIDEND Note 30 September 30 September
+ 2025 2024
+ (Rupees in ‘000)
+
+ 18,579 21,453
+
+20. MARK-UP ACCRUED
+
+ Mark-up accrued on:
+ Short term finance facilities 3,749 101,789
+ Short term borrowing under Islamic Export
+ Refinance Scheme 53,098 62,788
+ 56,847 164,577
+21. SHORT-TERM BORROWINGS - SECURED
+
+ Short-term running facilities under Islamic mode 21.1 355,499 544,148
+ Short-term borrowing under Islamic Export
+ Refinance Scheme and others 21.1 & 21.2 2,970,440 3,394,440
+ 3,325,939 3,938,588
+
+21.1 Short term Islamic and conventional finance facilities are available from various banks under profit arrangements,
+ amounting to Rs. 11,000 million (Islamic Rs. 8,750 million & Conventional Rs. 2,250 million) (2024: Rs. 10,500million). These
+ facilities have various maturity dates up to 31 July 2026. These arrangements are secured against a pari passu charge of
+ hypothecation on stock-in-trade and trade receivables with minimum 16.7% margin. These facilities other than Islamic
+ Export Refinance Facility, carry profit ranging from 1 month KIBOR +0.1% to 3 month KIBOR + 0.35%. The aggregate amount
+ of these facilities which has not been utilized as at reporting date was Rs. 7,674 million (2024: Rs. 6,562 million). 
+ 
+21.2 The Company has availed “Islamic Export Refinance Facility under Part II” amounting to Rs. 2,970 million (2024: Rs 2,894
+ million under the Export Financing Scheme of the State Bank of Pakistan (SBP). This also includes loan from a islamic bank
+ at KIBOR rate amounting to Rs. 500 million). These arrangements are secured against a pari passu charge of hypothecation
+ on stock- in-trade and trade receivables. The profit rates on these facilities range from 7.20% to 8.00% per annum (2024:
+ 14.50% to 19.00% per annum). 
+ 
+22. CONTINGENCIES AND COMMITMENTS 
+ 
+22.1 Legal contingencies 
+ 
+22.1.1 In the year 2007, damages and compensation case was filed in the Civil Court, Lahore against the Company and one of its
+ affiliates for claim (including damages) of Rs. 50 million (USD 833,333) on account of short supplies and late shipment. The
+ Company acted as an indenting agent for this supply. Management is confident that the matter will be decided in favour of
+ the Company and it will not be exposed to any loss on account of this claim. Accordingly, no provision has been recognised
+ in these financial statements. 
+ 
+
+
+
+
+ Archroma Pakistan Limited 238
+ 238
+----
+2025
+ ANNUAL REPORT
+Notes to and forming part of the Financial Statements
+For the year ended 30 September 2025
+
+22.2.4 The Deputy Commissioner Inland Revenue (DCIR) passed an Order against the Company, whereby sales tax demand of
+ Rs. 5.6 million has been raised on account of input sales tax claimed by the Company for the tax periods from July 2018 to
+ September 2019. The Company filed an appeal before the Commissioner of Inland Revenue (Appeals). CIR(A), However, the
+ CIRA has upheld the order in orginal (ONO) and established impugned tax demand. The company has filed reference before
+ the Honourable Sindh High Court against impugned Order-in-Appeal and stayed has been granted by Sindh High Court. The
+ management in consultation with its tax advisor are confident that the outcome of the appeal effect will be in the favour of
+ the Company therefore, no provision is required to be recognized in these financial statements. 
+ 
+22.2.5 Income tax contingencies are disclosed in note 32.5 to these financial statements. 
+ 
+22.3 Commitments 
+ 
+22.3.1 Commitments for capital expenditure as at 30 September 2025 aggregated Rs. 30.759 million (2024: Rs. 64.124 million).
+ 
+22.3.2 Commitments under letters of credit for stock-in-trade and stores and spares as at 30 September 2025 amounted to Rs.
+ 1,236.61 million (2024: Rs. 1,335.611 million). 
+ 
+22.3.3 Banks have provided guarantees to various parties on behalf of the Company. Guarantees outstanding as at 30 September
+ 2025 amounted to Rs. 1,149.42 million (2024: Rs. 821.97 million). This includes guarantee amounting to Rs. 833.62 millions
+ (2024: Rs. 555 million) provided to Excise and Taxation department in respect of infrastructure cess (as detailed in note
+ 22.1.3) 
+ 
+22.3.4 The Company has provided post dated cheques amounting to Rs. 6,371.382 million (2024: Rs. 6,405.892 million) in favour of
+ the Collector of Customs and which are, in the normal course of business, to be returned to the Company after fulfilment of
+ certain conditions.
+ 
+23. SALES - net Packaging Technologies
+ Textile Effect (TE) Total
+ (PT)
+
+ 30 30 30 30 30 30
+ September September September September September September
+ 2025 2024 2025 2024 2025 2024
+ Note
+ ------------------------------------------ (Rupees in ‘000) ------------------------------------------
+
+
+ Sales
+
+ Local 23.1 22,505,873 19,194,803 3,573,438 4,214,498 26,079,311 23,409,301
+ Export 6,104,286 5,124,095 - - 6,104,286 5,124,095
+ Total sales 28,610,159 24,318,898 3,573,438 4,214,498 32,183,597 28,533,396
+
+
+ Trade discounts and rebates (881,059) (822,596) (21,050) (4,466) (902,109) (827,062)
+ Sales tax (3,320,790) (2,292,808) (554,041) (640,403) (3,874,831) (2,933,211)
+ (4,201,849) (3,115,404) (575,091) (644,869) (4,776,940) (3,760,273)
+
+
+ Sales - net 24,408,310 21,203,494 2,998,347 3,569,629 27,406,657 24,773,123
+
+23.1 This includes local supplies made to export oriented customers at zero rate of sales tax. 
+ 
+
+
+
+
+ Archroma Pakistan Limited 240
+ 240
+----
+Financial
+Statements
+Notes to and forming part of the Financial Statements
+For the year ended 30 September 2025
+
+
+37. CAPACITY AND PRODUCTION 30 September 30 September
+ 2025 2024
+ (Tonnes)
+
+ Actual production 56,535 51,140
+
+ The installed / actual capacity is indeterminable because of multi-product plants involving varying processes of manufacture.
+
+ The Company’s production was according to market demand.
+
+38. NUMBER OF EMPLOYEES 30 September 30 September
+ 2025 2024
+ Non of employs
+38.1 Number of employees of the company at the year end 255 261
+
+ Average number of employees of the company during the year 255 257
+
+38.2 Total number of factory employees of the company at the year end 95 95
+
+ Average number of factory employees of the company during the year 95 95
+
+38.3 In addition to the above, the Company also engages third party and contractual staff for both office and factory operations.
+
+39. WORKING CAPITAL CHANGES 30 September 30 September
+ 2025 2024
+ (Rupees in ‘000)
+ (Increase) / decrease in current assets
+
+ Stores and spares (15,596) (6,573)
+ Stock-in-trade 198,077 2,046,844
+ Trade receivables (731,462) 4,305,962
+ Advances (1,011) (1,707)
+ Trade deposits and short-term prepayments 1,786 62,615
+ Other receivables 38,120 (114,162)
+ Tax refunds from Government - sales tax 152,607 459,512
+ Assets charged to expenses 8,167 -
+ (349,312) 6,752,491
+ Increase / (decrease) in current liabilities
+ Trade and other payables 1,325,7965 (4,584,015)
+ 976,4843 2,168,476
+
+40. CASH AND CASH EQUIVALENTS 
+
+ Cash and cash equivalents included in the statement of cash flow comprise of the following statement of financial position
+ amounts:
+
+ Note 30 September 30 September
+ 2025 2024
+ (Rupees in ‘000)
+
+
+ Cash and bank balances 12 985,207 159,529
+ Short-term running facilities under Islamic mode 21.1 (355,499) (544,148)
+ 629,708 (384,619)
+
+
+
+257 Archroma Pakistan Limited
+ 257
+----
+2025
+ ANNUAL REPORT
+Notes to and forming part of the Financial Statements
+For the year ended 30 September 2025
+
+42.2.1
+ Credit risk and concentration of credit risk 
+ 
+ Credit risk is the risk which arises with the possibility that one party to a financial instrument will fail to discharge its
+ obligation and cause the other party to incur a financial loss. The Company attempts to control credit risk by monitoring
+ credit exposures, limiting transactions with specific counterparties and continually assessing the creditworthiness of
+ counterparties. 
+ 
+ Concentrations of credit risk arise when a number of counterparties are engaged in similar business activities or have
+ similar economic features that would cause their ability to meet contractual obligations to be similarly affected by changes
+ in economic, political or other conditions. 
+ 
+ Concentrations of credit risk indicate the relative sensitivity of the Company’s performance to developments affecting a
+ particular industry. 
+ 
+ Credit risk arises from bank balances, short term investments, deposits and credit exposures to customers, including
+ trade receivables and other receivables. 
+
+ The total bank balance of Rs. 985.21 million (2024 Rs. 159.53 million) has been placed with banks having short-term credit
+ ratings of A1+. Due to the Company’s long standing business relationships with these counter parties and after giving due
+ consideration to their strong financial standing, management does not expect non–performance by these counter parties
+ on their obligations to the Company. 
+
+ Deposits are provided to counterparties as security for continued provision of services to the Company. Management
+ does not expect to incur material losses as such amounts are provided based on agreement with counterparties and are
+ refundable upon termination of related services. 
+ 
+ The most significant financial asset exposed to credit risk is the trade receivables of the Company. For trade receivables,
+ individual credit limits are assigned to customers based on the recommendations from respective business unit heads
+ keeping in view their payment history, financial position, past experience and other factors. The utilisation of credit limits
+ is regularly monitored. The concentration of credit risk lies in the top 5 (2024: 5) customers which constitute 39.74% (2024:
+ 36.81%) of the Company’s trade receivables. 
+ 
+ The break down of amount due from customers other than related parties as disclosed in note 7 to these financial statements
+ is presented below: 
+
+
+ 30 September 30 September
+ 2025 2024
+ (Rupees in ‘000)
+
+ Due from customers
+ Direct customers 3,758,107 3,456,836
+ Distributors 2,265,430 1,744,276
+ 6,023,537 5,201,112
+ Less: Impairment loss on trade receivables (541,052) (532,159)
+ 5,482,485 4,668,953
+ Related parties 218,036 308,999
+ 5,700,521 4,977,952
+
+ Out of the total trade receivables including related parties of Rs. 5,700.52 million (2024: Rs. 4,977.95 million), the Company
+ has made an allowance for impairment loss amounting to Rs. 541.05 million (2024: Rs. 532.16 million)
+
+
+
+
+ Archroma Pakistan Limited 260
+ 260
+----
+Stakeholders
+ Information
+
+ Pattern of Shareholding
+ As at 30 September2025
+
+ No of
+ Shareholders From To Total Shares
+
+ 784 1 100 25,842
+ 522 101 500 148,894
+ 206 501 1,000 162,238
+ 314 1,001 5,000 716,886
+ 80 5,001 10,000 577,570
+ 22 10,001 15,000 258,675
+ 11 15,001 20,000 198,616
+ 11 20,001 25,000 242,689
+ 8 25,001 30,000 222,837
+ 4 35,001 40,000 158,886
+ 5 40,001 45,000 210,448
+ 1 45,001 50,000 50,000
+ 1 60,001 65,000 60,050
+ 1 70,001 75,000 74,500
+ 2 75,001 80,000 154,369
+ 1 80,001 85,000 80,800
+ 2 95,001 100,000 200,000
+ 2 145,001 150,000 300,000
+ 1 170,001 175,000 174,600
+ 1 175,001 180,000 177,406
+ 1 255,001 260,000 255,550
+ 2 340,001 345,000 685,697
+ 1 385,001 390,000 389,850
+ 1 810,001 815,000 812,000
+ 1 820,001 825,000 823,857
+ 1 1,365,001 1,370,000 1,367,089
+ 1 26,030,001 26,035,000 26,033,992
+
+ 1,987 34,563,341
+
+
+ No of
+ SNO. Shareholders Category Shareholders No. of Shares Percentage
+
+ 1 Directors, Chief Executive Officer, and their 3 1,301 0.00
+ spouse and minor children
+ 2 Associated Companies, Undertakings and 2 26,033,993 75.32
+ related Parties
+ 3 NIT and ICP 1 700 0.00
+ 4 Banks, Development Financial Institutions, 3 176,387 0.51
+ Non Banking Financial Institutions
+ 5 Insurance Companies 4 1,088,157 3.15
+ 6 Modarabas and Mutual Funds 8 2,282,962 6.61
+ 7 Share holders holding 10% 1 26,033,992 75.32
+ 8 General Public :
+ a. local 1,918 4,635,860 13.41
+ b .Foreign - - -
+ 9 Others 48 343,981 1.00
+ Total (excluding : share holders holding 10%) 1,987 34,563,341 100.00
+
+
+
+
+267 Archroma Pakistan Limited
+----
+2025
+ ANNUAL REPORT
+
+Pattern of Shareholding
+As at 30 September2025
+
+SNO. Shareholders Category Holding
+ Directors, Chief Executive Officer, and their spouse and minor
+ children (to be confirm by Company)
+
+ 1 MRS. YASMIN HABIB PEERMOHAMMAD 1
+ 2 SHAHID GHAFFAR 500
+ 3 MUHAMMAD IRFAN HUSAIN CHAWALA 800
+ TOTAL >> 1,301
+
+ Associated Companies, Undertakings and related Parties (to be
+ confirm by Company)
+
+ 1 ARCHROMA PAPER GMBH 1
+ 2 ARCHROMA TEXTILES GMBH 26,033,992
+ TOTAL >> 26,033,993
+
+ NIT and ICP
+ 1 NATIONAL BANK OF PAKISTAN 700
+ TOTAL >> 700
+
+ Banks, Development Financial Institutions, Non Banking Financial
+ Institutions
+
+ 1 INDUSTRIAL DEVELOPMENT BANK LIMITED 698
+ 2 NATIONAL BANK OF PAKISTAN 1,089
+ 3 NATIONAL BANK OF PAKISTAN 174,600
+ TOTAL >> 176,387
+
+ Insurance Companies
+
+ 1 STATE LIFE INSURANCE CORP. OF PAKISTAN 823,857
+ 2 GHAF LIMITED 255,550
+ 3 GHAF LIMITED 7,650
+ 4 ASKARI LIFE ASSURANCE COMPANY LIMITED 1,100
+ TOTAL >> 1,088,157
+
+ Modarabas and Mutual Funds
+ 1 CDC - TRUSTEE UBL STOCK ADVANTAGE FUND 341,936
+ 2 CDC - TRUSTEE AL-AMEEN SHARIAH STOCK FUND 343,761
+ 3 CDC - TRUSTEE NIT-EQUITY MARKET OPPORTUNITY FUND 22,800
+ 4 CDC - TRUSTEE UBL ASSET ALLOCATION FUND 44,394
+ 5 CDC - TRUSTEE AL-AMEEN ISLAMIC ASSET ALLOCATION FUND 13,000
+ 6 CDC-TRUSTEE AL-AMEEN ISLAMIC RET. SAV. FUND-EQUITY SUB FUND 74,500
+ 7 CDC - TRUSTEE UBL RETIREMENT SAVINGS FUND - EQUITY SUB FUND 75,482
+ 8 CDC - TRUSTEE NATIONAL INVESTMENT (UNIT) TRUST 1,367,089
+ TOTAL >> 2,282,962
+
+
+
+
+ Archroma Pakistan Limited 268
+----
+2025
+ ANNUAL REPORT
+
+
+
+Pattern of Shareholding
+As at 30 September2025
+
+SNO. Shareholders Category Holding
+
+ 36 MERIN (PRIVATE) LIMITED 5,900
+ 37 ISPI CORPORATION (PRIVATE) LIMITED 6,200
+ 38 HONDA SOUTH (PRIVATE) LIMITED 2,500
+ 39 NOVARTIS PHARMA PAKISTAN LIMITED SENIOR PROVIDENT FUND 1,651
+ 40 ENGRO CORPORATION LIMITED PROVIDENT FUND 1,102
+ 41 ENGRO CORPORATION LTD MPT EMPLOYEES DEFINED CONTRIBUTION GF 171
+ 42 NOVARTIS PHARMA PAKISTAN LIMITED SENIOR PROVIDENT FUND 1,000
+ 43 FIKREES (PRIVATE) LIMITED 100
+ 44 CDC - TRUSTEE NAFA PENSION FUND EQUITY SUB-FUND ACCOUNT 18,500
+ 45 CDC - TRUSTEE NAFA ISLAMIC PENSION FUND EQUITY ACCOUNT 19,857
+ 46 KTRADE SECURITIES LIMITED 1
+ 47 MRA SECURITIES LIMITED - MF 674
+ 48 MOHAMMAD MUNIR MOHAMMAD AHMED KHANANI SECURITIES LTD. - MF 374
+ TOTAL >> 343,981
+
+
+
+
+ Archroma Pakistan Limited 270

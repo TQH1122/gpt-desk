@@ -1,0 +1,842 @@
+Label: N13-005
+Company: Altern Energy Limited
+Report year (YEAR): 2025
+
+ALTERN ENERGY LIMITED
+
+UNCONSOLIDATED STATEMENT OF FINANCIAL POSITION
+AS AT JUNE 30, 2025
+ 2025 2024
+ASSETS Note (Rupees in thousand)
+
+NON-CURRENT ASSETS
+Property, plant and equipment 5 332,338 352,356
+Intangible assets 6 106 298
+Long term investment 7 3,204,510 3,204,510
+Long term security deposits 8 175 175
+ 3,537,129 3,557,339
+
+CURRENT ASSETS
+Stores and spares 9 39,791 39,892
+Trade debts - secured 10 - 8,533
+Advances, prepayments and other receivables 11 83,929 83,041
+Short term investments 12 670,300 187,823
+Bank balance 13 145,341 10,381
+ 939,361 329,670
+TOTAL ASSETS 4,476,490 3,887,009
+
+EQUITY AND LIABILITIES
+
+SHARE CAPITAL AND RESERVES
+Authorized share capital
+400,000,000 (2024: 400,000,000)
+ ordinary shares of Rs. 10 each 4,000,000 4,000,000
+Issued, subscribed and paid up share capital
+363,380,000 (2024: 363,380,000)
+ ordinary shares of Rs. 10 each 14 3,633,800 3,633,800
+Capital reserve: Share premium 15 41,660 41,660
+Revenue reserve: Un-appropriated profit 192,002 73,828
+ 3,867,462 3,749,288
+
+NON-CURRENT LIABILITIES
+Employee benefit obligations 16 10,783 9,554
+
+CURRENT LIABILITIES
+Trade and other payables 17 10,157 22,304
+Dividend payable 18 571,044 88,306
+Unclaimed dividends 5,347 6,264
+Provision for taxation 11,697 11,293
+ 598,245 128,167
+
+TOTAL EQUITY AND LIABILITIES 4,476,490 3,887,009
+CONTINGENCIES AND COMMITMENTS 19
+
+The annexed notes 1 to 36 form an integral part of these unconsolidated financial statements.
+
+
+
+
+Chief Executive Chief Financial Officer Director
+
+ANNUAL REPORT 2025 34
+----
+ALTERN ENERGY LIMITED
+
+UNCONSOLIDATED STATEMENT OF CHANGES IN EQUITY
+FOR THE YEAR ENDED JUNE 30, 2025
+ Capital
+ Revenue reserve
+ reserve
+ Share Share Un-appropriated
+ capital premium profit Total
+ (Rupees in thousand)
+
+Balance as on July 01, 2023 3,633,800 41,660 261,597 3,937,057
+Profit for the year - - 4,336,312 4,336,312
+Other comprehensive income for the year - - - -
+Total comprehensive income for the year - - 4,336,312 4,336,312
+
+Transactions with owners, in their capacity
+ as owners, recognized directly in equity:
+1st interim cash dividend for the year ending June 30, 2024
+ @ Rs. 4.70 per ordinary share - - (1,707,886) (1,707,886)
+
+2nd interim cash dividend for the year ending June 30, 2024
+ @ Rs. 4.75 per ordinary share - - (1,726,055) (1,726,055)
+
+3rd interim cash dividend for the year ending June 30, 2024
+ @ Rs. 1.50 per ordinary share - - (545,070) (545,070)
+4th interim cash dividend for the year ending June 30, 2024
+ @ Rs. 1.50 per ordinary share - - (545,070) (545,070)
+
+Balance as on June 30, 2024 3,633,800 41,660 73,828 3,749,288
+
+Profit for the year - - 5,786,902 5,786,902
+Other comprehensive income for the year - - - -
+Total comprehensive income for the year - - 5,786,902 5,786,902
+
+Transactions with owners, in their capacity
+ as owners, recognized directly in equity:
+1st interim cash dividend for the year ending June 30, 2025
+ @ Rs. 5.90 per ordinary share - - (2,143,942) (2,143,942)
+
+2nd interim cash dividend for the year ending June 30, 2025
+ @ Rs. 9.70 per ordinary share - - (3,524,786) (3,524,786)
+
+Balance as on June 30, 2025 3,633,800 41,660 192,002 3,867,462
+
+
+The annexed notes 1 to 36 form an integral part of these unconsolidated financial statements.
+
+
+
+
+Chief Executive Chief Financial Officer Director
+
+
+
+
+ 37 ANNUAL REPORT 2025
+----
+ALTERN ENERGY LIMITED
+
+ Costs of disposal of plant and machinery have been determined on the basis of estimate of installation cost of
+ similar plant and machinery.
+
+5.1.6 The aggregate book value of operating fixed assets sold during the current and previous years was below Rs 0.5
+ million.
+
+5.1.7 According to the SRO 986(I)/2019 dated September 2, 2019 (previously SRO 24(I)/ 2012) issued by SECP [as
+ fully explained in Note 4.17(b) to these unconsolidated financial statements], the Company is allowed to
+ capitalize exchange differences. There were no exchange differences capitalised during the year (2024: Nil).
+ Had the Company followed IAS 21, 'The Effects of Changes in Foreign Exchange Rates', the effect on the
+ unconsolidated financial statements would be as follows:
+
+ 2025 2024
+ Note (Rupees in thousand)
+ Statement of financial position
+ Decrease in the carrying amount of property, plant and
+ equipment and un-appropriated profits as at June 30 (24,597) (28,697)
+
+ Statement of profit or loss
+ Decrease in cost of sales 4,100 4,100
+ Increase in profit for the year 4,100 4,100
+
+5.2 This amount is net of provision for impairment amounting to Rs. 2.114 million (2024: Rs. 2.114 million).
+
+6 INTANGIBLE ASSETS
+ These represent computer software and ERP system.
+ Cost
+ Opening balance 9,089 9,089
+ Additions during the year - -
+ Closing balance 9,089 9,089
+
+ Amortisation
+ Opening balance 8,791 8,306
+ Charge for the year 22 192 485
+ Closing balance 8,983 8,791
+ Net book value as at June 30 106 298
+
+ Annual amortization rate 33% 33%
+
+
+
+6.1 The amortisation charge for the year has been allocated to administrative expenses.
+
+6.2 ERP system has been implemented by Descon Corporation (Private) Limited, a related party on the basis of
+ common directorship under a Service Level Agreement with the Company.
+
+6.3 Cost of fully amortised intangible assets which are still in use as at June 30, 2025 amounts to Rs 8.766 million
+ (2024: Rs 8.395 million).
+
+
+
+
+ 55 ANNUAL REPORT 2025
+----
+ALTERN ENERGY LIMITED
+
+10.1 There has been no movement in impairment in the current and prior year.
+ 2025 2024
+ Note (Rupees in thousand)
+11 Advances, prepayments and other receivables
+ Advances:
+ - To suppliers 178 2,815
+ - To employees against expenses 100 184
+ Balances with statutory authorities:
+ - Sales tax receivable - considered good 43,193 35,099
+ - Receivable against Workers' Welfare Fund ('WWF') 11.1 38,369 38,369
+ 81,562 73,468
+ Prepayments 11.2 2,089 6,574
+ 83,929 83,041
+
+11.1 This includes WWF contribution amounting to Rs 37.229 million (2024: Rs 37.229 million) based on
+ accounting profit for tax year 2014 paid under protest after demand by taxation authorities. Since the provisions
+ of WWF were not applicable to the Company in the light of Supreme Court's decision, CPPA has not
+ acknowledged this amount as a valid pass through item under the PPA. Therefore, the Company has filed for a
+ refund from the taxation authorities. The Company has not made any provision against the recoverable amount
+ as the management is confident that the ultimate outcome of the matter would be in favour of the Company, inter
+ alia on the basis of the advice of the tax consultant and the relevant law and facts.
+
+11.2 This includes prepayment in respect of ERP annual support services cost made to Descon Corporation (Private)
+ Limited, a related party on the basis of common directorship, aggregating to Rs 0.058 million (2024: Rs 0.829
+ million).
+
+12 Short term investments - Fair value through profit or loss
+
+ This represents an investment in units of mutual funds of NBP Fund Management Limited and HBL Asset
+ Management Limited.
+ 2025 2024
+13 Bank balance Note (Rupees in thousand)
+
+ Cash at bank:
+ - Saving accounts 13.1 507 460
+ - Current accounts 144,834 9,921
+ 145,341 10,381
+13.1 These carry mark-up rate of 9.5% per annum (2024: 20.5% to 23.41% per annum).
+14 Issued, subscribed and paid up share capital
+ 2025 2024 2025 2024
+ (Number of shares) Note (Rupees in thousand)
+
+ 359,480,000 359,480,000 Ordinary shares of Rs 10 each 3,594,800 3,594,800
+ fully paid in cash
+ 3,900,000 3,900,000 14.3 39,000 39,000
+ Ordinary shares of Rs 10 each
+ issued for consideration other
+ than cash
+
+ 363,380,000 363,380,000 3,633,800 3,633,800
+
+
+
+ 57 ANNUAL REPORT 2025
+----
+ALTERN ENERGY LIMITED
+
+ 2025 2024
+ Note (Rupees in thousand)
+
+17.1 This includes the following amounts due to related parties:
+ Descon Power Solutions (Private) Limited - 3,734
+ Descon Corporation (Private) Limited 59 485
+ Inspectest (Private) Limited - 173
+ 59 4,392
+
+
+17.2 Punjab Workers' Welfare Fund
+ Opening balance - -
+ Accrued during the year 24.1 1,366 -
+ Payments during the year (1,342)
+ Closing balance 24 -
+
+17.3 This includes accrued liability in respect of the following related parties:
+ Descon Engineering Limited 2,070 1,853
+ Descon Power Solutions (Private) Limited 547 1,525
+ Descon Corporation (Private) Limited - 230
+ Rousch (Pakistan) Power Limited 380 201
+ Inspectest (Private) Limited - 88
+ 2,997 3,897
+
+
+18 Dividend payable
+
+ This represents dividend payable to Saudi Arabian Construction & Repair Company Limited, a related party,
+ pending approval of State Bank of Pakistan for payment.
+
+
+
+
+ 59 ANNUAL REPORT 2025
+----
+ALTERN ENERGY LIMITED
+
+ 2025 2024
+21 DIRECT COSTS (Rupees in thousand)
+ RLNG cost 455 452
+ Depreciation on operating fixed assets 20,535 19,467
+ Stores and spares consumed 334 470
+ Repairs and maintenance 3,424 7,712
+ Purchase of energy 5,103 6,586
+ Lube oil consumed 50 788
+ Operation and maintenance 43,014 37,404
+ Security 12,310 11,631
+ Salaries, benefits and other allowances 1,750 1,612
+ Insurance 3,838 3,518
+ Rent, rates and taxes 1,629 -
+ Travelling and conveyance 451 544
+ Licensing fee 3,337 3,021
+ Miscellaneous 163 159
+ 96,393 93,364
+
+22 ADMINISTRATIVE EXPENSES
+ Salaries, benefits and other allowances 22.1 13,689 11,316
+ Directors' meeting fee 1,625 2,725
+ Information technology and ERP related cost 22.2 959 1,819
+ Travelling and conveyance 3,131 3,117
+ Utilities 1,791 1,593
+ Postage and telephone 1,056 393
+ Printing, stationery and advertisement 2,079 2,760
+ Auditor's remuneration 22.3 3,191 2,907
+ Legal and professional 15,251 12,777
+ Fees and subscription 2,757 2,365
+ Entertainment 232 247
+ Amortisation of intangible assets 191 485
+ Depreciation on operating fixed assets 1,369 684
+ Rent, rates and taxes 22.4 790 778
+ Miscellaneous 16 16
+ Bad debts written off 1,137 -
+ 49,264 43,982
+
+
+22.1 Salaries, benefits and other allowances include Rs 2.170 million (2024: Rs 1.687 million) and Rs 0.070 million
+ (2024: Rs 0.054 million) on account of gratuity and accumulating compensated absences respectively.
+
+22.2 This represents charges in respect of ERP annual support services rendered by Descon Corporation (Private)
+ Limited, a related party on the basis of common directorship.
+
+
+
+
+ 63 ANNUAL REPORT 2025
+----
+ALTERN ENERGY LIMITED
+
+ 2025 2024
+ Note (Rupees in thousand)
+22.3 Auditor's remuneration
+ The charges for professional services (exclusive of sales tax)
+ consist of the following in respect of auditors' services for:
+ Statutory audits 1,461 1,270
+ Half yearly review 470 407
+ Certifications required by various regulations 330 330
+ Reimbursement of expenses 250 250
+ Special audit of consolidated financial statements 450 450
+ Group audit services 230 200
+ 3,191 2,907
+
+22.4 This includes rentals in respect of property leased from Descon Corporation (Private) Limited, a related party
+ (on the basis of common directorship).
+
+
+23 OTHER INCOME
+ Profit on bank deposits 71 17,160
+ Income on short term investment 98,092 92,816
+ Gain on sale of operating fixed assets 270 -
+ Liabilities written back 835 -
+ Dividend income from PMCL (wholly owned subsidiary) 5,864,253 4,390,179
+ 5,963,521 4,500,155
+24 OTHER EXPENSES
+ Workers’ Welfare Fund 24.1 1,366 -
+ Advances written off 24.2 1,174 -
+ 2,540 -
+
+
+24.1 This also includes Punjab Workers’ Welfare Fund (PWWF) expense for Tax Years 2022, 2023, and 2024
+ amounting to Rs. 1.342 million, based on notices received during the year, as disclosed in Note 19.1(vii).
+
+24.2 This pertains to arrears payable to SNGPL, which have now been settled.
+
+25 FINANCE COST
+ Mark-up on short term borrowing from banking company - secured 2 4
+ Bank charges 914 3,771
+ Guarantee commission 3,196 3,802
+ 4,112 7,577
+
+26 TAXATION - INCOME TAX AND FINAL TAX
+ Final tax 23,969 13,944
+ Income tax for the year 341 4,976
+ 24,310 18,920
+
+
+
+
+ANNUAL REPORT 2025 64
+----
+ALTERN ENERGY LIMITED
+
+29. TRANSACTIONS AND BALANCES WITH RELATED PARTIES
+
+19.1 Related parties include the Holding Company and subsidiaries of the Holding Company, group companies,
+ related parties on the basis of common directorship and key management personnel of the Company and its
+ Holding Company. Key management personnel are those persons having authority and responsibility for
+ planning, directing and controlling the activities of the Company, directly or indirectly, including any director
+ (whether executive or otherwise) of the Company. The Company in the normal course of business carries out
+ transactions with various related parties. Amounts due from and to related parties are shown under receivables
+ and payables.
+
+19.2 Related party transactions have been disclosed in respective notes in these unconsolidated financial statements
+ other than followings:
+ 2025 2024
+ (Rupees in thousand)
+ Relationship with the Company Nature of transaction
+
+i) Holding company
+ DEL Power (Private) Limited Dividends paid 3,297,794 2,631,893
+ii) Subsidiary companies
+ Power Management Company
+ (Private) Limited Dividends received 5,864,253 4,390,179
+ Rousch (Pakistan) Power Common costs charged
+ Limited to the Company 868 1,129
+
+iii) Other related parties
+ On the basis of common directorship
+ Descon Engineering Limited Common costs charged
+ to the Company 6,269 5,349
+ Descon Power Solutions Operation & maintenance
+ (Private) Limited contractor's fee 43,014 37,404
+ Common costs charged
+ to the Company 1,323 1,038
+ Descon Corporation (Private) Limited Common costs charged
+ to the Company 100 1,834
+ Building rent 707 647
+ Group company
+ Descon Holdings (Private) Limited Dividend paid 468 374
+ Other related parties
+ Saudi Arabian Construction &
+ Repair Company Limited Dividend paid 88,306 -
+ Crescent Steel and Allied Products Limited Dividend paid 734,424 755,264
+iv) Key management personnel
+
+ There are no transactions with key management personnel other than under the terms of employment.
+ Remuneration of key management personnel is disclosed in Note 30 to these unconsolidated financial
+ statements.
+
+29.3 Related parties with whom the Company had entered into transactions or had arrangements/agreements in place
+ along with their basis of relationship with the Company and percentage of shareholding in the Company are as
+ follows:
+
+
+
+
+ANNUAL REPORT 2025 66
+----
+ALTERN ENERGY LIMITED
+
+ Financial liabilities at
+ amortised cost
+ 2025 2024
+ Liabilities as per statement of financial position (Rupees in thousand)
+
+ Trade and other payables 10,157 22,304
+ Dividend payable 571,044 88,306
+ Unclaimed dividend 5,347 6,264
+ 586,548 116,874
+
+33 PLANT CAPACITY AND ACTUAL NET GENERATION
+ Installed capacity (MWh) 250,356 250,356
+ Practical maximum output (MWh) 219,318 219,318
+ Actual energy delivered (MWh) - -
+
+ The actual generation for power plant takes into account all scheduled outages approved by CPPA. Actual
+ output is dependent on the load demanded by CPPA, RLNG supply by SNGPL under as-and-when available
+ basis, the plant availability and mean-site conditions.
+
+34 EARNINGS PER SHARE - BASIC AND DILUTED
+
+ Basic Earnings/(loss) per share
+
+ Profit for the year (Rupee in thousand) 5,786,902 4,341,288
+ Weighted average number of ordinary shares (Number) 363,380,000 363,380,000
+ Earnings per share (Rupees) 15.93 11.95
+
+ Diluted earnings per share
+
+ A diluted earnings per share has not been presented as the Company does not have any convertible instruments
+ in issue as at June 30, 2025 and June 30, 2024 which would have any effect on the earnings per share if the option
+ to convert is exercised.
+
+35 CORRESPONDING FIGURES
+
+ Certain corresponding figures have been rearranged and/or reclassified, wherever necessary, for the purpose
+ comparison and better presentation. However, no significant reclassification has been made in these
+ unconsolidated financial statements.
+
+36 DATE OF AUTHORISATION FOR ISSUE
+
+ These unconsolidated financial statements were authorised for issue on September 01, 2025 by the Board of
+ Directors of the Company.
+
+
+
+
+Chief Executive Chief Financial Officer Director
+
+
+ 73 ANNUAL REPORT 2025
+----
+ALTERN ENERGY LIMITED
+
+ALTERN ENERGY LIMITED AND ITS SUBSIDIARIES
+CONSOLIDATED STATEMENT OF FINANCIAL POSITION
+AS AT JUNE 30, 2025
+ 2025 2024
+ Note (Rupees in thousand)
+ASSETS
+
+NON-CURRENT ASSETS
+Property, plant and equipment 5 338,722 10,478,373
+Intangible assets 6 106 9,784
+Long term security deposits 376 608
+Long term loan to employees - secured 7 - 1,988
+ 339,204 10,490,753
+CURRENT ASSETS
+Store, spares and loose tools 8 39,791 736,184
+Inventory of fuel oil - 441,988
+Trade debts - secured 9 - 14,229,704
+Loans, advances, prepayments and other receivables 10 1,578,221 2,285,925
+Short term investments 11 8,921,080 3,434,002
+Bank balance 12 186,308 552,078
+ 10,725,400 21,679,881
+ 11,064,604 32,170,634
+
+EQUITY AND LIABILITIES
+SHARE CAPITAL AND RESERVES
+Authorized share capital
+400,000,000 (2024: 400,000,000)
+ ordinary shares of Rs 10 each 13 4,000,000 4,000,000
+
+Issued, subscribed and paid up share capital
+363,380,000 (2024: 363,380,000)
+ ordinary shares of Rs 10 each 3,633,800 3,633,800
+Capital reserve: Share premium 14 41,660 41,660
+Revenue reserve: Un-appropriated profits 2,691,960 12,918,847
+Attributable to owners of the Parent Company 6,367,420 16,594,307
+Non-controlling interests 3,529,938 11,200,008
+Total equity 9,897,358 27,794,315
+NON-CURRENT LIABILITIES
+Employee benefit obligations 15 15,141 15,836
+Deferred taxation 16 324,162 1,024,431
+ 339,303 1,040,267
+CURRENT LIABILITIES
+Trade and other payables 17 233,922 554,289
+Accrued markup on short term borrowings - secured - 822
+Unclaimed dividends 5,347 6,264
+Dividends Payable 18 594,927 2,756,986
+Provision for taxation (6,253) 17,691
+ 827,943 3,336,052
+CONTINGENCIES AND COMMITMENTS 19
+ 11,064,604 32,170,634
+
+The annexed notes 1 to 38 form an integral part of these consolidated financial statements.
+
+
+
+Chief Executive Chief Financial Officer Director
+
+ 79 ANNUAL REPORT 2025
+----
+ALTERN ENERGY LIMITED
+
+10.5.1 The amounts are transferred to trade debts upon issuance of invoice.
+
+10.6 This includes prepayment in respect of ERP annual support services cost made to Descon Corporation (Private)
+ Limited, a related party on the basis of common directorship, aggregating to Rs 0.058 million (2024: Rs 0.829
+ million).
+
+10.7 This includes an amount of Rs 41.842 million (2024: Rs 41.842 million) and Rs 1.2 million (2024: Rs 1.2
+ million) deposited with Bank Alfalah Limited as 100% margin against the letter of guarantee in favour of the
+ Director, Excise and Taxation, Karachi and Pakistan State Oil Company Limited respectively as disclosed in
+ note 19.1.18.
+ 2025 2024
+ Note (Rupees in thousand)
+11 SHORT TERM INVESTMENTS
+ Term deposit receipt (TDR) 11.1 - 5,519
+ Mutual Funds - FVTPL: 11.2
+ - NBP Income Fund Cash Plan - II
+ Nil units (2024: 3,143,564,376 units) - 3,010,655
+ - NBP Islamic Daily Dividend Fund
+ 4,806 units (2024: 8,904,650 units) 48 89,046
+ - NBP Money Market Fund
+ 831,869,528 units (2024: 32,851,239 units) 8,345,980 328,782
+ - HBL Asset Management Limited
+ 5,563,983 units (2024: Nil) 575,052 -
+ 8,921,080 3,434,002
+
+11.1 This pertains to 100% margin deposited against bank guarantee issued as disclosed in point (ii) of note 19.1.18.
+ This represents investment in term deposit receipt with Habib Metro Bank Limited having maturity of one year,
+ carrying mark-up at the rate of 19%-21% per annum.
+
+ These investments carry mark-up at rate of 18.9%-21.3% per annum.
+ 2025 2024
+ (Rupees in thousand)
+12 BANK BALANCE
+ Cash at bank:-
+ Current accounts 181,926 111,120
+ Saving accounts 4,382 440,958
+ 186,308 552,078
+12.1 These carry mark-up at the rates ranging from 9.5% to 19.0% per annum (2024: 16.5% to 23.41% per annum).
+13 ISSUED, SUBSCRIBED AND PAID UP SHARE CAPITAL
+ 2025 2024 2025 2024
+ (No. of Shares) (Rupees in thousand)
+
+ Ordinary Shares of Rs. 10/- each fully
+ 359,480,000 359,480,000 3,594,800 3,594,800
+ paid in cash
+
+ 3,900,000 3,900,000 Ordinary Shares of Rs. 10/- each issued 39,000 39,000
+ for consideration other than cash
+
+ 363,380,000 363,380,000 3,633,800 3,633,800
+
+
+
+
+ANNUAL REPORT 2025 108
+----
+ALTERN ENERGY LIMITED
+
+ 2025 2024
+ (Rupees in thousand)
+19.1.18 The Group has issued following guarantees in favour of:
+ i) Bank guarantees have been issued in favour of the Director, Excise and Taxation, Karachi.
+ 41,842 41,842
+ ii) Bank guarantee has been issued to Collector of Customs. - 5,519
+ iii) Standby letter of credit issued in favour of SNGPL against gas supply. 4,981,492 4,981,492
+ iv) A banking company has issued a guarantee on behalf of the Company in favour of SNGPL
+ as security to cover natural gas/RLNG supply for which payments are made in arrears. The
+ guarantee, which expired on June 14, 2025, was renewed on July 14, 2025, and is now valid
+ until September 14, 2025, and remains renewable. 532,680 532,680
+ v) A bank guarantee favouring Pakistan State Oil Company Limited ('PSO') against fuel supply. 1,200 1,200
+19.2 Committements
+
+19.2.1 Commitments in respect of capital and revenue expenditure
+
+ i) RPPL had an agreement with Descon Power Solutions (Private) Limited, a related party by virtue of common
+ directorship, for the Operations and Maintenance ("O&M") of the power plant. The agreement, originally
+ intended for a period of eight years from July 1, 2017 to June 30, 2025 as per the O&M Agreement dated July 27,
+ 2017, was terminated effective December 31, 2024. Notice of termination was served on November 29, 2024.
+ As per the terms of agreement, the Company was required to pay a monthly fixed O&M fee, subject to annual
+ adjustments based on an indexation mechanism to account for inflation.
+
+ ii) RPPL had a Long Term Maintenance Service Agreement (“LTMSA”) with Siemens Energy Global GmbH &
+ Co. KG (formerly operating as Siemens Open Consortium, comprising Siemens Gas and Power GmbH & Co.
+ KG) and Siemens Pakistan Engineering Company Limited, effective from June 29, 2017. Pursuant to a
+ Novation Agreement dated April 20, 2020, all rights, obligations, and liabilities under the LTMSA were
+ transferred from Siemens Energy Global GmbH & Co. KG to Siemens Gas and Power GmbH & Co. KG. As per
+ the terms of the agreement, the LTMSA was originally intended to remain effective for each gas turbine until the
+ later of: (a) completion of 111,000 equivalent operating hours (“EOHs”) or eight scheduled outages per gas
+ turbine, and (b) May 31, 2027. However, the agreement was mutually terminated effective December 31, 2024.
+
+ Under the LTMSA, RPPL was required to pay a monthly fixed fee, subject to annual indexation to reflect
+ inflation, as per the mechanism specified in the agreement. In addition, a fixed annual payment was also payable
+ by RPPL under the LTMSA.
+
+19.2.2 Letters of credit and bank guarantees
+
+ The letter of credit stood at Rs. 31.47 million (2024: Rs. 51.59 million), while bank guarantees issued amounted
+ to Rs. 43.04 million (2024: Rs. 43.04 million). These facilities are secured by a lien on bank deposits.
+
+19.2.3 Standby letter of credit
+
+ The facility for standby letter of credit from a commercial bank amounts to Rs 5,000 million (2024: Rs 5,000
+ million). The amount utilised as at June 30, 2025 was Rs 4,981 million (2024: Rs 4,981 million). The facility is
+ secured against first ranking pari passu charge over fixed assets other than land and building by way of
+ hypothecation and assignment of RPPL’s EPP receivables in favour of the lender.
+ 2025 2024
+ Note (Rupees in thousand)
+20 REVENUE - NET
+ Energy purchase price - gross 2,227,776 350,061
+ Sales tax (339,830) (53,399)
+ Energy purchase price - net 1,887,946 296,662
+ Capacity purchase price 5,682,752 8,213,456
+ Delayed payment markup 399,379 1,092,346
+ 7,970,077 9,602,464
+
+
+ 121 ANNUAL REPORT 2025
+----
+ALTERN ENERGY LIMITED
+
+ 2025 2024
+ Relationship with the Group Companies Natue of transactions (Rupees in thousand)
+
+ (i) Holding Company
+
+ DEL Power (Private) Limited Dividends paid 3,297,794 2,434,501
+
+ (ii) Other related parties
+
+ On the basis of common directorship
+
+ Descon Engineering Limited Supply of spares and services 15,255 32,076
+ Common costs charged
+ to the Group 37,195 5,349
+
+ Descon Power Solutions (Private) Limited Operations & maintenance 693,788 645,268
+ Purchase of spare parts 2,000 2,348
+ Common costs charged
+ to the Group 3,122 1,038
+
+ Descon Corporation (Private) Limited Supply of spares and services - 68,653
+ Common costs charged
+ to the Group 63,176 1,834
+ Building rent 707 647
+
+ Descon Holdings (Private) LImited Dividends paid 468 342
+
+ Other related parties
+
+ Saudi Arabian Construction &
+ Repair Company Limited Dividends paid 88,306 -
+
+ Crescent Steel & Allied Products Limited Dividends paid 734,424 698,619
+
+ Siemens (Pakistan) Engineering Purchase of goods and services 235,294 64,979
+ Company Limited Long term maintenance services 269,106 8,339
+
+ (iii) Key management personnel - note Short term employee benefits 46,840 7,259
+ 33.2 Post employment benefits 5,443 1,521
+
+
+33.1 All transactions with related parties have been carried out on mutually agreed terms and conditions. There are
+ no transactions with key management personnel other than under the terms of employment.
+
+33.2 This represents remuneration of Chief Executive and certain benefits paid to non-executive Directors disclosed
+ in note 29.1 to these consolidated financial statements and dividend paid to a non-executive Director.
+
+33.3 The related parties with whom the Group had entered into transactions or had arrangements/agreements in place
+ along with their basis of relationship with the Group and percentage of shareholding in the Parent Company are
+ as follows:
+
+
+
+
+ANNUAL REPORT 2025 134
+----
+ALTERN ENERGY LIMITED
+
+ Name Relationship Percentage of shareholding of
+
+ DEL Power (Private) Limited Holding Company 58.18%
+ DEL Processing (Private) Limited Ultimate Parent Nil
+ Descon Engineering Limited Common directorship Nil
+ Descon Power Solutions (Private) Limited Common directorship Nil
+ Descon Corporation (Private) Limited Common directorship Nil
+ Inspectest (Private) Limited Common directorship Nil
+ Saudi Arabian Construction &
+ Repair Company Limited Other related party 17.05%
+ Crescent Steel and Allied Products Limited Other related party 5.74%
+ Descon Holdings (Private) Limited Group company 0.008260%
+ Mr. Faisal Dawood Director 0.006190%
+ Mrs. Mehreen Dawood Director 0.000138%
+ Mr. Farooq Nazir Director 0.000138%
+ Mrs. Aliya Saaeda Khan Director 0.000138%
+ Mr. Shah Muhammad Chaudhry Director 0.000138%
+ Mr. Salih Merghani Director Nil
+ Mr. Syed Rizwan Ali Shah Director 0.000138%
+ Mr. Umer Shehzad Sheikh Chief Executive Nil
+
+34 PLANT CAPACITY AND ACTUAL GENERATION 2025 2024
+
+ Installed capacity MWh 250,356 3,710,356
+
+ Practical maximum output MWh 1,068,318 3,256,318
+
+ Actual energy delivered MWh 62,000 9,710.00
+
+
+ Practical maximum output for the power plant is computed taking into account all the scheduled outages and
+ OFME days. Actual output is dependent on the load demanded by CPPA, the plant availability and mean-site
+ conditions.
+ 2025 2024
+35 EARNINGS PER SHARE - BASIC AND DILUTED
+
+35.1 Earnings per share - Basic
+
+ (Loss) / Profit for the year attributable to
+ Owners of the Parent Company (Rupees in thousand) (4,557,349) 3,085,244
+ Average ordinary shares (Number) 363,380,000 363,380,000
+ (Loss) / Earnings per share (Rupees) (12.54) 8.49
+
+
+35.2 Earnings per share - Diluted
+
+ A diluted earnings per share has not been presented as the Group does not have any convertible instruments in
+ issue as at June 30, 2025 and June 30, 2024 which would have any effect on the earnings per share if the option to
+ convert is exercised.
+
+
+
+
+ 135 ANNUAL REPORT 2025
+----
+ALTERN ENERGY LIMITED
+
+ Altern Energy Limited. ONLY FOR INFORMATION
+ CATEGORIES OF SHAREHOLDERS NOT FOR PRINTING
+ As On 30th June, 2025
+S. No. NAME HOLDING % AGE
+DIRECTORS, CEO THEIR SPOUSE AND MINOR CHILDREN
+ 1 MR. FAISAL DAWOOD (CDC) 22,500 0.0062
+ 2 MR. FAROOQ NAZIR (CDC) 500 0.0001
+ 3 MR. SHAH MUHAMMAD CHAUDHARY (CDC) 500 0.0001
+ 4 SYED RIZWAN ALI SHAH (CDC) 500 0.0001
+ 5 MST. ALIYA SAEEDA KHAN (CDC) 500 0.0001
+ 6 MRS. MEHREEN DAWOOD 500 0.0001
+ 7 MR. SALAIH MARGHANI 0 0.0000
+ 25,000 0.0069
+
+ASSOCIATED COMPANIES, UNDERTAKING & RELATED PARTIES
+ 1 DEL POWER (PRIVATE) LIMITED (CDC) 211,397,063 58.1752
+ 2 DESCON HOLDINGS (PVT) LIMITED.(CDC) 30,000 0.0083
+ 211,427,063 58.1835
+
+NIT & ICP 0 0.0000
+
+FINANCIAL INSTITUTION
+ 0 0.0000
+
+MODARABAS & MUTUAL FUNDS
+ 0 0.0000
+
+PENSION FUNDS 0 0.0000
+
+INSURANCE COMPANIES 0 0.0000
+
+JOINT STOCK COMPANIES
+ 1 OCTAGON INTERNATIONAL (PVT) LIMITED 1,000 0.0003
+ 2 AHSAM SECURITIES (PRIVATE) LIMITED (CDC) 10,000 0.0028
+ 3 BROADAXIS TECHNOLOGIES (PRIVATE) LIMITED (CDC) 15,000 0.0041
+ 4 AMER SECURITIES (PVT.) LIMITED (CDC) 5,447,864 1.4992
+ 5 ASDA SECURITIES (PVT.) LTD. (CDC) 50,000 0.0138
+ 6 CRESCENT STEEL AND ALLIED PRODUCTS LTD. (CDC) 20,840,256 5.7351
+ 7 DARSON SECURITIES (PRIVATE) LIMITED (CDC) 50,000 0.0138
+ 8 ELAHI CAPITAL (PRIVATE) LIMITED (CDC) 821 0.0002
+ 9 HIGH LAND SECURITIES (PRIVATE) LIMITED (CDC) 4,000 0.0011
+ 10 K & I GLOBAL CAPITAL (PRIVATE) LIMITED (CDC) 2,456 0.0007
+ 11 MAAN SECURITIES (PRIVATE) LIMITED (CDC) 100,000 0.0275
+ 12 MAPLE LEAF CAPITAL LIMITED (CDC) 1 0.0000
+ 13 MRA SECURITIES LIMITED - MF (CDC) 49,500 0.0136
+ 14 NCC - PRE SETTLEMENT DELIVERY ACCOUNT (CDC) 12,481 0.0034
+ 15 RAO SYSTEMS (PVT.) LTD. (CDC) 10,000 0.0028
+ 16 SAPPHIRE HOLDING LIMITED (CDC) 50,500 0.0139
+ 17 SARFRAZ MAHMOOD (PVT) LTD. (CDC) 500 0.0001
+ 18 SHAFFI SECURITIES (PVT) LIMITED (CDC) 2,000 0.0006
+ 19 SPINZER EQUITIES (PRIVATE) LIMITED (CDC) 30,000 0.0083
+ 20 TRUST SECURITIES & BROKERAGE LIMITED - MF (CDC) 60,000 0.0165
+ 21 ALLIANCE INVESTMENT MANAGEMENT LIMITED (CDC) 100,000 0.0275
+ 22 M&M FUSION (PRVATE) LIMITED (CDC) 405 0.0001
+ 23 PAKISTAN RESOURCES DEVELOPMENT SERVICES (PRIVATE) LIMITED (CDC) 60,000 0.0165
+ 26,896,784 7.4018
+
+ 141 ANNUAL REPORT 2025

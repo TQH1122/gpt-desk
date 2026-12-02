@@ -1,0 +1,34 @@
+Label: Q16-020
+
+FILE r.pdf pages=70 ocr=False consolidated_statements=False
+===== PLS page 34 =====
+REDCO TEXTILES LIMITED
+STATEMENT OF PROFIT OR LOSS
+FOR THE YEAR ENDED JUNE 30, 2026
+   2026   2025
+   Note
+   Rupees   Rupees
+Sales -Net   24   1,795,992,686   1,800,495,432
+Cost of sales   25   (1,536,115,393)   (1,541,342,838)
+Gross Profit   259,877,293   259,152,594
+Distribution cost   26   (3,027,813)   (2,585,249)
+Administrative expenses   27   (30,396,534)   (28,508,143)
+Other operating expenses   28   (118,869,716)   (20,080,631)
+   (152,294,063)   (51,174,023)
+Operating Profit   107,583,230   207,978,571
+Other income   29   13,771,700   22,286,137
+   121,354,930   230,264,708
+Finance cost   30   (2,657,357)   (2,845,934)
+Profit before Levies and Taxation   118,697,573   227,418,774
+Levies   31   (22,449,909)   (38,661,192)
+Profit before taxation   96,247,664   188,757,582
+Taxation
+  Current tax   -   -
+  Deferred tax   (90,679,378)   (13,126,146)
+   32   (90,679,378)   (13,126,146)
+Profit for the year   5,568,286   175,631,436
+Earnings per share - basic and diluted   33   0.113   3.563
+The annexed notes form an integral part of these financial statements.
+  CHIEF EXECUTIVE   DIRECTOR   CHIEF FINANCIAL OFFICER
+   33
+

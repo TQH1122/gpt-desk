@@ -1,0 +1,977 @@
+Label: N07-010
+Company: Macter International Limited
+Report year (YEAR): 2026
+
+Annual Report 2026 Macter International Limited
+
+
+ DIRECTORS REPORT
+We are pleased to present the Annual Report together with the Audited Financial Statements of the
+Company for the year ended June 30, 2026.
+
+FINANCIAL RESULTS
+
+The financial results of the Company are summarized hereunder:
+
+ Year ended June 30, 2026
+ Tunover and Gross Profit
+ Unconsolidated Consolidated 12,500
+ DESCRIPTION 2026 2025 2026 2025
+ 10,000
+ Rupees Millions
+
+
+
+
+ Rupees - Millions
+ 7,500
+Turnover - Net 11,732 9,914 12,169 10,360
+ 5,000
+Gross profit 5,660 4,458 5,920 4,727
+ 2,500
+Gross margin 48.2% 45.0% 48.6% 45.6%
+ -
+Operating Profit 1,382 1,234 1,380 1,276 2026 2025
+Operating Margin 11.8% 12.4% 11.3% 12.3% Turnover Gross profit
+
+Profit before tax 1,251 1,132 1,234 1,141
+Profit / (loss) after tax 698 738 675 787
+
+
+
+MARKET AND BUSINESS OVERVIEW
+
+Pakistan's economy continued its gradual recovery during FY2025-26, with real GDP growth improving to
+approximately 3.7%, supported by a broad-based recovery in economic activity and the industrial sector.
+Inflation remained relatively contained and the easing monetary environment provided support to economic
+activity and financing conditions, while the external sector remained resilient, supported by workers'
+remittances during FY2026. Although the current account recorded a modest deficit, overall macroeconomic
+stability improved compared with previous years. Reflecting these positive trends, Pakistan's credit rating
+has been upgraded, with agencies assigning a stable outlook for the country's economic future.
+
+Regional conflicts and geopolitical tensions remained a major challenge leading to supply chain disruptions,
+extended lead times, logistical constraints and increased freight costs. The Company closely monitored
+these developments and proactively managed its supply chain through planning, inventory management
+and close coordination with suppliers and logistics partners to minimize the impact on business operations.
+
+BUSINESS PERFORMANCE
+
+Net turnover for the year ended 30th June 2026 was Rupees 11,732 m with a growth of 18% from last year
+reflecting continued momentum across all key business segments, including prescription, institutional, and
+export sales. The growth in revenue is primarily attributable to volumetric expansion, improved product
+mix, and sustained focus on market penetration across both domestic and global markets. The Company's
+focus on innovative and high-growth therapeutic segments, including the GLP-1 category and the introduction
+of TirzaTrim (Tirzepatide), has further supported portfolio diversification and created additional opportunities
+for future growth.
+
+
+
+
+ 13
+----
+Macter International Limited Annual Report 2026
+
+
+ PATTERN OF SHAREHOLDING
+ AS AT JUNE 30, 2026
+ Number of Certificate Holding Certificate
+ Certificate Holders From To Held
+ 1930 1 - 100 59,208
+ 1056 101 - 500 295,193
+ 410 501 - 1000 322,448
+ 461 1001 - 5000 981,776
+ 43 5001 - 10000 295,996
+ 10 10001 - 15000 120,524
+ 5 15001 - 20000 91,483
+ 3 20001 - 25000 64,313
+ 2 25001 - 30000 54,500
+ 1 35001 - 40000 36,572
+ 2 40001 - 45000 83,002
+ 1 45001 - 50000 50,000
+ 1 50001 - 55000 53,061
+ 1 65001 - 70000 68,900
+ 1 70001 - 75000 71,000
+ 1 90001 - 95000 94,590
+ 2 95001 - 100000 200,000
+ 2 275001 - 280000 556,400
+ 4 300001 - 305000 1,218,360
+ 1 420001 - 425000 424,061
+ 1 605001 - 610000 609,180
+ 2 2055001 - 2060000 4,116,339
+ 1 6430001 - 6435000 6,430,868
+ 1 14750001 - 14755000 14,751,686
+ 1 14760001 - 14765000 14,761,558
+
+ 3943 45,811,018
+
+
+
+
+ Shareholder's Category Number of Number of Percentage
+ Shareholders Shares Held
+
+Individuals 3,920 33,157,229 72.38
+Joint Stock Companies 17 12,635,379 27.58
+Investment Companies 1 1,825 0.00
+Modarabas 1 30 0.00
+Others 4 16,555 0.04
+
+ 3,943 45,811,018 100.00
+
+
+
+
+ 34
+----
+Annual Report 2026 Macter International Limited
+
+
+Categories Shareholders as on June 30, 2026
+
+S. No. Categories Shareholders Shareholders Shares Held Total
+
+ 1 Directors, Chief Executive office and their
+ spouse(s) and minor children 9 29,818,350
+
+ Asif Misbah 14,761,558
+ Swaleh Misbah Khan 14,751,686
+ Sheikh Perwez Ahmed 500
+ Masarrat Misbah 304,591
+ Jawwad Ahmed Farid 1
+ Sheikh Muhammed Waseem 1
+ Sheikh Abdus Sami 1
+ Amanullah Kassim 1
+ Muhammad Ather Sultan 11
+
+ 2 Associated Companies, Undertakings and related parties NIL
+
+ 3 Executives 1 5,783
+
+ 4 Modarabas and Mutual Funds 1 30
+
+ 5 NIT and ICP 1 1,825
+
+ Investment Corporation of Paksitan 1,825
+
+ 6 Banks, Development Finance Institutions, Non-Banking
+ Finance Companies, Insurance Companies, Takaful
+ and Pension Funds 17 12,635,379
+
+ 7 Others 4 16,555
+
+ 8 General Public 3,910 3,333,096
+
+ Total 3,943 45,811,018
+
+
+Shareholders Holding 10% or More in the Company
+
+ Number of %
+ Shares
+
+
+Mr. Asif Misbah 14,761,558 32.22
+Mr. Swaleh Misbah Khan 14,751,686 32.20
+Saas Enterprises (Pvt.) Limited 6,430,868 14.04
+
+
+
+
+ 35
+----
+Annual Report 2026 Macter International Limited
+
+
+ UNCONSOLIDATED STATEMENT OF FINANCIAL POSITION
+ AS AT JUNE 30, 2026
+ 2026 2025
+ASSETS Note ---------- (Rupees in '000) ----------
+NON-CURRENT ASSETS
+ Property, plant and equipment 4 2,964,068 2,650,686
+ Intangible assets 5 1,231 1,478
+ Long-term investment 6 300,000 300,000
+ Long-term loans 7 4,759 7,327
+ Long-term deposits 8 16,483 16,483
+ 3,286,541 2,975,974
+CURRENT ASSETS
+ Stock-in-trade 9 2,933,244 2,550,058
+ Stores and spares 31,910 25,051
+ Trade debts 10 1,210,761 401,020
+ Loans and advances 11 221,664 215,280
+ Trade deposits, prepayments and other receivables 12 115,430 65,128
+ Refunds due from Government - sales tax 1,073 -
+ Taxation - net 13 43,726 38,952
+ Short-term investments 14 16,838 16,838
+ Cash and bank balances 15 98,288 280,675
+ 4,672,934 3,593,002
+TOTAL ASSETS 7,959,475 6,568,976
+EQUITY AND LIABILITIES
+SHARE CAPITAL AND RESERVES
+Authorised share capital
+65,000,000 (2025: 65,000,000) ordinary shares of Rs 10/- each 650,000 650,000
+
+ Issued, subscribed and paid-up capital 16 458,111 458,111
+ Capital reserve - share premium 1,225,860 1,225,860
+ Revenue reserve - accumulated profit 2,729,053 2,121,393
+ 4,413,024 3,805,364
+NON-CURRENT LIABILITIES
+ Deferred liabilities 17 321,631 293,771
+ Long-term financing 18 586,941 528,500
+ Lease liabilities 19 23,620 48,347
+ Deferred taxation - net 20 68,148 22,691
+ 1,000,340 893,309
+CURRENT LIABILITIES
+ Trade and other liabilities 21 2,026,339 1,531,054
+ Short term borrowings 22 150,866 -
+ Current portion of long-term financing 18 257,800 196,737
+ Current portion of lease liabilities 19 24,727 40,071
+ Provision for Gas Infrastructure Development Cess 23 85,650 85,650
+ Sales tax payable - 16,159
+ Unclaimed dividend 729 632
+ 2,546,111 1,870,303
+TOTAL LIABILITIES 3,546,451 2,763,612
+CONTINGENCIES AND COMMITMENTS 24
+TOTAL EQUITY AND LIABILITIES 7,959,475 6,568,976
+
+The annexed notes 1 to 42 form an integral part of these unconsolidated financial statements.
+
+
+
+
+ CHIEF FINANCIAL OFFICER CHIEF EXECUTIVE DIRECTOR
+
+
+ 53
+----
+4.2 Details of disposals of operating fixed assets having book value of more than Rs. 500,000 during the year are as follows:
+
+ Description Cost Accumulated Net book Sale Gain / Mode of Particulars Relationship
+ depreciation value proceeds (loss) disposal of buyers with buyers
+ ------------------------- (Rupees in '000) ---------------------
+
+ Motor vehicles
+ CAT-560 Suzuki Alto VXR 2,707 636 2,071 2,721 650 Insurance Claim EFU Takaful Insurer
+ BYU-302 Suzuki Alto VXR 2,612 1,133 1,479 2,300 821 Insurance Claim EFU Takaful Insurer
+ Macter International Limited
+
+
+
+
+ BYP-157 Suzuki Alto VXR 2,487 1,102 1,385 2,600 1,215 Insurance Claim EFU Takaful Insurer
+ Tools and equipment
+ Ultra Water Production Unit 1,264 696 568 1,327 759 Insurance Claim EFU Takaful Insurer
+ Tablet Hardness Tester 1,129 629 500 - (500) Written off - -
+
+ Items having book value of
+ less than Rs. 500,000 each 19,662 15,130 4,532 24,550 20,018
+
+
+
+
+72
+ June 30, 2026 29,861 19,326 10,535 33,498 22,963
+ Annual Report 2026
+
+
+
+
+ June 30, 2025 48,161 33,121 15,040 68,056 53,016
+
+
+ 4.3 Particulars of immovable fixed assets in the name of Company are as follows:
+
+ Location Particular Total Area
+ (Square fit)*
+
+ F-216, S.I.T.E, Karachi Production plant * 44,020
+ E-40/A, S.I.T.E, Karachi Production plant * 44,226
+ Neclass No. 158 of Deh Tore, Tapo Konkar, Gadap Town, District Malir, Karachi Land 718,741
+
+ * The covered area includes multi storey buildings.
+----
+Annual Report 2026 Macter International Limited
+
+
+24.2 Commitments
+
+ Capital expenditure commitments outstanding as at June 30, 2026 amounted to Rs. 158.76 million (2025:
+ Rs. 52.54 million)
+
+ The facilities for opening letters of credit and guarantees as well as shipping guarantee from banks as at June
+ 30, 2026 amounted to Rs. 1,400 million (2025: Rs. 1,925 million), Rs. 175 million (2025: Rs. 175 million) and
+ Rs. 500 million (2025: Rs.500 million) respectively of which unutilised balance at year end amounted to Rs.
+ 1,485 million (2025: Rs. 1,584 million), Rs. 37 million (2025: Rs. 41 million) and Rs. 443 million (2025: Rs. 500
+ million) respectively.
+
+
+ 2026 2025
+ Note ---------- (Rupees in '000) ----------
+
+25. REVENUE FROM CONTRACTS WITH CUSTOMERS
+
+ Gross Sales
+ Local 25.2 12,334,705 10,580,557
+ Export 1,175,035 978,460
+ 13,509,740 11,559,017
+ Toll manufacturing 20,585 47,605
+ 13,530,325 11,606,622
+ Less:Trade discount 1,515,777 1,414,419
+ Sales return 75,458 53,048
+ Sales tax 207,234 224,837
+ 1,798,469 1,692,304
+ 11,731,856 9,914,318
+
+25.1 Disaggregation of revenue
+
+ Sale of goods and services 11,711,674 9,867,646
+ Toll manufacturing 20,182 46,672
+ 11,731,856 9,914,318
+
+25.2 This include sales to government organisations amounting to Rs. 133.38 million (2025: Rs. 77.58 million).
+
+
+
+
+ 87
+----
+Annual Report 2026 Macter International Limited
+
+
+36. CAPACITY AND PRODUCTION
+
+ The capacity and production of the Companys machines are indeterminable as these are multi-product and
+ involve varying processes of manufacture.
+ 2026 2025
+ Note ---------- (Rupees in '000) ----------
+37. SHARIAH DISCLOSURES UNDER CLAUSE VII OF
+ PART I OF SCHEDULE IV OF THE COMPANIES ACT, 2017
+
+ Unconsolidated statement of financial position - Liability side
+
+ i) Long-term financing as per Islamic mode 18 844,741 725,237
+
+ ii) Mark up accrued on Islamic loan 21 12,363 7,172
+
+ iii) Short-term borrowing as per Islamic mode 22 150,866 -
+
+ Unconsolidated statement of financial position - Asset side
+
+ i) Long term and short term investments
+ that are Shariah compliant 14 & 6 316,838 316,838
+
+ ii) Shariah-compliant bank deposits and bank balances 15 96,775 276,907
+
+ Unconsolidated statement of profit or loss
+
+ i) Revenue earned from Shariah-compliant business segment 25 11,731,856 9,914,318
+
+ ii) Break-up of late payments or liquidated changes - -
+
+ iii) Gain or loss on dividend earned on
+ Shariah compliant investments - -
+
+ iv) Profit earned from Shariah compliant bank deposits 30 11,759 10,749
+
+ v) Profit earned from Shariah compliant TDRs 30 1,034 1,394
+
+ vi) Loss from foreign exchange 29 (2,695) (1,011)
+
+ vii) Exchange gains earned using conventional
+ derivative financial instruments - -
+
+ viii)Profit paid on islamic mode of financing 104,339 73,913
+
+ ix) Total Interest earned on any conventional loan or advance - -
+
+ Break-up of Other income excluding profits in bank deposits and TDRs
+
+ Shariah compliant Income
+
+ i) Sale of scrap material 30 5,032 3,805
+
+ ii) Gain on disposal of property, plant and equipment 30 22,963 53,016
+
+ iii) Others 30 1,851 4,738
+
+
+
+ 99
+----
+Macter International Limited Annual Report 2026
+
+
+37.1 Relationship with Shariah-compliant financial institutions
+
+ Islamic banks
+
+ The Company has facilities with Al Baraka Pakistan Limited , Bank Islami Pakistan Limited, Bank Al Falah Limited,
+ Habib Metropolitan Limited and Meezan Bank Limited for letter of credit, letter of guarantee, murabaha /
+ musawamah / running musharakah / istisnah, and shipping guarantee amounting to 1,400 million, 175 million,
+ 1,150 million, and 500 million.
+
+ Window Takaful Operators
+
+ The Company has facilities with EFU General Insurance Limited for vehicles insurance and Jubilee Life Insurance
+ Company Limited for health insurance.
+
+38. TRANSACTIONS WITH RELATED PARTIES
+
+38.1 Related parties of the Company comprises of associate, directors, key management personnel, staff provident
+ fund and a subsidiary. Details of transactions with related parties during the year, other than those which have
+ been disclosed elsewhere in these unconsolidated financial statements are as follows:
+
+ Key management personnel are those persons having authority and responsibility for planning, directing and
+ controlling the activities of the Company. The Company considers its Chief Executive Officer, Chief Financial
+ Officer, Company Secretary, Non-Executive Directors and departmental heads to be its key management
+ personnel. There are no transactions with key management personnel other than their terms of employment
+ / entitlement.
+
+
+ 2026 2025
+ ---------- (Rupees in '000) ----------
+ Relationship with the Company Nature of transactions
+
+
+ Key Management Personnel Dividend 59,079 85,638
+ Short term benefits 88,393 66,038
+ Retirement benefits 3,594 3,145
+
+
+ Non-Executive Directors Fee for attending meetings 925 650
+
+
+ Staff retirement fund Contribution paid 86,506 72,937
+
+
+ Misbah Cosmetics
+ (Private) Limited
+ - subsidiary company Purchases 2,235 2,850
+ Payments 2,259 1,628
+ Payable 1,198 1,222
+
+
+
+
+ 100
+----
+Annual Report 2026 Macter International Limited
+
+
+38.2 The following are the related parties with whom the Company had entered into transactions or had agreements
+ and / or arrangements in place during the year:
+
+ Percentage of Basis of
+ shareholding in the relationship
+ Name of the related party Company
+
+ Misbah Cosmetics (Private) Limited N/a Subsidiary Company
+
+ Asif Misbah 32.22% Director
+
+ Swaleh Misbah Khan 32.20% Director
+
+ Syed Naveed Rizvi - Key Management Personnel
+
+ Asif Javed - Key Management Personnel
+
+ Sheikh Muhammed Waseem - Director
+
+ Ms. Masarrat Misbah 0.66% Director
+
+ Muhammad Ather Sultan - Director
+
+ Jawwad Ahmed Farid - Director
+
+ Perwez Ahmed - Director
+
+
+38.3 The Company carries out transactions with related parties at commercial terms and conditions as per the
+ Company's policy.
+
+39. REMUNERATION OF CHIEF EXECUTIVE, DIRECTORS AND EXECUTIVES
+
+
+ Executive
+ Chief Executive Executive Total
+ Directors
+ 2026 2025 2026 2025 2026 2025 2026 2025
+ ----------------------------------------- (Rupees in '000) -----------------------------------------
+
+ Managerial remuneration 37,090 37,242 35,640 21,938 745,945 463,969 818,675 523,149
+ Bonus - - - - 18,220 - 18,220 -
+ Perquisites 196 81 178 1,591 6,135 1,556 6,509 3,228
+ Retirement benefits 1,793 2,126 1,801 1,019 61,668 33,988 65,262 37,133
+ Other benefits 7,737 3,289 7,552 1,897 75,174 61,105 90,463 66,291
+ 46,816 42,738 45,171 26,445 907,142 560,618 999,129 629,801
+
+
+ Number of persons 1 1 1 1 126 105 128 107
+
+
+
+
+ 101
+----
+Macter International Limited Annual Report 2026
+
+
+ CONSOLIDATED STATEMENT OF FINANCIAL POSITION
+ AS AT JUNE 30, 2026
+ 2026 2025
+ASSETS
+ Note ---------- (Rupees in '000) ----------
+NON-CURRENT ASSETS
+ Property, plant and equipment 4 2,986,851 2,672,819
+ Intangible assets 5 43,063 42,480
+ Long-term loans 6 4,759 7,327
+ Long-term deposits 7 19,534 19,415
+ Deferred taxation - net - 29,039
+ 3,054,207 2,771,080
+CURRENT ASSETS
+ Stock-in-trade 8 3,052,801 2,648,835
+ Stores and spares 31,910 25,051
+ Trade debts 9 1,235,832 508,617
+ Loans and advances 10 246,001 260,121
+ Trade deposits, prepayments and other receivables 11 115,430 65,558
+ Refunds due from Government - sales tax 22,219 2,962
+ Taxation - net 12 50,280 35,671
+ Short-term investments 13 16,838 16,838
+ Cash and bank balances 14 109,789 288,605
+ 4,881,100 3,852,258
+TOTAL ASSETS 7,935,307 6,623,338
+EQUITY AND LIABILITIES
+SHARE CAPITAL AND RESERVES
+Authorised share capital
+65,000,000 (2025: 65,000,000) ordinary shares of Rs 10/- each 650,000 650,000
+ Issued, subscribed and paid-up capital 15 458,111 458,111
+ Capital reserve 1,225,860 1,225,860
+ Revenue reserve - accumulated profit 2,505,353 1,916,579
+ Equity attributable to the owner's of the Holding Company 4,189,324 3,600,550
+ Non controlling interest 9,724 13,984
+ 4,199,048 3,614,534
+NON-CURRENT LIABILITIES
+ Deferred liabilities 16 337,416 306,283
+ Long-term financing 17 617,761 563,510
+ Lease liabilities 18 23,620 48,347
+ Deferred taxation - net 19 23,407 -
+ 1,002,204 918,140
+CURRENT LIABILITIES
+ Trade and other liabilities 20 2,070,259 1,593,443
+ Short-term borrowings 21 290,700 169,941
+ Current portion of long-term financing 17 261,990 200,927
+ Current portion of lease liabilities 18 24,727 40,071
+ Provision for Gas Infrastructure Development Cess 22 85,650 85,650
+ Unclaimed dividend 729 632
+ 2,734,055 2,090,664
+TOTAL LIABILITIES 3,736,259 3,008,804
+CONTINGENCIES AND COMMITMENTS 23
+TOTAL EQUITY AND LIABILITIES 7,935,307 6,623,338
+The annexed notes from 1 to 42 form an integral part of these consolidated financial statements.
+
+
+
+
+ CHIEF FINANCIAL OFFICER CHIEF EXECUTIVE DIRECTOR
+
+
+ 108
+----
+4.2 Details of disposals of operating fixed assets having book value of more than Rs. 500,000 during the year are as follows:
+
+ Description Cost Accumulated Net book Sale Gain / Mode of Particulars Relationship
+ depreciation value proceeds (loss) disposal of buyers with buyers
+ ------------------------- (Rupees in '000) ---------------------
+
+ Motor vehicles
+ CAT-560 Suzuki Alto VXR 2,707 636 2,071 2,721 650 Insurance Claim EFU Takaful Insurer
+ BYU-302 Suzuki Alto VXR 2,612 1,133 1,479 2,300 821 Insurance Claim EFU Takaful Insurer
+ BYP-157 Suzuki Alto VXR 2,487 1,102 1,385 2,600 1,215 Insurance Claim EFU Takaful Insurer
+ Tools and equipment
+ Ultra Water Production Unit 1,264 696 568 1,327 759 Insurance Claim EFU Takaful Insurer
+ Tablet Hardness Tester 1,129 629 500 - (500) Written off - -
+
+
+ Items having book value of
+ less than Rs. 500,000 each 19,662 15,130 4,532 24,550 20,018
+
+
+
+
+129
+ June 30, 2026 29,861 19,326 10,535 33,498 22,963
+
+
+ June 30, 2025 48,689 33,271 15,418 74,138 58,720
+ Annual Report 2026
+
+
+
+
+ 4.3 Particulars of immovable fixed assets in the name of Group are as follows:
+
+ Location Usage Total Area
+ (Square fit)*
+
+ F-216, S.I.T.E, Karachi. Production plant* 44,020
+ E-40/A, S.I.T.E, Karachi. Production plant* 44,226
+ Neclass no 158 of Deh Tore, Tapo Konkar, Gadap Town, District Malir, Karachi. Land 718,741
+
+ * The covered area includes multi storey buildings.
+ Macter International Limited
+----
+Macter International Limited Annual Report 2026
+
+
+ 2026 2025
+ Note ---------- (Rupees in '000) ----------
+9.2 Allowance for expected credit loss
+
+ The movement in expected credit loss during the year is as follows:
+
+ Balance at beginning of the year 111,894 127,808
+ Reversal recognised during the year (4,379) (15,914)
+ Balance at end of the year 107,515 111,894
+
+9.3 This includes receivable from a related party - Depilex (Private) Limited amounting to Rs. 2.25 million (2025: Rs.
+ 2.97 million). The maximum aggregate amount outstanding during the year was Rs. 3.01 million (2025: Rs. 5.61
+ million).
+
+9.4 The balance due from related party is mark-up free. The aging analysis of these balances is as follows:
+
+ 2026 2025
+ ---------- (Rupees in '000) ----------
+
+ 1-30 days 139 510
+ 31-90 days 113 594
+ 91-180 days 1,000 1,598
+ 181-360 days 999 270
+ 2,251 2,972
+
+9.4 The aging of trade debts at the consolidated statement of financial position date was:
+
+ 2026
+ Not past 1 to 90 91 to 180 181 to 271 to Over 360 Total
+ due days days 270 days 360 days days
+ ----------------------------------------- (Rupees in '000) -----------------------------------------
+ Total gross
+ carrying amount 670,084 429,355 47,474 36,486 28,700 131,248 1,343,347
+
+ Expected credit loss - 9,381 12,926 14,035 12,321 58,852 107,515
+
+
+ 2025
+ Not past 1 to 90 91 to 180 181 to 271 to Over 360 Total
+ due days days 270 days 360 days days
+ ----------------------------------------- (Rupees in '000) -----------------------------------------
+ Total gross
+ carrying amount 264,660 131,287 37,047 23,092 16,286 148,139 620,511
+
+ Expected credit loss 5,528 12,436 11,564 8,425 7,280 66,661 111,894
+
+
+
+
+ 134
+----
+Macter International Limited Annual Report 2026
+
+
+ 2026 2025
+ ---------- (Rupees in '000) ----------
+
+ Increase in discount rate by 1% (19,224) (18,196)
+ Decrease in discount rate by 1% 21,434 20,423
+ Increase in expected future increment in salary by 1% 21,234 20,231
+ Decrease in expected future increment in salary by 1% (19,338) (18,351)
+
+16.1.9 Maturity Profile
+
+ Year 1 38,104 30,475
+ Year 2 33,665 39,300
+ Year 3 43,917 31,654
+ Year 4 36,904 42,389
+ Year 5 38,687 34,038
+ Year 6 to Year 10 252,051 215,950
+
+16.1.10 As per the recommendation of the actuary, the charge for the year ending June 30, 2027 amounts to Rs.
+ 47.74 million.
+
+16.1.11 Comparison for Five Years
+
+
+ As at June 30 2026 2025 2024 2023 2022
+ ------------------------------- (Rupees in '000) --------------------------
+
+ Defined benefit obligation 327,352 301,871 260,173 222,369 207,938
+
+ Experience adjustment
+ (gain) / loss on obligation
+ (as percentage of
+ plan obligations) -0.47% 1.11% 12.08% 4.34% -1.52%
+
+
+ 2026 2025
+ Note ---------- (Rupees in '000) ----------
+17. LONG-TERM FINANCING
+
+ Loan from a related party 17.1 33,465 37,149
+
+ Diminishing musharakah:
+ - vehicles 17.2 718,286 567,288
+ - machine 128,000 160,000
+ 879,751 764,437
+ Less: Current maturity shown under current liabilities (261,990) (200,927)
+ 617,761 563,510
+
+17.1 This represents loan obtained from a director of the Parent Company to meet working capital requirement,
+ under mark-up arrangements. It carries profit at 90 days average of 12 months KIBOR for 3rd calendar
+ Quarter-2025 which was fixed for one year starting from August as 11.38% per annum. Profit rate for the
+ month of July was 20.86%. (2025: 90 days average of 12 months KIBOR for 3rd calendar Quarter-2024 which
+ was fixed for the period as 22.32% per annum). The profit and principle are payable on monthly basis.
+
+
+
+ 140
+----
+Annual Report 2026 Macter International Limited
+
+
+ Subsidiary Company
+
+23.3 Contingencies
+
+ During the year, the Assistant Commissioner Inland Revenue (ACIR) passed an order for tax year 2024 under
+ section 11E of the Sales Tax Act, 1990 raising a sales tax demand of Rs. 41.79 million. The demand primarily
+ relates to the disallowance of certain input tax claims and the levy of withholding sales tax on the basis that
+ the requisite tax was not deducted at the time of payment. The Company has challenged the aforesaid order
+ before the Commissioner Inland Revenue (Appeals) (CIRA) and the appeal remains pending adjudication as
+ at the reporting date.
+
+ Based on the advice of its tax consultants and managements assessment of the merits of the case, the Company
+ expects a favourable outcome. Accordingly, no provision has been recognised in these financial statements
+ in respect of the said matter.
+
+23.4 Commitments
+
+ Ijarah rental commitment in respect of motor vehicle as at June 30, 2026 amounting to Rs. 10.04 million.
+
+24. OPERATING SEGMENTS
+ Cosmetics and
+ Pharmaceuticals Total
+ Fragrance
+ 2026 2025 2026 2025 2026 2025
+ -------------------------------------- (Rupees in '000) --------------------------------------
+
+ Local 12,334,705 10,580,557 621,154 600,632 12,955,859 11,181,189
+ Export 1,175,035 978,460 - - 1,175,035 978,460
+ Inter segment revenue - - - - (2,292) (2,850)
+ Toll income 20,585 47,605 - - 20,585 47,605
+ Turnover 13,530,325 11,606,622 621,154 600,632 14,149,187 12,204,404
+
+ Trade discount 1,515,777 1,414,419 39,035 1,698 1,554,812 1,416,117
+ Sales return 75,458 53,048 100,509 39,748 175,967 92,796
+ Sales tax 207,234 224,837 42,076 110,718 249,310 335,555
+ Net turnover 11,731,856 9,914,318 439,534 448,468 12,169,098 10,359,936
+
+ Cost of sales (6,071,415) (5,456,540) (177,767) (176,479) (6,249,182) (5,633,019)
+ Gross profit 5,660,441 4,457,778 261,767 271,989 5,919,916 4,726,917
+
+ Other income 42,639 73,702 - 5,846 42,639 79,548
+
+ Distribution costs (3,351,363) (2,562,840) (235,077) (200,835) (3,586,440) (2,763,675)
+ Administrative expenses (852,084) (645,581) (31,449) (33,264) (883,533) (678,845)
+ Inter segment expenses - - - - 2,292 2,850
+ Charge / (reversal) on loss
+ allowance on trade debts
+ and trade deposits (8,070) 9,561 6,488 554 (1,582) 10,115
+ Other expenses (110,039) (98,154) - (110,039) (98,154)
+ Finance cost (130,083) (102,345) (16,518) (32,333) (146,601) (134,678)
+ Unallocated expense
+ (brand Amortization) - - - - (2,706) (2,706)
+ Profit / (loss) before tax 1,251,441 1,132,121 (14,789) 11,957 1,233,946 1,141,372
+
+
+
+ 145
+----
+Macter International Limited Annual Report 2026
+
+
+ 2026 2025
+ Note ---------- (Rupees in '000) ----------
+29. OTHER EXPENSES
+
+ Sindh Workers Profit Participation Fund 67,939 61,483
+ Workers Welfare Fund 25,817 23,363
+ Central Research Fund 13,588 12,297
+ Exchange loss - net 2,695 1,011
+ 110,039 98,154
+
+30. OTHER INCOME
+
+ Income from financial assets
+ Profit on saving accounts 11,759 10,749
+ Income from Term Deposit Mudaraba Certificates 1,034 1,394
+ 12,793 12,143
+ Income from non-financial assets
+ Gain on disposal of operating fixed assets 4.2 22,963 58,719
+ Scrap sales 5,032 3,805
+ Others 30.1 1,851 4,881
+ 29,846 67,405
+ 42,639 79,548
+
+30.1 This includes income from Enhanced External Counter Pulsation (EECP) and master class training amounting
+ to Rs. 1.84 million and nil million respectively (2025: Rs. 4.45 million and Rs. 0.14 million).
+
+ 2026 2025
+31. FINANCE COST Note ---------- (Rupees in '000) ----------
+
+ Profit / mark-up on:
+ - Loan from a related party 5,555 9,439
+ - Diminishing musharakah 97,356 72,333
+ - Murabaha 9,497 21,957
+ - Musharakah running finance 12,285 9,224
+ Markup on lease liabilities 18.1.1 11,509 18,802
+ Markup on GIDC - 166
+ Mark-up on Sindh Workers Profit Participation Fund 4,415 525
+ 140,617 132,446
+ Bank charges and commission 5,984 2,232
+ 146,601 134,678
+
+32. TAXATION
+
+ Current - for the year 467,182 418,698
+ - prior year 39,722 (50,408)
+ Deferred 51,869 (13,851)
+ 558,773 354,439
+
+32.1 Income tax assessments of the Group have been finalised up to and including the tax year 2025 under the self
+ assessment scheme.
+
+
+
+
+ 150
+----
+Annual Report 2026 Macter International Limited
+
+
+36. CAPACITY AND PRODUCTION
+
+ The capacity and production of the Groups Pharmaceuticals machines are indeterminable as these are multi-
+ product and involve varying processes of manufacture.
+ 2026 2025
+ Note ---------- (Rupees in '000) ----------
+37. SHARIAH DISCLOSURES UNDER CLAUSE VII OF
+ PART I OF SCHEDULE IV OF THE COMPANIES ACT, 2017
+
+ Statement of financial position - Liability side
+
+ i) Long-term financing as per islamic mode 17 879,751 764,437
+
+ ii) Mark up accrued on Islamic loan 20 19,149 16,607
+
+ iii) Short-term borrowing as per islamic mode 21 290,700 169,941
+
+ Statement of financial position - Asset side
+
+ i) Long term and short term investments
+ that are Shariah compliant 13 16,838 16,838
+
+ ii) Shariah-compliant bank deposits and bank balances 14 108,276 284,837
+
+ Statement of profit or loss
+
+ i) Revenue earned from Shariah-compliant business segment 25 12,169,098 10,359,936
+
+ ii) Break-up of late payments or liquidated changes - -
+
+ iii) Gain or loss on dividend earned on
+ Shariah compliant investments - -
+
+ ii) Loss from foreign exchange 29 (2,695) (1,011)
+
+ iv) Profit earned from Shariah compliant bank deposits 30 11,759 10,749
+
+ v) Profit earned from Shariah compliant TDRs 30 1,034 1,394
+
+ vi) Exchange gains earned using conventional
+ derivative financial instruments - -
+
+ vii) Profit paid on islamic mode of financing 104,339 73,913
+
+ viii)Total Interest earned on any conventional loan or advance - -
+
+ Break-up of Other income excluding profits in bank deposits and TDRs
+
+ Shariah compliant Income
+
+ i) Sale of scrap material 30 5,032 3,805
+
+ ii) Gain on disposal of property, plant and equipment 30 22,963 58,719
+
+ iii) Others 30 1,851 4,881
+
+
+
+ 159
+----
+Annual Report 2026 Macter International Limited
+
+
+38.2 The following are the related parties with whom the Group had entered into transactions or had agreements
+ and / or arrangements in place during the year:
+
+ Percentage of Basis of
+ shareholding in the relationship
+ Name of the related party Company
+
+ Asif Misbah 32.22% Director
+
+ Swaleh Misbah Khan 32.20% Director
+
+ Syed Naveed Rizvi - Key Management Personnel
+
+ Asif Javed - Key Management Personnel
+
+ Sheikh Muhammed Waseem - Director
+
+ Ms. Masarrat Misbah 0.66% Director
+
+ Muhammad Ather Sultan - Director
+
+ Jawwad Ahmed Farid - Director
+
+ Perwez Ahmed - Director
+
+ Fuad Abubakr Chundrigar - Key Management Personnel
+
+ Depilex (Private) Limited N/a Common Directorship
+
+
+38.3 The Group carries out transactions with related parties at commercial terms and conditions as per the Group's
+ policy.
+
+39. REMUNERATION OF CHIEF EXECUTIVE, DIRECTORS AND EXECUTIVES
+
+
+ Executive
+ Chief Executive Executive Total
+ Directors
+ 2026 2025 2026 2025 2026 2025 2026 2025
+ ----------------------------------------- (Rupees in '000) -----------------------------------------
+
+ Managerial remuneration 37,090 37,242 35,640 21,938 781,001 492,807 853,731 551,987
+ Bonus - - - - 18,220 - 18,220 -
+ Perquisites 196 81 178 1,591 6,135 1,556 6,509 3,228
+ Retirement benefits 1,793 2,126 1,801 1,019 65,323 35,692 68,917 38,837
+ Other benefits 7,737 3,289 7,552 1,897 85,958 73,069 101,247 78,255
+ 46,816 42,738 45,171 26,445 956,637 603,124 1,048,624 672,307
+
+
+ Number of persons 1 1 1 1 134 110 136 112
+
+
+
+
+ 161

@@ -1,0 +1,747 @@
+Label: N101-008
+Company: GAL
+Report year (YEAR): 2023
+
+Directors’ Report
+ On behalf of the Board of Directors, we are presenting Directors’ Report together with Audited Accounts and
+ Auditors’ Report thereon for the year ended 30th June 2023.
+
+ Principal Activities
+
+ The principal business of the Company is assembly / progressive manufacturing of vehicles including Passenger
+ Cars of Chery SUVs, JAC Trucks, import and sale of Dongfeng and Renault vehicles in Completely Built-up
+ condition, sale of spare parts and assembly of other vehicles under contract agreement.
+
+ Financial Results
+
+ The financial results for the year ended 30th June 2023 are summarized below:
+
+ 2023 2022
+ (Rupees in thousands)
+
+ Revenue 10,033,096 5,359,062
+ Profit before taxation 243,279 130,528
+ Taxation
+ Current (132,274) (69,001)
+ Deferred (47,309) 39,628
+ (179,583) (29,373)
+ Profit after taxation 63,696 101,155
+ Other comprehensive Income / (loss) 9,243 (12,150)
+ Total comprehensive Income 72,939 89,005
+
+ Accumulated profit
+ Brought forward 2,281,351 2,158,630
+ Incremental depreciation 31,997 33,716
+ 2,313,348 2,192,346
+ Accumulated profit Carried forward 2,386,287 2,281,351
+
+ Earnings per share 1.12 1.77
+
+ Developments during the Financial Year
+
+ Currently, Automobile industry is facing multiple challenges like LC restrictions, which are making it difficult for
+ manufacturers to remain profitable. Due to LC restrictions, we have not achieved optimum production and
+ANNUAL REPORT 2023 ■ Ghandhara Automobiles Limited
+
+
+
+
+ consequently sales have been dented. Moreover, purchasing power of the buyer has remained on a lower side due
+ to suppressed market. In order to address this issue, the company has also targeted institutional and corporate
+ sales during the last financial year.
+
+ Holding company
+
+ Bibojee Services (Pvt.) Limited, incorporated in Pakistan, is the holding company of Ghandhara Automobiles
+ Limited.
+
+ Chairman’s Review
+
+ The Chairman's review included in the Annual Report deals inter alia with the nature of business, performance of
+ the Company, future prospects and uncertainties.
+
+ Dividend
+
+ Considering the business need for future working capital requirement and Company’s ability to generate cash, the
+ Board of Directors of the Company have decided not to pay any dividend, cash or otherwise.
+
+
+
+
+24
+----
+Statement of Financial Position
+AS AT JUNE 30, 2023
+ Note 2023 2022
+ (Rupees in ‘000)
+EQUITY AND LIABILITIES
+
+
+Share capital and reserves
+Share capital 19 570,025 570,025
+Capital reserves 
+ - share premium 1,102,721 1,102,721
+ - surplus on revaluation of fixed assets 20 2,110,527 2,142,524
+ 3,213,248 3,245,245
+Revenue reserve - unappropriated profits 2,386,287 2,281,351
+Total equity 
+ 6,169,560 6,096,621
+ 
+Liabilities 
+Non current liabilities 
+Lease liabilities 21 67,969 43,063
+Long term borrowings 22 764,451 845,553
+Deferred income - government grants 23 151,706 196,854
+Long term deposits 24 57,226 28,226
+Deferred taxation 25 303,373 252,289
+ 1,344,725 1,365,985
+Current liabilities 
+Trade and other payables 26 1,317,904 5,274,185
+Accrued mark-up 68,684 36,739
+Short term borrowings 27 692,287 93,765
+Current portion of lease liabilities 21 29,512 20,359
+Current maturity of long term borrowings 22 413,618 258,146
+Current portion of deferred income - government grants 23 45,149 41,722
+Unclaimed dividends 10,579 10,601
+ 2,577,733 5,735,517
+Total liabilities 3,922,458 7,101,502
+ 
+Contingencies and commitments 28
+ 
+Total equity and liabilities 
+ 10,092,018 13,198,123
+ 
+The annexed notes from 1 to 47 form an integral part of these financial statements. 
+
+
+
+
+ Chief Executive Officer Director Acting Chief Financial Officer
+
+ 41
+----
+4.23 Foreign currency transactions and translation
+
+ The foreign currency transactions are translated into the functional currency using the exchange rates
+ prevailing at the dates of transactions. The closing balance of non-monetary items is included at the
+ exchange rate prevailing on the date of the transaction and monetary items are translated using the
+ exchange rate prevailing on the reporting date. Foreign exchange gains and losses resulting from the
+ settlement of such transactions and from the translation at year-end exchange rates of monetary assets
+ and liabilities denominated in foreign currencies are recognised in statement of profit or loss with other
+ income / other operating expenses.
+
+4.24 Impairment loss
+
+ The carrying amounts of the Company’s assets are reviewed at each reporting date to identify
+ circumstances indicating occurrence of impairment loss or reversal of provisions for impairment losses.
+ If any indications exist, the recoverable amounts of such assets are estimated and impairment losses or
+ reversals of impairment losses are recognised in the statement of profit or loss. Reversal of impairment
+ loss is restricted to the original cost of the asset.
+
+4.25 Segment reporting
+
+ Segment information is presented on the same basis as that used for internal reporting purposes by
+ the Chief Operating Decision Maker, who is responsible for allocating resources and assessing the
+ performance of the operating segments. On the basis of its internal reporting structure, the Company
+ considers itself to be a single reportable segment.
+
+4.26 Earnings per share
+
+ The Company presents basic and diluted earnings per share (EPS) data for its ordinary shares. Basic
+ EPS is calculated by dividing the profit or loss attributable to ordinary shareholders of the Company by
+ the weighted average number of ordinary shares outstanding during the period.
+
+4.27 Dividend and appropriation to reserves
+
+ Dividend and other appropriations to reserves are recognised in the period in which they are approved.
+
+5. PROPERTY, PLANT AND EQUIPMENT Note 2023 2022
+ (Rupees in ‘000)
+
+
+ Operating fixed assets 5.1 5,101,227 5,278,619
+ Capital work-in-progress includes:
+ Buildings 5.8 136,922 29,278
+ Plant and machinery 129,503 112,057
+ Softwares, computers, and servers 24,376 7,145
+ 290,801 148,480
+ 5,392,028 5,427,099
+
+
+
+
+ 55
+----
+26.5 Workers’ profit participation fund Note 2023 2022
+ (Rupees in ‘000)
+
+ Balance at beginning of the year (2,990) 6,256
+ Allocation for the year 34 13,111 7,010
+ Interest on funds utilised in the
+ Company’s business 35 - 201
+ 10,121 13,467
+ Payment made during the year - (16,457)
+ Balance at end of the year 10,121 (2,990)
+
+ 26.6 Includes deposits and instalments under the Company’s staff vehicle policy aggregating Rs.32,922
+ thousand (2022: Rs.26,326 thousand). 2023 2022
+ 27. SHORT TERM BORROWINGS (Rupees in ‘000)
+
+
+ Running finances 27.1 562,287 14
+ Term finance - short term loan 27.2 130,000 -
+ Finance against imported merchandise - 93,751
+ 692,287 93,765
+
+ 27.1 Running finance and short term facilities available from commercial banks under mark-up arrangement
+ aggregated to Rs.990,000 thousand including sub limit of Rs.565,000 thousand (2022: Rs.990,000
+ thousand) and are secured by way of equitable, hypothecation and pari passu charge over fixed and current
+ assets of the Company. These, during the current financial year, carry mark-up at the rates ranging from
+ 15.31% to 23.98% (2022: 8.51% to 15.31%) per annum. The arrangements are expiring on April 30, 2023.
+
+ 27.2 This facility is a sub limit of opening letters of credits facility from Samba Bank Limited. It carries mark-
+ up @ 22.34% (2022: Nil) per annum.
+
+ 27.3 The facilities for opening letters of credits (LCs) as at June 30, 2023 aggregated to Rs.4,400,000
+ thousand (2022: Rs.4,550,000 thousand) of which the amount remained unutilised at the year-end was
+ Rs.3,863,582 thousand (2022: Rs.4,123,814 thousand). Further, the Company also has facilities for
+ Finance against Import Merchandise, Finance Against Trust Receipts (FATR) and Short Term finances
+ aggregating Rs.3,150,000 thousand (2022: Rs.2,800,000 thousand) and letters of guarantee facilities
+ aggregating Rs.300,000 thousand (2022: Rs.400,000 thousand) as sub limits of these LCs facilities.
+ These facilities are secured against effective pledge of imported consignment, first pari passu charge
+ over land along with buildings and plant & machinery and hypothecation charge over present and future
+ANNUAL REPORT 2023 n Ghandhara Automobiles Limited
+
+
+
+
+ stocks & books debts.
+
+ 27.4 Above facilities aggregated to Rs.1,500,000 thousand (2022: Rs.1,600,000 thousand) for opening
+ letters of credits, letter of guarantees facilities and finance against import merchandise facilities are also
+ available to the Subsidiary Company at Group level.
+
+ 28. CONTINGENCIES AND COMMITMENTS
+
+ 28.1 Certain cases have been filed against the Company in respect of employees matters. These cases
+ are pending before High Court of Sindh and National Industrial Relations Commission, Karachi. The
+ management is confident that the outcome of these cases will be in the Company’s favour.
+
+ 28.2 Commitments outstanding for irrevocable letters of credit relating to capital expenditure, raw materials
+ and components as at June 30, 2023 aggregated to Rs.263,470 thousand (2022: Rs.826,186 thousand).
+
+ 28.3 Commitments outstanding for capital expenditure other than through letters of credit as at June 30,
+ 2023 aggregated to Rs. 336,300 thousand (2022: Rs. 425,000 thousand).
+
+ 28.4 Guarantees aggregating Rs.18,778 thousand (2022: Rs.27,134 thousand) are issued by banks of the
+ Company to various government and other institutions. Further, the Company has issued corporate
+ guarantees aggregating Rs.325,500 thousand (2022: Rs.583,954 thousand) to the commercial banks
+ against running finances and letters of credit facilities utilised by the Subsidiary Company.
+
+
+68
+----
+36.1 No numeric tax rate reconciliation for the current year and preceding year is given in the financial
+ statements, as provision made primarily represents minimum tax due under section 113 of the Income
+ Tax Ordinance, 2001 (the Ordinance) and tax deducted under section 150 and 153 of the Ordinance.
+
+ 37. EARNINGS PER SHARE - BASIC AND DILUTED
+ 2023 2022
+ 37.1 Basic earnings per share (Rupees in ‘000)
+
+ Profit after taxation 63,696 101,155
+
+ 2023 2022
+ (Number of shares)
+ Weighted average ordinary shares in issue 57,002,500 57,002,500
+
+ 2023 2022
+ (Rupees)
+
+ Earnings per share - basic and diluted 1.12 1.77
+
+ 37.2 Diluted earnings per share
+
+ No figures for diluted earnings per share has been presented as the Company has not issued any
+ instruments carrying options which would have an impact on earnings per share when exercised.
+
+ 38. REMUNERATION OF CHIEF EXECUTIVE, DIRECTORS AND EXECUTIVES
+ 2023 2022
+
+ Chief Executive Director Executive Chief Executive Director Executive
+ (Rupees in ‘000)
+
+ Managerial remuneration 15,780 - 111,463 15,780 - 100,206
+ Bonus 1,400 - 8,234 1,400 - 9,400
+ Contribution to provident fund 850 - 4,949 850 - 4,394
+ Gratuity 850 - 2,879 850 - 3,029
+ Utilities 1,020 - 6,181 1,020 - 5,656
+ 19,900 - 133,706 19,900 - 122,685
+ Number of persons 1 - 32 1 - 32
+
+ 38.1 The Chief Executive is also entitled for the use of the Company maintained car, security, telephone, club
+ANNUAL REPORT 2023 n Ghandhara Automobiles Limited
+
+
+
+
+ and medical expenses at actual. He is also entitled to receive other benefits as per Company policy
+ applicable to all management employees.
+
+ 38.2 Certain Executives of the Company are also provided with free use of the Company maintained vehicles.
+
+ 38.3 Remuneration to other directors
+
+ Aggregate amount charged in the financial statements for meeting fee to Directors was Rs.3,500 thousand
+ (2022: Rs.4,150 thousand).
+
+ 39. TRANSACTIONS WITH RELATED PARTIES
+
+ Related parties comprise of the Holding Company, the Subsidiary Company, Associated Companies,
+ directors of the Company, companies in which directors are interested, staff retirement benefit plans,
+ key management personnel (Head of Department) and close members of the families of the directors
+ & key management personnel. The Company in the normal course of business carries out transactions
+ with various related parties. Amounts due from and to related parties are shown under receivables and
+ payables. Significant transactions with related parties are as follows:
+
+
+
+
+72
+----
+Name Nature of 2023 2022
+ transactions (Rupees in ‘000)
+ (i) Holding Company
+ Bibojee Services (Private) Corporate office rent 8,186 7,381
+ Limited - 57.76% shares Contract assembly charges 2,633 2,106
+ held in the Company Sale of fleet vehicle - 2,600
+ Reimbursement of expenses - 652
+ (ii) Subsidiary Company
+ Ghandhara DF (Private) Contract assembly charges 94,631 47,245
+ Limited 99.99% shares Purchase of parts 273 631
+ held by the Company Sale of parts 43 164
+ Long term advances given - net - 247,742
+ Payment received against long
+ term advances - net 524,785 -
+ Interest income 140,979 87,004
+ Guarantee commission 7,814 8,238
+ Rental income 9,750 6,750
+ (iii) Associated Companies
+ Ghandhara Industries Limited Contract assembly charges 640,212 847,987
+ 19.09% shares held by Sale of vehicles 45,405 -
+ the Company (39.1) Head office rent 4,393 3,962
+ Purchase of parts - 204
+ Reimbursement of expenses - 108
+ Fabrication of vehicle - 750
+ Sale of parts 25 -
+ Ghandhara Tyre and Rubber Purchase of tyres, tubes
+ Company Limited (39.1) and flaps 26,996 26,397
+ Gammon Pakistan
+ Limited (39.1) Regional office rent 4,093 3,691
+ Business Vision (Private)
+ Limited (39.1) Booking advance for office floor 100,000 25,000
+ Janana De Malucho Sale of vehicles 37,074 -
+ Textile Mills Limited (39.1) Reimbursement of expenses 2,720 2,605
+ Rehman Cotton Mills
+ Limited (39.1) Sale of vehicles 13,538 -
+ Universal Insurance Sale of vehicle 5,604 -
+ Company Limited (39.1) Reimbursement of expenses 1,590 -
+ Bannu Woollen Mills
+ Limited (39.1) Sale of vehicles 16,970 -
+ (iv) Others
+ Staff provident fund Contribution made 13,102 12,393
+ Staff gratuity fund Contribution made 29,127 14,864
+ Key management Remuneration and other
+ personnel short term benefits 98,207 103,625
+ Sale of fleet vehicles 792 -
+
+39.1 Associated company by virtue of common directorship.
+
+40. PLANT CAPACITY
+
+ Against the production capacity of 4,800 (2022: 4,800) trucks, buses and pickups on single shift basis,
+ the Company assembled 3,132 (2022: 5,200) trucks, buses and pickups of JAC, DongFeng and Isuzu
+ on single shift along with overtime basis. The Company has also processed 2,980 (2022: 5,092) truck
+ cabs and pickups through paint shop.
+
+
+
+ 73
+----
+Against the designed annual production capacity of 6,000 (2022: 6,000) vehicles at car plant on single
+ shift basis, the Company during the year assembled 1,318 (2022: 226) Chery SUVs.
+
+ 41. FINANCIAL RISK MANAGEMENT
+
+ 41.1 Financial risk factors
+
+ The Company has exposures to the following risks from its use of financial instruments:
+
+ - credit risk;
+ - liquidity risk; and
+ - market risk (including foreign exchange risk, interest rate risk and price risk).
+
+ The Company overall risk management program focuses on having cost effective funding as well as
+ to manage financial risk to minimize earnings volatility and provide maximum return to shareholders.
+ The Board of Directors has overall responsibility for the establishment and overview of Company’s risk
+ management frame work. The Board is also responsible for developing and monitoring the Company’s
+ risk management policies.
+
+ (a) Credit risk
+
+ Credit risk represents the risk of financial loss being caused if counterparty fails to perform as
+ contracted or discharge an obligation.
+
+ Credit risk primarily arises from long term loans, long term deposits, due from Subsidiary Company,
+ trade debts, loans and advances, other receivables, accrued interest / mark-up, short term investment
+ and bank balances. To manage exposure to credit risk in respect of trade debts, management performs
+ credit reviews taking into account the customer’s financial position, past experience and other relevant
+ factors. Where considered necessary, advance payments are obtained. Credit risk on bank balances
+ and margin held with banks is limited as the counter parties are banks with reasonably crediting ratings.
+
+ The maximum exposure to credit risk as at June 30, 2023 along with comparative is tabulated below:
+ 2023 2022
+ (Rupees in ‘000)
+ Long term loans 1,473 4,754
+ Long term deposits 8,335 10,135
+ Due from Subsidiary Company 272,242 797,027
+ Trade debts 247,589 330,323
+ Loans and advances 3,153 4,983
+ Investments - 675,863
+ANNUAL REPORT 2023 n Ghandhara Automobiles Limited
+
+
+
+
+ Other receivables 77,415 110,254
+ Accrued interest / mark-up 46,658 43,121
+ Bank balances 1,302,234 2,119,861
+ 1,959,099 4,096,321
+
+ All exposure to credit risk for trade debts at the reporting date by geographic region is with-in Pakistan.
+
+ The ageing of trade debts at the reporting date is as follows: 2023 2022
+ (Rupees in ‘000)
+
+ Up to 3 months 246,427 321,460
+ 3 to 6 months 1,100 10,464
+ 6 to 12 months 1,050 -
+ More than 12 months 2,573 2,974
+ Provision for expected credit losses (3,561) (4,575)
+ 247,589 330,323
+
+ Provision has been recorded for expected credit losses using project matrix method.
+
+
+
+
+74
+----
+Consolidated Statement of Financial Position
+AS AT JUNE 30, 2023
+
+ Note 2023 2022
+ (Rupees in ‘000)
+EQUITY AND LIABILITIES
+
+
+Share capital and reserves
+Share capital 17 570,025 570,025
+Capital reserves 
+- share premium 1,102,721 1,102,721
+- surplus on revaluation of fixed assets - net 18 2,779,358 2,813,584
+- Items directly credited to equity by an Associate 79,823 77,594
+ 3,961,902 3,993,899
+Revenue reserve - unappropriated profits 3,389,143 3,175,876
+Equity attributable to shareholders of the Holding Company 7,921,070 7,739,800
+Non-controlling interest 61 46
+Total equity 
+ 7,921,131 7,739,846
+ 
+Liabilities 
+Non current liabilities 
+Lease liabilities 19 70,349 45,298
+Long term borrowings 20 764,451 845,553
+Deferred income - government grants 21 151,706 196,854
+Long term deposits 22 64,226 35,226
+Deferred taxation - net 23 295,988 249,307
+ 1,346,720 1,372,238
+Current liabilities 
+Trade and other payables 24 1,799,536 5,752,007
+Accrued mark-up 86,202 48,356
+Short term borrowings 25 968,351 581,211
+Current portion of lease liabilities 19 31,520 21,835
+Current maturity of long term borrowings 20 413,618 258,146
+Current portion of deferred income - government grants 21 45,149 41,722
+Unclaimed dividends 10,579 10,601
+ 3,354,955 6,713,878
+ 4,701,165
+Total liabilities 8,086,116
+Contingencies and commitments 26
+Total equity and liabilities 
+ 12,622,806 15,825,962
+ 
+The annexed notes from 1 to 46 form an integral part of these consolidated financial statements.
+
+
+
+
+ Chief Executive Officer Director Acting Chief Financial Officer
+
+ 97
+----
+4.21 Government grants
+
+ Government grants are recognised at their fair value where there is a reasonable assurance that
+ the grant will be received and the Group will comply with all conditions of the grant. The benefit of
+ a government loan at a below-market rate of interest is treated as a government grant. Government
+ grants relating to costs are deferred and recognised in the consolidated statement of profit or loss over
+ the period necessary to match them with the costs that they are intended to compensate.
+
+4.22 Borrowing cost
+
+ Borrowing cost are recognised as an expense in the period in which they are incurred except where
+ such costs are directly attributable to the acquisition, construction or production of a qualifying asset in
+ which case such costs are capitalised as part of the cost of that asset.
+
+4.23 Foreign currency transactions and translation
+
+ The foreign currency transactions are translated into the functional currency using the exchange rates
+ prevailing at the dates of transactions. The closing balance of non-monetary items is included at the
+ exchange rate prevailing on the date of the transaction and monetary items are translated using the
+ exchange rate prevailing on the reporting date. Foreign exchange gains and losses resulting from the
+ settlement of such transactions and from the translation at year-end exchange rates of monetary assets
+ and liabilities denominated in foreign currencies are recognised in profit and loss account with other
+ income / other operating expenses.
+
+4.24 Impairment loss
+
+ The carrying amounts of the Group’s assets are reviewed at each reporting date to identify circumstances
+ indicating occurrence of impairment loss or reversal of provisions for impairment losses. If any indications
+ exist, the recoverable amounts of such assets are estimated and impairment losses or reversals of
+ impairment losses are recognised in the consolidated profit or loss. Reversal of impairment loss is
+ restricted to the original cost of the asset.
+
+4.25 Segment reporting
+
+ Segment information is presented on the same basis as that used for internal reporting purposes by the
+ Chief Operating Decision Maker, who is responsible for allocating resources and assessing performance
+ of the operating segments. On the basis of its internal reporting structure, the Group considers itself to
+ be a single reportable segment.
+
+4.26 Earnings per share
+
+ The Group presents basic and diluted earnings per share (EPS) data for its ordinary shares. Basic
+ EPS is calculated by dividing the consolidated profit or loss attributable to ordinary shareholders of the
+ Holding Company by the weighted average number of ordinary shares outstanding during the period.
+
+4.27 Dividend and appropriation to reserves
+
+ Dividend and other appropriations to reserves are recognised in the period in which they are approved.
+
+5. PROPERTY, PLANT AND EQUIPMENT Note 2023 2022
+ (Rupees in ‘000)
+
+
+ Operating fixed assets 5.1 5,117,272 5,294,436
+ Capital work-in-progress includes:
+ Buildings 5.8 136,922 29,278
+ Plant and machinery 129,503 112,057
+ Software, computers and servers 24,376 7,145
+ 290,801 148,480
+ 5,408,073 5,442,916
+
+
+
+
+ 111
+----
+25.2 The facilities for opening letters of credit as at June 30, 2023 aggregate to Rs.5,500,000 thousand (2022:
+ Rs.5,0450,000 thousand) of which the amount remained unutilised at the year-end was Rs.4,959,556
+ thousand (2022: Rs.6,582,682 thousand). Further, the Group also has facilities of Finance against
+ Import Merchandise, Finance Against Trust Receipts (FATR) and Short Term finances aggregating
+ Rs.3,350,000 thousand (2022: Rs.3,350,000 thousand) as sub limits of these letters of credit facilities
+ and letters of guarantee facilities aggregating Rs.406,000 thousand (2022: Rs.562,000 thousand)
+ including Rs.400,000 thousand as sub limits of these letters of credit facilities. These facilities are
+ secured against effective pledge of imported consignments, first pari passu charge over land along
+ with buildings and plant & machinery and hypothecation charge over present and future stocks & books
+ debts. The arrangements are expiring on June 30, 2024.
+
+25.3 Facilities aggregated Rs.1,500,000 thousand (2022: Rs.1,600,000 thousand) out of the above mentioned
+ facilities are also available to the Group level.
+
+26. CONTINGENCIES AND COMMITMENTS
+
+26.1 Certain cases have been filed against the Holding Company in respect of employees matters. These
+ cases are pending before High Court of Sindh and National Industrial Relations Commission, Karachi .
+ The management is confident that the outcome of these cases will be in the Holding Company’s favour.
+
+26.2 Commitment in respect of irrevocable letters of credit as at June 30, 2023 aggregate to Rs.336,300
+ thousand (2022: Rs.1,067,318 thousand).
+
+26.3 Guarantees aggregating Rs. 24,578 thousand (2022: Rs. 89,234 thousand) are issued by banks of the
+ Group to various government and other institutions. Further, the Holding Company has issued corporate
+ guarantees aggregating Rs.325,500 thousand (2022: Rs.583,954 thousand) to the commercial banks
+ against running finances and letters of credit facilities utilised by the Subsidiary Company.
+
+27. REVENUE - Net Note 2023 2022
+ (Rupees in ‘000)
+Manufacturing activity
+Sales 15,485,799 6,456,903
+Less:
+ - sales tax and federal excise duty 2,665,292 988,021
+ - commission 230,270 127,692
+ 2,895,562 1,115,713
+ 12,590,237 5,341,190
+Trading activity
+Sales 619,373 1,231,625
+Less:
+ - sales tax 91,564 178,954
+ - discount and commission 13,483 12,252
+ 105,047 191,206
+ 514,326 1,040,419
+ 13,104,563 6,381,609
+
+28. COST OF SALES
+
+ Finished goods at beginning of the year 1,724,871 926,073
+ Cost of goods manufactured 28.1 11,112,493 5,502,102
+ Purchases - trading goods 204,591 1,117,664
+ 11,317,084 6,619,766
+ Finished goods at end of the year 10 (1,069,765) (1,724,871)
+ 11,972,190 5,820,968
+
+
+
+
+ 125
+----
+36. REMUNERATION OF CHIEF EXECUTIVE, DIRECTORS AND EXECUTIVES
+ 2023 2022
+
+ Chief Executive Director Executive Chief Executive Director Executive
+ (Rupees in ‘000)
+
+ Managerial remuneration 15,780 - 117,533 15,780 - 106,200
+ Bonus 2,800 - 8,745 2,800 - 10,103
+ Contribution to provident fund 850 - 5,224 850 - 4,674
+ Gratuity 850 - 2,993 850 - 3,121
+ Utilities 1,020 - 6,512 1,020 - 6,001
+ 21,300 - 141,007 21,300 - 130,099
+ Number of persons 1 - 34 1 - 35
+
+36.1 The Chief Executive of the Holding Company is also entitled for the use of the Company maintained car,
+ security, telephone, club and medical expenses at actual. He is also entitled to receive other benefits as
+ per Holding Company policy applicable to all management employees.
+
+36.2 Certain Executives of the Holding Company are also provided with free use of the Holding Company
+ maintained vehicles.
+
+36.3 Aggregate amount charged in the Consolidated financial statements for meeting fee to Directors of
+ Holding Company and Subsidiary Company was Rs. 3,575 thousand (2022: Rs. 4,223 thousand).
+
+37. TRANSACTIONS WITH RELATED PARTIES
+
+ Related parties comprise of the Ultimate Holding Company, Associated Companies, directors of the
+ Group, companies in which directors are interested, staff retirement benefit plans, key management
+ personnel and close members of the families of the directors & key management personnel (head of
+ department). The Group in the normal course of business carries out transactions with various related
+ parties. Amounts due from and to related parties are shown under receivables and payables. Significant
+ transactions with related parties are as follows:
+
+ Name Nature of 2023 2022
+ transactions (Rupees in ‘000)
+
+ (i) Ultimate Holding Company
+ Bibojee Services (Private) Corporate office rent 16,371 14,762
+ Limited - 57.76% shares Contract assembly revenue 2,633 2,106
+ held in the Company Sale of fleet vehicle - 2,600
+ Reimbursement of expenses - 652
+ (ii) Associated Companies
+ Ghandhara Industries Limited Contract assembly revenue 640,212 847,987
+ 19.09% shares held by Reimbursement of expenses - 108
+ the Company (37.1) Purchase of parts - 204
+ Sale of parts 18,967 -
+ Head office rent 8,787 7,924
+ Sale of vehicles 45,405 -
+ Fabrication of vehicle - 750
+ Ghandhara Tyre and
+ Rubber Company of Purchase of tyres, tubes
+ Pakistan Limited (37.1) and flaps 34,298 26,397
+ Gammon Pakistan Regional office rent 4,093 3,691
+ Limited (37.1)
+ Rehman Cotton Mills Sale of pre-fabricated building
+ Limited (37.1) structure - 86,878
+ Sale of vehicles 13,538 -
+ Business Vision (Private)
+ Limited (37.1) Booking advance for office floor 100,000 25,000
+ Janana De Malucho Sale of vehicles 37,074 -
+ Textile Mills Limited (37.1) Reimbursement of expenses 2,720 2,605
+ 129
+----
+Name Nature of 2023 2022
+ transactions (Rupees in ‘000)
+ Bannu Woolen Mills
+ Limited (37.1) Sale of vehicles 16,969 -
+ Universal Insurance Sale of vehicles 5,604 -
+ Company Limited (37.1) Reimbursement of expenses 1,590 -
+
+
+ (iii) Others
+
+ Staff provident funds Contribution made 15,045 14,578
+ Staff gratuity funds Contribution made 31,526 18,268
+ Key management Remuneration and other
+ personnel short term benefits 98,207 104,180
+ Sale of fleet vehicles 792 -
+ 37.1 Associated company by virtue of common directorship.
+
+ 38. PLANT CAPACITY
+
+ The Holding Company
+
+ Against the production capacity of 4,800 (2022: 4,800) trucks, buses and pickups on single shift basis,
+ the Holding Company assembled 3,132 (2022: 5,200) trucks and buses of JAC, DongFeng and Isuzu
+ on single shift along with overtime basis. The Holding Company has also processed 2,980 (2022:
+ 5,092) truck cabs and pickups through paint shop.
+
+ Against the designed annual production capacity of 6,000 (2022: 6,000) vehicles at car plant on single
+ shift basis, the Holding Company during the year assembled 1,318 (2022: 226) Chery SUVs.
+
+ 39. FINANCIAL RISK MANAGEMENT
+
+ 39.1 Financial risk factors
+
+ The Group has exposures to the following risks from its use of financial instruments:
+
+ - credit risk;
+ - liquidity risk; and
+ - market risk (including foreign exchange risk, interest rate risk and price risk).
+
+ The Group overall risk management program focuses on having cost effective funding as well as to
+ manage financial risk to minimize earnings volatility and provide maximum return to shareholders. The
+ANNUAL REPORT 2023 n Ghandhara Automobiles Limited
+
+
+
+
+ board of directors has overall responsibility for the establishment and overview of their Company’s
+ risk management frame work. The board is also responsible for developing and monitoring the their
+ Company’s risk management policies.
+
+ (a) Credit risk
+
+ Credit risk represents the risk of financial loss being caused if counterparty fails to perform as
+ contracted or discharge an obligation.
+
+ Credit risk primarily arises from long term loans, long term deposits, trade debts, loans and advances,
+ other receivables, accrued interest / mark-up, investments and bank balances. To manage exposure
+ to credit risk in respect of trade debts, management performs credit reviews taking into account
+ the customer’s financial position, past experience and other relevant factors. Where considered
+ necessary, advance payments are obtained from. Credit risk on bank balances and margin held with
+ banks is limited as the counter parties are banks with reasonably crediting ratings.
+
+
+
+
+130

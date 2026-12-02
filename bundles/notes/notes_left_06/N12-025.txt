@@ -1,0 +1,917 @@
+Label: N12-025
+Company: Berger Paints Pakistan Limited
+Report year (YEAR): 2025
+
+| 15
+
+
+
+
+AUTOMOTIVE COATINGS
+Our automotive paints are crafted using the latest technologies and highest quality materials to deliver
+outstanding color accuracy, durability, and resistance to environmental factors. Whether you're restoring a
+classic car or reﬁnishing a modern vehicle, our paints ensure a ﬂawless ﬁnish.
+At Berger paints, we specialize in providing premium automotive paints that elevate the ﬁnish and durability
+of vehicles. With a commitment to innovation and quality, we cater to OEM requirements.
+Berger Automotive products are utilized by top manufacturers of commercial and passenger vehicles, as well
+as respected producers of two wheelers in Pakistan.
+----
+46 | Berger Paints Pakistan Limited | Annual Report 2025
+
+
+
+
+PATTERN OF SHAREHOLDING
+as on 30 June 2025
+
+ THE COMPANIES ACT 2017 (Section 227(2)(f))
+
+ Name of the Company BERGER PAINTS PAKISTAN LIMITED
+
+ Pattern of holding of the shares 30-06-2025
+ held by the shareholders as at
+
+ FORM 20
+
+ ------Shareholdings------
+ No. of Shareholders From To Total Shares Held
+ 726 1 100 24,318
+ 601 101 500 178,801
+ 395 501 1,000 321,649
+ 513 1,001 5,000 1,242,815
+ 112 5,001 10,000 869,905
+ 36 10,001 15,000 468,392
+ 14 15,001 20,000 246,439
+ 16 20,001 25,000 369,186
+ 11 25,001 30,000 313,162
+ 5 30,001 35,000 165,200
+ 3 35,001 40,000 116,540
+ 3 40,001 45,000 130,802
+ 1 45,001 50,000 45,500
+ 5 50,001 55,000 258,155
+ 3 65,001 70,000 203,879
+ 4 70,001 75,000 300,000
+ 2 75,001 80,000 156,663
+ 2 80,001 85,000 162,993
+ 2 85,001 90,000 175,263
+ 2 90,001 95,000 182,834
+ 1 95,001 100,000 99,800
+ 2 105,001 110,000 216,786
+ 1 160,001 165,000 164,948
+ 1 190,001 195,000 195,000
+ 1 245,001 250,000 249,067
+ 1 330,001 335,000 331,000
+ 1 350,001 355,000 354,424
+ 1 375,001 380,000 377,695
+ 1 580,001 585,000 580,548
+ 1 590,001 495,000 591,164
+ 1 615,001 620,000 619,477
+ 1 630,001 635,000 632,362
+ 1 705,001 710,000 708,836
+ 1 715,001 720,000 718,836
+ 1 12,775,001 12,780,00 12,779,176
+ 2,472 24,551,615
+----
+| 47
+
+
+
+
+CATEGORIES OF SHAREHOLDER
+as of 30 June 2025
+
+Particulars Shares Held Percentage
+
+Directors, CEO and their spouse and minor children 720,965 2.94%
+Associated Companies, undertakings and related parties (Parent Company) 12,779,176 52.05%
+NIT & ICP 356,433 1.45%
+Banks, DFI & NBFC 331,210 1.35%
+Insurance Companies 342,660 1.40%
+Modarbas and Mutual Funds 53,000 0.22%
+General Public (Local) 9,105,622 37.09%
+General Public (Foreign) 175,230 0.71%
+Others 687,319 2.80%
+Company Total 24,551,615 100.00%
+
+Categories of Shareholders Required under the code of
+Corporate Governance as at June 30, 2024
+DIRECTORS THEIR SPOUSES & MINOR CHILDREN:
+DR. MAHMOOD AHMED 2 0.00%
+MR. MUHAMMAD ILYAS 1 0.00%
+MR. ZAFAR AZIZ OSMANI 1 0.00%
+MR. MAQBOOL H. H. RAHIMTOOLA (CDC) 2,121 0.01%
+MR. SHAHZAD MUMTAZ HUSSAIN 1 0.00%
+MISS ZARINE AZIZ 1 0.00%
+MR. TARIQ IKRAM 1 0.00%
+MRS. ROOHI R. KHAN 1 0.00%
+MRS. AYESHA MAHMOOD W/O DR. MAHMOOD AHMAD 718,836 2.93%
+ 720,965 2.94%
+
+ASSOCIATED COMPANIES:
+SLOTRAPID LIMITED (CDC) 12,779,176 52.05%
+ 12,779,176 52.05%
+
+NIT & ICP:
+M/S INVESTMENT CORPORATION OF PAKISTAN 795 0.00%
+M/S. NATIONAL BANK OF PAKISTAN TURSTEE DEPARTMENT 1,214 0.00%
+CDC - TRUSTEE NATIONAL INVESTMENT (UNIT) TRUST (CDC) 354,424 1.44%
+ 356,433 1.45%
+
+BANKS, DFI & NBFC 331,210 1.35%
+INSURANCE COMPANIES 342,660 1.40%
+MODARBAS AND MUTUAL FUNDS 53,000 0.22%
+GENERAL PUBLIC (LOCAL) 9,105,622 37.09%
+GENERAL PUBLIC (FOREIGN) 175,230 0.71%
+OTHERS 687,319 2.80%
+ 10,695,041 43.56%
+
+ 24,551,615 100.00%
+----
+70 | Berger Paints Pakistan Limited | Annual Report 2025
+
+
+
+UNCONSOLIDATED STATEMENT OF FINANCIAL POSITION
+AS AT JUNE 30, 2025
+
+ 2025 2024
+ASSETS Note (Rupees in thousand)
+ NON-CURRENT ASSETS
+ Property, plant and equipment 7 2,293,081 2,246,298
+ Long term investments 9 99,393 76,595
+ Long term loans and advances 10 45,546 45,316
+ Long term deposits 11 42,975 33,319
+ 2,480,995 2,401,528
+ CURRENT ASSETS
+ Stores, spare parts and loose tools 13 35,456 30,925
+ Stock in trade 14 1,540,911 1,396,960
+ Trade debts - unsecured 15 2,785,490 2,602,977
+ Loans and advances 16 255,044 243,947
+ Trade deposits and short term prepayments 17 54,552 35,526
+ Other receivables 18 139,352 39,251
+ Tax refund due from government 19 250,726 211,605
+ Short term investment 20 91,000 121,000
+ Cash and bank balances 21 295,706 66,172
+ 5,448,237 4,748,363
+TOTAL ASSETS 7,929,232 7,149,891
+EQUITY AND LIABILITIES
+ SHARE CAPITAL AND RESERVES
+ Authorised share capital 500,000 500,000
+ Issued, subscribed and paid-up share capital 22 245,516 245,516
+ Capital reserves
+ Revaluation surplus on property, plant and equipment 23.3 1,387,257 1,437,720
+ Other reserves 23 63,126 47,575
+ 1,450,383 1,485,295
+ Revenue reserves
+ General reserve 23 285,000 285,000
+ Accumulated proﬁts 23 1,700,308 1,431,654
+ 1,985,308 1,716,654
+ 3,681,207 3,447,465
+ NON-CURRENT LIABILITIES
+ Long term ﬁnancing - secured 24 157,459 106,092
+ Long term diminishing musharaka 25 41,666 208,333
+ Deferred grant 26 12,058 17,524
+ Long term employee beneﬁts 27 172,513 157,459
+ Deferred taxation - net 12 95,959 134,447
+ 479,655 623,855
+ CURRENT LIABILITIES
+ Trade and other payables 28 2,296,315 2,136,092
+ Current portion of long term ﬁnancing 29 222,395 210,342
+ Unclaimed dividend 13,539 12,478
+ Accrued markup 30 34,650 50,024
+ Short term borrowings - secured 31 1,201,471 669,635
+ 3,768,370 3,078,571
+TOTAL LIABILITIES 4,248,025 3,702,426
+TOTAL EQUITY AND LIABILITIES 7,929,232 7,149,891
+CONTINGENCIES AND COMMITMENTS 32
+
+The annexed notes from 1 to 60 form an integral part of these unconsolidated ﬁnancial statements.
+
+
+
+Chief Financial Oﬃcer Chief Executive Director
+----
+100 | Berger Paints Pakistan Limited | Annual Report 2025
+
+
+ 2025 2024
+ Note (Rupees in thousand)
+
+
+11 LONG TERM DEPOSITS
+
+ Deposits - unsecured
+ - Considered good 28,415 17,234
+ - Considered doubtful 11.1 5,287 5,287
+ 33,702 22,521
+
+ Prepaid employee beneﬁts 10 14,560 16,085
+ Less: Allowance for doubtful deposits 11.1 (5,287) (5,287)
+ 11.2 42,975 33,319
+11.1 Movement in allowance for doubtful deposits is as
+ follows:
+
+ Balance as at July 01 5,287 852
+ Provision during the year - 4,435
+ Balance as at June 30 5,287 5,287
+
+
+11.2 These include deposits given to utility companies, deposits against lease and tender deposits.
+
+12 DEFERRED TAXATION - NET
+
+ Deferred tax liability on taxable temporary
+ diﬀerences arising in respect of
+ - Accelerated tax depreciation 43,708 47,765
+ - Surplus on revaluation of ﬁxed assets (206,760) (234,997)
+ (163,052) (187,232)
+ - Fair value gain on investment classiﬁed as FVOCI - -
+ Deferred tax asset on deductible temporary
+ diﬀerences arising in respect of:
+ - Impairment allowance on ﬁnancial assets 65,834 51,506
+ - Investment in related parties 9,045 4,754
+ - Fair value loss on investment classiﬁed as FVOCI (18,567) (7,855)
+ - Provision for slow moving stock 10,781 4,380
+ 67,093 52,785
+ (95,959) (134,447)
+----
+| 101
+
+
+ 2025 2024
+ Note (Rupees in thousand)
+
+12.1 Movement in deferred tax balances is as follows:
+
+ As at July 01 (134,447) (104,645)
+ Recognized in proﬁt or loss:
+ - Accelerated tax depreciation including
+ surplus on revaluation of ﬁxed assets 24,180 6,635
+ - Charge / (reversal) of impairment allowance
+ on ﬁnancial assets 14,328 (19,942)
+ - Investment in related parties 4,291 3,263
+ - Provision for slow moving stock 6,401 (6,200)
+ 49,200 (16,244)
+ Recognized in other comprehensive income:
+ - Fair value gain on investment classiﬁed as FVOCI (10,712) (13,558)
+ As at June 30 (95,959) (134,447)
+
+
+13 STORES, SPARE PARTS AND LOOSE TOOLS
+
+ Stores in hand 35,456 30,925
+ Less: Provision for slow moving and obsolete stores
+ and spares - net 13.1 - -
+ 35,456 30,925
+13.1 Provision for slow moving and obsolete stores, spare
+ parts and loose tools
+
+ Balance at beginning of the year - 2,377
+ Provision charged during the year - 1,773
+ Stores written-oﬀ against provision - (4,150)
+ Balance at end of the year - -
+
+
+13.2 Stores and spares also include items which may result in capital expenditure but are not distinguishable at the
+ time of purchase. However, the stores and spares consumption resulting in capital expenditure are capitalized in
+ cost of respective assets.
+
+
+14 STOCK IN TRADE
+
+ Raw and packing materials
+ - in hand 568,796 496,612
+ - in transit 260,981 171,249
+ 829,777 667,861
+ Semi processed goods 156,317 168,032
+ Finished goods
+ - Manufactured 14.1 544,250 576,086
+ - Trading 38,211 81,209
+ 582,461 657,295
+ 1,568,555 1,493,188
+----
+102 | Berger Paints Pakistan Limited | Annual Report 2025
+
+
+ 2025 2024
+ Note (Rupees in thousand)
+
+
+ Provision for slow moving and obsolete stocks 14.2
+ - Raw material (15,174) (18,271)
+ - Semi processed goods (3,358) (4,401)
+ - Finished goods (9,112) (73,556)
+ (27,644) (96,228)
+ 1,540,911 1,396,960
+
+14.1 Aggregate stocks with a cost of Rs. 35.20 million (2024: Rs. 13.81 million) are being valued at net realizable value of
+ Rs. 32.21 million (2024: Rs. 9.79 million).
+
+
+14.2 Provision for slow moving and obsolete stocks
+
+ As at the beginning of year 96,228 114,782
+ Provision made during the year 18,130 4,997
+ Reversal during the year (4,140) -
+ Write oﬀ during the year (82,574) (23,551)
+ As at year end 27,644 96,228
+
+14.3 The cost of stock in trade recognised as an expense amounted to Rs. 5,948 million (2024: Rs. 5,681 million).
+
+14.4 Stock-in-trade up to a maximum amount of Rs. 4,474 million (2024: Rs. 4,206 million) are under hypothecation of
+ commercial banks as security for short term borrowings.
+
+
+15 TRADE DEBTS - UNSECURED
+
+ Considered good
+ Related parties 15.1 & 15.2 354,445 275,778
+ Others 2,638,317 2,544,034
+ 2,992,762 2,819,812
+ Considered doubtful
+ Related parties 7,608 9,314
+ Others 115,909 86,850
+ 123,517 96,164
+ Impairment allowance on trade debts 15.3 (123,517) (96,164)
+ Provision for discounts 15.4 (207,272) (216,835)
+ 2,785,490 2,602,977
+15.1 Trade debts include the following amounts due
+ from the following related parties:
+
+ Buxly Paints Pakistan Limited - related party 15.1.1 362,053 285,092
+ 362,053 285,092
+
+15.1.1 Maximum aggregate balance due from the related party at the end of any month during the year was Rs. 362.05
+ million (2024: Rs. 285.092 million).
+
+15.1.2 The Company has recognized impairment allowance on these balances as at June 30, 2025 amounting to Rs. 7.61
+ million (2024: Rs. 9.31 million).
+----
+| 103
+
+
+ 2025 2024
+ Note (Rupees in thousand)
+
+
+15.2 Aging of related party balances
+
+ Considered good
+ 0 - 30 days 43,867 153,654
+ Considered doubtful
+ 31 - 60 days 55,837 31,906
+ 61 - 90 days 14,091 27,626
+ 91 - 120 days 67,646 31,107
+ 121 - 180 days 85,251 40,799
+ 181 - 364 days 95,361 -
+ over one year - -
+ 362,053 285,092
+15.3 Movement in allowance for expected credit losses
+
+ Balance as at July 01 96,164 153,393
+ Provision for the year 27,353 67,990
+ Bad debts written oﬀ - (125,219)
+ Balance as at June 30 123,517 96,164
+
+15.4 Provision for discounts
+
+ Balance as at July 01 216,835 194,284
+ Charge for the year - net 33 2,057,452 2,675,017
+ Discounts paid during the year (2,067,015) (2,652,466)
+ Balance as at June 30 207,272 216,835
+
+16 LOANS AND ADVANCES
+
+ Current portion of long term loans:
+ Due from employees
+ - considered good 1,009 3,086
+ - considered doubtful 1,533 1,533
+ 10 2,542 4,619
+ Less: Impairment allowance 16.1 (1,533) (1,533)
+ 1,009 3,086
+ Advances - unsecured, considered good:
+ - employees 1,242 5,335
+ - suppliers 252,793 235,526
+ 254,035 240,861
+ 255,044 243,947
+
+16.1 Movement in impairment allowance is as follows:
+
+ Balance as at July 01 1,533 1,533
+ Charged during the year - -
+ Balance as at June 30 1,533 1,533
+----
+104 | Berger Paints Pakistan Limited | Annual Report 2025
+
+
+ 2025 2024
+ Note (Rupees in thousand)
+
+17 TRADE DEPOSITS AND SHORT TERM PREPAYMENTS
+
+
+
+ Trade deposits
+ - considered good 35,171 22,209
+ - considered doubtful 10,515 11,390
+ 45,686 33,599
+ Less: Impairment allowance 17.1 (10,515) (11,390)
+ 35,171 22,209
+ Short term prepayments 19,381 13,317
+ 54,552 35,526
+17.1 Movement in impairment allowance is as follows:
+
+ Balance as at July 01 11,390 11,390
+ Provision made during the year (875) -
+ Balance as at June 30 10,515 11,390
+
+18 OTHER RECEIVEABLES
+
+ LC margin 18,236 22,848
+ Sales tax 74,652 -
+ Receivable from related parties 18.1 35,881 2,512
+ Export rebate 12,665 10,565
+ Provision against export rebate 18.4 (9,736) (9,736)
+ 2,929 829
+ Accrued interest 5,600 10,760
+ Insurance claim receivable
+ - considered good 681 681
+ - considered doubtful - 911
+ 681 1,592
+ Less: Impairment allowance 18.2 - (911)
+ 681
+ Others 740 1,621
+ Due to provident fund 18.5 633 -
+ 139,352 39,251
+
+18.1 Other receivables include the following amounts
+ due from the following related parties:
+
+ Berger Road Safety (Private) Limited -
+ subsidiary of Berger DPI (Private) Limited 18.1.1 15,111 12,526
+ Buxly Paints Pakistan Limited 18.1.2 31,697 -
+ 3S Pharmaceutical (Private) Limited - related party 18.1.3 7,288 5,824
+ 18.1.4 54,096 18,350
+ Less: Impairment allowance 18.3 (18,215) (15,838)
+ 35,881 2,512
+----
+| 105
+
+
+
+18.1.1 Maximum aggregate balance due from the related party at the end of any month during the year was Rs. 20.08
+ million (2024 Rs. 22.62 million).
+
+18.1.2 Maximum aggregate balance due from the related party at the end of any month during the year was Rs. 31.69
+ million (2024 Rs. Nil).
+
+18.1.3 Maximum aggregate balance due from the related party at the end of any month during the year was Rs. 7.54
+ million. (2024: Rs. 5.82 million).
+
+18.1.4 This represents receivables related to sharing of common expenses under normal trade as per agreed terms.
+
+
+ 2025 2024
+ Note (Rupees in thousand)
+
+18.2 Movement in impairment allowance is as follows:
+
+ Balance as at July 01 - -
+ Provision made during the year - 911
+ Balance as at June 30 - 911
+
+
+18.2 Aging of related party balances
+
+ Past due 0 - 30 days 3,838 1,834
+ Past due 31 - 60 days 3,779 -
+ Past due 61 - 90 days 2,519 4,393
+ Past due 91 - 120 days 3,970 1,235
+ Past due 121 - 180 days 7,241 934
+ Past due 181 - 364 days 15,776 -
+ Past due over one year 16,975 9,954
+ 54,098 18,350
+18.3 Movement in impairment allowance is as follows:
+
+
+ Balance as at July 01 15,838 15,838
+ Provision charged during the year 2,377 -
+ Balance as at June 30 18,215 15,838
+
+
+18.4 Movement in provision against export rebate is as follows:
+
+ Balance as at July 01 9,736 9736
+ Provision for the year - -
+ Written oﬀ during the year - -
+ Balance as at June 30 9,736 9,736
+
+18.5 This represents excess contribution to the provident fund due to the payment to ex employees on behalf on
+ provident fund.
+----
+108 | Berger Paints Pakistan Limited | Annual Report 2025
+
+
+
+ 2025 2024
+ Note (Rupees in thousand)
+23.3 Revaluation surplus on property, plant and
+ machinery - net of tax
+
+ As at beginning of the year 1,437,720 1,495,613
+ Incremental depreciation - net of tax (50,463) (57,893)
+ 1,387,257 1,437,720
+
+
+23.3.1 The surplus on revaluation of property, plant and equipment is not available for distribution to the shareholders in
+ accordance with section 241 of the Companies Act, 2017.
+
+23.3.2 The latest valuation of freehold land, leasehold land, building on freehold land, building on leasehold land and
+ plant and machinery was carried out by M/s. Harvestor Services (Private) Limited, an independent valuer on June
+ 30, 2023. The valuation was determined by reference to current market value of the similar properties / assets. The
+ most signiﬁcant input into this valuation approach is price per acre for land, price per square foot for buildings
+ and present operational condition and age of plant and machinery respectively.
+
+23.3.3 This represents reserve held for future expansion of the company and further for mitigating any future losses that
+ may occur during business operations.
+
+
+24 LONG TERM FINANCING - SECURED
+
+ Secured
+ Mark-up based ﬁnancing from conventional banks:
+ JS Bank Limited 24.1 19,549 27,873
+ National Bank of Pakistan Limited 24.2 53,128 58,974
+ 72,677 86,847
+ Islamic mode of ﬁnancing:
+ First Habib Modaraba 24.3 135,726 55,739
+ Bank Islami Pakistan Limited - 2,083
+ 135,726 57,822
+ 208,403 144,669
+ Mark-up based ﬁnancing from conventional banks:
+ Current portion shown under current liabilities 29 (20,781) (20,781)
+ Islamic mode of ﬁnancing:
+ Current portion shown under current liabilities 29 (30,163) (17,796)
+ (50,944) (38,577)
+ 157,459 106,092
+
+24.1 This represents long term loan facility amounting to Rs. 63 million to ﬁnance 0.604MW grid pegged solar power
+ plant. The outstanding balance is repayable in quarterly instalments of Rs. 2.25 million each ending in July 2027.
+ Markup is payable quarterly and is charged at the rate of 6% per annum. The facility is secured against an
+ equitable mortgage and ﬁrst charge on land and building of Lahore factory of the Company.
+
+24.2 This represents long term loan facility amounting to Rs. 100 million. The loan was obtained under SBP reﬁnancing
+ scheme for Temporary Economic Reﬁnance. The facility is repayable in quarterly instalments of Rs. 2.8 million
+ each ending in September 2031. Markup is payable quarterly and is charged at 3 month Kibor plus 5% spread per
+ annum. This facility was secured against ﬁrst pari passu charge amounting to Rs. 134 million over all present and
+ future current assets of the Company.
+----
+| 121
+
+
+
+32.2 Outstanding letters of guarantee as at June 30, 2025 amounts to Rs. 138.28 million (2024: Rs. 138 million).
+
+32.3 Commitments
+
+ Outstanding letters of credit as at June 30, 2025 amounts to Rs. 649 million (2024: Rs. 636 million) for purchase of
+ raw and packing materials.
+
+ 2025 2024
+ Note (Rupees in thousand)
+
+33 REVENUE FROM CONTRACT WITH CUSTOMERS
+
+ Local 33.6 12,964,259 13,188,341
+ Export 147,908 56,586
+ 13,112,167 13,244,927
+ Less:
+ Discounts (2,057,452) (2,675,017)
+ Sales tax (2,110,021) (2,026,003)
+ (4,167,473) (4,701,020)
+ 8,944,694 8,543,907
+
+33.1 The entity is involved in trading of paints, varnishes and other related items. The performance obligation is
+ satisﬁed upon delivery of goods. The Company makes sales against advances as well as on credit terms. In case of
+ credit sales, payment is generally due within 60 to 90 days from the date of delivery of goods.
+
+33.2 Timing of revenue recognition - net
+
+ Goods and services transferred at a point in time 8,944,694 8,543,907
+
+
+33.3 Geographical market
+
+ Pakistan 8,796,786 8,487,321
+ Afghanistan 147,908 56,586
+ 8,944,694 8,543,907
+
+33.4 Contract balances
+
+ Contract balances primarily comprises of contract liabilities, representing advance consideration received from
+ customers for the purchase of products. Balance as at reporting date amounted to Rs. 70 million (2024: Rs. 137.52
+ million). Revenue recognized during the reporting period which was included in the contract liabilities at the
+ beginning of the period amounted to Rs. 223.48 million (2024: Rs. 80.11 million).
+
+
+33.5 Movement of contract liabilities is as follows:
+
+ Opening balance 137,526 80,111
+ Advance received 70,008 137,526
+ Income recongised (137,526) (80,111)
+ Closing balance 70,008 137,526
+
+33.6 This includes an amount of Rs. 363.91 million and Rs. 44.65 million (2024: Rs. 414.703 million and Rs. 35.556
+ million) charged to Buxly Paints Limited, a related party of the Company for material and toll manufacturing,
+ respectively.
+----
+134 | Berger Paints Pakistan Limited | Annual Report 2025
+
+
+
+ Cash ﬂow sensitivity analysis for ﬁxed rate instruments
+
+ The Company does not account for any ﬁxed rates ﬁnancial assets and liabilities at fair value through proﬁt or
+ loss. Therefore, a change in proﬁt / mark-up / interest rates at the reporting date would not aﬀect proﬁt or loss.
+
+ Cash ﬂow sensitivity analysis for variable rate instruments
+
+ A change of 100 basis points in interest rates at the reporting date would have increased / (decreased) proﬁt
+ for the year by the amounts shown below. This analysis assumes that all other variables, in particular foreign
+ currency rates, remain constant. The analysis is performed on the same basis as for 2025.
+
+ 100 bps
+ Decrease Increase
+
+ As at June 30, 2025 13,789 (13,789)
+
+
+ As at June 30, 2024 11,025 (11,025)
+
+ The sensitivity analysis prepared is not necessarily indicative of the eﬀects on proﬁt after tax for the year and
+ assets / liabilities of the Company.
+
+48.1.3 Credit risk
+
+ Credit risk is the risk of ﬁnancial loss if a customer or counterparty to a ﬁnancial instrument fails to meet its
+ contractual obligations. Out of the total ﬁnancial assets of Rs. 3,492 million (2024: Rs. 2,992 million) ﬁnancial
+ assets which are subject to credit risk amount to Rs. 3,492 million (2024: Rs. 2,992 million).
+
+ Credit risk represents the ﬁnancial loss that would be recognized at the reporting date if the counterparties fail
+ completely to perform as contracted / fail to discharge an obligation / commitment that it has entered into
+ with the Company. Concentration of credit risk arises when a number of counterparties are engaged in similar
+ business activities, or have similar economic features that would cause their ability to meet contractual
+ obligations to be similarly aﬀected by changes in economic, political or other conditions. Concentration of
+ credit risk indicates the relative sensitivity of a company’s performance to developments aﬀecting a particular
+ industry.
+
+ 2025 2024
+ (Rupees in thousand)
+
+ Long term loans - secured 15,392 31,952
+ Long term deposits 42,975 33,319
+ Trade debts - unsecured 2,785,490 2,602,977
+ Long term investments 99,393 25,174
+ Trade deposits 35,171 22,209
+ Other receivables
+ - Receivable from related parties 35,881 2,512
+ - LC Margin 18,236 22,848
+ - Others 85,235 13,891
+ 139,352 39,251
+ Short term investment - secured 91,000 121,000
+ Bank balances 294,854 66,310
+ 3,503,627 2,942,192
+----
+| 141
+
+
+
+ The investments out of provident fund as at June 30, 2025 have been made in accordance with the
+ requirements of section 218 of the Companies Act, 2017.
+
+ 2025 2024
+ (Liters in thousand)
+53 PRODUCTION CAPACITY
+
+ Actual production 43,195 40,771
+
+ The capacity of the plant is indeterminable because it is a multi product plant involving varying processes of
+ manufacturing. Actual production includes resin production of 17.28 million liters (2024: 15.43 million liters)
+ which is used in the manufacture of the ﬁnal product.
+
+54 OPERATING SEGMENTS
+
+54.1 These unconsolidated ﬁnancial statements have been prepared on the basis of single reportable segment.
+
+54.2 Revenue from sale of paints and allied represents 100% (2024: 100%) of the total revenue of the Company.
+
+54.3 98.87% (2024: 99.57%) sales of the Company relates to customers in Pakistan.
+
+54.4 All non-current assets of the Company as at June 30, 2025 are located in Pakistan.
+
+55 SHARIAH COMPLIANCE DISCLOSURE
+
+ Following information has been disclosed with the reference to disclosure requirements of fourth schedule of
+ the Companies Act, 2017 relating to all shares Islamic Index.
+
+
+ Description Explanation 2025 2024
+ (Rupees in thousands)
+
+55.1 Statement of ﬁnancial position
+ Assets:
+ Short term investments Shariah Compliant 50,000 50,000
+ Bank balances Shariah Compliant 2,264 21,541
+
+55.2 Statement of ﬁnancial position
+ Liabilities:
+ Long term ﬁnancing Shariah Compliant 135,726 57,822
+ Long term diminishing musharaka Shariah Compliant 41,666 208,333
+ Short term ﬁnancing 240,128 83,919
+
+55.3 Statement of proﬁt or loss
+ Revenue Shariah Compliant 8,944,694 8,543,907
+
+55.4 Sources and detailed breakup of other income
+ Proﬁt earned from Shariah compliant,
+ bank deposit, bank balances or TDRs: Shariah Compliant 7,666 9,551
+----
+152 | Berger Paints Pakistan Limited | Annual Report 2025
+
+
+
+CONSOLIDATED STATEMENT OF FINANCIAL POSITION
+AS AT JUNE 30, 2025
+
+ 2025 2024
+ASSETS Note (Rupees in thousand)
+ NON-CURRENT ASSETS
+ Property, plant and equipment 7 2,293,081 2,246,657
+ Equity - accounted investee - unlisted 9 51,239 48,871
+ Long term investment - FVOCI 10 51,437 25,174
+ Long term loans and advances 11 45,546 45,316
+ Long term deposits and prepayments 12 42,975 33,319
+ 2,484,278 2,399,337
+ CURRENT ASSETS
+ Stores, spare parts and loose tools 14 35,456 30,925
+ Stock in trade 15 1,540,911 1,396,960
+ Trade debts - unsecured 16 2,785,490 2,602,977
+ Loans and advances 17 255,044 243,947
+ Trade deposits and short term prepayments 18 54,552 35,526
+ Other receivables 19 136,767 39,251
+ Tax refund due from government 20 277,339 238,515
+ Short term investment 21 91,000 121,000
+ Cash and bank balances 22 296,659 66,960
+ 5,473,218 4,776,061
+TOTAL ASSETS 7,957,496 7,175,398
+EQUITY AND LIABILITIES
+ SHARE CAPITAL AND RESERVES
+ Authorised share capital 23 500,000 500,000
+ Issued, subscribed and paid-up share capital 23 245,516 245,516
+ Capital reserves
+ Revaluation surplus on property, plant and equipment 24.3 1,393,090 1,437,720
+ Other reserves 24 63,126 47,575
+ 1,456,216 1,485,295
+ Revenue reserves
+ General reserve 24 285,000 285,000
+ Accumulated proﬁts 24 1,711,907 1,444,487
+ 1,996,907 1,729,487
+ EQUITY ATTRIBUTABLE TO THE OWNERS OF THE COMPANY 3,698,639 3,460,298
+ NON-CONTROLLING INTERESTS 6,556 7,749
+ TOTAL EQUITY 3,705,195 3,468,047
+ NON-CURRENT LIABILITIES
+ Long term ﬁnancing - secured 25 157,459 106,092
+ Long term diminishing musharaka 26 41,666 208,333
+ Deferred grant 27 12,058 17,524
+ Long term employee beneﬁts 28 172,513 157,459
+ Deferred taxation - net 13 95,655 134,447
+ 479,351 623,855
+ CURRENT LIABILITIES
+ Trade and other payables 29 2,300,895 2,141,017
+ Current portion of long term ﬁnancing 30 222,395 210,342
+ Unclaimed dividend 13,539 12,478
+ Accrued markup 31 34,650 50,024
+ Short term borrowings - secured 32 1,201,471 669,635
+ 3,772,950 3,083,496
+TOTAL LIABILITIES 4,252,301 3,707,351
+TOTAL EQUITY AND LIABILITIES 7,957,496 7,175,398
+CONTINGENCIES AND COMMITMENTS 33
+The annexed notes from 1 to 61 form an integral part of these consolidated ﬁnancial statements.
+
+
+Chief Financial Oﬃcer Chief Executive Director
+----
+| 217
+
+
+
+ Cash ﬂow sensitivity analysis for ﬁxed rate instruments
+
+ The Group does not account for any ﬁxed rates ﬁnancial assets and liabilities at fair value through proﬁt or loss.
+ Therefore, a change in proﬁt / mark-up / interest rates at the reporting date would not aﬀect proﬁt or loss.
+
+ Cash ﬂow sensitivity analysis for variable rate instruments
+
+ A change of 100 basis points in interest rates at the reporting date would have increased / (decreased) proﬁt
+ for the year by the amounts shown below. This analysis assumes that all other variables, in particular foreign
+ currency rates, remain constant. The analysis is performed on the same basis as for 2024.
+
+
+ 100 bps
+ Decrease Increase
+
+ As at June 30, 2025 15,455 (15,455)
+
+ As at June 30, 2024 11,025 (11,025)
+
+
+ The sensitivity analysis prepared is not necessarily indicative of the eﬀects on proﬁt after tax for the year and
+ assets / liabilities of the Group.
+
+49.1.3 Credit risk
+
+ Credit risk is the risk of ﬁnancial loss if a customer or counterparty to a ﬁnancial instrument fails to meet its
+ contractual obligations. Out of the total ﬁnancial assets of Rs. 3,492 million (2024: Rs. 2,942 million) ﬁnancial
+ assets which are subject to credit risk amount to Rs. 3,492 million (2024: Rs. 2,942 million).
+
+ Credit risk represents the ﬁnancial loss that would be recognized at the reporting date if the counterparties fail
+ completely to perform as contracted / fail to discharge an obligation / commitment that it has entered into
+ with the Group. Concentration of credit risk arises when a number of counterparties are engaged in similar
+ business activities, or have similar economic features that would cause their ability to meet contractual
+ obligations to be similarly aﬀected by changes in economic, political or other conditions. Concentration of
+ credit risk indicates the relative sensitivity of a Group’s performance to developments aﬀecting a particular
+ industry.
+
+ 2025 2024
+ (Rupees in thousand)
+
+ Long term loans - secured 15,392 31,952
+ Long term deposits 42,975 33,319
+ Trade debts - unsecured 2,785,490 2,602,977
+ Long term investment - FVOCI 51,437 25,174
+ Trade deposits 35,171 22,209
+ Other receivables
+ - Receivable from related parties 33,296 2,512
+ - LC Margin 18,236 22,848
+ - Others 85,235 13,891
+ 136,767 39,251
+ Short term investment - secured 91,000 121,000
+ Bank balances 295,807 66,310
+ 3,454,039 2,942,192
+----
+| 225
+
+
+ 2025 2024
+ (Number of persons)
+52 NUMBER OF EMPLOYEES
+
+ The Group has employed following number of persons:
+ - Factory employees 80 79
+ - Head oﬃce and regional employees 278 262
+ 358 341
+
+ - Average number of employees 233 374
+ - Average number of factory employees 80 87
+
+53 PROVIDENT FUND RELATED DISCLOSURES
+
+ The Parent Company operates funded contributory provident fund scheme for all its permanent and eligible
+ employees. The following information is based on the un-audited ﬁnancial statements of the provident fund:
+
+ (Unaudited) (Unaudited)
+ June 30, June 30,
+ 2025 2024
+ (Rupees in thousands)
+
+ Size of the fund 339,893 324,133
+ Cost of investments made 232,380 190,468
+ Percentage of investments - (% of total assets) 68% 59%
+ Fair value of investments 334,650 321,676
+
+53.1 The break-up of investments is as follows:
+ 2025 2024
+ Rupees in Rupees in
+ %age %age
+ thousands thousands
+ Investment in debt collective investment scheme - 0% - 0%
+ Investment in money market collective investment scheme 66,274 20% 54,739 16%
+ Investment in equity collective investment scheme - 0% - 0%
+ Bank balances 70,688 21% 69,424 22%
+ Certiﬁcate of deposits 106,557 32% 111,797 35%
+ Term deposit receipts 91,131 27% 85,716 27%
+ 334,650 100% 321,676 100%
+
+ The investments out of provident fund as at June 30, 2025 have been made in accordance with the
+ requirements of section 218 of the Companies Act, 2017.
+
+ 2025 2024
+ (Liters in thousand)
+54 PRODUCTION CAPACITY
+
+ Actual production 43,195 40,771
+
+
+ The capacity of the plant is indeterminable because it is a multi product plant involving varying processes of
+ manufacturing. Actual production includes resin production of 17.28 million liters (2024: 15.43 million liters)
+ which is used in the manufacture of the ﬁnal product.

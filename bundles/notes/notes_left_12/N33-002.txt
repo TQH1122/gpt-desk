@@ -1,0 +1,160 @@
+Label: N33-002
+Company: Bunnys Limited
+Report year (YEAR): 2006
+
+BALANCE SHEET AS AT JUNE 30, 2006
+===================================================================================
+ 2006 2005
+ Notes Rupees Rupees
+===================================================================================
+SHARE CAPITAL AND RESERVES
+AUTHORISED CAPITAL:
+4,000,000 (2005: 4,000,000) ordinary shares
+ of Rs 10/- each 40,000,000 40,000,000
+Issued, subscribed and paid-up capital 3 21,595,860 21,595,860
+Reserves 4 399,305 399,305
+Accumulated loss (22,444,277) (5,051,514)
+ (449,112) 16,943,651
+Surplus on revaluation
+ of property, plant and equipment 5 54,142,499 56,831,804
+NON-CURRENT LIABILITIES:
+Long term loans 6 75,324,248 102,818,394
+Deferred liabilities 7 7,214,901 10,688,813
+CURRENT LIABILITIES:
+Short term finances 8 98,433,629 92,380,611
+Current portion of long term liabilities 9 24,000,000 21,615,762
+Creditors, accrued and other liabilities 10 52,486 308 52412 682
+Taxation 2,509,468 1,479,742
+ 177,429,405 167,888,797
+Contingencies and commitments 11
+ 313,661,941 355,171,459
+FIXED ASSETS:
+Property, plant and equipment 12 101,705,935 109,471,146
+Long term deposits 13 332,330 332,330
+CURRENT ASSETS:
+Stores and spares 14 4,511,365 4,572,520
+Stock in trade 15 152,871,016 171,625,727
+Trade debts 16 47,702,764 63,594,913
+Loans and advances 17 1,417,763 1,504,245
+Trade deposits and short term prepayment 18 336,531 231,191
+Other receivables 19 4,123,859 3,216,360
+Cash and bank balances 20 660,378 623,027
+ 211,623,676 245,367,983
+ 313,661,941 355,171,459
+===================================================================================
+
+===================================================================================
+----
+NOTES TO THE ACCOUNTS FOR THE YEAR ENDED JUNE 30, 2006
+1. STATUS AND ACTIVITIES
+
+Moonlite (Pak) Limited was incorporated in Pakistan as a Public Limited Company and is quoted on Karachi Stock Exchange.
+
+The registered office of the company is situated at F-120 Hub River Road, S.I.T.E., Karachi.
+
+The company is engaged in the manufacturing of woollen yarn, acrylic blanket, synthetic tufted carpets and allied cotton synthetic products.
+2. SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES
+
+2.1. BASIS OF MEASUREMENT
+
+These accounts have been prepared under the historical cost convention, except for factory building, which is stated at fair value.
+
+2.2. STATEMENT OF COMPLIANCE
+
+These financial statements have been prepared in accordance with approved accounting standards as applicable in Pakistan and the requirements of the Companies Ordinance, 1984.
+
+Approved accounting standards comprise of such International Accounting Standards as notified under the provisions of the Companies Ordinance, 1984.
+
+Wherever, the requirements of the Companies Ordinance, 1984 or directives issued by the Securities and Exchange Commission of Pakistan differ with the requirements of these standards, the requirements of the Companies Ordinance 1984 or the requirements of the said directives take precedence.
+
+New Accounting Standards and IFRIC Interpretations that are not yet effective
+
+The following standards.
+
+amendments and interpretations of approved accounting standards are only effective for accounting periods beginning on or after July 1, 2006 and are not expected to have a significant effect on company's financial statements or not relevant to the company.
+
+ -- Amendment to IAS 1 Presentation to Financial Statements Capital Disclosures.
+
+ -- IAS 19 (Amendments) - Employee Benefits contractual agreement between the multi employer plan and defined benefit plan disclosures.
+
+ -- IAS 39 (Amendments) Cash Flow Fledge Accounting Forecast intergroup Transactions.
+
+ -- IAS 39 (Amendments) The Fair Vale Option.
+
+ -- IAS 21 (Amendments) The Effects of Changes in Foreign Exchange Rates; net investment in foreign operation.
+
+ -- IFRIC 4 Determining whether an Agreement contains a Lease.
+
+ -- IFRIC 5 Rights to interests arising from Decommissioning, Restoration and Environmental Rehabilitation.
+
+ -- IFRIC 6 Liabilities arising from Participating in a specific market Waste Electrical and Electronic.
+
+ -- IFRIC 9 Reassessment of Embedded Derivatives.
+
+ -- IFRIC 10 Interim Financial Reporting and Impairment.
+
+Adoption of the above amendments may only impact the extent of disclosures presented in the financial statements.
+
+2.3. FOREIGN CURRENCIES
+
+Foreign currency transactions are translated into Pak rupees at the rate of exchange prevailing on the dale of each transaction.
+
+Monetary Assets and liabilities denominated in foreign currencies are translated into Pak rupees at the official rate of exchange ruling on the balance sheet date.
+
+Exchange difference are included in Profit/(Loss) currently.
+
+2.4. STAFF RETIREMENT BENEFIT
+
+The company operates a defined contribution scheme, "Recognised Provident fund" for all its regular permanent employees.
+
+Contributions are made equally by the company and the employees as per the rules of the Fund.
+
+2.5. BORROWING COSTS
+
+Borrowing costs are recognised as an expense in the year in which they are incurred, except those that arc directly attributable to the acquisition, construction and production of qualifying assets.
+
+2.6. TAXATION
+
+ Current
+
+Provision of current taxation is based on the taxable income at current rate after taking into account tax credits, rebates and exemptions available, if any or half percent of the turnover, whichever is higher.
+
+ Deferred
+
+Deferred tax is provided using the balance sheet liability method, providing for temporary differences between the carrying amount of assets and liabilities for financial reporting purposes and amounts used for taxation purpose.
+
+The company continue to supply woollen yarn mainly to exporters.
+
+It has accordingly decided that effective next financial year, it shall supply be doing so as an indirect exporter and such sales will fall under final tax regime under Section 154 of the Income Tax Ordinance, 2001.
+
+The management has therefore, decided not to make further provision for deferred taxation on the surplus on revaluation of fixed assets (refer note 5) as no temporary difference shall arise as result of the above.
+
+2.7. PROVISIONS
+
+Provision are recognised in the balance sheet when the company has a legal or constructive obligation as a result of past event and it is probable that an outflow of resources embodying economic benefits will be required to settle the obligation and a reliable estimate can be made of the amount of obligation.
+
+2.8. PROPERTY, PLANT AND EQUIPMENT
+
+ Operating Assets
+
+These are stated at cost/revalued less accumulated depreciation except lease hold land which is stated at cost.
+
+Addition to fixed assets is depreciated for full quarter irrespective of date of purchase.
+
+No depreciation is charged on fixed assets in the year of their disposal.
+
+Depreciation is charged to income applying the reducing balance method at the rates specified in operating assets note.
+
+Normal repairs and maintenance are charged to income as and when incurred. Major renewals and improvements are capitalised.
+
+Gain and losses on disposal of operating assets are included in Profit/(loss) currently.
+
+The carrying values of tangible fixed assets are reviewed for impairment when events or changes in circumstances indicate the carrying value may both be recoverable.
+
+If any such indication exist and where the carrying values exceed the estimated recoverable amount, the assets or cash generating units are written down to their recoverable amount.
+
+The recoverable amount of tangible fixed assets is greater of net selling price and value in use.
+
+ Change in Accounting Estimate
+
+The valuer appointed for revaluation also determined the remaini

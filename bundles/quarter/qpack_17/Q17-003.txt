@@ -1,0 +1,37 @@
+Label: Q17-003
+
+FILE r.pdf pages=247 ocr=False consolidated_statements=True
+===== PLC page 145 =====
+CONSOLIDATED STATEMENT OF
+PROFIT OR LOSS
+FOR THE YEAR ENDED JUNE 30, 2026
+Rupees   Note   2026   2025
+Gross sales		   90,921,567,527   102,279,112,016
+Sales tax		   (12,889,669,943)   (13,233,604,654)
+Net sales before commission 31.   78,031,897,584   89,045,507,362
+Commission		   (73,695,325)   (66,039,032)
+Net sales		   77,958,202,259   88,979,468,330
+Cost of sales   32. (69,261,358,640)  (80,887,405,032)
+GROSS PROFIT		   8,696,843,619   8,092,063,298
+Sales and marketing expenses   33.  (239,266,966)   (227,763,159)
+Administrative expenses   34.  (1,216,978,355)   (929,613,884)
+Other charges   35.   (272,404,177)   (150,104,024)
+Allowance for expected credit losses - charge / reversal 10.   (103,054,020)   22,558,982
+Other income   36.   188,642,907   84,855,450
+Finance cost   37. (3,753,673,435)   (5,648,022,831)
+				   (5,396,734,046)   (6,848,089,466)
+PROFIT BEFORE LEVIES AND TAXATION		   3,300,109,573   1,243,973,832
+Levies   38.   (89,232,077)   482,232,687
+PROFIT BEFORE TAXATION		   3,210,877,496   1,726,206,519
+Taxation   39.   (1,017,195,675)   (873,981,826)
+PROFIT FOR THE YEAR		   2,193,681,821   852,224,693
+SHARE OF PROFIT / (LOSS) FOR THE YEAR ATTRIBUTABLE TO:
+  - Owners of the holding company		   2,192,828,169   854,213,833
+  - Non-controlling interest		   853,652   (1,989,140)
+			   2,193,681,821   852,224,693
+EARNINGS PER SHARE - BASIC AND DILUTED   40.   5.95   2.50
+The annexed notes from 1 to 54 form an integral part of these consolidated financial statements.
+   Khurram Javaid   Muhammad Zafar Iqbal   Jamshed Iqbal
+   Chief Executive Officer / Director   Chief Financial Officer   Director
+MUGHAL IRON & STEEL INDUSTRIES LIMITED   2026 Annual Report   143
+

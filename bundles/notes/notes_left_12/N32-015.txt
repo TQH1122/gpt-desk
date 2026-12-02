@@ -1,0 +1,167 @@
+Label: N32-015
+Company: TPL Life Insurance Limited
+Report year (YEAR): 2006
+
+Dar-es-Salam Textile Mills Ltd - 2006
+
+
+
+Dar-es-Salam Textile Mills Ltd - 2006
+
+
+BALANCE SHEET AS AT JUNE 30, 2006====================================================================================
+ June 30, June 30,
+ 2006 2005
+ Note (Rupees) (Rupees)
+====================================================================================
+NON CURRENT ASSETS
+FIXED ASSETS
+Property, Plant and Equipment 6 475,956,408 307,165,993
+Capital Work in Progress 7 - 183,716,438
+ 475,956,408 490,882,431
+LONG TERM DEPOSITS 8 4,968,785 4,334,685
+CURRENT ASSETS
+Stores & Spares 9 12,908,278 10,384,269
+Stock in Trade 10 116,355,254 126,472,217
+Trade Debtors 11 52,267,852 46,523,053
+Advances, Deposits, Prepayments
+& Other Receivables 12 30,218,576 53,496,904
+Cash & Bank Balances 13 1,079,576 30,103,824
+ 212,889,536 266,980,267
+CURRENT LIABILITIES
+Short Term Finance - Secured 14 186,364,900 254,245,927
+Current Portion of Long Term Loans 19 33,333,334 33,333,334
+Current Portion of Liabilities Against
+Assets Subject to Finance Lease 20 14,624,190 15,551,218
+Trade & Other Payables 15 30,394,639 34,895,402
+Provision for Taxation 16 7,422,293 11,820,269
+Mark up Payable 17 11,213,616 6,065,094
+ 283,352,972 355,911,244
+TOTAL ASSETS LESS CURRENT LIABILITIES 410,461,757 406,286,139
+NON CURRENT LIABILITIES
+Sponsors' Loan 18 20,000,000 20,000,000
+Long Term Loans - Secured 19 150,000,000 121,666,666
+Liabilities Against
+ Assets Subject to Finance Lease 20 52,998,667 60,093,317
+Long Term Deposits 21 1,510,000 1,510,000
+Deferred Liabilities
+Staff Retirement Gratuity 22 1,027,518 983,273
+Deferred Income 345,995
+Deferred Tax Liability 23 4,963,992 5,246,265
+ 230,846,172 209,499,521
+CONTINGENCIES & COMMITMENTS 24 - -
+NET WORTH 179,615,585 196,786,618
+REPRESENTED BY:
+SHARE CAPITAL AND RESERVES
+Authorized Share Capital
+15,000,000 Ordinary Shares (2005: 15,000,000
+Ordinary Shares) of Rs. 10/- each 150,000,000 150,000,000
+Share Capital 25 80,000,000 80,000,000
+Accumulated Loss (19,122,000) (6,990,631)
+ 60,878,000 73,009,369
+SURPLUS ON REVALUATION OF FIXED ASSETS 26 118,737,585 123,777,249
+ 179,615,585 196,786,618
+====================================================================================
+PROHT & LOSS ACCOUNT FOR THE YEAR ENDED JUNE 30, 2006====================================================================================
+ Year Nine Months
+ Ended Ended
+ June 30, June 30,
+ 2006 2005
+ Notes (Rupees) (Rupees)
+====================================================================================
+SALES 27 689,889,946 469,557,266
+COST OF SALES 28 613,440,870 403,322,896
+GROSS PROFIT 76,449,076 66,234,370
+OPERATING EXPENSES
+Administrative Expenses 29 25,161,699 16,421,869
+Distribution Cost 30 14,962,096 13,425,430
+ 40,123,795 29,847,299
+OPERATING PROFIT 36,325,281 36,387,071
+FINANCIAL CHARGES 31 56,679,901 20,942,971
+OTHER INCOME 32 1,018,304 598,973
+OTHER CHARGES 33 (128,459) (9,400)
+ (19,464,775) 16,033,673
+WORKERS' PROFIT PARTICIPATION FUND - 801,684
+PROFIT/(LOSS) BEFORE TAXATION (19,464,775) 15,231,989
+TAXATION 34 (3,087,489) 5,314,229
+PROFIT/(LOSS) AFTER TAXATION (16,377,286) 9,917,760
+EARNINGS PER SHARE 35 (2.05) 1.24
+====================================================================================
+CASH FLOW STATEMENT FOR THE YEAR ENDED JUNE 30, 2006====================================================================================
+ Year Nine Months
+ Ended Ended
+ June 30, June 30,
+ 2006 2005
+ (Rupees) (Rupees)
+====================================================================================
+----
+NOTES TO THE FINANCIAL STATEMENTS FOR THE YEAR ENDED JUNE 30, 2006
+
+1. COMPANY AND ITS OPERATIONS
+
+Dar Es Salaam Textile Mills Limited is a public limited company incorporated in Pakistan on September 28, 1989 under the Companies Ordinance, 1984. The Company is listed on Karachi and Lahore Stock Exchanges. The registered office of the Company is situated at 2- Main Gulberg, Lahore. The principal activity of the Company is to manufacture and sale of yarn.
+2. STATEMENT OF COMPLIANCE
+
+These financial statements have been prepared in accordance with approved accounting standards as applicable In Pakistan and the requirements of the Companies Ordinance, 1984. Approved Accounting Standards comprise of such International Accounting Standards as notified under the provisions of the Companies Ordinance, 1984.
+
+Wherever, the requirements of the Companies Ordinance, 1984 or the directives issued by the Securities and Exchange Commission of Pakistan differ with the requirements of these standards, the requirements of the Companies Ordinance, 1984 or the requirements of the said directives take precedence.
+3. BASIS OF MEASUREMENTS
+
+These financial statements have been prepared under the historical cost convention except for recognition of certain staff retirement benefits at present value as stated in note 4.02 and revaluation of certain fixed assets referred to in 4.06.
+
+The preparation of financial statements in conformity with approved accounting standards requires the use of certain critical accounting estimates. It also requires management to exercise its judgment in the process of applying the Company's accounting policies. Estimates and judgments are continually evaluated and are based on historical experience, including expectations of future events that are believed to be reasonable under the circumstances. The area involving a higher degree of judgments or complexity or areas where assumptions and estimates are significant to the financial statements are as follows:
+
+ a.
+
+Property, Plant & Equipment-(Note 5 & Note 6)
+
+ b.
+
+Taxation-(Note 34)
+
+ c.
+
+Defined Benefit Plan-(Note 22)
+4. PRINCIPAL ACCOUNTING POLICIES
+
+4.1. Borrowings
+
+Loans and borrowings are recorded at the proceeds received. Financial charges are accounted for on an accrual basis and included in markup payable.
+
+All markups, interest and other charges on long term and short term borrowings are charged to profit in the period in which they are incurred except as stated in note 4.12.
+
+Exchange gain or loss arising in respect of foreign currency is covered under provision of SBP FE. Circular No 25 dated 20th June 1998.
+4.2. Staff Retirement Benefits
+
+4.2.1. Defined Contribution Plan
+
+The Company has an approved contributory Provident Fund Scheme for its employees. The Company and the employees both make monthly equal contribution as per Provident Fund Rules.
+4.2.2. Defined Benefit Plan
+
+The company also operates a funded gratuity scheme applicable to the executives and those employees not opting for provident fund scheme. Provision is made on the basis of actuarial valuation. The most recent actuarial valuation was carried out for the year ended June 30, 2000.
+
+Actuarial gain and losses are recognized in accordance within the limit set by IAS-19.
+4.3. Trade and Other Payables
+
+Liabilities for trade and other payables are carried at cost, which is the fair value of the consideration to be paid in future for goods and services received whether or not billed to the company.
+4.4. Provisions
+
+Provision is recognized in the balance sheet when the company has a legal or constructive obligation as a result of past event, and it is probable that an outflow of resource embodying economic benefit will be required to seffle the obligation and a reliable estimate can be made of the amount of obligation.
+4.5. Contingencies & Commitments
+
+Contingencies and commitments are recognized only when they become due.
+4.6. Tangible Fixed Assets, Depreciation and impairment
+
+ 4.6.1. Operating Fixed Assets
+
+Freehold Land and Buildings as on June 30. 2005 were revalued by an independent valuer as of that date and are shown at revalued amount less accumulated depreciation on Buildings. All other operating fixed assets have been stated at cost less accumulated depreciation and any identified impairment loss.
+
+Increases in the carrying amount arising on revaluation of fixed assets are credited to surplus on revaluation of fixed assets. Decreases that offset previous increases of the same assets are charged against this surplus, all other decreases are charged to income. Each year the difference between depreciation based on revalued carrying amount of the asset (the depreciation charged to the income) and depreciation based on the assets' original cost is transferred from surplus on revaluation of fixed assets to unappropriated profit. All transfers to/from surplus on revaluation of fixed assets are net of applicable deferred income taxes.
+
+Cost of assets includes purchase price and other incidental expenses incurred up to the date of operation.
+
+Depreciation is calculated on reducing balance method at the rates specified in Note 6 to the financial statements. Depreciation on additions is charged from the date when the asset is available for use and on deletions upto the date when the assets is derecognized.
+
+The carrying amount of the Companys assets are reviewed at each balance sheet date to determine whether there is any indication of impairment / reversal of previous impairment. If such indication exists, the recoverable amount is estimated and loss / reversal of previous loss are recognized. Impairment loss or its reversal, if any, is charged to the income. Where an impairment loss is recognized the depreciation charge is adjusted in the future periods to allocate the asset's revised carrying amount over its estimated useful life.
+
+Maintenance and normal repairs are charged to income as and when incurred while major repairs and improvements are capitalized

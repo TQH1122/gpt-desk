@@ -1,0 +1,717 @@
+Label: N04-008
+Company: Pakistan Aluminium Beverage Cans Limited
+Report year (YEAR): 2025
+
+DIRECTORS’ REPORT
+The Directors of the Pakistan Aluminium Beverage Cans Limited (the "Company") are pleased to submit the annual report along with
+audited financial statements of your Company for the year ended December 31,2025.
+
+Business Performance Review
+Pakistan Aluminium Beverage Cans Limited (PABC) has established itself as the leading manufacturer of aluminium beverage cans
+in Pakistan. Since commencing operations in December 2014, the Company has strategically contributed to import substitution and
+exports of beverage cans. With an annual rated capacity of 1,300 million cans, PABC remains the only domestic manufacturer and
+exporter of aluminium beverage cans.
+
+Despite ongoing economic and geopolitical challenges, particularly the prolonged closure of the Afghan border, the Company
+delivered steady growth during the year ended December 31, 2025. Net sales increased by Rs. 924.64 million, reaching Rs. 23.99
+billion, representing a 4% increase compared to the prior year. The slowdown in sales growth is attributable to the suspension of
+trade with Afghanistan and Central Asian markets, specifically during the last quarter. Domestic demand improved by 10% compared
+to the previous year, though overall demand remains below the market's potential with consumption per capita below that of
+comparable regions.
+
+Earnings per Share (EPS) were Rs. 14.44, compared to Rs. 16.90 in the previous year. Gross profit margin declined to 32.65% from
+36.55%, while post-tax profit margin also decreased to 21.74% from 26.46%, reflecting the impact of PKR 1.169 billion a conservative
+approach regarding an impairment allowance recognized for slow moving stocks pertaining to Afghan and Central Asian customers.
+
+Operating within a Special Economic Zone, the Company's income is exempt from minimum taxation under the Finance Act 2025.
+As a result, no current tax provision has been recorded for 2025, consistent with the prior year. A provision for deferred taxation has
+been made to account for future tax liabilities under the Income Tax Ordinance 2001, arising from the reclassification of export
+income under the normal tax regime instead of the presumptive tax regime.
+
+The Company remains focused on navigating external pressures, including regional and global geopolitical and security risks, which
+are driving energy and commodity price volatility, and regional trade disruptions, while pursuing sustainable growth, protecting
+margins, and strengthening its position in both domestic and key export markets.
+
+Summarized Financial Results
+The operating results of the Company are summarized as follows:
+ Year Ended 31-Dec
+ Operating results 2025 2024 Variance
+ (Rupees in Mill ion) %
+
+Sales -net 23,992 23,067 4.01%
+Gross Profit 7,834 8,431 -7.09%
+Profit before Tax 5,341 6,759 -20.97%
+Less: Tax Expense 125 655 -80.92%
+Profit after Tax 5,216 6,104 -14.55%
+Earnings per share - basic and diluted (Rs.) 14.44 16.90 -14.55%
+
+
+
+
+Principal Risks and uncertainties
+The Company operates in a dynamic business environment, and a range of economic, geopolitical, and operational factors affects
+business performance and financial results. These risks are monitored closely to ensure operational resilience, protect market share,
+and safeguard financial stability.
+
+
+
+ PAKISTAN ALUMINIUM
+10 BEVERAGE CANS LIMITED
+----
+STATEMENT OF FINANCIAL POSITION
+AS AT DECEMBER 31, 2025
+
+ Note 2025 2024
+
+ --------- Rupees ---------
+
+EQUITY AND LIABILITIES
+
+Share Capital and Reserves
+ Authorised capital
+ 400,000,000 (2024: 400,000,000) ordinary shares of Rs 10 each 4,000,000,000 4,000,000,000
+
+Issued, subscribed and paid up share capital 5 3,611,082,540 3,611,082,540
+Capital reserve - share premium 6 810,040,795 810,040,795
+Unappropriated profit 17,534,713,664 12,318,531,782
+
+ 21,955,836,999 16,739,655,117
+
+Non-current liabilities
+
+Long term financing - secured 7 1,010,109,764 1,176,711,512
+Deferred tax liability 8 1,515,493,322 1,394,428,677
+
+ 2,525,603,086 2,571,140,189
+
+Current liabilities
+
+Trade and other payables 9 4,855,216,197 3,930,784,857
+Short term borrowings - secured 10 9,691,015,467 8,041,049,586
+Accrued finance cost 11 87,221,108 66,354,266
+Unclaimed dividend 369,099 502,209
+Current portion of long term financing 7 323,182,955 355,043,940
+
+ 14,957,004,826 12,393,734,858
+
+Contingencies and commitments 12 - -
+
+
+
+
+ 39,438,444,911 31,704,530,164
+
+
+
+
+ Chief Executive Officer Chief Financial Officer Director
+
+
+
+
+ PAKISTAN ALUMINIUM
+42 BEVERAGE CANS LIMITED
+----
+12. CONTINGENCIES AND COMMITMENTS
+
+12.1 Contingencies
+
+ i) The Company had filed an appeal in respect of amended order under section 122(5A) of the Income Tax
+ Ordinance, 2001 for tax year 2020 in which the Inland Revenue Department of Federal Board of Revenue (FBR)
+ had determined a liability of Rs, 67,820,322, however, the Commissioner Inland Revenue (Appeals) through its
+ order dated March 21, 2023 confirmed the amended assessment order. Therefore, the Company filed an appeal
+ dated April 05, 2023 against the impugned order before Appellate Tribunal Inland Revenue Department Islamabad
+ (ATIR) and ATIR Islamabad decided the appeal in favor of the Company and deleted the demand raised in
+ assessment order through order of ATIR dated May 18, 2023. There after FBR filed a miscellaneous application
+ dated October 13, 2023 against the order of ATIR against which has also been decided in favor of the Company
+ during the year. Pending the final outcome of the petition as mentioned in note 12.1 (iii) and considering the
+ options available with FBR for taking of the matter at appellate forums, the Company , as a matter of prudence,
+ has maintained the provision in respect of the said liability already made in the financial statements.
+
+ ii) The Company has filed a petition dated December 3, 2022, against the chargeability of minimum tax under
+ section 113 of the Ordinance as the Company is operating in a special economic zone so its income is exempt
+ from taxes under section 37(b) of Special Economic Zone Act 2012 which is pending for decision of the Court.
+ The Company expect the favorable outcome as the matter has also been decided in the Company's favor for
+ the tax year 2020 by the Appellate Tribunal Inland Revenue as mentioned above in note 12.1(ii), however as a
+ matter of prudence provision in respect of minimum tax has been made in the financial statements of Rs 163.617
+ million for the year ended December 31, 2022 and of Rs. 303.186 million December 31, 2023.
+
+12.2 Guarantees
+ i) The banks have issued the following guarantees on the Company's behalf in favour of:
+
+ - Director, Excise and Taxation, Karachi under direction of Sindh high Court in respect of suit filed for levy of
+ infrastructure cess amounting to Rs. 962.590 million (2024: Rs 532.08 million).
+ - Faisalabad Electric Supply Company, Sui Northern Gas Pipe Lines Ltd and others aggregating to Rs 14.274
+ million, Rs. 12.548 million and Rs 2 million (2024: Rs 14.274 million, 12.548 million and Rs 2 million)
+ respectively.
+ - These guarantees are secured against lien over term deposits receipts as disclosed in note 21.1.
+
+ ii) Post dated cheques issued to Collector of Customs for custom duties on imports amounting to Rs 3,817.563
+ million (2024: Rs 2,828.99 million).
+
+12.3 Commitments
+ i) Letters of credit for capital expenditure amounting to Rs. Nil (2024: Rs Nil).
+
+ ii) Letter of credits (LCs) other than for capital expenditure amounting to Rs. 1,773.246 million (2024: Rs 1,461.459
+ million).
+
+ iii) The Company has commitment in respect of short term lease rentals against properties amounting to Rs 5.275
+ million (2024: Rs 1.275 million).
+
+ Note 2025 2024
+ --------- Rupees ---------
+13. PROPERTY, PLANT AND EQUIPMENT
+
+ Operating fixed assets 13.1 7,226,445,884 7,235,880,903
+ Capital work in progress 13.2 - 112,801,677
+
+ 7,226,445,884 7,348,682,580
+
+
+
+
+ PAKISTAN ALUMINIUM
+60 BEVERAGE CANS LIMITED
+----
+Note 2025 2024
+ --------- Rupees ---------
+14.1 The reconciliation of net book value is as follows:
+
+ Opening net book value - -
+ Addition during the year 10,389,903 -
+ Amortization charge 14.3 (1,731,739) -
+
+ Closing net book value 8,658,164 -
+
+ Amortization rate % per annum - straight line basis 33.33% 33.33%
+
+14.2 Cost of intangible assets includes cost of Rs. 23.403 million in respect of business management software which has been
+ fully amortised in accordance with the Company's policy, the software is still in Company's use.
+
+14.3 This represents amortization of cost of software being used in production, said amortization has been charged to cost of
+ sales.
+
+ Note 2025 2024
+ --------- Rupees ---------
+15. LONG TERM INVESTMENT
+
+ At amortised Cost
+ Term Finance Certificate 15.1 1,602,111,493 99,880,000
+
+15.1 Details of investment in Term finance certificate as under:
+
+
+
+ Soneri Bank Limited (Note 15.2) United Bank Limited (Note 15.3) Total
+ 2025 2024 2025 2024 2025 2024
+ ---------------- Rupees in. '000 ----------------
+ Opening balance 99,920,000 99,960,000 - - 99,920,000 99,960,000
+ Addition during the year - - 1,501,995,000 - 1,501,995,000 -
+ Redemption during the year (40,000) (40,000) - - (40,000) (40,000)
+ Amortization during the year - - 276,493 - 276,493 -
+ Closing balance 99,880,000 99,920,000 1,502,271,493 - 1,602,151,493 99,920,000
+ Less - Current maturity (40,000) (40,000) - - (40,000) (40,000)
+
+ 99,840,000 99,880,000 1,502,271,493 - 1,602,111,493 99,880,000
+
+
+15.2 This represents investment in 1,000 units of Term Finance Certificates of Rs.100,000 each of Soneri Bank Limited for a
+ period of 10 years. These carry profit @ 6 months KIBOR + 1.70% for a fixed period of 10 years.
+
+15.3 This represents investment in 330,000 units of Term Finance Certificates of Rs. 5000 each of United Bank Limited for a
+ period of 25 years. These carry profit @ 12.71 per annum for a fixed period of 25 years.
+
+ 2025 2024
+ --------- Rupees ---------
+16. LONG TERM LOANS
+
+ Considered good
+ - Due from executives 1,743,027 11,010,000
+ - Due from other employees 532,000 16,000
+
+ 2,275,027 11,026,000
+ Less current portion of:
+ - Due from executives (1,576,360) (4,310,000)
+ - Due from other employees (419,200) (16,000)
+
+ (1,995,560) (4,326,000)
+
+ 279,467 6,700,000
+
+16.1 This represents loans and advances given in accordance with the term of employment and are recoverable, in monthly
+ installments. These interest free employee's loans are carried at cost since the effect of amortization is immaterial.
+
+
+ ANNUAL REPORT
+ 2025 63
+----
+Note 2025 2024
+ --------- Rupees ---------
+19.4 Expected credit loss allowance against trade debts
+
+ Balance as at January 1 7,908,614 23,244,832
+ Less: Written off during the year (2,363,964) (15,336,218)
+
+ Balance as at December 31 5,544,650 7,908,614
+
+20. ADVANCES, DEPOSITS, PREPAYMENTS AND OTHER RECEIVABLES
+
+ Advances to suppliers and others - considered good 54,036,843 104,889,637
+ Advance to staff for expenses - considered good 3,062,409 1,577,642
+ Current portion of loan to employees 16 1,995,560 4,326,000
+ Deposits - considered good 20.1 138,361,967 19,762,971
+ Prepayments 13,028,881 17,889,920
+ Sales tax refundable 119,716,179 6,853,973
+ Other receivables - considered good 7,159,368 1,083,290
+
+ 337,361,207 156,383,433
+
+20.1 This include cash margins of Rs. 135.775 million (2024: Rs 0.243 million) given for letter of guarantee and Rs. Nil (2024:
+ Rs 10.096) against letter of credits margin for raw materials and finished goods. Furthurmore this includes margin held
+ by Bank in respect of short term export finance whose proceed are realized subsequent to year end.
+
+ Note 2025 2024
+ --------- Rupees ---------
+21. SHORT TERM INVESTMENTS
+
+ Investment at amortised cost 21.1 4,501,900,000 1,671,900,000
+ Investment at fair value through Profit or loss 21.2 15,452,173,507 12,925,650,440
+
+ 19,954,073,507 14,597,550,440
+
+21.1 At amortised cost
+
+ Term Deposits Receipts 21.1.1 3,401,900,000 571,900,000
+ Pak Oman Investment Certificates 21.1.2 1,100,000,000 1,100,000,000
+
+ 4,501,900,000 1,671,900,000
+
+
+21.2 At fair value through profit or loss Mutual funds
+
+ 2025 2024 2025 2024
+
+ Units Cost Units Cost ------- Rupees -------
+ ABL-Special savings plan - VI - - 241,356,254 2,000,000,000 - 2,423,525,737
+ ABL-Special savings plan - IV 241,561,933 2,500,000,000 - - 2,590,437,705 -
+ MCB-Investment savings plan - I - - 18,502,534 2,000,000,000 - 2,055,396,588
+ JS-Fixed term munafa plan - X - - 19,051,172 1,900,000,000 - 1,917,119,483
+ JS-Fixed term munafa plan - VIII - - 30,016,002 3,000,000,000 - 3,241,428,059
+ JS-Fixed term munafa plan - IX - - 30,802,628 3,000,000,000 - 3,288,180,573
+ JS-Fixed term munafa plan - XIV 54,092,108 5,295,451,826 - - 5,854,388,881 -
+ JS-Fixed term munafa plan - XVIII 40,752,387 4,071,765,705 - - 4,289,188,766 -
+ JS-Government securities fund 4,571,850 516,566,278 - - 539,295,439 -
+ UBL-Fixed return plan - IV 20,741,118 2,000,000,000 - - 2,178,862,716 -
+
+ 15,452,173,507 12,925,650,440
+
+
+21.1.1 This represents investments in various one month to one year Term Deposit Receipts (TDR) amounting to Rs. 3,401.9
+ million (2024: Rs 571.9 million) of different financial institutions, which bear markup ranging from 4% to 19.9% (2024:
+ 4% to 22%) per annum. This includes TDRs of Rs. 901.9 million (2024: 541.9) which are marked lien against bank guarantees
+ issued by banks on behalf of the Company.
+
+21.1.2 This represents investments in Pak Oman investment Certificates as a deposits for the period of one year which carry
+ markup at the rate of 11% to 14.75% (2024: 13% to 21.5%) per annum.
+
+
+
+
+ ANNUAL REPORT
+ 2025 65
+----
+Note 2025 2024
+ --------- Rupees ---------
+27. OTHER INCOME
+
+ Income from financial assets:
+ - Profit on term finance certificate 119,042,745 60,085,704
+ - Profit on Term deposit receipts 161,667,655 363,343,461
+ - Profit on saving accounts 139,595,345 502,746,378
+ - Dividend income from mutual fund 1,322,124,852 515,835,381
+ - Capital gain on investment of mutual fund 23,601,720 92,523,524
+ - Capital gain on disposal of shares of listed companies 4,363,237 -
+ - Unrealized gain on remeasurement of investment in mutual fund 354,251,468 517,420,029
+
+ 2,124,647,022 2,051,954,477
+ Income from non-financial assets:
+ - Rebate and other claims 43,859,595 -
+ - Insurance claim received 45,753,747 26,317,634
+
+ 2,214,260,364 2,078,272,111
+ Others:
+ - Exchange gain - net - 18,482,568
+ - Liabilities written back 100,105,787 97,627,978
+ - Warehouse income 1,804,173 -
+
+ 101,909,960 116,110,546
+
+ 2,316,170,324 2,194,382,657
+
+28. OTHER EXPENSES
+
+ Worker's profit participation fund 9.7 286,885,677 362,991,358
+ Worker's welfare fund 9.8 109,016,557 137,936,716
+ Exchange loss - net 28,732,199 -
+ Donations 28.1 94,793,259 89,206,165
+ Loan and advances written off 4,628,325 6,945,594
+ Loss on disposal of property, plant and equipment - net 13.1.3 1,195,797 -
+ Capital work in progress written off 13.2.1 - 7,974,720
+ Impairment allowance for stock in trade 18.1 1,169,872,100 2,639,041
+ Provision slow moving stores and spare parts 17.1 6,139,110 3,279,059
+
+ 1,701,263,024 610,972,653
+
+28.1 Donations
+
+ Saylani Welfare Trust 2,546,000 2,691,000
+ Patient Aid Foundation (PAF) -JPMC 55,616,004 59,529,335
+ The Citizens Foundation 13,858,330 8,333,330
+ Sina Health, Education & Welfare Trust 7,162,925 5,593,000
+ Agha Khan 1,000,000 1,000,000
+ Patel Hospital 4,000,000 4,000,000
+ SIUT- Karachi 2,000,000 2,780,000
+ Sunridge Foods (for Wheat Distribution to poor people) 1,590,000 1,337,500
+ International trading business - 3,067,000
+ Al Umeed Rehabilitation Association 250,000 -
+ Karachi Relief Trust 1,500,000 -
+ Professional Education Foundation 500,000 -
+ The Hunar Foundation 3,300,000 -
+ Others (less than 10% of total donation to any individuals) 1,470,000 875,000
+
+ 94,793,259 89,206,165
+
+
+28.1.1 None of the directors or their spouses have any interest in any of the above donee.
+
+
+
+
+ PAKISTAN ALUMINIUM
+68 BEVERAGE CANS LIMITED
+----
+34 REMUNERATION OF CHIEF EXECUTIVE, DIRECTORS AND EXECUTIVES
+
+
+
+
+ 2025 2024
+34.1 The details of directors' fee is as follows: --------- Rupees ---------
+
+ Simon Michael Gwyn Jennings 21,113,128 20,910,313
+ Zain Ashraf Mukaty - 24,000,000
+ Azam Sakrani 46,924,110 21,846,036
+ Ahmed Ashraf Mukaty 14,000,000 -
+
+ 82,037,238 66,756,349
+
+35. TRANSACTIONS WITH RELATED PARTIES
+
+ Related parties comprise companies with common directors, retirement benefit funds, directors and key management
+ personnel. Transactions with related parties are carried out on mutually agreed terms and conditions. Details of transactions
+ with related parties during the period, are as follows;
+ 2025 2024
+ Name of the related party Relationship Nature of transactions --------- Rupees ---------
+
+ Pakistan Aluminium Beverage Employees Expenses charged in respect 26,648,950 27,390,353
+ Cans Limited Employees fund of provident fund contribution
+ Provident Fund Trust
+
+ Liberty Mills Limited Common Reimbursment of shared cost 202,500,000 -
+ Directorship
+35.1 Outstanding balances of related parties and remuneration of key management personnel has been disclosed in respective
+ notes.
+
+36 FINANCIAL RISK MANAGEMENT
+
+36.1 Financial risk factors
+
+ The Company’s activities expose it to a variety of financial risks: market risk (including currency risk, price risk and interest
+ rate risk), credit risk and liquidity risk. The Company’s overall risk management program focuses on the unpredictability
+ of financial markets and seeks to minimize potential adverse effects on the Company’s financial performance.
+
+ Risk management is carried out by the Company's finance department under policies approved by the board of directors.
+ The Company's finance department evaluates and hedges financial risks. The board provides written principles for overall
+ risk management, as well as written policies covering specific areas, such as foreign exchange risk, interest rate risk,
+ credit risk, use of derivative financial instruments and non-derivative financial instruments, and investment of excess
+ liquidity.
+
+ The Company's overall risk management procedures to minimize the potential adverse effects of financial market on the
+ Company's performance are as follows:
+
+(a) Market risk
+
+ (i) Currency risk
+ Currency risk is the risk that the fair value or future cash flows of a financial instrument will fluctuate because
+ of changes in foreign exchange rates. Currency risk arises mainly from future commercial transactions and
+ recognised assets and liabilities. Foreign exchange risk arises when future commercial transactions or recognised
+ assets or liabilities are denominated in a currency that is not the Company’s functional currency.
+
+ The management uses foreign currency forwards where needed to hedge its exposure to foreign currency risk.
+ However, the company has not designated any relationship as hedge.
+
+ ANNUAL REPORT
+ 2025 71
+----
+The Company is exposed to currency risk arising primarily with respect to the US dollar (USD). Currently, the
+ Company's foreign exchange risk exposure is restricted to bank balances, deposit, trade debts, and trade and
+ other payables. The Company's exposure to currency risk is as follows:
+ 2025 2024
+ US Dollars
+ Trade debts 631,934 593,179
+ Cash and bank balances 5,556,264 4,724,831
+ Trade and other payables (1,862,934) (4,060,662)
+ Short term borrowings (5,599,287) (8,346,345)
+ (1,274,023) (7,088,997)
+
+ The following exchange rates were applicable during the year:
+
+ Rupees per USD
+ Reporting date rate 280.55 278.35
+ Average rate 281.51 278.91
+
+ Foreign currency sensitivity analysis
+ At December 31, 2025, if the Rupee had weakened / strengthened by 5% against the US dollar with all other
+ variables held constant, profit before taxation for the year would have been Rs. 17.871 million (2024: Rs 98.661
+ million) lower / higher mainly as a result of foreign exchange losses / gains on translation of US dollar-denominated
+ financial assets and liabilities.
+
+ (ii) Price risk
+ Price risk represents the risk that the fair value or future cash flows of a financial instrument will fluctuate
+ because of changes in market prices (other than those arising from interest rate risk or currency risk), whether
+ those changes are caused by factors specific to the individual financial instrument or its issuer, or factors
+ affecting all similar financial instrument traded in the market. The Company is exposed to price risk in respect
+ of investment in mutual funds amounting to Rs. 15,452.173 millions (2024: Rs. 12,925.650 million) disclosed
+ in note-21.
+
+ (iii) Price risk sensitivity analysis
+ As at December 31, 2025, if the fair value of investment had increased / decreased by 5% and all other variables
+ remain constant then it would have been effect the profit before taxation for the year Rs. 772.609 millions (2024:
+ 646.28 millions) lower / higher.
+
+ (iv) Interest rate risk
+ Interest rate risk represents the risk that the fair value or future cash flows of a financial instrument will fluctuate
+ because of changes in market interest rates. As the Company has no significant long-term interest-bearing
+ assets, the Company is substantially independent of changes in market interest rates.
+
+ The Company's interest rate risk arises from long term and short term financing, trade and other payables and
+ bank deposits. Borrowings obtained at variable rates expose the Company to cash flow interest rate risk.
+
+ At the reporting date, the interest rate profile of the Company's interest-bearing financial instruments were:
+ 2025 2024
+ Fixed rate instruments --------- Rupees ---------
+ Financial Assets
+ Long term investments 1,502,271,493 -
+ Short term investment 4,501,900,000 1,671,900,000
+ 6,004,171,493 1,671,900,000
+ Financial liabilities
+ Long term financing - secured 1,333,292,719 1,531,755,452
+ Worker's welfare fund payable 554,365,152 388,664,253
+ Short term borrowings -secured 1,567,434,014 2,327,377,894
+ 3,455,091,885 4,247,797,599
+ Net exposure 2,549,079,608 (2,575,897,599)
+ Variable rate financial instruments
+ Financial Assets
+ Long term investments 99,840,000 99,880,000
+ Short term investment 15,452,173,507 12,925,650,440
+ Bank balances - deposit accounts 688,221,214 1,373,472,825
+ 16,240,234,721 14,399,003,265
+ Financial liabilities
+ Worker's profit participation fund payable 289,758,860 371,899,545
+ Short term borrowings - secured 7,108,204,496 5,713,671,692
+ 7,397,963,356 6,085,571,237
+ Net exposure 8,842,271,365 8,313,482,028
+
+ PAKISTAN ALUMINIUM
+72 BEVERAGE CANS LIMITED
+----
+36.3 Capital risk management
+
+ The Company's objectives when managing capital are to safeguard the Company's ability to continue as a going concern
+ in order to provide returns for shareholders and benefits for other stakeholders and to maintain an optimal capital structure
+ to reduce the cost of capital. In order to maintain or adjust the capital structure, the Company may adjust the amount
+ of dividends paid to shareholders, return capital to shareholders through repurchase of shares, issue new shares or sell
+ assets to reduce debt. Consistent with others in the industry and the requirements of the lenders, the Company monitors
+ the capital structure on the basis of gearing ratio.
+
+ This ratio is calculated as debt divided by total capital. Debt is calculated as total borrowings including current and non
+ current borrowings, as disclosed in note 7 and 10 respectively. Total capital is calculated as 'equity' shown in the statement
+ of financial position plus debt. The gearing ratio as at year ended December 31, 2025 and December 31, 2024 are as
+ follows:
+ Note 2025 2024
+ --------- Rupees ---------
+
+ Debt 7 & 10 11,024,308,186 9,572,805,038
+ Total equity 21,955,836,999 16,739,655,117
+
+ Total capital 32,980,145,185 26,312,460,155
+
+
+ Gearing ratio Percentage 33% 36%
+36.3.1 Loan covenants
+
+ Under the terms of the borrowing facilities, the Company is required to comply with certain financial covenants in respect
+ of the loans referred in note 7 and note 10. The Company is in compliance with these covenants.
+
+37. FAIR VALUE MEASUREMENT
+
+37.1 Fair value of financial instruments
+
+ Fair value is the amount for which an asset could be exchanged, or liability settled, between knowledgeable willing parties
+ in an arm's length transaction. Underlying the definition of fair value is the presumption that the Company is a going
+ concern without any intention or requirement to curtail materially the scale of its operations or to undertake a transaction
+ on adverse terms. The carrying values of all financial assets and liabilities reflected in these financial statements
+ approximate their fair values. Fair value is determined on the basis of objective evidence at each reporting date.
+
+ Specific valuation techniques used to value financial instruments include:
+
+ - Quoted prices (unadjusted) in active markets for identical assets or liabilities (level 1).
+ - Inputs other than quoted prices included within level 1 that are observable for the asset or liability, either directly
+ (that is, as prices) or indirectly (that is, derived from prices) (level 2).
+ - Inputs for the asset or liability that are not based on observable market data (that is, unobservable inputs) (level
+ 3).
+
+ There were no transfers between levels 1 and 2 for recurring fair value measurements during the year.
+
+ The following table presents the Company’s financial and non-financial assets and liabilities that are measured at fair
+ value, including there levels in fair value hierarchy.
+ Fair value
+ Carrying
+ value Level 1 Level 2 Level 3 Total
+ --------------------------- Rupees ---------------------------
+ At December 31, 2025
+
+ Financial assets - short term
+ incestment in mutual funds 15,452,173,507 15,452,173,507 - - 15,452,173,507
+
+37.2 Valuation techniques used to determine level 1 fair values
+
+ Investment in mutual funds
+ The fair values of investment in mutual funds is derived using net assets value (NAV) of mutual funds as at year end, which
+ are also published by Mutual Funds Association of Pakistan (MUFAP).
+
+38. OPERATING SEGMENT
+
+ On the basis of its internal reporting structure, the Company considers itself to be a single reportable segment.
+
+
+ PAKISTAN ALUMINIUM
+76 BEVERAGE CANS LIMITED
+----
+38.1 Major Customers
+
+ The Company derives its revenue from a single operating segment. The revenue aggregating to Rs.15,045,956 million
+ (2024: Rs 12,325,533 million) is derived from five (2024: four) customers which is 10 percent or more of the combined
+ revenue of the entity. The sales value contributed by each of these customer is as follows:
+
+ 2025 2024
+ --------- Rupees ---------
+ - Customer 1 3,451,734,754 4,002,324,222
+ - Customer 2 3,277,584,355 3,892,264,085
+ - Customer 3 3,132,589,199 2,505,251,713
+ - Customer 4 2,681,812,760 1,925,693,418
+ - Customer 5 2,502,235,262 -
+
+ 15,045,956,330 12,325,533,438
+
+
+38.2 Information by Geographical areas
+
+ The amount of its gross revenue from foreign customers, broken down by location of customers is as follows:
+
+ 2025 2024
+ --------- Rupees ---------
+
+ Afghanistan 11,351,082,773 11,976,506,334
+ Bangladesh 711,369,154 580,491,198
+ Uzbekistan 1,515,672,755 1,634,863,183
+ Tajikistan 430,366,634 260,584,970
+ Others 6,531,577 1,861,322
+
+ 14,015,022,893 14,454,307,007
+
+38.2.1 Local revenue represents revenue from sales of goods to customers in Pakistan.
+
+38.3 All non-current assets of the Company are located in Pakistan.
+
+39. NUMBER OF EMPLOYEES
+ --------- Numbers ---------
+
+ Total employees of the Company at the year end 215 240
+
+
+ Average employees of the Company during the year 228 222
+
+40. PLANT CAPACITY AND PRODUCTION
+
+ The Company has a can line facility in Faisalabad with the ability to manufacture at a nominal initial speed rating of thirty
+ two hundred cans per minute (3,200 cpm) (2024: 3,200 cpm).
+
+ A continuous production operation at 3,200 cans (2024: 3,200 cans) per minute (cpm) will provide an annual output of
+ approximately 1.3 billion cans (2024: 1.2 billion), based on 24 hours per day for 345 days per year, allowing 20 days for
+ downtime.
+
+ During the year, 973.074 million (2024: Rs 972.114 million) cans were produced including both good cans and spoilage
+ at an average of 3,000 cpm (2024: 2,100 cpm).
+
+ Production is lower than standard capacity due the fact that actual efficiency depends on the frequency of can size
+ changes, label changes, tooling changes, maintenance practices, operator training and experience, material quality,
+ management effectiveness, cane and tooling design, process control, and sales commitments.
+
+
+
+
+ ANNUAL REPORT
+ 2025 77
+----
+CATEGORIES OF SHAREHOLDING
+AS AT DECEMBER 31, 2025
+
+Shareholders Category No. of
+ Shareholders No. of Shares Percentage
+
+SPONSORS, DIRECTORS, CEO AND CHILDREN 8 200,810,490 55.6095
+ASSOCIATED COMPANIES 3 92,160,766 25.5216
+BANKS, DFI AND NBFI 2 3,002,100 0.8314
+INSURANCE COMPANIES 2 1,144,000 0.3168
+GENERAL PUBLIC (LOCAL) 2,875 52,747,645 14.6072
+GENERAL PUBLIC (FOREIGN) 361 2,105,926 0.5832
+OTHERS 54 8,954,277 2.4797
+FOREIGN COMPANIES 1 183,050 0.0507
+
+Total 3,306 361,108,254 100.000
+
+
+
+PATTERN OF SHAREHOLDING ADDITIONAL INFORMATION
+AS AT DECEMBER 31, 2025
+Shareholders Category
+
+Sponsors, Directors, Chief Executive Officer, and their spouse and minor children
+SIMON MICHAEL GWYN JENNINGS 500 0.0001
+MR.ASAD SHAHID SOORTY 500 0.0001
+HAMIDA SALIM MUKATY 500 0.0001
+SALIM PAREKH 500 0.0001
+IRFAN ZAKARIA 500 0.0001
+ZAIN ASHRAF MUKATY 75,813,113 20.9946
+TEMOOR ASHRAF MUKATY 62,497,439 17.3071
+AHMED ASHRAF MUKATY 62,497,438 17.3071
+
+Associated Companies
+SOORTY ENTERPRISES (PVT) LTD. 72,221,651 20.0000
+LIBERTY MILLS LIMITED 4,790,000 1.3265
+LIBERTY POWER TECH LIMITED 15,149,115 4.1952
+Executives - -
+Banks, DFI's, NBFC's, Insurance Companies, Takafal and Approved Funds 4,146,100 1.1482
+
+SHAREHOLDERS HAVING 10% OR MORE SHARES
+ZAIN ASHRAF MUKATY 75,813,113 20.9946
+TEMOOR ASHRAF MUKATY 62,497,439 17.3071
+AHMED ASHRAF MUKATY 62,497,438 17.3071
+SOORTY ENTERPRISES (PVT) LTD. 72,221,651 20.0000
+
+
+
+
+ PAKISTAN ALUMINIUM
+80 BEVERAGE CANS LIMITED

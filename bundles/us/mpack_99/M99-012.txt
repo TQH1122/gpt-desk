@@ -1,0 +1,5 @@
+Label: M99-012
+Company: West Pharmaceutical Services Inc (WST)
+Filed: 2026-05-11 (statement to investors)
+
+West is committed to providing timely and transparent communication to all stakeholders regarding the recent cyberattack on its network systems. Following initial detection of an intrusion on May 4, 2026, West Pharmaceutical Services promptly implemented a series of technical and organizational measures to contain and mitigate the potential impact. This included the proactive shutdown and isolation of affected on- premise infrastructure for containment purposes, restriction of access to enterprise systems, and activation of further incident response and crisis management protocols, including notifying law enforcement. West also engaged Palo Alto Networks’ Unit 42, a leading threat intelligence and incident response team, to support the Company’s investigation, containment, and recovery efforts, in coordination with other external experts and legal counsel. The incident and the Company’s ...

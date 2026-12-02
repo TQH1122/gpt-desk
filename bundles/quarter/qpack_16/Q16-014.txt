@@ -1,0 +1,34 @@
+Label: Q16-014
+
+FILE r.pdf pages=58 ocr=False consolidated_statements=False
+===== PLS page 24 =====
+   METROPOLITAN STEEL CORPORATION LIMITED
+   STATEMENT OF PROFIT OR LOSS AND OTHER COMPERHENSIVE INCOME
+   FOR THE YEAR ENDED JUNE 30, 2026
+   2026   2025
+   Note   - - - - - Rupees in '000' - - - - -
+Revenue   24   106,908   100,747
+Cost of sales   25   (111,351)   (112,430)
+Gross loss   (4,443)   (11,683)
+Administrative expenses   26   (17,776)   (17,649)
+Selling and distribution costs   27   (24)   (76)
+   (17,800)   (17,725)
+Operating loss   (22,243)   (29,408)
+Finance cost   28   (344)   (205)
+Other Charges   29   (719)   (1,415)
+Other income   30   3,542   18,018
+Loss before income tax and minimum tax   (19,764)   (13,010)
+Levy   31   (1,336)   (1,259)
+Loss before income tax   (21,100)   (14,269)
+Income Tax   32   2,369   1,846
+Loss after income tax   (18,731)   (12,423)
+Other comprehensive income for the year
+(a) Items to be classified subsequently to the statement of profit or loss   -   -
+(b) Items that will not be reclassified subsequently to statement of profit or loss
+   - Revaluation surplus on property, plant and equipment - net   -   42,559
+Total comprehensive (loss) / income for the year   (18,731)   30,136
+Loss per share - basic and diluted (Re.)   33   (0.60)   (0.40)
+The annexed notes from 1 to 47 form an integral part of these financial statements.
+   _____________________   _____________________   __________________
+   Chief Executive Officer   Chief Financial Officer   Director
+

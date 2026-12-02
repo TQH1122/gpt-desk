@@ -1,0 +1,470 @@
+Label: N30-001
+Company: Security Papers Limited
+Report year (YEAR): 2025
+
+Risk Management
+102 Risk Management Framework
+105 Risk & Mitigation Strategy
+108 Supply Chain Risk Management & ESG
+ Commitment
+----
+Financial Statements
+
+
+
+
+ STATEMENT OF FINANCIAL POSITION
+ As at June 30, 2025
+
+ ASSETS Note 2025 2024
+ Non-current assets (Rupees in '000)
+ Property, plant and equipment 4 1,998,938 1,828,287
+ Intangible assets 5 13,520 11,991
+ Long term investments 6 3,807,752 3,425,945
+ Staff retirement benefits 16 - 90
+ 5,820,210 5,266,313
+ Current assets
+ Stores, spares and loose tools 7 391,641 299,871
+ Stock-in-trade 8 861,084 880,786
+ Trade debts - considered good 9 1,299,514 1,320,036
+ Loans, advances, prepayments and other receivables 10 51,862 137,130
+ Short term investments 11 2,722,086 2,160,504
+ Cash and bank balances 12 203,488 476,940
+ 5,529,675 5,275,267
+ TOTAL ASSETS 11,349,885 10,541,580
+ EQUITY AND LIABILITIES
+ Share Capital and Reserves
+ Authorised share capital 13.1 700,000 700,000
+
+ Issued, subscribed and paid-up capital 13.2 592,559 592,559
+ Revenue reserves
+ General reserves 7,035,181 6,246,411
+ Unappropriated profit 1,373,408 1,381,328
+ 8,408,589 7,627,739
+ Total equity 9,001,148 8,220,298
+ Non-current liabilities
+ Deferred tax liability 15 314,875 289,172
+ Staff retirement benefits 16 7,620 -
+ 322,495 289,172
+
+ Current liabilities 17 1,232,887 1,321,056
+ Trade and other payables 615,952 546,408
+ Unpaid dividend 3,523 4,762
+ Unclaimed dividend 173,880 159,884
+ Taxation - net 2,026,242 2,032,110
+ Total liabilities 2,348,737 2,321,282
+
+ Contingencies and commitments 18
+
+ TOTAL EQUITY AND LIABILITIES 11,349,885 10,541,580
+
+ The annexed notes 1 to 41 form an integral part of these financial statements.
+
+
+
+
+ Imran Qureshi Wasif Sajjad Munir Ahmed
+ Chief Executive Officer Chief financial Officer Driector
+
+
+144 SPL Annual Report 2025 SPL Annual Report 2025 145
+----
+Financial Statements
+
+
+
+
+NOTES TO THE FINANCIAL STATEMENTS NOTES TO THE FINANCIAL STATEMENTS
+For the year ended June 30, 2025 For the year ended June 30, 2025
+
+ 17.3 The Karachi Metropolitan Corporation (KMC) vide notification no. FB/DCFO/ENH-F.T-81/2001 dated May 23, 2001 changed
+ Note 2025 2024
+ the basis of charging fire tax and specified that this tax should be charged on the basis of water consumed. Previously, the
+17 TRADE AND OTHER PAYABLES (Rupees in '000) fire tax was being levied on the basis of net annual rental value of the property as part of the property tax. The Company
+ has filed a constitutional petition before the Honourable High Court of Sindh, Karachi challenging the above notification
+ Accrued expenses 318,970 238,624 which is still pending. As a matter of abundant caution and without prejudice to the Company's contention in appeal, the
+ Trade creditors 243,617 365,713 management has made provision in respect of the above tax covering the period from 2003 to 2011.
+ Withholding tax payable 131,160 116,316 17.4 This includes interest free security deposits received from various contractors / suppliers. The amount received have been
+ Payable to workers' profit participation fund 17.1 130,074 128,695 utilised for the purpose of the business in accordance with agreed terms. An amount of Rs. 0.09 million has been kept in a
+ separate bank account.
+ Sales tax payable 103,469 186,011
+ Payable to workers' welfare fund 17.2 62,515 61,317 18 CONTINGENCIES AND COMMITMENTS
+ Payable against purchase of operating fixed assets 52,954 77,349 18.1 Contingencies
+ Payable to a related party - Pakistan Security 18.1.1 Four ex-employees filed cases for claim of insurance amount of Rs. 1.12 million being retired on medical grounds. The
+ Printing Corporation (Private) Limited 38,781 13,912 affected employees filed the case before Court of Commissioner Workmen Compensation and the authority under the
+ payment of wages Act, South Division. These cases are still pending. The management is confident that the outcome of the
+ Payable to contractors 51,235 38,231 case would be in favour of the Company. Hence no provision has been made in these financial statements.
+ Provision for fire tax 17.3 37,023 37,023
+ 18.1.2 Assistant Commissioner (AC), Sindh Revenue Board (SRB) had passed an order dated August 5, 2014 raising a demand of Rs.
+ Deposits repayable on demand 17.4 12,288 13,588 4.16 million for payment of Sales tax on services for the years ended June 30, 2011, 2012 and 2013 on technical services
+ Payable to provident fund 5,366 5,571 received from M/s Sptec GmbH. AC had categorized the services under tariff heading 9823.0000 (Franchise Services). The
+ Retention money payable 2,628 4,615 Company filed an appeal before the Commissioner (Appeals) SRB who had passed an order dated February 24, 2015 and
+ upheld the order of the Assistant Commissioner. The Company had filed an appeal before Appellate Tribunal (AT) of SRB, who
+ Contract liabilities 1,554 11,426 upheld the order of AC. The Company had filed SST Reference Application before SHC against the order of AT of SRB which
+ Other liabilities 41,253 22,665 is still pending.
+ 1,232,887 1,321,056 Based on the legal advisor’s advice, the Company is confident that the outcome of the case would be in favour of the
+ Company. Accordingly, no provision has been recorded in these financial statements.
+17.1 Payable to workers' profit participation fund 18.1.3 The Company had entered into an agreement with Aquatech Infrastructures Limited (AIL) for the development of an
+ alternate source of water supply on Built, Operate and Transfer (BOT) basis on August 15, 2005 for a period of five years
+ Opening balance 128,695 2,992 from the date of commissioning. The agreement remained enforce through supplemental agreements signed in subsequent
+ Allocation for the year 24 129,653 128,695 years. Due to poor maintenance of Bores by AIL, the output of ground water reduced. AIL informed the Company to
+ discontinue the contract and was of the view that SPL should purchase the RO Plant. AIL then unilaterally decided to shut
+ Interest on workers' profit participation fund 637 467
+ down the RO plant on March 2018 and therefore, SPL took over the plant to continue its operations in accordance with
+ Payments during the year (128,911) (3,459) provisions of the agreement. SPL received letter from AIL's financier Saudi Pak Leasing Company Limited (SPLC) in which
+ 130,074 128,695 they had informed that they were the owners of the RO Plant and asked SPL not to allow AIL to dismantle the R.O. Plant.
+ AIL filed a suit before SHC against SPL for recovery of Rs. 177.88 million in respect of RO Plant. AIL moved an application to
+17.2 Payable to workers' welfare fund restrain SPL from utilising or operating the RO Plant. As the matter was under adjudication, SHC decided that this matter
+ should be referred to a mediation and accordingly, was referred to Musaliha International Centre for Arbitration and Dispute
+ Opening balance 61,317 45,878 Resolution (MICADR) but the mediation proved to be unsuccessful and the case was once again referred back to SHC for
+ adjudication. This case has now been transferred to the District & Session Court, as under the provisions of Sindh Civil
+ Provision for the year 24 48,997 48,062
+ Courts (Amendment Act) 2025, the SHC has been divested of its original jurisdiction to entertain and adjudicate all civil
+ Prior year charge 24 - (1,719) suits and hence, the District Court now has the jurisdiction to hear this case. As advised by the Company's legal counsel, the
+ Payments during the year (47,799) (30,904) next date of hearing is awaited.
+ 62,515 61,317 Based on the facts of the case and legal advisor's advice, the Company is confident that the outcome of the case would be
+ in favour of the Company. Accordingly, no provision has been recognised in these financial statements.
+ 18.1.4 The Suits No 814 and 815 have been filed by two employees of SPL for seeking
+----
+Financial Statements
+
+
+
+
+NOTES TO THE FINANCIAL STATEMENTS NOTES TO THE FINANCIAL STATEMENTS
+For the year ended June 30, 2025 For the year ended June 30, 2025
+
+ the said applications. The Court later refused to entertain such pending applications and dismissed the applications. These
+ cases are now transferred to the District & Sessions Court, as under the provisions of Sindh Civil Courts (Amendment Act) In addition to above the Company obtained the one-off international bank guarantee from Bank Al Habib Limited against
+ 2025, the SHC has been divested of its original jurisdiction to entertain and adjudicate all civil suits and hence, the District the international tender of Rs. 21.75 million (USD 0.08 million). This facility is the sub limit of running finance facility.
+ Court now has the jurisdiction to hear these cases. As advised by the Company's legal counsel, the next date of hearing is 19.2 Running finance
+ awaited.
+ The Company has a running finance facility from Bank Al Habib Limited (BAHL) amounting to Rs. 200 million (2024: Rs. 200
+ SPL's legal counsel is optimistic that, based on the merits of the case, it will be decided in favour of SPL in respect of
+ million). The arrangement from BAHL is secured by lien over PIBs/Tbills. This facility is subject to mark-up at the rate of 3
+ the financial compensation claimed by the terminated employees. Accordingly, no provision has been recognised in these
+ months average KIBOR to be determined on first working day of each calendar quarter. The facility remained unutilised as
+ financial statements.
+ at June 30, 2025.
+18.1.4 A former employee of SPL has filed a lawsuit (Suit No. 1123 of 2024) dated July 8, 2024 in the Civil Court challenging his
+ termination, which was as per simplicitor rules. The plaintiff seeks reinstatement and claims Rs. 40 million in damages. The Company has another running finance facility from National Bank of Pakistan (NBP) amounting to Rs. 75 million (2024:
+ Additionally, a stay application has been filed by the plaintiff. The Company has submitted its comments / response in this Rs 200 million) . It is the sub limit of letter of credit facility. The arrangement from NBP is secured by first pari passu
+ case and the matter is at hearing of applications stage. hypothecation charge over stores, spares, loose tools stock-in-trade and book debts of the Company and is available till
+ February 28, 2026. This facility is subject to mark-up at the rate prevailing on the last working day of each preceding month
+ Based on the facts of the case and legal advisor's advice, the Company is confident that the outcome of the case would be at the end of each calendar quarter, Karachi Inter Bank Offered Rate (KIBOR - one month) plus 125 basis points (2024: one
+ in favour of the Company. Accordingly, no provision has been recognised in these financial statements.
+ month's KIBOR plus 125 basis points). The facility remained unutilised as at June 30, 2025.
+18.1.5 Income tax contingencies are disclosed in note 26 to these financial statements.
+ 19.3 Running Musharakah
+ Note 2025 2024 The Company has arrangement of running musharakah facility of Rs. 200 million from Meezan Bank Limited (2024: Rs. 200
+18.2 Commitments (Rupees in '000) million). The arrangement is secured by first pari passu hypothecation charge created over stocks and receivables of the
+ Company in favour of the Bank till September 30, 2025. Under the musharakah arrangement, profit would be determined
+ on the basis of audited / interim accounts where provisional profit would be paid quarterly using KIBOR of first working
+ Commitments against letters of credit 18.2.1 2,836,619 143,538
+ day / first disbursement date and average musharka facility availed to calculate the target profit plus profit above ceiling
+ Capital commitments 10,015 96,731 amount, if any, would be shared with the ratio 0.001% for Meezan Bank Limited and 99.999% for Security Papers Limited on
+18.2.1 Import letters of credit the basis of annual accounts. The facility remained unutilised as at June 30, 2025.
+ The Company has facilities from the National Bank of Pakistan (NBP) relating to import letters of credit amounting to Rs.
+ Note 2025 2024
+ 200 million (2024: Rs. 200 million). The arrangement from NBP is secured by lien on documents of title of goods drawn under
+ letter of credit. The Company has utilised Rs. 0.87 million as at June 30, 2025 (2024: Rs. 30.07 million). 20 REVENUE FROM CONTRACTS WITH CUSTOMERS (Rupees in '000)
+ The Company has facilities from Bank Al Habib Limited (BAHL) relating to import letters of credit amounting to Rs. 200
+ million (2024: Rs. 200 million). The arrangement from BAHL is secured by lien documents consigned in favour of BAHL and
+ counter guarantees. The Company has utilised Rs. 98.71 million as at June 30, 2025 (2024: Rs. 112.5 million). Banknote paper 8,610,805 6,814,021
+ Non-banknote paper: 24
+ The Company has also obtained letter of credit facility from the BAHL of Euro 8.19 million for upgradation of Paper Machine
+ 2. The Company has utilised Rs 2,727.54 million as at June 30, 2025. - Commercial paper 29,179 6,038
+ - Others 647,442 1,807,785
+ The Musharakah facility from Meezan Bank Limited is also available to be used for import letter of credit amounting to Rs.
+ 200 million. This facility is the sub limit of running musharakah facility. The arrangement is secured by lien over import 676,621 1,813,823
+ documents. The Company has utilised Rs 9.49 million as at June 30, 2025 (2024: Rs. 0.98 million). 9,287,426 8,627,844
+19 BANKING FACILITIES Less: Sales tax (1,416,726) (1,316,112)
+19.1 Letter of Guarantee Facility 7,870,700 7,311,732
+ As at June 30, 2025, the Company has facilities from National Bank of Pakistan, as sub-limit of running finance facility and
+ from Bank Al Habib Limited relating to letters of guarantee as follows:
+ 2025 2024
+
+ National Bank of Bank Al Habib National Bank of Bank Al Habib
+ Pakistan Limited Pakistan Limited
+
+ ---------------- (Rupees 
+----
+Financial Statements
+
+
+
+
+NOTES TO THE FINANCIAL STATEMENTS NOTES TO THE FINANCIAL STATEMENTS
+For the year ended June 30, 2025 For the year ended June 30, 2025
+
+ 31.3 'Executive' means an employee other than the chief executive and directors, whose basic salary exceeds Rs 1,200,000
+  he following information is based on the un-audited financial statements of the Fund for the year ended June 30, 2025
+ T
+ and 2024: in a financial year.
+
+ 2025 2024
+ 32 TRANSACTIONS AND BALANCES WITH RELATED PARTIES
+ (Rupees in '000)
+ Size of the fund - net assets 608,268 632,887 Related parties comprise of associated company, directors of the Company, companies in which directors also hold
+ directorship, key management personnel and staff retirement benefit funds. Transactions and balances with related
+ parties other than those disclosed elsewhere are as follows:
+ Fair value / cost of investments made 481,386 474,977
+ ------------ Percentage ------------ Name Note Nature of relationship Nature of transaction 2025 2024
+ Investments made as a percentage of total assets 77.30% 75.05% (Rupees 000)
+ Breakup of investment 2025 2024
+ Un-audited Audited Pakistan Security Printing 32.1 Associated undertaking Sales - net 7,297,292 5,774,594
+ Investment as Investment as Corporation (Pvt) Limited Purchases 6,118 7,912
+ Investment Investment
+ Percentage of Percentage of Shared expenses
+ (Rupees in '000) (Rupees in '000)
+ size of the fund size of the fund
+ allocated to
+ Pakistan Investment Bond 408,954 84.95% 124,693 26.25% the Company 79,547 61,846
+ Treasury Bills 71,661 14.89% 349,513 73.59% Dividend paid 252,043 272,215
+ Mutual Fund 771 0.16% 771 0.16% Trade debts 1,267,916 1,220,250
+ 481,386 100.00% 474,977 100.00% Other payables 38,781 13,912
+
+31 REMUNERATION OF CHIEF EXECUTIVE, DIRECTORS AND EXECUTIVES
+ National Security Printing Common directorship Sales - net 548,679 728,861
+ The aggregate amount charged in the financial statements for the year in respect of the remuneration including certain Trade debts 27,075 95,263
+ Company (Pvt) Limited*
+ benefits to the chief executive, directors and executives of the Company are as follows:
+
+ Sumer Holdings, A.S. Director on board of Company Dividend paid 62,959 55,403
+ 2025 2024 Dividend payable 12,592 12,592
+ Non- Non-
+ Chief Chief
+ Executive Executives Executive Executives
+ Executive Executive Industrial Development & Director on board of Company Dividend payable 549,809 486,850
+ Directors Directors
+ -----------------(Rupees in '000)------------- Renovation Organisation
+ Managerial remuneration,
+ utilities, housing perquisites Ellcot Spinning Mills Limited Common directorship Purchases 103,355 147,922
+ etc. (including bonus) 51,840 - 300,167 46,743 - 226,854
+ Retirement benefits 5,478 - 20,544 2,774 - 15,207
+ Staff retirement funds 32.3 Other related party Contribution 70,803 81,112
+ Medical 2,255 - 14,864 2,153 - 10,853
+ Directors' fee - 38,000 - - 33,760 - made Payable to
+ Total 59,573 38,000 335,575 51,670 33,760 252,914 the funds - net 12,986 5,481
+ Number of persons 1 8 60 1 9 48
+ Key management personnel 32.4 Key management Remuneration and
+31.1 The Company bears the travelling expenses of chief executive, directors and executives relating to travel for official
+ benefits 226,528 180,105
+ purposes including expenses incurred in respect of attending board meetings.
+31.2 The chief executive and certain executives are provided with Company maintained car. They are also provided life and * The Pakistan Security Printing Corporation (Pvt) Limited (PSPC) has merged its subsidiary, the National Security
+ health insurance coverage. Moreover, chief executive and certain other executives are provided with accomodations Printing Company (Pvt) Limited (NSPC), into PSPC. This merger took effect at the start of business on July 1, 2025.
+ (against agreed monthly rentals). 32.1 All sales transactions with Pakistan Security Printing Corporation (Private) Limited are carried out by the Company
+ using the "Cost Plus Mark-up Method". Other expenses are reimbursements of shared expenses.
+
+
+ 182 SPL Annual Report 2025 SPL Annual Report 2025 183
+----
+Financial Statements
+
+
+
+
+NOTES TO THE FINANCIAL STATEMENTS NOTES TO THE FINANCIAL STATEMENTS
+For the year ended June 30, 2025 For the year ended June 30, 2025
+
+32.2 All other transactions are based on commercial terms and at market prices which are approved by the Board of
+ Directors. Remuneration of key management personnel are in accordance with their terms of engagements.
+32.3 Contributions to the staff retirement benefit funds are made in accordance with the terms of staff retirement benefit 34.2 Reconciliation of movements of liabilities to cash flows arising from financing Note 2025 2024
+ schemes and actuarial advice. activities
+32.4 Key management personnel are those persons having authority and responsibility for planning, directing and controlling (Rupees in '000)
+ the activities of the Company, including directors of the Company. Opening balance as at July 1 551,170 499,178
+ Note 2025 2024
+33 PRODUCTION CAPACITY (Tonnes) Dividend declared 740,699 799,956
+ Total installed capacity - on three shift basis 4,500 4,500 Lease obligation entered during the year - 4,801
+ Interest accrued on lease obligation - 2,144
+ Available installed capacity - based on available 740,699 806,901
+ three shift working days 4,453 4,453
+ Payments against lease obligations - (4,696)
+ Actual production 33.1 3,810 4,104 Interest payment - (2,176)
+ Termination of lease liabilities - (35,357)
+33.1 Actual production is in line with the customers' demand.
+ Dividend paid (672,394) (712,680)
+34 CASH GENERATED FROM OPERATIONS AND FINANCING ACTIVITIES Note 2025 2024
+ (672,394) (754,909)
+ (Rupees in '000)
+34.1 Cash generated from operations Closing balance as at June 30 619,475 551,170
+ Profit before taxation 2,413,773 2,392,158
+ Adjustments for: 35 CASH AND CASH EQUIVALENTS
+
+ Depreciation on property, plant and equipment and ROUA 4.1.1 250,308 220,862
+ Provision against staff retirement benefits 45,315 39,343 Short term investment in reverse repo transactions 949,724 365,893
+
+ Amortisation of intangible assets 5 3,780 2,795 Cash and bank balances 12 203,488 476,940
+
+ Finance costs 25 3,360 6,088 1,153,212 842,833
+
+ Raw material written off - 4,061 36 FINANCIAL RISK MANAGEMENT
+
+ Provision for slow moving stores, spares & loose tools 21 - 644 Financial risk factors and risk management framework
+
+ Mark-up on investments in Government securities 23 (756,519) (536,245) The Company finances its operations through short term borrowing and management of working capital with a view
+ to maintaining an appropriate mix between various sources of finance to minimize the risk.
+ Mark-up on bank deposits and saving accounts 23 (39,847) (42,975)
+ The Company has exposures to the following risks from its use of financial instruments:
+ Mark-up on loans to employees 23 (3) (2)
+ - Credit risk
+ Income from reverse repo transactions 23 (62,174) (350,426)
+ - Liquidity risk
+ Amortisation of discount on Pakistan Investment Bond 23 (30,410) (64,533)
+ - Market risk
+ Gain on sale of property, plant and equipment 23 (17,264) (2,388)
+ The Board of Directors has overall responsibility for the establishment and oversight of Company’s risk management
+ Gain on redemption of investments in Pakistan Investment Bond 23 - (2,158) framework. The Board is also responsible for developing and monitoring the Company's risk management policies.
+ Changes in: The Company’s overall risk management program focuses on the unpredictability of financial markets and seeks to
+ - Stores, spare parts and loose tools (91,770) (88,444) minimize potential adverse effects on the financial performance. No changes were made in the objectives, policies
+ or processes and assumptions during the year ended June 30, 2025 which are summarized below:
+ - Stock-in-trade 19,702 (84,442)
+ - Trade debts - considered good 20,522 245,358
+ - Loans, advances, prepayments and other receivables 85,268 (44,478) 36.1 Credit risk
+ - Trade and other payables (87,683) (136,065) Credit risk represents the financial loss that would be recognised at the reporting date if counterparties fail completely
+ to perform as contracted / discharge on obligation / commitment that it has entered into with the Company.
+ 1,756,358 1,559,153
+
+
+ 184 SPL Annual Report 2025 SPL Annual Report 2025 185
+----
+Sustainability Report
+
+
+
+
+ 17 17
+ Partnerships for
+ the goals
+ PARTNERSHIP FOR GOALS Partnerships for
+ the goals
+ PARTNERSHIP FOR GOALS
+ Strengthen the means of implementation and revitalize Strengthen the means of implementation and revitalize
+ Wthe Global Partnership for Sustainable Development Wthe Global Partnership for Sustainable Development
+ BUSINESS ACTION the betterment of society and the environment. Its key responsibilities include:
+
+ Corporate social Responsibility (CSR) Award 2024 conferred by National Forum for Environment • Evaluating and approving the annual CSR Plan
+ and Health NFEH Status of adoption/compliance with the Corporate Social Responsibility • Monitor CSR projects and activities as and when needed.
+ (Voluntary) Guidelines, 2013 issued by the SECP, or any other applicable regulatory framework. • Ensuring that the allocated CSR budget is effectively utilized within the financial year.
+
+ The CSR Policy of the Company encourages investments in responsible initiatives and
+ mechanisms that positively impact both society and the environment. This approach
+ reinforces SPL’s long-term contribution toward achieving the Sustainable Development Goals
+ (SDGs). Accordingly, SPL emphasizes collaboration with reputable partners who demonstrate
+ expertise and credibility in their respective areas of impact. In line with our CSR commitments,
+ contributions have been made to the following organizations:
+
+ INSTITUTION FY 2024-25 (PKR)
+ The Indus Hospital and Health Network 5,880,000.
+ Dr Ruth K.M.Pfau, Civil Hospital 2,815,000.
+ The Citizen Foundation: 2,250,000.
+ SOS children's villages: 3,174,324.
+ Others 17,676
+BUSINESS THEME
+ Grand Total 14,137,000
+ Ethics,
+Sustainability and
+ Social Impact
+ PRIORITY NO.3
+ 12
+ Responsible
+ Consumption RESPONSIBLE CONSUMPTION AND PRODUCTION
+ and Production
+ Governance Ensure sustainable consumption and production patterns
+ At SPL, Corporate social responsibility (CSR) is more than a commitment, it’s a strategy
+ approach that integrates ethical, social, and environmental considerations into our business BUSINESS THEME BUSINESS ACTION
+ operations. Our CSR initiatives reflect our belief that success is not solely measured by profits, Sustainable Consumption and Production invariably requires improved production efficiencies
+ but also by the positive impact we create in the communities we serve. Often aligned with for which the company identified opportunities in Energy Conservation and Resource
+ the concept of corporate citizenship, our approach underscores the idea that a company can Utilization.
+ drive meaningful change and contribute to the betterment of society. Annual Paper Finished Reams in FY 2024-25, Banknote Paper 167,009
+ Goods and Services
+ CSR is a topic that resonates strongly with the Board of Directors, as it reflects the company’s Produced and Non-Banknote Paper 23,190 Total 190,199
+ culture, values, and responsible business practices. At SPL, the CSR Policy is formally approved Consumed
+ by the Board and is aligned with the Corporate Social Responsibility (Voluntary) Guidelines, Following main components of value chain:
+ 2013 issued by the Securities and Exchange Commission of Pakistan (SECP). This framework 1. Inbound logistics included functions like receiving, warehousing, and managing inventory.
+ ensures that our CSR initiatives are not only strategically aligned but also transparent, ethical,
+ and impactful. The Board of Directors, through the Human Resource & Remuneration (HR&R) 2. Operations include procedures for converting raw materials into a finished product.
+ Committee, is responsible for the approval, monitoring, and evaluation of CSR programs and 3. Outbound logistics include activities to distribute a final product to a consumer.
+ projects. The Committee ensures that Security Papers Limited (SPL) actively contributes to 4. Marketing and sales include strategies to enhance visibility and target appropriate
+ customers.
+
+
+
+252 SPL Annual Report 2025 SPL Annual Report 2025 253
+----
+Sustainability Report
+
+
+
+
+ 12 12
+ Responsible
+ Consumption RESPONSIBLE CONSUMPTION AND PRODUCTION Responsible
+ Consumption RESPONSIBLE CONSUMPTION AND PRODUCTION
+ and Production and Production
+ Ensure sustainable consumption and production patterns Ensure sustainable consumption and production patterns
+
+
+ Energy Conservation:The organization has achieved overall improvement in its energy Projects FY 2024-25
+ Cost PKR in Million Remarks
+ consumption. The Company has a self-co-generation power plant and is aware of the country's (Completed)
+ need for energy conservation. Avenues having energy saving possibilities are identified and For enhancement of
+ analyzed for energy conservation projects. Employees are encouraged to switch off lighting, RO Plant 100,000 GPD capacity 48
+ RO treateda water
+ computer systems, electronic equipment and air-conditioners when not in use.
+ For operation of steam
+ Dual Fired Burner (Diesel/Gas) 37 boiler with diesel or
+ Heat Insulation is provided and equipment are well maintained to conserve gas as per availability
+ energy. The Company undertook initiatives to reduce the consumption of energy
+ to bridge the gap between energy supply and its increasing requirements such as: Technological upgrade of
+ Upgradation of Mould CNC Machine 3
+ Upgrading the technology used in driving our upstream production processes: CNC milling machine
+
+ • Direct Fired Absorption Chiller Fans Solar powered system 110 kW 9.4 Alternate energy resource
+ • Feedstock Preparation Motors Enhance recycled water
+ • Inverter based motor drives Upgradation of waste water
+ 133 quantity from 165,000
+ recycling plant 350,000 GPD
+ GPD to 350,000 GPD
+ Heat insulation is provided in steam lines and tanks to avoid heat losses.
+ Projects In-Progress Cost PKR in Million Remarks
+ Replacement of all conventional lights with LEDs – is saving of over PKR 5 million per annum.
+ Awareness of energy saving habits and practices in offices and workplace. 02 NO. bores for
+ Annual Consumption of Resources (2024‐25) Resource Quantity Water (Gallons) 254,744,401 Development of RO Bores 44 enhancement of RO
+ Gas (Cubic meters) 2,239,839 Electricity (Kwh) 19,445,857 treated water
+ Efficient Resource Utilization: a key metric of sustainability and improved profitability is For enhancement of
+ consumption of resources per ton of paper produced. Water storage tank 65 water storage capacity
+ up to 500,000 gallons
+ 12.2
+ Upgradation of Mould For technological upgrade
+ 205
+ BUSINESS THEME By 2030, achieve the sustainable management and efficient use of natural resources. Embossing Machine of the machine
+
+ Energy BUSINESS ACTION To improve efficiency of old
+ Automatic Fire Incinerator 12.134
+ Efficiency & incinerator for waste paper
+ Following is the status of completed, in progress and to be completed Projects in future.
+ Water Efficiency Future Projects FY 2024-25 Cost PKR in Million Remarks
+ Water Quality
+ To enhance safety and
+ Cargo Lift of Pulp Mill 20 reliability during stock
+ feeding process at Pulp Mill
+ To improve efficiency of
+ Replacement of Engine for
+ 98 power generation with
+ Co- generation Plant
+ cost effective solution
+ To enhance renewable
+ Solar Powered system 350 kW 40
+ energy resources
+
+ By 2030, achieve the environmentally sound management of chemicals and all wastes throughout
+ their life cycle, in accordance with agreed international frameworks, and significantly reduce
+ 12.4
+ their release to air, water and soil in order to minimize their adverse impacts on human health
+ and the environment
+
+
+
+
+254 SPL Annual Report 2025 SPL Annual Report 2025 255

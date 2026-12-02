@@ -1,0 +1,746 @@
+Label: N97-013
+Company: SAPT
+Report year (YEAR): 2012
+
+Annual Report - 2012
+
+BALANCE SHEET
+As at June 30, 2012
+ 2012 2011
+ Note Rupees Rupees
+Assets
+
+Non-Current Assets
+Property, plant and equipment 5 3,085,526,201 2,684,119,259
+Investment property 6 165,704,254 167,125,803
+Intangible assets 7 6,540,461 2,199,161
+Long term investments 8 5,189,900,562 5,383,126,419
+Long term loans 9 959,884 1,527,197
+Long term deposits 17,544,265 17,396,960
+ 8,466,175,627 8,255,494,799
+Current Assets
+Stores, spare parts and loose tools 10 143,774,644 146,810,139
+Stock-in-trade 11 2,511,898,722 2,390,012,130
+Trade debts 12 886,453,425 1,084,334,786
+Loans and advances 13 12,275,951 14,865,293
+Trade deposits and short term prepayments 14 4,263,488 6,335,699
+Short term investments 15 639,354,775 486,598,055
+Other receivables 16 204,797,130 239,154,730
+Tax refunds due from Government 17 142,535,587 72,589,636
+Cash and bank balances 18 88,817,298 123,106,010
+ 4,634,171,020 4,563,806,478
+Total Assets 13,100,346,647 12,819,301,277
+Equity and Liabilities
+Share Capital and Reserves
+Authorised Capital
+35,000,000 (2011: 35,000,000) ordinary shares of Rs.10 each 350,000,000 350,000,000
+Issued, subscribed and paid up capital 19 196,875,000 196,875,000
+Reserves 20 3,100,830,002 3,319,359,783
+Unappropriated profit 5,874,999,004 5,106,551,207
+Total Equity 9,172,704,006 8,622,785,990
+Non-Current Liabilities
+Long term finances 21 528,292,375 755,000,000
+Staff retirement benefit - gratuity 22 141,194,159 121,145,344
+Deferred taxation 23 54,769,353 70,992,081
+Long term security deposit 2,100,000 2,100,000
+ 726,355,887 949,237,425
+Current Liabilities
+Trade and other payables 24 884,983,380 682,358,989
+Accrued mark-up / interest 25 51,976,599 53,155,814
+Short term borrowings 26 1,817,701,860 1,949,731,013
+Current portion of long term finances 21 316,184,625 380,033,002
+Provision for taxation 130,440,290 181,999,044
+ 3,201,286,754 3,247,277,862
+Contingencies and Commitments 27
+Total Equity and Liabilities 13,100,346,647 12,819,301,277
+
+The annexed notes 1 to 45 form an integral part of these financial statements.
+
+
+Karachi: SHAHID ABDULLAH MOHAMMAD ABDULLAH
+Dated: 05 October , 2012 CHIEF EXECUTIVE DIRECTOR
+
+
+Sapphire Fibres Limited 18
+----
+Annual Report - 2012
+
+NOTES TO THE FINANCIAL STATEMENTS
+For the year Ended June 30, 2012
+11. STOCK-IN-TRADE 2012 2011
+ Note Rupees Rupees
+ Raw materials:
+ - at mills 11.1 1,671,444,736 1,828,025,165
+ - in transit 254,498,095 6,889,675
+ - at third party's premises 11.2 42,465,807 36,632,377
+ 1,968,408,638 1,871,547,217
+ Work-in-process 196,702,362 156,743,398
+ Finished goods:
+ - at mills 11.3 329,456,457 350,960,725
+ - at third party's premises 17,331,265 10,760,790
+ 346,787,722 361,721,515
+
+ 2,511,898,722 2,390,012,130
+
+11.1 Raw materials includes items costing Rs.Nil (2011: Rs.1,740.255 million) stated at their replacement cost aggregating
+ Rs.Nil (2011: Rs.1,390.641 million). The amount charged to the profit and loss account for the year in respect of raw
+ materials written down to their replacement cost is Rs.Nil (2011: Rs.349.614 million).
+
+
+11.2 This stock is lying for processing and finishing.
+
+
+11.3 Finished goods includes items costing Rs.1.650 million (2011: Rs.259.806 million) stated at their net realisable values
+ aggregating Rs.1.152 million (2011: Rs.229.442 million). The amount charged to the profit and loss account for the year in
+ respect of stocks written down to their net realisable values is Rs.0.498 million (2011: Rs.30.364 million).
+
+
+12. TRADE DEBTS - Considered good
+
+ Unsecured
+ - local 104,386,620 147,420,514
+ - indirect export 65,845,591 147,682,352
+ 12.1 170,232,211 295,102,866
+ Secured:
+ - export 637,703,431 750,019,377
+ - local - 39,212,543
+ - indirect export 78,517,783 -
+ 716,221,214 789,231,920
+ 886,453,425 1,084,334,786
+12.1 These include the following amounts due
+ from related parties
+ Amer Cotton Mills (Private) Limited 761,156 114,000
+ Diamond Fabrics Limited 18,249,255 87,342,916
+ Reliance Cotton Spinning Mills Limited - 1,371,480
+ Sapphire Finishing Mills Limited 26,913 -
+ Sapphire Textile Mills Limited 10,364,655 7,692,170
+ Sapphire Electric Company Limited 3,000 -
+ 29,404,979 96,520,566
+
+
+
+
+Sapphire Fibres Limited 37
+----
+Annual Report - 2012
+
+NOTES TO THE FINANCIAL STATEMENTS
+For the year Ended June 30, 2012
+26.1 Short term finance facilities available from various commercial banks under mark-up arrangements aggregate to Rs.7,746
+ million (2011: Rs.8,512 million). These finance facilities, during the year, carry mark-up at the rates ranging from 11.00% to
+ 15.12% (2011: 13.01% to 15.16%) per annum. The aggregate short term finance facilities are secured against hypothecation
+ charge of Rs.15,180 million (2011: Rs.15,413 million) over current and fixed assets of the Company, lien on export / import
+ documents, trust receipts and promissory notes duly signed by the directors.
+
+ Included in short term finances is an aggregate amount of Rs.423.201 million (U.S.$ 4.493 million) [2011: Rs.853.856 million
+ {U.S.$ 9.923 million}] representing foreign currency loans obtained from various banks. The rates of mark-up on these finance
+ facilities ranged from 1.40% to 3.65% (2011:1.18% to 3.48%) per annum.
+
+ Short term finance facilities available from various commercial banks under mark-up arrangements on Group basis aggregate
+ to Rs.174 million (2011: Rs.Nil).
+
+ Facilities available for opening letters of credit and guarantee aggregate to Rs.7,987 million (2011: Rs.7,456 million) out of
+ which the amount remained unutilised at the year-end was Rs.4,811 million (2011: Rs.4,260 million). These facilities are
+ secured against lien on shipping documents, hypothecation charge on current and fixed assets of the Company, cash margins,
+ pledge of shares and counter guarantee by the Company.
+
+ Facilities available for opening letters of credit and discounting of local & foreign bills from various commercial banks on
+ Group basis aggregate to Rs.2,415 million (2011: Rs.1,500 million) and are secured against lien over export documents /
+ bills, lien over import documents & commodities, lien over discrepant documents negotiated under letters of credits / contracts
+ and trust receipts.
+
+ Abovementioned facilities are expiring on various dates upto April 30, 2013.
+
+26.2 These have arisen due to issuance of cheques in excess of balance at bank accounts.
+
+27. CONTINGENCIES AND COMMITMENTS
+
+ Contingencies
+
+27.1 Guarantees aggregating Rs.151.614 million (2011: Rs.244.440 million) are issued by banks of the Company to various
+ Government institutions and Sui Northern Gas Pipeline Limited.
+
+ Commitments
+
+27.2 Standby letters of credit aggregating Rs.1,200 million (2011: Rs.1,000 million) are issued by Habib Bank Limited and Allied
+ Bank Limited on request of the Company in favour of MCB Bank Limited and Sapphire Electric Company Limited (Subsidiary
+ Company) [note 8.3].
+
+ 2012 2011
+27.3 Commitments in respect of : Rupees Rupees
+ - letters of credit for capital expenditure 64,102,476 403,992,963
+ - letters of credit for purchase of raw materials
+ and stores, spare parts and chemicals 225,727,900 254,636,196
+ - capital expenditure other than letters of credit 31,050,363 38,570,171
+ - forward foreign exchange contracts 277,714,562 1,261,682,192
+ - foreign bills discounted 1,534,120,173 1,293,409,000
+
+
+
+
+Sapphire Fibres Limited 44
+----
+Annual Report - 2012
+
+NOTES TO THE FINANCIAL STATEMENTS
+For the year Ended June 30, 2012
+ Fair value sensitivity analysis for fixed rate instruments
+
+
+ The Company does not account for any fixed rate financial assets and liabilities at fair value through profit and loss.
+ Therefore, a change in mark-up / interest rates at reporting date would not affect profit and loss account.
+ Cash flow sensitivity analysis for variable rate instruments
+
+
+ A change of 100 basis points in mark-up / interest rates at the reporting date would have increased / (decreased) profit for
+ the year by the amounts shown below. This analysis assumes that all other variables remain constant. The analysis is
+ performed on the same basis for the year 2011.
+ Increase Decrease
+ Rupees Rupees
+ Cash flow sensitivity - variable rate instruments
+
+ As at June 30, 2012 25,621,938 (25,621,938)
+
+ As at June 30, 2011 30,518,737 (30,518,737)
+
+ The sensitivity analysis prepared is not necessarily indicative of the effects on profit for the year and liabilities of the
+ Company.
+ (c) Other price risk
+
+
+
+ Other price risk is the risk that fair value or future cash flows of a financial instrument will fluctuate because of changes in
+ market prices (other than those arising from interest rate risk or currency risk), whether those changes are caused by
+ factors specific to the individual financial instrument or its issuer or factors affecting all similar financial instruments traded in
+ the market. The Company's investments in ordinary shares of listed companies and mutual fund securities aggregating
+ Rs.3,234.181 million (2011: Rs.3,314.650 million) are exposed to price risk due to changes in market price.
+ A 10% increase / decrease in share prices of listed companies at the reporting date would have increased / decreased the
+ unrealised gain on 'available for sale' investments as follows:
+ 2012 2011
+ Rupees Rupees
+
+ Effect on equity 323,418,097 331,465,011
+
+ Effect on investments 323,418,097 331,465,011
+
+
+ The sensitivity analysis prepared is not necessarily indicative of the effects on equity / investments of the Company.
+38.4 Fair value of financial instruments
+
+
+ Fair value is the amount for which an asset could be exchanged, or liability settled, between knowledgeable willing parties in
+ an arm's length transaction. Consequently, differences can arise between carrying values and the fair value estimates.
+
+
+ Underlying the definition of fair value is the presumption that the Company is a going concern without any intention or
+ requirement to curtail materially the scale of its operations or to undertake a transaction on adverse terms.
+
+
+ Financial assets which are traded in an open market are revalued at the market price prevailing on the reporting date. The
+ estimated fair value of all other financial assets and liabilities is considered not significantly different from carrying values as
+ the items are either short term in nature or periodically re-priced.
+
+
+
+
+Sapphire Fibres Limited 55
+----
+Annual Report - 2012
+
+NOTES TO THE FINANCIAL STATEMENTS
+For the year Ended June 30, 2012
+ 2012 2011
+ Rupees Rupees
+ Total borrowings 2,662,178,860 3,084,764,015
+ Less: cash and bank balances 88,817,298 123,106,010
+ Net debt 2,573,361,562 2,961,658,005
+ Total equity 9,172,704,006 8,622,785,990
+
+ Total capital 11,746,065,568 11,584,443,995
+
+ Gearing ratio 22% 26%
+
+
+40. CAPACITY AND PRODUCTION 2012 2011
+
+40.1 Spinning units
+ Number of spindles installed 97,008 94,512
+ Number of spindles worked 95,385 93,837
+ No. of shifts worked per day 3 3
+ Total number of days worked 365 364
+ Installed capacity after conversion
+ into 20's count Lbs. 60,339,001 58,696,859
+ Actual production after conversion
+ into 20's count Lbs. 59,356,924 58,243,824
+
+40.2 Dyeing - note 40.5
+ Yarn / Fibre Dyeing Unit
+ Total number of days worked 216 340
+ Installed capacity Lbs. 8,002,407 8,002,407
+ Actual production Lbs. 2,727,053 3,057,189
+ Fabric Dyeing Unit
+ Total number of days worked 292 345
+ Installed capacity Lbs. 12,929,979 12,929,979
+ Actual production Lbs. 5,380,077 12,043,666
+
+40.3 Knitting unit - note 40.5
+ Total number of days worked 318 348
+ Installed capacity Lbs. 15,658,951 15,658,951
+ Actual production Lbs. 5,494,472 7,341,611
+
+40.4 Stitching unit - note 40.6
+ Total number of days worked - 212
+ Installed capacity Pcs. 1,967,000 1,967,000
+ Actual production Pcs. - 1,080,822
+
+
+40.5 Low production is due to economic recession in Europe and North America which resulted in less market demand.
+
+
+40.6 World economic recession, sluggish sale in the international markets, power shortage in the country and higher fuel cost
+ forced management to temporarily close its stitching unit.
+
+
+
+
+Sapphire Fibres Limited 57
+----
+Annual Report - 2012
+
+PATTERN OF SHAREHOLDING
+AS AT JUNE 30, 2012
+
+CATEGORY OF SHAREHOLDERS Shares Held Percentage
+
+
+Directors, CEO, spouses minor.Children 6,242,301 31.7069
+
+Associated Companies, undertaking, related parties 9,663,681 49.0854
+
+NIT & ICP 587,306 2.9831
+
+Banks, DFI & NBFI 15,117 0.0768
+
+Insurance Companies 238,218 1.2100
+
+Modaraba & Mutual Fund 3,393 0.0172
+
+General Public (Local) 1,660,188 8.4327
+
+General Public (Foreign) 258 0.0013
+
+Companies 1,277,038 6.4865
+
+ 19,687,500 100.0000
+
+
+
+
+Sapphire Fibres Limited 61
+----
+Annual Report - 2012
+
+PATTERN OF SHAREHOLDING
+AS AT JUNE 30, 2012
+
+D) BANKS, DEVELOPMENT FINANCIAL INSTITUTIONS, NON
+ BANKING FINANCIAL INSTITUTIONS, INSURANCE
+ COMPANIES, MODARABAS & MUTUAL FUNDS
+
+ BANKS, DFI & NBFI
+
+ National Bank of Paksitan 1300
+ National Bank of Paksitan 13817
+
+ INSURANCE COMPANIES
+
+ State Life Insurance Corporation of Pakistan 238218
+
+ MODARABAS & MUTUAL FUNDS
+
+ Modaraba-Al-Mali 112
+ Guardian Leasing Modaraba 1828
+ Guardian Leasing Modaraba 1406
+ Golden Arrow Selected Stock Funds Limited 47
+
+E) SHAREHOLDERS HOLDING 10% OR MORE
+
+ Sapphire Holding Limited 2942243
+ Sapphire Agencies (Pvt) Ltd. 2241853
+
+F) TRADING IN THE SHARES OF COMPANY DURING THE YEAR
+
+ BY THE DIRECTORS, CHIEF EXECUTIVE OFFICER, CHIEF
+ FINANCIAL OFFICER, COMPANY SECRETARY AND THEI R
+ SPOUSES AND MINOR CHILDREN. Nil
+
+
+
+
+Sapphire Fibres Limited 63
+----
+Annual Report - 2012
+
+CONSOLIADATED BALANCE SHEET
+As at June 30, 2012
+ 2012 2011
+ Note Rupees Rupees
+Assets
+Non-Current Assets
+Property, plant and equipment 5 19,748,574,306 20,184,551,584
+Investment property 6 165,704,254 167,125,803
+Intangible assets 7 12,153,365 7,812,065
+Long term investments 8 2,843,966,889 3,013,275,424
+Long term loans 9 959,884 1,527,197
+Long term deposits 18,674,065 18,526,760
+ 22,790,032,763 23,392,818,833
+Current Assets
+Stores, spare parts and loose tools 10 143,774,644 146,810,139
+Stock-in-trade 11 2,624,890,146 2,847,249,264
+Trade debts 12 7,764,300,677 3,811,691,293
+Loans and advances 13 15,348,800 15,732,099
+Trade deposits and short term prepayments 14 43,472,075 125,820,110
+Short term investments 15 660,716,842 506,911,995
+Other receivables 16 312,583,297 249,990,759
+Interest receivable 672,098 3,619,764
+Tax refunds due from Government 17 223,383,082 247,233,252
+Cash and bank balances 18 324,837,751 201,799,313
+ 12,113,979,412 8,156,857,988
+Total Assets 34,904,012,175 31,549,676,821
+Equity and Liabilities
+Share Capital and Reserves
+Authorised Capital
+35,000,000 (2011: 35,000,000) ordinary shares of Rs.10 each 350,000,000 350,000,000
+Issued, subscribed and paid up capital 19 196,875,000 196,875,000
+Reserves 20 3,263,730,306 3,386,195,779
+Unappropriated profit 6,535,053,656 5,293,495,446
+Equity attributable to shareholders of the Parent Company 9,995,658,962 8,876,566,225
+Non-controlling interest 2,191,427,518 1,804,640,803
+Total Equity 12,187,086,480 10,681,207,028
+Share Deposit Money 21 0 8,500,022
+Non-Current Liabilities
+Long term finances 22 11,325,251,984 12,298,081,910
+Staff retirement benefit - gratuity 23 141,194,159 121,145,344
+Deferred taxation 24 55,460,826 71,640,011
+Long term security deposit 2,100,000 2,100,000
+ 11,524,006,969 12,492,967,265
+Current Liabilities
+Trade and other payables 25 2,679,509,606 2,180,181,082
+Accrued mark-up / interest 26 784,104,143 661,757,146
+Short term borrowings 27 6,367,654,434 4,324,474,203
+Current portion of long term finances 22 1,231,210,253 1,018,591,031
+Provision for taxation 130,440,290 181,999,044
+ 11,192,918,726 8,367,002,506
+Contingencies and Commitments 28
+Total Equity and Liabilities 34,904,012,175 31,549,676,821
+The annexed notes 1 to 47 form an integral part of these consolidated financial statements.
+
+
+Karachi: SHAHID ABDULLAH MOHAMMAD ABDULLAH
+Dated: 05 October , 2012 CHIEF EXECUTIVE DIRECTOR
+
+Sapphire Fibres Limited and its Subsidiary 69
+----
+Annual Report - 2012
+
+NOTES TO THE CONSOLIADATED FINANCIAL STATEMENTS
+For the year Ended June 30, 2012
+12. TRADE DEBTS - Considered good 2012 2011
+ Note Rupees Rupees
+ Unsecured
+ - local 104,383,620 147,420,514
+ - indirect export 65,845,591 147,682,352
+ 12.1 170,229,211 295,102,866
+ Secured
+ - export 637,703,431 750,019,377
+ - local 12.2 6,877,850,252 2,766,569,050
+ - indirect export 78,517,783 0
+ 7,594,071,466 3,516,588,427
+ 7,764,300,677 3,811,691,293
+
+12.1 These include the following amounts due
+ from Associated Companies:
+ Amer Cotton Mills (Private) Limited 761,156 114,000
+ Diamond Fabrics Limited 18,249,255 87,342,916
+ Reliance Cotton Spinning Mills Limited 0 1,371,480
+ Sapphire Finishing Mills Limited 26,913 0
+ Sapphire Textile Mills Limited 10,364,655 7,692,170
+ 29,401,979 96,520,566
+
+
+12.2 These represent trade receivables from National Transmission and Despatch Company Limited (NTDCL). These are
+ secured by a guarantee from the Government of Pakistan under the Implementation Agreement and are in the normal
+ course of business and interest free, however, a delayed payment mark-up at the rate of 3 months KIBOR plus 4.5% is
+ charged in case the amounts are not paid within due dates. The effective rate of delayed payment mark-up charged during
+ the year on outstanding amounts ranges from 16.25% to 18.04% (2011: 17.48% to 18.22%) per annum.
+
+
+
+ These include amounts aggregating Rs 232.698 million relating to capacity purchase price not acknowledged by NTDCL.
+ The Subsidiary Company's management is under discussion with NTDCL, SNGPL and the Private Power and Infrastructure
+ Board (PPIB) regarding the aforesaid amount. Based on the advice of the Company's legal counsel, management is of the
+ view that under the terms of the Power Purchase Agreement, Implementation Agreement and the Gas Supply Agreement,
+ there are meritorious grounds that the aforesaid amount would be accepted by the relevant authorities. Consequently, no
+ provision for the abovementioned amount has been made in these financial statements.
+
+
+ Further, these include an amount of Rs.490.260 million relating to capacity purchase price not acknowledged by NTDCL as
+ the plant was not fully available for power generation. However, the sole reason of this under utilization of plant capacity was
+ non-availability of fuel owing to non-payment by NTDCL.
+
+
+
+ Since, management considers that the primary reason for claiming these payment is that plant was available, however,
+ could not generate electricity due to non-payment by NTDCL, therefore, it believes that the Subsidiary Company can not be
+ penalized in the form of payment deductions due to NTDCL's default of making timely payments under the Power Purchase
+ Agreement. Hence, the Subsidiary Company has taken up this issue at appropriate forum including Supreme Court of
+ Pakistan. Based on the advice of the Company's legal counsel, management feels that there are meritorious grounds to
+ support the Company's stance and such amount are likely to be recovered. Consequently, no provision for the
+ abovementioned amount has been made in these consolidated financial statements.
+
+
+
+
+Sapphire Fibres Limited and its Subsidiary 91
+----
+Annual Report - 2012
+
+NOTES TO THE CONSOLIADATED FINANCIAL STATEMENTS
+For the year Ended June 30, 2012
+27.1 Short term finance facilities available from various commercial banks under mark-up arrangements aggregate Rs.12,378
+ million (2011: Rs.11,762 million). These facilities, during the year, carried mark-up at the rates ranging from 11.00% to
+ 15.53% (2011: 13.01% to 15.52%) per annum payable quarterly. The aggregate short term finance facilities are secured
+ against hypothecation / ranking pari passu charge on all present and future current and fixed assets of the Group, first
+ ranking assignment of the energy payment price receivables, exclusive hypothecation charge on the fuel stock / inventory,
+ lien on export / import documents, trust receipts and promissory notes duly signed by the directors.
+
+
+ Included in short term finances is an aggregate amount of Rs.423.201 million (U.S.$ 4.493 million) [2011: Rs.853.856 million
+ {U.S.$ 9.923 million}] representing foreign currency loans obtained from various banks. The rates of mark-up on these
+ finance facilities ranged from 1.40% to 3.65% (2011:1.18% to 3.48%) per annum.
+
+ Short term finance facilities available from various commercial banks under mark-up arrangements on Group basis
+ aggregate to Rs.174 million (2011: Rs.Nil).
+
+
+ Facilities available for opening letters of credit and guarantees aggregate to Rs.9,213 million (2011: Rs.8,682 Million)
+ of which the amount remained unutilised at the year-end was Rs.4,811 million (2011: Rs. 4,260 million). These facilities
+ are secured against lien on shipping documents, hypothecation charge on current and fixed assets, cash margins, pledge of
+ shares and counter guarantee.
+
+
+ Facilities available for opening letters of credit and discounting of local & foreign bills from various commercial banks on
+ Group basis aggregate to Rs.2,415 million (2011: Rs.1,500 million) and are secured against lien over export documents /
+ bills, lien over import documents & commodities, lien over discrepant documents negotiated under letters of credits /
+ contracts and trust receipts.
+
+ Parent Company facilities are expiring on various dates upto April 30, 2013.
+
+27.2 These have arisen due to issuance of cheques in excess of balance at bank accounts.
+
+28. CONTINGENCIES AND COMMITMENTS
+
+ Contingencies
+
+28.1 An irrevocable stand by letter of credit in favour of NTDCL for U.S.$ 5.748 million (2011:U.S.$ 5.748 million) equivalent to
+ Rs.543.419 million (2011: Rs.494.572 million) has been issued by bank under the terms of the Power Purchase Agreement.
+ Subsequent to the year end, this has been released by NTDCL and cancelled by the bank on the Subsidiary Company's
+ request.
+
+28.2 Guarantees aggregating Rs.1,378.114 million (2011: Rs.1,470.654 million) are issued by banks of the Group to various
+ Government institutions and Sui Northern Gas Pipeline Limited.
+
+28.3 Claims against the Subsidiary Company aggregating Rs. 19.240 million (2011: Rs.Nil) have not been acknowledge as debts
+ in these consolidated financial statements.
+
+
+
+
+Sapphire Fibres Limited and its Subsidiary 99
+----
+Annual Report - 2012
+
+ NOTES TO THE CONSOLIADATED FINANCIAL STATEMENTS
+ For the year Ended June 30, 2012
+ Fair value sensitivity analysis for fixed rate instruments
+
+ The Group does not account for any fixed rate financial assets and liabilities at fair value through profit and loss. Therefore,
+ a change in mark-up / interest rates at balance sheet date would not affect profit and loss account.
+ Cash flow sensitivity analysis for variable rate instruments
+
+ A change of 100 basis points (bp) in mark-up / interest rates at the reporting date would have increased / (decreased) profit
+ for the year by the amounts shown below. This analysis assumes that all other variables, in particular foreign currency rates,
+ remain constant. The analysis is performed on the same basis for the year 2011.
+ Increase Decrease
+ Rupees Rupees
+ Cash flow sensitivity
+ - variable rate financial liabilities
+ As at June 30, 2012 190,736,405 (190,736,405)
+
+ As at June 30, 2011 181,355,642 (181,355,642)
+
+
+ The sensitivity analysis prepared is not necessarily indicative of the effects on profit for the year and liabilities of the Group.
+(c) Other price risk
+
+
+
+ Other price risk is the risk that fair value or future cash flows of a financial instrument will fluctuate because of changes in
+ market prices (other than those arising from interest rate risk or currency risk), whether those changes are caused by
+ factors specific to the individual financial instrument or its issuer or factors affecting all similar financial instruments traded in
+ the market. The Group's investments in ordinary shares of listed companies and mutual fund securities aggregating
+ Rs.3,255.543 million (2011: Rs.3,334.964 million) are exposed to price risk due to changes in market price.
+
+ A 10% increase / decrease in redemption value of investments in Mutual Fund and share prices of listed companies at the
+ reporting date would have increased / decreased the unrealised gain on 'available for sale' investments as follows:
+
+
+ 2012 2011
+ Rupees Rupees
+ Effect on equity 325,554,304 333,496,405
+
+ Effect on investments 325,554,304 333,496,405
+
+
+ The sensitivity analysis prepared is not necessarily indicative of the effects on equity / investments of the Group.
+
+39.4 Fair value of financial instruments
+
+ Fair value is the amount for which an asset could be exchanged, or liability settled, between knowledgeable willing parties in
+ an arm's length transaction. Consequently, differences can arise between carrying values and the fair value estimates.
+
+ Underlying the definition of fair value is the presumption that the Group is a going concern without any intention or
+ requirement to curtail materially the scale of its operations or to undertake a transaction on adverse terms.
+
+ Financial assets which are traded in an open market are revalued at the market price prevailing on the reporting date. The
+ estimated fair value of all other financial assets and liabilities is considered not significantly different from carrying values as
+ the items are either short term in nature or periodically re-priced.
+
+
+
+
+Sapphire Fibres Limited and its Subsidiary 112
+----
+Annual Report - 2012
+
+NOTES TO THE CONSOLIADATED FINANCIAL STATEMENTS
+For the year Ended June 30, 2012
+ The Group manages its capital risk by monitoring its debt levels and liquid assets and keeping in view future investment
+ requirements and expectations of the shareholders. In order to maintain or adjust the capital structure, the Group may
+ adjust the amount of dividends paid to the ordinary shareholders, issue new shares or sell assets to reduce debt. The Group
+ finances its operations through equity, borrowings and management of working capital with a view of maintaining an
+ appropriate mix between various sources of finance to minimise risk.
+
+ The Group monitors capital on the basis of the gearing ratio. It is calculated as net debt divided by total capital. Net debt is
+ calculated as total borrowings ('long term finances' and 'short term borrowings' as shown in the balance sheet) less cash
+ and bank balances. Total equity includes all capital and reserves of the Group that are managed as capital. Total capital is
+ calculated as equity as shown in the balance sheet plus net debt.
+
+
+ 2012 2011
+ Rupees Rupees
+ Total borrowings 18,924,116,671 17,641,147,144
+ Less: cash and bank balances 324,837,751 201,799,313
+ Net debt 18,599,278,920 17,439,347,831
+ Total equity 9,995,658,962 8,876,566,225
+ Total capital 28,594,937,882 26,315,914,056
+
+ Gearing ratio 65% 66%
+
+
+41. CAPACITY AND PRODUCTION 2012 2011
+
+
+41.1 Spinning units
+ Number of spindles installed 97,008 94,512
+ Number of spindles worked 95,385 93,837
+ No. of shifts worked per day 3 3
+ Total number of days worked 365 364
+ Installed capacity after conversion
+ into 20's count Lbs. 60,339,001 58,696,859
+ Actual production after conversion
+ into 20's count Lbs. 59,356,924 58,243,824
+
+41.2 Dyeing (note 41.6)
+ Yarn / Fibre Dyeing Unit
+ Total number of days worked 216 340
+ Installed capacity Lbs. 8,002,407 8,002,407
+ Actual production Lbs. 2,727,053 3,057,189
+ Fabric Dyeing Unit
+ Total number of days worked 292 345
+ Installed capacity Lbs. 12,929,979 12,929,979
+ Actual production Lbs. 5,380,077 12,043,666
+
+41.3 Knitting unit (note 41.6)
+ Total number of days worked 318 348
+ Installed capacity Lbs. 15,658,951 15,658,951
+ Actual production Lbs. 5,494,472 7,341,611
+
+
+
+
+Sapphire Fibres Limited and its Subsidiary 114
+----
+Annual Report - 2012
+
+NOTES TO THE CONSOLIADATED FINANCIAL STATEMENTS
+For the year Ended June 30, 2012
+ 2012 2011
+41.4 Stitching unit (note 41.7)
+ Total number of days worked 0 212
+ Installed capacity Pcs. 1,967,000 1,967,000
+ Actual production Pcs. 0 1,080,822
+
+41.5 Power (note 41.8)
+ Installed capacity [based on
+ 8,784 hours (2011: 6,456 hours) ] MWH 1,827,229 1,369,363
+ Actual energy delivered MWH 871,616 1,002,011
+
+41.6 Low production is due to economic recession in Europe and North America which resulted in less market demand.
+
+41.7 World economic recession, sluggish sale in the international markets, power shortages in the country and higher fuel cost
+ forced managements to temporarily close its stitching unit.
+
+41.8 Under utilisation of available capacity is due to less demand by NTDCL.
+
+42. TRANSACTIONS WITH RELATED PARTIES
+
+ Related parties comprise of Associated Companies, directors of the Group, key management personnel and staff retirement
+ funds. The Group in the normal course of business carries out transactions with various related parties. There were no
+ transactions with key management personnel other than under the terms of employment and remuneration of key
+ management personnel is disclosed in note 44. Amounts due from and to related parties are shown under receivables and
+ payables. Significant transactions with related parties are as follows:
+ 2012 2011
+ Relationship with
+ Nature of transactions
+ the Group Rupees Rupees
+ (i) Associates Sales:
+ - raw material / yarn /
+ fabric / stores 652,278,279 914,101,202
+ - assets 3,870,500 11,200,000
+ Purchases:
+ - raw material / yarn /
+ fabric / stores 594,922,153 465,286,348
+ - electricity 217,780,759 172,247,884
+ - assets 0 14,200,000
+ Transfer of shares 0 1,722,017,774
+ Share deposit money 40,000,000 0
+ Services:
+ - rendered 25,343,908 31,931,785
+ - obtained 798,559 1,555,776
+ Expenses charged by 9,696,763 6,970,138
+ Expenses charged to 5,479,946 3,503,957
+ Dividend:
+ - received 400,988 433,216
+ - paid 57,394,930 14,597,761
+ Receipt of share
+ deposit money 0 53,377,000
+ Shares issued 0 228,027,610
+ (ii) Other Contribution towards
+ provident fund 4,791,438 4,426,774
+ Rent expense 0 3,593,700
+
+
+
+
+Sapphire Fibres Limited and its Subsidiary 115

@@ -1,0 +1,712 @@
+Label: N18-009
+Company: Security Investment Bank Limited
+Report year (YEAR): 2025
+
+S.No. Key Audit Matter How the matter was addressed in our audit
+
+ 2 Contingencies In response to this matter, our audit procedures
+ included:
+ The Company is subject to various appeals and
+ reassessments pertaining to taxation which requires Discussing cases with the tax department to
+ management to make assessment and judgements understand the management's view point and
+ with respect to likelihood and impact of such appeals obtaining and reviewing the documentation in order
+ and reassessments. Management have engaged to assess the facts and circumstances.
+ independent counsel on these matters.
+ Obtaining independent opinion of tax advisors dealing
+ The accounting for, and disclosure of, contingencies with such cases in the form confirmations. We also
+ is complex and is a matter of most significance in our evaluated the cases in line with the requirements of
+ audit because of the judgements required to determine IAS 37: Provisions, contingent liabilities and
+ the level of certainty on these matters. contingent assets.
+ The details of contingencies along with management's The disclosures of exposures and provisions were
+ assessment and the related provisions are disclosed assessed for completeness and accuracy.
+ in note 30 to the financial statements.
+
+
+Emphasis of Matter
+
+We draw attention to:
+
+1. Note 17.1 to the financial statements which states that the legal title of the previously acquired MCB shares on
+ settlement of liability has not been transferred in the name of Company. Consequently, during the year the Company
+ has reclassified the said investment as receivable from the sponsor at the fair value of shares at the date of reclassification.
+2. Note 13.3 and 13.4 to the financial statements which provides details regarding non-compliance with the Regulation
+ 19(h), and Regulation 28(a) respectively of Non-Banking Finance Companies and Notified Entities Regulations, 2008.
+
+Our opinion is not qualified in respect of these matters.
+
+Information other than the Financial Statements and Auditors' Report thereon
+
+Management is responsible for the other information. The other information comprises the information included in the
+Directors' Report, but does not include the financial statements and our auditors' report thereon.
+
+Our opinion on the financial statements does not cover the other information and we do not express any form of assurance
+conclusion thereon. In connection with our audit of the financial statements, our responsibility is to read the other information
+and, in doing so, consider whether the other information is materially inconsistent with the financial statements or our
+knowledge obtained in the audit or otherwise appears to be materially misstated. If, based on the work we have performed,
+we conclude that there is a material misstatement of this other information; we are required to report that fact. We have
+nothing to report in this regard.
+
+Responsibilities of Management and Board of Directors for the Financial Statements
+
+Management is responsible for the preparation and fair presentation of the financial statements in accordance with the
+accounting and reporting standards as applicable in Pakistan and the requirements of Companies Act, 2017(XIX of 2017)
+and for such internal control as management determines is necessary to enable the preparation of financial statements
+that are free from material misstatement, whether due to fraud or error.
+
+In preparing the financial statements, management of the Company is responsible for assessing the Company's ability
+to continue as a going concern, disclosing, as applicable, matters related to going concern and using the going concern
+basis of accounting unless management either intends to liquidate the Company or to cease operations, or has no realistic
+alternative but to do so.
+
+
+ ANNUAL REPORT 2025 29
+----
+STATEMENT OF FINANCIAL POSITION
+ AS AT DECEMBER 31, 2025
+
+
+
+ Note 2025 2024
+ (Rupees)
+ASSETS
+NON-CURRENT ASSETS
+Fixed assets 8 149,073,342 154,224,814
+Investment property 9 26,137,593 –
+Ijarah assets - under financing arrangements 10 47,960,509 51,728,480
+Intangible assets 11 2,628,335 2,500,000
+Long term deposit – 537,280
+Deferred tax asset 12 3,704,697 10,030,722
+Long term financing 13 24,905,893 41,568,718
+Long term loans and advances 14 5,330,709 6,274,632
+Diminishing musharaka financing 15 5,711,673 –
+ 265,452,751 266,864,646
+CURRENT ASSETS
+Short term financing 16 – 45,000,000
+Current portion of long term financing 13 30,732,760 22,541,960
+Short term investments 17 515,730,039 504,084,309
+Current portion of loan and advances 14 2,391,891 2,789,190
+Current portion of diminishing musharaka financing 15 2,023,327 –
+Deposits, prepayments and other receivables 18 21,277,845 4,577,445
+Ijarah rentals receivable 19 2,774,557 67,665
+Accrued interest 20 15,522,052 23,717,726
+Advance income tax 21 25,058,669 34,031,945
+Cash and bank balances 22 30,586,603 12,967,805
+ 646,097,743 649,778,045
+
+TOTAL ASSETS 911,550,493 916,642,696
+EQUITY AND LIABILITIES
+SHARE CAPITAL AND RESERVES
+Authorized Share Capital
+100,000,000 (2024: 100,000,000) Ordinary shares of Rs.10/- each 1,000,000,000 1,000,000,000
+
+Issued, subscribed and paid-up share capital 23 591,485,917 591,485,917
+Statutory reserves 24 149,569,891 145,567,871
+Surplus on revaluation of property 25 12,598,068 –
+Unappropriated profit 29,902,392 102,445,564
+ 783,556,268 839,499,352
+NON-CURRENT LIABILITIES
+Security deposits against Ijarah 26 14,304,434 12,670,659
+Deferred income from financing 27 6,192,991 11,940,311
+ 20,497,425 24,610,970
+
+CURRENT LIABILITIES
+Current portion of security deposit against Ijarah 26 570,000 –
+Unclaimed dividend 28,852,079 7,598,446
+Advance against property 28 69,999,993 33,333,330
+Accrued and other liabilities 29 1,167,210 2,191,836
+Current portion of deferred income from financing 27 6,907,518 9,408,762
+ 107,496,800 52,532,375
+
+TOTAL EQUITY AND LIABILITIES 911,550,493 916,642,696
+CONTINGENCIES AND COMMITMENTS 30
+
+The annexed notes from 1 to 49 form an integral part of these financial statements.
+
+
+ Shakeel Ahmed Zafar M. Sheikh Haji Jan Muhammad
+ Chief Financial Officer Chief Executive Officer Chairman / Director
+
+
+
+ 32 ANNUAL REPORT 2025
+----
+Note 2025 2024
+ Rupees
+13. LONG TERM FINANCING
+ Secured and considered good
+ Murabaha and other finance 66,400,040 85,457,036
+ Less: Deferred income from finance (10,761,387) (21,346,358)
+ Murabaha and other receivable 13.1 & 13.2 55,638,653 64,110,678
+
+ Less: Current portion of long term financing (30,732,760) (22,541,960)
+
+ 24,905,893 41,568,718
+
+13.1 These represent financing of vehicle on Murabaha basis against hypothecation of vehicles for a period of 2 to 3 years, carrying
+ mark up at 1 Year KIBOR + 2.5% to 5% per annum (2024: 1 Year KIBOR+ 2.5% to 5%).
+13.2 This represents financing of working capital requirement against hypothecation of stock and mortgage of property carrying mark
+ up at 1 year KIBOR + 3% to 5% (2024: 1 year KIBOR + 3% to 5%).
+13.3 Regulation 19(h) of the NBFC Regulations, 2008 prohibits financing to major shareholders, executives, directors, or related
+ parties with significant interests. However, certain financing arrangements have been made with related parties.
+13.4 Regulation 28(a) of the NBFC Regulations, 2008 requires an NBFC to invest at least 70% of its total assets in its core business.
+ However, the company has invested only 29.83% of its assets in financing activities.
+13.5 The following balances of murabaha and other finance are receivable from related parties:
+
+ Maximum aggregate 2025 2024
+ Basis of Collateral amount outstanding at
+ Related Parties Nature of Relationship Relationship Security any time during the year Rupees
+
+ New Delite Company Limited Associated Company Common Director Vehicle 3,500,000 1,745,244 2,593,734
+ Madina Electronics Associated Undertaking Common Director Stock 45,000,000 20,146,841 28,711,751
+ Stallion Deliveries (Pvt) Limited Associated Company Common Director Vehicles 3,000,000 1,019,352 1,166,724
+ Maryam Goods Transport (Pvt) Limited Associated Company Common Director Vehicle & Stock 25,000,000 11,209,387 13,089,726
+ 34,120,824 45,561,935
+
+
+ Note 2025 2024
+ Rupees
+14. LONG TERM LOANS AND ADVANCES
+ Advances - secured
+ – Staff 14.1 4,594,287 6,295,828
+ – Against expenses 628,313 267,994
+ – For office premises 14.2 2,500,000 2,500,000
+ 7,722,600 9,063,822
+ Less: Current portion of loan and advances (2,391,891) (2,789,190)
+ 5,330,709 6,274,632
+
+
+14.1 The following balances of long term loans and advances to staff are receivable from related party:
+
+ Maximum aggregate 2025 2024
+ Basis of Collateral amount outstanding at
+ Related Parties Nature of Relationship Relationship Security any time during the year Rupees
+
+ Zafar M. Sheikh Chief Executive Directorship – 3,699,994 3,033,360 4,940,994
+ Shakeel Ahmed Chief Financial Officer CFO – 1,309,836 1,322,827 –
+ 4,356,187 4,940,994
+
+14.2 This amount represents advance paid for office space in in Pakistan Merchantile Exchange Limited (PMEX) (Previously: National
+ Commodity Exchange Limited Building (NCEL) in the year 2003-04 and 2004-05. The said building is still under construction.
+
+
+
+ 48 ANNUAL REPORT 2025
+----
+18.1 The following balances of deposits, prepayments and other receivables are receivable from related party:
+
+ Nature of Basis of
+ Related Parties Relationship Relationship 2025 2024
+ Rupees
+ Other Receiveable
+ – ARY Communication Ltd. Associated Company Common Director 322,997 –
+ – Jan Muhammad Chairman Chairman 17,781,920 –
+ 18,104,917 –
+
+
+18.1.1 Other receivable includes Rs. 17,781,920 which represents the amount as disclosed in note 17.1. Management believes that
+ the amount is fully recoverable.
+ Note 2025 2024
+ Rupees
+19. IJARAH RENTALS RECEIVABLE
+ Ijarah rentals receivable - considered good - secured 2,774,557 67,665
+ 2,774,557 67,665
+20. ACCRUED INTEREST
+ Profit on demand finance- receivable 6,340,356 9,729,355
+ Profit on murabaha car finance receivable 6,789,062 13,988,371
+ Receivable from diminishing musharakah 2,392,634 –
+ 15,522,052 23,717,726
+
+20.1 The following balances of accrued interest are receivable from related party:
+
+ Nature of Basis of
+ Related Parties Relationship Relationship 2025 2024
+ Rupees
+ New Delite Company Limited Associated Company Common Director 302,381 4,732,788
+ Madina Electronics Associated Undertaking Common Director 2,996,644 7,913,559
+ Stallion Deliveries (Pvt) Limited Associated Company Common Director 259,620 215,661
+ Maryam Goods Transport (Pvt) Limited Associated Company Common Director 5,394,588 8,373,949
+ 8,953,233 21,235,957
+
+
+ Note 2025 2024
+ Rupees
+21. ADVANCE INCOME TAX
+ Opening balance 34,031,997 56,075,091
+ Add: tax deducted / paid during the year 5,121,119 1,917,030
+ Less: provision for taxation (14,094,447) (23,960,175)
+ As at end of the year 25,058,669 34,031,997
+
+22. CASH AND BANK BALANCES
+ Cash on hand 100,014 15,358
+ With State Bank of Pakistan in current account 13,538 13,538
+ Current accounts 28,712,564 7,430,159
+ Deposit accounts 22.1 1,760,487 5,508,750
+ 30,586,603 12,967,805
+
+22.1 Effective markup rate in respect of deposit accounts ranges from 7.50% to 9.50% (2024: 12.25% to 20.5%) per annum.
+
+
+
+ 50 ANNUAL REPORT 2025
+----
+Note 2025 2024
+ Rupees
+26. SECURITY DEPOSITS
+ Security deposits 26.1 14,874,434 12,670,659
+ Less: Repayable/adjustable after one year (14,304,434) (12,670,659)
+ Current portion 570,000 –
+
+26.1 These represent amounts received under Ijarah finance repayable / adjustable at the expiry of the lease period.
+
+27. DEFERRED INCOME FROM FINANCING
+ Deferred income from financing 13,100,509 21,349,073
+ Less: Adjustable after one year (6,192,991) (11,940,311)
+ Current portion 6,907,518 9,408,762
+
+28. ADVANCE AGAINST PROPERTY
+ Advance against property 28.1 69,999,993 33,333,330
+ 69,999,993 33,333,330
+
+28.1 This amount represents arrangement made through sales agreement dated January 11, 2024 wherein both the parties i.e
+ Security Investment Bank Limited and ARY Laguna (Pvt) Limited, agreed to sale/purchase a commercial plot situated at
+ 49-C, Bader Commercial, Street-12, Phase-V, DHA, Karachi at the sale consideration of Rs. 120 million to be paid in 36 equal
+ monthly installment. Security Investment Bank Limited has agreed to execute the deed of conveyance in favor of ARY Laguna
+ (Pvt) Limited only upon full and final and complete payment of the purchase price.
+
+28.2 The following balances of advance against property from:
+
+ Nature of Basis of
+ Related Parties Relationship Relationship 2025 2024
+ Rupees
+
+ – ARY Laguna (Pvt) Limited Associated Company Common Director 69,999,993 33,333,330
+
+29. ACCRUED AND OTHER LIABILITIES
+ Accrued and other expenses 1,167,210 2,191,836
+ 1,167,210 2,191,836
+
+29.1 The following balances of Accrued and other liabilities from:
+
+ Nature of Basis of
+ Related Parties Relationship Relationship 2025 2024
+ Rupees
+
+ – ARY Laguna (Pvt) Limited Associated Company Common Director 69,999,993 33,333,330
+
+30. CONTINGENCIES AND COMMITMENTS
+ There were no contingencies and commitments as at reporting date except tax contingencies as disclosed in note
+ No. 36.3.
+
+31. INCOME ON FINANCING
+ Demand finance 4,270,734 5,675,347
+ Murabaha finance 12,029,514 20,365,523
+ Ijara finance 34,632,465 16,232,005
+ 50,932,713 42,272,875
+
+
+
+
+ 52 ANNUAL REPORT 2025
+----
+Assessment in respect of Tax Year 2018 was amended vide assessment order bearing bar code No. 100000166641681
+ dated October 30, 2023 in terms of section 122 (1) of the Ordinance by the Assistant / Deputy Commissioner Inland Revenue
+ (the "ADCIR'), Zone-I, Range-I, Zone-IV creating tax demand amounting Rs. 5,528,108. The company filed an appeal
+ CIR(A) and CIRA has deleted the case in favor of the Company and demand has been deleted accordingly.
+ Assessment in respect of Tax Year 2020 was amended vide assessment order bearing bar code No. 100000127773690
+ dated July 29, 2022 in terms of section 122 (5A) of the Ordinance by the Additional Commissioner, Audit-II, Range-II by
+ disallowing the refund adjustment aggregate Rs. 9,852,119. The company filed an appeal before the CIR(A) and commissioner
+ appeals through appellate order remanded back the case to the assessing officer to pass a speaking order after providing
+ an opportunity' of being heard.
+ Assessment in respect of tax year 2022 was rectified under section 221 of the Ordinance vide assessment order dated May
+ 29, 2023 by Assistant / Deputy Commissioner Inland Revenue, Zone-I, Range-I, Zone-IV creating tax demand amounting
+ Rs. 6,707,811. The company filed an appeal before the CIR(A) and commissioner appeals through appellate order remanded
+ back the case to the assessing officer to pass a speaking order after providing an opportunity of being heard.
+
+
+ 2025 2024
+ (Rupees)
+37. EARNINGS PER SHARE - BASIC AND DILUTED
+
+37.1 Basic earnings per share
+
+ Profit after taxation 20,010,101 77,428,616
+
+ (No. of shares)
+
+ Weighted average number of ordinary shares 59,148,592 59,148,592
+
+ (Rupees)
+
+ Earnings per share - basic and diluted 0.338 1.309
+
+37.2 Diluted earnings per share
+ No figure for diluted earnings per share has been presented as the Company has not issued any instrument that would have
+ an impact on its earnings exercised.
+
+38. REMUNERATION OF CHIEF EXECUTIVE OFFICER, EXECUTIVE AND NON-EXECUTIVE DIRECTORS AND EXECUTIVES
+
+ 2025 2024
+ Chief Non- Chief Non-
+ Exective Exective
+ Executive Executive Exective Executive Executive Exective
+ Director Director
+ Officer Directors Officer Directors
+ (Rupees)
+ Directors meeting fees – 1,150,000 – – – 850,000 – –
+ Managerial remuneration 7,188,964 – – 7,704,791 7,245,004 – – 2,456,229
+ Bonus 943,748 – – – 1,115,796 – – –
+ Medical expense 778,072 – – 554,932 553,752 – – 267,280
+ Other benefits 7,805,260 – – 2,724,325 3,859,578 – – 1,432,556
+ 16,716,044 1,150,000 – 10,984,048 12,774,130 850,000 – 4,156,065
+
+
+ Number of persons 1 7 – 7 1 7 – 4
+
+
+
+
+ 56 ANNUAL REPORT 2025
+----
+38.1 The executives of the Company are also entitled to free use of Company owned and maintained vehicles.
+
+38.2 During the year director fees was increased from Rs. 0.850 million per meeting to 1.150 million per meeting.
+
+39. LIQUIDITY RISK
+
+ Liquidity risk is the risk that the Company will encounter difficulty in raising funds to meet commitments associated with
+ financial instruments. The Company has diversified its funding sources and assets are managed with liquidity in mind,
+ maintaining a healthy balance of cash and cash equivalents and readily cashable marketable securities. The maturity profile
+ is monitored on regular basis by Assets and Liabilities Committee to ensure that adequate liquidity is maintained. Following
+ are the contractual maturities of financial liabilities, including interest payments and excluding the impact of netting agreements,
+ if any.
+ December 31, 2025
+ More than three
+ Upto three
+ months and Over one year Total
+ months
+ upto one year
+
+ (Rupees)
+ Liabilities
+ Unclaimed dividend 28,852,079 – – 28,852,079
+ Accrued and other liabilities 1,167,210 – – 1,167,210
+ Security deposits against Ijarah – – 14,874,434 14,874,434
+ Deferred income from financing – 6,907,518 6,192,991 13,100,509
+
+ 30,019,289 6,907,518 21,067,425 57,994,232
+
+ December 31, 2024
+ More than three
+ Upto three
+ months and upto Over one year Total
+ months
+ one year
+
+ (Rupees)
+ Liabilities
+ Unclaimed dividend 7,598,446 – – 7,598,446
+ Accrued and other liabilities 2,191,836 – – 2,191,836
+ Security deposits against Ijarah – – 12,670,659 12,670,659
+ Deferred income from financing – 9,408,762 11,940,311 21,349,073
+
+ 9,790,283 9,408,762 24,610,970 43,810,015
+
+
+40. CREDIT RISK AND CONCENTRATION OF CREDIT RISK
+
+ Credit risk is the risk that one party to a financial instrument will fail to discharge an obligation and cause the other party
+ to incur a financial loss. The Company attempts to control credit risk by monitoring credit exposures, limiting transactions
+ with specific counter-parties, and continually assessing the credit worthiness of counter-parties.
+
+ Concentration of credit risk arises when a number of counter-parties are engaged in similar business activities, or have
+ similar economic features that would cause their ability to meet contractual obligations to be similarly affected by changes
+ in economic, political or other conditions. Concentration of credit risk indicate the relative sensitivity of a Company's
+ performance to developments affecting a particular industry.
+
+ The Company follows two sets of guidelines. Firstly, it has its own operating policies duly approved by the Board of Directors.
+ Secondly, it adheres to the regulations issued by the SECP and SBP. The operating policies define the extent of fund and
+ non-fund based exposures with reference to a particular sector or group.
+
+
+
+ ANNUAL REPORT 2025 57
+----
+41.5 Financial instruments by category
+ 2025 2024
+ (Rupees)
+ Financial assets
+ Measured at fair value through profit or loss
+ Investment in quoted equity shares – 13,447,264
+
+ Measured at amortized cost
+ Market treasury bills 515,730,039 490,637,045
+ Long term financing 55,638,653 64,110,678
+ Short term financing – 45,000,000
+ Loans and advances 4,594,287 6,295,828
+ Diminishing musharaka financing 7,735,000 –
+ Deposits and other receivables 19,385,413 4,138,391
+ Ijarah rentals receivable 2,774,557 67,665
+ Accrued interest 15,522,052 23,717,726
+ Cash and bank balances 30,586,603 12,967,805
+ 651,966,604 646,935,138
+ 651,966,604 660,382,402
+
+ Financial liabilities
+ Financial liabilities carried at amortized cost
+ Unclaimed dividend 28,852,079 7,598,446
+ Accrued and other liabilities 1,167,210 2,191,836
+ Security deposits against Ijarah 14,874,434 12,670,659
+ Deferred Income from financing 13,100,509 21,349,073
+ 57,994,232 43,810,015
+
+
+42. FAIR VALUE OF FINANCIAL INSTRUMENTS
+ Fair value is the amount for which an asset could be exchanged, or a liability settled, between knowledgeable willing
+ parties in an arm's length transaction. Consequently differences may arise between carrying values and the fair value
+ estimates.
+ Underlying the definition of fair value is the presumption that the Company is a going concern without any intention or
+ requirement to curtail materially the scale of its operations or to undertake a transaction on adverse terms.
+ The fair value of financial assets and liabilities traded in active markets are based on the quoted market prices at the
+ close of trading on the period end date. The quoted market price used for financial assets held by the Company is
+ current bid price.
+ A financial instrument is regarded as quoted in an active market if quoted prices are readily and regularly available from
+ an exchange, dealer, broker, industry group, pricing service, or regulatory agency, and those prices represent actual
+ and regularly occurring market transactions on an arm’s length basis.
+ The Company uses the following hierarchy for determining and disclosing the fair value of financial instruments by
+ valuation technique:
+ Level 1: fair value measurements using quoted prices (unadjusted) in active markets for identical assets or liabilities.
+ Level 2: fair value measurements using inputs other than quoted prices included within level 1 that are observable
+ for the asset or liability, either directly (i.e. as prices) or indirectly (i.e. derived from prices).
+ Level 3: fair value measurements using inputs for assets or liability that are not based on observable market data
+ (i.e. unobservable inputs).
+
+
+
+
+ 62 ANNUAL REPORT 2025
+----
+44. BALANCES AND TRANSACTIONS WITH RELATED PARTIES
+ Parties are considered to be related if one party has the ability to control the other party or exercise significant influence
+ over the other party in making financial or operational decisions and includes subsidiary company, associated companies
+ with or without common directors, directors and major shareholders and their close family members, key management
+ personnel and retirement benefit funds. The Company has a policy whereby all transactions with related parties are
+ entered into at arm's length prices using comparable uncontrolled price method and are in the normal course of business
+ at contracted rates and terms determined in accordance with market rates. Transactions with related parties during the
+ year, other than Director's remuneration, are as follows:
+
+ Transactions During the year
+ 2025 2024
+ Nature of Relationship Audited Audited
+ Nature of Transaction Basis of Relationship Rupees Rupees
+
+ OTHER LIABILITIES & PROVISIONS
+ - ARY Laguna (Pvt) Limited Associated Company Common Director 36,666,663 23,333,331
+
+ Income on Financing - Ijara Rentals
+ Related Parties
+ - Stallion Deliveries (Pvt) Limited Associated Company Common Director 993,374 826,920
+ - Maryam Goods Transport (Pvt) Limited Associated Company Common Director 2,031,780 338,630
+ - New Delite Company (Pvt) Limited Associated Company Common Director 22,027,225 6,250,455
+ 25,052,379 7,416,005
+ Others 9,580,086 723,199
+ 34,632,465 8,139,204
+
+ Income on Financing - Under Islamic Mode
+ Related Parties
+ - New Delite Company Limited Associated Company Common Director 4,430,407 7,694,159
+ - Madina Electronics Associated Company Common Director 4,361,675 4,151,445
+ - Stallion Deliveries (Pvt) Limited Associated Company Common Director 267,685 1,269,187
+ - Maryam Goods Transport (Pvt) Limited Associated Company Common Director 2,979,361 2,738,097
+ 12,039,128 15,852,888
+ Others 4,261,120 3,140,001
+ 16,300,248 18,992,889
+
+ Misc. Income
+ Related Parties
+ - ARY Services (PVt) Ltd Associated Company Common Director – 377,520
+ - ARY Laguna (Pvt) Limited Associated Company Common Director 837,638 –
+ - ARY Communication Ltd Associated Company Common Director 322,997 –
+ - Shakeel Ahmed Chief Financial Officer CFO 72,602 114,980
+
+ Personal loan
+ - Zafar M. Sheikh Chief Executive Directorship
+ - Loan paid during the year 1,800,000 2,290,614
+ - Loan received during the year 3,699,994 2,982,964
+ - Shakeel Ahmed
+ - Loan paid during the year Chief Financial Officer CFO 1,500,000 –
+ - Loan received during the year 1,309,836 186,045
+
+
+
+
+ 64 ANNUAL REPORT 2025
+----
+Balances as at the period end
+ 2025 2024
+ Nature of Relationship Audited Audited
+Nature of Balances Basis of Relationship Rupees Rupees
+
+Murabaha and other finance
+ Related Parties
+- New Delite Company Limited Associated Company Common Director 1,745,244 47,593,734
+- Madina Electronics Associated Undertaking Common Director 20,146,841 28,711,751
+- Stallion Deliveries (Pvt) Limited Associated Company Common Director 1,019,352 1,166,724
+- Maryam Goods Transport (Pvt) Limited Associated Company Common Director 11,209,387 13,089,726
+ 34,120,824 90,561,935
+ Others 29,252,820 18,548,743
+ 63,373,644 109,110,678
+
+Accured profit
+ Related Parties
+- New Delite Company Limited Associated Company Common Director 302,381 4,732,788
+- Madina Electronics Associated Undertaking Common Director 2,996,644 7,913,559
+- Stallion Deliveries (Pvt) Limited Associated Company Common Director 259,620 215,661
+- Maryam Goods Transport (Pvt) Limited Associated Company Common Director 5,394,588 8,373,949
+ 8,953,233 21,235,957
+ Others 6,568,819 2,481,769
+ 15,522,052 23,717,726
+
+Ijarah rental receiveable
+ Related Parties
+- New Delite Company Limited Associated Company Common Director 2,002,475 –
+ Others 772,082 67,665
+ 2,774,557 67,665
+
+Other Receiveable
+- ARY Communication Ltd Associated Company Common Director 322,997 –
+- Jan Muhammad Chairman Directorship 17,781,920 –
+
+Personal loan
+- Zafar M. Sheikh Chief Executive Directorship 3,033,360 4,940,994
+- Shakeel Ahmed Chief Financial Officer CFO 1,322,827 –
+
+Accrued and other liabilities
+- ARY IQ Precious Metals (Private) Limited Associated Company Common Director – 23,535
+
+OTHER LIABILITIES & PROVISIONS
+ Advance against property
+- ARY Laguna (Pvt) Limited Associated Company Common Director 69,999,993 33,333,330
+
+
+
+
+ ANNUAL REPORT 2025 65
+----
+PATTERN OF SHAREHOLDING
+ FORM "34" SHAREHOLDERS STATISTICS
+ AS AT DECEMBER 31, 2025
+
+
+
+ Number of Shareholdings Total
+ Shareholders From To Shareholders
+
+ 877 1 100 30,991
+ 521 101 500 125,571
+ 178 501 1000 135,245
+ 549 1001 5000 958,281
+ 66 5001 10000 461,239
+ 22 10001 15000 264,062
+ 7 15001 20000 118,771
+ 7 20001 25000 151,533
+ 8 25001 30000 224,913
+ 3 35001 40000 115,066
+ 3 45001 50000 142,113
+ 1 50001 55000 51,947
+ 3 60001 65000 185,354
+ 1 105001 110000 106,000
+ 1 160001 165000 160,193
+ 3 185001 190000 560,553
+ 1 235001 240000 239,470
+ 1 265001 270000 266,521
+ 1 345001 350000 346,931
+ 2 430001 435000 865,862
+ 1 450001 455000 452,646
+ 1 565001 570000 569,250
+ 1 810001 815000 813,022
+ 1 1055001 1060000 1,055,516
+ 1 1065001 1070000 1,065,168
+ 1 1250001 1255000 1,253,384
+ 1 1330001 1335000 1,334,574
+ 1 1345001 1350000 1,348,374
+ 1 1355001 1360000 1,355,367
+ 1 1630001 1635000 1,634,952
+ 1 1805001 1810000 1,809,582
+ 2 2095001 2100000 4,198,806
+ 2 2560001 2565000 5,121,086
+ 1 2565001 2570000 2,567,354
+ 1 3215001 3220000 3,215,530
+ 1 3360001 3365000 3,362,425
+ 1 4195001 4200000 4,197,614
+ 1 4200001 4205000 4,200,984
+ 1 5685001 5690000 5,687,112
+ 1 8395001 8400000 8,395,230
+ 2,277 Total 59,148,592
+
+Sr. Number of Total Percentage
+No. Catagories of Shareholders Shareholders Shareholders %
+ 1 Individuals 2,244 57,223,736 96.75
+ 2 Investment Companies 4 2,329 0
+ 3 Insurance Companies 1 264 0
+ 4 Joint Stock Companies 19 32,580 0.06
+ 5 Financial Institutions 5 5,837 0.01
+ 6 Modaraba Companies 1 1,022 0
+ 7 Mutual Fund 1 1,634,952 2.76
+ 8 Others 1 239,470 0.4
+ 9 Employees Benevolent Fund 1 8,402 0.01
+ 2,277 59,148,592 100
+
+
+
+68 ANNUAL REPORT 2025
+----
+Security Investment Bank Limited
+Detail for pattern of shareholding as on 31 December 2025
+
+
+ Sum of
+ Row Labels %
+ Shares held
+
+ 1) Individual 17,990,370
+ Individual 17,990,370 30.42
+
+ 2) Investment companies except ICP 2,329
+ Investment companies except ICP 2,329 0.00
+
+ 3) Public / Private Sector Companies and Corporations 272,050
+ Public / Private Sector Companies and Corporations 272,050 0.46
+
+ 4) Directors, Chief Executive Officer and their spouse and minor children 5,726
+ Haji Jan Muhammad 1,403 0.00
+ Muhammad Mehboob 3,173 0.01
+ Zillay Huma Khan 1,150 0.00
+
+ 5) Investment Corporation of Pakistan 1,960
+ Investment Corporation of Pakistan 1,960 0.00
+
+ 6) Associated companies, undertakings and related parties 23,252,756
+ Fouzia Bano 2,098,806 3.55
+ Maryiam Bai 1,355,367 2.29
+ Muhammad Hanif 2,560,543 4.33
+ Muhammad Iqbal 4,696,999 7.94
+ Shahnaz Javed 4,197,614 7.10
+ Yasmin Bano 2,560,543 4.33
+ Zarina Iqbal 3,215,530 5.44
+ Samreen Shoaib 2,567,354 4.34
+
+ 1,650,477
+
+ 7) Banks, DFIs, Insurance Companies, Modarabas and Mutual Funds except
+ National Bank of Pakistan, Trustee Department 1,650,477 2.79
+
+ 8) Shareholders holding ten percent or more voting interest 15,972,924
+ Amina Bano 8,395,230 14.19
+ HAR 7,577,694 12.81
+
+ Grand Total 59,148,592 100.00
+
+
+
+
+ ANNUAL REPORT 2025 69

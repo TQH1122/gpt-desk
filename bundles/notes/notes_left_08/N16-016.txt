@@ -1,0 +1,818 @@
+Label: N16-016
+Company: Safe Mix Concrete Limited
+Report year (YEAR): 2026
+
+03 Mission and Vision
+
+07 Company Information
+
+08 Notice Of Annual General Meeting
+
+17 Directors' Profile
+
+25 Review Report By The Chairman
+
+27 Directors' Report
+
+32 Key Operational & Financial Data
+
+33 Pattern Of Shareholding
+
+35 Review Report To The Members On Statement Of
+ Compliance With The Code Of Corporate Governance
+
+38 Statement Of Compliance With Listed Companies
+ (Code Of Corporate Governance) Regulation, 2019
+
+44 Auditors' Report To The Members
+
+47 Statement Of Financial Position
+
+48 Statement Of Profit Or Loss
+
+49 Statement Of Comprehensive Income
+
+50 Statement Of Changes In Equity
+
+51 Statement Of Cash Flows
+
+52 Notes To The Financial Statements
+
+94 Directors' Report (Urdu)
+
+96 Notice Of Annual General Meeting (Urdu)
+
+98 Proxy Form
+
+
+
+
+ 02
+----
+DIRECTORS’
+ REPORT
+On behalf of the Board of Directors of Safe Mix Concrete Limited (SMCL) (“the Company”), we are pleased to
+present herewith the Directors’ Report along with the annual audited financial statement for the year ended
+June 30, 2026, together with auditors’ report thereon.
+
+OVERVIEW
+
+Since the beginning of the new financial year, the economy has continued to show signs of recovery, although
+renewed inflationary pressures and elevated input costs remain key challenges. Inflation increased during
+July and August 2026, while the policy rate remained at 11.5%, keeping financing costs relatively elevated.
+
+For the ready-mix concrete industry, the gradual improvement in real estate and construction activities
+presents opportunities for increased demand. However, higher fuel, energy and other input costs continue to
+exert pressure on production and transportation costs. Against this backdrop, the Company remains focused
+on expanding sales volumes, maintaining competitive pricing and improving operational efficiencies to
+manage costs and sustain profitability.
+
+During the financial year 2025-2026, the Company continued to demonstrate satisfactory operational and
+financial performance, recording a net profit after tax of PKR 125.267 million, as compared to PKR 102.714 million
+in the prior year.
+
+In the reviewed period, the Company achieved the highest ever sales figure of PKR 2,227.39 million, which
+represents an increase of approximately 35% when compared to last year’s sales figure of PKR 1,652.01 million,
+showing the Company’s ability to acquire greater market share by adopting competitive pricing strategies in
+the commercial market. The cost of sales for the year amounted to PKR 1,898.62 million, as compared to PKR
+1,395.66 million in the last year. This led to a gross profit of PKR 328.77 million for the year, as compared to the
+previous year’s gross profit of PKR 256.35 million, showcasing a positive variance of PKR 72.43 million year on
+year.
+
+In terms of expenses, the Company incurred administrative and selling expenses of PKR 104.64 million during
+the year, compared to PKR 66.977 million in the previous year. Finance costs increased to PKR 38.45 million
+from PKR 37.315 million reported last year, while other income stood at PKR 4.34 million, compared to PKR 6.423
+million in the preceding year.
+
+ Year Ended June 30
+OPERATIONAL RESULTS
+ 2026 2025
+ ----------Rupees----------
+Particulars
+Sales 2,227,393,773 1,652,008,725
+Cost of Sales (1,898,620,548) (1,395,658,868)
+Gross Profit 328,773,225 256,349,857
+Administrative & Selling Expenses (104,642,364) (66,977,225)
+Operating Profit 224,130,861 189,372,632
+Other Expenses (4,239,517) (6,484,478)
+Finance Cost (38,449,248) (37,315,642)
+Other Income 4,340,437 6,423,943
+Profit Before Taxation 172,963,538 141,076,354
+Taxation (47,696,775) (38,362,713)
+Profit After Taxation 125,266,763 102,713,641
+EPS – Basic and Diluted 5.01 4.11
+
+
+
+
+ 27
+----
+CATEGORY OF
+ SHAREHOLDERS
+ As on 30/06/2026
+
+
+
+ Particulrs Shareholders Shares held Percentage
+
+
+Directors and their spouse(s) and
+minor children
+SYED NAJMUDDUJA JAFFRI 1 500 0.00
+MR. ABDUS SAMAD HABIB 1 8,961,002 35.84
+MR. MUHAMMAD KASHIF HABIB 1 1,146,042 4.58
+MR. AHSAN ANIS 1 500 0.00
+MR. ABDUL QADIR 1 2,016 0.01
+MR. MUHAMMAD SIDDIQ KHOKHAR 1 2 0.00
+MS. ANNA SAMAD 1 500 0.00
+
+Associated Companies, undertakings and
+related parties 1 6,908,018 27.63
+
+NIT and ICP - - -
+
+Bank Development Financial Institutions,
+ Non-Banking Financial Iinstitutions - - -
+
+Insurane Companies - - -
+
+Modarabas and Mutual Funds - - -
+
+General Public
+ a. Local 987 4,673,019 27.63
+ b. Foreign 65 213,634 0.85
+Others 8 3,094,767 12.38
+Totals 1,068 25,000,000 100.00
+
+ Particulrs Shares held Percentage
+
+
+MR. ABDUS SAMAD HABIB 8,961,002 35.84
+ARIF HABIB CORPORATION LIMITED 6,908,018 27.63
+
+
+
+
+ 34
+----
+SAFE MIX CONCRETE LIMITED
+ STATEMENT OF FINANCIAL POSITION
+ As At June 30, 2026
+
+
+ (Restated)
+ ASSETS 2026 2025
+ Note ------------- Rupees -------------
+ Non-current assets
+ Property, plant and equipment 4 472,060,332 283,953,782
+ Right of use asset 5 17,098,039 3,064,465
+ Intangibles 6 141,502 162,222
+ Long term deposits 366,940 23,500
+ Long term advances 7 89,723,371 80,534,600
+ Deferred taxation - net 8 29,664,309 35,680,048
+ 609,054,493 403,418,617
+ Current assets
+ Stock-in-trade 9 13,293,553 21,179,019
+ Stores, spares and loose tools 20,534,376 19,408,559
+ Trade debts 10 456,491,718 379,613,239
+ Loans and advances 11 31,661,133 20,250,726
+ Prepayments and other receivables 12 32,115,988 5,333,269
+ Tax due from government 13 120,964,320 80,724,361
+ Cash and bank balances 14 48,741,872 52,709,351
+ 723,802,960 579,218,524
+
+ Total assets 1,332,857,453 982,637,141
+
+ EQUITY AND LIABILITIES
+ Share capital and reserves
+ Authorized capital
+ 35,000,000 (June 30, 2023: 35,000,000) ordinary
+ share of Rs. 10 each 15 350,000,000 350,000,000
+ Issued, subscribed and paid up capital 15 250,000,000 250,000,000
+ Capital reserve
+ Share premium 14,728,576 14,728,576
+ Revenue reserve
+ Accumulated profit 230,758,951 169,070,383
+ 495,487,527 433,798,959
+ Non-current liabilities
+ Long term financing - secured 16 133,652,379 97,328,102
+ Lease liability 17 14,884,100 2,809,694
+ Staff retirement benefits 18 36,625,119 29,730,996
+ 185,161,598 129,868,792
+ Current liabilities
+ Trade and other payables 19 544,526,417 303,901,223
+ Advance from customers 20 11,380,960 17,219,871
+ Current maturity of long term financing 16 73,335,331 43,584,513
+ Current maturity of lease liability 17 3,826,102 961,451
+ Loan from director 21 17,241,102 51,941,102
+ Unclaimed dividend 611,880 300,213
+ Accrued markup 22 1,286,536 1,061,017
+ 652,208,328 418,969,390
+ Contingencies and commitments 23
+ Total equity and liabilities 1,332,857,453 982,637,141
+
+ The annexed notes from 1 to 41 form an integral part of these financial statements.
+
+
+
+
+ Abdul Samad Habib Ahsan Anis Farrukh Nawaz
+47 CEO Director CFO
+----
+SAFE MIX CONCRETE LIMITED
+ NOTES TO THE FINANCIAL STATEMENTS
+ For the year ended June 30, 2026
+
+
+
+
+ 4.1 Operating fixed assets
+
+
+
+ Plant and Furniture and Solar & other Office
+ Buidling Computers electrical Vehicles Total
+ Machinery fixture equipment
+ equipment
+As at Jul 1, 2024 –––––––––––––––––––––––––––––––––––––––––––––––––– Rupees ––––––––––––––––––––––––––––––––––––––––––––––––––––––
+Cost 9,715,878 396,170,128 1,014,665 2,077,702 508,576 4,644,642 6,577,828 420,709,419
+Accumulated depreciation (1,195,813) (134,167,004) (554,176) (1,369,430) (383,485) (2,324,737) (4,706,900) (144,701,545)
+Net book value 8,520,065 262,003,124 460,489 708,272 125,091 2,319,905 1,870,928 276,007,874
+Movement during the year
+ended June 30, 2025
+Opening net book value 8,520,065 262,003,124 460,489 708,272 125,091 2,319,905 1,870,928 276,007,874
+
+- Additions - 5,618,538 - 168,000 - 333,115 15,286,266 21,405,919
+Disposals:
+ - Cost - - - - - - (4,163,750) (4,163,750)
+ - Accumulated depreciation - - - - - - 624,563 624,563
+ - - - - - (3,539,187) (3,539,187)
+Depreciation for the year (426,003) (22,212,431) (46,049) (228,682) (12,509) (254,691) (2,340,459) (25,520,824)
+
+Closing net book value 8,094,062 245,409,231 414,440 647,590 112,582 2,398,329 11,277,548 268,353,782
+
+As at June 30, 2025
+Cost 9,715,878 401,788,666 1,014,665 2,245,702 508,576 4,977,757 17,700,344 437,951,588
+Accumulated depreciation (1,621,816) (156,379,435) (600,225) (1,598,112) (395,994) (2,579,428) (6,422,796) (169,597,806)
+Net book value 8,094,062 245,409,231 414,440 647,590 112,582 2,398,329 11,277,548 268,353,782
+Movement during the year
+ended June 30, 2026
+Opening net book value 8,094,062 245,409,231 414,440 647,590 112,582 2,398,329 11,277,548 268,353,782
+- Additions 2,285,000 180,391,502 112,500 1,131,865 - 5,120,801 16,767,233 205,808,901
+Disposals:
+ - Cost - - - - - - (6,222,516) (6,222,516)
+ - Accumulated depreciation - - - - - - 1,348,211 1,348,211
+ - - - - - (4,874,305) (4,874,305)
+Depreciation for the year (480,870) (31,369,174) (46,132) (392,396) (11,258) (691,275) (3,818,565) (36,809,670)
+Impairment for the year (1,503,560) (1,503,560)
+
+Closing net book value 9,898,192 392,927,999 480,808 1,387,059 101,324 6,827,855 19,351,911 430,975,148
+
+As at June 30, 2026
+Cost 12,000,878 582,180,168 1,127,165 3,377,567 508,576 10,098,558 28,245,061 637,537,973
+Accumulated depreciation (2,102,686) (189,252,169) (646,357) (1,990,508) (407,252) (3,270,703) (8,893,150) (206,562,825)
+Net book value 9,898,192 392,927,999 480,808 1,387,059 101,324 6,827,855 19,351,911 430,975,148
+
+ 10% & units of
+Annual rates of depreciation 5% production / 10% 30% 10% 10% - 30% 20%
+ transported
+
+
+ 62
+----
+SAFE MIX CONCRETE LIMITED
+ NOTES TO THE FINANCIAL STATEMENTS
+ For the year ended June 30, 2026
+
+
+
+
+ 10.2 This include amount receivable from related parties against sale made during the year. Their balances as at reporting
+ date and maximum aggregate balance during the year (with respect to year end balances) are stated below:
+
+ Maximum aggregate balance (w.r.t to
+ Balance as at June 30,
+ year end balance)
+ 2026 2025 2026 2025
+ -----------------------------Rupees-------------------------
+
+ Globe Residency REIT 62,221,911 102,995,926 126,172,913 196,444,293
+ Naya Nazimabad Apartment REIT 62,426,939 - 105,060,277 -
+ Javedan Corporation Limited 2,049,171 13,816,730 32,795,724 143,648,021
+ Rahat Residency REIT 14,201,143 17,716,186 33,142,719 40,402,774
+ Silk Islamic Development REIT 5,483 5,482 5,482 5,482
+ Signature Residency REIT 3,594,530 12,593,135 23,376,033 37,940,918
+ 144,499,177 147,127,459 320,553,148 418,441,488
+
+
+
+ 2026 2025
+ 10.3 Provision for expected credit loss Note ------------- Rupees -------------
+ Balance as at beginning of the year 148,459,377 141,974,899
+ Charged for the year 2,735,957 6,484,478
+ Balance as at closing of the year 151,195,334 148,459,377
+
+ 11. LOANS AND ADVANCES
+
+ Advances
+ - to suppliers 27,178,487 18,354,203
+ - to staff for purchases 187,692 -
+ 27,366,179 18,354,203
+
+ Loans to employees 11.1 4,294,954 1,896,523
+ 31,661,133 20,250,726
+
+ 11.1 These are interest free loans provided to employees in accordance with the terms of employment and are recovered
+ through deduction from monthly payroll. These are secured against the balance held in gratuity account.
+
+
+ 12. PREPAYMENTS AND OTHER RECEIVABLES 2026 2025
+ Note ------------- Rupees -------------
+ Prepayment
+ Insurance 10,281,234 4,689,052
+ Other 1,519,786 141,357
+ 11,801,020 4,830,409
+ Other receivables 10.1 20,314,968 502,860
+ 32,115,988 5,333,269
+ 13. TAX DUE FROM GOVERNMENT
+
+ Income tax refundable 13.1 120,964,320 71,021,013
+ Sindh sales tax refundable / adjustable - 9,703,348
+ 120,964,320 80,724,361
+
+65
+----
+SAFE MIX CONCRETE LIMITED
+ NOTES TO THE FINANCIAL STATEMENTS
+ For the year ended June 30, 2026
+
+
+ 2026 2025
+ 19. TRADE AND OTHER PAYABLES Note ------------- Rupees -------------
+ Trade creditors 19.1 408,180,078 201,549,704
+ Withholding taxes payable 2,982,946 3,421,140
+ Sales tax payable 4,663,518 -
+ Accrued expenses 18,398,886 18,232,989
+ Workers' Profit Participation Fund payable 19.2 76,736,759 62,081,385
+ Workers' Welfare Fund payable 19.3 & 41 16,672,098 13,142,230
+ Due to director 19.4 - 2,150,000
+ Payable against cement 9,029,404 -
+ Other payables 7,862,728 3,323,775
+ 544,526,417 303,901,223
+
+ 19.1 This includes payable to Power Cement Limited, an associated company, amounting to Rs. 153.262 million (2025: Rs.
+ 48.488 million).
+ 2026 2025
+ 19.2 Workers' Profit Participation Fund payable
+ Note ------------- Rupees -------------
+ Opening balance 62,081,385 48,762,550
+ Interest on fund utilized by the Company 30 6,647,610 5,994,680
+ Charge for the year 32 9,289,127 7,599,823
+ 78,018,122 62,357,053
+ Payment made during the year (1,281,363) (275,668)
+ Closing balance 76,736,759 62,081,385
+
+ 19.3 Workers' Welfare Fund payable
+
+ Opening balance 13,142,230 9,821,952
+ Charge for the year 32 3,529,868 3,320,278
+ Closing balance 16,672,098 13,142,230
+
+ 19.4 This represents an amount of Rs. nil (2025: Rs. 2.150 million) paid by the CEO to Mega Motors against the purchase of
+ a car by the Company for the CEO, in line with the entitlement under the Company’s policy.
+
+ 20. ADVANCE FROM CUSTOMERS
+
+ Advances from customers 20.1 11,380,960 17,219,871
+
+ 20.1 During the year, the company has delivered 73% of services against last years advances.
+
+ 21. LOAN FROM DIRECTOR
+
+ Loan from director 21.1 17,241,102 51,941,102
+
+ 21.1 This represents loan obtained from director, Mr. Abdul Samad, by the Company. According to the agreement, principal
+ and markup will be payable on demand and markup will be charged at the rate of 3 month KIBOR + 2% with effect
+ from April 01, 2023 till August 18, 2025, thereafter, according to the revised agreement dated April 27, 2026 the markup
+ has been waived off.
+
+ 22. ACCRUED MARKUP
+
+ Long term financing 1,286,536 333,270
+ Related party loan - 727,747
+ 1,286,536 1,061,017
+
+
+69
+----
+SAFE MIX CONCRETE LIMITED
+NOTES TO THE FINANCIAL STATEMENTS
+For the year ended June 30, 2026
+
+
+
+
+23. CONTINGENCIES AND COMMITMENTS
+
+23.1 Contingencies
+
+23.1.1 Deputy Commissioner of Inland Revenue (DCIR) issued a notice in respect of the tax audit for Tax Year 2019 in the
+ previous year. The Company duly complied with the requirements by providing all relevant documentary evidence in
+ response to the queries raised. However, through an order dated June 30, 2025, the DCIR raised a demand of PKR
+ 24.392 million. During the year, through an order u/s 114 of Income Tax Ordinance, 2001 DCIR recovered 10% of the
+ demand order amounting to Rs. 2.4 million. The Company believes that the demand is primarily based on audit
+ observations which lack legal merit and are founded on subjective interpretation. Accordingly, the Company has filed an
+ appeal before the Commissioner Inland Revenue (Appeals) under the directions of management. Based on the advice
+ of its legal and tax advisors, the Company is confident that the demand raised under section 122(1)(5) of the Income
+ Tax Ordinance, 2001 will be set aside and, therefore, no provision has been recorded in these financial statements.
+
+23.1.2 During the year the Deputy Commissioner Inland Revenue, Lahore (DCIR), issued a notice bearing C.No.ST/406 dated
+ 14 October 2025 under Section 11E of the Sales Tax Act, 1990 (the Act) alleging non-declaration of sales in monthly
+ sales tax returns from July 2021 to August 2024 demanding recovery of sales tax of Rs. 569.97 million along with default
+ surcharge and penalty. Aggrieved by the notice, the Company filed writ petition no. 15596/2026 before the Lahore High
+ Court in March 2026 contending that the Company's activity constitutes a service, and that sales tax on services is a
+ provincial subject. Further, taxing the Company under both the Act and the Sindh Sales Tax on Services Act, 2011 (SST)
+ would amount to unconstitutional double taxation. The Company contended on FBR's own clarification dated 20 August
+ 2009 confirming that Ready-Mix Concrete is not liable to sales tax under the Act, which is binding on the Board and
+ precludes a contrary position. Based on the Company's legal advisor's opinion and supporting judicial precedent in a
+ similar matter, the management believes the Company has a strong case and is likely to be decided in its favor.
+ Accordingly, no provision has been recognized in these financial statements.
+
+
+
+ 2026 2025
+ Note ------------- Rupees -------------
+23.2 Commitments
+
+ Commitments in respect of Diminishing Musharakah 515,414,160 612,503,627
+
+24. REVENUE- net
+
+ Sale of concrete mix 2,561,502,839 1,899,810,034
+ Less : Sindh sale tax (334,109,066) (247,801,309)
+ sales 24.1 2,227,393,773 1,652,008,725
+
+25. COST OF SALES
+
+ Raw materials consumed 25.1 1,401,357,964 1,029,136,558
+ Stores consumed 25.2 45,848,360 51,644,966
+ Fuel and power 204,950,576 135,694,877
+ Salaries, wages and other benefits 25.3 & 25.4 153,670,199 121,044,315
+ Repair and maintenance 18,098,194 13,299,116
+ Equipment hiring charges 24,436,057 11,767,064
+ Depreciation on property, plant and equipment 4.1.1 31,780,011 22,377,781
+ Depreciation on right of use asset 5 4,274,510 1,021,488
+ Site preparation and sample testing 6,560,948 5,314,942
+ Fees and subscriptions 25.5 - 1,020,000
+ Insurance expense 7,643,729 3,337,761
+ 1,898,620,548 1,395,658,868
+
+
+ 70
+----
+SAFE MIX CONCRETE LIMITED
+ NOTES TO THE FINANCIAL STATEMENTS
+ For the year ended June 30, 2026
+
+
+
+ 2026 2025
+ 25.1 Raw materials consumed Note ------------- Rupees -------------
+
+ Cement consumption 25.1.1 802,518,699 611,140,673
+ Other raw materials 25.1.2 598,839,265 417,995,885
+ 1,401,357,964 1,029,136,558
+ 25.1.1 Cement consumption
+
+ Opening stock of cement 3,298,730 3,574,744
+ Purchases of cement 25.1.1.1 796,636,965 618,209,513
+ 799,935,695 621,784,257
+ Closing stock of cement - (3,298,730)
+ 799,935,695 618,485,527
+ Add: Opening cement consumed for receivable settlement 10,377,783 3,032,929
+ Add: Closing cement to be consumed for payable settlement 9,029,404 -
+ Less: Closing cement consumed for receivable settlement (16,824,183) (10,377,783)
+ 25.1.1.2 2,583,004 (7,344,854)
+ 802,518,699 611,140,673
+
+ 25.1.1.1 These include Rs. 757.424 million (2025: Rs. 568.387 million) in respect of cement purchased from Power Cement
+ Limited, a related party.
+
+ 25.1.1.2 This represents cement used by the Company in the production and delivery of concrete mix to a customer. The
+ customer is required to return an equivalent quantity of cement to the Company in the future for its own consumption.
+ Accordingly, the transaction has been recognized as a receivable in the Company’s books until the cement is returned.
+
+
+ 2026 2025
+ Note ------------- Rupees -------------
+ 25.1.2 Other raw materials consumption
+
+ Opening stock of raw materials 17,880,289 23,002,841
+ Purchases of raw materials 594,252,529 412,873,333
+ 612,132,818 435,876,174
+ Closing stock of raw materials (13,293,553) (17,880,289)
+ 598,839,265 417,995,885
+ 25.2 Stores consumed
+
+ Opening stock of stores, spares and loose tools 19,408,559 15,904,146
+ Purchases of store items 243,892,228 182,639,207
+ 263,300,787 198,543,353
+ Closing stock of stores, spares and loose tools (20,534,376) (19,408,559)
+ 242,766,411 179,134,794
+ Less : Diesel consumption transferred to Fuel and power (196,918,051) (127,489,828)
+ 45,848,360 51,644,966
+
+ 25.3 These include Rs. 3.83 million (2025: Rs. 6.372 million) in respect of staff retirement benefits.
+
+ 25.4 This includes Rs. 77.93 million (2025: Rs. 64.37 million) charged for man power services from a contractor.
+
+ 25.5 This represents the fees paid to EHS Management Services (Private) Limited for certification on maintaining
+ sustainable environment within the factory premises.
+
+
+
+
+71
+----
+SAFE MIX CONCRETE LIMITED
+ NOTES TO THE FINANCIAL STATEMENTS
+ For the year ended June 30, 2026
+
+
+ 2026 2025
+ 30. FINANCE COSTS Note ------------- Rupees -------------
+
+ Mark-up on borrowings 30.1 29,032,508 30,229,778
+ Interest on worker participation profit fund 19.2 6,647,610 5,994,680
+ Finance cost on lease liability 17 2,630,973 1,049,514
+ Bank charges 138,157 41,670
+ 38,449,248 37,315,642
+ 30.1 Breakup of markup on borrowings
+
+ Long term financing 16 28,452,845 16,843,610
+ Loan from related party 21 579,663 13,386,168
+ 29,032,508 30,229,778
+ 31. LEVIES
+
+ Workers' Profit Participation Fund 19.2 9,289,127 7,599,823
+ Workers' Welfare Fund 19.3 3,529,868 3,320,278
+ 12,818,995 10,920,101
+ 32. INCOME TAX EXPENSE
+
+ Current 41,681,036 24,204,327
+ Deferred tax Expense - net 6,015,739 14,158,386
+ 47,696,775 38,362,713
+ 32.1 Status of income tax assessments
+
+ The income tax assessments of the Company are deemed to have been finalized up to, and including, the tax year 2025
+ (accounting year ended June 30, 2025) based on the returns of income filed by the Company with the concerned
+ taxation authority. As per section 120 of the Income Tax Ordinance, 2001 ('the Ordinance'), a tax return filed by a
+ taxpayer is treated as an assessment order issued by the concerned taxation authority unless the same is selected for
+ re-assessment / audit as per the legal provisions stipulated in the Ordinance.
+
+ 32.2 Relationship between tax expense and accounting profit
+ 2026 2025
+ Note ------------- Rupees -------------
+
+ Profit before taxation 185,782,533 151,996,455
+
+ Tax at the applicable rate of 29% (2025: 29%) 53,876,935 44,078,972
+ Tax effect of super tax - 160,139
+ Tax effect of non deductible / other expenses (12,195,899) (20,034,784)
+ Impact of deferred tax 6,015,739 14,158,386
+ Prior year effect - -
+ 47,696,775 38,362,713
+ 33. EARNINGS PER SHARE - BASIC AND DILUTED
+
+ 33.1 Basic earning per share
+
+ Profit after taxation 125,266,763 102,713,641
+
+ Weighted average number of ordinary shares
+ outstanding during the year 25,000,000 25,000,000
+
+ Earning per share 5.01 4.11
+
+
+
+
+73
+----
+SAFE MIX CONCRETE LIMITED
+NOTES TO THE FINANCIAL STATEMENTS
+For the year ended June 30, 2026
+
+
+
+ 2026 2025
+34. CASH AND CASH EQUIVALENTS Note ------------- Rupees -------------
+
+ Cash and bank balances 14 48,741,872 52,709,351
+
+35. REMUNERATION OF CHIEF EXECUTIVE, DIRECTORS AND EXECUTIVES
+
+ 2026
+ Chief Executive Non - Excecutive Executives Total
+ Particulars
+ Directors
+ ––––––––––––––– Rupees ––––––––––––––––
+ Managerial Remenuration 2,277,024 - 11,169,382 13,446,406
+ Allowances 2,403,084 - 12,685,512 15,088,596
+ Meeting fee - 150,000 - 150,000
+ Bonus - - 2,841,866 2,841,866
+ Total 4,680,108 150,000 26,696,760 31,526,868
+ No. of persons 1 3 6 10
+
+ 2025
+ Particulars
+ Chief Executive Directors Executives Total
+ ––––––––––––––– Rupees ––––––––––––––––
+ Managerial Remenuration 2,173,524 - 12,416,764 14,590,288
+ Allowances 1,778,334 - 12,551,605 14,329,939
+ Meeting fee - 262,500 - 262,500
+ Bonus - - 1,768,586 1,768,586
+ Total 3,951,858 262,500 26,736,955 30,951,313
+ No. of persons 1 2 6 9
+
+
+36. FINANCIAL INSTRUMENTS
+
+36.1 Financial risk analysis
+
+ The Board of Directors of the Company has overall responsibility for the establishment and oversight of the Company's
+ risk management framework. The Company has exposure to the following risks from its use of financial instruments:
+
+ - Credit risk
+ - Liquidity risk
+ - Market risk
+
+36.1.1 Credit risk
+
+ Credit risk is the risk that one party to a financial instrument will cause a financial loss for the other party by failing to
+ discharge an obligation.
+
+ A financial asset is regarded as credit impaired as and when it falls under the definition of a 'defaulted' financial asset.
+ For the Company’s internal credit management purposes, a financial asset is considered as defaulted when it is past
+ due for 90 days or more.
+
+ The Company writes off a defaulted financial asset when there remains no reasonable probability of recovering the
+ carrying amount of the asset through available means.
+
+
+ 74
+----
+SAFE MIX CONCRETE LIMITED
+NOTES TO THE FINANCIAL STATEMENTS
+For the year ended June 30, 2026
+
+
+
+38. CAPITAL MANAGEMENT
+
+ The management's policy is to maintain a strong capital base so as to maintain investor, creditor and market confidence
+ and to sustain future development of the business. The management closely monitors the return on capital along with
+ the level of distributions to ordinary shareholders. The management seeks to maintain a balance between higher returns
+ that might be possible with higher levels of borrowings and the advantages and security afforded by a sound capital
+ position.
+
+ The Company is not subject to any externally imposed capital requirement.
+
+ Following is the quantitative analysis of what the Company manages as capital:
+
+
+ 2026 2025
+ Borrowings: Note ------------- Rupees -------------
+
+ Long term financing 206,987,710 140,912,615
+ Loan from related parties 17,241,102 51,941,102
+ 224,228,812 192,853,717
+ Shareholders' equity:
+
+ Issued, subscribed and paid up capital 250,000,000 250,000,000
+ Share premium 14,728,576 14,728,576
+ Accumulated profits 230,758,951 169,070,383
+ 495,487,527 433,798,959
+ Total capital managed by the Company 719,716,339 626,652,676
+
+
+
+39. TRANSACTION AND BALANCES WITH RELATED PARTIES
+
+ The related parties comprise associated companies, directors & other close family members of key management
+ personnel . The Company in the normal course of business carries out transactions with various related parties other
+ than those which have been specifically disclosed elsewhere are as follows:
+
+
+
+
+ 80
+----
+SAFE MIX CONCRETE LIMITED
+ NOTES TO THE FINANCIAL STATEMENTS
+ For the year ended June 30, 2026
+
+
+
+
+ 2026 2025
+ Name of related party Basis of Particulars -------------- Rupees --------------
+
+ Power Cement Limited Company under Purchases made during the year 757,422,571 609,571,754
+ common control Payment made during the year 652,208,847 570,656,390
+ Expense incurred on behalf of Power Cement 440,000 -
+ Amount payable as at year end 153,261,826 48,488,102
+ Javedan Corporation Limited Company under Sales made during the year 99,770,516 61,643,124
+ common control Rent income during the year 6,000,000 1,800,000
+ Rent adjusted against receivable balance 6,000,000 3,600,000
+ Loader income during the year 2,664,237 3,303,725
+ Receipts against loader income 936,912 2,717,427
+ Receipts against sale during the year 115,314,571 41,907,726
+ Amount receivable / (Payable) as at year end 2,049,171 13,816,730
+ Naya Nazimabad Apartment REIT Company under Sales made during the year 542,542,814 140,626,847
+ common control Receipts during the year 469,794,457 150,948,265
+ Amount receivable as at year end 62,426,939 -
+ Advance from customer as at year end - 10,321,418
+ Globe Residency REIT Company under Sales made during the year 305,842,547 439,251,227
+ common control Receipts during the year 346,616,562 518,967,504
+ Amount receivable as at year end 62,221,911 102,995,926
+ Rahat Residency REIT Company under Sales made during the year 57,011,272 77,892,115
+ common control Receipts during the year 60,526,315 71,576,737
+ Amount receivable as at year end 14,201,143 17,716,186
+ Silk Islamic Development REIT Company under Sales made during the year - -
+ common control Receipts during the year - -
+ Amount receivable as at year end 5,482 5,482
+ Signature Residency REIT Company under Sales made during the year 53,466,423 63,324,475
+ common control Receipts during the year 62,465,028 61,467,870
+ Amount receivable as at year end 3,594,530 12,593,135
+ Mr. Abdus Samad Chief Executive Interest accured during the year 4,672,174 13,419,753
+ Officer Interest paid during the year 1,176,471 37,536,887
+ Loan repaid during the year 34,700,000 35,058,898
+ Sales made during the year 2,293,729 11,349,935
+ Receipts during the year 2,293,729 11,349,935
+ Accrued markup 4,257,232 761,529
+ Loan payable as at year end 17,241,102 51,941,102
+ Amount Payable Against Vehicle Loan - 2,150,000
+
+
+
+
+81
+----
+SAFE MIX CONCRETE LIMITED
+ NOTES TO THE FINANCIAL STATEMENTS
+ For the year ended June 30, 2026
+
+
+ 2026 2025
+ 41.2 Number of employees Note
+
+ Total employees of the Company at the year end 56 45
+ Average employees of the Company during the year 51 43
+
+
+
+ 2026 2025
+ 41.3 Plant capacity and actual production Note
+
+ Capacity and actual production
+
+ Batching plant Cubic meter 918,000 162,630
+
+ Transit Mixer Cubic meter 158,400 140,950
+
+
+ Batching plant Cubic meter 918,000 129,230
+
+ Transit Mixer Cubic meter 151,200 105,100
+
+ The available capacity of the batching plant and transit mixer could not be fully utilized due to depressed economic
+ activity in the construction industry.
+
+ 41.4 Events after the reporting date
+
+ In its meeting held on September 30, 2026, the Board of Directors of the Company decided as follows:
+
+ (a) a final cash dividend of Rs. 3/- per share amounting to Rs. 75 million was proposed to be issued (2025: a final cash
+ divided of Rs. 2.5/- per share amounting to Rs. 62.5 million); and
+
+ (b) no bonus issue was proposed to be made (2025: 0% bonus issue).
+
+ The above proposed entitlements are to be approved by the members of the Company in their Annual General Meeting
+ (AGM) scheduled to be held on October 27, 2026. These financial statements do not reflect the said appropriation.
+
+ 41.5 Reclassification of corresponding figures
+
+ Corresponding figures have been rearranged and reclassified in these financial statements, wherever necessary, for the
+ purpose of comparison. Major reclassification are detailed hereunder:
+
+
+
+ Reclassified from component Reclassified to component Note Rupees
+
+ Advance to Suppliers Capital Work in Progress - Solar Panel
+ (Long term advances) (Property, Plant an Equipment) 4 15,600,000
+
+
+
+
+83

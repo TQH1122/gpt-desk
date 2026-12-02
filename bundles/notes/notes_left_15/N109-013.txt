@@ -1,0 +1,629 @@
+Label: N109-013
+Company: IMS
+Report year (YEAR): 2023
+
+Contents
+
+ 02 21
+ Company Information Review Report to the Members on
+ Statement of Compliance with the
+ code of Corporate Governance
+
+
+ 03 22
+ Vision & Mission Statements Independent Auditors Report
+ to the Members
+
+
+
+ 04 26
+ Notice of Annual General Meeting Statement of Financial Position
+
+
+
+ 06 27
+ Profile of Board of Directors Statement of Profit or Loss
+ and Other Comprehensive Income
+
+
+
+ 08 28
+ Chairman Review Statement of Cash Flows
+
+
+
+ 09 29
+ Directors Report to the Members Statement of Changes in Equity
+
+
+
+ 18 30
+ Six Years at a Glance Notes to the Financial Statements
+
+
+
+ 19 55
+ Statement of Compliance with the Pattern of Shareholding
+ code of Corporate Governance
+ Annexure
+ Form of Proxy
+----
+Credit Rating
+The Pakistan Credit Rating Agency (PACRA) has maintained credit rating of the Company as for long term A- (A minus)
+and for short term A1 (A one) ratings have been assigned. These ratings reflect low expectation of credit risk and strong
+capacity for timely repayments of financial commitments.
+Management Rating
+PACRA has maintained the management rating of the Company as BMR2+. The outlook on the assigned ratings is
+'Stable'. This certification has endorsed the Company's capability in upholding sound regulatory compliance, control
+environment, and financial management. Further, governance and risk management frameworks are effective while
+Human Resource, Information Technology and customer services are proactive.
+Pattern of Shareholding
+The detailed pattern of the shareholding and categories of shareholders of the Company as at December 31, 2023, as
+required under the listing regulations, have been appended to this Annual Report.
+The Name and Country of Origin of the Holding Company
+The Name of Holding Company has been changed from EFG Hermes Frontier Holdings LLC to EFG Hermes Brokerage
+Holding Limited having its office at Unit 6, Gate Building, West Wing, Dubai International Financial Centre, P.O.Box
+30727, Dubai, UAE.
+Merger & Amalgamation status
+Subject to sanction of the High Court of Sindh a merger of Intermarket Securities Limited (IMS) with and into the Company
+is under process. An initial Order has been issued by the High Court to convene an extraordinary general meeting of the
+shareholders that has been called on 28th March 2024 for the approval of Scheme of Arrangement by
+the shareholders. EOGM notice and respective documents are available on the Company Website.
+Corporate Social Responsibility
+The Company acknowledges the importance of corporate social responsibility and necessary measures are taken to fulfill
+its responsibilities.
+The Company being a service provider in nature of business undertakes necessary measures in respect of energy
+conversation and environment protection at its offices premises and safety and health of its employees.
+The Company has established proper systems and procedures to avoid corruption and to operate the Company in a
+professional and ethical manner to protect the clients and otherwise.
+The Company has excellent relationships with its peers, bankers, regulators and other relevant institutions / organizations.
+
+The Directors fully recognizing the social responsibilities are of the view that the provisions for charity, community welfare
+etc., will be considered in future depending on the Company's profitability/financial health.
+
+The Company's contribution to National Exchequer in the form of taxes and levies is given in the notes to the financial
+statements.
+
+Corporate Governance
+The Directors confirm compliance with the Corporate & Financial Reporting Framework of the Code of Corporate
+Governance for the annexed below:
+a) The financial statements, prepared by the management of the Company, present fairly its state of affairs, the results
+ of its operations, cash flows and changes in equity.
+b) Proper books of accounts of the Company have been maintained.
+c) Appropriate accounting policies have been consistently applied in the preparation of financial statements except
+ for the changes given in notes to the financial statements, if any; and accounting estimates are based on reasonable
+ and prudent judgments.
+d) International Financial Reporting Standards, as applicable in Pakistan, have been followed in the preparation of
+ financial statements and any departures there from has been adequately disclosed and explained.
+e) The system of internal control is sound in design and has been effectively implemented and monitored.
+f) There are no significant doubts upon the Company's ability to continue as a going concern.
+g) Key operating and financial data for last six years in summarized form is annexed.
+h) There are no statutory payments on account of taxes, duties, levies and charges which are outstanding as on
+ December 31, 2023 except for those disclosed in financial statements.
+i) The Company operates an approved contributory provident fund for its eligible employees. Value of investments
+ as per un-audited financial statements for the period ended December 31, 2023 amounts to approximately Rs.
+ 27,112,927/-.
+
+EFG Hermes Annual Report 2023 10
+----
+Statement of Financial Position
+As at December 31, 2023
+ 2023 2022
+ Note Rupees Rupees
+ASSETS
+
+NON-CURRENT ASSETS
+Property, plant and equipment 4 44,393,413 25,889,722
+Intangible assets 5 4,042,489 4,213,709
+Long-term investments 6 21,260,889 20,951,860
+Long-term deposits 550,000 550,000
+ 70,246,791 51,605,291
+
+CURRENT ASSETS
+Trade debts 7 27,411,570 12,439,476
+Short-term investments 8 283,141,515 818,932,475
+Advances, deposits, prepayments and other receivables 9 110,361,530 57,890,487
+Advance tax - net 8,050,786 31,116,024
+Receivable under margin finance 10 134,622,057 113,991,656
+Cash and bank balances 11 110,790,107 102,558,998
+ 674,377,565 1,136,929,116
+TOTAL ASSETS 744,624,356 1,188,534,407
+
+EQUITY AND LIABILITIES
+
+SHARE CAPITAL AND RESERVES
+Authorized capital
+100,000,000 (December 31, 2022: 100,000,000) ordinary
+ shares of Rs.10/- each 1,000,000,000 1,000,000,000
+
+Issued, subscribed and paid-up capital 12 200,156,500 200,156,500
+
+Revenue reserve - accumulated loss (254,378,899) (146,925,811)
+Capital reserve- Loss on
+re-measurement of investments (770,552) (1,079,581)
+Contribution from a related party 13 177,824,905 117,824,905
+ 122,831,954 169,976,013
+NON-CURRENT LIABILITIES
+Long-term loan 14 375,000,000 825,000,000
+
+
+CURRENT LIABILITIES
+Short-term running finance 15 59,144,617 2,333,386
+Trade and other payables 16 176,577,609 180,145,255
+Unclaimed dividend 11,070,176 11,079,753
+ 246,792,402 193,558,394
+CONTINGENCIES AND COMMITMENTS 17 - -
+
+TOTAL EQUITY AND LIABILITIES 744,624,356 1,188,534,407
+
+
+
+The annexed notes from 1 to 35 form an integral part of these financial statements.
+
+
+
+
+Chief Executive Officer Director Chief Financial Officer
+
+
+EFG Hermes Annual Report 2023 26
+----
+Statement of Changes In Equity
+For the year ended December 31, 2023
+
+ Capital reserve
+ Gain / (loss) on Contribution
+ Revenue reserve
+ Share Capital re-measurement from a Total
+ Accumulated of Investments at related party
+ loss FVOCI (Note 13)
+ Rupees
+
+Balance as at January 01, 2022 200,156,500 (45,011,358) 8,009,163 - 163,154,305
+
+Loss for the year ended December 31, 2022 - (101,914,453) - - (101,914,453)
+
+Contribution from a related party (Note 13) - - - 117,824,905 117,824,905
+
+Other comprehensive loss for the year
+ ended December 31, 2022 - - (9,088,744) - (9,088,744)
+
+Balance as at December 31, 2022 200,156,500 (146,925,811) (1,079,581) 117,824,905 169,976,013
+
+Loss for the period ended December 31, 2023 - (107,453,088) - - (107,453,088)
+
+Contribution from a related party (Note 13) - - - 60,000,000 60,000,000
+
+Other comprehensive income for the year
+ ended December 31, 2023 - - 309,029 - 309,029
+
+Balance as at December 31, 2023 200,156,500 (254,378,899) (770,552) 177,824,905 122,831,954
+
+
+
+
+The annexed notes from 1 to 35 form an integral part of these financial statements.
+
+
+
+
+Chief Executive Officer Director Chief Financial Officer
+
+
+
+
+EFG Hermes Annual Report 2023 29
+----
+11.1 These carry return ranging from 13.50% to 20.50% (December 31, 2022 : 7% to 13.5%) per annum.
+
+11.2 Client(s) balances in margin deposit account is Rs. 13.6 million (December 31, 2022: Rs. 2.6 million) with the
+ National Clearing Company of Pakistan Limited.
+
+11.3 Value of customers assets held in the Central Depository Company under Company's Participant ID as at December
+ 31, 2023 is Rs. 2,589 million (December 31, 2022 : Rs. 1,553 million).
+
+12 ISSUED, SUBSCRIBED AND PAID-UP CAPITAL
+ 2023 2022
+ 2023 2022 Note Rupees Rupees
+ (Number of Shares) Ordinary shares of Rs. 10/- each
+
+ 27,015,500 27,015,500 Fully paid in cash 270,155,000 270,155,000
+ 39,039,060 39,039,060 Issued as bonus shares 390,390,600 390,390,600
+ (46,038,910) (46,038,910) Buy back of shares 12.1 (460,389,100) (460,389,100)
+ 20,015,650 20,015,650 200,156,500 200,156,500
+
+
+12.1 These shares had been bought back under and pursuant to the provisions of Section 95A of the repealed Companies
+ Ordinance, 1984 and the Companies (Buy-Back of Shares) Rules, 1999.
+
+ 2023 2022
+13 CONTRIBUTION FROM A RELATED PARTY Note Rupees Rupees
+
+ EFG Hermes Brokerage Holding
+ (formerly EFG-Hermes Frontier Holding LLC) 13.1 177,824,905 117,824,905
+
+
+13.1 The Company has entered into an agreements with its Parent Company to restructure its intercompany liability as
+ at September 20, 2022 & September 22, 2023 to a long term loan being payable at the sole and absolute discretion
+ of the Company (At such time as considered appropiate by Board of Directors of EFGH). Pursuant to the requirements
+ of IAS 32 - financial instruments presentation and the terms of the arrangement, the loan arrangement is classified
+ as equity in these financial statements.
+ 2023 2022
+ Note Rupees Rupees
+14 LONG-TERM LOAN
+
+ Term Finance Facility I 200,000,000 200,000,000
+ Term Finance Facility II 175,000,000 175,000,000
+ Term Finance Facility III - 450,000,000
+ 14.1 375,000,000 825,000,000
+
+
+14.1 These facilities have been obtained from a Commercial Bank. Facility I & II carry mark-up at 6 Months KIBOR +
+ 0.25% (2022: 6 Months KIBOR + 0.25%) with expiry on May 2026 . These facilities are secured against irrevocable
+ and unconditional financial guarantee(s) provided by a bank in UAE on behalf of EFG Hermes Brokerage Holding
+ (formerly EFG Hermes Frontier Holdings LLC) to the bank.
+ 2023 2022
+15 SHORT - TERM RUNNING FINANCE Note Rupees Rupees
+ UNDER MARK-UP ARRANGEMENTS - Secured
+
+ Habib Bank Limited 15.1 59,144,617 2,333,386
+
+
+15.1 The Company has running finance facilities of Rs. 600 million (December 31, 2022 : Rs. 600 million) under mark-
+ up arrangements. These facilities carry Mark-up at 1 month KIBOR + 0.10% (December 31, 2022 : 1 month KIBOR
+ + 0.10%). This arrangement is valid upto April 30, 2024 on a renewal basis. This facility is secured against irrevocable
+ and unconditional financial guarantee(s) provided by a bank in UAE on behalf of EFG Hermes Brokerage Holding
+ (formerly EFG Hermes Frontier Holdings LLC), the Holding Company to the bank. Client(s) securities held as collateral
+ with financial institutions were nil ( December 31, 2022: 'nil').
+
+
+
+
+EFG Hermes Annual Report 2023 41
+----
+2023 2022
+ Rupees Rupees
+16 TRADE AND OTHER PAYABLES
+
+ Creditors 111,108,038 91,795,349
+ Accrued liabilities:
+ Mark-up on financing arrangements 12,245,281 21,720,465
+ Workers' Welfare Fund 8,006,299 8,006,299
+ Sales tax - net 3,986,138 1,619,050
+ Intercompany payable 21,461,945 35,486,070
+ Accrued expenses and other liabilities 19,769,908 21,518,022
+ 65,469,571 88,349,906
+ 176,577,609 180,145,255
+
+17 CONTINGENCIES AND COMMITMENTS
+
+17.1 The income tax authorities had issued Notice under section 122(5A) read with Section 122(9) of the Income Tax
+ Ordinance, 2001 to amend the assessment for the tax year 2013. In this regard, tax Authorities had passed an order
+ vide decreasing tax loss claimed for the year. The Company had filed an appeal before the Commissioner (Appeals-
+ III) against the above order and order was decided against the Company. However, the Company has filed appeal
+ before Appellate Tribunal against order and the proceedings thereof are pending till date. The management is
+ confident that the eventual outcome of the matters will be decided in favor of the Company. Accordingly, no
+ provisions have been made in these financial statements.
+
+17.2 The income tax authorities had issued Show Cause Notices under section 122(9) for amendment under section
+ 122(5A) of the Income Tax Ordinance, 2001 for tax years 2010, 2011 and 2013. The Company has filed petitions
+ in the Honorable High Court of Sindh at Karachi against notices/orders for tax years 2010 and 2011. The Honorable
+ High Court of Sindh has granted Stay Orders in favor of the Company. In respect of tax year 2013 the Company
+ had already filed an appeal mentioned in note 17.2 and proceedings thereof are pending till date. The management
+ is confident that the eventual outcome of the matter will be decided in favour of the Company. Accordingly, no
+ provisions have been made in these financial statements.
+
+17.3 The tax department had issued Show Cause Notice under section 121(1)(d) of the Income Tax Ordinance, 2001 for
+ best judgment assessment for the tax year 2012. The Company had filed Suit before the Honorable High Court of
+ Sindh at Karachi for challenging notice and merger of proceedings under section 122(5A) of the Income Tax
+ Ordinance, 2001 initiated and closed earlier by the Additional Commissioner Inland Revenue. The management is
+ confident that the eventual outcome of the matter will be decided in favour of the Company.
+
+17.4 In the matter of Workers' Welfare Fund ('WWF') for tax years 2010 to 2015 the Honorable Supreme Court of
+ Pakistan had decreed on 10th November, 2016 that impugned amendments in the Finance Act related to WWF as
+ unlawful. However, a review petition had been filed in the Honorable Supreme Court of Pakistan by the tax authorities.
+ Since the management is confident that the eventual outcome of this case will be decided in favour of the Company
+ therefore, no provision has been made for tax year 2012 and 2013 amount of Rs. 4,443,599/- and Rs. 4,925,073/-
+ respectively in these financial statements.
+
+17.5 The income tax authorities had filed second appeal before the Appellate Tribunal Inland Revenue, Karachi against
+ order no. 62/2016 & 63/2016 of the Commissioner Inland Revenue (Appeal-III), Karachi passed in favor of the
+ Company in the matter of non withholding of tax Rs. 23,049,621/- and Rs. 35,389,628/- for tax year 2014 and
+ 2015 respectively against payment of Buy-Back of shares under section 95A of the repealed Companies Ordinance,
+ 1984. The management is confident that the eventual outcome of the matter will be decided again in favour of
+ the Company. Accordingly, no provisions have been made in these financial statements.
+
+17.6 During the year the tax department has issued an order under section 161 (1) of the Income Tax Ordinance, 2001
+ for the tax year 2018, which has been disposed off by the Commissioner on September 21, 2022 in favour of the
+ company, all the demands from commissioner had been deleted except for an amount of Rs. 85,843, no provision
+ has been made in this regards. Company has filed an appeal before the Appellate Tribunal against the above order.
+ Furthermore, Commissioner has also filed appeal against the order. The management is confident that the eventual
+ outcome of the matter will be decided in favour of the Company.
+
+17.7 In previous year, the Honorable Commissioner (Appeals) Sindh Revenue Board passed an order against order of
+ Assistant Commissioner wherein input tax adjustment had been allowed amounting Rs. 774,122/- and penalty
+ amounting Rs. 4,730,329 had been set-a-side, however tax had been charged amounting to Rs. 2,554,198/- which
+ had been paid by the Company for the tax period July 2014 to June 2016. The Company then filed a second appeal
+ in the Honorable Appellate Tribunal Sindh Revenue Board against the order of the Commissioner (Appeals). During
+
+
+EFG Hermes Annual Report 2023 42
+----
+the year, a miscellaneous application has been filed before the Honorable Appellate Tribunal in respect of the above
+ and the earlier order has been rectified accordingly. The management is confident that the eventual outcome of
+ the matter will be decided in favor of the Company.
+
+ 2023 2022
+ Note Rupees Rupees
+18 OPERATING REVENUE
+
+ Equity brokerage income 149,032,950 116,244,760
+ Fees and commission 1,096 1,025
+ Dividend income 421,406 1,057,969
+ 149,455,452 117,303,754
+
+19 ADMINISTRATIVE AND GENERAL EXPENSES
+
+ Salaries, allowances and other benefits 91,310,530 86,855,100
+ Traveling, conveyance and vehicle running 13,292,736 9,291,956
+ Rent rates and taxes 13,115,380 12,143,520
+ Utility charges 5,098,484 3,855,616
+ Postage, telephone and telegram 1,750,208 1,339,294
+ Repair and maintenance 4,132,704 4,048,082
+ Insurance 17,870,473 13,561,923
+ Depreciation 4 10,395,668 5,236,259
+ Amortisation 5 171,220 256,814
+ Entertainment 1,429,909 1,360,816
+ Newspaper and periodicals 49,835 42,971
+ Advertisement 1,257,400 531,250
+ Printing and stationery 676,435 636,974
+ Auditors' remuneration 19.1 400,000 400,000
+ Service charges 19.2 14,484,982 11,104,934
+ CDC charges 1,030,680 1,030,682
+ Fees and subscription 19.3 70,663,080 52,672,160
+ Commission 73,100 242,477
+ Office supplies 919,713 1,196,306
+ Allowance for impairment 92,364 -
+ 248,214,901 205,807,134
+
+19.1 Auditors' remuneration
+
+ Audit fee 210,000 210,000
+ Quarterly and half yearly review fee 150,000 150,000
+ Code of Corporate Governance 30,000 30,000
+ Out of pocket expenses 10,000 10,000
+ 400,000 400,000
+
+19.2 This include penalty paid to SECP during the year amounting to Rs. 100,025 (December 31, 2022: Rs. nil).
+
+19.3 This include tax and other services obtained amounting to Rs. 158,100 (December 31, 2022: Rs. 803,800) from
+ Riaz Ahmad, Saqib, Gohar and Co.
+ 2023 2022
+ Note Rupees Rupees
+20 OTHER CHARGES - NET
+
+ Return on bank deposits 2,167,240 1,286,280
+ Return on exposure deposit with exchange 6,637,478 8,462,344
+ Loss on disposal of property, plant and equipment - net - (9,180)
+ Loss on translation of foreign exchange balances 20.1 (6,766,126) (20,020,101)
+ 2,038,592 (10,280,657)
+
+
+20.1 The exchange loss pertains to related party balance as disclosed in Note No. 28.
+
+
+
+
+EFG Hermes Annual Report 2023 43
+----
+2022
+ Mark-up bearing maturity Non-mark-up bearing maturity
+ Upto Over one year Upto Over one year
+ one year up to five years Sub-total one year up to five years Sub-total Total
+ Rupees
+ Financial assets
+
+ Loan and advances - - - 1,538,583 - 1,538,583 1,538,583
+ Deposits 22,125,000 - 22,125,000 6,193,801 550,000 6,743,801 28,868,801
+ Trade debts - unsecured - - - 12,439,476 - 12,439,476 12,439,476
+ Receivable under margin finance 113,991,656 - 113,991,656 - - - 113,991,656
+ Investments at FVTPL 818,932,475 - 818,932,475 - - - 818,932,475
+ Investments at FVOCI - - - - 20,951,860 20,951,860 20,951,860
+ Other receivables - - - - - - -
+ Cash and bank balances 11,303,046 - 11,303,046 91,255,952 - 91,255,952 102,558,998
+ 966,352,177 - 966,352,177 111,427,812 21,501,860 132,929,672 1,099,281,849
+
+ Financial liabilities
+
+ Long term loan - 825,000,000 825,000,000 - - - 825,000,000
+ Accrued mark-up - - - 21,720,465 - 21,720,465 21,720,465
+ Short-term running finance 2,333,386 - 2,333,386 - - - 2,333,386
+ Trade and other payables - - - 148,799,441 - 148,799,441 148,799,441
+ 2,333,386 825,000,000 827,333,386 170,519,906 - 170,519,906 997,853,292
+
+ On-balance Sheet Gap 964,018,791 (825,000,000) 139,018,791 (59,092,094) 21,501,860 (37,590,234) 101,428,557
+
+
+ Off-balance Sheet Gap - - - - - - -
+
+
+26.1.3 Other price risk
+
+ Other price risk is the risk of volatility in shares prices resulting from their dependence on market sentiments,
+ speculative activities, supply and demand for shares and liquidity in the market. The Company is exposed to price
+ risk because of investments held by the Company and classified in the statement of financial position as investments
+ at fair value through profit or loss. The management believes that 3% increase or decrease in the value of
+ investments at fair value through profit or loss, while all other factors remaining constant would result in increase
+ or decrease of the Company's profit by Rs. 8.494 million (December 31, 2022: Rs. 24.567 million).
+
+26.2 Liquidity risk
+
+ Liquidity risk represents the risk that the Company will encounter difficulties in meeting commitments associated
+ with financial liabilities.
+
+ Prudent liquidity risk management implies maintaining sufficient cash and bank balances, marketable securities
+ and availability of funds through an adequate amount of committed credit lines. The Company is not exposed
+ to liquidity risk. The maturity profile is monitored to ensure that adequate liquidity is maintained. The liquidity
+ profile of the Company is disclosed in note 26.1.2.
+
+26.3 Credit risk
+
+ Credit risk represents the accounting loss that would be recognized at the reporting date if counter parties failed
+ to perform as contracted. All the financial assets of the Company are exposed to credit risk. To manage the
+ exposure to credit risk, the Company applies credit limit to its customers and in certain cases obtains margin and
+ deposit in the form of cash. The Company has established internal policies for extending credit which captures
+ essential details regarding customers. Based on the review of borrowers credentials as available internally and
+ value of collaterals held as security, the management is confident that credit quality of debts which are not past
+ due nor impaired remains sound at the reporting date.
+
+ The majority of the Company's transactions, and consequently, the concentration of its credit exposure are with
+ the customers, brokers and other financial institutions. These activities primarily involve collateralized arrangement
+ and may result in credit exposure if the counter party fails to meet its contracted obligations. The Company's
+ exposure to credit risk can only be directly impacted by volatile security markets which may impair the ability of
+ counter parties to satisfy their contractual obligations. The Company seeks to control its credit risk through a
+ variety of reporting and control procedures, including establishing credit limit based upon a review of the counter
+ parties' financial conditions. The Company monitors collateral levels on a regular basis and requests changes in
+ collateral levels as appropriate if considered necessary.
+
+ An analysis of the age of significant financial assets that are past due or impaired are as under:
+
+
+
+EFG Hermes Annual Report 2023 46
+----
+December 31, 2022
+ Level 1 Level 2 Level 3 Total
+ Financial assets Rupees
+
+ - at fair value through profit or loss
+ Government Securities 818,932,475 - - 818,932,475
+
+ - at fair value through
+ other comprehensive income
+ Listed Securities 12,951,860 - - 12,951,860
+ 831,884,335 - - 831,884,335
+
+26.6 Capital risk management
+
+ The Company's objectives when managing capital are to safeguard its ability to continue as a going concern,
+ in order to provide adequate returns for shareholders, benefits for other stakeholders and to maintain an optimal
+ capital structure to reduce the cost of capital.
+
+ To maintain or adjust the capital structure, the Company may adjust the amount of dividends paid to shareholders,
+ issue new shares or sell assets to reduce debts.
+
+ The Company monitors capital on the basis of gearing ratio. Gearing ratio is calculated as total debt divided by
+ total equity plus total debts, where debt represents total long term borrowings and total equity represents paid-
+ up capital, reserves and accumulated loss.
+ 2023 2022
+ Rupees Rupees
+ Long term loan 375,000,000 825,000,000
+ Shareholders' equity 122,831,954 169,976,013
+ Total 497,831,954 994,976,013
+
+ Gearing ratio 75.33% 82.92%
+
+
+27 REMUNERATION OF CHIEF EXECUTIVE OFFICER, EXECUTIVE DIRECTORS AND EXECUTIVES
+
+ The aggregate amount charged in the financial statements for the remuneration, including certain benefits to
+ the Chief Executive, Executive Directors and Executives of the Company is as follows:
+ Chief Executive Officer Executives
+ 2023 2022 2023 2022
+ Rupees
+
+ Remuneration 6,211,355 5,496,774 21,123,950 17,243,453
+ House rent allowance 2,795,110 2,473,548 9,505,777 7,759,554
+ Utility allowance 621,135 549,677 2,112,395 1,724,345
+ Commission and bonus 4,649,141 5,112,449 5,873,948 6,242,673
+ Any other remuneration 1,462,426 844,656 2,078,460 -
+ 15,739,167 14,477,104 40,694,530 32,970,025
+
+ Number of persons 1 1 11 10
+
+
+27.1 The Company has provided company maintained car to the certain executives. The Company has paid fee to
+ non-executive directors during the year amounting to Rs. 200,000 (December 31, 2022: 200,000). Further, the
+ chief executive officer is also entitled for perquisites and facilities/benefits as per the Company's policies and
+ rules.
+
+27.2 The Company has no Executive Director during the year, other than CEO.
+
+27.3 As per the requirement of 'Research Analyst Regulations 2015', under the Securities Act 2015, following are the
+ details of Research Analysts employed by the Company.
+
+
+
+EFG Hermes Annual Report 2023 48
+----
+2023 2022
+ Rupees Rupees
+
+ Remuneration 17,408,171 12,343,000
+
+ The Research Analysts reports directly to the Head of Research / Director Research and/or Chief Executive Officer.
+
+28 RELATED PARTY TRANSACTIONS
+
+ The related parties comprise of major shareholders, associated companies with or without common directors,
+ directors of the Company and key management personnel. Key management personnel are those persons having
+ authority and responsibility for planning, directing and controlling activities of the entity. The Company considers
+ all members of their management team, including the Chief Executive Officer and Directors to be its key
+ management personnel. Remuneration and benefits to Executives of the Company are in accordance with the
+ terms of the employment. Transactions with other related parties are entered into at rates negotiated with them.
+ The remuneration of Chief Executive Officer, Executive Directors and Executives is disclosed in Note 27 to the
+ financial statements.
+
+ Details of transactions with related parties, other than those which have been disclosed elsewhere in these financial
+ statements, are as follows:
+ 2023 2022
+ Note Rupees Rupees
+ Brokerage income earned from:
+
+ Directors 1,209,190 829,765
+ Employees 6,177 105,533
+ Associate 4,063,915 1,134,766
+
+ Transactions
+ Contribution to employees provident fund 3,842,283 3,494,761
+
+ Balances
+
+ Payable to directors in their shares trading accounts 21,686 233,660
+ Payable to employees in their shares trading accounts 594,833 29,380
+ Receivable from employees in their shares trading accounts 304 -
+ Receivable from directors in their shares trading accounts 276,420 2,591,750
+
+ Balances of the holding company
+
+ Payable to EFG Hermes Brokerage Holding
+ (formerly EFG Hermes Frontier Holdings LLC) 6,861,200 16,096,094
+ Equivalent to US$ 24,406.22 (2022: US$ 71,000.73)
+
+ Payable in PKR to EFG Hermes Brokerage Holding
+ (formerly EFG Hermes Frontier Holdings LLC) 14,600,745 -
+
+ Contribution from a related party 177,824,905 117,824,905
+
+
+28.1 The Company and Electric Lamp Manufacturer of Pakistan Limited are associated companies only due to common
+ directorship of Mr. Fayyaz Ilyas in both the companies. However, no transactions have been made with the related
+ party during the year.
+
+29 OPERATING SEGMENTS
+
+ These financial statements have been prepared on the basis of a single reportable segment which is consistent
+ with the internal reporting structure followed by the company.
+
+
+
+EFG Hermes Annual Report 2023 49
+----
+Pattern of Shareholding under Rule 5.19.11(x) of the Code
+ of Corporate Governance as on December 31, 2023
+ (additional information)
+
+
+
+
+EFG Hermes Annual Report 2023 56

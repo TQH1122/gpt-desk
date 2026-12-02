@@ -1,0 +1,32 @@
+Label: Q16-019
+
+FILE r.pdf pages=189 ocr=False consolidated_statements=True
+===== PLC page 113 =====
+   Annual Report 2026   111
+Consolidated Statement of Profit or Loss
+For the year ended 30 June, 2026
+   2026   2025
+   Note   ----------- Rupees in thousand -----------
+Revenue from contracts with customers   34   34,307,359   27,857,090
+Cost of sale   35   (29,015,207) (22,866,006)
+Gross profit   5,292,152   4,991,084
+Selling and distribution expenses   36   (1,600,850)   (1,626,037)
+General and administrative expenses   37   (532,142)   (426,551)
+Other operating expense   38   (231,280)   (169,552)
+Other income   39   138,212   80,890
+   (2,226,060)   (2,141,250)
+Operating profit   3,066,092   2,849,834
+Finance cost   40   (548,996)   (633,925)
+Share of loss from associate   (3,000)   -
+Profit before income tax and levy   2,514,096   2,215,909
+Levy   41   -   (8,493)
+Profit before income tax   2,514,096   2,207,416
+Income taxation :   41
+  Current   (1,124,888)   (941,685)
+  Deferred   112,061   24,164
+   (1,012,827)   (917,521)
+Profit after income tax   1,501,269   1,289,895
+Earnings per share - Basic and diluted (Rupees)   43   15.01   12.90
+The annexed notes from 1 to 59 form an integral part of these consolidated financial statements.
+Chief Executive   Director   Chief Financial Officer
+

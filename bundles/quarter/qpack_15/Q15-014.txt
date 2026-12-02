@@ -1,0 +1,41 @@
+Label: Q15-014
+
+FILE r.pdf pages=34 ocr=False consolidated_statements=True
+===== PLS page 15 =====
+CONDENSED INTERIM STATEMENT OF PROFIT OR LOSS (UN-AUDITED)
+For the Quarter and Half Year Ended June 30, 2026
+   Half year ended   Quarter ended
+   June 30,   June 30,   June 30,   June 30,
+   2026   2025   2026   2025
+   Note   ------------ (Rupees) -------------   ------------ (Rupees) -------------
+Income
+Remuneration from funds under management - net   647,145,054   530,816,432   359,585,684   335,130,756
+Commission from funds under management   1,593,391   6,592,183   698,172   2,394,835
+Remuneration and share of profit from management
+   of discretionary and non discretionary client portfolio   122,723,308   275,068   742,719   275,068
+Advisory income   4,347,828   -   4,347,828   -
+   775,809,581   537,683,683   365,374,403   337,800,659
+Dividend income   221,998   52,636   221,998   52,636
+Net unrealised (loss) / gain on remeasurement of investments
+   classified at fair value through profit or loss   (708,280)   (1,644,294)   1,310,846   (1,644,294)
+Return on bank deposits   1,394,248   1,085,589   576,083   592,750
+Return on debt securities   21,706,365   8,477,740   10,539,287   4,248,973
+   798,423,912   545,655,354   378,022,617   341,050,724
+Administrative expenses   (491,559,562)   (231,660,578)   (328,034,849)   (111,388,374)
+Selling and distribution expenses   (83,262,378)   (113,309,028)   (41,631,189)   (101,773,617)
+Operating profit   223,601,972   200,685,748   8,356,579   127,888,733
+Financial charges   (18,179,123)   (60,523,332)   (8,528,243)   (23,272,305)
+   205,422,849   140,162,416   (171,664)   104,616,428
+Other income   7,016,603   5,336,784   2,659,849   2,417,170
+Share of (Loss) / Profit from Associate   9.1   (41,518,016)   112,800,938   83,251,077   21,234,876
+Profit before Income tax and Levy   170,921,436   258,300,138   85,739,262   128,268,474
+Levy   16   (34,569,824)   (25,085,065)   (6,204,141)   (15,882,717)
+Profit before Income Tax   136,351,612   233,215,073   79,535,121   112,385,757
+Taxation - net   17   43,176,291   (49,611,271)   36,126,894   (31,944,593)
+Profit after taxation   179,527,903   183,603,802   115,662,015   80,441,164
+Earnings per share for the period - basic and diluted   18   2.91   2.98   1.87   1.30
+The annexed notes 1 to 21 form an integral part of these condensed interim financial statements.
+   Chief Financial Officer   Chief Executive Officer   Director
+   Half Yearly Report 2026   15
+   15
+

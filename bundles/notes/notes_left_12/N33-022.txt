@@ -1,0 +1,775 @@
+Label: N33-022
+Company: Chashma Sugar Mills Limited
+Report year (YEAR): 2022
+
+CHASHMA SUGAR MILLS LIMITED
+ FORM - 34
+ PATTERN OF SHAREHOLDING OF THE SHARES HELD BY THE SHAREHOLDERS
+ AS AT 30 SEPTEMBER, 2022
+
+ SHARE TOTAL
+HOLDERS SHAREHOLDING SHARESHELD
+ 164 From 1 to 100 Shares 11,034
+ 484 From 101 to 500 Shares 217,428
+ 126 From 501 to 1,000 Shares 116,315
+ 117 From 1,001 to 5,000 Shares 313,369
+ 27 From 5,001 to 10,000 Shares 201,000
+ 31 From 10,001 to 20,000 Shares 473,406
+ 5 From 20,001 to 25,000 Shares 113,000
+ 2 From 25,001 to 30,000 Shares 52,000
+ 1 From 30,001 to 35,000 Shares 35,000
+ 6 From 35,001 to 40,000 Shares 219,500
+ 8 From 40,001 to 60,000 Shares 388,000
+ 2 From 60,001 to 70,000 Shares 134,000
+ 1 From 70,001 to 80,000 Shares 73,500
+ 3 From 80,001 to 125,000 Shares 307,642
+ 7 From 125,001 to 310,000 Shares 1,414,000
+ 2 From 310,001 to 450,000 Shares 675,150
+ 5 From 450,001 to 2,000,000 Shares 6,606,181
+ 2 From 2,000,001 to above Shares 17,341,475
+
+ 993 28,692,000
+
+ Categories of Shareholders Numbers Shares Held Percentage
+
+ Associated Compaines, undertakings and
+ related parties 4 19,126,334 66.66
+ Directors & Relatives 13 5,716,345 19.92
+ Public Sector Companies, Corporation
+ Banks, and Development Finance Institutions. 9 191,286 0.67
+ Non Banking Financial Institutions, Insurance
+ Companies, Modarabas and Mutal Funds. 7 746,121 2.60
+ Charitable Trusts 4 224,500 0.78
+ Individuals 956 2,687,414 9.37
+ 993 28,692,000 100.00
+
+
+
+
+ 27
+----
+Percentage
+ Categories of Shareholders Numbers Shares Held of Paid-up
+ Capital
+
+Associated Companies, Undertakings 4 19,126,334 66.66
+and Related Parties
+
+The Premier Sugar Mills & Distillery Co., Ltd. 13,751,000 47.93
+Syntronics Limited 3,590,475 12.51
+Azlak Enterprises (Pvt) Limited 1,477,359 5.15
+Phipson & Co. (Pak) (Pvt.) Limited 307,500 1.07
+
+Directors & Relatives 13 5,716,345 19.92
+
+Public Sector Companies and Corporations 9 191,286 0.67
+Asif Mushtaq & Company 1,500 0.01
+Neelum Taxtlile Mills (pvt) Limited. 12,400 0.04
+Shakil Express (pvt) Limited. 17,700 0.06
+Muhammad Ahmed Nadeem Seurities (pvt) Limited. 300 0.00
+S.H Bukhari Securities (pvt) Limited. 400 0.00
+Akik Capital (Pvt) Limited 150,000 0.52
+Creative Capital (pvt) Limited. 6,000 0.02
+Fikree's (SMS)(pvt) Limited. 986 0.00
+MRS Securities (Pvt) Limited - MF 2,000 0.52
+
+Banks, Development Finance Instituions,
+Non Banking Financial Instituitions, Insurance
+Companies, Modarabas and Mutual Funds 7 746,121 2.60
+National Bank of Pakistan, (Pension Fund). 86,142 0.30
+National Bank of Pakistan, (Emp. Benevolent Fund). 3,023 0.01
+National Bank of Pakistan, 529 0.00
+Trustee National Investment (unit) Trust 630,227 2.20
+Fancy Petroleum Services (pvt) Limited. 3,000 0.01
+IDBL (ICP Units) 3,200 0.01
+EFU Hermes Oman LLC 20,000 0.74
+
+Charitable Trusts 4 224,500 0.78
+Trustees of Friends Eductional and Medical Trust 197,000 0.69
+Al Abbas Eductional and Welfare Society 15,500 0.05
+Trustees Moosa Lawari Foundation 5,000 0.02
+Trustee AKD Opportunty Fund 7,000 0.26
+Individuals 956 2,687,414 9.37
+ 993 28,692,000 100.00
+
+Shareholders holding 10% or more voting
+Intesrest in the Company
+
+The Premier Sugar Mills & Distillery Co., Limited 13,751,000 47.93
+Syntronics Limited 3,590,475 12.51
+
+
+
+
+ 28
+----
+CHASHMA SUGAR MILLS LIMITED
+ STATEMENT OF FINANCIAL POSITION
+ AS AT SEPTEMBER 30, 2022
+ 2022 2021
+ Note (Rupees in thousand)
+ NON CURRENT ASSETS
+ Property, plant and equipment 6 18,016,724 11,833,225
+ Right-of-use assets 7 283,515 339,575
+ Long term investment 8 423,964 423,964
+ Long term loans and deposits 9 261,304 240,577
+ 18,985,507 12,837,341
+ CURRENT ASSETS
+ Stores and spares 10 509,428 522,564
+ Stock-in-trade 11 3,379,869 1,354,545
+ Trade debts 12 44,157 533,462
+ Loans and advances 13 1,474,655 885,455
+ Trade deposits and other receivables 14 255,651 257,638
+ Income tax refundable 15 41,457 300,980
+ Cash and bank balances 16 212,853 281,463
+ 5,918,070 4,136,107
+ TOTAL ASSETS 24,903,577 16,973,448
+
+ SHARE CAPITAL AND RESERVES
+ Authorized capital 17 500,000 500,000
+
+ Issued, subscribed and paid-up capital 17 286,920 286,920
+ Capital reserve
+ General reserve 17 327,000 327,000
+ Revenue reserve
+ Unappropriated profits 3,567,555 3,332,184
+ Surplus on revaluation of property, plant and equipment 18 6,934,478 5,065,731
+ Shareholders' equity 11,115,953 9,011,835
+
+ NON-CURRENT LIABILITIES
+ Long term finances - secured 19 3,577,818 1,583,318
+ Loans from related parties - secured 20 163,089 173,075
+ Lease liabilities 21 146,604 226,887
+ Deferred liabilities
+ -Deferred taxation 3,102,225 1,669,930
+ -Provision for gratuity 14,843 11,467
+ -Deferred government grant 417 6,204
+ 22 3,117,485 1,687,601
+ 7,004,996 3,670,881
+ CURRENT LIABILITIES
+ Trade and other payables 23 1,225,998 950,266
+ Unclaimed dividend 14,607 12,353
+ Short term running finance - secured 24 4,489,508 2,466,100
+ Current maturity of non-current liabilities 25 1,052,515 862,013
+ 6,782,628 4,290,732
+ TOTAL LIABILITIES 13,787,624 7,961,613
+ Contingencies and commitments 26
+ TOTAL EQUITY AND LIABILITIES 24,903,577 16,973,448
+ Theannexed
+ The annexednotes
+ notes11to
+ to47
+ 46form
+ forman
+ anintegral
+ integralpart
+ partof
+ ofthese
+ these financial
+ financial statements.
+ statements.
+
+
+
+
+(RIZWAN ULLAH KHAN) (BEGUM LAILA SARFARAZ) (ISKANDER M KHAN)
+CHIEF FINANCIAL OFFICER CHIEF EXECUTIVE DIRECTOR
+
+
+ 38
+----
+22.3.1 This represent deferred government grant in respect of term finance facility obtained under SBP Salary
+ Refinance Scheme. During the year 2020, the Company had entered into an arrangement with Habib Bank
+ Limited for obtaining term finance facility under State Bank of Pakistan (SBP) Salary Refinance Scheme to
+ pay three month salaries & wages to permanent, contractual and temporary employees upto a maximum of
+ Rs 262 million. The repayment of loan (principal amount) will be made in 8 equal quarterly installments
+ commencing from April 1, 2021. Mark up rate is SBP rate + 1% on this facility and shall also be paid on
+ quarterly basis. The availed facility at September 30, 2022 was Rs 262 million (2021: Rs 262 million). The
+ facility will expire on January 1, 2023. There are no unfulfilled conditions or other contingencies attaching to
+ this grant.
+ 2022 2021
+ Note (Rupees in thousand)
+23. Trade and other payables
+
+ Creditors 314,961 358,491
+ Due to related parties 23.1 156,526
+ 140,337 245,823
+ Accrued expenses 114,494 105,433
+ Retention money 20,940 18,390
+ Security deposits 23.2 984 774
+ Advance payments from customers 23.3 225,921 17,241
+ Sales tax payable 210,252 46,554
+ Income tax deducted at source 59,400 48,603
+ Payable for workers welfare obligations 23.4 53,965 59,373
+ Payable to employees 57,657
+ 73,846 42,047
+ Payable to provident fund 3,700 34
+ Others 7,198 7,503
+ 1,225,998 950,266
+
+23.1 This represents amounts due to the following related parties and are interest free and payable on demand:
+
+ Subsidiary Company
+
+ Ultimate Whole Foods (Private) Limited - 204,000
+
+ Associated Companies
+
+ The Frontier Sugar Mills and Distillery Limited 733 -
+ Syntronics Limited - 4,603
+ Azlak Enterprises (Private) Limited 39,604 37,220
+ Directors 116,189
+ 100,000 -
+ 156,526
+ 140,337 245,823
+
+23.2 These are repayable on demand and cannot be utilised for the purpose of business in accordance with the
+ terms of written agreements with these parties. No amount in this respect has been kept in separate bank
+ account.
+
+23.3 Revenue recognised from advance from customers during the year 17,241 39,548
+23.4 Payable for workers welfare obligations
+
+ Balance at the beginning of the year 59,373 107,275
+ Charge for the year 39,325 28,017
+ Prior year adjustment (2,605) -
+ 96,093 135,292
+ Interest on funds utilized in the Company's business 535 8,117
+ Payments made during the year (42,663) (84,036)
+
+ Balance at the end of the year 53,965 59,373
+
+
+
+ 68
+----
+24. Short term running finance - secured 2022 2021
+ Note (Rupees in thousand)
+ Secured
+ Cash / running finance 2,601,895 230,330
+ Export re finance 1,700,000 2,200,000
+
+ 4,301,895 2,430,330
+ Accrued mark-up 187,613 35,770
+
+ 24.1 4,489,508 2,466,100
+
+
+
+
+ 2022 2021
+ Note (Rupees in thousand)
+25. Current maturity of non-current liabilities
+
+ Long term finances 19 920,769 707,064
+ Loans from related parties 20 41,553 53,546
+ Lease liabilities 21 90,193 101,403
+ 1,052,515 862,013
+
+26. Contingencies and commitments
+
+ Contingencies
+
+26.1 The Assistant Commissioner Inland Revenue (ACIR) vide show cause notice dated May 12, 2014 alleged that
+ Company has claimed inadmissible input tax adjustment on building material including cements & bricks during the
+ tax periods in year 2013-14. Further the ACIR ordered the Company to pay alleged demand of Rs 36.84 million
+ representing principal amount and default surcharge for the aforesaid tax period. The Company filed appeal before
+ Commissioner Inland Revenue Appeals [CIR(A)] wherein amount was reduced to Rs. 28.06 million vide order-in-
+ appeal dated March 24, 2015. The Company preferred an appeal against the aforesaid order before the Appellate
+ Tribunal Inland Revenue (ATIR), whereby ATIR vide its order dated January 25, 2016 upheld the Company's
+ contention. The tax department filed a reference in this respect before the Honorable Peshawar High Court which is
+ yet to be decided. 69
+----
+26. Contingencies and commitments
+
+ Contingencies
+
+26.1 The Assistant Commissioner Inland Revenue (ACIR) vide show cause notice dated May 12, 2014 alleged that
+ Company has claimed inadmissible input tax adjustment on building material including cements & bricks during the
+ tax periods in year 2013-14. Further the ACIR ordered the Company to pay alleged demand of Rs 36.84 million
+ representing principal amount and default surcharge for the aforesaid tax period. The Company filed appeal before
+ Commissioner Inland Revenue Appeals [CIR(A)] wherein amount was reduced to Rs. 28.06 million vide order-in-
+ appeal dated March 24, 2015. The Company preferred an appeal against the aforesaid order before the Appellate
+ Tribunal Inland Revenue (ATIR), whereby ATIR vide its order dated January 25, 2016 upheld the Company's
+ contention. The tax department filed a reference in this respect before the Honorable Peshawar High Court which is
+ yet to be decided.
+
+26.2 The Commissioner Inland Revenue (CIR), Peshawar vide order dated May 26, 2015 alleged that the Company has
+ not undertaken appropriate stock taking and raised a demand of Rs 10 million in respect of FED on the alleged
+ differential stock. The Company preferred an appeal before Appellate Tribunal Inland Revenue (ATIR) which was
+ accepted vide order dated January 25, 2016. In this respect, the tax department filed reference before the
+ Honorable Peshawar High Court which is yet to be decided.
+
+26.3 Certain companies have filed a constitutional petition with the High Court of Sindh challenging the varies of section
+ 4C of the Income tax Ordinance, 2001. The Sindh High court has provided an interim relief to respective companies
+ through order dated October 3, 2022 allowing them to submit income tax returns of the tax year 2022 with the tax
+ authorities without payment of super tax under section 4C of Income tax Ordinance, 2001. The management based
+ on consultation with its tax consultants and legal counsel is confident that the Company also has arguable stance
+ and accordingly has not recorded the related provision for taxation. The Company is yet to file its petition with High
+ court.
+
+ No provision on account of contingencies disclosed in note 26.1 - 26.3 above has been made in these financial
+ statements as the management and its tax and legal advisors are of the view, that these matters will eventually be
+ settled in favor of the Company.
+
+26.4 The Company has letter of guarantee facilities aggregating Rs 50 million (2021: Rs 50 million) available from Bank
+ Al Habib. The amount availed on these facilities as at September 30, 2022 is Rs 4 million (2021: Rs 4 million).
+ These facilities are secured by master counter guarantee and 100% cash margin.
+
+26.5 The Company has obtained letter of credit facilities aggregating Rs 431 million (2021: Rs 538 million) from Bank Al
+ Habib and Habib Metro Bank. The amount availed on these facilities as at September 30, 2022 is Rs 173 million
+ (2021: Rs 115 million). These facilities are secured by lien on shipping documents.
+
+26.6 The Company has cash finance facility available from various banks aggregating to Rs 5,950 million (2021: Rs
+ 5,150 million), out of which Rs 2,600 million (2021: Rs 230.3 million) has been availed by the Company as at
+ September 30, 2022. These facilities are secured against pledge charge over crystalline sugar inclusive of margin
+ of 10 - 15%.
+
+26.7 The Company has Export Re Finance/Finance Against Pecking Credit (ERF / FAPC) facility from various
+ commercial banks for Rs 2,400 million (2021: Rs 2,250 million), out of which Rs 1,700 million (2021: Rs 2,200
+ million) has been availed by the Company as at September 30, 2022. These facilities are secured by the joint parri
+ passu hypothecation charge over current assets of the Company and lien over export documents.
+
+26.8 The Company is defending its stance before the courts of law against various parties including individuals,
+ corporate entities, federal and provincial revenue / regulatory authorities etc. The management of the Company is
+ of the view that the ultimate outcome of these cases are expected to be favorable and a liability, if any, arising on
+ the settlement of these cases is not likely to be material. Accordingly, no provision has been made in the financial
+ statements in this regard.
+
+ Note 2022 2021
+ (Rupees in thousand)
+ Commitments
+
+26.9 The Company has following commitments in respect of:
+ Foreign letter of credit for purchase of plant and machinery 211,841 178,967
+
+ Local letter of credit for purchase of plant and machinery 207,519 257,546
+ Capital expenditure other than for letter of credit 104,683 144,647
+
+
+
+
+ 70
+----
+40 Fair value of financial assets and liabilities
+
+ The carrying values of financial assets and liabilities approximate their fair value.
+
+40.1 Fair value hierarchy
+
+ Certain property, plant and equipment of the Company was valued by independent valuer to determine the fair
+ value of property, plant and equipment as at September 30, 2022. The revaluation surplus was credited to
+ other comprehensive income and is shown as ‘surplus on revaluation of property, plant and equipment’. The
+ different levels have been defined as follows:
+
+ - Level 1
+
+ Quoted prices (unadjusted) in active market for identical assets/ liabilities.
+
+ - Level 2
+
+ Inputs other than quoted prices included within level 1 that are observable for the asset or liability, either
+ directly (that is, as prices) or indirectly (that is, derived from prices).
+
+ - Level 3
+
+ Inputs for the asset or liability that are not based on observable market data (that is, unobservable inputs).
+
+ Level 2 fair value of certain property, plant and equipment has been derived using the comparison approach.
+ Sales prices of comparable property, plant and equipment in identical circumstances or close proximity are
+ adjusted for differences in key attributes such as property size, structure, location, capacity etc. The most
+ significant inputs into this valuation approach are price per marla, price per square feet, depreciated
+ replacement cost etc.
+41. Reconciliation of movement of liabilities to cash flow arising from financing activities
+41.
+41. Reconciliation of movement
+ Reconciliation of of ofcash
+ liabilities to
+ movement flow arising
+ liabilities to from financing
+ cash flow activities
+ arising from financing activities
+ Liabilities Total
+ Liabilities
+ Liabilities Total
+ Total
+ Loans from Loans from Short Liabilities
+ term against
+ Long term Long term
+ Lease Loans from Liabilities
+ Accrued against
+ Unclaimed
+ relatedLong term related assets subject
+ running to
+ finance liabilities Markup
+ related assets subject dividend
+ to
+ parties finance finance
+ finance parties finance lease
+ parties finance lease
+ ---------------------------------------------Rupees in thousand---------------------------------------------
+ -----------Rupees in thousand-----------
+ -----------Rupees in thousand-----------
+ Balance at October 1, 2021 2,240,100 194,325 328,290 118,348 2,200,000 12,353 5,093,416
+ Balance at
+ Balance
+ Cash flows
+ at October
+ October 1,1, 2019
+ 2019 2,046,562
+ 2,290,382
+ 2,290,382
+ - (124,883)
+ 226,621
+ 226,621
+ (801,658) 136,472
+ 136,472
+ (500,000)
+ (141,206)
+ 2,653,475
+ 478,815
+ Cash flows
+ flows
+ Other non-cash movements - -
+ 1,897,643
+ 1,897,643
+ 33,390 (47,154)
+ (47,154)
+ 1,093,165 -
+ (124,883)
+ (124,883)
+ 143,460 1,725,606
+ 1,270,015
+ Acquisition
+ Acquisition -- finance
+ finance lease
+ lease -- -- 128,558
+ 128,558 128,558
+ Other non-cash
+ non-cash movements
+ movements
+ Balance at September 30, 2022 4,286,662
+ 310,563
+ 194,325 310,563
+ 236,797
+ (45,674) 1,700,000
+ (45,674)
+ 409,855 - 14,607 264,889
+ 6,842,246
+
+ Balance
+ Balance at
+ at September
+ September 30,
+ 30, 2020
+ 2020 4,498,588
+ 4,498,588 133,793
+ 133,793 140,147
+ 140,147 4,772,528
+
+42.
+42. Transactions
+ Provident and balances with related parties
+ Fund
+42.1 The Premier
+ Details of the Sugar Mills
+ provident & based
+ funds Distillery Company
+ on audited Limited
+ financial 47.93%
+ holds for
+ statements (2021:
+ the year 47.93%)
+ ended the
+ 30,of2019
+ shares
+ September
+ Company
+ are at the year end. Therefore, all subsidiaries and associated undertakings of The Premier Sugar
+ as follows:
+ Mills & Distillery Co. Limited are related parties of the Company. The related 2020 parties also comprise
+ 2019 of
+ directors, major shareholders, key management personnel, entities over which the directors
+ (Rupees in are able to
+ thousand)
+ exercise
+ Staff significant
+ provident fund influence on financial and operating policy decisions and employees’ funds. Amount
+ due from and due to these undertakings are shown under receivables and payables. The remuneration of
+ Size of
+ Chief the fund
+ Executive, Directors and Executives is disclosed in note 43 to the statement of167,206 135,063
+ financial statements.
+ Cost of investment made 156,826 110,369
+ Fair value of investment made 163,534 132,465
+
+ % %
+ Percentage of investment made 93.79 81.72
+
+
+
+
+ 80
+----
+42.2 Following are the related parties with whom the Company had entered into transactions or have
+ arrangement/agreement in place.
+ Aggregate %
+ Basis of
+Sr No Company Name of
+ Association
+ Shareholding
+
+1 The Premier Sugar Mills and Distillery Holding Company 47.93%
+ Company Limited
+2 Premier Board Mills Limited Common directorship -
+3 Azlak Enterprises (Private) Limited Common directorship 5.15%
+4 Arpak International Investments Limited Common directorship -
+5 Phipson & Company Pakistan (Private) Limited Common Holding Company 1.07%
+6 Syntronics Limited Common directorship 12.51%
+7 The Frontier Sugar Mills & Distillery Limited Common directorship -
+8 Syntron Limited Common directorship -
+9 Premier Construction and Housing Limited Common directorship -
+10 Earth Securities (Private) Limited Common directorship -
+11 Whole Foods (Private) Limited Subsidiary Company 100.00%
+12 Ultimate Whole Foods (Private) Limited Subsidiary Company 51.00%
+
+
+43. Remuneration of Chief Executive, Directors and Executives
+
+ The aggregate amount charged in the financial statements for remuneration, including all benefits, to
+ Executive Directors and Chief Executives of the Company is as follows:
+ Chief Executive Directors Executives
+ 2022 2021 2022 2021 2022 2021
+ ---------------------------------(Rupees in thousand)-----------------------------------------
+ Managerial remuneration 13,500 12,000 27,000 24,000 44,119 38,712
+ Bonus - - - - 7,774 5,452
+ Housing and utilities 3,330 1,770 895 8,843 29,413 22,290
+ Company's contribution
+ to provident fund - - - - 3,348 2,537
+ Medical 11,322 3,806 15,228 2,926 805 1,289
+ Other expenses 5,979 1,017 21,336 5,458 - -
+ 34,131 18,593 64,459 41,227 85,459 70,280
+
+ Number of persons 1 1 3 3 19 16
+
+43.1 In addition to above, the Chief Executive and Executives were provided with the Company maintained cars
+ for official and personal use. All the Executives based at factory compounds are also provided with free
+ housing with the Company's generated electricity, telephone and certain household items in the residential
+ colony within the factory compound.
+
+43.2 Mr. Abbas Sarfraz Khan, Director of the Company, holds office of profit for performing extra services, for
+ which approval was obtained vide Extraordinary general meeting dated June 21, 2019 under section 171 of
+ the Companies Act, 2017. His remuneration includes monthly salary, bonus as per company policy, company
+ maintained vehicle and reimbursement of all travelling and medical expenses. The Board of Directors are
+ also entitled to reimbursement of all travelling, telephone and medical expenses, as approved vide 31st
+ annual general meeting of members dated March 29, 2019.
+
+
+
+ 82
+----
+CHASHMA SUGAR MILLS LIMITED
+ CONSOLIDATED STATEMENT OF FINANCIAL POSITION
+ AS AT SEPTEMBER 30, 2022
+
+ 2022 2021
+ Note (Rupees in thousand)
+ NON CURRENT ASSETS
+ Property, plant and equipment 6 19,571,325 12,500,913
+ Right-of-use assets 7 283,515 339,575
+ Long term deposits 15,084 15,084
+ 19,869,924 12,855,572
+ CURRENT ASSETS
+ Stores and spares 8 509,428 522,564
+ Stock-in-trade 9 3,379,869 1,354,545
+ Trade debts 10 44,157 533,462
+ Loans and advances 11 1,372,598 859,840
+ Trade deposits and other receivables 12 278,877 278,346
+ Income tax refundable 13 61,212 312,498
+ Cash and bank balances 14 256,140 441,753
+ 5,902,281 4,303,008
+ TOTAL ASSETS 25,772,205 17,158,580
+
+ SHARE CAPITAL AND RESERVES
+ Authorized capital 15 500,000 500,000
+
+ Issued, subscribed and paid-up capital 15 286,920 286,920
+ Capital reserve
+ General reserve 327,000 327,000
+ Revenue reserve
+ Unappropriated profits 3,320,146 3,190,740
+ Surplus on revaluation of property, plant and equipment 16 7,097,094 5,157,980
+ Equity attributable to owners of the parent 11,031,160 8,962,640
+
+ Non-controlling interest 34 190,605 194,780
+ 11,221,765 9,157,420
+ NON-CURRENT LIABILITIES
+ Long term finances - secured 17 4,191,793 1,702,294
+ Loans from related parties - secured 18 181,839 198,075
+ Lease liabilities 19 146,604 226,887
+ Deferred liabilities
+ -Deferred taxation 3,193,056 1,733,208
+ -Provision for gratuity 14,843 11,467
+ -Deferred government grant 417 6,204
+ -Deferred benefit of below market rate of interest on refinance facility - 21,211
+ 20 3,208,316 1,772,090
+ 7,728,552 3,899,346
+ CURRENT LIABILITIES
+ Trade and other payables 21 1,190,590 717,872
+ Unclaimed dividend 14,607 12,353
+ Short term running finance - secured 22 4,489,508 2,466,100
+ Current maturity of non-current liabilities 23 1,127,183 905,489
+ 6,821,888 4,101,814
+ TOTAL LIABILITIES 14,550,440 8,001,160
+ Contingencies and commitments 24
+ TOTAL EQUITY AND LIABILITIES 25,772,205 17,158,580
+ The annexed notes 1 to 45 form an integral part of these financial statements.
+
+
+
+
+(RIZWAN ULLAH KHAN) (BEGUM LAILA SARFARAZ) (ISKANDER M KHAN)
+CHIEF FINANCIAL OFFICER CHIEF EXECUTIVE DIRECTOR
+
+
+ 91
+----
+22.1 Short term running finance - secured
+
+ September 30, 2022 September 30, 2021
+ Interest rate Total Facility Total Total Collateral
+ Lending Institution (per annum) available availed outstanding outstanding
+ facility amount amount
+ -------------------------------------------------------(Rupees in thousand)-------------------------------------------------------
+ Secured
+
+ Bank Al-Habib Limited 3 month KIBOR +1% to 6 1,250,000 1,218,000 1,122,000 634,000 Pledge on Sugar Stocks with 15% margin
+ month KIBOR + 3% Pledge charge of Rs. 823.530 million
+ First joint pari passu charge on present and future current
+ assets of the Company for Rs. 1,867 million.
+ The Bank of Punjab 3 month KIBOR +1.1 % 1,200,000 1,200,000 - 300,000 Pledge on Sugar Stocks with 15% margin
+ Pledge charge of Rs. 825 Million
+ First joint pari passu charge on present and future current
+ assets of the Company for Rs 667 million.
+ MCB Bank Limited 3 month KIBOR +1.1 % 1,100,000 997,997 897,997 496,330 Pledge on Sugar Stocks with 15% margin
+ Pledge charge of Rs. 888.890 Million
+ First joint pari passu charge on present and future current
+ assets of the Company for Rs 534 million.
+ Bank Alfalah Limited 3 month KIBOR +1.25% 550,000 550,000 547,895 - Pledge on Sugar Stocks with 15% margin
+ Pledge charge of Rs. 647.095 million
+ Dubai Islamic Bank 9 month KIBOR +1.5% to 1,100,000 900,000 - 200,000 Pledge on Sugar Stocks with 10% margin
+ Pakistan Limited 1.8%; and Pledge charge of Rs. 909 million
+ 6 month KIBOR + 1.25% First joint pari passu charge on present and future current
+ assets of the Company for Rs 267 million.
+ Soneri Bank Limited 3 month KIBOR +1.5 % 1,000,000 1,000,000 689,000 500,000 Pledge on Sugar Stocks with 15% margin
+ 6 month KIBOR + 1.25% Pledge charge of Rs. 588.235 million
+ First joint pari passu charge on present and future current
+ assets of the Company for Rs 666.67 million.
+ The Bank of Khyber 3 month KIBOR +1% 500,000 499,500 225,700 - Pledge on Sugar Stocks with 15% margin
+ Pledge charge of Rs. 589 million
+ Samba Bank Limited 1 month KIBOR +1% 600,000 599,303 519,303 - Pledge on Sugar Stocks with 15% margin
+ Pledge charge of Rs. 707 million
+ Habib Metropolitan 3 month KIBOR + 0.90 % 1,050,000 1,050,000 300,000 300,000 Pledge on Sugar Stocks with 10% margin
+ Bank Pledge charge of Rs. 834 Million
+ First joint pari passu charge on present and future current
+ assets of the Company for Rs 400 million.
+
+ Total 4,301,895 2,430,330
+ Accrued mark-up 187,613 35,770
+ 4,489,508 2,466,100
+
+ 2022 2021
+ Note (Rupees in thousand)
+ 23. Current maturity of non-current liabilities
+
+ Long term finances 17 988,169 748,905
+ Loans from related parties 18 48,821 55,181
+ Lease liabilities 19 90,193 101,403
+ 1,127,183 905,489
+
+ 24. Contingencies and commitments
+
+ Contingencies
+
+ 24.1 The Assistant Commissioner Inland Revenue (ACIR) vide show cause notice dated May 12, 2014 alleged that
+ Company has claimed inadmissible input tax adjustment on building material including cements & bricks during the
+ tax periods in year 2013-14. Further the ACIR ordered the Company to pay alleged demand of Rs 36.84 million
+ representing principal amount and default surcharge for the aforesaid tax period. The Company filed appeal before
+ Commissioner Inland Revenue Appeals [CIR(A)] wherein amount was reduced to Rs. 28.06 million vide order-in-
+ appeal dated March 24, 2015. The Company preferred an appeal against the aforesaid order before the Appellate
+ Tribunal Inland Revenue (ATIR), whereby ATIR vide its order dated January 25, 2016 upheld the Company's
+ contention. The tax department filed a reference in this respect before the Honorable Peshawar High Court which
+ is yet to be decided.
+
+ 24.2 The Commissioner Inland Revenue (CIR), Peshawar vide order dated May 26, 2015 alleged that the Company has
+ not undertaken appropriate stock taking and raised a demand of Rs 10 million in respect of FED on the alleged
+ differential stock. The Company preferred an appeal before Appellate Tribunal Inland Revenue (ATIR) which was
+ accepted vide order dated January 25, 2016. In this respect, the tax department filed reference before the
+ Honorable Peshawar High Court which is yet to be decided.
+
+
+
+
+ 122
+----
+42. Remuneration of Chief Executive, Directors and Executives
+
+ The aggregate amount charged in the financial statements for remuneration, including all benefits, to Executive
+ Directors and Chief Executives of the Group is as follows:
+ Chief Executive Directors Executives
+ 2022 2021 2022 2021 2022 2021
+ ---------------------------------(Rupees in thousand)-----------------------------------------
+ Managerial remuneration 13,500 12,000 27,000 24,000 44,119 38,712
+ Bonus - - - - 7,774 5,452
+ Housing and utilities 3,330 1,770 895 8,843 29,413 22,290
+ Group's contribution to provident fund - - - - 3,348 2,537
+ Medical 11,322 3,806 15,228 2,926 805 1,289
+ Other expenses 5,979 1,017 21,336 5,458 - -
+ 34,131 18,593 64,459 41,227 85,459 70,280
+
+ Number of persons 1 1 3 3 19 16
+
+42.1 In addition to above, the Chief Executive and Executives were provided with the Group maintained cars for official
+ and personal use. All the Executives based at factory compounds are also provided with free housing with the
+ Group's generated electricity, telephone and certain household items in the residential colony within the factory
+ compound.
+42.2 Mr. Abbas Sarfraz Khan, Director of the Group, holds office of profit for performing extra services, for which
+ approval was obtained vide Extraordinary general meeting dated June 21, 2019 under section 171 of the
+ Companies Act, 2017. His remuneration includes monthly salary, bonus as per Group policy, Group maintained
+ vehicle and reimbursement of all travelling and medical expenses. The Board of Directors are also entitled to
+ reimbursement of all travelling, telephone and medical expenses, as approved vide 31st annual general meeting of
+ members dated March 29, 2019.
+43. General
+43.1 Geographical location and addresses of business units
+ The business units of the Group include the following:
+ Business Units Location
+
+ Sugar - unit I University Road, Dera Ismail Khan, KPK
+ Sugar - unit II Ramak, Dera Ismail Khan, KPK
+ Ethanol fuel plant Ramak, Dera Ismail Khan, KPK
+ Storage facility Layyah and Bhakkar, Punjab
+
+43.2 Capacity and production
+ 2022 2021
+ Sugar plants
+ Rated crushing capacity (Metric Ton / day) 18,000 18,000
+ On the basis of average number of 128 days (2021: 104 days) 2,304,000 1,872,000
+ Actual cane crushed (Metric Ton) 1,885,437 1,468,505
+ Sugar produced (Metric Ton) 195,219 145,987
+
+ Ethanol fuel plant
+ Rated production capacity (Litres / day) 125,000 125,000
+ On the basis of average number of 335 days (2021: 353 days) (Litres) 41,250,000 44,125,000
+ Actual production (Litres) 40,933,660 44,099,770
+
+ Storage facility
+ Storage capacity (metric tones) 20,000 20,000
+
+ Days worked Days
+ Sugar - unit I 122 106
+ Sugar - unit II 121 101
+ Ethanol fuel plant 335 353
+
+
+
+ 137

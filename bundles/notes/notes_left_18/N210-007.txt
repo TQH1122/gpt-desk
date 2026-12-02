@@ -1,0 +1,822 @@
+Label: N210-007
+Company: BLUEX
+Report year (YEAR): 2024
+
+BLUE EX LIMITED (FORMERLY UNIVERSAL NETWORK SYSTEM LIMITED)
+UNCONSOLIDATED STATEMENT OF FINANCIAL POSITION
+AS AT JUNE 30, 2024
+ 2024 2023
+ ----------Rupees-----------
+ Note
+Non-current assets
+Property and equipment 4 168,995,745 142,845,278
+Intangible assets 5 191,783,346 145,402,706
+Right of use assets 6 46,036,237 22,683,136
+Long term deposits 7 18,353,994 11,469,400
+Long term investments 8 44,297,033 41,534,520
+ 469,466,355 363,935,040
+Current assets
+Trade debts 9 533,300,701 453,517,809
+Packaging material 4,013,977 4,998,354
+Short term loans and advances 10 38,015,387 40,674,214
+Short term deposits, prepayments and advance income tax 11 33,564,659 17,329,632
+Due from related party 2,826,331 1,296,524
+Tax refund due from government 20,483,731 20,483,731
+Short term investments 12 31,336,980 36,306,641
+Cash and bank balances 13 87,485,706 130,899,792
+ 751,027,472 705,506,697
+ 1,220,493,827 1,069,441,737
+
+Share capital and Reserves
+Authorized
+50,000,000 (2023: 50,000,000) ordinary shares of Rs.10/- each 500,000,000 500,000,000
+
+Issued, subscribed and paid-up share capital
+27,428,430 (2023: 27,428,430) ordinary shares
+ of Rs. 10/- each fully paid in cash 14 274,284,300 274,284,300
+Share premium 402,328,868 402,328,868
+Revaluation surplus on property and equipment 38,181,292 16,950,945
+Unappropriated profit 257,757,801 167,691,547
+ 972,552,261 861,255,660
+
+Non-current liabilities
+Lease liabilities 15 29,115,894 11,840,993
+Deferred tax liabilities - net 16 5,629,354 12,989,881
+ 34,745,248 24,830,874
+
+Current liabilities
+Trade and other payables 17 163,296,456 149,179,008
+Current portion lease liabilities 15 21,720,633 13,458,942
+Provision for taxation 26 28,179,229 20,717,253
+ 213,196,318 183,355,203
+Contingencies and Commitments 18 - -
+ 1,220,493,827 1,069,441,737
+
+
+The annexed notes from 1 to 39 form an integral part of these unconsolidated financial statements.
+
+
+
+
+CHIEF EXECUTIVE OFFICER CHIEF FINANCIAL OFFICER DIRECTOR
+----
+BLUE EX LIMITED (FORMERLY UNIVERSAL NETWORK SYSTEM LIMITED)
+UNCONSOLIDATED STATEMENT OF CASH FLOW
+FOR THE YEAR ENDED JUNE 30, 2024
+ 2024 2023
+ Note ----------Rupees-----------
+CASH FLOW FROM OPERATING ACTIVITIES
+Profit before income tax and final tax 97,142,064 94,890,092
+Adjustment for non cash changes and other items:
+Depreciation - property and equipment 22,915,020 23,560,218
+Depreciation - ROUA 23,943,002 21,890,753
+Allowance for expected credit losses 1,051,869 1,831,424
+Amortization of intangibles 4,055,360 3,801,900
+Finance costs 24 9,613,251 5,306,262
+Unrealized gain of exchange rate on FCY deposit (7,049,794) -
+(Gain) / loss on sale of property and equipment (48,232) 4,000,931
+Cash flows from operating activities 151,622,540 155,281,580
+Increase in current assets
+Trade debts 9 (80,834,761) 395,666
+Packaging material 984,377 (2,897,263)
+Short term loans and advances 10 2,658,827 (19,233,409)
+Short term deposits and prepayments 11 (10,060,676) 16,408,025
+Due from related party (1,529,807) (1,296,524)
+ (88,782,040) (6,623,505)
+ 62,840,500 148,658,075
+Increase / (decrease) in current liabilities
+Trade and other payables 17 14,117,463 (16,585,377)
+Cash generated from operations 76,957,963 132,072,698
+Income tax paid (25,435,205) (10,907,026)
+Finance cost paid (9,613,251) (5,306,262)
+Net cash generated from operating activities 41,909,507 115,859,410
+CASH FLOW FROM INVESTING ACTIVITIES
+Property and equipment 4 (14,066,659) (18,687,293)
+Intangibles 5 (50,436,000) (65,975,383)
+Sale proceeds from property and equipment 111,700 7,667,943
+Long term deposits 7 165,200 1,277,328
+Long term investments 8 (2,762,513) (41,534,520)
+Net cash flows used in investing activities (66,988,272) (117,251,926)
+CASH FLOW FROM FINANCING ACTIVITIES
+Lease liability 15 (23,304,982) (25,865,948)
+Net cash flows used in financing activities (23,304,982) (25,865,948)
+Net in cash and cash equivalents (48,383,747) (27,258,463)
+Cash and cash equivalents at the beginning of the year 167,206,433 194,464,896
+Cash and cash equivalents at the end of the year 118,822,686 167,206,433
+
+Cash and bank balances 28 118,822,686 167,206,433
+ 118,822,686 167,206,433
+
+The annexed notes from 1 to 39 form an integral part of these unconsolidated financial statements.
+
+
+
+
+CHIEF EXECUTIVE OFFICER CHIEF FINANCIAL OFFICER DIRECTOR
+----
+Blue Ex Limited
+
+
+ 2024 2023
+ Note ----------Rupees-----------
+ 12 SHORT TERM INVESTMENT
+12.1 Fair value through profit and loss
+ Mutual Funds
+ Opening Balance 36,306,641 71,686,290
+ Add: additions to mutual funds 116,380,000 94,500,000
+ Add: unrealized gain on revaluation of investment 5,148,527 7,120,351
+ Less: disposal of investments (126,498,188) (137,000,000)
+ Closing Balance 12.1.1 31,336,980 36,306,641
+
+12.1.1 Mutual fund certificates
+
+ 2024 2023 2024 Name of 2024 2023
+ Number of Units Unit price the entity ----------Rupees-----------
+
+ - 165,760.73 - MCB - Arif - 8,351,606
+ Habib
+ 209,400.19 237,679.46 100.00 Faysal 20,940,019 23,767,946
+ Islamic Cash
+ Fund
+ 10,911.38 9,245.58 103.05 Faysal 1,124,410 947,899
+ Money
+ Market Fund
+ 31,045.14 26,277.00 101.36 UBL 3,146,673 2,658,881
+ Liquidity
+ Plus
+ Fund(ULPF)
+
+ 61,202.96 5,799.34 100.09 UBL Al- 6,125,878 580,309
+ Ameen
+ Islamic Cash
+ Plan
+
+ 31,336,980 36,306,641
+
+12.1.2 These investments represent mutual funds of various banks. These carry profit at rate of 20.00% to
+ 20.50% per annum (2023: 15.00% to 20.00%).
+
+ 2024 2023
+ Note ----------Rupees-----------
+ 13 CASH AND BANK BALANCES
+ Cash in hand 2,893,430 2,971,484
+ Cash at bank
+ - in current account 49,739,648 113,787,549
+ - in saving account 13.1 34,852,628 14,140,759
+ 87,485,706 130,899,792
+
+13.1 These carry markup rates ranging from 14.00% to 20.50% (2023: 12.00% to 14.00%) per anum.
+----
+Blue Ex Limited
+
+ 2024 2023
+ ----------Rupees-----------
+ 17 TRADE AND OTHER PAYABLES
+ Creditors 73,631,556 56,713,292
+ Accrued liabilities 72,973,496 63,254,050
+ Advance from customers 2,134,952 1,174,952
+ Income tax payable 1,518,995 1,449,722
+ Sales tax payable - 13,549,535
+ Workers welfare fund 602,845 602,845
+ Others 12,434,612 12,434,612
+ 163,296,456 149,179,008
+
+ 18 CONTINGENCIES AND COMMITMENTS
+
+ 18.1 Contingencies
+ There are no contingencies during the year (2023: Nil)
+
+ 18.2 Commitments
+18.2.1 The Company has Ijarah and lease financing facilities from various financial institutions for vehicles and
+ those are payable till 2025. Further the company has long term rental property conrracts across the
+ country which are due to mature by 2026.
+18.2.2 Corporate Guarantees given by the Company in favour of Fly Jinnah (Private) Limited aggregating to Rs.
+ 18.93 million (2023: 18.93 million).
+
+ 2024 2023
+ Note ----------Rupees-----------
+ 19 COST OF SALES
+ Freight forwarding expenses 551,884,500 405,847,353
+ Operational expenses 2,609,732 4,148,795
+ Delivery expense 258,572,211 190,078,607
+ Fuel expense 80,037,421 66,856,684
+ Packing material 39,556,022 34,058,022
+ Entertainment expense 7,723,381 6,653,106
+ Staff salaries and other benefits 19.1 360,536,996 309,062,434
+ Royalty expense 4,305,000 3,806,250
+ Rent, rates and taxes 5,440,000 13,146,729
+ Repair and maintenance 13,719,944 10,263,867
+ Printing and stationery 8,405,119 7,161,616
+ Insurance 5,980,266 2,417,960
+ Security 8,029,683 6,430,484
+ Communication 21,217,494 14,357,658
+ Utilities 17,653,587 12,571,758
+ Travelling expense 3,020,582 3,399,574
+ Depreciation - ROUA 6.1 22,550,867 20,270,252
+ 1,411,242,805 1,110,531,149
+
+ 19.1 This includes a sum of Rs. 149,822 (2023: Rs. 338,243) is respect of staff retirement benefits.
+----
+Blue Ex Limited
+
+ 2024 2023
+ Note ----------Rupees-----------
+ 20 GENERAL AND ADMINISTRATIVE EXPENSES
+ Directors remuneration 570,000 1,410,000
+ Salaries, allowances and other benefits 20.1 86,780,819 75,406,281
+ Rent, rates and taxes 8,483,206 9,924,137
+ Allowance for expected credit losses 1,051,869 1,831,424
+ Insurance 432,857 2,314,011
+ Repairs and maintenance 5,047,678 5,239,460
+ Fuel 3,597,424 2,584,386
+ Printing and stationery 1,426,854 1,567,102
+ Postage and telegram - 18,040
+ Telephone, internet and mobile charges 2,563,340 3,223,040
+ Electricity, gas and water charges 14,125,070 10,523,486
+ Entertainment 3,510,952 3,504,967
+ Fees and subscription 2,158,944 6,383,881
+ Books and periodicals - 4,670
+ Travelling and conveyance 577,377 630,595
+ Auditors remuneration 20.2 1,493,851 1,165,250
+ Vehicle and generator maintenance 1,487,102 2,865,339
+ Security expense 2,148,858 1,277,235
+ Depreciation - PPE 4.1 22,915,020 23,560,218
+ Depreciation - ROUA 6.1 1,392,135 1,620,501
+ Amortization 5.1 4,055,360 3,801,900
+ Legal and professional 5,460,089 1,820,000
+ 169,278,805 160,675,923
+
+20.1 This includes a sum of Rs. 192,531 (2023: Rs. 293,423) is respect of staff retirement benefits.
+
+20.2 Auditors' remuneration
+ Audit fee - stand alone 920,000 862,500
+ Audit fee - consolidated 143,750 125,000
+ Half yearly fee 130,350
+ Audit certifications 71,875
+ Out of pocket expenses 126,598 98,750
+ SRB 101,278 79,000
+ 1,493,851 1,165,250
+
+ 21 Marketing and selling expenses
+ Sales promotion 891,050 1,228,690
+ Advertisement and publicity 4,977,848 5,544,269
+ 5,868,898 6,772,959
+
+ 22 OTHER INCOME
+ - From non-financial assets
+ Gain on sale of fixed assets 48,232 -
+
+ - From financial assets
+ Unrealized gain of exchange rate on FCY deposit 7,049,794 -
+ Profit on Term Deposit Receipts 13,477,093 17,548,208
+ Gain on short term investment- Mutual funds 6,187,601 11,271,374
+ 26,762,720 28,819,582
+
+ 23 OTHER EXPENSE
+ - From non-financial assets
+ Loss on sale of fixed assets - (4,000,931)
+ - (4,000,931)
+----
+Blue Ex Limited
+
+(iii) Other market price risk
+Other price risk represents the risk that the fair value or future cash flows of a financial instrument will
+fluctuate because of changes in market prices (other than those arising from interest rate risk or currency
+risk), whether those changes are caused by factors specific to the individual financial instrument or its
+issuer, or factors affecting all similar financial instruments traded in the market.
+
+The Company is not exposed to any market price risk.
+
+(b) Credit risk
+
+Credit risk represents the risk that one party to a financial instrument will cause a financial loss for the
+other party by failing to discharge an obligation. Carrying amounts of financial assets represent the
+maximum credit exposure.
+
+Credit risk of the Company arises from deposits with banks, long term deposits, short term deposits,
+trade receivables and other receivables. The management assesses the credit quality of the customers,
+taking into account their financial position, past experience and other factors. The utilization of credit
+limits is regularly monitored. For banks and financial institutions, only independently rated parties with a
+strong credit rating are accepted.
+
+The Company monitors the credit quality of its financial assets with reference to historical performance of
+such assets and available external credit ratings, if any. Carrying values of financial assets exposed to
+credit risk, which are neither past due nor impaired are as under:
+ 2024 2023
+ -----------Rupees-----------
+Trade debts 533,300,701 453,517,809
+Long term 18,353,994 11,469,400
+deposits
+Short term deposits and other receivables 5,257,299 6,270,132
+Loans to employees 5,809,994 3,622,486
+Bank balances 84,592,276 127,928,308
+ 647,314,264 602,808,135
+
+The aging of receivables as at reporting date is as follows:
+Neither past due nor impaired 212,866,303 167,875,258
+Past due but not impaired
+1 - 30 days 130,535,410 113,242,245
+31 - 90 days 43,511,804 48,532,391
+More than 90 days 154,345,416 130,774,278
+ 541,258,933 460,424,172
+
+The credit risk on liquid funds is limited because the counter parties are banks with reasonably high
+credit ratings. The Company believes that it is not exposed to major concentration of credit risk as its
+exposure is spread over a large number of counter parties and trade receivables are subject to specific
+credit ceilings based on customer credit history.
+
+The management estimates the recoverability of trade receivables on the basis of financial position and
+past history of its customers based on the objective evidence that it shall not receive the amount due
+from the particular customer. The provision is written off by the Company when it expects that it cannot
+recover the balance due. Any subsequent repayments in relation to amounts written off are credited
+directly to the statement of profit or loss.
+----
+Blue Ex Limited
+
+
+ The contractual cash flows relating to the above financial liabilities have been determined on the basis of
+ interest rates / mark up rates effective as at the reporting date. The rates of interest / mark up have
+ been disclosed in relevant notes to these unconsolidated financial statements.
+
+ (d) Fair value of financial instruments
+
+ Fair value is an amount for which an asset could be exchanged, or a liability settled, between
+ knowledgeable willing parties in an arm's length transaction. Consequently, differences may arise
+ between the carrying value and the fair value estimates.
+
+ Financial assets which are tradable in an open market are revalued at the market prices prevailing on the
+ reporting date. Fair value is determined on the basis of objective evidence at each reporting date. The
+ carrying values of financial assets and financial liabilities approximate their fair values.
+
+
+ 31 CAPITAL RISK MANAGEMENT
+
+ The Company’s objectives when managing capital are to safeguard Company's ability to continue as a
+ going concern in order to provide returns for shareholders and benefit for other stakeholders and to
+ maintain an optimal capital structure to reduce the cost of capital.
+
+ The Company finances its operations through equity, management of working capital with a view to
+ maintain an appropriate mix between various sources of finance to minimise risk.
+
+ 32 RECONCILIATION OF LIABILITIES ARISING FROM FINANCING ACTIVITIES
+
+
+ As at June 30, Non-cash As at June 30,
+ Cash Flows
+ 2023 changes 2024
+ ----------------------------------Rupees----------------------------------
+
+ Lease liabilities 25,299,935 48,841,574 (23,304,982) 50,836,527
+
+ 25,299,935 48,841,574 (23,304,982) 50,836,527
+
+
+ 33 REMUNERATION OF CHIEF EXECUTIVES, DIRECTORS AND EXECUTIVES
+
+ 2024 2023
+ Chief Executive Executive Chief Executive Executive
+ Executives Executives
+ Officer Director Officer Director
+ -------------------------------- Rupees ---------------------------------
+ Baic Salary 8,000,000 8,000,000 31,587,453 5,000,000 5,000,000 32,734,537
+ Allowances 3,200,000 3,200,000 12,634,981 2,000,000 2,000,000 13,093,817
+ Medical 800,000 800,000 3,158,745 500,000 500,000 3,273,457
+ Retirement benefit - - 263,469 - - 419,881
+ 12,000,000 12,000,000 47,644,648 7,500,000 7,500,000 49,521,692
+
+ Number of Persons 1 1 14 1 1 20
+
+33.1 Certain executives are provided with company maintained vehicles.
+----
+Blue Ex Limited
+
+
+ 34 TRANSACTIONS WITH RELATED PARTIES
+
+ The related parties comprise associated undertakings, key management personnel and retirement benefit
+ schemes. The Investment Bank in the normal course of business carries out transactions with various
+ related parties. Amounts due from and to associated undertakings, executives and remuneration of
+ directors and executives are disclosed in the relevant notes. Transactions with related parties other than
+ disclosed elsewhere in these unconsolidated financial statements are as follows:
+
+ Name of the related Transactions
+ party Relationship during the period June 30, 2024 June 30, 2023
+ ----------Rupees-----------
+
+ Universal Freight Systems Wholly owned Sales of services 862,891 -
+ (Pvt.) Ltd. subsidiary
+ Purchase of services 18,678,966 10,731,439
+
+ Investment - 12,434,612
+
+ UNS Employee's Provident Staff Benefits Net change in 342,353 631,666
+ Fund Trust Plan respect of staff
+ benefit plan
+
+ Directors & key Key Remuneration 71,644,648 64,521,692
+ management personnel management
+ personnel
+
+ Wholly owned
+ Shyp Guru (Private) Limited subsidiary Investment - 10,000,000
+
+ Sale of services 6,663,980 -
+
+ 35 PROVIDENT FUND RELATED DISCLOSURE
+
+ A joint provident fund is maintained by the Company. The following information is based on the latest
+ financials statements:
+
+ (Un-Audited) (Un-Audited)
+ 2024 2023
+ --------Rupees-------
+
+ Size of the Funds - Total Assets 3,905,506 6,572,703
+ Cost of investment made 2,511,035 4,160,105
+ Percentage of investment as size of the fund 64% 63%
+ Fair value of investment 2,511,035 4,160,105
+
+35.1 The breakup of fair value of investment is
+
+ 2024 2023
+ Percentage Percentage as
+ Investment as of size of Investment of size of the
+ the fund fund
+ ----Rupees--- ---%--- ----Rupees--- ---%---
+ Bank Balance 294,008 8% 161,180 2%
+ Investment in mutual funds 2,217,027 57% 3,998,925 61%
+ 2,511,035 64% 4,160,105 63%
+
+
+
+35.2 The investments out of provident fund have been made in accordance with the provision of Section 218
+ of the Companies Act, 2017 and the rules formulated for this purpose.
+----
+BLUE EX LIMITED (FORMERLY UNIVERSAL NETWORK SYSTEM LIMITED)
+CONSOLIDATED STATEMENT OF FINANCIAL POSITION
+AS AT JUNE 30, 2024
+ 2024 2023
+ ----------Rupees-----------
+ Note
+Non-current assets
+Property and equipment 4 236,530,201 176,687,943
+Intangible assets 5 191,783,346 145,402,706
+Right of use assets 6 46,036,237 22,683,136
+Long term deposits 7 21,066,847 16,523,193
+Long term investments 8 21,862,421 19,099,908
+ 517,279,052 380,396,886
+Current assets
+Trade debts 9 1,167,442,225 991,224,307
+Packaging material 4,013,977 4,998,354
+Short term loans and advances 10 41,809,516 41,013,971
+Short term deposits, prepayments and advance income tax 11 53,676,195 31,574,062
+Tax refund due from government 23,854,450 20,483,731
+Short term investments 12 41,256,740 43,809,098
+Cash and bank balances 13 118,130,312 156,912,151
+ 1,450,183,415 1,290,015,674
+ 1,967,462,467 1,670,412,560
+
+Share capital and Reserves
+Authorized
+50,000,000 (2023: 50,000,000) ordinary shares of Rs.10/- each 500,000,000 500,000,000
+
+Issued, subscribed and paid-up share capital
+
+27,428,430 (2023: 27,428,430) ordinary shares
+ of Rs. 10/- each fully paid in cash 14 274,284,300 274,284,300
+Share premium 402,328,868 402,328,868
+Revaluation surplus on property and equipment 38,181,292 16,950,945
+Unappropriated profit 423,006,944 257,232,152
+ 1,137,801,404 950,796,265
+
+Non-current liabilities
+Lease liabilities 15 51,276,290 13,248,489
+Deferred tax liabilities - net 16 5,629,354 12,989,881
+ 56,905,644 26,238,370
+
+Current liabilities
+Trade and other payables 17 550,602,131 431,995,748
+Current portion lease liabilities 15 31,121,237 15,090,331
+Short-term financing 18 158,070,159 217,640,708
+Provision for taxation 32,961,892 28,651,138
+ 772,755,419 693,377,925
+Contingencies and Commitments 19 - -
+ 1,967,462,467 1,670,412,560
+
+The annexed notes from 1 to 41 form an integral part of these consolidated financial statements.
+
+
+
+
+ CHIEF EXECUTIVE OFFICER CHIEF FINANCIAL OFFICER DIRECTOR
+----
+Blue Ex Limited (formerly Universal Network System Limited)
+
+ 2024 2023
+ 12 SHORT TERM INVESTMENT Note ----------Rupees-----------
+
+12.1 Fair value through profit and loss
+ Mutual Funds
+ Opening Balance 43,809,098 71,686,290
+ Add: additions to mutual funds 117,380,000 103,000,000
+ Add: unrealized gain on revaluation of investment 6,565,830 7,622,808
+ Less: disposal of investments (126,498,188) (138,500,000)
+ Closing Balance 12.1.1 41,256,740 43,809,098
+
+
+12.1.1 Mutual fund certificates
+
+ 2024 2023 2024 Name of 2024 2023
+ Number of Units Unit price the entity ----------Rupees-----------
+
+ MCB - Arif
+ 196,556.20 314,667.74 50.47 Habib 9,919,760 15,854,063
+ Faysal
+ Islamic Cash
+ 209,400.19 237,679.46 100.00 Fund 20,940,019 23,767,946
+ Faysal
+ Money
+ Market Fund
+ 10,911.38 9,245.58 103.05 1,124,410 947,899
+ UBL
+ Liquidity
+ Plus
+ 31,045.14 26,277.00 101.36 Fund(ULPF) 3,146,673 2,658,881
+ UBL Al-
+ Ameen
+ Islamic Cash
+ 61,202.96 5,799.34 100.09 Plan 6,125,878 580,309
+ 41,256,740 43,809,098
+
+12.1.2 These investments represent mutual funds of various banks. These carry profit at rate of 20.00% to
+ 20.50% per annum (2023: 15.00% to 20.00%).
+
+ 2024 2023
+ Note ----------Rupees-----------
+ 13 CASH AND BANK BALANCES
+ Cash in hand 5,372,422 7,485,860
+ Cash at bank
+ - in current account 77,418,254 131,068,627
+ - in saving account 13.1 35,339,636 18,357,664
+ 118,130,312 156,912,151
+
+13.1 These carry markup rates ranging from 14.00% to 20.50% (2023: 12.00% to 14.00%) per anum.
+----
+Blue Ex Limited (formerly Universal Network System Limited)
+
+ 2024 2023
+ 17 TRADE AND OTHER PAYABLES ----------Rupees-----------
+ Creditors 424,913,340 271,123,777
+ Accrued liabilities 107,018,746 80,894,021
+ Advance from customers 2,134,952 1,174,952
+ Income tax payable 1,518,995 1,449,722
+ Sales tax payable 237,339 13,549,535
+ Workers welfare fund 602,845 602,845
+ Others 14,175,914 63,200,896
+ 550,602,131 431,995,748
+
+ 18 Short-term financing
+ Running finance - 42,876,686
+ Book overdraft 158,070,159 174,764,022
+ 158,070,159 217,640,708
+
+
+ 18.1 The facilities for short term running finance are available from the financial institutions amounting to Rs.
+ 121.00 million (2023: Rs. 121.00 million). The rate of markup is 3 months kibor + 3.0% and 3 month
+ kibor + 3.5% (2023: 3 months kibor + 3.0% and 3 month kibor + 2.5%).These are secured by first
+ mortgage upon immovable properties and hypothecation of current and future movable assets of the
+ Group, including, books debts and investments.
+
+ 18.2 This amount represents temporary book overdraft. Deposits were made in the accounts to convert
+ it into a favourable balance subsequent to the balance sheet date.
+
+ 19 CONTINGENCIES AND COMMITMENTS
+ 19.1 Contingencies
+ There are no contingencies during the year (2023: Nil)
+
+ 19.2 Commitments
+
+19.2.1 The Group has Ijarah and lease financing facilities from various financial institutions for vehicles and those
+ are payable till 2025. Further the group has long term rental property contracts across the country which
+ are due to mature by 2026.
+
+19.2.2 Insurance gurantees on the behalf of Group given to IATA by IATA authorised Insurance Company
+ amounting to Rs. 227.50 million (2023: Rs. 213.60 million).
+
+19.2.3 Corporate guarantees given by the Group in favour of Fly Jinnah (Private) Limited aggregating to Rs.
+ 18.93 million (2023: Rs. 18.93 million).
+----
+Blue Ex Limited (formerly Universal Network System Limited)
+
+
+Credit risk of the Group arises from deposits with banks, long term deposits, short term deposits, trade
+receivables and other receivables. The management assesses the credit quality of the customers, taking
+into account their financial position, past experience and other factors. The utilization of credit limits is
+regularly monitored. For banks and financial institutions, only independently rated parties with a strong
+credit rating are accepted.
+
+The Group monitors the credit quality of its financial assets with reference to historical performance of
+such assets and available external credit ratings, if any. Carrying values of financial assets exposed to
+credit risk, which are neither past due nor impaired are as under:
+
+ 2024 2023
+ --------Rupees-------
+Trade debts 1,167,442,225 991,224,307
+Long term deposits 21,066,847 16,523,193
+Short term deposits and other receivables 8,992,880 9,114,422
+Loans to employees 6,069,923 3,962,243
+Bank balances 112,757,890 149,426,291
+ 1,316,329,765 1,170,250,456
+
+The aging of receivables as at reporting date is as follows:
+Neither past due nor impaired 356,719,107 296,195,276
+Past due but not impaired
+1 - 30 days 283,810,142 238,692,968
+31 - 90 days 157,244,530 143,700,873
+More than 90 days 377,626,678 319,541,553
+ 1,175,400,457 998,130,670
+
+The credit risk on liquid funds is limited because the counter parties are banks with reasonably high credit
+ratings. The Group believes that it is not exposed to major concentration of credit risk as its exposure is
+spread over a large number of counter parties and trade receivables are subject to specific credit ceilings
+based on customer credit history.
+
+The management estimates the recoverability of trade receivables on the basis of financial position and
+past history of its customers based on the objective evidence that it shall not receive the amount due from
+the particular customer. The provision is written off by the Group when it expects that it cannot recover
+the balance due. Any subsequent repayments in relation to amounts written off are credited directly to the
+statement of profit or loss.
+The credit quality of bank balances that are neither past due nor impaired can be assessed by reference to
+external credit ratings (if available) or to historical information about counterparty default rate:
+
+ Rating 2024 2023
+ Rating Agency
+ Short term Long term Rupees Rupees
+
+AL BARAKA BANK A-1 A+ JCR-VIS 6,718,868 55,255,943
+Bank Al Falah A1+ AAA PACRA 5,745,679 5,491,774
+Habib Bank Limited A-1+ AAA JCR-VIS 4,747,747 26,119,803
+MCB Bank Limited A1+ AAA PACRA 1,301,367 1,301,367
+Meezan Bank A-1+ AAA JCR-VIS 4,221,155 2,128,958
+Silk Bank Limited A-2 A- JCR-VIS 18,857,717 2,133,566
+Standard Chartered Bank (Pakistan) Limited A1+ AAA PACRA 12,628,310 13,786,397
+Bank Makramah Limited - - PACRA 1,014,946 75,247
+----
+Blue Ex Limited (formerly Universal Network System Limited)
+
+33 RECONCILIATION OF LIABILITIES ARISING FROM FINANCING ACTIVITIES
+
+ As at June 30, As at June 30,
+ Non-cash changes Cash Flows
+ 2023 2024
+
+ ----------------------------------Rupees------------------------------------
+
+ Lease liabilities 28,338,820 89,841,574 (35,782,867) 82,397,527
+
+ 28,338,820 89,841,574 (35,782,867) 82,397,527
+
+34 REMUNERATION OF CHIEF EXECUTIVES, DIRECTORS AND EXECUTIVES
+
+ 2024 2023
+ Chief Executive Chief Executive Executive
+ Executives Executives
+ Officer Executive Director Officer Director
+ -------------------------------- Rupees --------------------------------
+ Basic Salary 8,000,000 8,000,000 31,587,453 5,000,000 5,000,000 32,734,537
+ Allowances 3,200,000 3,200,000 12,634,981 2,000,000 2,000,000 13,093,817
+ Medical 800,000 800,000 3,158,745 500,000 500,000 3,273,457
+ Retirement benefit - - 263,469 419,881
+ 12,000,000 12,000,000 47,644,648 7,500,000 7,500,000 49,521,692
+
+ Number of Persons 1 1 14 1 1 20
+
+
+34.1 Certain executives are provided with company maintained vehicles.
+
+35 TRANSACTIONS WITH RELATED PARTIES
+
+ The related parties comprise associated undertakings, key management personnel and retirement benefit
+ schemes. The Group in the normal course of business carries out transactions with various related parties.
+ Amounts due from and to associated undertakings, executives and remuneration of directors and
+ executives are disclosed in the relevant notes. Transactions with related parties other than disclosed
+ elsewhere in these financial statements are as follows:
+
+
+
+ Name of the related Transactions
+ party Relationship during the period 2024 2023
+ ----------Rupees-----------
+
+ UNS Employee's Provident Staff Benefits Net change in
+ Fund Trust Plan respect of staff
+ benefit plan 342,353 631,666
+
+ Directors & key Key Remuneration
+ management personnel management
+ personnel 71,644,648 64,521,692
+----
+Blue Ex Limited (formerly Universal Network System Limited)
+
+
+36 PROVIDENT FUND RELATED DISCLOSURE
+
+ A joint provident fund is maintained by the Holding Company. The following information is based on the
+ latest financials statements:
+ (Un-Audited) (Un-Audited)
+ 2024 2023
+ --------Rupees-------
+
+ Size of the Funds - Total Assets 3,905,506 6,572,703
+ Cost of investment made 2,511,035 4,160,105
+ Percentage of investment as size of the fund 64% 63%
+ Fair value of investment 2,511,035 4,160,105
+
+36.1 The breakup of fair value of investment is:
+
+
+ 2024 2023
+ Percentage Percentage as
+ Investment as of size of Investment of size of the
+ the fund fund
+ ----Rupees--- ---%--- ----Rupees--- ---%---
+ Bank Balance 294,008 8% 161,180 2%
+ Investment in mutual funds 2,217,027 57% 3,998,925 61%
+ 2,511,035 64% 4,160,105 63%
+
+36.2 The investments out of provident fund have been made in accordance with the provision of Section 218 of
+ the Companies Act, 2017 and the rules formulated for this purpose.
+----
+Pattern of Shareholding
+The Companies Act, 2017 (Section 227 (2) (f))
+
+
+
+ S.No. Categories of Shareholders Shares held Percentage
+
+ 1 Directors, Chief Executive Officer, and
+ their spouse and minor children 17,768,987 64.78%
+
+ 2 Associated Companies, undertakings and
+ related parties. - 0.00%
+
+ 3 NIT and ICP - 0.00%
+
+ 4 Banks Development Financial Insititutions,
+ Non Banking Financial Institutions. 2,742,000 10.00%
+
+ 5 Insurance Companies - 0.00%
+
+ 6 Modarabas and Mutual Funds - 0.00%
+
+ 7 Shareholders holding 10% 17,345,829 63.24%
+
+ 8 General Public
+ a. Local 5,010,297 18.27%
+ b. Foreign 169,126 0.62%
+
+ 9 Others 1,738,020 6.34%
+
+
+ Total (excluding : share holder holding 10%) 27,428,430 100%
+----
+Pattern of Shareholding
+Categories of Shareholding
+
+Disclosure Requirement under Listed Companies (Code of Corporate Governance) Regulations, 2019 (CCG) as on June 30, 2024.
+
+ Categories of Shareholders Shareholders Shares Held Percentage
+
+Directors, Chief Executive Officer. and their spouse(s) and minor children
+SAFINA DANISH ELAHI 1 14,603,829 53.24%
+ARIF ELAHI 1 500 0.00%
+DANISH ELAHI 2 1,106,487 4.03%
+ALI AAMER BAXAMOOSA 1 1,028,590 3.75%
+IMRAN BAXAMOOSA 1 1,028,580 3.75%
+NAVEEN AHMED 1 500 0.00%
+NADINE MALIK ALMANI 1 500 0.00%
+MUHAMMAD NAJEEB KHAN 1 1 0.00%
+ 9 17,768,987 64.78%
+Associated Companies, undertakings and related parties - -
+
+NIT & ICP - -
+
+Banks Development Financial Institutions, Non Banking Financial Financial Institutions. 2 2,742,000 10.00%
+
+Insurance Companies - - -
+
+Modarabas and Mutual Funds - - -
+
+General Public
+ a. Local 272 5,010,297 18.27%
+ b. Foreign 43 169,126 0.62%
+Foreign Companies - -
+Others 8 1,738,020 6.34%
+ Totals 334 27,428,430 100.00%
+
+
+
+ Share holders holding 10% or more Shares Held Percentage
+
+SAFINA DANISH ELAHI 14,603,829 53.24%
+ABHI (PRIVATE) LIMITED 2,742,000 10.00%

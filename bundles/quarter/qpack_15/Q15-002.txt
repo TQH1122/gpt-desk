@@ -1,0 +1,43 @@
+Label: Q15-002
+
+FILE r.pdf pages=28 ocr=False consolidated_statements=False
+===== PLS page 8 =====
+   2026
+   QUARTERLY REPORT
+Condensed Interim Statement of Profit or Loss and
+Other Comprehensive Income (Un-audited)
+For the nine months and three months period ended 30 June 2026
+   Nine months period ended   Three months period ended
+   30 June   30 June   30 June   30 June
+   2026   2025   2026   2025
+   Note   ---------------------------------- (Rupees in '000) ----------------------------------
+Sales   26,402,013   25,145,931   8,778,169   7,996,954
+Trade discounts and rebates   (709,829)   (701,352)   (230,871)   (194,204)
+Sales tax   (3,224,236)   (2,936,420)   (1,104,066)   (932,903)
+   (3,934,065)   (3,637,772)   (1,334,937)   (1,127,107)
+Sales - net   16   22,467,948   21,508,159   7,443,232   6,869,847
+Cost of sales   (16,463,569)   (16,445,104)   (5,293,437)   (5,174,569)
+Gross profit   6,004,379   5,063,055   2,149,795   1,695,278
+Distribution and marketing expenses   (2,765,108)   (2,644,611)   (919,409)   (853,569)
+Administrative expenses   (719,419)   (760,064)   (234,464)   (252,343)
+Impairment loss on trade receivables   (9,413)   (5,239)   (5,789)   (235)
+Other operating expenses   (167,880)   (104,080)   (64,560)   (32,760)
+   (3,661,820)   (3,513,994)   (1,224,222)   (1,138,907)
+Operating profit   2,342,559   1,549,061   925,573   556,371
+Other income   122,519   202,773   42,716   77,110
+   2,465,078   1,751,834   968,289   633,481
+Finance costs   17   (251,902)   (415,690)   (67,734)   (177,615)
+Profit before minimum, final and income taxes   2,213,176   1,336,144   900,555   455,866
+Minimum and final taxes charge   (65,593)   (261,045)   (5,702)   (214,503)
+Profit before income tax   2,147,583   1,075,099   894,853   241,363
+Income tax charge   (804,341)   (161,188)   (329,430)   38,349
+Profit for the period   1,343,242   913,911   565,423   279,712
+Other comprehensive income   -   -   -   -
+Total comprehensive income for the period   1,343,242   913,911   565,423   279,712
+   ---------------------------------- (Rupees in ‘000) ---------------------------------
+Earnings per share   18   38.86   26.44   16.36   8.09
+The annexed notes 1 to 27 form an integral part of these condensed interim financial statements.
+   Irfan Chawla   Naveed Kamil   Altaf Jamal Khan
+   Chief Executive Officer   Director   Chief Financial Officer
+   Archroma Pakistan Limited   06
+

@@ -1,0 +1,722 @@
+Label: N23-016
+Company: Bestway Cement Limited
+Report year (YEAR): 2025
+
+DIRECTORS' REPORT
+ The Board of Directors take pleasure in presenting their report together with audited ﬁnancial statements for the year ended 30
+ June 2025 and the Auditor’s Report there on.
+
+ Overview of the Economy
+ Pakistan’s economy showed some recovery during the year ended 30 June 2025, with GDP growing by 2.7%, supported by a
+ noticeable reduction in inﬂation, record remittance inﬂows, and the monetary policy rate reducing to 11%. Despite this
+ macroeconomic improvement, the cement industry remained under pressure due to reduced demand and increase in taxes and
+ duties, resulting in reduced domestic dispatches and lower capacity utilization. As the economy is projected to grow, albeit at a slow
+ pace, a gradual recovery in domestic cement demand is expected during the next ﬁnancial year.
+
+ Industry Overview
+ Domestic cement dispatches decreased by 3% to 37.0 million tonnes from 38.1 million last year. Export volumes grew by 30% from
+ 7.1 million tonnes to 9.2 million tonnes. Overall, dispatches by the industry increased by a modest 2% from 45.3 million tonnes last
+ year to 46.2 million tonnes for the year ended 30 June 2025. The decline in domestic sales volumes is attributable to low PSDP
+ spending, lack of new infrastructure projects and a substantial increase in FED, royalties and other taxes on the cement industry.
+ Increase in exports was enabled by conducive price in the international market and Rupee devaluation.
+
+
+ Production and Sales Review
+
+ Year ended Year ended Increase / Percentage
+ 30 June 2025 30 June 2024 (Decrease)
+
+ Tonnes Tonnes Tonnes %
+ %
+ Clinker production 6,059,600 6,098,513 (38,913) (1%)
+ Cement production 6,851,613 6,868,432 (16,819) 0%
+ Cement and Xtreme Bond sales 6,844,853 6,961,540 (116,687) (2%)
+
+
+ Your Company’s local cement dispatches decreased by 2%, which is better than the industry decline of 3%.
+
+ Despite ﬁerce competition, Bestway successfully retained its position as the largest cement producer and the market leader in the
+ country.
+
+ Financial Highlights
+ The Company recorded gross turnover of Rs. 168.5 billion in the year ended 30 June 2025, 16% higher compared with Rs. 145.6 last
+ year. Net turnover for the year increased by 4% from Rs. 103.9 billion to Rs. 107.7 billion. Higher revenue was mainly driven by the
+ increase in selling prices that were necessitated by exorbitantly high increases in duties, taxes and distribution costs.
+ Gross proﬁt for the year was reported at Rs. 37.3 billion as compared with Rs. 32.2 billion last year.
+ Financial charges decreased to Rs. 7.6 billion for the year as against Rs. 11.2 last year due to lower in borrowings and reduction in
+ interest rates.
+ Proﬁt before tax amounted to Rs. 36.4 billion as compared to Rs. 22.4 billion for the year ended 30 June 2024. Proﬁt after taxation for
+ the year amounted to Rs. 23.9 billion as compared to Rs. 13.8 billion for the last year.
+ Earnings per share of the Company for the year stood at Rs. 40.02 as against Rs. 23.09 for the last year.
+ Total Equity of the Company stood at Rs. 128.2 billion as against Rs. 63.1 billion at the year ended 30 June 2024.
+ Your Company remained prompt with its repayment obligations on all types of loans.
+ Net current Liabilities on 30 June 2025 stood at Rs. 26.7 billion (2024: Rs. 11.5 billion). This is mainly due to current portion of long
+ term borrowings being included in the current liabilities and the Company preferring short term borrowing over long term loans in
+ order to beneﬁt from the interest rate cuts.
+
+
+
+
+07 I Annual Report I 2025
+----
+BESTWAY CEMENT LIMITED
+ STATEMENT OF FINANCIAL POSITION
+ AS AT 30 JUNE 2025
+
+ 2025 2024
+ Note (Rupees '000) (Rupees '000)
+
+ EQUITY
+ Share capital and reserves
+ Share capital 6 5,962,528 5,962,528
+ Capital reserves 7 16,158,065 10,171,967
+ Surplus on revaluation of property, plant and equipment 8 54,026,198 -
+ Revenue reserves 9 52,086,942 46,925,483
+ 128,233,733 63,059,978
+
+ LIABILITIES
+ Non-current liabilities
+ Long term ﬁnancing 10 29,793,869 40,682,768
+ Deferred income - Government grant 11 1,338,838 1,785,412
+ Deferred tax liability - net 12 60,488,456 24,058,434
+ Employee beneﬁt obligations 13 51,421 26,884
+ 91,672,584 66,553,498
+ Current liabilities
+ Trade and other payables 14 23,705,022 15,718,864
+ Short-term borrowings 15 19,234,966 12,885,088
+ Current portion of long term ﬁnancing 10 9,036,875 8,770,992
+ Current portion of deferred income - Government grant 11 433,555 445,393
+ Unclaimed dividend 80,166 35,491
+ Unpaid dividend 16 3,093,797 440,144
+ 55,584,381 38,295,972
+
+ Total liabilities 147,256,965 104,849,470
+
+ Total equity and liabilities 275,490,698 167,909,448
+
+
+
+ CONTINGENCIES AND COMMITMENTS 17
+
+ The annexed notes 1 to 48 form an integral part of these ﬁnancial statements.
+
+
+
+
+ CHIEF FINANCIAL OFFICER DIRECTOR CHIEF EXECUTIVE
+
+
+
+
+29 I Annual Report I 2025
+----
+BESTWAY CEMENT LIMITED
+NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED 30 JUNE 2025
+
+ 2025 2024
+ (Rupees '000) (Rupees '000)
+
+13. EMPLOYEE BENEFIT OBLIGATIONS
+ Provision for un-availed leaves 51,421 26,884
+
+
+ Actuarial valuation of un-availed leaves has not been carried out since management believes that the eﬀect of actuarial
+ valuation would not be material. 2025 2024
+ (Rupees '000) (Rupees '000)
+ Note
+14. TRADE AND OTHER PAYABLES
+
+ Payable to contractors and suppliers 14.1 3,493,795 3,041,373
+ Accrued liabilities 11,149,983 4,554,546
+ Advances from customers - contract liability 14.2 669,441 505,211
+ Security deposits 14.3 298,797 288,032
+ Retention money 293,210 728,062
+ Workers' Proﬁt Participation Fund payable 14.4 1,307,160 911,057
+ Workers' Welfare Fund payable 14.5 455,695 369,933
+ Sales tax payable 71,266 595,355
+ Excise duty payable 1,779,317 1,058,761
+ Advance rent of investment property 16,347 17,425
+ Donations payable to Bestway Foundation 32.2 1,261,887 1,134,902
+ Payable to employees' gratuity fund 14.6 451,862 533,098
+ Withholding taxes payable 336,001 321,489
+ Other payables 14.7 2,120,261 1,659,620
+ 23,705,022 15,718,864
+
+
+14.1 This includes an amount of Rs. 15.1 million (2024: 58.3 million) payable to Bestway Renewable Technologies Ltd.
+ (BReT), a related party.
+
+14.2 Advances from customers at the beginning of each year are recognised as revenue in the ordinary course of business.
+
+14.3 These represent amounts received as security deposits from customers and suppliers of the Company, which are
+ utilisable for the purpose of the business in accordance with their respective agreements.
+
+ 2025 2024
+ (Rupees '000) (Rupees '000)
+14.4 Workers' Proﬁt Participation Fund payable
+
+
+ Balance at the beginning of the year 911,057 1,090,695
+ Allocation for the year 1,298,211 907,253
+ Payments during the year (902,108) (1,086,891)
+ Balance at the end of the year 1,307,160 911,057
+
+14.5 Workers' Welfare Fund payable
+
+ Balance at the beginning of the year 369,933 373,124
+ Allocation for the year 451,854 226,605
+ Payments during year (366,092) (229,796)
+ Balance at the end of the year 455,695 369,933
+
+
+
+
+ 50
+----
+BESTWAY CEMENT LIMITED
+ NOTES TO THE FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED 30 JUNE 2025
+
+ 17.1.2.3 In respect of the company and its amalgamated entities Mustehkam Cement Limited and Pakcem Limited, the
+ income tax authorities have issued amended assessment orders in respect of income tax for tax years 2013 to 2023,
+ and created additional tax demands resulting in a net tax exposure of Rs. 7.6 billion (2024: Rs. 1.8 billion). Key
+ matters include alleged suppression of sales and disallowances relating to trade discounts, price match
+ adjustments, advertisement, retirement beneﬁts, tax credits, unabsorbed depreciation and other related
+ expenses. The Company has ﬁled appeals against the assessment orders on various dates till June 2025 with the
+ Commissioner Inland Revenue (Appeals) and Appellate Tribunal Inland Revenue, where the matters are currently
+ pending adjudication.
+
+ Further, the tax authorities have issued amended assessment orders relating to sales tax and federal excise duty
+ for tax years 2010 to 2025, creating additional tax demands resulting in a net tax exposure of Rs. 2.6 billion (2024:
+ Rs. 1.34 billion). The increase primarily relates to the alleged disallowance of input tax adjustment. The Company
+ has ﬁled appeals against the assessment orders on various dates till June 2025 with the Commissioner Inland
+ Revenue (Appeals) and Appellate Tribunal Inland Revenue, where the matters are currently pending adjudication.
+
+
+ Management is conﬁdent that the above disallowances do not hold any merit and the related amounts have been
+ lawfully claimed in the income and sales tax returns as per the applicable tax laws and that these matters will
+ ultimately be decided in favor of the Company. Accordingly no provision has been made in respect of above in the
+ ﬁnancial statements.
+
+ 17.1.2.4 Certain matters other than those disclosed in these ﬁnancial statements, are pending at various authorities and
+ courts of law. The management is of the view that the outcome of those is expected to be favourable and a liability,
+ if any, arising at the conclusion of those cases is not likely to be material.
+
+
+
+ 2025 2024
+ (Rupees '000) (Rupees '000)
+
+ 17.2 Commitments
+
+ Outstanding letters of credit including capital expenditure 227,946 598,875
+ Capital expenditure 561,815 224,406
+ Rentals for use of land 115,148 116,824
+
+ Company's share of commitments of equity-accounted investees:
+ - Letters of credit 39,400,169 21,701,789
+ - Forward foreign exchange contracts 86,778,332 36,530,710
+ - Forward government securities transactions 627,778 4,448,365
+ - Forward lending 32,221,042 12,170,550
+ - Capital expenditure 1,299,611 658,527
+ - Operating leases 14,155 14,715
+
+
+ 17.2.1 As at 30 June 2025, facilities of letters of credit amounting to Rs. 12.420 billion (30 June 2024: Rs. 13.913 billion) are
+ available to the Company, out of which Rs. 12.19 billion (30 June 2024: Rs. 13.31 billion) remained unavailed as at year
+ end.
+
+ 2025 2024
+ Note (Rupees '000) (Rupees '000)
+ 18. PROPERTY, PLANT AND EQUIPMENT
+
+ Operating ﬁxed assets 18.1 189,622,872 112,658,384
+ Capital work in progress 18.2 742,296 823,907
+ 190,365,168 113,482,291
+
+
+
+
+55 I Annual Report I 2025
+----
+BESTWAY CEMENT LIMITED
+ NOTES TO THE FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED 30 JUNE 2025
+
+ 18.1.2 The details of ﬁxed assets sold during the year, having net book value in excess of Rs. 500,000 each are as follows:
+ Description Cost Carrying Sale Gain/ Mode of disposal Purchaser
+ amount proceeds (loss)
+ ADX-436 Toyota Fortuner 5,300 945 4,625 3,681 As per company policy Muhammad Irfan A. Sheikh (Employee)
+ AMV-129 Honda City AMV-129 1,914 566 1,765 1,199 As per company policy Danish Khan (Employee)
+ APK-422 Honda Civic 3,992 1,299 2,585 1,286 As per company policy Syed Kausar Hussain Shah (Employee)
+ APD-153 Honda City Prosmatac 2,563 818 1,021 202 As per company policy Tahir Masood (Employee)
+ APD-152 Honda City Prosmatac 2,567 819 1,549 730 As per company policy Arshad Sattar (Employee)
+ AUH-819 Honda City 1.3 i-VTEC Prosmatec 2,692 1,244 945 945 Insurance Claim UBL Insurers Limited
+ AKH-256 Shehzore 2,002 558 1,533 975 Auction Fayyaz Ahmed
+ Fire Fighting Truck 10,000 6,793 6,793 - Direct Sale Bestway Packaging Limited
+ Plant Closed Circuit Cooling Tower Line-l, 400 m3/ 12,477 8,753 7,549 (1,203) Direct Sale Flying Cement Company Limited
+ Plant Closed Circuit Cooling Tower Line-ll, 400 m3 12,477 9,150 7,549 945 Direct Sale Flying Cement Company Limited
+ WHRPP Closed Circuit Cooling Tower, 300 m3/hr 7,260 5,324 4,393 (931) Direct Sale Flying Cement Company Limited
+ 36 Solar Damaged MWL Plant 1,221 1,095 507 (587) Insurance Claim UBL Insurers Limited
+ 01 Solar Inverter MWL Plant 1,996 1,896 2,200 304 Insurance Claim UBL Insurers Limited
+ 22 Solar Panel Damaged FRQ plant 734 614 345 945 Insurance Claim UBL Insurers Limited
+ 36 Solar Panel Damaged HTR Plant 1,294 1,082 752 (330) Insurance Claim UBL Insurers Limited
+ Compressor 3 5,300 7,331 873 (6,459) Direct Sale Saifullah & Company
+ Compressor 4 10,772 7,331 873 (6,459) Direct Sale Saifullah & Company
+ Compressor 5 10,772 7,331 873 (6,459) Direct Sale Saifullah & Company
+ Compressor 7 10,229 7,022 873 945 Direct Sale Saifullah & Company
+ Compressor 8 10,584 7,266 873 (6,393) Direct Sale Saifullah & Company
+ System fan Motor 8,000 3,370 876 (2,495) Direct Sale Atta Ullah Scrap Dealer
+ System fan Motor 8,000 3,370 876 (2,495) Direct Sale Atta Ullah Scrap Dealer
+ System fan Motor 8,000 3,748 876 945 Direct Sale Atta Ullah Scrap Dealer
+ Raw Mill Ep Fan 12,000 5,345 3,500 (1,845) Direct Sale Saifullah & Company
+ Raw Mill Ep Fan 12,000 4,934 945 (1,434) Direct Sale Saifullah & Company
+ 39 Solar Panel Damaged HTR Plant 1,544 1,238 914 (324) Insurance Claim UBL Insurers Limited
+
+
+ 18.1.3 Particulars of immovable property (i.e. land and buildings) in the name of the Company are as follows:
+ Usage of
+ immovable
+ Location property Total area
+ Suraj Gali Road, Village Shadi, Hattar, District Haripur, KPK. Production Plant 4593 Kanals
+ 12 km, Taxila-Haripur Road, Farooqia, District Haripur, KPK. Production Plant 5201 Kanals
+ Village Tatral, choa saiden shah, 22 km Kallar Kahar, District Chakwal, Punjab. Production Plant 10775 Kanals
+ Choie Mallot Road, Tehsil Kallar Kahar, District Chakwal, Punjab. Production Plant 8710 Kanals
+ Pai Khel, District Mianwali, Punjab. Production Plant 4688 Kanals
+ 19-A, College Road, F-7 Markaz, Islamabad. Head oﬃce building 533 Sq. Yards
+ Plot B2, Sector G9/F9, Blue Area, Islamabad Head oﬃce building 1333 Sq. Yards
+
+ 18.1.4 Land measuring 206 kanals and 14 marlas and 241 kanals and 8 marlas located at Farooqia and Hattar plants
+ respectively were purchased with the funds of the Company but are not in the possession of the Company.
+
+ 18.1.5 The Company had its freehold land, leasehold land, buildings on freehold land, and plant and machinery revalued by
+ independent valuer not connected with the Company.
+
+ 18.1.6 Had there been no revaluation, the written down value of the revalued assets in the balance sheet would have been
+ as follows:
+ 2025 2024
+ (Rupees '000) (Rupees '000)
+
+ Freehold land 3,699,922 -
+ Leasehold land 2,791,491 -
+ Buildings on freehold land 27,066,382 -
+ Plant and machinery 72,562,031 -
+ 106,119,826 -
+
+
+57 I Annual Report I 2025
+----
+BESTWAY CEMENT LIMITED
+NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED 30 JUNE 2025
+
+
+ 2025 2024
+ Note (Rupees '000) (Rupees '000)
+
+
+ 23.1 Movement in provision for slow moving stock
+
+ Balance at the beginning of the year 28,335 29,440
+ Provision for the year (506) (1,105)
+ Balance at the end of the year 27,829 28,335
+
+ 24. TRADE DEBTS
+
+ Trade debts - unsecured
+ - Considered good 1,308,246 1,970,886
+ - Considered doubtful 5,060 5,060
+ 1,313,306 1,975,946
+ Less: Provision against doubtful trade debts (5,060) (5,060)
+ 1,308,246 1,970,886
+
+ 25. ADVANCES
+
+ Advances to employees and executives - secured 12,472 10,768
+ Advances to suppliers and contractors - secured 25.1 754,766 872,546
+ 767,238 883,314
+
+
+ 25.1 This includes an advance of Rs. 656.70 million (2024: Rs. 668.48 million) paid to Bestway Packaging Limited (BPL), a
+ related party, for procurement of packing materials. Maximum aggregate amount outstanding at the end of any
+ month during the year amounted to Rs. 835.10 million (2024: Rs. 1,411.64 million).
+
+ 2025 2024
+ 26. DEPOSITS AND PREPAYMENTS Note (Rupees '000) (Rupees '000)
+
+ Deposits 4,761 5,611
+ Short-term prepayments 70,756 75,467
+ 75,517 81,078
+
+
+ 27. OTHER RECEIVABLES
+
+ Receivable from Lafarge S.A. 8,847 8,847
+ Cash margin with banks - imports 27.1 11,183 10,732
+ Others 18,651 42,321
+ 38,681 61,900
+
+
+
+ 27.1 This represents cash margin held by banks in respect of imports.
+
+
+
+
+ 64
+----
+BESTWAY CEMENT LIMITED
+ NOTES TO THE FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED 30 JUNE 2025
+
+
+ 2025 2024
+ Note (Rupees '000) (Rupees '000)
+ 28. CASH AND BANK BALANCES
+ Cash in hand 53 -
+ Cash at banks: 28.1
+ in current accounts 552,927 1,442,871
+ in deposit accounts 634,578 118,201
+ 1,187,505 1,561,072
+ 1,187,558 1,561,072
+
+ 28.1 This includes Rs. 1,104.42 million (2024: Rs. 1,126.23 million) held in current and deposit accounts maintained with UBL,
+ a related party. Maximum aggregate amount outstanding at the end of any month during the year amounted
+ to Rs. 1,104.42 million (2024: Rs. 1,126.23 million).
+
+ 28.2 Current accounts include balances amounting to Rs. 348.22 million (2024: Rs. 322.50 million) held in US Dollar accounts.
+
+ 28.3 Deposit accounts carried proﬁt rate of 13.6% (2024: 20.5%) per annum during the year.
+
+ 28.4 Following completion of acquisition process of Pakcem by the Company, the balances of Pakcem with Lafarge S.A.
+ (previous parent entity of Pakcem) and its aﬃliates as of 21 April 2015 were agreed between the Company and Lafarge
+ S.A and transferred to an escrow account maintained with Citi Bank N.A, pursuant to the Escrow Agreement dated 21
+ April 2015 between the Company, Lafarge S.A. and Citi Bank N.A. According to the agreement the transferred funds will
+ be utilised exclusively for payments to Lafarge S.A. from time to time and the Company will be entitled only to the
+ balance left in the escrow account after completion of payments to Lafarge S.A. Accordingly, the amount in escrow
+ account and payable balances aggregating to Rs. 140.89 million (2024: Rs.140.89 million) relating to Lafarge S.A. and its
+ aﬃliates have been netted oﬀ in these ﬁnancial statements till ﬁnal settlement of the escrow account.
+
+ 2025 2024
+ (Rupees '000) (Rupees '000)
+ 29. GROSS TURNOVER
+
+ Gross turnover:
+ - Local 166,906,953 144,064,564
+ - Export 1,579,601 1,520,415
+ 168,486,554 145,584,979
+
+
+
+
+65 I Annual Report I 2025
+----
+BESTWAY CEMENT LIMITED
+ NOTES TO THE FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED 30 JUNE 2025
+
+ 34.1 This includes management fee charged to MAP Rice Mills (Pvt.) Limited, a related party, amounting to Rs. Nil
+ (2024: Rs 30 million).
+ 2025 2024
+ Note (Rupees '000) (Rupees '000)
+ 35. FINANCE COST
+
+ Mark-up on long term ﬁnancing 5,501,502 8,809,673
+ Mark-up on short term borrowings 2,067,223 2,351,590
+ Bank charges and commissions 56,641 51,129
+ 7,625,366 11,212,392
+
+ 36. SHARE OF PROFIT OF EQUITY-ACCOUNTED
+ INVESTEES - NET OF TAX
+
+ United Bank Limited 21.1.1 10,475,013 4,628,390
+ Gain reclassiﬁed to proﬁt or loss on dilution of interest in UBL 206,043 -
+ UBL Insurers Limited 21.2.1 64,857 75,011
+ 10,745,913 4,703,401
+ 37. INCOME TAX EXPENSE
+
+ 37.1 Amounts recognised in proﬁt or loss
+
+ Current tax charge / credit
+ - for the year 8,875,783 5,371,327
+ - for prior year - (74,729)
+ 8,875,783 5,296,598
+ Deferred tax 3,709,994 3,312,131
+ Tax expense for the year 12,585,777 8,608,729
+
+ Reconciliation of tax expense
+
+ Accounting proﬁt before tax 36,450,145 22,377,304
+
+ Tax using the Company's domestic tax rate @ 39% (2024:39%) 14,215,557 8,727,149
+ Tax eﬀects of:
+ Share of proﬁt of equity-accounted investees taxed at reduced rates (1,504,427) (658,476)
+ Other income taxable at reduced rate (132,861) (83,870)
+ Increase in deferred tax due to change in regime for export sales - 610,831
+ Others 7,508 13,095
+
+
+ 12,585,777 8,608,729
+ 38. EARNINGS PER SHARE - Basic and diluted
+
+ Proﬁt for the year (Rupees in '000) 23,864,368 13,768,575
+ Weighted average number of ordinary shares in issue 596,252,783 596,252,783
+ Earnings per share - basic (Rupees)
+ 40.02 23.09
+ 38.1 There is no dilution eﬀect on earnings per share of the Company.
+
+ 39. CASH AND CASH EQUIVALENTS
+
+ Cash and bank balances 28 1,187,558 1,561,072
+ Running ﬁnance facilities from banking companies - secured 15.1 (12,234,383) (9,758,600)
+ Cash and cash equivalents for the purpose of statement (11,046,825) (8,197,528)
+ of cash ﬂows
+
+
+
+69 I Annual Report I 2025
+----
+BESTWAY CEMENT LIMITED
+NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED 30 JUNE 2025
+39.1 Reconciliation of movements of liabilities to cash ﬂows arising from ﬁnancing activities
+
+ Short term Long term Unclaimed /
+ Total
+ ﬁnancing ﬁnancing unpaid dividend
+ ----------------------(Rupees '000)---------------------
+ Balance at 01 July 2024 3,126,488 49,453,760 475,635 53,055,880
+ Changes from ﬁnancing activities
+ Proceeds from ﬁnancing 51,094,000 - - 51,094,000
+ Repayment of ﬁnancing (47,272,000) (9,093,463) - (56,365,463)
+ Dividend paid - - (16,381,761) (16,381,761)
+ Total changes from ﬁnancing cash ﬂows 3,822,000 (9,093,463) (16,381,761) (21,653,224)
+
+ Other changes
+ Dividend announced - - 19,080,088 19,080,088
+ Finance cost expensed 2,067,223 5,501,502 - 7,568,725
+ Deferred income - government grant - 458,412 - 458,412
+ Finance cost paid (2,354,737) (7,489,468) - (9,844,205)
+ Total liability related changes (287,514) (1,529,554) 19,080,088 17,263,020
+
+ Balance at 30 June 2025 6,660,974 38,830,743 3,173,962 48,665,676
+
+ Balance at 01 July 2023 5,215,310 52,790,931 67,497 58,073,738
+ Proceeds from ﬁnancing 3,095,000 - - 3,095,000
+ Repayment of ﬁnancing (5,000,000) (4,112,543) - (9,112,543)
+ Dividend paid - - (13,901,930) (13,901,930)
+ Total changes from ﬁnancing cash ﬂows (1,905,000) (4,112,543) (13,901,930) (19,919,473)
+
+ Other changes
+ Dividend announced - - 14,310,068 14,310,068
+ Finance cost expensed 88,305 8,809,673 - 8,897,978
+ Deferred income - government grant - 466,100 - 466,100
+ Finance cost paid (272,127) (8,500,401) - (8,772,528)
+ Total liability related changes (183,822) 775,372 14,310,068 14,901,618
+
+ Balance at 30 June 2024 3,126,488 49,453,760 475,635 53,055,880
+
+
+
+40. REMUNERATION OF CHIEF EXECUTIVE, DIRECTORS AND EXECUTIVES
+
+ The aggregate amounts charged in these ﬁnancial statements in respect of remuneration including beneﬁts and
+ perquisites of the chief executive, directors and executives of the Company are given below:
+
+ 2025 2024
+ Chief Chief
+ Director Executives Directors Executives
+ Executive Executive
+ (-----------------Rupees '000-------------) (-----------------Rupees '000 -------------)
+
+ Managerial remuneration 60,000 52,658 1,328,277 60,000 41,700 948,591
+ Bonus - 11,900 281,505 - 8,000 164,348
+ Provision for gratuity - 3,347 80,972 - 2,380 52,620
+ Unavailed leaves - 1,240 30,801 - 1,671 16,755
+ Others - 428 59,498 - - 11,647
+ 60,000 69,573 1,781,053 60,000 53,751 1,193,961
+
+ Number of persons 1 1 314 1 1 223
+
+
+
+
+ 70
+----
+BESTWAY CEMENT LIMITED
+ NOTES TO THE FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED 30 JUNE 2025
+
+ 40.1 The Chairman, Chief Executive, Executive Director, and eligible executives are also provided with vehicle facility
+ while medical facility is provided to Executive Director and eligible executives as per their entitled limits.
+
+ 40.2 Executive means an employee whose basic salary exceeds Rs. 1.2 million (2024: Rs. 1.2 million) during the year.
+
+ 40.3 In addition to the above, meeting fees amounting to Rs. 4.9 million (2024: Rs. 3.3 million) were paid to 9 directors
+ (2024: 9) who attended the Board of Directors meetings during the year.
+
+ 41. RELATED PARTIES
+
+ 41.1 Parent and ultimate controlling party and related party relationships
+
+ The Company is a subsidiary of Bestway International Holdings Limited, Guernsey ("the holding company"). Bestway
+ International Holdings Limited, Guernsey is a wholly owned subsidiary of Bestway Group Limited, Guernsey ("the
+ ultimate parent company"). Therefore, all subsidiaries and associates of the ultimate parent company are related
+ parties of the Company. Other related parties comprise of directors, key management personnel and employee
+ retirement fund. Balances with related parties are shown in notes 14, 24.1, 26.2 and 28 and transactions with related
+ parties are disclosed in notes 18.1.2, 21, 32.2, 32.4, 34.1, and 40. Transactions with related parties other than those
+ disclosed elsewhere in these ﬁnancial statements are as follows:
+ 2025 2024
+ (Rupees '000) (Rupees '000)
+ Balances with Bestway International Holdings Limited (holding company)
+ Unpaid dividend 2,787,579 440,144
+ Dividend paid 8,419,546 7,635,092
+ Transactions with associates under common directorship
+ Dividend received 4,964,188 4,236,033
+ Investment during the year 6,550,609 1,245,717
+ Sale of cement - gross 30,416 37,535
+ Purchase of packing material 5,616,054 5,961,284
+ Insurance claims received 21,967 22,038
+ Insurance premium paid 68,420 71,108
+ Dividend paid 746,350 559,762
+ Service/bank charges paid 9,852 22,103
+ Services received 265,181 356,830
+ Interest earned 19,955 2,463
+ Rent paid 45,108 27,940
+ Maintenance fee paid - 10,307
+ Sales of solar equipment - 233,182
+ Purchase of solar equipment 390,047 877,852
+ Payments on behalf of Company by associated undertakings 55,706 -
+ Purchases on behalf of associated undertakings 88,094 94,667
+
+ Transactions and balances with key management personnel
+ Remuneration, allowances and beneﬁts 129,573 113,751
+ Dividend paid 2,422,724 2,454,950
+
+ Other related party transactions
+ Dividend paid 2,990,166 1,871,603
+ Payments made to gratuity fund 330,000 -
+
+
+
+
+71 I Annual Report I 2025
+----
+BESTWAY CEMENT LIMITED
+ NOTES TO THE FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED 30 JUNE 2025
+
+ Valuation techniques used to determine level 2 and level 3 fair values
+
+ On 30 June 2025, the Company obtained independent valuations for its freehold land, leasehold land, buildings on
+ freehold land, and plant and machinery (classiﬁed as property, plant and equipment), performed by qualiﬁed valuers
+ who possess relevant experience in valuing similar assets. Management assessed the fair value of each asset based
+ on the most recent valuations, determining values within a reasonable range of estimates. The fair value of freehold
+ and leasehold land was classiﬁed as Level 2 and determined using the market comparable approach, with sale prices
+ of similar properties adjusted for diﬀerences in location and size - price per square foot being the most signiﬁcant
+ input. The fair value of buildings on freehold land was classiﬁed as Level 3 and determined using the depreciated
+ replacement cost approach, which reﬂects the current cost of constructing a similar building in a similar location,
+ adjusted for obsolescence and wear and tear using a depreciation factor of approximately 3%. Signiﬁcant inputs
+ include estimated construction costs, ancillary expenditures, and the applied depreciation rate. A slight increase in
+ the depreciation factor would result in a signiﬁcant decrease in the fair value of buildings, while a slight increase in
+ estimated construction costs would result in a signiﬁcant increase in fair value, and vice versa. The fair value of plant
+ and machinery was also classiﬁed as Level 3 and determined using the depreciated replacement cost approach,
+ based on the current replacement cost of similar assets of comparable make/origin, capacity, and technology,
+ adjusted for normal wear and tear using a suitable depreciation rate. A slight increase in the depreciation factor
+ would result in a signiﬁcant decrease in the fair value of plant and machinery, while a slight increase in estimated
+ replacement cost would result in a signiﬁcant increase in fair value, and vice versa.
+
+ Fair value hierarchy details of the Company’s freehold land, leasehold land, buildings on freehold land and plant and
+ machinery and information about the fair value hierarchy as at the end of the reporting period are as follows:
+
+ Description Level 2 Level 3 Fair value as at 30 June 2025
+ ----------------------(Rupees '000)----------------------
+ Freehold land 8,526,914 - 8,526,914
+ Leasehold Land 4,033,325 - 4,033,325
+ Buildings on freehold land - 34,001,533 34,001,533
+ Plant and machinery - 140,499,930 140,499,930
+
+
+44. PLANTS' CAPACITIES AND PRODUCTION - Clinker
+
+ Available Capacity Actual Production
+ 2025 2024 2025 2024
+ (Metric Tonnes) (Metric Tonnes)
+
+ Hattar 3,480,000 3,480,000 1,365,461 1,278,621
+ Chakwal 3,443,956 3,443,956 1,469,764 1,582,355
+ Farooqia 3,004,994 3,004,994 1,355,682 1,481,287
+ Kallar Kahar 2,504,801 2,504,801 1,065,778 1,172,588
+ Mianwali 2,160,000 2,160,000 802,915 583,662
+ 14,593,751 14,593,751 6,059,600 6,098,513
+
+
+44.1 The actual production is generally adjusted in view of existing and expected market conditions.
+
+
+45. NUMBER OF EMPLOYEES 2025 2024
+
+ Number of employees at year end 1,866 1,979
+ Average number of employees during the year 1,923 2,054
+
+
+
+
+ 78
+----
+BESTWAY CEMENT LIMITED
+ PATTERN OF SHAREHOLDING
+ FOR THE YEAR ENDED 30 JUNE 2025
+
+
+ NUMBER OF SHAREHOLDING NUMBER OF
+ SHAREHOLDERS FROM TO SHARES HELD
+
+ 1 1805001 1810000 1808309
+ 1 2200001 2205000 2202894
+ 1 2420001 2425000 2425000
+ 1 2695001 2700000 2698994
+ 1 2965001 2970000 2967236
+ 1 3050001 3055000 3050833
+ 1 3125001 3130000 3128081
+ 1 4045001 4050000 4047447
+ 1 4320001 4325000 4323753
+ 1 5855001 5860000 5855756
+ 2 6005001 6010000 12014147
+ 1 6150001 6155000 6152642
+ 1 6165001 6170000 6169971
+ 1 6205001 6210000 6205541
+ 1 7875001 7880000 7878441
+ 1 17150001 17155000 17153461
+ 1 18695001 18700000 18695317
+ 2 18745001 18750000 37496432
+ 1 42345001 42350000 42349541
+ 1 45300001 45305000 45300343
+ 1 336465001 336470000 336468168
+
+ 9,998 596,252,783
+
+
+ CATEGORIES OF SHAREHOLDERS SHARES HELD %
+ Directors, Chief Executive, their Spouse and Minor Children 73,605,084 12.34
+ Associated Companies Undertakings & Related Parties 359,791,600 60.34
+ NIT/ICP 564 0.00
+ Banks, Development Finance Institutions and Non Banking Financial Institution 2,438,670 0.41
+ Insurance Companies 2,982,023 0.50
+ Modarabas and Mutual Funds 1,732,318 0.29
+ Shareholders holding 10% * - 0.00
+ General Public
+ a. Local 154,556,503 25.92
+ b. Foreign - 0.00
+ Others 0.00
+ i. Joint Stock Companies 1,138,821 0.19
+ ii. Foreign Companies 7,200
+
+ TOTAL 596,252,783 100.00
+ * Bestway International Holdings Limited is holding 56.43% shares of the Company.
+
+
+
+
+83 I Annual Report I 2025

@@ -1,0 +1,26 @@
+Label: Q17-004
+
+FILE r.pdf pages=66 ocr=False consolidated_statements=False
+===== PLS page 24 =====
+STATEMENT OF PROFIT OR LOSS
+FOR THE YEAR ENDED JUNE 30, 2026
+   2026   2025
+   Notes   ---------- (Rupees in '000) ----------
+Sales   --   --
+Cost of sales   22   254,833   283,045
+Gross loss   (254,833)   (283,045)
+Operating expenses   23   60,008   62,859
+Operating loss   (314,841)   (345,904)
+Finance cost   24   16,727   143,811
+Other charges   25   29,389   32,978
+Other income   26   (194,022)   (96,061)
+   (147,906)   80,728
+Loss before income tax   (166,935)   (426,632)
+Taxation - Net   27   35,149   46,599
+Loss for the year   (131,786)   (380,033)
+Loss per share - Basic and diluted   28   (0.36)   (1.04)
+The annexed notes form an integral part of these financial statements.
+  Ishtiaq Ahmed   Saleem-ul-Haque   Muhammad Irfan Ali
+Chief Executive Officer   Chief Financial Officer   Chairman Board of Directors
+   ANNUAL REPORT 2026   23
+

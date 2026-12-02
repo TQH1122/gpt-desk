@@ -1,0 +1,317 @@
+Label: N16-024
+Company: Arctic Textile Mills Limited
+Report year (YEAR): 2025
+
+ARCTIC TEXTILE MILLS LIMITED Annual Report 2025
+ arctic
+ Income tax and levy
+ In making the estimates for income tax and levy currently payable by the Company, the management takes into account the
+ current income tax law and the decisions of appellate authorities on certain issues in the past. Instances where the Company's
+ view differs from the view on items of material nature is in accordance with law, the amounts are shown as contingent liabilities.
+ Staff retirement gratuity
+ The actuarial valuation of staff retirement gratuity requires the use of certain assumptions related to future periods, including
+ increase in future salary and the rate used to discount future cash flows to present value.
+ Allowance for expected credit losses
+ The allowance for expected credit losses assessment requires a degree of estimation and judgement. It is based on the lifetime
+ expected credit loss, grouped based on days overdue, and makes assumption to allocate an overall expected credit loss rate for
+ each group. These assumptions include recent sale experience and historical collection rates.
+ Revenue from contracts with customers involving sale of goods and services
+ When recognizing revenue in relation to the sale of goods and services to customers, the key performance obligation of the
+ Company is considered to be the point of delivery of the goods and services to the customer, as this is deemed to be the time
+ that the customer obtains control of the promised goods and therefore the benefits of unimpeded access.
+ Provisions
+ As the actual outflows can differ from estimates made for provisions due to changes in laws, regulations, public expectations,
+ technology, prices and conditions, and can take place many years in the future, the carrying amounts of provisions are reviewed
+ at each reporting date and adjusted to take account of such changes. Any adjustments to the amount of previously recognised
+ provision is recognised in the statement of profit or loss unless the provision was originally recognised as part of cost of an
+ asset.
+ Contingencies
+ The Company reviews the status of all pending litigations and claims against the Company. Based on the judgment and the
+ advice of the legal advisors for the estimated financial outcome, appropriate disclosure or provision is made. The actual outcome
+ of these litigations and claims can have an effect on the carrying amounts of the liabilities recognized at the statement of
+ financial position date.
+ d) Amendments to published approved accounting standards that are effective in current year and are relevant to
+ the Company
+ Following amendments to published approved accounting standards are mandatory for the Company's accounting periods
+ beginning on or after 01 July 2024:
+ . Amendments to IAS 1 'Presentation of Financial Statements' - Classification of liabilities as current or non-current;
+ . Amendments to IAS 1 'Presentation of Financial Statements' - Non-current liabilities with covenants;
+ Amendments to IFRS 16 'Leases' I- Lease liability in a sale and leaseback transaction; and
+ Amendments to IAS 7 'Statement of Cash Flows' and IFRS 7 'Financial Instruments: Disclosures' - Supplier finance
+ The above-mentioned amendments to approved accounting standards dld not have any impact on the amounts recognized In
+ prior period and are not expected to significantly affect the current or future periods.
+ e) Amendments to published approved accounting standards that are effective in current year but not relevant to
+ the Company
+ There are amendments to published standards that are mandatory for accounting periods beginning on or after 01 July 2024 but
+ are considered not to be relevant or do not have any significant impact on the Company's financial statements and are therefore
+ not detailed in these financial statements.
+ 31
+----
+ARCTIC TEXTILE MILLS LIMITED Annual Report 2025
+ arctic
+ 8.3.1 The Company retains workers' profit participation fund for its business operations till the date of allocation to workers.
+ Interest is charged at prescribed rate under the Companies Profits (Workers' Participation) Act, 1968 on funds utilized
+ by the Company till the date of allocation to workers.
+ 2025 2024
+ (RUPEES IN THOUSAND)
+ 8.4 Workers' welfare fund
+ Balance as on 01 July 13,171 9,024
+ Add: Provision for the year (Note 22) 4,215 4,147
+ 17,386 13,171
+ Less: Payments made during the year 7,824
+ Balance as on 30 June 9,562 13,171
+ 9. ADVANCE INCOME TAX AND PREPAID LEVY NET /
+ PROVISION FOR TAXATION AND LEVY NET
+ Advance income tax - net
+ Advance income tax 89,886 62,021
+ Provision for taxation (68,649) (65,927)
+ 21,237 (3,906)
+ Levy payable - net
+ Levy payable 392
+ Less: Prepaid levy (392)
+ 21,237 (3,906)
+ 10. CONTINGENCIES AND COMMITMENTS
+ a) Contingencies
+ Guarantees of Rupees 20 million (2024: Rupees 20 million) are given by the Bank of the Company to Sui Northern Gas Pipelines
+ Limited (SNGPL) against gas connections.
+ ii) The Company filed writ petitions in Honorable Lahore High Court, Lahore on 17 August 2023 and 16 August 2024, against the
+ recovery of demands having collective amount of Rupees 25.750 million (2024: Rupees 14.883 million) on increased rate of
+ minimum wages raised by Employees Old Age Benefits Institution (EOBI). Keeping in view of the opinion of the legal counsel of
+ the Company, the related provision is not made in these financial statements as there are strong grounds of favorable outcome of
+ the petitions.
+ iii) The Company filed writ petition in Honorable Lahore high Court, Lahore on 30 July 2025, subsequent to reporting date, against
+ thei imposition of gas levy amounting to Rupees 10.795 million on the captive power plants under the Off the Grid (Captive Power
+ Plants) Levy Ordinance, 2025. The Company has also given a post-dated cheque of Rupees 3.241 million against thls amount to
+ SNGPL. Keeping in view of the opinion of the legal counsel of the Company, the related provision is not made In these financial
+ statements as there are strong grounds of favorable outcome of the petition.
+ b) Commitments
+ Commitments arising from short term lease to be recognised on a straight line basis as expense under the practical expedient
+ applied by the Company with respect to IFRS 16 are of Rupees 50.628 million (2024: Rupees 50.192 million) which are to be paid
+ within one year (2024: within one year)
+ 42
+----
+ARCTIC TEXTILE MILLS LIMITED Annual Report 2025
+ arctic
+ 2025 2024
+ (RUPEES IN THOUSAND)
+ 12. LONG TERM DEPOSITS AND PREPAYMENT
+ Security deposits 28,720 11,099
+ Prepayment 91 323
+ 28,811 11,422
+ Less: Current portion shown under current assets (Note 16) 2,091 232
+ 26,720 11,190
+ 13. STORES, SPARE PARTS AND LOOSE TOOLS
+ Stores 32,422 32,191
+ Spare parts 34,163 47,209
+ Loose tools 335 321
+ 66,920 79,721
+ 14. TRADE DEBTS
+ Considered good:
+ Unsecured
+ Related party (Note 14.1) 19,395 27,458
+ Others 29,284 41,166
+ 48,679 68,624
+ Less: Allowance for expected credit losses (Note 14.2) 2,138 2,138
+ 46,541 66,486
+ 14.1 Thls represents amount due from Beacon Impex (Private) Limited, an associate. The receivable balance is neither past due nor impaired.
+ The maximum aggregate amount receivable from the related party at the end of any month during the year was Rupees 115.990 million
+ (2024: Rupees 179.005 million)
+ 14.2 Allowance for expected credit losses:
+ Balance as on 01 July 2,138 7,821
+ Less: Recovered during the year (5,683)
+ 2,138 2,138
+ 14.3 Revenue from the sale of goods is recognized at the time of delivery, while payment Is generally due within 7 to 30 days from delivery In
+ case of local sales. Moreover all trade debts are located in Pakistan.
+ 15. LOANS AND ADVANCES
+ Considered good:
+ Employees - interest free:
+ against salary (Note 15.1) 2,361 2,416
+ against expenses 478 25
+ Advances to suppliers 439 611
+ 3,278 3,052
+ 15.1 These represent interest free loans given to employees for meeting their personal expenditure and are secured against balances to the
+ credit of employees in the staff retirement gratuity. These are recovered on monthly basis uptill maximum period of one year from the date
+ of advance.
+ 46
+----
+ARCTIC TEXTILE MILLS LIMITED Annual Report 2025
+ arctic
+ 2025 2024
+ 28. NUMBER OF EMPLOYEES
+ Number of employees as at 30. June 955 952
+ Average number of employees during the year 1,450 969
+ 29. TRANSACTIONS WITH RELATED PARTIES
+ The related parties comprise of the associate and key management personnel. The Company in the normal course of business carries out
+ transactions with various related parties. Detail of transactions with related parties, other than those which have been disclosed elsewhere
+ in these financial statements are as follows:
+ 2025 2024
+ (RUPEES IN THOUSAND)
+ Transactions with associate
+ Purchase of goods and other shared services 371,475 140,177
+ Revenue from conversion and doubling of yar 2,446,526 1,710,182
+ Repayment of security deposit 30,000
+ Transfer of staff retirement gratuity 53,716
+ Other related parties
+ Sale of vehicles to executives 3,926
+ 29.1 Beacon Impex (Private) Limited (BIPL) is the associate of the Company holding 34.5091% (2024: 34.5091%) shareholding in the Company.
+ 29.2 Detail of compensation to key management personnel is disclosed in Note 27.
+ 30. ENTITY WIDE INFORMATION
+ The Company constitutes of a single reportable segment. The Company does not hold non-current assets in any foreign country. There is
+ one major customer (2024: one major customer) of the Company representing revenue of Rupees 2,446.526 million (2024: Rupees
+ 1,710.182 million).
+ 31. PLANT CAPACITY AND ACTUAL PRODUCTION
+ Plant capacity and actual production is not given because the Company is currently performing yarn processing arrangements for third
+ parties with no involvement of Company's own raw material purchases.
+ 32. FINANCIALI RISK MANAGEMENT
+ 32.1 Financial risk factors
+ The Company's activities expose it to a variety of financial risks: market risk (including currency risk, other price risk and interest rate risk), credit
+ risk and liquidity risk. The Company's overall risk management programme focuses on the unpredictability of financial markets and seeks to
+ minimize potential adverse effects on the Company's financial performance.
+ Risk management is carried out by the Company's finance department under policies approved by the Board of Directors. The Board provides
+ principles for overall risk management, as well as policies covering specific areas such as currency risk, other price risk, interest rate risk, credit risk,
+ liquidity risk, use of non-derivative financial instruments and investment of excess liquidity.
+ (a) Market risk
+ 3 Currency risk
+ Currency risk is the risk that the fair value or future cash flows of a financial instrument will fluctuate because of changes in foreign exchange
+ rates. The Company has no receivable / payable balance in foreign currency as on 30. June 2025 (2024: Nil)
+ (i) Other price risk
+ Other price risk represents the risk that the fair value or future cash flovis of a financial instrument will fluctuate because of changes in market
+ prices (other than those arising from interest rate risk or currency risk), whether those changes are caused by factors specific to the individual
+ financial instrument or its issuer, or factors affecting all similar financial instrument traded in the market. The Company is not exposed to price
+ risk.
+ (iI) Interest rate risk
+ This represents the risk that the fair value or future cash flows of a financial instrument will fluctuate because of changes in market interest
+ rates.
+ The Company's interest rate risk arises from bank balance in saving account. Financial instruments at variable rates expose the Company to
+ cash flow interest rate risk. Financial instruments at fixed rate expose the Company to fair value interest rate risk.
+ At the reporting date, the interest rate profile of the Company's interest bearing financial instruments was:
+ 50
+----
+ARCTIC TEXTILE MILLS LIMITED Annual Report 2025
+ arctic
+ 2025 2024
+ (RUPEES IN THOUSAND)
+ Floating ratei instruments
+ Financial assets
+ Bank balance in saving account 34,126 11,513
+ Cash flow sensitivity analysis for variable rate instruments
+ If interest rate at the year end date, fluctuates by 1% higher / lower with all other variables held constant, profit after taxation for the year would
+ have been Rupees 0.219 million (2024: Rupees 0.074 million) higher / lower, mainly as a result of higher / lover interest income on floating rate
+ financial instruments. This analysis is prepared assuming the amounts of financial instruments outstanding at reporting dates were outstanding for
+ the whole year.
+ (b) Credit risk
+ Credit risk represents the risk that one party to a financial instrument will cause a financial loss for the other party by failing to discharge an
+ obligation. The carrying amount of financial assets represents the maximum credit exposure. The maximum exposure to credit risk at the reporting
+ date was ast follows:
+ 2025 2024
+ (RUPEES IN THOUSAND)
+ Deposits 39,010 21,383
+ Trade debts 46,541 66,486
+ Loans and advances 2,361 2,416
+ Bank balances 94,128 23,713
+ 182,040 113,998
+ The credit quality of financial assets that are neither past due nor impaired can be assessed by reference to external credit ratings (If available) or
+ tol historical information about counterparty default rate:
+ Rating 2025 2024
+ Short Term Long term Agency (RUPEES IN THOUSAND)
+ Banks
+ Habib Metropolitan Bank Limited A1+ AA+ PACRA 46,632 814
+ The Bank of Punjab A1+ AA+ PACRA 47,434 22,794
+ MCB Bank Limited A1+ AAA PACRA 23 105
+ Bank Alfalah Limited Al+ AAA PACRA 39
+ 94,128 23,713
+ Due to the Company's long standing business relationships with these counterparties, management does not expect non-performance by these
+ counterparties on their obligations to the Company. Accordingly, the credit risk is minimal.
+ To manage exposure to credit risk in respect of trade debts, management performs credit reviews taking into account the customer's financial
+ position, past experience and other factors. Sales contracts and credit terms are approved by the senior management. The management has set a
+ maximum credit period limit for each type of customers in order to reduce the credit risk.
+ The Company applies the IFRS 9 simplified approach to measure expected credit losses which uses al lifetime expected loss allowance for all trade
+ debts. Management uses actual historical credit loss experience, credit risk characteristics and past days due, adjusted for forward-looking factors
+ specific to the debtors and the economic environment to determine expected credit loss allowance.
+ The Company's exposure to credit risk related to trade debts due from other than the related party is as follows:
+ 51
+----
+ARCTIC TEXTILE MILLS LIMITED Annual Report 2025
+ arctic
+ 32.3 Reconciliation of financial assets and financial liabilities to the line items presented in the statement of financial position is as
+ 2025 2024
+ Financial Other financial than statement Total as per of Financial Other financial than statement Total as per of
+ assets assets financial assets assets financial
+ position position
+ RUPEES IN THOUSAND
+ Assets as per statement of financial position
+ Long term deposits and prepayment 26,720 26,720 11,099 91 11,190
+ Trade debts 46,541 46,541 66,486 66,486
+ Loans and advances 2,361 917 3,278 2,416 636 3,052
+ Short term deposits, prepayment and
+ other receivables 10,290 23,552 33,842 10,284 33,381 43,665
+ Cash and bank balances 94,521 94,521 23,840 23,840
+ 180,433 24,469 204,902 114,125 34,108 148,233
+ 2025 2024
+ Financial Other financial than statement Total as per of Financial Other financial than statement Total as per of
+ liabilities liabilities financial liabilities liabilities financial
+ position position
+ RUPEES IN THOUSAND
+ Liabilities as per statement of financial position
+ Long term security deposit 30,000 30,000
+ Trade and other payables 285,930 39,400 325,330 237,993 55,647 293,640
+ 285,930 39,400 325,330 267,993 55,647 323,640
+ 32.4 Offsetting financial assets and financial liabilities
+ As on the reporting date, recognized financial instruments are not subject to offsetting as there are no enforceable master netting arrangements
+ and similar agreements.
+ 32.5 Capital risk management
+ The Company's objectives when managing capital are to safeguard the Company's ability to continue as a going concern in order to provide
+ returns for shareholders and benefits for other stakeholders and to maintain an optimal capital structure to reduce the cost of capital.
+ The Company manages its capital structure by monitoring return on net assets and makes adjustments to it in the llght of changes in economic
+ conditions. In order to maintain or adjust the capital structure, the Company may issue new shares or sell assets to reduce debt.
+ 33. RECOGNIZED FAIR VALUE MEASUREMENTS FINANCIAL INSTRUMENTS
+ Certain financial assets and financial liabilities are not measured ati fair value if the carrying amounts are a reasonable approximation of fair value.
+ Due to short term nature, carrying amounts of certain financial assets and financial liabilities are considered to be the same as their fair value. For
+ the majority of the non-current receivables, the fair values are also not significantly different to their carrying amounts.. Judgements and estimates
+ are made in determining the fair values of the financial instruments that are recognized and measured at fair value in these financial statements.
+ To provide an indication about the reliability of the inputs used in determining fair value, the Company classifies its financial instruments into
+ following three levels. However, as at the reporting date, the Company has no such type of financial instruments which are required to be grouped
+ into thesel levels. Thesel levels are explained as under:
+ 53
+----
+ARCTIC TEXTILE MILLS LIMITED Annual Report 2025
+ arctic
+ Level 1: Quoted prices (unadjusted) in active market for identical assets or liabilities.
+ Level 2: The fair value of financial instruments that are not traded in an active market (for example, over-the-counter derivatives) is determined
+ using valuation techniques vhich maximize the use of observable market data and rely as little as possible on entity-specific estimates. If all
+ significant inputs required to fair value an instrument are observable, the instrument is included in level 2.
+ Level 3: Inputs for the asset or liability that are not based on observable market data (L.e. unobservable inputs).
+ 34. RECOGNIZED FAIR VALUE MEASUREMENTS NON-FINANCIAL. ASSETS
+ (i) Fair value hierarchy
+ Judgements and estimates are made in determining the fair values of the non-financial assets that are recognized and measured at fair value in
+ the financial statements. To provide an indication about the reliability of the inputs used in determining fair value, the Company has classified its
+ non-financial assets into the following three levels.
+ Level 1 Level 2 Level 3 Total
+ RUPEES IN THOUSAND
+ At 30 June 2025
+ Freehold land 85,540 85,540
+ Buildings on freehold land 135,040 135,040
+ Plant and machinery 324,656 324,656
+ Power generation house 36,661 36,661
+ Total non-financial assets 581,897 581,897
+ Level 1 Level 2 Level 3 Total
+ RUPEES IN THOUSAND
+ At 30 June 2024
+ Freehold land 53,462 53,462
+ Buildings on freehold land 103,036 103,036
+ Plant and machinery 290,942 290,942
+ Power generation house 33,009 33,009
+ Total non-financial assets 480,449 480,449
+ The Company's policy is to recognize transfers into and transfers out of fair value hierarchy levels as at the end of the reporting period.
+ There were no transfers between levels 1 and 2 for recurring fair value measurements during the year. Further, there was no transfer In and out
+ of level 3 measurements.
+ (ii) Valuation techniques used to determine level 21 fair values
+ The Company obtains independent valuations for its freehold land, buildings on freehold land, plant and machinery and power generation house
+ (classified as property, plant and equipment) after significant intervals. The management updates the assessment of the fair value of freehold
+ land, buildings on freehold land, plant and machinery and power generation house taking Into account the most recent independent valuations.
+ The management determines the property's value within a range of reasonable fair value estimates. The best evidence of fair value of freehold
+ land is current prices in an active market for similar lands. The best evidence of fair value of buildings Is to calculate falr depreciated market value
+ by applying an appropriate annual rate of depreciation on the new construction / replacement value of the same building. The best evidence of
+ fair value of plant and machinery and power generation house is to calculate fair depreciated market value by applying an appropriate annual rate
+ of depreciation on the value of new plant and machinery and power generation house of the same specifications.
+ 54

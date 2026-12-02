@@ -1,0 +1,64 @@
+Label: Q17-002
+
+FILE r.pdf pages=337 ocr=False consolidated_statements=True
+===== PLC page 205 =====
+   Notes to and Forming Part of the
+   Consolidated Financial Statements
+   For the year ended June 30, 2026
+   10.1   Particulars of immovable investment properties are as follows:
+   Covered
+   Total area
+   S.No   Location   Usage of immovable property   area
+   (Sq. yards)
+   (Sq. feet)
+   Plot bearing Survey No. 4/1-A, Main I. I. Chundrigar
+   1   Investment property   2,786   230,555
+   Road, Karachi
+   Plot No. 35-B, North circular avenue, DHA, Phase I,
+   2   Investment property   1,088   5,675
+   Karachi
+   3   Plot No. 6 & 6-A, Block H, Gulberg-II, Lahore   Investment property   268   2,410
+   Plot bearing Survey No. 15, Main Talpur Road, I.I.
+   4   Investment property   9,856   111,262
+   Chundrigar Road, Karachi
+   10.2   Forced sales value of the aforementioned investment properties as of the reporting date are as follows:
+   S.No.   Class of asset
+   2026   2025
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------(Rupees in '000)----------------------------------
+   1   Leasehold land   3,650,870   3,954,384
+   2   Buildings on leasehold land   229,415   117,546
+   10.3   The valuation of the Group's investment properties was carried out by an independent valuer as of June 30, 2026.
+   10.4   During the year, the Holding Company earned rental income of Rs. 50.247 million (2025: Rs. 51.381 million) from its
+   investment properties, which has been recognized under rental income in the statement of profit or loss. The related real
+   estate expenses, comprising repair and maintenance costs incurred on these properties, amounted to Rs. 5.279 million
+   (2025: Rs. 4.604 million). In addition, real estate expenses amounting to Rs. 4.188 million (2025: Rs. 3.653 million),
+   comprising repair and maintenance costs, were incurred in respect of investment properties that did not generate any rental
+   income.
+   10.5   Valuation techniques
+   The fair value of the investment property was determined by external, independent property valuer BH Valuengineering
+   Consultant (Pvt) Limited, having appropriate recognised professional qualifications and recent experience in the location
+   and category the property being valued. The valuers have performed inquiries and verifications from various estate agents,
+   brokers and dealers, the location and condition of the property, size, utilization and current trends in price of real estate
+   including assumptions that ready buyers are available in the current scenario and analysed through detailed market
+   surveys, the properties that have recently been sold or purchased or offered / quoted for sale into given vicinity to determine
+   the better estimates of the fair value.
+   11.   LONG-TERM INVESTMENT IN RELATED PARTY (AN ASSOCIATE)
+   Equity Method
+   No. of shares -   Name of the Country of   Share of net assets   Latest   Percentage   Face value
+   ordinary   company incorporation   available   holding   per share
+   %   (Rupees)   2026   2025
+   audited
+   2026   2025   financial   --------(Rupees in '000)--------
+   2026   2025   -----(Rupees in '000)-----   statements for
+   the year ended
+   Associate - unquoted
+   12,250   12,250   Muhammadi   Pakistan   1,600   1,600   December 31,   49   100   1,600   1,600
+   Engineering   1982
+   Works
+   Limited
+   Less: Accumulated
+   impairment
+   losses   1,600   1,600
+   -   -
+   204   PNSC   Annual Report 2026
+

@@ -1,0 +1,685 @@
+Label: N35-011
+Company: Dost Steels Limited
+Report year (YEAR): 2024
+
+operational effectiveness and efficiency, reliable financial reporting and compliance with laws,
+regulations and policies.
+
+Financial Statements
+
+The financial statements of the company have been duly audited and signed by the auditors of
+the Company, Messrs. Rahman Sarfaraz Rahim Iqbal Rafiq, Chartered Accountants and their report
+is attached with the financial statements. The auditors have expressed an adverse opinion in their
+audit report for the financial year ended 30 June 2024. The qualification and reservations and our
+para wise comments on the qualification and reservations are as follows:
+
+
+Sr. Reservation / Qualification Responses
+No.
+
+01 The Company, as stated in note 2, has As stated above in opining paragraph no 2
+ incurred a net loss Rs. 242.236 m and its to 5, the company has issued further share
+ accumulated losses are Rs. 2,005.083 m. capital to the potential investor and is in the
+ The current liabilities of the Company process of settlement with syndicate banks
+ exceed its current assets by Rs. 1495.072 m after it can start commercial production.
+ and liquid assets by Rs. 1521.918 m. The The management is hopeful that this will
+ Company has also been facing long mitigate all these factors
+ overdue receivables, unfavorable key
+ financial ratios, difficulty in complying with
+ the terms of loan agreement with banks
+ and to pay creditors on due date. The
+ Company is in default under its syndicated
+ contractual obligation with bankers as it
+ could not pay any of the 4 installments
+ totaling to Rs. 163.015 m during the year. It
+ has stopped its commercial production
+ since 2019 and lost its key management
+ staff without replacement due to working
+ capital deficiency. There are also banking
+ litigations against the Company.
+ Management of the Company has also
+ not shared any future plans to revive its
+ business. The covenants of long term loans
+ have been breached at the reporting
+ date. These conditions indicate the
+ existence of significant material
+ uncertainties which may cast significant
+ doubt on ability of the Company to
+ continue as going concern, to realize its
+ assets and to discharge its liabilities in
+ normal course of business. However, these
+ financial statements do not include any
+ adjustment relating to the recoverability
+ and classification of recorded assets and
+ classifications of liabilities that might be
+ necessary should the Company be unable
+ to continue as going concern. Under the
+----
+7
+ t-
+ H5HIR
+
+ 3. The syndicate long term finance (LTF) of Rs. 793.815 million, markup accrued (freezed) thereon of Rs.
+ 614.940 million, accrued markup of LTF of Rs. 591.743 million and markup charged during the -year of
+ Rs. 177.l7l million as disclosed in note 18, 19, 22 and27 respectively, remained unconfirmed. Furtherthe
+ Company has breached the covenants of the LTF and as per the requirement of IAS 1 @resentation of
+ Financial Statements), has not classified its long term financing into current liabilities, which constitute a
+ departure from the Intemational Financial Reporting Standards (IFRS). Moreover, the Company has
+ discontinued payment of installments on the syndicate loan, however no information regarding consequent
+ default penalty or additional markup is incorporated into the furancial statements, or made available to us.
+ Therefore, accuracy ofthe figures could not be ascertained;
+
+ 4. Balance confirmation requests have remained unresponded to in respect of 'trade creditors', 'contract
+ liabilities', 'long term security deposits', 'trade debtors' and 'advahces for supplies/ services' amounting
+ to Rs.2.500 million, Rs.0.119 million, Rs.40.521 million, Fis. 17.922 million and Rs.0.639 million
+ respectively. We were unable to satisry ourselves by altemative means;
+
+ 5. The Company has not conducted impairment testing of its propedy, plant and equipment (note 6) as on 30
+ Iurle 2024 under IAS 36, Impairment of Assets which constitute a departure from IFRS. We consider it
+ necessary at the year end as the production of the Company has been stopped since 2019. Any impact of
+ the same on assets and the statement of profit or loss of the Company is not determined;
+
+ 6. We did not receive any confirmatiori from13 legal advisors and consultants of the Company. In absence of
+ all confirmations from legal advisors and consultants and list of pending litigations, completeness of
+ contingencies as disclosed in note 24 cannot be commented upon;
+
+ 7. The Company did not appropriately comply with the requirements regarding deduction and deposit of
+ withholding taxes, amounts due to Punjab Employees' Social Security Institution and Employees' Old Age
+ Benefit Institution. These dues have not been separately disclosed in the financial statements as per the
+ requirement of IAS-1 "Presentation of Financial Statements". Consequent impact of default penalty/
+ surcharge due to noncompliance of related provisions of the relevant laws has also not been quantified and
+ disclosed in these financial statements.;
+
+ t. The bompany has not followed the IAS-19 "Employee Benefits" for determining graturty payable under
+ Industrial and Commercial Employment (Standing Orders) Ordinance, 1968, as explained in note 20 to the
+ financial statements consequently the impact of the noncompliance of IAS 19 on the financial statements
+ has l9t been quantified;
+
+ We conducted our audit in accordance with the International Standards on Auditing (ISAs) as appticable in
+ Pakistan. Our responsibilities under those standards are further described in the Auditors' Responsibilities for
+ tre Audit of the'Financial Statements sebtion of our report. We are independent of the Company in accordance
+ with the Intemational Ethics Standards Board for Accountants' Code of Ethics for Professional Accountants
+ as adopted by the Institute of Chartered Accountants of Pakistan (the Code) and we have fulfilled our other
+ ethical responsibilities in accordance with the Code. We believe that the audit evidence we have obtained is
+ sufficient and appropriate to provide a basis for our adverse opinion.
+
+ Emphasis of Matter
+
+ We draw. attention to note 16 and 15 to the financial statements, that describes the issuance of or{inary shares
+ other than rightshares by the Company during the year, with the approval of the board of directors, SECP and
+ t_ "
+
+
+
+
+ Dost Steels I-imited - 30 Jme 2024 Page 2 of 5
+----
+DOST STEELS LIMITED
+ STATEMENT OF FINANCIAL POSITION
+ AS AT 30 JUNE 2024
+
+
+ 2024 2023
+ Note Rupees Rupees
+PROPERTY AND ASSETS
+ NON-CURRENT ASSETS
+ Property, plant and equipment 6 2,507,457,041 2,521,484,066
+ Intangible assets 7 1,000 1,000
+ Long term security deposits 8 40,521,445 40,521,445
+ Deferred tax assets 9 - -
+ 2,547,979,486 2,562,006,511
+ CURRENT ASSETS
+ Stores and spares 26,845,775 26,845,775
+ Stock in trade 10 - -
+ Trade debtors 11 - -
+ Advances 12 672,594 1,261,739
+ Taxes recoverable/ adjustable 13 16,770,258 14,598,053
+ Cash and bank balances 14 914,217 129,114
+ 45,202,844 42,834,681
+TOTAL PROPERTY AND ASSETS 2,593,182,330 2,604,841,192
+
+EQUITY AND LIABILITIES
+SHARE CAPITAL AND RESERVES
+ Share capital 15 4,446,955,770 3,157,338,600
+ Discount on issue of shares 16 (2,130,224,462) (1,365,481,480)
+ Revenue reserve
+ Accumulated loss (2,005,082,741) (1,762,846,818)
+ 311,648,567 29,010,302
+
+NON-CURRENT LIABILITIES
+ Advance for issuance of shares - unsecured 17 3,829,952 358,100,019
+ Long term borrowings - secured 18 96,366,221 291,983,243
+ Markup accrued on secured borrowings 19 614,940,264 614,940,264
+ Deferred liabilities 20 26,121,680 25,301,017
+ 741,258,117 1,290,324,543
+CURRENT LIABILITIES
+ Trade and other payables - unsecured 21 46,907,433 43,366,038
+ Accrued markup 22 591,743,197 414,572,672
+ Short term borrowings - unsecured 23 204,176,534 325,736,177
+ Current and overdue portion of long term borrowings 18 697,448,482 501,831,460
+ Provision for taxation - -
+ 1,540,275,646 1,285,506,347
+CONTINGENCIES AND COMMITMENTS 24 - -
+
+TOTAL EQUITY AND LIABILITIES 2,593,182,330 2,604,841,192
+
+
+The annexed notes 1 to 39 form an integral part of these financial statements.
+
+
+
+
+ `
+
+
+ _____________________ _____________________ ________________
+ Chief Executive Officer Chief Financial Officer Director
+----
+3'6971'(202:J:Rs 3'1881) MoagementoftheCompmydperaffangement
+l4.l ItincludesbalancespertainrngtorepaymentaccountforlongtermloareamountingtoRs
+ can't wthdraw amounts once deposited in this bek account'
+
+14.2 Thesecuryprofitattheratesrangi'gfroml5'00%to2l OCy^(2023:9'00%to20'00%)permnum
+ 2024 202:J
+ Nole Ru,ees
+ ----Bg-Ps9!--
+ 15 SHARECAPITAL
+ I roJ*. I I 3oJue I
+
+ I zoz+ I I zozt I
+ Number of Shrrer
+
+ Authorizcd shre crpitsl
+ 445,000,000 360.000,000 Authoriad shue capitat of Rs l0 each ---950'000'000- ---:i00'009'000-
+ #
+ Issued, subscribed rnd plid-up capital
+ 0rdinary shue ofRs.l0 each
+ rsr ---:!1!!E!19-_ll.@
+ ------:' -----jf:jf:::1-'""hr"rrvnairrincxh
+ l,l42.662,o5aQo23:Rs.84l'667'050)heldbyreiatedpartres
+ l5.l ltrnciudes t\4,266,205(2023 84.166.?05)ordinaryshaesofRs.l0eachmountingtoRs.
+
+ --'- Thecompanyhoorilyoneclmsofordrnaryshres.Theholdersofordinrysheeshaveequalflghttqreccived.tdend'bonwandrighttssuexdeciaed'voteandblock
+ 15.2
+ ro,ing b@d selection and right of ftrst refsal of the Compov
+ ",."",ings, or sale aontracts'
+ 15.3 The Company h6 not reserued shtres for issue under options
+ follom
+ 15.4 Reconciliation of issued, subscribed and paid-up capital rs ro
+ ordinary shaes of Rs' 10 each
+ 3,157,338,600 3,15?,338,600
+ Openrng balance -1 i 5 '7 -23.860 (2t)23:315,73 3 '860) r7.2 1,289,617,1?0
+ Issuanceof128.96l,7l?ordinarysharesofRsl0eachbyotherthmright6sue
+ @ --lJ-5191s60q-
+
+ DISCOUNT ON ISSI,E OF SIIARES 16.1 1,365,481,480 1,365,481,480
+ Dkcount on issue of right shues t6.2 164742.982
+ Discount on issue ofshues other thu right shres ffiiG rIt-tffi-
+ 16.1 ThecompanyissuedrightsheesMththeapprovaiofboardofdirectors,sECPmdPSXqthfacevalueofRs2'482'6g3'6C{Jl-comprisingof24E'269'360ortiina1
+ iO *rt ati discount ofRs. 5.50 per share in the financral yea ended
+ 201?
+ ,f,_",
+ "fif"
+ ThecompanyissuedordinaryshdesotherthmriShtwththeapprovaloftheboardofdtrectors'SECPmdPSXMthfacevalueofRs'l'289'617'l?0compnstngof
+ ro"""i'"i"a"tl'"tedprici#ns 40Tpershareinthefinucialvearended2024
+ t28,961,?1?ordrnrysharesofRs.
+
+ ADVANCE FOR ISSUANCE OF S}IARES - UNSf,CURED
+ l'7.1udl7.2 8,999 354,279,M6
+ From Crescent Star Imurance Limtted and lts 6srgnees x1.l 3.820,9s3 3,820,953
+ Frorr drecrors 358.loo'ol9
+
+ lssumce of shdes from crescent star lnsurmce Limlted
+ (csll-)' -l.szg.ssz
+ company' ald directors of the
+ The company had recerved an unconditional advance agarnst tre
+ ^seiated
+ rinsecured md interest free
+ made These amounts
+ company *trich are to be ad.iusted against Iurth", ir.u" if
+ .hu."s by the compmy u{renever
+
+ 57'768'000toDynotyTradrng(Privare)Lrmrted(DTPL)andDincorporation
+ L1^2 Inthepreviousyears,csILhadasignedanaggregateamountofRs.247,995,000mdRs by the Botrd of Drrectors of the Compmy
+ execu;ed on Februry i2' 2019' *fiich wm approved
+ (privatc) Limited (DCL) respectively, under an dsilinment agreement and Assigment Agreemeff reached on
+ {l?
+ csignment consideratron by DTPl'aSettlement
+ (the Board) on Febru {y 2'l,2olg s.ur"qr..,ry ar" a "on-slttlement
+ of the
+ th" *.ign-.nt to DT-PL wo revoked. Furthemore, cSIL md DCL agreed to msign the advance for issue of
+ June 2023 betwen the concerned parties, pursuant
+ to r4rich
+ 'Kh;;" Shahzeb Akam. The s"",rl*". *a g-"tr"nge commission of Pak$tan (sECP)' on the bars of speciai Resoiutton
+ shues to a group of investors l"d by ;; the infomation/ documents submilted to SECP
+ Gen..ur rr,l""i,ng (gocrul) held; l0 F€bru{y-2022 and
+ pmsed by the shueholders ofthe company in the Extraordinary hm alioweri the
+ dated i5 Apri! 2022 and furtr,". iuty zozr, ,n" se'cP through rts tetter dated 29 Augut 2023
+ through the compmy s applcatron "o.r"rponiri"i-a-Ji: i8 8 (the Consrderation) by way of other than right
+ pff +.Ol e*t 1"t ai""o'niio p' to-R s'
+ Compmy to issue 128,961,717 ordinaf si-es ut " "", "'**itg il 354'27a'067
+ '"futounting ^524'8?4' Du'rng the veil' funds against issuance oishares
+ from CSIL and to *t'*i*t
+ shaes. The Consideration ws ad.,uted agairot advance 'o 170'604'l2l
+ havebeenreceivedfromthenewtnvestorJintheCompmy'sbmkaccountmountingtoRs'
+
+
+ LONG TERM BORROWINGS - SECURED
+ From banking companies and financial institutions
+ Tem finance - restructured facilities 18.X ?93,814,?03 193"814.?03
+ Opemng balmce
+ Faid dunng the Year ?93,814,?03 ?93,814-',03
+
+ f rrrsrlrpzztlf -(il3Pt4TIl
+ kss: Cu(ent Portion
+ lrss: Olerdue Portion
+ I rsor,$r,lootl | (rrs.atz,z'is)l
+ (6s7,448,452\ (501,831,460)
+ ffi-ffi;
+ Askail B@k l-rmrted' MB Bmk Limited (now
+ facilitles of Rs g3l'50g,62',7 from National Bmk of Pakistan'
+ l8.l The company hr ananged Restructured Tem Finmce ]-rmited and
+ pak Kuwait Investment c..p"rvidr,""iel r-rmrted, Saudi Pak tn<iustrial and Agflcultural Investment company
+ MCB Bmk Limited). Bmk of Khyber, prrncipal agent of the syndicate Due to
+ (former Royal Bmk of Scotland Lrmited) o u sy;*t"a toun,',*tereby Faysal Bmk Lrmrted is acting 6 the
+ Faysal Bmk Limited w6 and is still unable to meet its repayment
+ protect una .utr"qu"n, .iorur" oi th" production, the company
+ absence of coh flow and delayed commissioning of the
+
+
+ syndicate6mksexceptPakKumitlnvestmentCompmy(Private)Limitedhavesignedthereschedulingmdrestructuringagreement
+ follows:
+ Terms of reschcduled and restructured agreement ere as
+ calcuiated on the rotal outstanding amount from the date
+ of i6t payment till 30 June 20 I 5 - the msumed date
+ a) For the repayment of the unpald markup, markup ho been the following twc options regading the repaymem of
+ tr," u8."".*r'rt ,v"Ji"u," lo"" tit. inaividually have
+ of commissronrng @ 8yo per amum. As per the teim of "
+ the upaid mukuP
+----
+i) Option I : The total Markup celculated will be converted into e 'rZero Coupon Term Finrnce Certificate (TFC) convertible into ordinary shares", All the
+ TFCs issued will be completely converted into equity/ordinary shares by 2027 ss per the fotlowing schcdule:
+
+ Yer 9th Yeil loth Yeil llth Year i2th
+ 2024 2025 2026 2427
+ Percentage of TFC converted 25% 25o/o 25o/o 25yi
+ The Conversion shall be held on the 20th Day of December each yeu at a discomt of 59lo to th€ last six months weighted average price of the Company shres at
+ Paliistm Stock Exchmg€ Limited (fomelry Karachi Stock Exchmge Limrted).
+
+ ii) Option II : Waiver of 857" of the markup up to the dsae of the commissioning. The l5?i, remaining markup would be payeble within 2 years after complete
+ repeyment ofrestructed loan i.e 3l December 2025.
+
+ However, respective adjustments of this compomd financial instrument regmding classification into €quity portion md finmcial tiability as required by the IAS -12 cmot
+ be detemined as options ile available to indivrdual bmks ol the sS.ndicate lom md considering the fmmeiat standing of the Compmy in stock milket, it is highly
+ unlikely that bankers will opt for the investment in equity option as compared to mtrkup recovery. Further all the syndicate banks exeept Pak Kuwait lnyestm€nt
+ Compmy (Private) Limited have signed the rescheduling and restructuing agreement. Pak Kuwait has not signed this agreement so fr md no commication wm made
+ by the banks in this re spect which will enable the Compmy to assess treatment for the said mrkup.
+
+ b) The milkup rate effective fiom the date of commissioning rs 3 Month KTBOR payable quarterly in meus.
+ c) The principal repalment is made in 4l quarterly instalments comencing from 3l Mrch 2016 md ending on 3l December 2025 as per repalment schedule
+ d) The lom is secured by a mortgage by deposit oftitle deeds olthe mortgaged properties, a chtrge by way ofh,?othecation over hlpothecated assets, pledge ofthe pledged
+ shaes. md personal guarantees ofthe sponsors
+
+18.1.1 Overdueportionofliabilityrepresentsmoutduefrompartialinstallmentoffourthquarterofyotr20l9upto3Alsne2A24mdfullportionofPakKuwaitlnyestment
+ Company (Privatel Limited as they have neither signed the restructwing agreement nor accepted the palmenr.
+
+
+ -.
+ Not€
+ 2024 2023
+ Rupes Rupees
+
+ 19 MARKUP ACCRUED ON SECURED BORROWTNGS
+
+ On secued bonowings (refer note t8. l)
+ _-____9!!40,26!_ ______9142!9264_
+ DEFERRED LIABILITIES
+ Staffgratuity 20.1 26,121,681 25,301,017
+ 20.1 Siaff gratuit,
+ Nlovement in net defined benefit obligafion recognized in statement of financial position:
+ Opening balmce 2s,301,afi 24,480,355
+ Provision for the yea 20.1,1 820,664 p4,662
+ - 25.301,017
+ 26,t21,681
+ Less: Palments made duing the yer
+
+ __25,n),6u_ 25,301,017
+20.1"1 The Compmy operates a unfunded gratuit"v scheme for all its pemment employees sub.ject to completron of a prescribed qualii/ing period of sewice. Acturial valuation
+ of the gratuity scheme re mdertaken at appropriate regulil mtervals md th€ latest valuation was caried out at 30 Jue 2019. using the "Prqected Umt Credit Method'"
+ However" since then" the momt is chrged on the basis of last dram salary of eligible employees with the Compmy as on 30 Jme.
+
+ Provision of gratuity for the year has been allocated as follows;
+ Cost ofsales 25.1 455,788 455.781
+ Admiilstrative ild selling expenses 26.1 361,876 364,875
+ 820,664 820,662
+
+
+ 21 TRADE AND OTHER PAYABLES - UNSECURED
+ Creditors 14,093,154 12,050,973
+ Contract liabilities 119,438 419.438
+ Accrued liabiiities 29,728,749 27.884,186
+ Payable to old employees
+ - 24!!'0e2
+ ______ 46 W,43 _ _______11,36693!_
+
+ )1 ACCRUED MARKUP
+ Long tem bonowings - secured
+ _sery43Jn_ _41!;2,672_
+ It represents mrlrp pertaining to overdue portion (as explamed m note l8). It ncluries Rs.61,885,511 (2023: Rs. 45,627,069) payable to Pak Kuwait lnvestmont
+ Compmy (Private) Limited as they have not yet accepted md signed the restructuring agreement.
+
+
+ 23', STIORT TERM BORROWINGS. UNSECURED
+ Loms from directors 31,s29,926 263,264,661
+ Loms lioin sponsors ts4,226,998 62,471,s16
+ Lom from Abum Grinding Mills (Private) Limited - Assocrated compmy
+ 204,176,534 325,736,177
+ These loms re unsecured, interest free, obtained to facilitate the Company for:vorkrng capital requirement md had been utihzed accordingly. The movement during the
+ y€trisonaccountoflomsobtainedmountingtoRs. 148,253,328 mdlomsrepaidladjustedmountingtoRs.26g,8l2,g?l
+
+ 24 CONTINGENCIES AND COI!{MITMENTS
+
+ 24.1 Contingencies
+
+ The Company is not exposed to my contingent liability tn respect of slmdrcated lom at the statemenr of finmcial position date, m view of restrucrunng agreemeni - note
+ t8
+
+ Duing the yer ended 30 Jme 2015, two suits were filed against the Compmy in the Lahore High Court for the recovery of Rs. 1,299,588,534 md Rs. i22,197, t 36 bv
+ "Faysal Bank Limited md others" md "Pakistm Kuwait Investment Company (Private) Lrmited" respectively. The suits are still pending adjudication. Thc mmagement
+ feels that the cmes would become infructuous once thc restructuing agreement will be finalised.
+----
+20;24 2023
+ Ruoees Ruoees
+ 24.2 Commitm€nts
+ Nonrcapital commitments - post dated cheques 356150 900.781
+ There are no other contingencies or commitments ofthe Compmy except c descnbed above.
+
+
+ 25 COSTOFSALES
+
+
+
+
+ rrr-r
+ Raw matcrial consumed
+
+ Openrng stock ofraw materal
+ Add Purch6ed durrng the yea.
+ lfss Closlng stock of raw material 10
+ Manufacturing overheads
+ Salaries, wages ud other benefits 25"X I rr-os&r84 I l- 8p??irsl
+ Fuel. power and water I s.zsr.ozo ll zol;otr I
+ Travelling and conveyance
+ Entertanment
+ Repair md maintenance
+ Printing md stationery
+ Depreciatiorr
+ L#L-#
+ Addr Openrng stock ofwork in process
+ L€ssr Closing stock ofwork in process
+
+
+ Cost of goods meufactured
+ [-lr-I 52,468,778
+
+
+
+
+ 52,468,118
+ 45"646,282
+
+
+
+
+ 45,646,282
+ A.dd: Opening srock of fi nished goods
+ Less Closing stock offinished goods
+
+
+ s2,6.8;!18 4s,646,282
+ 25.1 Salaries.wagesedotherbenefitsincludeRs.455,T88(2023:fu.455.787)inrespectofgratuity(note20.1.l).
+-r--
+ 26 ADMINISTRATIVE AND SELLING EXPENSES
+ Salaries and other benefits 26.1 4,535,146 6,611,271
+ Utrlrtres 448,543 292,995
+ Rent. rates and tues 1,078,787 1.095,093
+ Printing md stationery 58,0?9 36,062
+ Vehrcles' running and maintenance
+ Ielephone, postage and couriers 139.390 216.4t7
+ Auditors' remuneration 961,250 1.1A,60A
+ Legal md professional charges 9,960,521 674.234
+ Entertalnment 78,318
+ Reparrs ild maintenance 328,080 ni.ist
+ Traveling md conveyance 95,161 91,531
+ Advertisement 169,000 t04,67'7
+ Fees md subscription 12,457,74 1,8t6,982
+ Depreciation 6.1 251,115 3-11"9\M
+ Amortization 1
+ Penalties 26.3 120,000
+ Miscellaneou expenses
+ 30,788,542 t2.257.899
+ 25.1 SaltriesandotherbenefitsincludeRs.364.8T6(2023:Rs.364.8?5)inrespectofgraruity(note20.il).
+ I
+ 26.2 Auditors^ r€muneration
+ Audit fee 460,950 419.t00
+ CCG review fee 85,050 ?7,000
+ Interim halfyealy review fee 173,250 i57.500
+ Other certifi catton charges
+ ?*ry
+ e6l,2s0
+ rr?,ooo
+ fr03d
+ 26"3 The Company submrtted ,ts Annui Free-Float Certificate wth a substmtial delay, resultrng rn a liabrlity of fu. 120.000 palabie ro the Pak$rarL Stock Exchmge (PSX)
+ under PSX Regulation 5.21. l
+
+
+ 2? FINANCECOST
+ Mdkup on long term borrowings 177,170,525 i s4,655,?63
+ Bmk charges and commission 49,495 i0.469
+
+ @ ____J54,566,233_
+ 28 OTHEROPERATINGINCOME
+ On financial assets
+
+ Profit on bmk deposit accomts 2,461 3,188
+ Reversal ofallownce ior expected credit loss
+
+ 1E,241,4r1 3,188
+
+
+ TAXATION
+ Curert tax
+ Def,ered tu
+
+ 29.1 The Company hc suspended its operations since 2019 and is not carrying out rts usual bwiness md ha therefore not made uy sales during the year and resultantiy h6
+ not incured my tax liabltty.
+
+
+
+ --
+----
+31,3 Financial risk management
+ The Company hm exposures to the followng r6k5 from lts 6e of financlal imtruments :
+ a) Credit nsk
+ b) Liquidity nsk
+ c) Maket risk
+ d) Operational risk
+ Ihe Board ho overall responsibility for the establishment and oversight of the Company's financial risk management The responsibility includo developing and
+ monitoring the Company's risk mmagement pohcies. To 6srst the Botrd in dischaging its oversight responsibility, management ho been made responsrble for
+ rdentirying, monitoring and managing the Company's financial risk exposures. The Compoyrs cxposure to the risks csociated with the financial iNtruhents and the risk
+ management policies and procedures ae summarized o follow: .
+
+
+
+ ,) Credit risk and concentration of credit risk
+ Credit rrsk is the risk that one paty to a financial instrument will fail to discharge an obligatron and cau€ the other party ro incur a financrai ioss, without takng rnto
+ account the fair value of any collateral. Concentration of credit risk arises *&en a number of oounter puties are engaged in simrlar burness actiuhes or have similar
+ economic features that would caue thetr ability to meet conractual obligations to be similarly afTected by changes m economic, poirtrcai or other conditrons
+ Concentrations ofcredit nsk indicate the relative sensltrvrty ofthe Compmy's performmce to developments affecting a partrcular indutry.
+
+ Out of the total finacial Nsets of Rs 41,444,891 (202-l: fu. 40.659,?88), the financial 6sets wfiich ue subject to credit risk amounted to Rs. 4l,l?9,458 (2023i Rs.
+ 40,655.133).
+
+ The carrying amount of financial 6sets represents the maximum credit exposure before any credit enhmcement The maximum exposure to credit risk at the reporting
+ date wc m follow:
+
+
+
+ l4ng tem security deposits 40,521,445 40,521,445
+ Advmces 9329 o tro
+ Bmk balaces 648,784 124,459
+ 41.1?9.4s8 40.655_133
+ All the trade debtom at the sbiement oflinmcral positron date represent domestic partres. The agrng oftrade receivable at the reportrng date w6
+ 1 - 30 days
+ Pdtdue3l -60days
+ P6t due 6l - I 80 days
+ P6r due 18 I - 365 days
+ P6t due rnore thil days - 37,108,665
+ 79,469,715 3',1,'108,665
+ Remeourement of expected credit ioss (19,469,7151 (37,708,66s\
+ _-
+ Remecuremenl ofexpected credit loss - agrng -.-
+ I - 30 days
+ PNtdue3i-60days
+ P6r due 6l - i 80 days
+ P6t due i 8t - 365 days
+ P6t due more the days 19,469,7t5 3',1,708,665
+
+ -------Il!9i11 ------lll!!:$-
+ Credit risk related to bank belrnce
+ The bmk balance represents low credit nsk m thrs rs placed wth buks havrng gmd credit ratings msrgned by in<iependent credit rating agency The credit quaiity of
+ bmk baiances can be rosessed wth refcrence to external credit ratlng 6 follow
+
+ Bank Name
+ Rating Rating 2024 2023
+ agency Long Term Short Tem
+
+ Askur Bank Limited PACR,A A-l* 4,530 4,530
+ Faysal Bank I-imited vIS & PACRA ,d-i* 35,128 34,819
+ National Bmk of Pakistm VIS & PACR,A 4,100 4,100
+ Silk Bank Limited !.1S A_2 18,166 I 6,894
+ Unrted Bank Llmited \.IS A-l+ 566,02t 43,',l95
+ Soneil Bmk Limited PACRA A-1+ 7,031 6,55?
+ Bmk Alfalah l-rmited PACRA A-i+ 10,500 10,500
+ Alhed Bank Lrmrted PACP.A .{- 1+ 3r34
+ Meezan Bmk l-lmrted vIs A-i+ 30
+ 648.784 124.459
+ b) Liquidity Risk
+ Liquidi0' risk rs the nsk that an entiq, Mll encounter difficulty in meetrng obligations 6s@rated wth financial liabrlities that are settled 6y delivering coh or another
+
+ meet commitments 6sociated with fi[ancrai liabtlitres c they fall due
+
+ Llqurdiry'' cch flow risk reflects the Company's inability ofraising funds to meet commitments. The Company rs in process ofnegohating with syndicate coNortrum to
+ arrange for working capital needs to resume commercial production. The mmagement is also workrng on other options to induct a strategtc investor to provide the
+ required uorkrng caprral
+
+ The following are the contractual maturitier or,n" nn*",u, ,,ubt,t,,.r,
+
+ Carrying Contrrctual Sit months or Six to twelve More than one
+ Amount Cashflow lqs months
+ , year
+ 30 June 2024
+
+ Advance for issulnce of shar*unseured 3,829,952 3,829,952 - 3,829,952
+ Long term borrowiags - recured 96,366,22t 11s,810,144 - 115,870.74d
+ Markup accrued on secured borrowings 614,940,264 614,940,264 --_-^or*r-_-*
+ Tr8de 8nd other psy8bls 46,781,995 46,181,995 46,781,;s5
+ Accrued m arkup 591,143,t91 591,743,191 s91J43,197
+ Short term borrwingr - unssured 2M,176,534 2M,176,534 204,176,534
+ Current and overdue portion of
+ long term borrryings 93,150,962 102,466,060 501,831,460
+ 935,858,688 102,466,060 1,236,412,420
+
+
+
+
+ @3
+----
+TRANSACTIONS WITH RELATED PARTIES
+Related parties include osociated companies, directors of thc Compmy, companies *,here directors also hold directorshrp, reiared group companies. key management
+persof,nei, staff retlrement funds ed entities over Mich directors are able to exercise influence All traroactioro rnvoiving related partres fiising tn the nomal course ol
+bwiness are conducted at commercni terru and condrirons, md at pnces agreed bsed on rnter compay prices uslng admrssible vaiuatron modes, i.e comparable
+lncontrolled price method except short term borrowings *fiich are unsecured and lnteresa free There are no transactions wth the key management personnel other than
+nndei their terms of employment/ entitlements.
+
+The advance for shues and outstanding balmce pavable to directors and sponsors md lrareactrom uth them ee disclosed in note 17 ard 23, shaes held by related
+parties ln note [5 md remuneration paid to chiefexecutive ild directors is disclosed in note 33 to these financial statemenG Significet trosactioN with reiated pattes
+not dlsclosed elseefiere are 6 follow
+ 2424 2023
+
+ _ Rupees
+ --,,,!uggq
+Key management personnd
+-Loan received during the year 6,113,571 t5"050,88t
+-Loan repaidi adjusted during the vear 95,823,750
+Family ofkey management personnel
+-Loan received during the year 17,579,442 r50.000
+-Loan repaid/ adjusted durmg th€ year 13r1,989,220
+
+Following are the related parties with u,hom the Company have mangement or agreements rE piacer
+ Nsme of related oartY Basis of reletionshin Retationshio Slllglolding %
+ lv{r Jamal lftakha Ahmed Shreholder and director Shaeholding b.ls'l%
+ Ir{r. Zahrd Iftakha Shreholder md director Shareholding 532'l%
+ lr.fr. Mian Abuzu Shad Shreholder md director Shareholding 4.6NYi
+ [4r. Sad Zahid Shareholder md fmily of key meagement Sheeholding
+ 4.966%
+ personnel
+ Mr. Bilal Jamal Iftakhar Shreholder and family ofkey management Shreholding
+ 1.801%
+ personnei
+ Sharehoider md fmill of ke1 managemenr
+ Ms Mona Zahrd
+ personnel shareholding o o9o%
+
+ Shareholder and famrly of key managemenr
+ Ms Nagis Abuzar Shad shareholdlng 2.16804
+ pe.sonner
+
+ Abuar Gflndrng Mills (Prrvate)
+ Common directorship Assocrated company N/A
+ Limrted
+
+
+
+REMUNERATION AND OTTIER BENEFITS TO CHIEF EXECUTIVE, DIRECTORS AN'D EXECUTIVES
+The aggregate mount chtrged in these financtal statements for remuneratron, rncluding certarn benefits to the chlef executrve, director anci executives of the Company.
+are c follow:
+
+
+ 2023 2424
+ Rupees
+
+Mmagenal remuneration 1,620,000 3,660,000
+Other allowmces
+Cr allowances 450,000 1,200,000
+Staff reirrement gratulry tr80,0o0 405,000
+Directors' meeting fee
+ 2.250.000 5 265 000
+
+
+Number ofpersons
+
+OPER{TING SEGMENT
+These financial statements have been prepued on the bois of a single reportable segment and commercial operations were started <iuring the year ended 30 -Iune 201 8.
+
+
+PRODIICTION CAPACITY
+ 2024 2023
+ @
+Totai rnstalled capacrty - on three shift b66
+Availabie rmtalled capacrty - on three shift bars
+ - _________!!9{q_ _________l:9900_
+ 350,000 350,000
+Ac!ual productlon
+The plant h6 not been operarcd 6 the Compmy had stopped its commercial production srncc 2019 due to the absence ofrequrred working capital
+
+NIIMBER OF EMPLOYEES
+ 2024 2023
+
+
+Total nwber of employees 6 at 30.Jue 26 23
+Average nmber of employea duing the yw
+
+RECOITRABLE AMOUNTS AND IMPAIRMENT
+As at the reportlng date. recoverable amounts of all 6sets/ csh generating uruE ae equal to or exceed their carryrng amounts. unless stated otheruse rn thesc financial
+statements.

@@ -1,0 +1,919 @@
+Label: N256-015
+Company: ELSM
+Report year (YEAR): 2020
+
+NAGINA COTTON MILLS LTD.
+ NAGINA
+
+ NAGINA GROUP
+
+
+
+ CONTENTS
+
+
+Company Information 2
+
+Notice of Annual General Meeting 3
+
+Vision and Mission Statement 11
+
+Chairman Review Report 17
+
+Directors’ Report to the Members 19
+
+Statement of Compliance with listed Companies 28
+(Code of Corporate Governance) Regulations, 2019
+
+Shareholders’ Information 30
+
+Pattern of Shareholding 33
+
+Key Financial Information 35
+
+Independent Auditors’ Review Report to the Members on the Statement of 36
+Compliance Contained in Listed Companies (Code of Corporate Governance)
+Regulations, 2019
+
+Independent Auditors’ Report to the Members 37
+
+Statement of Financial Position 42
+
+Statement of Profit or Loss and Other Comprehensive Income 44
+
+Statement of Cash Flows 45
+
+Statement of Changes in Equity 46
+
+Notes to the Financial Statements 47
+
+Form of Proxy 87
+
+
+ 1
+----
+NAGINA COTTON MILLS LTD.
+ NAGINA
+
+ NAGINA GROUP
+
+
+ PATTERN OF SHAREHOLDING
+ AS AT JUNE 30, 2020
+ CUIN (INCORPORATION NUMBER) 0002500
+ No. of Shareholding Total
+ Shareholders From To Shares Held
+
+
+ 411 1 100 13,083
+ 288 101 500 87,976
+ 65 501 1,000 53,364
+ 125 1,001 5,000 306,156
+ 28 5,001 10,000 196,716
+ 8 10,001 15,000 98,755
+ 4 15,001 20,000 70,545
+ 3 20,001 25,000 62,700
+ - 25,001 30,000 -
+ 3 30,001 35,000 96,781
+ 1 35,001 40,000 36,000
+ - 40,001 45,000 -
+ 1 45,001 50,000 50,000
+ - 50,001 60,000 -
+ 1 60,001 65,000 64,000
+ - 65,001 115,000 -
+ 1 115,001 120,000 118,736
+ - 120,001 150,000 -
+ 1 150,001 155,000 153,000
+ - 155,001 315,000 -
+ 1 315,001 320,000 318,658
+ - 320,001 695,000 -
+ 2 695,001 700,000 1,400,000
+ - 700,001 1,015,000 -
+ 3 1,015,001 1,020,000 3,051,542
+ - 1,020,001 1,395,000 -
+ 1 1,395,001 1,400,000 1,400,000
+ 1 1,400,001 1,405,000 1,400,500
+ - 1,405,001 3,225,000 -
+ 2 3,225,001 3,230,000 6,454,419
+ - 3,230,001 3,265,000 -
+ 1 3,265,001 3,270,000 3,267,069
+
+
+ 951 Total:- 18,700,000
+
+ 33
+----
+ANNUAL REPORT 2020
+ NAGINA
+ PATTERN OF SHAREHOLDING
+ NAGINA GROUP
+ AS AT JUNE 30, 2020
+ Sr # Categories of Shareholders Shares Held Percentage
+ 1) Directors, Chief Executive Officer, and their
+ Spouse and Minor Children
+ i) MR. SHAHZADA ELLAHI SHAIKH 3,227,350 17.26
+ ii) MR. SHAFQAT ELLAHI SHAIKH 3,227,069 17.26
+ iii) MR. SHAUKAT ELLAHI SHAIKH 3,267,069 17.47
+ iv) MR. RAZA ELLAHI SHAIKH 1,400,500 7.49
+ v) MR. AMIN ELLAHI SHAIKH 1,400,000 7.49
+ vi) MR. HAROON SHAHZADA ELLAHI SHAIKH 700,000 3.74
+ vii) MR. TAJAMMAL HUSAIN BOKHAREE 502 0.00
+ viii) MR. SHAFIQ UR REHMAN 500 0.00
+ ix) MR. HASAN AHMED 500 0.00
+ x) MS. TOSHEEBA SARWAR 500 0.00
+ xi) MRS. HUMERA SHAHZADA ELLAHI SHEIKH 4,248 0.02
+ xii) MRS. MONA SHAUKAT SHAIKH 4,248 0.02
+ xiii) MRS. SHAISTA SHAFQAT SHAIKH 4,248 0.02
+ 13,236,734 70.77
+ 2) Associated Companies, Undertakings and
+ Related Parties
+ i) HAROON OMER ( PVT) LIMITED 1,017,147 5.44
+ ii) MONELL (PVT) LIMITED 1,017,147 5.44
+ iii) ICARO (PVT) LIMITED 1,017,248 5.44
+ iv) ELLAHI INTERNATIONAL (PVT) LIMITED 9,000 0.05
+ 3,060,542 16.37
+ 3) NIT and ICP 1,430 0.01
+
+ 4) Banks, Development Finance Institutions,
+ Non Banking Finance Institutions
+
+ i) ESCORTS INVESTMENT BANK LIMITED 30 0.00
+ ii) NATIONAL DEVE. FINANCE CORP. 5,560 0.03
+ 5,590 0.03
+
+ 5) Insurance Companies 318,658 1.70
+
+ 6) Modarabas and Mutual Funds Nil Nil
+
+ 7) Shareholders Holding 10% or more
+
+ i) MR. SHAUKAT ELLAHI SHAIKH 3,267,069 17.47
+ ii) MR. SHAHZADA ELLAHI SHAIKH 3,227,350 17.26
+ iii) MR. SHAFQAT ELLAHI SHAIKH 3,227,069 17.26
+ 9,721,488 51.99
+ 8) General Public
+ i) a. Local 2,000,908 10.70
+ ii) b. Foreign - -
+
+ 9) Others (Joint Stock Companies) 76,138 0.41
+
+ 34
+----
+ANNUAL REPORT 2020
+ NAGINA
+
+ NAGINA GROUP
+
+
+
+STATEMENT OF FINANCIAL POSITION
+AS AT JUNE 30, 2020
+ 2020 2019
+ Note Rupees Rupees
+EQUITY AND LIABILITIES
+
+
+SHARE CAPITAL AND RESERVES
+
+Authorised share capital
+50,000,000 (2019: 50,000,000) ordinary shares of Rs. 10 each 500,000,000 500,000,000
+
+
+Issued, subscribed and paid-up capital 5 187,000,000 187,000,000
+Capital reserves 6 139,635,233 199,466,200
+Revenue reserve - Unappropriated profit 1,553,859,793 1,637,446,859
+TOTAL EQUITY 1,880,495,026 2,023,913,059
+
+LIABILITIES
+
+NON CURRENT LIABILITIES
+
+Long term finances 7 2,196,953,147 1,019,058,577
+Deferred government grant 8 1,756,976 -
+Deferred liabilities 9 122,856,230 118,839,945
+ 2,321,566,353 1,137,898,522
+
+CURRENT LIABILITIES
+
+Trade and other payables 10 1,049,390,122 992,448,149
+Unclaimed dividend 8,019,322 7,293,599
+Accrued interest/mark-up 11 61,717,622 52,022,463
+Short-term borrowings 12 1,549,951,679 1,443,682,458
+Current portion of long-term finances 7 49,926,582 159,538,235
+Current portion of deferred government grant 8 3,246,101 -
+ 2,722,251,428 2,654,984,904
+
+TOTAL LIABILITIES 5,043,817,781 3,792,883,426
+
+
+CONTINGENCIES AND COMMITMENTS 13
+
+
+TOTAL EQUITY AND LIABILITIES 6,924,312,807 5,816,796,485
+
+
+The annexed notes from 1 to 47 form an integral part of these financial statements.
+
+
+
+
+ Haroon Shahzada Ellahi Shaikh Tariq Zafar Bajwa
+September 24, 2020 Director Chief Financial Officer
+
+ 42
+----
+ANNUAL REPORT 2020
+ NAGINA
+
+ NAGINA GROUP
+
+
+3.21 Segment Reporting
+ Segment information is presented on the same basis as that used for internal reporting purposes by the Chief Operating
+ Decision Maker (CODM). The Company considers Chief Executive as its CODM who is responsible for allocating
+ resources and assessing performance of the operating segments. On the basis of its internal reporting structure, the
+ Company considers itself to be a single reportable segment; however, certain information about the Company’s products,
+ as required by the accounting and reporting standards, is presented in note 42 to these financial statements.
+
+4. ACCOUNTING ESTIMATES AND JUDGEMENTS
+ The preparation of financial statements in conformity with accounting and reporting standards requires the use of certain
+ critical accounting estimates. It also requires the management to exercise its judgment in the process of applying the
+ Company's accounting policies. Estimates and judgments are continually evaluated and are based on historical
+ experience, including expectations of future events that are believed to be reasonable under the circumstances. The areas
+ where various assumptions and estimates are significant to the Company's financial statements or where judgment was
+ exercised in application of accounting policies are as follows:
+
+ i. Assumptions and estimates used in the recognition of current and deferred taxation (note 3.17)
+ ii. Assumptions and estimates used in accounting for defined benefit plan (note 3.11)
+ iii. Assumptions and estimates used in calculating the provision for impairment of trade receivables (note 3.8)
+ iv. Assumptions and estimates used in determining the residual values and useful lives of property, plant
+ and equipment, investment properties and intangible assets (note 3.1, 3.3 and 3.4)
+ v. Assumptions and estimates used in writing down items of stock in trade to their net realisable value (note 3.7)
+
+5. ISSUED, SUBSCRIBED AND PAID-UP CAPITAL
+
+ 2020 2019 2020 2019
+ Number of ordinary shares of Rupees Rupees
+ Rs.10 each
+ 3,133,000 3,133,000 Fully paid in cash 31,330,000 31,330,000
+ 15,567,000 15,567,000 As bonus shares 155,670,000 155,670,000
+ 18,700,000 18,700,000 187,000,000 187,000,000
+
+5.1 The Company has one class of ordinary shares which carries no right to fixed income. The holders are entitled to receive
+ dividends as declared from time to time and are entitled to one vote per share at meetings of the shareholders. All shares
+ rank equally with regard to right in the Company's residual assets.
+
+5.2 Shares are held by associated undertakings of the Company as at the reporting date are as follows :
+ 2020 2019
+ Number of shares
+ Associated undertakings - due to common directorship and
+ shareholding in the Company
+
+ Monell (Private) Limited 1,017,147 1,017,147
+ Haroon Omer (Private) Limited 1,017,147 1,017,147
+ ICARO (Private) Limited 1,017,248 1,017,248
+ Ellahi International (Private) Limited 9,000 9,000
+ 3,060,542 3,060,542
+
+ 2020 2019
+6. CAPITAL RESERVES Note Rupees Rupees
+
+ Capital redemption reserve 6.1 241,860,000 241,860,000
+ Amalgamation reserve 6.2 12,104,417 12,104,417
+ Reserves for the investment carried at fair value
+ through other comprehensive income 24.6 (114,329,184) (54,498,217)
+
+ 139,635,233 199,466,200
+
+
+ 56
+----
+ANNUAL REPORT 2020
+ NAGINA
+
+ NAGINA GROUP
+
+
+ Cash flows Non-cash flows
+ July 1, 2019 Obtained Repaid Foreign June 30, 2020
+ exchange loss
+ ------------------------------------------------------Rupees--------------------------------------------------------------------
+
+
+ Term finance - 1,630,000,000 (915,000,000) - 715,000,000
+ Foreign currency finance - 2,477,047,444 (2,358,613,039) 10,212,566 128,646,971
+ - 4,107,047,444 (3,273,613,039) 10,212,566 843,646,971
+
+ 2019 600,000,000 1,600,000,000 (2,200,000,000) - -
+
+
+12.2 The Company has availed term finance facility from various banks which carries mark-up ranging from 8.84% to 13.10%
+ (2019 :10.74% to 11.41%).
+
+12.3 The Company has availed foreign currency finance facility from various banks which carries mark-up ranging from 2.30% to
+ 4.81% (2019 :Nil).
+
+12.4 The Company has availed running finance facility from various banks which carries mark-up ranging from 1 to 3 month
+ KIBOR plus 0.25% to 1.00% (2019: 1 to 3 month KIBOR plus 0.2% to 1.00%).
+
+12.5 The Company can avail foreign currency, term finance, cash and running finance facilities from various banks aggregating
+ to Rs. 4,045 million (2019 : Rs. 3,430 million).The aggregate unavailed short-term borrowing facilities available amounted to
+ Rs. 2,495 million (2019 : Rs. 1,986 million).These borrowings are secured against hypothecation of stocks and book debts
+ / receivables of the Company and pari passu charge on present and future current assets, demand promissory notes and
+ lien on export orders / contracts.
+
+ 2020 2019
+ Note Rupees Rupees
+13. CONTINGENCIES AND COMMITMENTS
+
+13.1 Contingencies
+ Bank guarantees issued on behalf of the Company 13.1.1 18,602,000 16,602,000
+ Bank guarantee in favor of Excise and Taxation department 71,544,699 48,796,448
+ Revolving Letter of credit favouring SSGC 82,051,880 82,051,880
+
+13.1.1 It includes guarantee issued in favor of Hyderabad Electric Supply Corporation (HESCO) amounting Rs. 14.602 million.
+
+ 2020 2019
+ Note Rupees Rupees
+13.2 Commitments
+ Machinery - 999,728,296
+ Civil work - 7,200,000
+ Raw material 363,313,668 438,785,755
+ Stores and spares 8,850,149 2,046,444
+ Bills discounted 477,797,517 42,100,862
+
+ Commitments for rentals of assets under short term lease
+ agreements as at June 30:
+
+ Not later than one year 2,198,015 2,166,269
+
+14. PROPERTY, PLANT AND EQUIPMENT
+
+ Operating fixed assets 14.1 2,955,976,815 1,959,988,354
+ Capital work in progress 14.2 1,811,175 58,544,415
+ Capital advances - 521,955
+ 2,957,787,990 2,019,054,724
+
+
+
+
+ 66
+----
+ANNUAL REPORT 2020
+ NAGINA
+
+ NAGINA GROUP
+
+
+17. SALES TAX REFUND BONDS
+ Sales tax refund bonds were issued by the Federal Board of Revenue (FBR) against sales tax refundable of Rs. 8.3
+ million (2019: Rs. 19.5 million). The bonds so issued carried profit @ 10% per annum and having maturity after 3 years
+ from the date of its issuance. However, FBR subsequently revoked the issuance of sales tax refund bonds and the
+ bonds that were encashed during the year on December 13, 2019.
+ 2020 2019
+ Note Rupees Rupees
+18. STORES AND SPARES
+
+ Stores 14,520,777 12,704,206
+ Spares 14,962,120 19,997,288
+
+ 29,482,897 32,701,494
+
+19. STOCK-IN-TRADE
+
+ Raw material 2,417,192,349 1,021,167,462
+ Work-in-process 64,634,114 62,029,593
+ Finished goods 76,765,724 113,044,950
+ Waste 3,488,487 3,403,560
+
+ 2,562,080,674 1,199,645,565
+
+20. TRADE RECEIVABLES
+
+ Considered good
+
+ Foreign - secured 16,290,633 1,282,249,552
+ Local - unsecured 538,686,261 354,079,800
+
+ 20.2 & 20.4 554,976,894 1,636,329,352
+ Considered doubtful 1,940,806 440,806
+
+ 556,917,700 1,636,770,158
+ Less: provision for doubtful trade receivables 20.1 (1,940,806) (440,806)
+
+ 554,976,894 1,636,329,352
+
+20.1 Provision against doubtful trade receivables
+
+ Opening balance 440,806 440,806
+ Provision made during the year 1,500,000 -
+ Closing balance 1,940,806 440,806
+
+20.2 These are non-interest bearing, the normal credit period is 15 to 45 days.
+
+20.3 Trade receivables consist of a large number of customers, spread across geographical areas. Ongoing credit evaluation
+ is performed on the financial condition of credit customers, to assess whether or not provision is required.
+
+20.4 The maximum amount due from Ellcot Spinning Mills Limited (related party) at the end of any month during the year
+ was Rs. 99,430,909 (2019: Rs. 123,066,690), however there is Rs. Nil (2019: Rs. Nil) at the end of the year.
+
+20.5 Trade receivables include debtors with a carrying amount of Rs. 36.285 million (2019: Rs. 29.959 million) which are past
+ due at the reporting date against which the Company has not made a provision as there is no significant change in
+ credit quality and the amount is considered recoverable. The Company does not hold any collateral against these
+ balances.The aging of these past due trade receivables is as follows:
+
+
+ 70
+----
+NAGINA COTTON MILLS LTD.
+ NAGINA
+
+ NAGINA GROUP
+
+
+ 2020 2019
+ Note Rupees Rupees
+20.5.1 Aging of past due but not impaired
+
+ 46-90 days 15,229,060 11,468,927
+ 91-180 days 4,898,374 262,817
+ 181 days and above 16,157,382 18,227,220
+ 36,284,816 29,958,964
+
+21. LOANS AND ADVANCES
+ Considered good
+
+ Advances
+
+ Employees 147,506 119,340
+ Income tax 21.1 171,976,284 182,742,490
+ Suppliers 68,680,613 17,145,772
+ Expenses 9,325 216,931
+ Letters of credit 465,249 2,003,508
+
+ 241,278,977 202,228,041
+
+21.1 Movement of advance tax is as under:
+
+ Opening balance 182,742,490 143,118,456
+ Paid during the year 81,762,576 92,130,664
+ Provision for tax 33 (92,528,782) (52,506,630)
+ 171,976,284 182,742,490
+
+22. PREPAYMENTS
+
+ Prepaid insurance 1,943,410 1,478,744
+ Others 2,424,035 1,511,421
+ 4,367,445 2,990,165
+23. OTHER RECEIVABLES
+ Considered good
+
+ Export rebate 1,456,404 13,361,579
+ Income tax refundable 892,665 892,665
+ Others 3,768,874 4,685,762
+ 6,117,943 18,940,006
+24. OTHER FINANCIAL ASSETS
+
+ Classified as at
+
+ Fair value through profit or loss
+
+ Investment in listed equity securities 24.1 - 89,858,644
+ Investment in mutual funds 24.2 - 6,952,598
+
+ Fair value through Other Comprehensive Income
+
+ Investment in listed equity securities 24.3 279,205,675 334,002,347
+ Investment in mutual funds 24.4 108,494,735 9,696,610
+ 387,700,410 440,510,198
+
+24.1 Equity investments designated were held in Specially Managed Account maintained with and managed by NBP Asset
+ Management Company Limited.
+
+
+ 71
+----
+ANNUAL REPORT 2020
+ NAGINA
+
+ NAGINA GROUP
+
+
+ 2020 2019
+ Note Rupees Rupees
+24.2 Investment in mutual funds
+
+ NBP Money Market Fund: Nil units (2019: 704,496 units) 24.2.1 - 6,952,598
+
+24.2.1 These were held in Specially Managed Account maintained with and managed by NBP Asset Management Company
+ Limited.
+24.3 Investment in listed equity securities - At fair value through other comprehensive income
+ Quoted companies
+
+ 2020 2019 2020 2019
+ Number of shares Name of investee Rupees Rupees
+
+ 1,335,500 1,335,500 Engro Fetilizer Limited 80,503,940 85,431,935
+ 1,250,000 1,250,000 Fauji Cement Company Limited 21,100,000 19,662,500
+ 447,500 447,500 Habib Metropolitan Bank Limited 12,444,975 16,145,800
+ 433,500 433,500 Bank Al Habib Limited 22,672,050 33,977,730
+ 365,000 365,000 Fatima Fertilizer Company Limited 9,756,450 10,895,250
+ 358,500 358,500 United Bank Limited 37,054,560 52,835,730
+ 309,000 409,000 Habib Bank Limited 29,932,830 46,323,340
+ 271,850 271,850 Bank Alfalah limited 9,126,005 11,849,942
+ 150,000 150,000 Oil & Gas Development Company Limited 16,350,000 19,723,500
+ 110,000 110,000 Loads Limited 1,529,000 1,662,100
+ 85,000 85,000 Century Paper & Board Mills Limited 6,083,450 2,647,750
+ 85,000 100,000 MCB Bank Limited 13,775,950 17,445,000
+ 21,500 21,500 Agriauto Industries Limited 3,913,000 4,299,140
+ 12,100 11,000 Mari Petroleum Company Limited 14,963,465 11,102,630
+
+ 279,205,675 334,002,347
+
+24.4 Investment in mutual funds
+
+ NBP Islamic Energy Fund 1,059,820 units (2019: 1,059,820 units) 8,994,267 9,696,610
+ NBP Stock Fund 8,298,168 units (2019: Nil units) 99,314,134 -
+ NBP Money Market Fund 18,855 units (2019: Nil units) 186,334 -
+
+
+ 108,494,735 9,696,610
+
+24.5 Reconciliation between fair value and cost of investments classified as ‘equity instrument’.
+ 2020 2019
+ Note Rupees Rupees
+24.5.1 Through profit or loss
+
+ Fair value of investments
+
+ - in listed equity securities 24.1 - 89,858,644
+ - in mutual funds 24.2 - 6,952,598
+ - 96,811,242
+ Less: unrealized loss on remeasurement of investments as at June 30 - 18,570,435
+ Cost of investments - 115,381,677
+
+
+
+ 72
+----
+NAGINA COTTON MILLS LTD.
+ NAGINA
+
+ NAGINA GROUP
+
+
+ 2020 2019
+ Note Rupees Rupees
+24.5.2 Through other comprehensive income
+
+ Fair value of investments
+ - in listed equity securities 24.3 279,205,675 334,002,347
+ - in mutual funds 24.4 108,494,735 9,696,610
+ 387,700,410 343,698,957
+
+ Add: unrealized loss on remeasurement of investments
+ as at June 30 24.6 114,329,184 54,498,217
+
+ Cost of investments 502,029,594 398,197,174
+
+
+24.6 Unrealised loss on remeasurement of equity instruments
+
+ Through other comprehensive income
+
+ Opening balance (54,498,217) -
+ Effect of change in accounting policy due to adoption of IFRS-9 - 12,410,508
+ Unrealized fair value loss charge for the year (59,830,967) (66,908,725)
+ Closing balance (114,329,184) (54,498,217)
+
+25. CASH AND BANK BALANCES
+
+ Term deposit receipts 25.1 - 100,000,000
+ Cash with banks- In current accounts 25.2 43,329,472 53,178,197
+ Cash in hand 2,348 17,348
+ 43,331,820 153,195,545
+
+
+25.1 It carried profit at 10.80% per anum in 2019. It has been matured on July 04, 2019.
+
+25.2 Balances with banks are assessed to have low credit risk of default since these banks are highly regulated by the State
+ Bank of Pakistan. None of the balances with banks at the end of the reporting period are past due, and taking into
+ account the historical default experience and the current credit ratings of the banks, management has assessed that
+ there is no impairment and has not recorded any loss allowances on these balances.
+ Total
+ Local Export 2020 2019
+ Note --------------------------------------------- (Rupees) -------------------------------------------
+26. SALES - net
+
+ Yarn 26.1, 26.2 & 26.3 3,637,927,677 3,718,092,021 7,356,019,698 6,782,378,112
+ Waste 214,319,208 27,327,621 241,646,829 144,873,926
+ Raw material 84,599,251 - 84,599,251 4,071,924
+ 3,936,846,136 3,745,419,642 7,682,265,778 6,931,323,962
+
+ Export rebate - - - 1,059,885
+ Less : Sales tax (568,068,352) (44,025,425) (612,093,777) (74,313)
+ 3,368,777,784 3,701,394,217 7,070,172,001 6,932,309,534
+
+26.1 Export sales is net of exchange gain of Rs. 1.957 million (2019 : exchange gain of Rs. 233.034 million).
+26.2 Export sales include indirect export of Rs. 258.973 million (2019 : Rs. 453.47 million) to a related party (note 37).
+26.3 Local sales includes Rs. Nil (2019: Rs. 315,500) in respect of doubling service provided to Ellcot Spinning Mills Limited.
+
+
+
+
+ 73
+----
+ANNUAL REPORT 2020
+ NAGINA
+
+ NAGINA GROUP
+
+
+ 2020 2019
+ Note Rupees Rupees
+30. OTHER EXPENSES
+
+ Sindh Workers' Profit Participation Fund 10.3 5,385,282 19,394,537
+ Sindh Workers' Welfare Fund 2,046,407 7,369,924
+ Provision for doubtful debts 1,500,000 382,739
+ Realized loss on investment classified as fair value through profit or loss - 18,075,339
+ Unrealized loss on investment classified as fair value through profit or loss - 8,490,622
+ Unrealized loss on foreign currency Loan 10,212,566 -
+ 19,144,255 53,713,161
+
+
+31. OTHER INCOME
+
+ Dividend income 31.1 35,674,445 35,048,233
+ Gain on sale of short term investments- Classified at FVTPL 23,302,270 -
+ Interest income on term deposit receipt 39,784 569,492
+ Unrealized gain on revaluation of FC account 116,171 709,126
+ Scrap sales 2,697,108 1,678,305
+ Gain on disposal of property, plant and equipment 14.1.2 2,759,271 772,345
+ Rental income from investment property 24,428,999 23,556,696
+ Interest (reversal) / income on sales tax refund bonds (42,877) 42,877
+ 88,975,171 62,377,074
+
+
+31.1 This includes dividend of Rs. 186,076 (2019: Rs. 490,220) received and reinvested in NBP mutual funds.
+
+
+ 2020 2019
+ Note Rupees Rupees
+32. FINANCE COST
+
+ Mark-up / interest on:
+ Long term finances 93,778,284 37,100,872
+ Short term borrowings 170,548,944 166,264,026
+ Sindh Workers' Profit Participation Fund 10.3.1 2,782,004 1,253,258
+ Bank charges and commission 10,704,042 8,780,151
+ 277,813,274 213,398,307
+
+33. PROVISION FOR TAXATION
+
+ Current tax 92,528,782 52,506,630
+ Prior year 115,785 -
+ 92,644,567 52,506,630
+
+
+33.1 The numerical reconciliation between the tax expense and accounting profit has not been presented for the current and
+ comparative year in these financial statements as the total income of the Company for the current and comparative year
+ attracted minimum tax under Section 113 of the Income Tax Ordinance, 2001 and its export sales fall under final tax
+ regime.
+
+33.2 The Company has not recognized deferred tax liability amounting Rs. 3.105 million (2019: deferred tax asset Rs. 2.593
+ million ) in these financial statements.
+
+
+
+
+ 76
+----
+ANNUAL REPORT 2020
+ NAGINA
+
+ NAGINA GROUP
+
+
+36. REMUNERATION OF DIRECTORS AND EXECUTIVES
+ 2020 2019
+ Chief Directors Chief Directors
+ Executive Executive Non-Executive Executives Executive Executive Non-Executive Executives
+ - - - - - - - - - - - - - - - - - - -Rupees - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -Rupees - - - - - - - - - - - - - - - - - - -
+ Remuneration 8,160,000 8,160,000 - 18,343,453 6,720,000 3,600,000 - 19,143,853
+ House rent
+ allowance 2,040,000 2,040,000 - 8,254,554 1,680,000 1,620,000 - 8,614,734
+ Other allowances - - - 917,173 - 180,000 - 957,193
+ Retirement - - - 1,326,859 - 295,890 - 1,425,522
+ benefits
+ Leave 1,416,667 - - 2,816,971 - 564,333 - 2,838,666
+ encashment
+ Bonus/ex-gratia - - - 405,418 - - - 361,360
+ Meeting fee - - 605,000 - - - 445,000 -
+
+
+ 11,616,667 10,200,000 605,000 32,064,428 8,400,000 6,260,223 445,000 33,341,328
+
+ No. of persons 1 1 4 10 1 2 2 10
+
+36.1 Chief Executive and Executive Directors are provided with free use of the Company's maintained cars and Chief Executive is entitled for
+ reimbursement of utility bills.
+
+37. TRANSACTIONS WITH RELATED PARTIES
+
+ The related parties comprise of associated undertakings, directors of the Company and key management personnel including chief executive
+ and directors, their close family members and post retirement benefit plans. The Company carries out transactions with various related parties
+ and continues to have a policy whereby all such transactions are carried out at agreed terms. There is no balance outstanding with or from
+ associated undertakings. Remuneration of directors and key management personnel are disclosed in note 36 and amount due in respect of staff
+ retirement benefits is disclosed in note 9. Other significant transactions with related parties are as follows:
+ 2020 2019
+ Nature of relationship Nature of Transactions Rupees Rupees
+
+ Associated companies Purchase of goods 732,923 188,228
+ Sale of goods 385,052,076 453,782,760
+ Rental income 2,330,545 2,195,545
+ Purchase of fixed assets 1,755,000 10,881,000
+ Dividend paid 15,302,710 12,242,168
+ Key management personnel Payment of dividend to directors and their
+ close family members 69,681,185 55,744,948
+
+37.1 Following are the related parties with whom the Company has entered into transactions or have arrangements / agreements in place.
+
+ Name of related party Relationship Aggregate % holding in the
+ Company as at June 30, 2020
+
+ Prosperity Weaving Mills Limited. Associated company 0.000%
+ Ellcot Spinning Mills Limited. Associated company 0.000%
+ Haroon Omer (Private) Limited. Associated company 5.439%
+ Monell (Private) Limited. Associated company 5.439%
+ Icaro (Private) Limited. Associated company 5.440%
+ ARH (Private) Limited. Associated company 0.000%
+ Ellahi International (Private) Limited. Associated company 0.048%
+ Pacific Industries (Private) Limited. Associated company 0.000%
+ Mr. Shahzada Ellahi Shaikh Key Management personnel 17.259%
+ Mr. Shaukat Ellahi Shaikh Key Management personnel 17.471%
+ Mr. Shafqat Ellahi Shaikh Key Management personnel 17.257%
+ Mr. Raza Ellahi Shaikh Key Management personnel 7.489%
+ Mr. Haroon Shahzada Ellahi Shaikh Key Management personnel 3.743%
+ Mr. Shafiq ur Rehman Key Management personnel 0.003%
+ Mr. Tajammal Husain Bokharee Key Management personnel 0.003%
+ Mr. Amin Ellahi Shaikh Key Management personnel 7.487%
+ Ms. Tosheeba Sarwar Key Management personnel 0.003%
+ Mr. Hasan Ahmad Key Management personnel 0.003%
+ Mrs. Humera Shahzada Ellahi Shaikh Close family member of Key Management 0.023%
+ Mrs. Mona Shaukat Shaikh Close family member of Key Management 0.023%
+ Mrs. Shaista Shafqat Close family member of Key Management 0.023%
+ Mr. Omer Ellahi Shaikh Close family member of Key Management 3.743%
+
+ 78
+----
+NAGINA COTTON MILLS LTD.
+ NAGINA
+
+ NAGINA GROUP
+
+
+38. PLANT CAPACITY AND ACTUAL PRODUCTION
+
+ It is difficult to describe precisely the production capacity and the resultant production converted into base count in the
+ textile industry since it fluctuates widely depending on various factors such as count of yarn spun, raw material used,
+ spindle speed and twist. It would also vary according to the pattern of production adopted in a particular year.
+
+ 2020 2019
+
+ Number of spindles installed No. 49,980 53,748
+ Total number of spindles worked No. 49,980 53,748
+ Number of shifts per day No. 3 3
+ Actual number of shifts in a year No. 1,029 1,093
+
+ Plant capacity on the basis of utilization converted in to 20s' count Kgs 18,345,734 19,088,655
+
+ Actual production converted into 20s' count Kgs 14,723,992 17,712,365
+
+39. FINANCIAL INSTRUMENTS AND RELATED DISCLOSURES
+
+39.1 Financial Instruments by Category
+ Financial assets
+ at fair value
+ through other
+ Financial assets comprehensive Total June 30,
+ at amortized cost income 2020
+ ------------------------------------- Rupees ---------------------------------------------
+ Financial assets as per Statement of financial position
+
+ Long term deposits 1,069,258 - 1,069,258
+ Trade receivables 554,976,894 - 554,976,894
+ Loans and advances 147,506 - 147,506
+ Other receivables 3,768,874 - 3,768,874
+ Other financial assets - 387,700,410 387,700,410
+ Cash and bank balances 43,331,820 - 43,331,820
+
+ 603,294,352 387,700,410 990,994,762
+
+
+ Financial assets at
+ fair value through
+ Total June 30,
+ other
+ 2019
+ Financial assets comprehensive
+ at amortized cost income
+ --------------------------------------- Rupees -----------------------------------------------
+ Financial assets as per Statement of financial position
+
+ Long term deposits 1,069,258 - 1,069,258
+ Sales tax refund bonds 19,542,877 - 19,542,877
+ Trade receivables 1,636,329,352 - 1,636,329,352
+ Loans and advances 119,340 - 119,340
+ Other receivables 4,685,762 - 4,685,762
+ Other financial assets - 440,510,198 440,510,198
+ Cash and bank balances 153,195,545 - 153,195,545
+
+ 1,814,942,134 440,510,198 2,255,452,332
+
+ 2020 2019
+ ----------------- Rupees ----------------
+ Financial liabilities as per Statement of financial position
+
+ At amortized cost
+ Long-term finances 2,246,879,729 1,178,596,812
+ Short-term borrowings 1,549,951,679 1,443,682,458
+ Trade and other payables 935,299,245 896,179,002
+ Unclaimed dividend 8,019,322 7,293,599
+ Accrued interest / mark-up 61,717,622 52,022,463
+
+ 4,801,867,597 3,577,774,334
+
+
+
+ 79
+----
+ANNUAL REPORT 2020
+ NAGINA
+
+ NAGINA GROUP
+
+
+ The following table presents the Company's financial assets which are carried at fair value:
+ June 30, 2020
+ Level 1 Level 2 Level 3 Total
+ ----------------------------------------------- Rupees ------------------------------------------------
+ Financial assets
+ - measure at fair
+ value through other
+ comprehensive income
+
+ Investment in listed equity 279,205,675 - - 279,205,675
+ securities
+ Investment in mutual funds 108,494,735 - - 108,494,735
+ 387,700,410 - - 387,700,410
+
+ June 30, 2019
+ Level 1 Level 2 Level 3 Total
+ ----------------------------------------------- Rupees ------------------------------------------------
+ Financial assets
+ - measure at fair
+ value through profit or
+
+ Investment in listed equity 89,858,644 - - 89,858,644
+ securities
+ Investment in mutual funds 6,952,598 - - 6,952,598
+
+ - measure at fair
+ value through other
+ comprehensive income
+
+ Investment in listed equity 334,002,347 - - 334,002,347
+ securities
+ Investment in mutual funds 9,696,610 - - 9,696,610
+ 440,510,198 - - 440,510,198
+
+
+ At the reporting date, the Company holds above financial assets where the Company has used Level 1 inputs for the
+ measurement of fair values and there is no transfer between levels.
+
+42. OPERATING SEGMENTS
+
+ Chief Executive considers the business as a single operating segment as the Company's assets allocation decisions are
+ based on a single, integrated business strategy, and the Company's performance is evaluated on an overall basis. Sales of
+ the Company related to export customers is 53.40 percent (2019: 50.17 percent) . As at year end, all non-current assets of
+ the Company are located within Pakistan.
+
+43. NUMBER OF EMPLOYEES
+ 2020 2019
+ Number of employees
+
+ - At June 30 903 1084
+ - Average during the year 994 1085
+
+44. SUBSEQUENT EVENTS
+
+ The Board of Directors in its meeting held on September 24, 2020, proposed to distribute to the shareholders of the
+ Company a cash dividend at the rate of Nil percent i.e. Rs. Nil per ordinary share (2019: Rs. 5 per ordinary share). The
+ dividend is subject to the approval by the shareholders of the Company in its forthcoming Annual General Meeting. These
+ financial statements do not reflect the effect of such dividend which will be accounted for in the financial statements of the
+ Company subsequent to the year end, when it is approved by the shareholders of the Company.
+
+
+
+ 84

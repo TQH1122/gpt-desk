@@ -1,0 +1,644 @@
+Label: N09-016
+Company: Pakistan Engineering Company Limited
+Report year (YEAR): 2026
+
+NOMINATION COMMITTEE
+The responsibilities as prescribed for Nomination committee are being addressed at Board level as and
+when needed so a separate committee is not considered to be necessary.
+
+RELATED PARTY TRANSACTIONS
+The Company has continued to present the details of all related party transactions before the Audit
+Committee and upon their recommendation to the Board for review and approval.
+
+WEB PRESENCE
+Company’s periodic financial statements for the current financial year including annual reports for the
+last three years are available on the Company’s website www.peco.com.pk for information of the
+investors.
+
+HEALTH, SAFETY AND ENVIRONMENT
+Company believes in and is fully committed to improve Health, Safety and Environment standards to
+achieve sustainable HSE performance. Process Safety & Behavior Based Safety across the organization
+is enhanced through System integrated with the company’s organization scheme and the Company is on
+track of continuous improvement with focus to achieve & sustain leading levels.
+
+The Company has formulated a firm succession plan which includes performance evaluation and
+appropriate training requirements for development of potential future leaders.
+
+OUTSTANDING STATUTORY DUES
+Detail of outstanding statutory dues is given in Note no. 23 to the Accounts.
+
+BUSINESS PLANS
+The Company continues to address the legacy financial and operational challenges arising from prior
+years, which had significantly affected its operational capacity, asset base, liquidity position, and
+relationships with financial institutions and suppliers. During the year, the Board and Management
+remained focused on stabilizing the Company and creating a sound foundation for its sustainable
+revival.
+To support this objective, the Board has formulated and is actively pursuing comprehensive business
+revival and restructuring initiatives aimed at strengthening financial stability and restoring operational
+sustainability. These initiatives focus on improving liquidity, optimizing the utilization of available
+assets, developing sustainable revenue streams, addressing outstanding obligations, and resolving
+legacy matters with suppliers and financial institutions.
+The Board remains firmly committed to the structured and sustainable revival of PECO through
+strengthened governance, financial discipline, efficient resource utilization, and prudent business
+planning. These efforts are directed towards restoring the Company’s operational capabilities, creating
+long-term value for stakeholders, and enabling PECO to once again contribute meaningfully to
+industrial activity and employment generation.
+The Board of Directors and Management are making concerted efforts to successfully turn around the
+Company and are confident that the ongoing revival and restructuring initiatives will strengthen its
+operational and financial position. Accordingly, the Board and Management remain committed to
+maintaining PECO as a going concern and securing its sustainable future, Insha’Allah.
+
+
+
+
+ 28
+----
+PAKISTAN ENGINEERING COMPANY LIMITED
+STATEMENT OF FINANCIAL POSITION
+AS AT JUNE 30, 2026
+
+
+ Note 2026 2025
+
+ ----- Rupees in "000" -----
+EQUITY AND LIABILITIES
+Share capital 19 56,902 56,902
+Revenue reserve - general 10,000 10,000
+Accumulated loss (2,224,344) (2,204,700)
+Surplus on revaluation of fixed assets 20 39,075,401 39,086,883
+ 36,917,959 36,949,085
+
+
+NON - CURRENT LIABILITIES
+Long term deposits 21 4,000 4,000
+Deferred liabilities - net 22 99,955 113,239
+ 103,955 117,239
+CURRENT LIABILITIES
+Trade and other payables 23 592,100 585,954
+Unclaimed Dividend 24 13,070 13,070
+Short term borrowing - secured 25 95,930 95,930
+Accrued mark-up 52,561 52,561
+Provision for taxation - -
+ 753,660 747,514
+
+
+Liabilities directly associated with free hold land - held for sale 26 1,790,848 1,790,848
+
+
+CONTINGENCIES AND COMMITMENTS 27
+
+
+TOTAL EQUITY AND LIABILITIES 39,566,423 39,604,687
+
+
+The annexed notes from 1 to 50 form an integral part of these financial statements.
+
+
+
+
+Abdul Shabir Khan Khattak Mian Anwar Aziz Arsalan Nayyar Sheikh
+Managing Director / CEO Chief Financial Officer Director
+
+
+
+
+ 48
+----
+2026 2025
+6.2 Depreciation for the year has been allocated as under: Rupees in "'000" Rupees in "'000"
+ Cost of sale - 25,855
+ Operating cost 24,397
+ Administrative expenses 2,121 2,248
+ 26,518 28,103
+6.2.1 Depreciation charge is inclusive of incremental depreciation due to revaluation.
+6.2.2 Land, Building and Plant and Machinery were revalued on May 30, 2024 by an independent valuer M/s Eastern Consultants Co. (Pvt) Ltd , on the basis of fair value / depreciated market value for the period of use
+ resulting in surplus/(loss) of Rs. 24.708 billion, Rs. 99.43 million and Rs. (107.665 million) respectively. Details of previous revaluations is provided in Note. 20.
+6.2.3 Freehold land represents land situated at Kot Lakhpat Works. The Company is in possession and control of the land and asserts that it holds valid title thereto. As per correspondence from the Board of Revenue,
+ Punjab, the Government of Punjab has no objection to the disposal of properties of PECO which had vested in the Federal Government. However, the mutation of the land in the name of the Company has not been
+ completed due to a letter issued, on 17.11.2014, by the Joint Secretary, Ministry of Industries and Production, Islamabad directing the District Officer (Revenue), Lahore, with a copy endorsed to the Member
+ Revenue, Punjab, to stop the mutation process until further instructions, for reasons not disclosed. The management of the Company has intimated Ministry of Industries and Production, Islamabad, multiple times
+ to withdraw letter issued in 2014; so that mutation of land could be completed; the response of which is still awaited.
+
+6.2.4 Forced sale value of free hold land, building and plant and machinery is Rs. 32,762 million, Rs. 268.99 million and Rs. 179.99 million respectively.
+6.2.5 Had there been no revaluation, the written down value of the revalued assets in the balance sheet would have been: 2026 2025
+ Rupees in "'000"
+ Free hold land 753 753
+ Factory building on free hold land 26,457 27,850
+ Plant and machinery 140,992 148,413
+ 168,202 177,016
+
+
+
+
+ 66
+----
+PAKISTAN ENGINEERING COMPANY LIMITED
+NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2026
+
+
+ Note 2026 2025
+
+ ----- Rupees in "000" -----
+ 18 FREE HOLD LAND - HELD FOR SALE
+ Free hold land - held for sale 314,724 314,724
+ 18.1 This represents land of 259 kanals and 13 marlas 99.5 Sft of Badami Bagh Works which has been closed down. The
+ fair value of land, based on valuation carried out by an independent valuer on May 30, 2024 was estimated at Rs.
+ 10,386.00 million. The company has the possession and control of the land and holds valid title. As per the
+ Economic Coordination Committee decision the title documents of the land were handed over to the Privatization
+ Commission for sale and proceeds to be utilized for settlement of outstanding Government liabilities (refer note.
+ 26.2). In this regard the title documents of the land have been handed over to the Privatization Commission for
+ sale in 1994 by National Bank of Pakistan. Since then till date the land has been offered for sale various times by
+ the Privatization Commission of Pakistan. A part of the land was sold in February 2001 by the Privatization
+ Commission of Pakistan and several expression of interests have been received for the remaining portion by
+ Privatization Commission from many parties. The Mutation of land is complete as per The Board of Revenue
+ Punjab letter which states that the Government of Punjab has, however, no objection to the disposal of properties
+ of PECO which had vested in the Federal Government. However a letter was issued by the Joint Secretary Ministry
+ of Industries and Production Islamabad directing District Officer Revenue Lahore and copy endorsed to Member
+ Revenue Punjab to stop the above mutation till further instructions, for undisclosed reasons. The BOD and the
+ Management of the Company are till date strongly committed to the plan of selling the Badami Bagh Land and
+ there has been no revocation of the GOP order or any change in the management's stance or plan. Further the
+ Privatization Commission in its direct confirmations to the auditors has also clearly stated that GOP loans would
+ be recovered from the sale proceeds of Badami Bagh Land.
+
+
+ Therefore taking into account the fact that the carrying amount of the land would be recovered principally though
+ a sale transaction and not through continuing use and that the management and the GOP are firmly committed to
+ a plan to sell the land and till date there has been no change of plan or revocation of Government order, the land is
+ available for immediate sale, active programs to locate buyers continue to be carried out, the asset is marketed at
+ fair value and it is extremely unlikely that the plan will be significantly be changed or withdrawn. The foregoing
+ facts that events or circumstances which have resulted in the extension of the period to complete the sale beyond
+ one-year, are beyond the entity's control, therefore, Badami Bagh Land is classified as “Held for Sale” at lower of
+ its carrying amount or fair value less cost to sell.
+
+
+
+ 19 SHARE CAPITAL
+ Authorized capital:
+ Ordinary shares 9,000,000 (2025: 9,000,000) of Rs.10/- each 90,000 90,000
+ 7.5% Cumulative redeemable preference shares 100,000 (2024: 100,000 of Rs. 100/-
+ 10,000 10,000
+ each
+ 100,000 100,000
+ Issued, subscribed and paid up capital:
+ Ordinary shares 3,162,144 of Rs.10/- each fully paid in cash 31,621 31,621
+ Ordinary shares 2,528,101 of Rs. 10/- each issued as fully paid up bonus shares 25,281 25,281
+ 56,902 56,902
+ 19.1 State Engineering Corporation, an associated company, holds 1,415,723 (2025: 1,415,723) ordinary shares of Rs. 10/-
+ as at 30 June 2026.
+
+
+
+
+ 70
+----
+PAKISTAN ENGINEERING COMPANY LIMITED
+NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2026
+
+
+ Note 2026 2025
+
+ ----- Rupees in "000" -----
+22.2.2 Deferred tax assets in respect of deductible temporary differences:
+ Provisions for doubtful and other balances (14,670) (14,670)
+ Provision for gratuity (4,231) (7,222)
+ Provision for stores and spares (2,901) (2,900)
+ Remeasurement of employee's benefit plan 412 -
+ Provision for workers profit participation fund and workers welfare fund (14,766) (14,766)
+ (36,156) (39,558)
+
+
+ 23 TRADE AND OTHER PAYABLES
+ Trade creditors 23.1 220,886 220,413
+ Accrued liabilities 23.2 124,797 127,877
+ Advances 125,886 125,884
+ Payable to preference shareholders 773 773
+ Payable to State Engineering Corporation (Private) Limited (SEC) (an
+ 39 151 151
+ associated undertaking)
+ Others 23.3 68,523 59,608
+ Workers' Profit Participation Fund 23.4 47,721 47,721
+ Workers' Welfare Fund 3,193 3,193
+ Levy payable 170 334
+ ` 592,100 585,954
+ 23.1 Trade creditors include an aggregate amount of Rs. 150.538 million payable to Ishtiaq Steel Industry, Inam Steel
+ Re-Rolling Mills, Al-Majeed Ibrahim Steel Industries (Private) Limited, AAK Enterprises SMC (Private) Limited
+ and Anwar Traders. The aforementioned creditors have initiated legal proceedings against the Company for
+ recovery of their respective outstanding balances.
+ 23.2 Accrued liabilities includes:
+ - Includes Rs. 40 million (2025: 40 million) in respect of provision against litigations mentioned in Note 27.1.6.
+ - It also includes the amount of Rs 1.650 Million (2025: Rs 1.650 Million) in respect of provision against the penalties
+ imposed by the SECP for the non-compliance of various provisions of the Companies Act, 2017.
+ - It includes salaries payable to the employees of the Company, of Rs. 44.99 million (2025: Rs. 44.53 million).
+
+
+ 23.3 Others includes:
+ - Payable to Rotocast Engineering (Private) Limited, related party, of Rs. 12 million (2025: Rs. 12 million).
+ - Payable to Muhammad Arif Habib, Director, of Rs. 12.97 million (2025: Rs. 12.97 million)
+ - Payable to Tahir Bashir Khan, Director, of Rs. 9.125 million (2025: Rs. 3.192 million)
+ - Payable to Mirza Mahmood Ahmad, Director, of Rs. 0.35 million (2025: Rs. Nill)
+ - Meeting fee payable to the Directors of Company, of Rs. 10.05 million (2025: Rs. 7.39 million)
+ - Includes Rs. 8.36 million (2025: 8.36 million) in respect of provision against litigations mentioned in Note 27.1.8
+ and 27.1.9.
+ 23.4 Reconciliation of workers' profit participation fund
+ Principal 35,269 35,269
+ Accumulated interest 12,452 12,452
+ 47,721 47,721
+
+
+
+
+ 74
+----
+PAKISTAN ENGINEERING COMPANY LIMITED
+NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2026
+
+
+ Note 2026 2025
+
+ ----- Rupees in "000" -----
+ Further, the Finance Division was instructed in the meeting to re-examine the issue and confirm the contention of
+ PECO. Following, the meeting held at Finance Division, the management of the company obtained fresh legal
+ opinion from legal consultant regarding the matter of charging interest on GoP loans. The legal advisor was of the
+ opinion that no markup / interest was payable by PECO to Ministry of Finance and Privatization Commission and
+ instead believed that a case of causing loss to PECO on account of delay caused in disposing off the land at
+ Badami Bagh should be made out, either by raising monetary claim or claiming set-off against the alleged
+ principal loan liability. The management of the company had handed over the title documents of the said land to
+ the Privatization Commission for disposal in the year 1994 and had Privatization Commission disposed off the
+ land at that time, no issue of interest would have risen. Further, meetings were held between the representatives of
+ Ministry of Finance, Privatization Commission and Ministry of Production and the PECO Loan Committee to
+ reconcile the loan liabilities. However, these meetings concluded without any decision or agreement with respect
+ to the reconciliation of loan liabilities and calculation, payment or mode of payment of interest on Government of
+ Pakistan loans.
+ Further, as agreed no SRO, notification, documentation was provided by the Ministry of Finance to substantiate
+ their view point on the issue of levy of markup on Government loans and it was agreed to refer PECO's view
+ points to Ministry of Finance who may refer the matter to Ministry of Law to form their verdict. Further, the
+ principal amount of these loans has been agreed except for additional gratuities and in respect of the amounts
+ disputed, the BoD and the management is of the opinion that an arbitrator should be appointed who should be
+ acceptable to both the parties. Further, under the directions of public accounts committee the matter of charging
+ interest is being reviewed by the committee comprising of Ministry of Industries, Ministry of Finance and
+ Privatization Commission of Pakistan.
+26.2.1 The break up of loan from Privatization Commission is as follows:
+ Loan for voluntary separation scheme (VSS) / Compulsory separation scheme
+ 281,082 281,082
+ (CSS) and Salaries
+ Loan for shifting of machinery 75,819 75,819
+ Loan for Energy bills and Import duties 124,568 124,568
+ 481,469 481,469
+26.2.2 This represents interest free loan provided by Privatization Commission to PECO for payment of salaries, energy
+ bills, shifting of plant & machinery from Badami Bagh to Kot Lakhpat and payment of outstanding essential
+ liabilities. According, to the Cabinet Committee Division decision, Privatization Commission would adjust its loan
+ liability against the sale proceeds of Badami Bagh Land and surplus land of Kot Lakhpat, if needed and in this
+ regard title documents of Badami Bagh Land were handed over to the Privatization Commission in 1994 by PECO.
+ The foregoing loans have been outstanding since 1993. The company also obtained legal opinion from the legal
+ advisers of the company. The legal adviser is of the firm opinion that since there is no mention of any markup to
+ be charged on this loan in any agreement nor is there any markup agreement in respect of this loan therefore no
+ markup is payable by PECO in respect of this loan. The BoD and the management firmly believes that as the
+ Company had handed over the title documents of the said land to the Privatization commission for disposal in the
+ year 1994 and had Privatization Commission disposed off the land at that time no issue of charging any interest on
+ these loans would have risen and instead believed that a case of causing loss to PECO on account of delay caused
+ in disposing off the land at Badami Bagh should be made out, either by raising monetary claim or claiming set-off
+ against the alleged principal loan liability. The difference of Rs. 131.454 million claimed by the Privatization
+ Commission on account of additional gratuities is because of misapprehension on part of GoP, whereby, PECO is
+ considered responsible to pay Rs. 131.454 million, that in fact was the liability of the Privatization Commission
+ under the APSEWEC agreement. As per the APSEWEC agreement Privatization Commission took the liability to
+ make additional gratuity payments, for which purpose it had advanced Rs. 131.454 million to PECO.
+
+
+
+
+ 77
+----
+PAKISTAN ENGINEERING COMPANY LIMITED
+NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2026
+
+
+ Note 2026 2025
+
+ ----- Rupees in "000" -----
+27.1.13 The Company initiated legal proceedings against Anwar Traders in 2021, seeking recovery of damages amounting
+ to Rs 30 million and compensation of Rs 20 million. The case remains pending as of the reporting date. Based on
+ the opinion of the Company’s legal counsel, management expects a favourable outcome. However, in accordance
+ with prudence and applicable accounting standards, no receivable has been recognized in the financial statements,
+ as the outcome of the case is contingent upon the final judgment of the court.
+27.1.14 The Company initiated legal proceedings against Arsal Enterprises in 2019 for the rendition of accounts. The case
+ remains pending as of the reporting date. Based on the opinion of the Company’s legal counsel, management
+ expects a favourable outcome. However, in accordance with prudence and applicable accounting standards, no
+ receivable has been recognized in the financial statements, as the outcome of the case is contingent upon the final
+ judgment of the court.
+27.1.15 On December 2, 2024, the court directed the resolution of an ongoing matter through arbitration or mediation
+ concerning the winding-up applications filed by five creditors: Ishtiaq Steel Industry, Inam Steel Re-Rolling Mills,
+ Al Majeed-Ibrahim Steel Industries (Private) Limited Enterprises (SMC-Private) Limited and Anwar Traders.
+ These applications were initially filed during the tenure of the previous management but were not actively
+ pursued at that time. Upon the reinstatement of the former Board of Directors, the case was taken forward. The
+ current management remains optimistic that the issues with these creditors will be amicably resolved through the
+ court-recommended processes of mediation or arbitration.
+ 27.2 Commitments
+ There are no commitments as at the reporting date (2025: nil).
+
+
+ 28 SALES
+ Sales - local - 31,500
+ Less: Sales tax - (4,805)
+ - 26,695
+
+ 29 COST OF SALES
+ Publication of tender documents - 49
+ Other expenses - -
+ - 49
+
+ Opening stock of work-in-process 13,320 13,320
+ Closing stock of work-in-process (13,320) (13,320)
+ - -
+ Cost of goods manufactured - 49
+ Opening stock of finished goods - 22,408
+ Closing stock of finished goods - -
+ - 22,408
+ - 22,457
+
+
+
+
+ 82
+----
+PAKISTAN ENGINEERING COMPANY LIMITED
+NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2026
+
+
+ Note 2026 2025
+
+ ----- Rupees in "000" -----
+ 30 OPERATING COST
+ Fuel and power 124 14
+ Repair and maintenance 27 70
+ Rent, rates and taxes 5,139 4,474
+ Other expenses 371 336
+ Security and services charges 337 1,104
+ Depreciation 24,397 25,855
+ 30,394 31,853
+ This represents fixed factory overheads, comprising depreciation, rent, rates and taxes and other related costs,
+ which could not be allocated to cost of sales as the Company's manufacturing operations remained suspended
+ throughout the year. In accordance with IAS 2.13, unallocated production overheads arising from nil or
+ abnormally low production are recognised as an expense in the period incurred, rather than capitalised into the
+ cost of inventory. As these costs relate to the Company's idle production facility rather than its general
+ administration function, they are presented as a separate line item under gross profit, before administrative
+ expenses.
+
+
+ 31 SELLING AND DISTRIBUTION EXPENSES
+ Vehicle running expenses - 2
+
+
+ 32 ADMINISTRATIVE EXPENSES
+ Salaries, wages and other benefits 32.1 13,464 19,502
+ Vehicle running expenses 3,012 2,691
+ Traveling and conveyance 1,211 2,909
+ Legal and professional 2,537 4,832
+ Utilities 32 -
+ Postage, telegrams and telephone 167 411
+ Fee and subscription charges 2,113 1,798
+ Miscellaneous 3,760 4,713
+ Entertainment expense 1,033 1,870
+ Printing, stationery and office supplies 915 489
+ Repair and maintenance 528 1,202
+ Depreciation 2,121 2,248
+ 30,892 42,665
+ 32.1 This includes retirement benefits amounting to Rs. 2.493 million (2025: Rs. 1.051 million).
+
+
+
+
+ 83
+----
+PAKISTAN ENGINEERING COMPANY LIMITED
+NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2026
+
+
+ Note 2026 2025
+
+ ----- Rupees in "000" -----
+ 39 TRANSACTIONS AND BALANCES WITH RELATED PARTIES
+ The related parties comprise GoP, associated companies/undertakings, directors of the Company and key
+ management staff. Details of transactions and balances with related parties during the year other than those which
+ have been disclosed elsewhere in these financial statements are stated below:
+ State Engineering Corporation (SEC)
+ - Reimbursement expenses payable 151 151
+
+
+ Muhammad Arif Habib (Director)
+ - Payable at the end of the year - 12,970 12,970
+
+
+ Rotocast Engineering (Private) Limited
+ - Opening balance 12,005 8,967
+ - Received during the year - 3,038
+ - Paid during the year - -
+ - Payable at the end of the year 12,005 12,005
+
+
+ Tahir Bashir Khan (Director)
+ - Opening balance 3,192 3,638
+ - Received during the year 5,933 3,554
+ - Paid during the year - (4,000)
+ - Payable at the end of the year 9,125 3,192
+
+
+ Mirza Mahmood Ahmad (Director)
+ - Opening balance - -
+ - Received during the year 346 -
+ - Paid during the year - -
+ - Payable at the end of the year 346 -
+ 39.1 All related party transactions are in accordance with accounting policy and are approved and recommended by
+ the audit committee and subsequently approved by the board of directors. None of the directors had any interest
+ in any transaction.
+
+
+ 40 OPERATING SEGMENT
+ The financial information has been prepared on the basis of single reportable segment i.e. "Engineering".
+ 40.1 Information about products and services
+ Revenue from sales of electricity transmission and communication towers represents 0% ( 2025: 100%) of total
+ 40.2 Information about geographical areas
+ - All non-current assets of the Company as at 30 June 2026 are located in Pakistan.
+ - 0% (2025: 100%) of the gross sales of the Company are made to customers located in Pakistan.
+ 40.3 Information about major customers
+ - The Company’s most significant customers were electric supply companies and due to suspension of business no
+ sale was made to these customers.
+
+
+
+
+ 86
+----
+PAKISTAN ENGINEERING COMPANY LIMITED
+NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2026
+
+
+ Note 2026 2025
+
+ ----- Rupees in "000" -----
+ 42 CAPITAL RISK MANAGEMENT
+ The Board’s policy is to maintain an efficient capital base so as to maintain investor, creditor and market
+ confidence and to sustain the future development of its business. The Board of Directors monitors the return on
+ capital employed, which the Company defines as operating income divided by total capital employed. The Board
+ of Directors also monitors the level of dividends to ordinary shareholders.
+ The Company's objectives when managing capital are:
+ (i) to safeguard the entity's ability to continue as a going concern, so that it can continue to provide returns for
+ shareholders and benefits for other stakeholders, the Company's ability to continue as going concern is disclosed
+ in note 2 to the financial statements, and
+ (ii) to provide an adequate return to shareholders.
+ The Company manages the capital structure in the context of economic conditions and the risk characteristics of
+ the underlying assets. In order to maintain or adjust the capital structure, the Company may, for example, adjust
+ the amount of dividends paid to shareholders, issue new shares, or sell assets to reduce debt.
+ In line with others in the industry practices, the Company monitors capital on the basis of the gearing ratio. This
+ ratio is calculated as net debt divided by total capital employed. Net debt is calculated as total borrowings. Total
+ borrowings comprise of long and short term loan and markup thereon. Total capital employed is calculated as
+ equity as shown in the statement of financial position plus net debt. As at the balance sheet date, the gearing
+ ratio of the Company was worked out as under:
+ 2026 2025
+ ----- Rupees in "000" -----
+ The gearing ratio as at June 30, is as follows:
+ Borrowings 1,939,338 1,939,338
+ Equity 36,917,959 36,949,085
+ Total capital employed 38,857,297 38,888,423
+ Gearing Ratio 4.99% 4.99%
+
+ 43 SHARIAH DISCLOSURE 2026 2025
+ ----- Rupees in "000" -----
+ Statement of financial position:
+ Financing / loans / advances obtained as per Islamic mode - -
+ Interest or mark–up accrued on any conventional loan or advance 52,561 52,561
+ Long–term and short–term shariah compliant Investments
+ Shariah compliant bank deposits / bank balances / TDRs 550 514
+
+ Statement of profit or loss:
+ Revenue earned from a shariah compliant business segment - -
+ Profit earned from shariah compliant bank deposits / balances / TDRs 44 59
+ Exchange gain earned - -
+ Profit earned from shariah compliant investments - -
+ Profit / interest earned on any conventional loan or advance paid on - -
+ any conventional loan or advance
+ Markup / profit paid on Islamic mode of financing - -
+ Interest paid on any conventional loan or advance - -
+
+ 43.1 Disclosures other than above are not applicable on the company.
+
+
+
+
+ 91
+----
+PAKISTAN ENGINEERING COMPANY LIMITED
+NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2026
+
+
+ Note 2026 2025
+
+ ----- Rupees in "000" -----
+ 44 REMUNERATION OF CHIEF EXECUTIVE, DIRECTORS AND EXECUTIVES
+ The aggregate amounts charged in these financial statements in respect of remuneration including benefits
+ applicable to the chief executive, directors and executives of the Company are given below.
+ 2026 2025
+ Chief Chief
+ Director Executive Director Executive
+ Executive Executive
+ ----- Rupees in "000" -----
+ Remuneration/meeting fee - 2,660 5,892 - 3,188 5,892
+ Reimbursement of expenses - - - - - -
+ Pension contribution - - - - - -
+ Perquisites - - - - - -
+ - 2,660 5,892 - 3,188 5,892
+ Number of persons 1 11 3 1 10 3
+ 44.1 In addition to above remunerations 11 directors (2025: 10 directors) were paid aggregate remuneration of Rs. Nil
+ (2025: Rs. Nil).
+ 44.2 Aggregate amount charged in the accounts for 10 directors for meeting fees were Rs. 2.66 million (2025: Rs. 3.19
+ million) and reimbursable expenses Rs. Nil (2025: Rs. Nil) for meetings of Board of Directors and sub-committees
+ of Board of Directors.
+ 44.3 The Chief Executive Officer is entitled for company maintained car.
+
+
+ 45 PLANT CAPACITY AND ACTUAL PRODUCTION
+ Capacity Actual Production
+ U/M Installed Assessed 2026 2025
+ Pumps / turbines No. 3,400 2,380 - -
+ Electric motors No. 16,500 4,550 - -
+ Rolled material Tons 80,000 21,000 - -
+ Foundry Tons 4,000 2,600 - -
+ Steel fabrications (STR) Tons 20,000 13,000 - -
+ Concrete Mixture No. 350 210 - -
+ 45.1 Production remained suspended throughout the year since 2021 due to management disputes.
+
+ 46 NUMBER OF EMPLOYEES 2026 2025
+ Total number of employees as at June 30; ------- Numbers ------
+ Contractual employees - Head Office 4 4
+ Contractual employees - factory 6 5
+ Temporary staff - factory 5 5
+ Workers - factory 5 4
+ 20 18
+ Average number of employees during the year
+ Contractual employees - Head Office 4 4
+ Contractual employees - factory 6 6
+ Temporary staff - factory 5 6
+ Workers - factory 5 6
+ 20 22
+
+
+
+
+ 92
+----
+Pattern of Shareholding
+As at June 30, 2026
+ # of Shareholders From To Total Shares held
+
+ 1,676 1 100 43,734
+ 573 101 500 135,675
+ 126 501 1,000 89,569
+ 107 1,001 5,000 218,122
+ 21 5,001 10,000 145,419
+ 2 10,001 15,000 22,275
+ 5 15,001 20,000 86,643
+ 1 20,001 25,000 21,070
+ 2 25,001 30,000 57,300
+ 2 30,001 35,000 66,800
+ 1 35,001 40,000 40,000
+ 3 40,001 45,000 133,776
+ 1 45,001 50,000 45,800
+ - 55,001 60,000 -
+ 1 80,001 85,000 80,200
+ - 85,001 90,000 -
+ - 90,001 95,000 -
+ 1 125,001 130,000 128,792
+ 1 135,001 140,000 135,240
+ 1 165,001 170,000 165,254
+ 1 315,000 330,000 324,000
+ 1 450,001 455,000 452,700
+ 1 505,001 510,000 510,000
+ 2 1,415,001 1,420,000 2,788,123
+ 2,528 5,690,245
+
+
+
+Categories of Shareholders
+As at June 30, 2026
+Directors and their spouse(s) and minor children
+ # of
+ Shareholders Shares Held Percentage
+ Mr. Tahir Bashir Khan 1 324,000 5.69
+ Mr. Ansar Javed 1 1,000 0.02
+ Mr. Rashid Ali Khan 1 1,000 0.02
+ Mr. Muhammad Arif Habib 1 1,000 0.02
+ Mirza Mahmood Ahmed 1 1,000 0.02
+ Mr. Saher Mangi 1 1 0.00
+ Mr. Arslan Nayyar Sheikh 1 1 0.00
+
+
+
+
+ 94

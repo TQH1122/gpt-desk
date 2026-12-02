@@ -1,0 +1,792 @@
+Label: N07-003
+Company: Samba Bank Limited
+Report year (YEAR): 2025
+
+D I R ECTO R ’S R E P O RT D I R ECTO R ’S R E P O RT
+
+
+
+
+ DIRECTOR’S REPORT
+ During the period, net interest income declined by 23% over last year, which is attributable to decrease in policy
+ rate in the FY 2025. Non-interest income increased by Rs. 441 million and closed at Rs. 2,128 million, the increase
+ is mainly driven by capital gains of Rs. 596 million on investments. In addition to this capital gain realized in the
+ P&L, the Bank also realized a gross capital gain of Rs. 941 million (Rs. 442 million net of tax) on FVOCI equity
+ investment portfolio, which has been directly recognized in the Statement of Changes in Equity (SOCE) in
+ accordance with IFRS-9 requirements.
+ Despite undertaking key strategic initiatives, including the expansion of the branch network to 77 branches during
+ the year as compared to 57 branches in the corresponding period last year, operating cost remained flat,
+ reflecting the Bank’s continued emphasis on cost efficiency, productivity and operational discipline.
+ On Balance sheet side, total assets as at 31st December 2025 increased by 13% (Rs. 23,956 million) against 31st
+ December 2024. This increase was driven by increase in investments of Rs. 17,086 million and increase in loans
+ and advances Rs.4,541 million. On the liabilities side, deposits grew by Rs. 11,785 million [11% over Dec’24] whereas
+ interbank borrowings increased by Rs. 9,733 million. The Bank’s deposit mix strengthened during the period, with
+ the Current Accounts (CA) mix improved from 21.4% as of December 31, 2024, to 24.7% as of December 31, 2025.
+ The Bank’s Current and Savings Accounts (CASA) mix improved from 44.0% as of December 31, 2024, to 59.8%
+ as at December 31, 2025.
+
+
+ Credit Rating
+ The Pakistan Credit Rating Agency Limited (PACRA), premier credit rating agency of the country, have assigned
+ the entity ratings at ‘AA/A+’ (Double A/A-Plus) to the Bank with ‘Stable’ outlook. These long-term and short-term
+ ratings of the Bank denote high credit quality with adequate protection factor and strong capability for timely
+ payments to all financial commitments owing to strong liquidity positions.
+
+
+ Statement of Internal Controls
+ The Board is pleased to affirm and approve management’s statement on the evaluation of internal controls, as
+ presented in this Annual Report.
+ Economic Highlights
+ During the year 2025, Pakistan's economy has shown signs of recovery, with real GDP growth rate reaching to 2.68% Receipt of non-binding offer for shares held by Saudi
+ and inflation easing steadily. The KSE-100 index rose to 174,054 points as at December 31, 2025, while monetary
+ policy rate was reduced to 10.50% during the year.
+ National Bank
+ During the year, the Saudi National Bank ("SNB"), as the majority shareholder of Samba Bank Limited, has notified
+ On the external front, current account posted a deficit of USD 1,174 million during current FY26 (July 25-December that they have received a non-binding offer from Najd Gateway Holding Company relating to the proposed
+ 25) as against a surplus of USD 957 million during the similar period last year. The deficit was driven by increase in divestment of SNB's 100% stake in Samba Bank Limited ("Samba Pakistan ") (representing approximately 84.51%
+ imports by USD 4,305 million, which partially offset the increase in workers’ remittances by USD 1,886 million (11%). shares in Samba Pakistan) (the "Potential Transaction "). Any decision relating to the potential transaction or
+ As of January 2026, country’s foreign exchange reserves stood at USD 21.3 billion. process relating thereto, including access to information for purposes of diligence, shall be subject to internal and
+ regulatory approvals and execution of definitive agreements.
+ Bank’s Operating Results and Financial Review
+ Risk Management Framework
+ The bank has posted following financial results for the year ended December 31, 2025:
+ Effective risk management is a prerequisite for achieving our business objectives and is thus a central part of the
+ Rupees in million Bank’s risk culture. To ensure that an effective risk management framework is implemented in the Bank, the Board
+ of Directors and senior management are actively involved in the formulation of policies, procedures and limits.
+ December 31, 2025 December 31, 2024
+ Accordingly, the Bank has a comprehensive risk management framework that establishes risk management
+ Profit before provision 2,199 3,662 principles, guidelines and the governance structure. This framework defines the various committees established
+ Credit loss allowance and write offs - net (644) (1,758) to undertake effective risk monitoring by the Board of Directors and the senior management, of the various types
+ Profit before taxation 1,555 1,550 of risks which include Credit, Market, Liquidity, Operational, Fraud, Environmental & Social, Cyber Security risks
+ and AML/CPF/CFT risks. These are discussed in more detail in note 45 to the annexed financial statements.
+ Taxation (828) (850)
+ Through the risk management framework, bank-wide risks are managed with the objective of maximizing the
+ Profit after taxation 727 699
+ risk-adjusted returns while remaining within the risk parameters approved by the Board. The Bank’s risk
+ Earnings per share – PKR 0.72 0.69 management framework is designed to balance corporate governance with well-defined independent risk
+ management principles. Refinements were continuously undertaken in the overall risk management governance
+ throughout 2025, based on the guiding principles established by the Board Risk Committee.
+
+
+ 23 A N N UA L R E P O R T 2 0 2 5 A N N UA L R E P O R T 2 0 2 5 24
+----
+Statement of Financial Position
+AS AT DECEMBER 31, 2025
+ (Rupees in ‘000)
+ Note
+ 2025 2024
+ASSETS
+
+
+Cash and balances with treasury banks 6 9,632,990 9,210,303
+Balances with other banks 7 818,147 1,367,511
+Lendings to financial institutions 8 1,499,983 -
+Investments 9 117,361,510 100,275,430
+Advances 10 60,610,403 56,069,867
+Property and equipment 11 2,229,667 1,845,461
+Right-of-use assets 12 2,927,444 1,655,791
+Intangible assets 13 740,038 762,823
+Deferred tax assets 14 3,129,793 3,366,502
+Other assets 15 7,490,803 7,932,301
+Total Assets 206,440,778 182,485,989
+
+
+LIABILITIES
+
+
+Bills payable 16 2,410,501 1,791,194
+Borrowings 17 52,206,853 42,474,223
+Deposits and other accounts 18 118,926,707 107,141,793
+Lease liabilities 19 3,206,861 1,892,718
+Subordinated debt 20 4,991,000 4,993,000
+Deferred tax liabilities - -
+Other liabilities 21 5,898,574 6,967,875
+Total liabilities 187,640,496 165,260,803
+NET ASSETS 18,800,282 17,225,186
+
+
+REPRESENTED BY:
+
+
+Share capital 22 10,082,387 10,082,387
+Reserves 3,262,294 3,116,844
+Surplus / (deficit) on revaluation of assets 23 381,258 (24,309)
+Unappropriated profit 5,074,343 4,050,264
+ 18,800,282 17,225,186
+
+
+CONTINGENCIES AND COMMITMENTS 24
+
+
+The annexed notes 1 to 47 and Annexures I and II form an integral part of these financial statements.
+
+
+
+
+ Chief Financial Officer President & Chief Executive Officer Director Director Chairman
+
+59 A N N UA L R E P O R T 2 0 2 5
+----
+6. CASH AND BALANCES WITH TREASURY BANKS
+ (Rupees in ‘000)
+ Note
+ 2019
+ 2025 2024
+
+ In hand
+ Local currency 1,380,915 903,932
+ Foreign currencies 462,116 481,535
+
+ 1,843,031 1,385,467
+ With State Bank of Pakistan in
+ Local currency current account 6.1 4,725,389 4,970,885
+ Foreign currency current account 6.2 920,204 851,249
+ Foreign currency deposit account 6.3 2,137,439 2,002,634
+
+ 7,783,032 7,824,768
+ With National Bank of Pakistan in
+ Local currency current account 9,895 -
+
+ National Prize Bonds - 68
+
+ 9,635,958 9,210,303
+
+ Less: Credit loss allowance held against cash and balances
+ with treasury banks (2,968) -
+ Cash and balances with treasury banks - net of credit loss
+ allowance 9,632,990 9,210,303
+
+
+
+
+ 6.1 The local currency current account is maintained with the State Bank of Pakistan (SBP) as per the requirements of Section 22 of the Banking
+ Companies Ordinance, 1962. This section requires banking companies to maintain a local currency cash reserve in current account opened
+ with the SBP at a sum not less than such percentage of its time and demand liabilities in Pakistan as may be prescribed by the SBP.
+
+ 6.2 These represent local currency current account maintained under the cash reserve requirement of the SBP.
+
+ 6.3 These balances include foreign currency deposit account maintained under the special cash reserve of the SBP. Profit rates on these deposits
+ are fixed by the SBP on a monthly basis. These deposits carry interest rate ranging from 2.86% to 3.35% (2024: 3.53% to 4.35%) per annum.
+
+
+
+
+ 7. BALANCES WITH OTHER BANKS
+ (Rupees in ‘000)
+ Note
+ 2025
+ 2019 2024
+ In Pakistan
+ In current accounts 8,406 11,517
+ In deposit accounts 7.1 25 25
+
+ 8,431 11,542
+
+ Outside Pakistan
+ In current accounts 7.2 809,725 1,358,211
+
+ 818,156 1,369,753
+
+ Less: Credit loss allowance held against balances with other banks (9) (2,242)
+
+ Balances with other banks - net of credit loss allowance 818,147 1,367,511
+
+
+ 7.1 These carry mark-up at the rate of 9% (2024: 13.75%) per annum.
+
+ 7.2 The above amount includes balance with Saudi National Bank (a related party) amounting to Rs. 78.011 million (2024: Rs. 115.151 million)
+
+
+
+
+77 A N N UA L R E P O R T 2 0 2 5
+----
+11.3 Disposal of fixed assets
+
+ The details of disposals of assets whose book value exceed five hundred thousand rupees are given in Annexure "II".
+
+ Information relating to sale of fixed assets (otherwise than through regular auction) made to the chief executive officer, a director, an
+ executive or a shareholder holding not less than ten percent of the voting shares of the Bank or any related party as required by the SBP's
+ BSD Circular No. 4 dated February 17, 2006 is also given in Annexure "II".
+
+
+ (Rupees in ‘000)
+ 2019
+ 2025 2024
+
+11.4 The cost of fully depreciated assets that are still in use:
+
+
+
+ Building on land 89,154 89,154
+ Electrical, office and computer equipments 716,033 675,320
+ Furniture and fixtures 348,030 356,000
+ Vehicles 58,643 20,037
+
+ 1,211,860 1,140,511
+
+12 RIGHT-OF-USE ASSETS
+ (Rupees in ‘000)
+ Note 2025 2024
+ Buildings Buildings
+ At January 1
+ Cost 3,038,727 2,327,610
+ Accumulated Depreciation (1,382,936) (1,072,272)
+
+ Net Carrying amount at January 1 1,655,791 1,255,338
+
+
+
+ Additions during the year 12.1 1,719,657 806,757
+ Deletions during the year (51,245) (95,640)
+ Depreciation charge for the year (396,759) (310,664)
+
+ Closing net carrying amount 2,927,444 1,655,791
+
+
+12.1 The additions during the year includes stamp duties paid for registration of leases amounting to Rs 16.924 million. These stamp duties have
+ been capitalised in Right-Of-Use-Asset as an initial direct cost.
+
+
+
+
+ A N N UA L R E P O R T 2 0 2 5 86
+----
+15.1 This includes:
+
+a) an amount of Rs. 32.389 million (December 31, 2024: Rs. 32.389 million) receivable from InterAsia Leasing Limited. In 1979, Bankers equity
+ was established by State bank of Pakistan along with 5 Commercial banks. In 1999 Samba Bank Limited (Formerly known as Crescent
+ Commercial Bank) Borrowed Rs 32.389 Million. Money received from Banker's equity was ultimately given as loan to Interasia lease Company
+ which is long standing amount which is yet to received however, bank has recognized a provision of 10 Million to date and the remaining Rs
+ 22 M is recorded in note 17.
+
+b) an amount of Rs. 1.847 million (December 31, 2024: Rs.1. 847 million) receivable from Saudi National Bank - a related party.
+ (Rupees in ‘000)
+ 2019
+ 2025 2024
+15.2 Provision held against other assets
+
+ Fee, commission and other receivables 76,352 76,352
+ Fraud and forgery 68,140 68,140
+
+ 144,492 144,492
+
+15.2.1 Movement in credit loss allowance held held against other assets
+
+ Opening balance 144,492 147,385
+ Write-off during the year - (2,893)
+
+ Closing balance 144,492 144,492
+
+
+15.3 The Bank holds various properties in its name which were transferred by operation of law. As per master agreement dated October 22,
+ 2002 signed between M/s Mashreq Bank PSC. (UAE), M/s Crescent Investment Bank Limited and M/s International Housing Finance Limited,
+ these properties were decreed in favor of M/s Mashreq Bank PSC and are held by the Bank as an agent of M/s Mashreq Bank PSC being pass
+ through facilities. Any amount realized on disposal of these properties is to be remitted to Mashreq Bank PSC therefore not recorded in
+ these financial statement.
+
+
+ (Rupees in ‘000)
+ Note 2019
+ 2025 2024
+16. BILLS PAYABLE
+
+ In Pakistan 2,410,501) 1,791,194
+
+17. BORROWINGS
+
+ Secured
+ Borrowings from the State Bank of Pakistan
+ Export Refinance Scheme 2,231,439 3,014,944
+ Long Term Financing Facility 1,261,285 1,915,146
+ Financing Facility for Renewable Energy 121,001 140,505
+ Temporary Economic Refinance Facility 1,645,299 2,566,534
+ Refinancing Facility for Modernization of (SMEs) 44 222
+ Refinance and Credit Guarantee Scheme for Women Entrepreneurs 9,525 8,392
+ Working capital Refinance scheme 195,000 160,000
+ Repurchase agreement borrowings 42,720,924 -
+
+ 17.1 48,184,517 7,805,743
+ Repurchase agreement borrowings 1,000,000 12,700,824
+ Total secured 17.1 49,184,517 20,506,567
+
+ Unsecured
+ Call borrowings 17.1 3,000,000 -
+ Bai muajjal borrowing - 21,945,320
+ Bankers Equity Limited (under liquidation) 17.2 22,336 22,336
+ Total unsecured 3,022,336 21,967,656
+ 52,206,853 42,474,223
+
+
+
+
+89 A N N UA L R E P O R T 2 0 2 5
+----
+(Rupees in ‘000)
+ Note 2019
+ 2025 2024
+23 SURPLUS / (DEFECIT) ON REVALUATION OF ASSETS
+
+ Surplus / (deficit) on revaluation of:
+ - Securities measured at FVOCI-Debt 9.1 779,295 (432,063)
+ - Securities measured at FVOCI-Equity 14,992 381,419
+ 794,287 (50,644)
+ Deferred tax on surplus / (deficit) on revaluation of:
+ - Securities measured at FVOCI-Debt 14 (405,233) 224,673
+ - Securities measured at FVOCI-Equity (7,796) (198,338)
+ (413,029) 26,335
+ 381,258 (24,309)
+24 CONTINGENCIES AND COMMITMENTS
+
+ - Guarantees 24.1 8,224,308 6,847,506
+ - Commitments 24.2 245,472,890 150,681,222
+ - Other contingent liabilities 24.3 12,086,011 4,933,875
+ 265,783,209 162,462,603
+24.1 Guarantees
+
+ Financial guarantees 1,312,299 1,446,194
+ Performance guarantees 5,997,759 4,600,137
+ Other guarantees 914,250 801,175
+ 8,224,308 6,847,506
+24.2 Commitments
+
+ Documentary credits and short-term trade-related transactions
+ - letters of credit 3,392,984 2,330,188
+ - forward foreign exchange contracts 24.2.1 197,666,286 135,308,098
+ - forward government securities /equity transactions 24.2.2 44,132,756 12,928,546
+ 241,799,042 148,236,644
+ Commitments for acquisition of:
+ - operating property and equipments 145,477 62,454
+ - intangible assets 135,387 51,936
+ 280,864 114,390
+ 245,472,890 150,681,222
+24.2.1 Commitments in respect of forward foreign exchange contracts
+
+ Purchase 104,017,918 70,783,278
+ Sale 93,648,368 64,524,820
+ 197,666,286 135,308,098
+24.2.2 Commitments in respect of forward government
+ Securities / equity transactions
+ Purchase 43,894,089 12,710,486
+ Sale 238,667 218,060
+ 44,132,756 12,928,546
+24.3 Other contingent liabilities
+
+ Contingencies in respect of taxation 24.3.1 1,601,544 1,601,544
+ Claims against the Bank not acknowledged as debt 24.3.2 10,484,467 3,332,331
+ 12,086,011 4,933,875
+
+
+
+
+ A N N UA L R E P O R T 2 0 2 5 94
+----
+41 SEGMENT INFORMATION
+
+41.1 Segment Details with respect to Business Activities
+
+ (Rupees in ‘000)
+
+ 2025
+
+ Wholesale Retail Global Inter Segment
+ Total
+ Banking Banking Markets Allocation
+
+
+ Statement of Profit and loss account
+ Net mark-up / return / profit 2,490,794 (4,554,920) 7,657,467 - 5,593,341
+ Inter segment revenue - net (833,828) 7,587,517 (6,753,690) - -
+ Non mark-up / return / interest income 340,351 416,555 1,371,461 - 2,128,367
+ Total income 1,997,317 3,449,152 2,275,239 - 7,721,708
+
+
+ Segment direct expenses (388,083) (2,316,864) (197,646) (2,619,743) (5,522,337)
+ Inter segment expense allocation (1,081,360) (1,237,112) (301,270) 2,619,743 -
+ Total expenses (1,469,443) (3,553,977) (498,917) - (5,522,337)
+ Credit loss allowance (517,068) (53,350) (73,136) - (643,554)
+
+
+ Profit before tax 10,806 (158,174) 1,703,186 - 1,555,817
+
+
+ Statement of Financial Position
+ Cash and bank balances - 1,853,268 8,597,869 - 10,451,137
+ Investments - - 117,361,510 - 117,361,510
+ Net inter segment lending - 72,494,656 - (72,494,656) -
+ Lendings to financial institutions - - 1,499,983 - 1,499,983
+ Advances - performing 54,180,297 5,696,275 172,406 - 60,048,979
+ Advances - non-performing 452,431 108,993 - - 561,424
+ Others 830,177 791,324 14,896,243 - 16,517,745
+
+
+ Total Assets 55,462,906 80,944,517 142,528,011 (72,494,656) 206,440,778
+
+
+
+ Borrowings 5,463,595 - 46,743,258 - 52,206,853
+ Deposits and other accounts 40,055,275 77,784,574 1,086,858 - 118,926,707
+ Subordinated debt - - 4,991,000 - 4,991,000
+ Net inter segment borrowing 9,495,249 - 62,999,407 (72,494,656) -
+ Others 448,787 3,159,943 7,907,206 - 11,515,936
+ Total liabilities 55,462,906 80,944,517 123,727,729 (72,494,656) 187,640,496
+ Equity - - 18,800,282 - 18,800,282
+
+
+ Total equity and liabilities 55,462,906 80,944,517 142,528,011 (72,494,656) 206,440,778
+
+
+ Contingencies and commitments 23,984,167 - 241,799,042 - 265,783,209
+
+
+
+
+ A N N UA L R E P O R T 2 0 2 5 106
+----
+(Rupees in ‘000)
+
+ 2024
+
+ Wholesale Retail Global Inter
+ Total
+ Banking Banking Markets Segment
+
+ Statement of Profit and loss account
+ Net mark-up / return / profit 3,581,852 (7,954,274) 11,698,186 - 7,325,764
+ Inter segment revenue - net (693,514) 11,596,253 (10,902,739) - -
+ Non mark-up / return / interest income 487,505 307,207 892,457 - 1,687,169
+ Total income 3,375,843 3,949,186 1,687,904 - 9,012,933
+
+
+ Segment direct expenses (477,646) (1,896,376) (195,150) (3,136,092) (5,705,264)
+ Inter segment expense allocation (1,288,723) (1,528,690) (318,679) 3,136,092 -
+ Total expenses (1,766,369) (3,425,066) (513,829) - (5,705,264)
+ Credit loss allowance (1,782,937) (1,905) 26,897 - (1,757,945)
+
+
+ Profit before tax (173,463) 522,215 1,200,972 - 1,549,724
+
+
+ Statement of Financial Position
+ Cash and bank balances - 1,385,950 9,191,864 - 10,577,814
+ Investments - - 100,275,430 - 100,275,430
+ Net inter segment lending - 74,230,365 - (74,230,365) -
+ Lendings to financial institutions - - - - -
+ Advances - performing 50,291,986 5,253,735 178,606 - 55,724,327
+ Advances - non-performing 252,177 93,363 - - 345,540
+ Others 1,300,351 512,505 13,750,022 - 15,562,878
+
+
+ Total Assets 51,844,514 81,475,918 123,395,922 (74,230,365) 182,485,989
+
+
+ Borrowings 7,805,742 - 34,668,481 - 42,474,223
+ Deposits and other accounts 27,973,973 78,057,604 1,110,216 - 107,141,793
+ Subordinated debt - - 4,993,000 - 4,993,000
+ Net inter segment borrowing 15,654,821 - 58,575,544 (74,230,365) -
+ Others 409,978 3,418,314 6,823,495 - 10,651,787
+ Total liabilities 51,844,514 81,475,918 106,170,736 (74,230,365) 165,260,803
+ Equity - - 17,225,186 - 17,225,186
+
+
+ Total equity and liabilities 51,844,514 81,475,918 123,395,922 (74,230,365) 182,485,989
+
+
+ Contingencies and commitments 13,540,714 - 148,921,889 - 162,462,603
+
+ 41.2 Segment details with respect to geographical locations
+
+ The Bank does not have any overseas operations, therefore its entire geographical dispersion arises inside Pakistan.
+
+ 42 TRUST ACTIVITIES
+
+ The Bank commonly acts as a trustee and in other fiduciary capacity that result in the holding or placing of assets on behalf of individuals,
+ trust, retirement benefit plans and other institutions. These are not assets of the Bank and, therefore, are not included in the statement of
+ financial position.
+ (Rupees in ‘000)
+ 2025 20182024
+ Securities Held (Face Value)
+ Market Pakistan Market Pakistan
+ Category Investment
+ Treasury Sukuks Total Treasury Investment Total
+ Bonds (Fixed Bonds (Fixed)
+ Bills & Floating) Bills
+ Corporate 6,686,640 - - 6,686,640 - - -
+ Employee Funds - 442,000 - 442,000 360,000 475,000 835,000
+ Individuals 1,437,435 326,700 46,200 1,810,335 190,380 490,700 681,080
+
+ 8,124,075 768,700 46,200 8,938,975 550,380 965,700 1,516,080
+
+
+
+
+107 A N N UA L R E P O R T 2 0 2 5
+----
+43 RELATED PARTY TRANSACTIONS
+
+ The Bank has related party relationships with its holding company, employee contribution plan, its directors and key management personnel.
+
+ The Banks enters into transactions with related parties in the ordinary course of business and on substantially the same terms as for
+ comparable transactions with person of similar standing. Contributions to and accruals in respect of staff retirement benefits and other
+ benefit plans are made in accordance with the terms of the contribution plan. Remuneration to the executives / officers is determined in
+ accordance with the terms of their appointment.
+
+ Contributions to the contributory provident fund scheme are made in accordance with the terms of the contribution plan. Remuneration to
+ the Chief Executive Officer, directors and key management personnel are disclosed in note 39 to these financial statements and are determined
+ in accordance with the terms of their appointment.
+
+ Key management personnel are those persons having authority and responsibility for planning, directing and controlling the activities of
+ the Bank. The Bank considers all members of its executive team, including the Chief Executive Officer to be key management personnel.
+
+43.1 Details of transactions with related parties are given below:
+
+ (Rupees in ‘000)
+ 2025 2024
+ Key Other Key Other
+ Parent Directors Management related Parent Directors Management related
+ personnel parties personnel parties
+ Balances with other banks
+ In current accounts 78,011 - - - 115,150 - - -
+ Advances
+ Opening balance - - 246,098 - - - 231,811 -
+ Addition during the year - - 14,439 - - - 109,728 -
+ Repaid during the year - - (134,831) - - - (95,441) -
+ Closing balance - - 125,706 - - - 246,098 -
+
+ Credit loss allowance held against advances - - (879) - - - (361) -
+
+ Other Assets
+ Other receivable 1,847 - - - 1,847 - - -
+ Mark to market gain on forward
+ foreign exchange contracts - - - - 262 - - -
+ 1,847 - - - 2,109 - - -
+
+ Other Liabilities
+ Mark-up payable - 24 65 572 - 13 111 401
+ Mark to market loss on foreign
+ exchange contracts - - - - 290 - - -
+ - 24 65 572 290 13 111 401
+
+ Deposits and other accounts
+ Opening balance 1,076,543 1,544 23,396 42,774 1,077,263 5,128 37,269 37,793
+ Received during the year 10,498 13,277 2,986,078 1,559,525 5,420 18,826 705,686 848,304
+ Withdrawn during the year (10,506) (11,200) (2,986,847) (1,423,896) (6,140) (22,410) (719,559) (843,323)
+ Closing balance 1,076,535 3,621 22,627 178,403 1,076,543 1,544 23,396 42,774
+
+ Contingencies and Commitments
+ Forward foreign exchange contracts
+ (Notional) - outstanding - - - - 812,404 - - -
+
+ Income
+ Mark-up / return / interest earned - - 11,817 - - - 12,609 -
+
+ Expense
+ Mark-up / return / interest paid - 24 65 572 - 925 4,050 11,074
+ Remuneration and benefits - - 424,643 - - - 424,900 -
+ Directors fee - 45,600 - - - 58,560 - -
+ Insurance premium paid - - 2,869 - - - 3,007
+ Insurance claims settled - - 770 - - - 1,277
+ - 45,624 428,347 572 - 59,485 433,234 11,074
+
+
+
+
+ A N N UA L R E P O R T 2 0 2 5 108
+----
+(Rupees in ‘000)
+ Credit risk by public / private sector Gross advances Non-performing advances Credit loss allowance held
+ 2025 2024 2025 2024 2025 2024
+ Public / Government - - - - - -
+ Private 71,303,674 66,121,139 10,778,074 9,921,045 10,693,271 10,051,272
+ 71,303,674 66,121,139 10,778,074 9,921,045 10,693,271 10,051,272
+
+
+45.1.4 Contingencies and Commitments
+ (Rupees in ‘000)
+ Credit risk by industry sector 2025 2024
+
+ Financial 242,011,514 148,229,978
+ Manufacturing 2,399,835 1,331,631
+ Textile 2,262,952 1,553,188
+ Insurance 1,733,243 963,795
+ Oil Marketing and Refinery 1,000,720 458
+ Services 681,684 829,679
+ Chemical, lubricants and pharmaceuticals 601,687 458,176
+ Construction 498,578 274,309
+ Electronics and electrical appliances 447,194 454,676
+ Cement 366,531 346,021
+ Power (electricity), gas, water and sanitary 300,000 -
+ Agriculture, forestry, hunting and fishing 234,670 13,370
+ Transport, storage and communication 148,232 2,249
+ Automobile and transportation equipment 13,741 96,237
+ Sugar 10,000 10,000
+ Wholesale and retail trade 1,098 29,582
+ Paper and allied - 69,717
+ Others 13,071,530 7,799,537
+
+ 265,783,209 162,462,603
+
+
+ Credit risk by public / private sector
+
+ Private 265,783,209 162,462,603
+
+
+
+45.1.5 Concentration of Advances
+
+45.1.5.1 The Bank's top 10 exposures on the basis of total (funded and non-funded exposures), aggregated to Rs.11,054.001 million (2024: Rs.10,105.972
+ million) and are as following:
+ (Rupees in ‘000)
+
+ 2025 2024
+ Funded 7,258,386 8,886,223
+ Non Funded 3,795,615 1,219,749
+ Total Exposure 11,054,001 10,105,972
+
+
+
+45.1.5.2 The sanctioned limits against these top 10 exposures aggregated to Rs. 20,322.365 million (2024: Rs.11,977.064 million).
+
+45.1.5.3 This includes non-performing loans of Rs.1.136 million (2024:Rs.1.973). Credit loss allowance maintained against these loans is Rs.1.136 million
+ (2024: Rs.1.973)
+
+45.1.5.4 For the purpose of this note, exposure means outstanding funded facilities and utilised non-funded facilities and trade acceptances as at
+ the reporting date.
+
+
+
+
+ A N N UA L R E P O R T 2 0 2 5 114
+----
+Category of Shareholding
+As At December 31, 2025
+
+ S. No. Shareholding Number of Shareholders Number of Shares %
+
+ 1 Directors, Chief Executive Officer, and their spouse and minor children 3 102,000 0.01
+ 2 Associated Companies, Undertakings and related Parties 1 852,040,531 84.51
+ 3 NIT and ICP 2 25,297 0.00
+ 4 Banks, Development Financial Institutions, Non Banking Financial
+ Institutions 20 33,852 0.00
+ 5 Insurance Companies 4 1,291 0.00
+ 6 Modarabas and Mutual Funds 25 17,945,562 1.78
+ 7 Share holders holding 10% 1 852,040,531 84.51
+ 8 General Public :
+ a. local 5,731 80,351,426 7.97
+ b. Foreign 1 196 0.00
+ 9 Others 111 57,738,493 5.73
+
+
+ Total (excluding shareholders holding 10%) 5,898 1,008,238,648 100.00
+
+
+
+
+Additional Disclosure on Board of Directors under Revised Guidelines
+on Remuneration Practices
+ Date of Joining Status of Director (Executive, Member of Board
+ S. No. Name of Directors Other Directorships
+ the Board Non-Executive, Independent) Committee
+
+ 1 Mr. Mustafa Ilyas 21-Oct-22 Chairman / Non-Executive • Board Nomination & None
+ Director Remuneration Committee
+
+ • Board Audit Committee
+ 2 Mr. Fahad Ali AlHunaiti 17-Apr-25 Non-Executive Director • Board Risk Committee • Pillars Holding - Saudi Arabia
+ • Board IT Committee • Beyond Pharma - Saudi Arabia
+ • Board Executive Committee
+ 3 Mr. Mazen Ali AlDhabi 17-Apr-25 Non-Executive Director • Board Audit Committee • Abu Nayyan Holding Company – Saudi Arabia
+ • Board IT Committee
+ • Board Executive Committee
+
+ 4 Ms. Kholood Khalid Al-Khelaiwi 30-Oct-23 Non-Executive Director • Board Nomination & None
+ Remuneration Committee
+
+
+ • Board Audit Committee • Kot Addu Power Company Limited - Pakistan
+ 5 Hafiz Mohammad Yousaf 20-Aug-19 Independent Director • Board Nomination & • Pakistan Security Printing Corporation - Pakistan
+ Remuneration Committee • Security Papers Limited - Pakistan
+ • Board Level-Gevernance Committee • SICPA Pakistan (Pvt.) Limited - Pakistan
+ 6 Ms. Zeeba Ansar 16-Jun-21 Independent Director • Board Risk Committee • Cherat Cement Company Limited - Pakistan
+ • Board IT Committee • Gul Ahmed Textile Mills Limited - Pakistan
+ • Lucky Investments Limited - Pakistan
+ • Lucky Electric Power Company Limited - Pakistan
+ • YB Pakistan Limited - Pakistan
+
+ Mr. Shafqaat Ahmed 17-Apr-25 Independent Director • Board Risk Committee • Gharibwal Cement Limited - Pakistan
+ 7 • Board IT Committee • Security Papers Limited - Pakistan
+ • Board Level-Gevernance Committee
+ • Board Executive Committee
+
+ President & CEO / Executive • Board Risk Committee None
+ 8 Mr. Rashid Jahangir 22-May-25 • Board Level-Gevernance Committee
+ Director
+
+
+
+
+ A N N UA L R E P O R T 2 0 2 5 134
+----
+Information as required under Code of Corporate Governance
+ AS AT DECEMBER 31, 2025
+
+
+ Number of
+ Shareholders' category %
+ shares held
+
+
+ i. Associated Companies, Undertakings and Related Parties
+ THE SAUDI NATIONAL BANK 852,040,531 84.51
+
+ ii. Mutual Funds
+ M/S. ASIAN STOCKS FUND LIMITED 99 0.00
+ M/S. SAFEWAY FUND LIMITED 263 0.00
+ CDC - TRUSTEE HBL INVESTMENT FUND 317,604 0.03
+ CDC - TRUSTEE HBL GROWTH FUND 1,018,548 0.10
+ CDC - TRUSTEE AKD OPPORTUNITY FUND 100,000 0.01
+ CDC - TRUSTEE HBL - STOCK FUND 7,800,000 0.77
+ CDC - TRUSTEE HBL MULTI - ASSET FUND 100,000 0.01
+ CDC - TRUSTEE HBL EQUITY FUND 6,659,509 0.66
+ CDC - TRUSTEE HBL PF EQUITY SUB FUND 250,000 0.02
+ CDC - TRUSTEE NATIONAL INVESTMENT (UNIT) TRUST 1,385,804 0.14
+ CDC - TRUSTEE GOLDEN ARROW STOCK FUND 300,948 0.03
+
+ iii. Directors, CEO and Their Spouse(s) and minor children
+ SHAFQAAT AHMED 500 0.00
+ SOHAIL ANSAR / ZEEBA ANSAR 1,000 0.00
+ HAFIZ MOHAMMAD YOUSAF 100,500 0.01
+
+ iv. Executives* 75,500 0.01
+
+ v. Public Sector Companies and Corporations - -
+
+ vi. Banks, Development Financial Institutions, Non-Banking Financial Institutions,
+ Insurance Companies, Takaful, Modaraba and Pension Funds 670,462 0.07
+
+ vii. NIT & ICP 25,297 0.00
+
+ viii. General Public
+ a. Local 80,275,926 7.96
+ b. Foreign 196 0.00
+
+
+
+ ix. Others 57,115,961 5.66
+
+ 1,008,238,648 100.00
+
+ x. Shareholders Holding five percent or more Voting Rights in the Listed Company
+
+ THE SAUDI NATIONAL BANK 852,040,531 84.51
+
+ During the year, No trade in shares of the Bank was carried out by the Directors, CEO, CFO, Company Secretary and other
+ executives or their spouses and minor children, except, Hafiz Mohammad Yousaf, Independent Director, sold 900,000 shares
+ of the bank, and Mr. Shafqaat Ahmed, Independent Director, purchased 500 shares of the bank.
+
+ *Executives of the Bank
+ Employees from the cadre of Vice President ("VP") and above are determined as "Executive".
+
+
+135 A N N UA L R E P O R T 2 0 2 5

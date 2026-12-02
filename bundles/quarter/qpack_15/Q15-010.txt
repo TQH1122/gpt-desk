@@ -1,0 +1,41 @@
+Label: Q15-010
+
+FILE r.pdf pages=68 ocr=False consolidated_statements=True
+===== PLC page 40 =====
+ 38   Service Global Footwear Limited
+Consolidated Condensed Interim Statement of Profit or Loss (Un-audited)
+For the half year ended June 30, 2026
+   (Un-audited)   (Un-audited)
+   HALF YEAR ENDED   QUARTER ENDED
+   June   June   June   June
+   Note   30, 2026   30, 2025   30, 2026   30, 2025
+   (Rupees in thousand)
+Revenue   9   8,132,849   9,569,456   4,117,136   4,758,514
+Cost of sales   10   (6,323,705)   (7,731,770)   (3,065,976)   (3,761,160)
+Gross profit   1,809,144   1,837,686   1,051,160   997,354
+Distribution cost   (805,332)   (954,520)   (407,611)   (499,226)
+Administrative expenses   (451,057)   (429,523)   (234,663)   (228,512)
+Other expenses   (269,538)   (49,148)   (197,230)   (42,262)
+   (1,525,927)   (1,433,191)   (839,504)   (770,000)
+   283,217   404,495   211,656   227,354
+Other Income   149,239   130,794   85,549   56,910
+Profit from operations   432,456   535,289   297,205   284,264
+Finance cost   (194,082)   (265,832)   (96,047)   (111,904)
+   238,374   269,457   201,158   172,360
+Share of profit  of equity accounted
+investee - net of taxation   2,229,001   1,164,964   1,553,647   1,010,561
+Profit before taxation and levy   2,467,375   1,434,421   1,754,805   1,182,921
+Levy   (44,401)   (41,384)   (10,672)   936
+Profit before taxation   2,422,974   1,393,037   1,744,133   1,183,857
+Taxation   44,650   (251,996)   236,324   (164,826)
+Profit after taxation   2,467,624   1,141,041   1,980,457   1,019,031
+Share of profit attributable to:
+Equity holders of the holding company   2,467,624   1,141,041   1,980,457   1,019,031
+Non-controlling interest   -   -   -   -
+   2,467,624   1,141,041   1,980,457   1,019,031
+EARNINGS PER SHARE - BASIC (RUPEES)   11.95   5.54   9.59   4.95
+EARNINGS PER SHARE - DILUTED (RUPEES)   11.87   5.50   9.53   4.91
+The annexed notes form an integral part of these consolidated condensed interim financial statements.
+   Hassan Javed   Arif Saeed   Usman Liaqat
+   (Chief Executive)   (Director)   (Chief Financial Officer)
+

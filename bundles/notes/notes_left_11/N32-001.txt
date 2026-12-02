@@ -1,0 +1,495 @@
+Label: N32-001
+Company: Agriauto Industries Limited
+Report year (YEAR): 2025
+
+UNCONSOLIDATED STATEMENT OF FINANCIAL POSITION UNCONSOLIDATED STATEMENT OF PROFIT OR LOSS
+AS AT JUNE 30, 2025 FOR THE YEAR ENDED JUNE 30, 2025
+ 2025 2024 2025 2024
+ASSETS
+ Note -----(Rupees in ‘000)----- Note -----(Rupees in ‘000)-----
+Non-Current Assets
+Property, plant and equipment 4 1,695,011 1,789,153 Turnover - net 25 7,762,170 5,927,227
+Right-of-use assets 5 7,570 2,376 Cost of sales 26 (7,404,776) (5,719,402)
+Intangible assets 6 19,728 33,615 Gross profit 357,394 207,825
+Long-term investment 7 1,144,006 1,144,006
+Long-term deposits 8 11,265 11,022
+ Distribution and marketing expenses 27 (172,584) (129,330)
+Deferred taxation - net 9 187,390 149,398
+ 3,064,970 3,129,570 Administrative expenses 28 (318,367) (261,250)
+Current Assets (490,951) (390,580)
+Stores, spares and loose tools 10 127,056 119,939 Operating loss (133,557) (182,755)
+Stock-in-trade 11 2,158,766 1,518,452
+Trade debts - unsecured 12 894,907 803,121
+ Other expenses 29 (35,655) (3,356)
+Advances, deposits, prepayments and other receivables 13 365,808 294,652
+Short-term investments 14 38,282 39,526 Other income 30 420,398 32,543
+Sales tax receivable 7,906 - Finance costs 31 (153,815) (113,590)
+Taxation - net 398,654 344,690 230,928 (84,403)
+Cash and bank balances 15 39,785 131,038 Profit / (loss) before levies and income tax 97,371 (267,158)
+ 4,031,164 3,251,418
+TOTAL ASSETS 7,096,134 6,380,988
+ Levies (minimum tax and final tax) 32 (96,416) (74,050)
+EQUITY AND LIABILITIES
+ Profit / (loss) before income tax 955 (341,208)
+Share Capital and Reserves
+Authorised capital Taxation 33 98,020 65,490
+ 40,000,000 (2024: 40,000,000) ordinary shares of Rs. 5/- each 200,000 200,000
+
+Issued, subscribed and paid-up capital 16 180,000 180,000 Profit / (loss) after taxation for the year 98,975 (275,718)
+Reserves 4,120,181 4,021,206
+ 4,300,181 4,201,206 -------- (Rupees) --------
+Non-Current Liabilities Earning / (loss) per share – basic and diluted 34 2.75 (7.66)
+Lease liabilities 17 4,936 1,906
+Long-term financings - secured 18 219,445 294,418
+Deferred income 19 12,948 15,199 The annexed notes from 1 to 50 form an integral part of these unconsolidated financial statements.
+ 237,329 311,523
+Current Liabilities
+Trade and other payables 20 1,499,252 1,234,528
+Current maturity of lease liabilities 17 3,476 574
+Current maturity of long-term financing 18 87,000 83,615
+Current maturity of deferred income 19 2,251 2,259
+Sales tax payable - 45,186
+Warranty obligations 21 130,730 126,762
+Unpaid dividend 22 - 3,819
+Unclaimed dividend 22 33,701 30,113
+Short-term finances - secured 23 802,214 341,403
+ 2,558,624 1,868,259
+CONTINGENCIES AND COMMITMENTS 24
+
+TOTAL EQUITY AND LIABILITIES 7,096,134 6,380,988
+
+The annexed notes from 1 to 50 form an integral part of these unconsolidated financial statements.
+
+
+
+
+ DIRECTOR CHIEF EXECUTIVE CHIEF FINANCIAL OFFICER DIRECTOR CHIEF EXECUTIVE CHIEF FINANCIAL OFFICER
+
+
+76 Agriauto Industries Limited Annual Report 2025 77
+----
+NOTES TO THE UNCONSOLIDATED FINANCIAL STATEMENTS NOTES TO THE UNCONSOLIDATED FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2025 FOR THE YEAR ENDED JUNE 30, 2025
+21.2 This represents Company's best estimate of the amount required to be paid / settled to cover the 23.3 This represents short-term financing facility (Murabaha) obtained from an Islamic bank for financing
+ potential warranty claims based on the historical experience. the working capital requirements of the Company. The facility has a total limit of Rs. 250 million (2024:
+ Nil). These carry mark-up at the rate of matching tenure KIBOR + 0.17% per annum. The facility can be
+22 UNPAID DIVIDEND AND UNCLAIMED DIVIDEND drawn and settled in tranches with maximum tenure of 180 days. The current drawn amount is
+ payable by December 10, 2025. The facility is secured by way of first joint pari passu hypothecation
+ The Company has opened separate bank accounts for unclaimed / unpaid dividends as required charge over present and future stock-in-trade and trade debts of the Company with 25% margin. As
+ under the provision of section 244 of the Act and the required amounts have been transferred in such at June 30, 2025, the unutilised portion of the facility is Rs. 159.91 million (2024: Nil).
+ accounts accordingly.
+ 2025 2024 24 CONTINGENCIES AND COMMITMENTS
+ Note -----(Rupees in ‘000)-----
+ 24.1 Contingencies
+23 SHORT-TERM FINANCES - SECURED
+ 24.1.1 Income tax related contingencies are disclosed in note 33.4.
+ Conventional
+ 2025 2024
+ Running finance facility 547,155 202,592
+ Accrued interest thereon 19,758 23,130 Note -----(Rupees in ‘000)-----
+ 23.1 566,913 225,722 24.2 Commitments
+ Islamic
+ Musawamah 143,237 59,361 Outstanding bank guarantees 24.2.2 & 24.2.3 359,424 273,424
+ Accrued profit thereon 1,507 300
+ 23.2 144,744 59,661
+ 24.2.2 This includes bank guarantees amounting to Rs. 200 million (2024: Rs. 114 million) obtained from Habib
+ Metropolitan Bank Limited - associated company.
+ Import Murabaha 90,086 -
+ Accrued profit thereon 471 -
+ 24.2.3 This also includes bank guarantees amounting to Rs. 6.89 million (2024: Rs. 6.89 million) issued to the
+ 23.3 90,557 -
+ Collector of Customs in respect of custom duty.
+ Tijarah - 54,000
+ 24.2.4 Commitments in respect of outstanding letters of credit for raw material amounts to Rs. 317.35 million
+ Accrued profit thereon - 2,020
+ (2024: Rs. 1,000.83 million), out of which Rs. 41.70 million (2024: Rs. 417 million) is outstanding with Habib
+ - 56,020
+ Metropolitan Bank Limited - associated company as at June 30, 2025.
+ 802,214 341,403
+ 24.2.5 Commitments in respect of outstanding letters of credit for capital expenditure amounts to Rs. 33.65
+23.1 This represents short-term running finance obtained from various commercial banks including short million (2024: Rs. 2.74 million), out of which Rs. 3.28 million (2024: Rs. 2.08 million) is outstanding with
+ term running finance amounting to Rs. 112.99 million (2024: Rs. 3.38 million) availed from Habib Habib Metropolitan Bank Limited - associated company as at June 30, 2025.
+ Metropolitan Bank Limited - associated company. The total facility limit amounts to Rs. 1,190 million
+ (2024: Rs. 1,240 million). The rate of mark-up on these finances ranges from 1 month to 3 months KIBOR 2025 2024
+ plus spreads varying from 0.2% to 0.75% (2024: 1 month to 3 months KIBOR plus spreads varying from Note -----(Rupees in ‘000)-----
+ 0.10% to 0.75%) per annum. The facilities are secured by way of first pari passu and ranking
+ hypothecation charge on the Company’s stock-in-trade, stores, spares, loose tools and trade debts 25 TURNOVER – net
+ and will mature latest by March 31, 2026.
+ Gross sales
+23.2 This represents short-term financing facility (Musawamah) obtained from an Islamic bank for Local sales 9,107,490 6,964,821
+ financing the working capital requirements of the Company. The facility has a total limit of Rs. 250 Export sales 25.2 43,958 28,196
+ million (2024: Rs. 250 million). These carry mark-up at the rate of matching tenure KIBOR + 0.5% per 9,151,448 6,993,017
+ annum. The facility can be drawn and settled in tranches with maximum tenure of 180 days. The Less: sales tax (1,389,278) (1,065,790)
+ current drawn amount is payable by November 30, 2025. The facility is secured by way of first joint pari Revenue from contracts with customers 7,762,170 5,927,227
+ passu hypothecation charge over present and future stock-in-trade and trade debts of the Company
+ with 25% margin. As at June 30, 2025, the unutilised portion of the facility is Rs. 106.76 million (2024: 25.1 Revenue recognised from amounts included in advance from customers (contract liabilities) at the
+ Rs.190.64 million). beginning of the year amounted to Rs. 0.64 million (2024: Rs. 150.0 million).
+
+ 2025 2024
+ -----(Rupees in ‘000)-----
+ 25.2 Region wise export sales are as under:
+
+ United Arab Emirates 43,958 28,196
+
+
+
+
+104 Agriauto Industries Limited Annual Report 2025 105
+----
+NOTES TO THE UNCONSOLIDATED FINANCIAL STATEMENTS NOTES TO THE UNCONSOLIDATED FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2025 FOR THE YEAR ENDED JUNE 30, 2025
+
+ Bank Rating Agency Rating 2025 2024 Contractual cashflows
+ -----(Rupees in ‘000)----- Carrying
+ 2024 On Not later than Later than
+ amount Total
+ demand one year one year
+ Faysal Bank Limited PACRA A-1+ 1,427 -
+ -------------------(Rupees in ‘000)------------------------
+ Habib Metropolitan Bank Limited PACRA A-1+ 33,701 75,970
+ Habib Bank Limited VIS A-1+ 38,282 40,226 Non-interest bearing
+ financial liabilities
+ National Bank of Pakistan PACRA A-1+ 591 899
+ Trade and other payables 461,495 - 461,495 - 461,495
+ Meezan Bank Limited VIS A-1+ 376 1,877
+ Unpaid dividend 3,819 3,819 - - 3,819
+ Standard Chartered Bank Pakistan PACRA A-1+ 932 50,578
+ Unclaimed dividend 30,113 30,113 - - 30,113
+ United Bank Limited VIS A-1+ 525 20
+ Bank Al-Habib Limited PACRA A-1+ 1,376 - Interest bearing
+ The Bank of Punjab Limited PACRA A-1+ 848 986 financial liabilities
+ Lease liabilities 2,480 - 977 2,256 3,233
+ For trade debts, long-term deposits, short-term deposits and other receivables, the internal risk Long-term financings 378,033 - 119,897 377,099 496,996
+ assessment process determines the credit quality of each counter party, taking into account their
+ Short-term finances - secured 341,403 225,722 119,180 - 344,902
+ financial position, past experience and other factors. Individual risk limits are set based on internal or
+ external ratings in accordance with limits set by management. The utilisation of credit limits is 1,217,343 259,654 701,549 379,355 1,340,558
+ regularly monitored. Accordingly, the management believes that the credit risk is minimal and in the
+ opinion of the management, the Company is not exposed to major concentration of credit risk. 39 CAPITAL RISK MANAGEMENT
+
+38.2.3 Liquidity risk The primary objective of the Company's capital management is to maintain healthy capital ratios,
+ strong credit rating and optimal capital structures in order to ensure ample availability of finance for
+ Liquidity risk is the risk that the Company will encounter difficulties in raising funds to meet its existing and potential investment projects, to maximise shareholder value and reduce the cost of
+ commitments associated with financial instruments. Management of the Company believes that it is capital. The Company manages its capital structure and makes adjustment to it, in light of changes
+ not exposed to any significant level of liquidity risk. in economic conditions. In order to maintain or adjust the capital structure, the Company may adjust
+ the amount of dividends paid to shareholders, return capital to shareholders or issue new shares. As
+ Management forecasts the liquidity of the Company on the basis of expected cashflow considering of the unconsolidated statement of financial position date, the debt to equity ratio is as follows:
+ the level of liquid assets necessary to mitigate the liquidity risk. The table below summarises the
+ maturity profile of the Company's financial liabilities at the reporting date: 2025 2024
+ -----(Rupees in ‘000)-----
+ Contractual cashflows
+ Carrying
+ 2025 On Not later than Later than Debt 1,117,071 721,916
+ amount Total
+ demand one year one year
+ Equity 4,300,181 4,201,206
+ -------------------(Rupees in ‘000)------------------------
+ Non-interest bearing Gearing ratio 25.98% 17.18%
+ financial liabilities
+ Trade and other payables 574,454 - 574,454 - 574,454 40 FAIR VALUE MEASUREMENT
+ Unclaimed dividend 33,701 33,701 - - 33,701
+ Fair value is the price that would be received to sell an asset or paid to transfer a liability in an orderly
+ transaction in the principal (or most advantageous) market at the measurement date under current
+ Interest bearing market conditions (i.e. an exit price) regardless of whether that price is directly observable or
+ financial liabilities estimated using another valuation technique.
+ Lease liabilities 8,412 - 4,374 5,017 9,391
+ Long-term financings 306,445 - 117,360 259,739 377,099 The different levels of fair valuation method have been defined as follows:
+ Short-term finances - secured 802,214 566,913 244,162 - 811,075
+ Level 1: Quoted prices (unadjusted) in active markets for identical assets or liabilities;
+ 1,725,226 600,614 940,350 264,756 1,805,720
+
+ Level 2: Those involving inputs other than quoted prices included in Level 1 that are observable for
+ the asset or liability, either directly (as prices) or indirectly (derived from prices); and
+
+
+
+
+116 Agriauto Industries Limited Annual Report 2025 117
+----
+NOTES TO THE UNCONSOLIDATED FINANCIAL STATEMENTS NOTES TO THE UNCONSOLIDATED FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2025 FOR THE YEAR ENDED JUNE 30, 2025
+
+ Level 3: Those whose inputs for the asset or liability that are not based on observable market data 42 REMUNERATION OF THE CHIEF EXECUTIVE, DIRECTORS AND EXECUTIVES
+ (unobservable inputs).
+ 42.1 The aggregate amount charged in the unconsolidated financial statements for remuneration
+ As of the reporting date, the Company does not have any financial assets carried at fair value that including other benefits paid to the chief executive, directors and executives of the Company are as
+ required categorisation in Level 1, Level 2 and Level 3 fair value hierarchy. follows:
+
+41 SHARIAH COMPLIANCE DISCLOSURE 2025 2024
+ Chief Chief
+ In accordance with the requirements of the Securities and Exchange Commission of Pakistan (SECP) Executive Executives Executive Executives
+ vide SRO 1278(I) / 2024 dated August 15, 2024. The Company has disclosed its assets, liabilities, income --------------------------- (Rupees in '000) -----------------------------
+ and expenditure related to financing, investments and other income/expenses etc. between shariah Managerial remuneration 41,380 186,550 35,983 123,393
+ and conventional elements as follows:
+ Bonus 10,086 28,291 7,096 18,713
+ Retirement benefits 3,026 9,667 2,631 6,398
+ ------------2025------------- ------------2024-------------
+ Utilities 654 1,255 654 359
+ Shariah Shariah
+ Conventional Compliant Total Conventional Compliant Total Medical expenses 16 1,589 9 645
+ Note ---------- Rupees in '000 ---------- ---------- Rupees in '000 ---------- 55,162 227,352 46,373 149,508
+ Statem ent of Financial Position - Asset
+ Long-term investment 7 - 1,144,006 1,144,006 - 1,144,006 1,144,006 Number of persons 1 42 1 22
+ Short-term investments 14 38,282 - 38,282 39,526 - 39,526
+ Bank balances 15 37,974 1,811 39,785 129,153 1,877 131,030
+ Accrued profit / interest on bank balances 13 2,098 - 2,098 5,010 - 5,010 42.2 The chief executive and certain executives have been provided with Company maintained vehicles in
+ accordance with the Company's policy.
+ Statem ent of Financial Position - Liability
+ Lease liability 17 - 8,412 8,412 - 2,480 2,480 42.3 Three (2024: four) non-executive directors have been paid fees of Rs. 2.7 million (2024: Rs. 3.2 million)
+ Long-term financings - secured 18 306,445 - 306,445 378,033 - 378,033 for attending board and other meetings.
+ Short-term finances - secured 23 566,913 235,301 802,214 225,722 115,681 341,403
+
+ 43 TRANSACTIONS WITH ASSOCIATED UNDERTAKINGS AND RELATED PARTIES
+ Statem ent of Profit or Loss
+ Turnover - net 25 - 7,762,170 7,762,170 - 5,927,227 5,927,227
+ Profit / interest on: 43.1 The associated undertakings and related parties of the Company comprises of the subsidiary
+ - short-term investments - term deposit receipts 30 3,884 - 3,884 7,223 - 7,223 company, companies with common directorship, retirement funds, directors and key management
+ - deposit accounts 30 22,826 - 22,826 1,783 - 1,783 personnel. The Company considers its Chief Executive Officer, Chief Financial Officer, Company
+ Dividend income from subsidiary company 30 - 343,202 343,202 - - - Secretary and directors as key management personnels. All the transactions with associated
+ Gain on disposal of operating fixed assets 30 - 4,435 4,435 - 8,599 8,599 undertakings and related parties are entered into at agreed terms in the normal course of business
+ Scrap sales 30 - 8,247 8,247 - 9,420 9,420 as approved by the Board of Directors of the Company.
+ Liabilities no longer payable - w ritten back 30 - 33,062 33,062 - - -
+ Rebate on export sales 30 - 676 676 - - -
+ 43.2 Detail of transactions with associated undertakings and related parties during the year, other than
+ Miscellaneous income 30 4,053 13 4,066 - 3,000 3,000
+ Exchange (loss) / gain on foreign currency
+ disclosed elsewhere in the unconsolidated financial statements, are as follows:
+ transactions - net 29 - (32,596) (32,596) - 2,518 2,518
+ Finance costs 31 133,839 19,976 153,815 108,920 4,670 113,590
+
+
+41.1 Other disclosure requirements
+
+41.1.1 The Company has facilities with islamic banks for short term finances (i..e: Istisna / Musawamah /
+ Tijarah / Murabaha / Musharika), letter of guarantee, letter of credit amounting to Rs. 1,750 million, Rs.
+ 325 million and Rs. 450 million respectively.
+
+41.1.2 The Company has no insurance relationships with takaful operators.
+
+
+
+
+118 Agriauto Industries Limited Annual Report 2025 119
+----
+NOTES TO THE UNCONSOLIDATED FINANCIAL STATEMENTS NOTES TO THE UNCONSOLIDATED FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2025 FOR THE YEAR ENDED JUNE 30, 2025
+
+ 46 OPERATING SEGMENTS
+ Name of associated Percentage of
+ undertaking / related Nature of share holding
+ party and relationship transactions in the 2025 2024 These unconsolidated financial statements have been prepared on the basis of a single reportable
+ with the Company Company segment.
+
+ % -----(Rupees in ‘000)----- The sales of the Company comprise of sale of components / parts for automotive vehicles, motor
+ Subsidiary Company cycles and agricultural tractors.
+ (wholly owned)
+ All non-current assets of the Company at the end of the current and preceding year were located in
+ Agriauto Stamping Company Sales 100 45,390 28,921
+ Pakistan.
+ (Private) Limited Purchase of dies and tools 3,500 4,008
+ Dividend received 310 -
+ Tax refund payable to the Subsidiary 343,202 - Three (2024: three) of the Company’s customers contributed Rs. 5,873.54 million (2024: Rs. 4,532.74
+ Company under group taxation 4,917 22,955 million) in total revenue and revenue earned from each customer individually exceeded 10% of the
+ total revenue of the Company for the current and prior year.
+ Associated companies
+ (Common directorship) 47 UNUTILISED CREDIT FACILITIES
+
+ Auvitronics Limited Sale of goods Nil - 375 As of reporting date, the Company has unutilised facilities for letter of credit, bonds and guarantees
+ and terms of loan available from various banks amounted to Rs. 3,225.30 million (2024: Rs. 3,658.10
+ Habib Metropolitan Interest expense Nil 14,295 17,978 million). The facilities are secured by way of lien on import documents and pari passu ranking
+ Bank Limited Profit / interest earned 1,010 1,783 hypothecation charge on the Company’s specific fixed assets, stock-in-trade, stores, spares, loose
+ on deposit accounts 4,683 2,908
+ Bank charges tools and trade debts.
+ 86,000 18,000
+ Guarantees issued
+ 48 NON ADJUSTING EVENTS AFTER THE REPORTING DATE
+ Shabbir Tiles and
+ Ceramics Limited Purchase of goods Nil - 6,189
+ The Board of Directors of the Company in their meeting held on August 28, 2025 proposed annual
+ Thal Boshoku Pakistan Sale of goods Nil 35,195 6,260 cash dividend of Rs. 1.75 per share (2024: Nil) for the year ended June 30, 2025 amounting to Rs. 63
+ (Private) Limited million (2024: Nil) for the approval of the members at the Annual General Meeting of the Company to
+ be held on October 20, 2025.
+ Post employment benefit plan
+ 49 GENERAL
+ Agriauto Industries Limited – Contributions made Nil 21,274 19,269
+ Employees’ Provident Fund during the year 49.1 Figures have been rounded off to the nearest thousand Rupees, unless otherwise stated.
+ Key management personnel 49.2 Corresponding figures (including the following) have been re-arranged, wherever necessary, to
+ Travelling and boarding charges reflect more appropriate presentation of events and transactions for the purposes of comparison.
+ reimbursed to a director Nil – 67
+ Description of item Nature Rupees in '000 From To
+43.3 The outstanding balances with related parties as at reporting date have been disclosed in the
+ respective notes to the unconsolidated financial statements. Raw material Asset 31,440 Raw material Work-in process
+
+43.4 Details of the compensation of the key management personnel have been disclosed in the note 42 to 50 DATE OF AUTHORISATION FOR ISSUE
+ the unconsolidated financial statements.
+ These unconsolidated financial statements were authorised for issue on August 28, 2025 by the Board
+44 PRODUCTION CAPACITY of Directors of the Company.
+ The production capacity of the Company cannot be determined as this depends on the relative
+ proportions of various types of vehicles and agricultural tractors produced by Original Equipment
+ Manufacturers (OEMs).
+ 2025 2024
+45 NUMBER OF EMPLOYEES
+
+ Total number of employees as at June 30 667 666
+
+ Average number of employees during the year 667 682
+
+
+
+
+ DIRECTOR CHIEF EXECUTIVE CHIEF FINANCIAL OFFICER
+
+
+120 Agriauto Industries Limited Annual Report 2025 121
+----
+NOTES TO THE CONSOLIDATED FINANCIAL STATEMENTS NOTES TO THE CONSOLIDATED FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2025 FOR THE YEAR ENDED JUNE 30, 2025
+ 41.2 The Chief Executive and certain executives of the Group have been provided with Group maintained 2025 2024
+ vehicles in accordance with the Group's policy.
+ 44 NUMBER OF EMPLOYEES
+ 41.3 Five (2024: Six) non-executive directors of the Group have been paid fees of Rs. 3.27 million (2024: Rs. 4
+ million) for attending Board and other committee meetings. Total number of employees as at June 30 941 941
+ 42 TRANSACTIONS WITH RELATED PARTIES
+ Average number of employees during the year 941 960
+ 42.1 The associated undertakings and related parties of the Group comprises of the companies with
+ common directorship, retirement funds, directors and key management personnel. The Group 45 OPERATING SEGMENTS
+ considers its Chief Executive Officer, Chief Financial Officer, Company Secretary and directors as key
+ management personnels. All the transactions with associated undertakings and related parties are These consolidated financial statements have been prepared on the basis of a single reportable
+ entered into at agreed terms in the normal course of business as approved by the Board of Directors segment.
+ of the Group.
+ All sales of the Group comprise of sale of components for automotive vehicles, motor cycles and
+ 42.2 Detail of transactions with associated undertakings and related parties during the year, other than agricultural tractors.
+ disclosed elsewhere in the consolidated financial statements, are as follows:
+ Percentage All non-current assets of the Group at the end of the current and preceding year were located in
+ Name of related of share
+ Pakistan.
+ Nature of
+ party and relationship holding in 2025 2024 Three (2024: three) of the Group’s customers contributed Rs. 9,436.84 million (2024: Rs. 6,791.94 million)
+ transactions
+ with the Group the Holding into Group's revenue and each customer individually exceeded 10% of the total revenue.
+ Company
+ % 46 UNUTILISED CREDIT FACILITIES
+ Associated companies ----(Rupees in ‘000)----
+ (Common directorship) As of reporting date, the Group has unutilised facilities for letter of credit, bonds and guarantees and
+ terms of loan available from various banks amounted to Rs. 6,024.23 million (2024: Rs. 6,111.55 million).
+ Habib Metropolitan Bank Interest expense Nil 23,705 35,501 The facilities are secured by way of lien on import documents and pari passu ranking hypothecation
+ Limited Profit earned on deposit accounts 2,499 3,406
+ charge on the Group’s specific fixed assets, stock-in-trade, stores, spares, loose tools and trade debts.
+ Bank charges 10,918 5,213
+ 47 NON ADJUSTING EVENTS AFTER THE REPORTING DATE
+ Guarantee issued 128,000 30,000
+
+ Auvitronics Limited Sale of goods Nil - 375 The Board of Directors of the Holding Company in their meeting held on August 28, 2025 proposed
+ annual cash dividend of Rs. 1.75 per share (2024: Nil) for the year ended June 30, 2025 amounting to Rs.
+ Shabbir Tiles and Ceramics Purchase of goods Nil - 6,797
+ 63 million (2024: Nil) for the approval of the members at the Annual General Meeting of the Holding
+ Limited Company to be held on October 20, 2025.
+ Thal Boshoku Pakistan Sale of goods Nil 81,503 26,091
+ 48 GENERAL
+ (Private) Limited
+
+ Retirement benefit funds 48.1 Figures have been rounded off to the nearest thousand Rupees, unless otherwise stated.
+ Employees’ Provident Funds Contributions made during the year Nil 25,802 23,172 48.2 Corresponding figures (including the following) have been re-arranged, wherever necessary, to reflect
+ Key management personnel more appropriate presentation of events and transactions for the purposes of comparison
+ Reimbursement of travelling and
+ boarding charges to a Director Nil - 2,521
+ Description of item Nature Rupees in '000 From To
+
+ 42.3 The outstanding balances with related parties as at reporting date have been disclosed in the Raw material Asset 31,440 Raw material Work-in process
+ respective notes to the consolidated financial statements.
+ 49 DATE OF AUTHORISATION FOR ISSUE
+ 42.4 Details of compensation to the key management personnel have been disclosed in the note 41 to the
+ consolidated financial statements. These consolidated financial statements were authorised for issue on August 28, 2025 by the Board of
+ 43 PRODUCTION CAPACITY Directors of the Holding Company.
+
+ The production capacity of the Group cannot be determined as this depends on the relative
+ proportions of various types of vehicles and agricultural tractors produced by Original Equipment
+ Manufacturers (OEMs).
+
+
+ DIRECTOR CHIEF EXECUTIVE CHIEF FINANCIAL OFFICER
+
+
+174 Agriauto Industries Limited Annual Report 2025 175
+----
+PATTERN OF SHAREHOLDING PATTERN OF SHAREHOLDING
+AS AT JUNE 30, 2025 AS AT JUNE 30, 2025
+
+ Size of Shareholding Category-wise Category-wise
+ No. of Shareholders Total Shares Held S. No. of Shares No.of Folios / Percentage
+ Categories of Shareholders Shares
+ From To No. Held CDC Accounts (%)
+ Held
+ 1,682 1 100 44,922 1 Individuals 3,573 12,599,400 35.00
+ 913 101 500 229,981
+ 2 Investment Companies 3 6,161 0.02
+ 367 501 1000 279,493
+ 439 1001 5000 964,483 3 Joint Stock Companies 28 1,413,924 3.93
+ 92 5001 10000 672,057 4 Directors, Chief Executive Officer and Their Spouse and 7 11,000 0.03
+ 33 10001 15000 420,022 Minor Children
+ 17 15001 20000 303,127
+ Yutaka Arae 1,250
+ 9 20001 25000 201,197
+ 12 25001 30000 346,047 Fahim Kapadia 3,750
+ 9 30001 35000 295,623 Hamza Habib 1,250
+ 9 35001 40000 342,820 Sohail P. Ahmed 1,250
+ 3 40001 45000 126,594
+ Muhammad Salman Burney 1,250
+ 4 45001 50000 192,447
+ 4 50001 55000 209,025 Aqueel E. Merchant 1,000
+ 4 55001 60000 235,112 Ayesha T. Haq 1,250
+ 5 60001 65000 313,622 Executives - - - -
+ 5
+ 3 65001 70000 202,665
+ 1 70001 75000 71,950 6 Associated Companies, Undertakings and Related Parties 1 2,644,500 7.35
+ 1 75001 80000 75,750 Thal Limited -
+ 1 80001 85000 82,541 7 Public Sector Companies and Corporations - - -
+ 1 85001 90000 89,218 Banks, DFI's , NBFIs, Insurance Companies, Takaful, 16 2,593,644 7.20
+ 8
+ 3 90001 95000 283,603
+ 2 95001 100000 195,926 Modarabas and Pension Funds
+ 1 100001 105000 101,833 Financial Institutions 2,142,070
+ 3 105001 110000 322,826 Insurance Companies 287,353
+ 2 115001 120000 236,650
+ Modaraba 125
+ 2 120001 125000 247,952
+ 1 135001 140000 136,032 Pension Funds 164,096
+ 2 140001 145000 283,042 9 Mutual Funds 8 1,292,067 3.59
+ 3 145001 150000 443,855 Golden Arrow Stock Fund 1,250
+ 2 150001 155000 307,380
+ CDC - Trustee APIF - Equity Sub Fund 21,917
+ 1 160001 165000 163,000
+ 1 165001 170000 167,281 CDC - Trustee NBP Stock Fund 13,750
+ 1 170001 175000 175,000 CDC - Trustee NBP Islamic Sarmaya Izafa Fund 1,750
+ 4 180001 185000 730,369 CDC - Trustee NIT-Equity Market Opportunity Fund 3,125
+ 2 185001 190000 376,263
+ CDC - Trustee National Investment (Unit) Trust 1,246,275
+ 1 195001 200000 200,000
+ 2 200001 205000 406,963 CDC - Trustee NBP Islamic Stock Fund 250
+ 1 220001 225000 220,750 CDC - Trustee NITIPF Equity Sub-Fund 3,750
+ 1 235001 240000 239,576
+ 1 245001 250000 250,000 10 Foreign Investors 19 15,207,958 42.24
+ 1 325001 330000 327,500 11 Co-Operative Societies 3 2,427 0.01
+ 1 330001 335000 332,375
+ 1 410001 415000 412,150 12 Charitable Trust 1 31 0.00
+ 5 450001 455000 2,264,654 13 Others 9 228,888 0.64
+ 1 475001 480000 475,996
+ 1 500001 505000 502,515 TOTAL 3,668 36,000,000 100.00
+ 1 530001 535000 531,250
+ 1 620001 625000 625,000
+ 1 655001 660000 657,032 Shareholders holding Five (5) Percent or more Voting Interest in the Company
+ 1 720001 725000 720,406
+ No. of Shares Percentage
+ 4 745001 750000 3,000,000 Name of Shareholder (s) Description
+ Held (%)
+ 1 1245001 1250000 1,246,275
+ 1 1560001 1565000 1,560,173 Thal Limited 2,644,500 Falls in Category # 6 7.35
+ 1 2105001 2110000 2,108,750
+ 1 2640001 2645000 2,644,500 National Bank of Pakistan 2,136,917 Falls in Category # 8 5.94
+ 1 7400001 7405000 7,404,427 Robert Finance Corporation, AG. 8,964,600 Falls in Category # 10 24.90
+ 3,668 36,000,00
+
+
+
+
+176 Agriauto Industries Limited Annual Report 2025 177

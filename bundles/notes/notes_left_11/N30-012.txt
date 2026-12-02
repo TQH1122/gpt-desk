@@ -1,0 +1,810 @@
+Label: N30-012
+Company: Adamjee Life Assurance Company Limited
+Report year (YEAR): 2024
+
+Organizational Overview
+
+ COMPANY OVERVIEW
+ With a proud legacy and a commitment to excellence, we stand as one of the largest life insurer,
+ offering comprehensive financial protection and peace of mind to our valued customers.
+ Backed by a robust infrastructure and a team of seasoned professionals, we are dedicated
+ to safeguarding your future and empowering you to live life to the fullest. Discover why
+ millions trust Adamjee Life Assurance to secure their tomorrows, today.
+
+
+
+
+6 adamjeelife
+----
+Accounting Integrity and
+ Transparency
+ We ensure responsible consumption and production by maintaining
+ strict accounting integrity and transparency. Through ethical financial
+ practices and accountable resource management, we promote
+ sustainability, efficiency, and long-term value for all stakeholders.
+
+
+
+
+72 adamjeelife
+----
+Governance Framework
+ Ownership/ shareholding structure
+
+
+ Ownership Structure
+ Categories of Shareholders Shareholders Shares Held Percentage
+
+ Directors and their spouse(s) and minor children 7 1,750 0.0007
+ *Parent Company 1 224,998,250 90.00
+ Associated Companies, undertakings and related parties 1 3,613,975 1.44
+ Executives – – –
+ NIT and ICP – – –
+ Banks, Finance Institutions, NBFC – – –
+ Insurance Companies – – –
+ Modarabas and Mutual Funds 5 2,309,329 0.92
+ General Public - Local 683 2,815,576 1.32
+ General Public – Foreign 46 64,000 0.03
+ Others 18 16,197,120 6.48
+ Total 761 250,000,000 100.00
+ *The Company is a subsidiary of Adamjee Insurance Company Limited.
+
+
+
+
+ Ownership Structure
+
+ Directors and their spouse(s)
+ and minor children
+ Parent Company
+
+ Associated Companies,
+ undertakings and related parties
+ Modarabas and Mutual Funds
+
+ General Public - Local
+
+ General Public – Foreign
+
+ Others
+
+
+
+
+ Formal Orientation Courses for the Directors
+ All the Directors of the Company are well experienced and have diverse backgrounds. At the time of induction
+ of a new director, a comprehensive orientation session is being conducted covering various aspects such as
+ Company’s operations, applicable laws & regulations and their fiduciary duties and responsibilities towards the
+ Company, etc.
+
+
+
+106 adamjeelife
+----
+Statement of Financial Position
+ As at December 31, 2024
+ 2024 2023
+ Note
+------------------------------------------------------------------------------------------------------------------(Rupees in '000)------------------------------
+
+ Assets
+ Property and equipment 5 235,496 220,156
+ Intangible assets 6 21,830 25,906
+ Right of use assets 7 666,460 72,502
+ Investment property 8 1,154,800 1,065,394
+ Investments
+ Equity securities 9 15,207,952 8,556,762
+ Government securities 10 79,582,456 61,365,683
+ Debt securities 11 3,539,281 3,629,033
+ Term deposits 12 - 75,000
+ Open-ended mutual funds 13 7,421,764 4,981,341
+ Loan secured against life insurance policies 8,389 35,975
+ Insurance / takaful / reinsurance / retakaful receivables 14 61,437 94,143
+ Loans, advances and other receivables 15 1,668,201 1,379,058
+ Taxation - payments less provision 561,426 606,950
+ Prepayments 16 52,847 55,169
+ Cash and bank 17 6,245,914 3,926,596
+ Total Assets 116,428,253 86,089,668
+
+ Equity and Liabilities
+ Capital and reserves attributable to Company's equity holders
+ Ordinary share capital 18 2,500,000 2,500,000
+ Money ceded to Waqf fund 500 500
+ Retained earnings arising from business other than
+ participating business attributable to shareholders (Ledger account D) 1,894,641 1,047,316
+
+ Revenue reserves
+ Deﬁcit on revaluation of available for sale investments (10,972) -
+ Unappropriated proﬁt 1,048,560 869,752
+ Total Equity 5,432,729 4,417,568
+ Liabilities
+ Insurance / takaful liabilities 19 106,352,404 79,559,988
+ Retirement beneﬁt obligations 20.2 72,124 (11,791)
+ Deferred taxation 21 1,217,817 657,296
+ Lease liabilities 22 660,903 103,455
+ Premium / contribution received in advance 1,347,412 246,282
+ Insurance / takaful / reinsurance / retakaful payables 23 147,557 102,148
+ Unclaimed dividends 104 39
+ Other creditors and accruals 24 1,197,203 1,002,892
+ Total Liabilities 110,995,524 81,672,100
+
+ Total Equity and Liabilities 116,428,253 86,089,668
+ Contingencies and commitments 25
+ The annexed notes 1 to 48 form an integral part of these ﬁnancial statements.
+
+
+
+
+ Shahmeer Khalid Butt
+----
+Notes to and forming part of the Financial Statements
+For the year ended December 31, 2024
+ SECP through its S.R.O.506(I)/2024 has directed that the applicability period of optional
+ temporary exemption from applying IFRS 9 – Financial Instrument as given in para 20A of
+ IFRS 4 – Insurance Contracts is extended for annual periods beginning before January 1, 2026,
+ subject to fulﬁlling the same conditions as are prescribed by para 20B of IFRS 4.
+
+ SECP vide letter no. ID/MDPRD/IFRS-17/2021/176 dated 15 June 2021 initiated a four-phase
+ approach towards implementation of IFRS 17 - Insurance Contracts. The ﬁrst three phases now
+ stand completed and Phase 4 parallel run and implementation has commenced and is currently
+ under progress.
+
+ In Phase 4 SECP requires parallel run of IFRS 17 for the year ended 31 December 2024 to be
+ submitted to SECP by 30 June 2025 and dry run on the ﬁnancial statement of the ﬁrst quarter of
+ 2025 to be submitted by 30 November 2025
+
+2.6 The tables below set out the fair values as at the end of reporting year and the amount of
+ change in the fair value during that year for the following two groups of ﬁnancial assets
+ searately:
+
+a) ﬁnancial assets with contractual terms that give rise on speciﬁed dates to cash ﬂows that are
+ solely payments of principal and interest (“SPPI”) on the principal amount outstanding, excluding
+ any ﬁnancial asset that meets the deﬁnition of held for trading in IFRS 9, or that is managed and
+ whose performance is evaluated on a fair value basis, and
+
+b) all other ﬁnancial assets
+ As at December 31, 2024
+ Fail the SPPI test Pass the SPPI test
+
+ Change in
+ Change in
+ unrealised
+ Fair value unrealised gain Fair value
+ (loss) / gain
+ during the year
+ during the year
+
+ --------------------------- (Rupees in '000) ---------------------------
+ Financial assets
+ Cash at bank - - 6,233,688 -
+ Equity securities 15,207,952 2,609,797 - -
+ Government securities 79,582,456 1,499,116 - -
+ Debt securities 3,539,281 12,833 - -
+ Term deposits - - - -
+ Mutual funds 7,421,764 1,654,603 - -
+ Loan secured against life insurance policies - - 8,389 -
+ Loan to employees - - 22,875 -
+ 105,751,453 5,776,349 6,264,952 -
+
+ As at December 31, 2024
+ Gross carrying amount of ﬁnancial Assets that pass the SPPI test (Rupees in '000)
+ AAA AA+ AA AA- A+ A A- A-1 A-1+ B3 Unrated Total
+
+ Loan secured against life insurance policies - - - - - - - - - - 8,389 8,389
+ Term deposits - - - - - - - - - - - -
+ - - - - - - - - - - 8,389 8,389
+----
+As at December 31, 2023
+ Fail the SPPI test Pass the SPPI test
+ Change in
+ Change in
+ unrealised gain /
+ Fair value Fair value unrealised loss
+ (loss) during the
+ during the year
+ year
+ --------------------------- (Rupees in '000) ---------------------------
+ Financial assets
+ Cash at bank 3,916,793 - - -
+ Equity securities 8,556,762 1,644,201 - -
+ Government securities 61,365,683 (127,107) - -
+ Debt securities 3,629,033 (44,111) - -
+ Term deposits - - 75,000 -
+ Mutual funds 4,981,341 1,852,193 - -
+ Loan secured against life insurance policies - - 35,975 -
+ Loan to employees 23,551 - - -
+ 82,473,163 3,325,176 110,975 -
+
+ As at December 31, 2023
+ Gross carrying amount of ﬁnancial Assets that pass the SPPI test (Rupees in '000)
+ AAA AA+ AA AA- A+ A A- A-1 A-1+ B3 Unrated Total
+
+ Loan secured against life insurance - - - - - - - - - - 35,975 35,975
+ policies
+ Term deposits - - - 75,000 - - - - - - - 75,000
+ - - - 75,000 - - - - - - 35,975 110,975
+
+3. MATERIAL ACCOUNTING POLICIES
+
+ The Company has consistently applied the following accounting policies to all periods presented
+ in these ﬁnancial statements for the year ended 31 December 2024. These are consistent with
+ those applied in preparation of the published annual audited ﬁnancial statements of the
+ Company for the year ended 31 December 2023.
+
+3.1 Types of Insurance / Window Takaful Operations
+
+ a) Conventional Business
+
+ The Conventional Business includes individual life, group life and group credit life
+ assurance.
+
+ i) Individual life
+
+ The individual life business segment provides coverage to individuals against deaths and
+ disability under conventional policies issued by the Company. Additional riders are
+ included on the discretion of the policyholder. The business is written through
+ Bancassurance, Agency and through website.
+
+ Revenue recognition
+
+ First year regular individual life premiums are recognised once the related policies have
+ been issued and the premium is received. Renewal premiums are recognised upon receipt
+ of premium.
+----
+2024 2023
+ Note
+------------------------------------------------------------------------------------------------------------------------(Rupees in '000)--------------------------------
+
+ 7.2 Depreciation
+
+ Acquisition expense 33 (31,107) (22,768)
+ Marketing and Administration expense 34 (45,113) (35,230)
+ (76,220) (57,998)
+
+ 7.3 Lease assets comprise of head ofﬁce, regional ofﬁce, bancassurance and agency branches with
+ a lease term ranging from 4 to 5 years (including renewals). The premises leased from the Parent
+ Company (Head ofﬁce and Karachi agency branch) are furnished. The management assesses
+ the impact of furniture and ﬁxtures as immaterial and has considered it as part of lease
+ arrangement in respect of ofﬁce building.
+ 2024 2023
+ 8. INVESTMENT PROPERTY Note
+------------------------------------------------------------------------------------------------------------------------(Rupees in '000)--------------------------------
+
+ Opening net book value 1,065,394 943,669
+ Unrealised fair value gain 89,406 121,725
+
+ Closing net book value 8.1 1,154,800 1,065,394
+
+ 8.1 This represents piece and parcel of plot no. 1-A, Main Gulberg, Jail Road, Lahore, measuring 8
+ Kanal 8 Marla 203 Sq. ft. of a land bought by the Company for the Unit Linked Investment
+ Business. The land is leased to the parent Company.
+
+ Market value of this investment property is estimated around Rs. 1,154.80 million (recorded at
+ level 2) with the forced sale value (FSV) of Rs. 810.72 million as at December 31, 2024. Total
+ unrealised gain till December 31, 2024 is Rs. 382.873 million (December 31, 2023: Rs. 293.467
+ million). The fair value of investment property is determined by K.G Traders (Private) Limited, an
+ external, independent property valuer having appropriate recognised professional qualiﬁcations.
+
+ Valuation technique
+
+ The valuer has arranged inquiries and veriﬁcations from various estate agents, brokers and
+ dealers, the location and condition of the property, size, utilisation, and current trends in prices
+ of real estate including assumptions that ready buyers are available in the current scenario and
+ analysed through detailed market surveys, the properties that have recently been sold or
+ purchased or offered / quoted for sale into given vicinity to determine the best estimates of the
+ fair value.
+ 2024 2023
+ Note
+------------------------------------------------------------------------------------------------------------------------(Rupees in '000)--------------------------------
+
+ 9. INVESTMENT IN EQUITY SECURITIES
+
+ Available for sale 9.1 217,109 -
+ Fair value through proﬁt or loss (held for trading) 9.2 14,990,843 8,556,762
+ 15,207,952 8,556,762
+----
+11. INVESTMENT IN DEBT SECURITIES
+
+ At fair value through proﬁt or loss (held for trading)
+
+ 2024 2023
+ Carrying Impairment / Market Carrying Impairment / Market
+ value provision value value provision value
+
+ Note -------------------------------------- (Rupees in '000) ---------------------------------------
+ Term ﬁnance certiﬁcates /
+ corporate sukuks 11.1 3,526,448 - 3,539,281 3,673,144 - 3,629,033
+
+ 3,526,448 - 3,539,281 3,673,144 - 3,629,033
+
+ 11.1 Term ﬁnance certiﬁcates / corporate sukuks
+
+ Details of the term ﬁnance certiﬁcates and corporate sukuks are as follows:
+
+ Maturity 2024 2023 Face value Carrying Market
+ date Value Value
+
+
+ (Number of certiﬁcates) ----------------------- (Rupees in '000) ----------------------
+ Term ﬁnance certiﬁcates (TFCs)
+ Bank Al Habib Limited - TFC 30-Sep-31 195,000 195,000 959,223 952,300 959,223
+ Samba Bank Limited - TFC 1-Mar-31 4,250 4,250 424,660 423,953 424,405
+ The Bank of Punjab II - TFC 23-Apr-28 2,580 2,580 257,484 258,889 260,568
+ Askari Bank Limited VI - TFC Perpetual 100 100 100,000 100,000 100,000
+ Askari Bank Limited VII - TFC 17-Mar-30 100 100 100,000 99,500 99,500
+ The Bank of Punjab I - TFC 17-Apr-28 1,000 1,000 100,000 100,334 98,211
+ Habib Bank Limited II - TFC 26-Sep-34 500 500 50,000 50,000 50,000
+ Total Term Finance Certiﬁcates 1,991,367 1,984,976 1,991,907
+
+ Sukuks
+ Pakistan Energy - Sukuk II 21-May-30 115,000 115,000 580,730 575,173 580,730
+ Meezan Bank Limited - Sukuk 9-Jan-30 500 500 500,000 501,250 504,101
+ Meezan Bank Limited - Sukuk 16-Dec-31 450 450 440,499 442,917 440,499
+ Dubai Islamic Bank - Sukuk 2-Dec-32 22 22 22,044 22,132 22,044
+ Total Sukuks 1,543,273 1,541,472 1,547,374
+
+ 3,534,640 3,526,448 3,539,281
+ Unrealised gain (note 29) - 12,833 -
+ 3,534,640 3,539,281 3,539,281
+
+ As at December 31, 2023 3,661,476 3,673,144 3,629,033
+
+
+ 2024 2023
+ Note
+------------------------------------------------------------------------------------------------------------------------(Rupees in '000)--------------------------------
+ 12. INVESTMENT IN TERM DEPOSITS
+
+ Deposits maturing within 12 months (held to maturity) - 75,000
+
+ 13. INVESTMENT IN OPEN-ENDED MUTUAL FUNDS
+
+ Fair value through proﬁt or loss (held for trading) 13.1 7,421,764 4,981,341
+----
+Notes to and forming part of the Financial Statements
+ For the year ended December 31, 2024
+ 13.1 Fair value through proﬁt or loss (held for trading)
+
+ 2024 2023
+ Impairment / Market value Carrying value Impairment / Market value
+ Carrying value provision
+ provision
+ ------------------------------------------------- (Rupees in '000) ------------------------------------------------
+
+ Related parties 3,804,635 - 5,340,023 3,129,148 - 4,981,341
+ Others 1,962,526 - 2,081,741 - - -
+ 5,767,161 - 7,421,764 3,129,148 - 4,981,341
+
+ Details of open-ended mutual funds - fair value through proﬁt or loss
+ 2024 2023
+ No. of units Market value No. of units Market value
+ (Rupees (Rupees
+ in 000) in 000)
+ Related parties - MCB Funds
+ MCB Pakistan Stock Market Fund 8,715,370 1,985,548 14,038,557 1,862,810
+ Alhamra Islamic Stock Fund 58,448,080 1,281,766 149,237,689 2,093,805
+ Alhamra Islamic Income Fund 8,672,001 987,267 667,028 75,779
+ Alhamra Islamic Asset Allocation Fund 2,415,312 375,885 5,506,794 522,441
+ MCB Pakistan Dividend Yield Plan /
+ Opportunity Fund Opportunity Fund 759,297 176,104 540,454 81,073
+ Pakistan Asset Allocation Fund 1,016,279 175,013 2,932,844 337,190
+ Alhamra Opportunity Fund-Dividend Strategy Plan 1,079,336 156,612 - -
+ MCB Cash Management Optimizer 1,392,263 154,996 1,978 201
+ Alhamra Cash Management Optimizer 334,538 36,389 - -
+ MCB Pakistan Sovereign Fund 172,630 10,406 134,363 8,042
+ Pakistan Income Fund 2,328 37 - -
+ 5,340,023 4,981,341
+
+
+ Others
+ Faysal Islamic Sovereign Plan I 12,331,796 1,358,716 - -
+ Faysal Islamic Special Income Plan III 6,619,336 717,820 - -
+ NBP Income Fund of Fund-NBP Cash Plan I 474,037 5,205 - -
+ 2,081,741 -
+
+
+ Total 7,421,764 4,981,341
+
+ 2024 2023
+ 14. INSURANCE / TAKAFUL / Note
+------------------------------------------------------------------------------------------------------------------------(Rupees in '000)--------------------------------
+ REINSURANCE / RETAKAFUL RECEIVABLES
+
+ Due from insurance contract holders - group life business 46,879 41,782
+ Less: provision for impairment of receivables
+ from insurance contract holders - -
+ 46,879 41,782
+ Due from reinsurers / retakaful operators 14,558 52,361
+ Net insurance / takaful / reinsurance / retakaful receivable 61,437 94,143
+----
+2024 2023
+ 24. OTHER CREDITORS AND ACCRUALS Note
+------------------------------------------------------------------------------------------------------------------(Rupees in '000)------------------------------
+
+ Agents commission payable 633,764 349,031
+ Accrued expenses 24.1 445,170 394,034
+ Workers' Welfare Fund 70,092 -
+ Other tax payable 35,200 17,456
+ Payable to related parties 12,977 9,530
+ Payable against the purchase of investments - 232,841
+
+ 1,197,203 1,002,892
+
+ 24.1 This includes provision for compensated absences amounting in aggregated to Rs. 90.87 million
+ (2023: Rs. 68.42 million) and provision against expenses amounting to Rs. 277.7 million (2023:
+ Rs. 240.7 million).
+
+ 25. CONTINGENCIES AND COMMITMENTS
+
+ 25.1 CONTINGENCIES
+
+ Sales tax on life insurance premium
+
+ Sindh Revenue Board (SRB) vide notiﬁcation no. SRB 3-4/5/2019 dated May 8, 2019, extended
+ the exemption on life insurance till June 30, 2019. Subsequently, life insurance was made
+ taxable from July 1, 2019, at the rate of 3% and group life insurance at the rate of 13%. With
+ effect from November 1, 2018 the Punjab Revenue Authority (PRA) withdrew its exemption on
+ life and health insurance and made the same subject to Punjab Sales Tax (PST). The Company
+ collectively through the forum of Insurance Association of Pakistan (“IAP”) ﬁled a constitutional
+ petition in the Lahore High Court (LHC) and in the High Court of Sindh (SHC) at Karachi on
+ September 28, 2019 and November 28, 2019 against PRA and SRB respectively on the following
+ main contentions:
+
+ - Substantiating the Company's view that insurance is not a service but in fact, in sum and
+ substance, a contingent contract under which payment is made on the occurrence of the
+ event, speciﬁed in the term of contract or policy, and is thus a ﬁnancial arrangement.
+ Superior courts in foreign jurisdictions have held that insurance is not a service.
+
+ - A question of constitutionality arose on the levy of provincial sales tax on life insurance,
+ which in their view, was a federal subject, since the Federation has retained a legislative
+ mandate over all laws relating to insurance under Entry 29 of the said List, therefore, only
+ the Federation is entitled to levy and any tax in relation to insurance business; and
+
+ - A vast majority of premium received from a policyholder, during the life of the policy, is in
+ fact channeled to the policyholders' investment account and as such this is critically
+ important in exposing the legal fallacies embodied in the Rules. Thus, if the entire Gross
+ Written Premium (GWP) was subjected to the provincial sales tax, this was akin to a direct
+ tax on the policyholders, in the nature of income tax, wealth tax or capital value tax, all of
+ which fall exclusively within the domain of Federal Legislature.
+----
+Notes to and forming part of the Financial Statements
+ For the year ended December 31, 2024
+ 2024 2023
+------------------------------------------------------------------------------------------------------------------(Rupees in '000)-------------------------------
+ Associated undertakings
+
+ Premium / contribution due but unpaid 11,555 5,618
+ Bank deposits 5,955,836 2,596,696
+ Investments held 8,847,037 7,184,206
+ Dividend receivables - 6,092
+ Commission payable 408,994 296,091
+ Claims payable 4,036 1,000
+ Premium received in advance 5,021 -
+
+ Other related parties
+
+ Premium / contribution due but unpaid 3,744 5,792
+ Premium received in advance 130 -
+ Investment portfolio - 8,109
+ Remuneration payable to trustee - 1,421
+
+ Key management personnel
+
+ Short term loans (as per policy) 6,384 8,050
+
+ Staff retirement beneﬁt plan (gratuity fund)
+
+ (Payable) / receivable to / from gratuity fund (72,124) 11,791
+
+
+ 40. REMUNERATION OF CHIEF EXECUTIVE, DIRECTORS AND EXECUTIVES
+
+
+ Chief Executive Directors Executives
+ 2024 2023 2024 2023 2024 2023
+ ---------------------------------------- (Rupees in '000) ----------------------------------------
+
+
+ Fee - - 850 1,135 - -
+ Managerial remuneration 20,928 19,026 - - 359,376 271,796
+ Compensated absence 860 1,407 - - 20,117 16,167
+ Bonus 9,513 5,405 - - 107,650 53,615
+ Rent and house maintenance 8,371 7,610 - - 143,751 108,718
+ Utilities 2,093 1,903 - - 35,938 27,180
+ Medical 630 300 - - 28,440 19,717
+ Conveyance, other allowances
+ and beneﬁts 90 420 - - 124,739 101,167
+ 42,485 36,071 850 1,135 820,011 598,360
+
+
+ Number of persons 1 1 6 7 279 226
+
+ 40.1 The Chief Executive Ofﬁcer, Directors and certain Executives are also provided with free use of
+ the Company cars and reimbursement of utilities in accordance with their entitlements.
+----
+Statement of Financial Position (Un-audited)
+As at December 31, 2024
+ 2024 2023
+ Operator's Statutory Operator's Statutory
+ Total Total
+ Sub Fund Fund Sub Fund Fund
+ Note ----------------------------------------------- (Rupees in '000) ----------------------------------------------
+Assets
+
+Right of use assets 9 87,800 - 87,800 - - -
+Investments
+ Equity securities 6 78,195 1,435,276 1,513,471 - 1,194,109 1,194,109
+ Government securities 7 432,710 8,169,290 8,602,000 413,753 7,130,501 7,544,254
+ Debt securities 8 - 262,332 262,332 - 261,272 261,272
+ Term deposits - - - - 75,000 75,000
+ Open-ended mutual funds 10 200,753 3,384,700 3,585,453 50,519 667,211 717,730
+Takaful / retakaful receivables - 15,804 15,804 - 30,138 30,138
+Accrued income on investments and others 11 47,214 170,364 217,578 21,063 320,993 342,056
+Interfund receivable - 28,807 28,807 93,554 - 93,554
+Taxation - payments less provision 10,983 179,020 190,003 9,587 175,483 185,070
+Prepayments - - - 7,642 - 7,642
+Cash and bank 12 266,243 2,347,778 2,614,021 18,243 2,319,170 2,337,413
+Total assets 1,123,898 15,993,371 17,117,269 614,361 12,173,877 12,788,238
+
+Equity and Liabilities
+
+Capital contributed from shareholders fund 35,630 - 35,630 35,630 - 35,630
+Money ceded to waqf fund - 500 500 - 500 500
+Retained earnings arising from
+business other than participating
+business attributable to shareholders
+(Ledger account D) 439,941 - 439,941 258,498 - 258,498
+
+Total equity 475,571 500 476,071 294,128 500 294,628
+
+Liabilities
+
+Takaful liabilities 13 87,213 15,822,736 15,909,949 69,786 11,937,098 12,006,884
+Retirement beneﬁt obligations 22.1.1 1,224 - 1,224 - - -
+Lease liabilities 9 71,661 - 71,661 - - -
+Deferred taxation 24.1 282,367 - 282,367 166,330 - 166,330
+Contribution received in advance - 170,122 170,122 80,134 80,134
+Interfund payable 28,807 - 28,807 93,554 93,554
+Other creditors and accruals 177,055 13 177,068 109,747 36,961 146,708
+Total liabilities 648,327 15,992,871 16,641,198 345,863 12,147,747 12,493,610
+
+Total equity and liabilities 1,123,898 15,993,371 17,117,269 639,991 12,148,247 12,788,238
+
+Contingencies and commitments 14
+
+The annexed notes 1 to 33 form an integral part of this ﬁnancial statements.
+
+
+
+
+ Shahmeer Khalid Butt
+----
+2024 2023
+ Note
+------------------------------------------------------------------------------------------------------------------------(Rupees in '000)--------------------------------
+ 9. Leases - Agency branches
+ 9.1 Right of use assets
+ Cost 89,536 -
+ Accumulated depreciation (1,736) -
+ Net book value 87,800 -
+
+
+ Opening net book value - -
+ Additions 89,536 -
+ Depreciation charged (1,736) -
+ Closing net book value 87,800 -
+
+
+ 9.2 Lease liabilities
+ Opening balances - -
+ Addition during the year 79,194 -
+ 79,194 -
+ Interest accretion during the year 4,456 -
+ Repaid during the year (11,989) -
+ Closing balance 71,661 -
+
+ Current portion 16,259 -
+ Non-current portion 55,402 -
+ 71,661 -
+
+ 10. INVESTMENT IN OPEN-ENDED MUTUAL FUNDS
+
+ Fair value through proﬁt or loss (held for trading) 10.1 3,585,453 717,730
+
+
+ 10.1 Fair value through proﬁt or loss (held for trading)
+
+ 2024 2023
+ Carrying Provision / Market Carrying Provision / Carrying
+ value Impairment value value Impairment value
+
+ ---------------------------------- (Rupees in '000) -----------------------------------------
+
+ Related parties 1,414,809 - 1,688,728 488,169 - 717,730
+ Others 1,782,604 - 1,896,725 - - -
+ 3,197,413 - 3,585,453 488,169 - 717,730
+----
+Notes to and forming part of the Financial Statements (Un-audited)
+ For the year ended December 31, 2024
+ 10.1.1 Details of open-ended mutual funds - fair value through proﬁt or loss (held for trading)
+ 2024 2023
+
+ Market value Market value
+ No. of units No. of units
+ (Rupees in '000) (Rupees in '000)
+
+ Related parties - MCB Funds
+ Alhamra Islamic Income Fund 8,672,001 987,267 667,028 75,780
+ Alhamra Islamic Stock Fund 15,561,092 341,255 22,442,198 314,865
+ Alhamra Islamic Asset Allocation Fund 1,819,004 283,084 3,447,628 327,085
+ Alhamra Opportunity Fund - Dividend Strategy Plan 280,723 40,733 - -
+ Alhamra Cash Management Optimizer 334,538 36,389 - -
+ 1,688,728 717,730
+
+ Others
+ Faysal Islamic Sovereign Plan I 11,593,993 1,277,426 - -
+ Faysal Islamic Special Income Plan Iii 5,712,133 619,299 - -
+ 1,896,725 -
+
+
+ Total 3,585,453 717,730
+
+
+ 2024 2023
+ Note
+------------------------------------------------------------------------------------------------------------------------(Rupees in '000)--------------------------------
+ 11. ACCRUED INCOME ON INVESTMENTS AND OTHERS
+
+ Accrued income on investments 148,077 315,239
+ Other receivables 49,666 333
+ Security deposits 10,401 11,017
+ Receivable against the sale of investment 6,628 6,032
+ Loan to employees - secured 2,797 2,771
+ Dividend receivable 9 6,664
+ 217,578 342,056
+ 12. CASH AND BANK
+
+ - Policy stamps 9,273 3,753
+
+ Cash at bank
+ - Current accounts 155,687 90,391
+ - Islamic saving accounts 12.1 2,449,061 2,243,269
+ 2,604,748 2,333,660
+
+ 2,614,021 2,337,413
+----
+Notes to and forming part of the Financial Statements (Un-audited)
+ For the year ended December 31, 2024
+ 2024 2023
+ Note
+------------------------------------------------------------------------------------------------------------------------(Rupees in '000)--------------------------------
+
+ 13.3 Liabilities under group takaful contracts
+ (other than investment linked)
+
+ Gross of retakaful 18,926 13,267
+ Retakaful credit (8,052) (5,977)
+ Net of retakaful 10,874 7,290
+
+ 13.4 Other takaful liabilities
+
+ Gross of retakaful 177,101 166,865
+ Retakaful credit (33,934) (31,797)
+ Net of retakaful 143,167 135,068
+
+ 13.5 Net change in takaful liabilities (other than outstanding claims)
+ Total takaful liabilities 15,909,949 12,006,884
+ reported outstanding claims (including claims in payment) (303,813) (194,045)
+ 15,606,136 11,812,839
+
+
+ Opening Takaful liabilities (other than outstanding claims) (11,812,839) (8,453,691)
+
+ Net change in takaful liabilities (other than outstanding claims) 3,793,297 3,359,148
+
+ 13.6 This comprises the surplus of the Individual and Group Family Takaful - Participant Takaful Fund,
+ which relates exclusively to participants of the Individual and Group Family Takaful Fund and is
+ not available for distribution to shareholders. The surplus arising in the Participants' Sub-Fund
+ can only be distributed to the participants of that fund with the approval of the appointed
+ actuary. As clariﬁed by SECP, the surplus has been classiﬁed under insurance liabilities.
+
+ 14. Contingencies and commitments
+
+ The contingencies reported in annual ﬁnancial statements of the Company also includes impacts
+ of Window Takaful Operations as at December 31, 2024. Out of reported amount thereon, an
+ amount of Rs. 225.36 million (December 31, 2023: Rs. 177.018 million) pertains to Window
+ Takaful Operations. There are no other material contingencies or commitments as at
+ December 31, 2024.
+----
+2024 2023
+ Note
+------------------------------------------------------------------------------------------------------------------------(Rupees in '000)--------------------------------
+
+ Balances outstanding as at the end of the year
+ Associated undertakings
+ Contribution due but unpaid 7,128 4,621
+ Bank deposits 2,406,533 1,272,955
+ Investments held 1,706,401 745,248
+ Hadia payable 28,444 29,164
+ Dividend receivables - 6,092
+ Other related parties
+ Contribution due but unpaid 2,894 438
+ Remuneration payable for the management of discretionary
+ investment portfolio - 767
+ Key management personnel
+ Short term loans (as per policy) 651 805
+
+
+
+ 26 REMUNERATION OF CHIEF EXECUTIVE, DIRECTORS AND EXECUTIVES
+ Chief Executive Directors Executives
+ 2024 2023 2024 2023 2024 2023
+ --------------------------------------- (Rupees in '000) -------------------------------------
+ Fee - - - - - -
+ Managerial remuneration - - - - 142,421 17,112
+ Compensated absence - - - - 309 664
+ Bonus - - - - 2,187 877
+ Rent and house maintenance - - - - 22,787 6,845
+ Utilities - - - - 1,424 1,711
+ Medical - - - - 1,107 1,681
+ Conveyance, other allowances
+ and beneﬁts - - - - 30,737 14,289
+ - - - - 200,972 43,179
+ 30 30
+
+ 26.1 The remuneration of the CEO and Directors will remain the same is disclosed in ﬁnancial
+ statements of the Company. The cost is not broken down for Takaful Operations as the CEO and
+ the Board is governing the Company as a whole including the Window Takaful Operations.
+----
+Pattern of Shareholding
+For the year ended December 31, 2024
+
+ Categories of Shareholders Shareholders Shares Held Percentage
+
+ Directors, Chief Executive Ofﬁcer and their spouse(s) and minor children
+
+ SHAIKH MUHAMMAD JAWED 1 250 0%
+
+ UMER MANSHA 1 250 0%
+
+ NAZ MANSHA 1 250 0%
+
+ IMRAN MAQBOOL MALIK 1 250 0%
+
+ AHMAD ALMAN ASLAM 1 250 0%
+
+ SHAHMEER KHALID BUTT 1 250 0%
+
+ MOHAMMAD ALI ZEB 1 250 0%
+
+ 7 1,750 0.001%
+
+ Parent Company 1 224,998,250 90%
+
+ Associated Companies, undertakings and related parties 5 12,731,891 5%
+
+ Executives - - -
+
+ NIT and ICP - - -
+
+ Banks, Development Finance Institutions, Non-Banking Finance Companies - - -
+
+ Insurance Companies - - -
+
+ Modarabas and Mutual Funds 3 4,270,955 0.02
+
+ General Public
+
+ a. Local 609 2,896,929 0.01
+
+ b. Foreign 33 74,095 0.00
+
+ Foreign Companies - - -
+
+ OTHERS 5 5,026,130 0.02
+
+ Totals 663 250,000,000 1
+
+ Share holders holding 10% or more Shares Held Percentage
+
+ ADAMJEE INSURANCE COMPANY LIMITED 224,998,250 90.00

@@ -1,0 +1,792 @@
+Label: N05-014
+Company: Intermarket Securities Limited
+Report year (YEAR): 2026
+
+S E C U R I T I E S L T D
+
+
+
+
+Unconsolidated Statement of Financial Position
+As at June 30, 2026
+ (Restated) (Restated)
+ June 30, June 30 December 31,
+ Note 2026 2025 2024
+ASSETS
+ Rupees
+Non-current assets
+Property and equipment 4 126,816,148 138,040,461 123,001,088
+Right-of-use assets 5 99,294,781 70,277,506 67,043,100
+Intangible assets 6 13,417,607 7,022,009 7,246,677
+Investment in subsidiary 7 149,999,990 - -
+Loans and other receivables 8 22,972,858 1,465,333 16,680,268
+Deposits and advances 9 10,970,725 8,877,016 -
+ 423,472,109 225,682,325 213,971,133
+Current assets
+Short-term investments 10 346,578,694 265,110,169 280,373,189
+Trade debts 11 455,095,087 940,092,739 735,039,582
+Receivables against margin financing 12 1,298,173,530 553,725,386 640,570,348
+Loans, advances, deposits, prepayments and other receivables 13 1,558,708,478 1,142,721,494 1,826,417,194
+Cash and bank balances 14 690,343,113 170,320,957 244,150,136
+ 4,348,898,902 3,071,970,745 3,726,550,449
+Total assets 4,772,371,011 3,297,653,070 3,940,521,582
+EQUITY AND LIABILITIES
+Share capital and reserves
+Authorized capital
+2,000,000,000 ordinary shares of Re.1/- each 2,000,000,000 2,000,000,000 2,000,000,000
+(2025: ordinary shares of Re.1/- each)
+
+Issued, subscribed and paid-up capital 15 1,287,510,240 1,287,510,240 1,287,510,240
+Discount on issue of shares (622,379,278) (622,379,278) (622,379,278)
+ 665,130,962 665,130,962 665,130,962
+
+Unappropriated profits 1,402,157,005 837,286,512 937,762,436
+Total equity 2,067,287,967 1,502,417,474 1,602,893,398
+
+Non-current liabilities
+Lease liability 16 51,885,334 34,234,634 34,022,474
+Deferred liabilities 17 33,556,155 12,322,738 20,184,239
+ 85,441,489 46,557,372 54,206,713
+Current liabilities
+
+Short-term borrowings - secured 18 635,688,833 534,255,888 536,612,686
+Trade and other payables 19 1,716,357,748 1,064,932,244 1,681,568,021
+Taxation - net 20 200,465,724 81,160,024 17,089,186
+Unclaimed dividend 21 12,190,260 33,492,123 11,019,239
+Accrued markup on short-term borrowings 22,511,783 13,458,895 17,165,702
+Current portion of lease liability 16 32,427,207 21,379,050 19,966,637
+ 2,619,641,555 1,748,678,224 2,283,421,471
+Contingencies and commitments 22
+
+Total equity and liabilities 4,772,371,011 3,297,653,070 3,940,521,582
+
+
+The annexed notes from 1 to 41 form an integral part of these unconsolidated financial statements.
+
+
+
+
+Chief Executive Officer Director Chief Financial Officer
+
+
+
+ 55
+ Annual Report 2026
+----
+S E C U R I T I E S L T D
+
+
+
+
+Unconsolidated Statement of Cash Flows
+For the year ended June 30, 2026
+
+ Six month
+ period ended
+ Note 2026 June 30, 2025
+CASH FLOWS FROM OPERATING ACTIVITIES Rupees
+
+Cash generated from operations 32 690,288,425 42,853,429
+
+Income tax - net 20 (226,279,736) (8,024,023)
+Finance costs paid (79,465,669) (38,195,195)
+Loans and other receivables (1,160,111) 15,214,935
+Deposits and advances (2,093,709) (8,877,016)
+Advance from employee 2,400,000 1,200,000
+Net cash generated from operating activities 383,689,200 4,172,130
+
+CASH FLOWS FROM INVESTING ACTIVITIES
+
+Purchase of property and equipment (23,990,442) (25,523,602)
+Additions to right-of-use assets - initial direct cost - 1,213,581
+Loan disbursement made during the year to related parties (20,000,000) -
+Loan recovered during the year from related parties 55,186,604 186,679,324
+Purchase of intangible assets (8,000,000) -
+Interest income received on deposits with NCCPL 48,304,266 14,459,649
+Proceeds from disposal of fixed assets 12,451,928 169,268
+Net cash generated from investing activities 63,952,356 176,998,220
+
+CASH FLOWS FROM FINANCING ACTIVITIES
+
+Repayment of lease liability (28,166,446) (13,835,209)
+Dividend paid (885,899) (235,029,164)
+Loan repaid to a related party - (3,778,358)
+
+Net cash used in financing activities (29,052,345) (252,642,731)
+
+Net increase/(decrease) in cash and cash equivalents 418,589,211 (71,472,381)
+
+Cash and cash equivalents at the beginning of the year (363,934,931) (292,462,550)
+
+Cash and cash equivalents at the end of the year 33 54,654,280 (363,934,931)
+
+
+The annexed notes from 1 to 41 form an integral part of these unconsolidated financial statements.
+
+
+
+
+Chief Executive Officer Director Chief Financial Officer
+
+
+
+
+ 59
+ Annual Report 2026
+----
+S E C U R I T I E S L T D
+
+
+
+
+9. DEPOSITS AND ADVANCES
+ Note 2026 2025
+ Trade deposits Rupees
+
+ - National Clearing Company of Pakistan Limited 9.1 & 41.3 2,800,000 2,800,000
+ - Pakistan Mercantile Exchange Limited 9.2 & 41.3 1,083,611 1,083,611
+ - Pakistan Stock Exchange Limited 9.3 & 41.3 500,000 500,000
+ - Central Depository Company 41.3 250,000 250,000
+ 4,633,611 4,633,611
+ Security deposits
+
+ - Deposits against leased office premises 41.3 3,797,814 1,704,105
+ - Others 41.3 39,300 39,300
+ 3,837,114 1,743,405
+ Advance
+
+ - NCEL Building Management Limited 9.4 & 41.3 2,500,000 2,500,000
+ 10,970,725 8,877,016
+
+9.1 Deposits placed with National Clearing Company
+ of Pakistan Limited (NCCPL)
+
+ Security deposit - Deliverable Futures Contracts 2,000,000 2,000,000
+ Security deposit - Ready Market 400,000 400,000
+ Security deposit - Basic 400,000 400,000
+ 2,800,000 2,800,000
+
+9.2 Deposits with Pakistan Mercantile Exchange Limited
+
+ Exposure margin 541,757 541,757
+ Clearing deposit 541,854 541,854
+ 1,083,611 1,083,611
+
+9.3 Deposits with Pakistan Stock Exchange Limited
+
+ This represents deposit placed with the Pakistan Stock Exchange Limited against the Base Minimum Capital
+ requirement
+
+9.4 Advance with NCEL Building Management Limited
+
+ This represents an advance made to NCEL Building Management Limited for acquiring an office space at NCEL
+ Project.
+
+
+10. SHORT-TERM INVESTMENTS Note 2026 2025
+ Rupees
+ At fair value through profit or loss
+ Quoted equity securities 10.1 159,063,539 97,172,172
+ Units of mutual funds 66,767 63,660
+ 159,130,306 97,235,832
+ At amortized cost
+
+ Investment in Market Treasury Bills 10.2 187,448,388 167,874,337
+ 346,578,694 265,110,169
+
+
+
+
+ 74
+ Annual Report 2026
+----
+S E C U R I T I E S L T D
+
+
+
+
+11.1 Trade debts - equity brokerage
+
+11.1.1 These include amounts due from related parties as follows:
+
+ June 30, 2026
+ Name of Related Party Balance as at Past due 1-30 Past due Past due More than
+ June 30, 2026 days 31-180 days 181-365 days 365 days
+ ........................................................Rupees........................................................
+ Hareem Khan 255,093 - 800 254,293 -
+ Shahzad Hussain 47,144 47,144 - - -
+ Muhammad Rehan Alam 16,546 - - - 16,546
+ Azneem Bilwani 900 300 - 600 -
+ Wajid Hussain 550 - - - 550
+ Intermarket Oil (Private) Limited 500 - 500 - -
+
+ 320,733 47,444 1,300 254,893 17,096
+
+ June 30, 2025
+ Name of Related Party Balance as at Past due 1-30 Past due Past due More than
+ June 30, 2025 days 31-180 days 181-365 days 365 days
+ ........................................................Rupees........................................................
+ Erum Bilwani 46,772,249 46,772,249 - - -
+ Muhammad Uraib Azneem Bilwani 28,222,688 28,222,688 - - -
+ Azneem Bilwani 5,578,759 5,578,459 300 - -
+ Shahzad Hussain 13,225 13,225 - - -
+
+ 80,586,921 80,586,621 300 - -
+
+
+ The maximum aggregate amount outstanding during the year from the aforementioned related parties (determined
+ by reference to month-end balances) amounted to Rs. 378.71 million (2025: Rs. 803.89 million).
+
+11.1.2 As of the reporting date, the Company held equity securities (being the securities held by the clients in their
+ respective CDS accounts) with a fair value of Rs. 7,727.89 million (2025: Rs. 15,307.77 million) as collaterals
+ against trade debts.
+
+ Note 2026 2025
+11.2 Provision for expected credit losses Rupees
+ Balance at the beginning of the year/period 32,739,094 19,178,102
+ Charge for the year/period 26 9,068,113 13,560,992
+ Balance at the end of the year/period 41,807,207 32,739,094
+
+
+12. RECEIVABLES AGAINST MARGIN FINANCING
+
+ Gross receivable (excluding markup) - considered good 1,268,521,767 539,148,359
+ Accrued markup 29,651,763 14,577,027
+ 1,298,173,530 553,725,386
+
+
+12.1 Margin financing facility is provided to clients on markup basis ranging from 15.00% to 16.61% (2025: 19.22%
+ to 21.40%) per annum.
+
+
+
+
+ 77
+ Annual Report 2026
+----
+S E C U R I T I E S L T D
+
+
+
+
+13. LOANS, ADVANCES, DEPOSITS, PREPAYMENTS Note 2026 2025
+ AND OTHER RECEIVABLES Rupees
+ Loans 13.1 91,281,178 133,506,299
+ Advance to supplier 3,341,251 2,666,251
+ Deposits 13.2 1,344,153,246 795,026,518
+ Prepayments 13.3 16,001,690 8,723,861
+ Other receivables 13.4 103,931,113 202,798,565
+ 1,558,708,478 1,142,721,494
+13.1 Loans
+ Loan to related parties - unsecured
+ - Ms. Erum Bilwani 13.1.1 - 50,750,482
+ - M/s. Intertechnologies (Private) Limited 13.1.2 54,407,308 48,929,817
+ - M/s. Sego Pakistan (Private) Limited
+ (formerly Azure Tech (Private) Limited) 13.1.3 34,276,710 30,604,483
+ 88,684,018 130,284,782
+ Loan to other parties - unsecured
+ - Employees (current maturity) 8 2,597,160 3,221,517
+
+ 91,281,178 133,506,299
+13.1.1 Loan to Ms. Erum Bilwani
+ Opening balance 50,750,482 225,030,256
+ Interest charged 4,436,122 12,399,550
+ Repayment received during the year (55,186,604) (186,679,324)
+ Closing balance - 50,750,482
+ This represents a loan provided to Ms. Erum Bilwani, a director, carrying interest at the rate of 3-month KIBOR
+ + 2%, amounting to Rs. 4.436 million (2025: Rs. 12.399 million). The loan was repaid during the year. The
+ maximum aggregate outstanding balance during the year, based on month-end balances, was Rs. 55.186
+ million (2025: Rs. 214.35 million).
+13.1.2 Loan to M/s. Intertechnologies (Private) Limited
+
+ Opening balance 48,929,817 46,004,383
+ Interest charged 5,477,491 2,925,434
+ Closing balance 54,407,308 48,929,817
+
+ This represents a loan provided to Intertechnologies (Private) Limited, a related party, to finance its working
+ capital requirements. The loan carries interest at the rate of 3-month KIBOR + 2% and amounts to Rs.5.477
+ million (2025: Rs. 2.92 million). It is unsecured and repayable on demand. The maximum aggregate outstanding
+ balance during the year, based on month-end balances, was Rs. 54.40 million (2025: Rs.48.92 million).
+
+ The related party has conveyed its plan for full and final settlement of the loan by the close of the next financial
+ year. In this regard, it intends to undertake capital restructuring and subsequently seek approval from the
+ competent authority to launch an efficient payment system application in Pakistan during 2027, through a
+ listed entity. This initiative is expected to be mutually beneficial for both entities.
+13.1.3 Loan to M/s. Sego Pakistan (Private) Limited
+ (formerly Azure Tech (Private) Limited)
+ Opening balance 30,604,483 28,643,210
+ Interest charged 3,672,227 1,961,273
+ Closing balance 34,276,710 30,604,483
+
+ This represents a loan provided to M/s. Sego Pakistan (Private) Limited (formerly Azure Tech (Private) Limited),
+ a related party, for a working capital requirement, carrying interest at the rate of 3-month KIBOR + 2%,
+ amounting to Rs. 3.672 million (2025: Rs. 1.961 million). There is no security for this receivable. The maximum
+ aggregate outstanding balance during the year, based on month-end balances, was Rs. 34.276 million (2025:
+ Rs. 30.60 million).
+
+
+
+
+ 78
+ Annual Report 2026
+----
+S E C U R I T I E S L T D
+
+
+
+
+15. ISSUED, SUBSCRIBED AND PAID UP CAPITAL
+ 2026 2025 2026 2025
+ (Number of Shares) ..............Rupees..............
+ Ordinary shares of Re.1/- each
+ 1,087,353,740 1,087,353,740 - issued as consideration for the reverse merger 1,087,353,740 1,087,353,740
+ 200,156,500 200,156,500 - issued as fully paid in cash 200,156,500 200,156,500
+ 1,287,510,240 1,287,510,240 1,287,510,240 1,287,510,240
+
+
+15.1 There are no agreements among shareholders in respect of voting rights, board selection, rights of first refusal
+ and block voting.
+ June 30, 2026 June 30, 2025
+15.2 Pattern of shareholding Percentage of Number of Percentage of Number of
+ Holding Shares Holding Shares
+
+ Ms. Erum Bilwani 43.07% 554,550,410 43.07% 554,550,410
+ Mr. Uraib Bilwani 41.38% 532,803,250 41.38% 532,803,250
+ AB Holdings Limited 7.93% 102,079,820 0.00% -
+ M/s. EFG Hermes Brokerage Holding LLC 0.00% - 7.93% 102,079,820
+ Other shareholders 7.62% 98,076,760 7.62% 98,076,760
+ 100.00% 1,287,510,240 100.00% 1,287,510,240
+
+ (Restated)
+ Note 2026 2025
+16. LEASE LIABILITY Rupees
+ Balance at the beginning of the year 55,613,684 53,989,111
+ Lease recognized during the year 55,778,641 11,496,000
+ Termination of lease (8,778,505) -
+ Interest expense 28 9,865,167 3,963,782
+ Payments (28,166,446) (13,835,209)
+ Balance at the end of the year 84,312,541 55,613,684
+ Less: Current maturity shown under current liabilities (32,427,207) (21,379,050)
+ 51,885,334 34,234,634
+17. DEFERRED LIABILITIES
+ Deferred taxation - net 17.1 27,456,155 8,622,738
+ Advance from the Chief Executive 17.2 6,100,000 3,700,000
+ 33,556,155 12,322,738
+17.1 Deferred taxation - net
+ For the year ended June 30, 2026
+ Charge / (income) Charge / (income) Balance at end
+ Balance at recognized in recognized in other of the year
+ beginning of the statement of comprehensive
+ Deferred tax liability in respect of: year (restated) profit or loss income
+ Rupees
+ - Accelerated tax depreciation 13,286,651 (2,948,161) - 10,338,490
+ - Right-of-use assets 17,569,377 19,169,692 - 36,739,069
+ - Short term investments - 12,838,751 - 12,838,751
+ 30,856,028 29,060,282 - 59,916,310
+ Deferred tax asset in respect of:
+ - Intangible assets (543,953) (720,562) - (1,264,515)
+ - Lease liabilities (21,689,337) (9,506,303) - (31,195,640)
+ (22,233,290) (10,226,865) - (32,460,155)
+ 8,622,738 18,833,417 - 27,456,155
+
+
+
+
+ 80
+ Annual Report 2026
+----
+S E C U R I T I E S L T D
+
+
+ For the period ended June 30, 2025
+ Charge / (income) Charge / (income) Balance at end
+ Balance at recognized in recognized in other of the year
+ beginning of the statement of comprehensive (restated)
+ year (restated) profit or loss income
+ (restated)
+ Deferred tax liability in respect of: Rupees
+ - Accelerated tax depreciation 14,303,060 (1,016,409) - 13,286,651
+ - Right-of-use assets 19,442,499 (1,873,122) - 17,569,377
+ 33,745,559 (2,889,531) - 30,856,028
+ Deferred tax asset in respect of:
+ - Intangible assets (404,478) (139,475) - (543,953)
+ - Lease liabilities (15,656,842) (6,032,495) - (21,689,337)
+ (16,061,320) (6,171,970) - (22,233,290)
+ Net deferred tax liability - net 17,684,239 (9,061,501) - 8,622,738
+
+17.2 Advance from employee
+ This represents an arrangement with the Chief Executive Officer (CEO) of the Company for the sale of a vehicle
+ for a consideration of Rs. 16.76 million. The sale consideration is being recovered through monthly deductions
+ from the CEO's salary, and the title of the vehicle shall be transferred to the CEO upon recovery of the full
+ sale consideration.
+
+18. SHORT TERM BORROWINGS - secured
+ Note 2026 2025
+ Running finance from banking companies: Rupees
+ JS Bank Limited 18.1 590,657,872 470,175,698
+ Habib Bank Limited 18.2 45,030,961 45,019,743
+ Bank Al Habib Limited - 19,060,447
+ 635,688,833 534,255,888
+
+18.1 This represents the amount availed under a running finance facility obtained from M/s. JS Bank Limited for
+ working capital requirements and to finance daily clearing obligations of KSE and settlement of clients' trades.
+ The facility has a limit of Rs. 1,800 million (2025: Rs.480 million), carries mark-up at the rate of 3-month KIBOR
+ plus 2% (2025: 3-Month KIBOR plus 2%) per annum and is secured by way of pledge of shares with minimum
+ margin of 35% and personal guarantee of the director, Ms. Erum Bilwani, amounting to Rs. 2,688.036 million
+ (maximum). The facility is due to expire on March 31, 2027.
+18.2 This represents the amount availed under a running finance facility obtained from M/s. Habib Bank Limited
+ for daily clearing obligations of KSE and settlement of clients' trades. The facility has a limit of Rs. 52 million
+ (2025: Rs. 52 million), carries mark-up at the rate of 1-month KIBOR plus 0.1% (2025: 1-Month KIBOR plus
+ 0.1%) per annum and is secured by way of the pledge of T-bills with a 10% margin over market value. The
+ facility is due to expire on September 30, 2026.
+18.3 As of the reporting date, the Company had unutilized facilities for short-term borrowings available from above
+ mentioned banking companies amounting to Rs. 3,116.31 million (2025: Rs. 1,897.74 million).
+
+ Note 2026 2025
+19. TRADE AND OTHER PAYABLES Rupees
+ Creditors 19.1 & 41.3 1,358,100,529 744,289,801
+ Payable against investment in subsidiary 7.1 149,999,990 -
+ Commission payable 86,006,754 70,384,325
+ Accrued expenses 51,502,136 32,591,060
+ Future profit withheld 24,376,209 148,428,116
+ Withholding income tax payable 22,774,834 26,472,925
+ Sales tax payable 17,608,881 9,647,681
+ Withholding sales taxes payable 564,262 213,181
+ Other payables 41.3 5,424,153 32,905,155
+ 1,716,357,748 1,064,932,244
+19.1 This includes Rs. 3.241 million (2025: Rs. 2.886 million) payable to related parties.
+
+
+
+ 81
+ Annual Report 2026
+----
+S E C U R I T I E S L T D
+
+
+
+
+ Note 2026 2025
+20. TAXATION - NET Rupees
+ Opening tax payable - net 81,160,024 17,089,186
+ Less: Quarterly advance tax (80,000,000) -
+ Less: Taxes deducted at source (45,976,515) (8,024,023)
+ Less: Tax paid with return (76,989,365) -
+ Less: Super tax u/s 4C paid on demand 30.1 (23,313,856) -
+ (226,279,736) (8,024,023)
+ (145,119,712) 9,065,163
+ Add: Levies 29 4,229,739 1,332,167
+ Add: Current tax charge 30 315,469,181 63,443,601
+ Add: Prior year charge 30 25,886,516 7,319,093
+ 345,585,436 72,094,861
+ Closing tax payable - net 200,465,724 81,160,024
+
+
+20.1 Status of income tax assessments
+
+ Except as disclosed in note 22.1 to these unconsolidated financial statements, the income tax assessments of the
+ Company have been finalized up to, and including, the tax year 2025. Tax returns filed by the Company are
+ deemed to be assessed under section 120 of the Income Tax Ordinance, 2001 unless selected for re-assessment
+ or audit by the taxation authorities. However, at any time during a period of five years from the date of filing of
+ a return, the taxation authorities may select an income tax return filed by the Company for the purpose of
+ re-assessment.
+
+ Note 2026 2025
+21. UNCLAIMED DIVIDEND Rupees
+ Opening balance 33,492,123 11,019,239
+ Add: Dividend declared - 257,502,048
+ Less: Dividend paid (885,899) (235,029,164)
+ Less: Dividend waived by the former parent 21.1 (20,415,964) -
+ 12,190,260 33,492,123
+
+21.1 During the year, M/s. EFG Hermes Brokerage Holding LLC, the former parent of the Company, through its letter
+ dated October 01, 2025, voluntarily and unconditionally waived its right to receive the dividend for the quarter
+ ended March 31, 2025 amounting to Rs. 20.415 million.
+22. CONTINGENCIES AND COMMITMENTS
+22.1 Contingencies
+
+22.1.1 The income tax authorities issued a Show Cause Notice under Section 122(9) of the Income Tax Ordinance, 2001,
+ proposing an amendment under Section 122(5A) for Tax Year 2013. The Additional Commissioner Inland Revenue
+ (ADCIR) amended the Companys deemed assessment for Tax Year 2013 under sections 122(5A) and 122(9) of
+ the Income Tax Ordinance, 2001, vide order dated 05 August 2015, raising a tax demand of Rs. 15.918 million.
+ The demand primarily related to apportionment of expenses between FTR and Non-FTR income, classification of
+ deductions, treatment of bank profit and Workers Welfare Fund, and the tax treatment of dividend income.
+
+ The Company filed an appeal before the Commissioner Inland Revenue (Appeals) on the merits of the case;
+ however, the appeal was dismissed due to non-attendance. Subsequently, the Company filed a second appeal
+ before the Appellate Tribunal Inland Revenue, Karachi, challenging the CIR (Appeals) order primarily on the ground
+ that no proper opportunity of being heard was provided during the earlier proceedings. However, the Appellate
+ Tribunal Inland Revenue, Karachi, vide order dated 01 December 2025, held that the appeal could not be dismissed
+ for non-prosecution and remanded the matter to the Commissioner (Appeals) for fresh adjudication on merits
+ after providing an opportunity of hearing.
+ As at the reporting date, the matter remains pending before the Commissioner (Appeals). Management is confident
+ that the matter will ultimately be decided in the Companys favour. Accordingly, no provision has been made in
+ these unconsolidated financial statements.
+
+
+
+ 82
+ Annual Report 2026
+----
+S E C U R I T I E S L T D
+
+
+
+
+22.1.2 The tax department had issued Show Cause Notice under section 121(1)(d) of the Income Tax Ordinance, 2001
+ for best judgment assessment for the tax year 2012. The Company had filed Suit before the Honourable High
+ Court of Sindh at Karachi for challenging notice and merger of proceedings under section 122(5A) of the Income
+ Tax Ordinance, 2001 initiated and closed earlier by the Additional Commissioner Inland Revenue. The management
+ is confident that the eventual outcome of the matter will be decided in favour of the Company.
+
+22.2 Commitments
+
+ Following commitments were outstanding as at the reporting date:
+ Note 2026 2025
+ Rupees
+ Bank guarantee in favour of NCCPL 22.2.1 420,000,000 395,000,000
+ Underwriting of shares 22.2.2 450,000,012 -
+
+
+22.2.1 This bank guarantee has been issued by Dubai Islamic Bank Pakistan Limited in favour of National Clearing
+ Company of Pakistan Limited amounting to Rs. 420 million against trading in futures market.
+
+22.2.2 This represents an underwriting commitment provided by the Company to Select Technologies Limited in respect
+ of 4.5 million shares offered to the general public under the retail portion of its Initial Public Offering (IPO).
+ Subsequent to the year end, the IPO was fully subscribed and, accordingly, the Company was not required to
+ take up any shares under the said underwriting commitment.
+
+ Six month
+ period ended
+23. OPERATING REVENUE
+ Note 2026 June 30, 2025
+ Gross revenue Rupees
+ Brokerage commission 1,910,359,738 631,050,286
+ Underwriting and financial advisory service 16,073,654 12,453,972
+ 1,926,433,392 643,504,258
+ Less: Sindh Sales Tax (251,289,951) (83,683,799)
+ 1,675,143,441 559,820,459
+ Markup on Margin Financing 197,997,273 83,740,805
+ 1,873,140,714 643,561,264
+24. INCOME FROM INVESTMENTS - NET
+
+ Capital gain or loss on short-term investments
+ - Realized gain / (loss) - net 24.1 58,915,432 (234,586)
+ - Unrealized gain / (loss) - net 64,279,867 (2,982,448)
+ 123,195,299 (3,217,034)
+ Dividend income 7,626,260 2,546,243
+ 130,821,559 (670,791)
+
+24.1 Realized gain / (loss) - net
+
+ Gain on sale of debt securities 54,629,784 9,403,903
+ Gain / (loss) on sale of quoted equity securities - net 4,285,648 (9,638,489)
+ 58,915,432 (234,586)
+
+
+
+
+ 83
+ Annual Report 2026
+----
+S E C U R I T I E S L T D
+
+
+
+
+26.1 None of the directors or their spouse had any interest in the donées.
+ Six month
+ period ended
+ Note 2026 June 30, 2025
+27. OTHER INCOME Rupees
+
+ Markup income 27.1 73,384,477 41,544,549
+ Gain on disposal of property and equipment - 49,361
+ Others 41,870 6,559,799
+ 73,426,347 48,153,709
+
+27.1 Markup income
+
+ Markup on:
+ - Exposure deposits with NCCPL 57,467,288 23,576,396
+ - Loan to related parties 13,933,254 17,286,257
+ - Bank deposits 1,983,935 681,896
+ 73,384,477 41,544,549
+
+28. FINANCE COSTS
+
+ Markup on:
+ - Short-term borrowings 81,888,398 31,171,704
+ - Lease liability 9,865,167 3,963,782
+ 91,753,565 35,135,486
+ Bank charges 41.3 6,728,527 3,316,684
+ 98,482,092 38,452,170
+29. LEVIES
+
+ Income tax - Final tax regime 4,229,739 1,332,167
+
+
+ (Restated)
+ Six month
+ period ended
+ Note 2026 June 30, 2025
+30. TAXATION - NET
+ Rupees
+ Current 315,469,181 63,443,601
+ Prior 30.1 25,886,516 7,319,093
+ 341,355,697 70,762,694
+ Deferred 18,833,417 (9,061,501)
+ 360,189,114 61,701,193
+
+
+30.1 This includes an amount of Rs. 23.31 million recognised during the year in respect of a prior-year Super Tax
+ adjustment arising from the reassessment of the Companys liability pursuant to the judgment of the Constitutional
+ Bench of the Honourable Supreme Court of Pakistan dated January 27, 2026. The Company had previously
+ discharged Super Tax of Rs. 12.67 million for the relevant tax year, based on taxable income of Rs. 316.93 million
+ after adjustment of brought-forward business losses and unabsorbed depreciation, in accordance with the
+ judgment of the Honourable Islamabad High Court in Writ Petition No. 4027 of 2022.
+
+ The Constitutional Bench subsequently set aside the relevant judgments of the Islamabad High Court to the
+ extent that Section 4C of the Income Tax Ordinance, 2001 had been interpreted to allow such adjustments and
+ upheld the levy of Super Tax on income from all sources. Consequently, the tax authorities reassessed the
+ Companys taxable income at Rs. 449.89 million and determined the Super Tax liability at Rs. 35.99 million. After
+ adjustment of the Super Tax of Rs. 12.67 million previously paid, the resulting amount of Rs. 23.31 million was
+ recognised and paid by the Company during the year.
+
+
+
+
+ 85
+ Annual Report 2026
+----
+S E C U R I T I E S L T D
+
+
+
+ (Restated)
+ Six month
+ period ended
+ 2026 June 30, 2025
+ Changes in working capital items Rupees
+ (Increase) / decrease in current assets
+ - Short term investments - net 41,726,774 12,045,986
+ - Trade debts 475,929,539 (218,614,149)
+ - Receivables against margin financing (744,448,144) 86,844,962
+ - Loans, Advances, deposits, prepayments and other receivables (448,424,726) 523,215,979
+ (675,216,557) 403,492,778
+ Increase / (decrease) in current liabilities
+ - Trade and other payables 501,425,514 (612,857,419)
+ Cash generated from operations 690,288,425 42,853,429
+
+
+33. CASH AND CASH EQUIVALENTS
+
+ Cash and cash equivalents at the end of the reporting period as shown in the unconsolidated statement of
+ cash flows are reconciled to the related items in the unconsolidated statement of financial position as follows:
+
+ 2026 2025
+ Note Rupees
+ Cash and bank balances 14 690,343,113 170,320,957
+ Short-term borrowings - running finance 18 (635,688,833) (534,255,888)
+ 54,654,280 (363,934,931)
+
+
+34. RELATED PARTY TRANSACTIONS AND BALANCES
+
+ Related parties comprise of the subsidiary and other associated companies, key management personnel (including
+ directors) and their close family members, major shareholders of the Company and the staff provident fund.
+ Remuneration of the Chief Executive and Directors is disclosed in note 35 to these unconsolidated financial
+ statements. Transactions entered into, and balances held with, related parties during the year, are as follows:
+
+ June 30 June 30
+ Name of the related Transactions during the year 2026 2025
+ party Relationship and year end balances Rupees Rupees
+
+ AFT Japan (Private) Balance outstanding
+ Limited Subsidiary Receivable against expenses 3,824,848 -
+ Transactions during the year
+ Intertechnologies Associated Interest Accrued 5,477,491 2,925,434
+ (Private) Limited company
+ Balance outstanding
+ Loan receivable 54,407,308 48,929,817
+
+ Transactions during the year
+ Intermarket Oil Associated Loan repaid - 3,778,358
+ (Private) Limited company
+ Balance outstanding
+ Trade Receivable 500 500
+ Transactions during the year
+ AB Holdings Limited Associated Brokerage commission earned 1,020,798 -
+ company Balance outstanding
+ Trade payable 113,031 2,375,163
+
+
+
+
+ 87
+ Annual Report 2026
+----
+S E C U R I T I E S L T D
+
+
+
+
+37. FAIR VALUE OF ASSETS AND LIABILITIES
+ Fair value is the price that would be received to sell an asset or paid to transfer a liability in an orderly
+ transaction between market participants at the measurement date. Consequently, differences can arise
+ between carrying values and the fair value estimates.
+ The carrying amounts of all financial assets and liabilities reflected in the unconsolidated financial statements
+ approximate their fair values.
+ The Company measures fair values using the following fair value hierarchy that reflects the significance of
+ the inputs used in making the measurements:
+ Level 1: Quoted market price (unadjusted) in an active market.
+ Level 2: Valuation techniques based on observable inputs.
+ Level 3: Valuation techniques using significant unobservable inputs. This category includes all instruments
+ where the valuation technique includes inputs not based on observable data.
+ Fair values of financial assets that are traded in active markets are based on quoted market prices. For all
+ other financial instruments the Company determines fair values using valuation techniques unless the
+ instruments do not have a market / quoted price in an active market and whose fair value cannot be reliably
+ measured.
+ The table below analyses assets measured at fair value at the end of the reporting period by the level in the
+ fair value hierarchy into which the fair value measurement is categorized:
+
+ Level 1 Level 2 Level 3 Total
+
+ June 30, 2026 ------------ Amount in Rupees -----------
+ Financial assets measured at fair value
+
+ Investment in quoted equity securities 159,063,539 - - 159,063,539
+ Investment in units of mutual funds 66,767 - - 66,767
+
+
+ Level 1 Level 2 Level 3 Total
+
+ ------------ Amount in Rupees -----------
+ June 30, 2025
+ Financial assets measured at fair value
+
+ Investment in quoted equity securities 97,172,172 - - 97,172,172
+ Investment in units of mutual funds 63,660 - - 63,660
+
+38. CAPITAL MANAGEMENT
+38.1 Management of capital
+ The Companys objectives when managing capital are to safeguard the Companys ability to continue as a
+ going concern in order to provide returns for shareholders and benefits for other stakeholders and to maintain
+ an optimal capital structure.
+ Following is the quantitative analysis of what the Company manages as capital:
+ (Restated)
+ Note 2026 2025
+ Rupees
+ Shareholders' equity:
+ Issued, subscribed and paid up capital 15 1,287,510,240 1,287,510,240
+ Discount on issue of shares (622,379,278) (622,379,278)
+
+ Unappropriated profit 1,402,157,005 837,286,512
+
+ Total capital managed by the Company 2,067,287,967 1,502,417,474
+
+
+
+
+ 95
+ Annual Report 2026

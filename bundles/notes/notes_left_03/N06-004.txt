@@ -1,0 +1,783 @@
+Label: N06-004
+Company: Gharibwal Cement Limited
+Report year (YEAR): 2026
+
+CATEGORIES OF SHAREHOLDING
+AS AT JUNE 30, 2026
+2.3 Categories of Shareholders Shares Held Percentage
+2.3.1 Directors, Chief Executive Officer, and their spouse and minor children 362,043,384 90.4489
+2.3.2 Associated Companies, undertakings and related parties. (Parent Company) 0 0.0000
+2.3.3 NIT and ICP 630 0.0002
+2.3.4 Banks Development Financial Institutions, Non Banking Financial Institutions. 3,215 0.0008
+2.3.5 Insurance Companies 885,256 0.2212
+2.3.6 Modarabas and Mutual Funds 66,646 0.0167
+2.3.7 Shareholders holding 10% or more 322,728,662 80.6269
+2.3.8 General Public
+ a. Local 22,747,414 5.6830
+ b. Foreign 0 0.0000
+2.3.9 Others (to be specified)
+ - Joint Stock Companies 5,884,981 1.4702
+ - Foreign Companies 4,082,112 1.0198
+ - Pension Funds 747,417 0.1867
+ - Associations 43,637 0.0109
+ - Others 3,769,268 0.9417
+
+
+
+
+GHARIBWAL CEMENT LIMITED 35 ANNUAL REPORT 2026
+----
+CATEGORIES OF SHAREHOLDING
+AS AT JUNE 30, 2026
+Categories of shareholders Share Held Percentage
+Associated Companies, Undertakings and Related Parties (Name Wise Detail): - -
+
+Mutual Funds (Name Wise Detail)
+1 CDC - TRUSTEE BMA STOCK FUND (CDC) 66,646 0.0167
+
+Directors and their Spouse and Minor Chidren (Name Wise Detail):
+1 ABDUR RAFIQUE KHAN (CDC) 38,467,722 9.6103
+2 MUHAMMAD TOUSIF PERACHA (CDC) 227,040,664 56.7213
+3 AMNA KHAN (CDC) 45,266,472 11.3089
+4 DANIYAL JAWAID PARACHA (CDC) 252,000 0.0630
+5 MUSTAFA TOUSIF AHMED PARACHA (CDC) 494,000 0.1234
+6 KHALID SIDDIQ TIRMIZEY (CDC) 100,000 0.0250
+7 FAISAL AFTAB AHMAD 500 0.0001
+8 SHAFQAAT AHMED 500 0.0001
+9 ALI RASHID KHAN (CDC) 50,421,526 12.5968
+
+Executives: - -
+
+Public Sector Companies & Corporations: - -
+
+Banks, Development Finance Institutions, Non Banking Finance 1,635,888 0.4087
+
+Companies, Insurance Companies, Takaful, Modarabas and Pension Funds:
+
+Shareholders holding five percent or more voting intrest in the listed company (Name Wise Detail)
+1 MUHAMMAD TOUSIF PERACHA (CDC) 227,040,664 56.7213
+2 ALI RASHID KHAN (CDC) 50,421,526 12.5968
+3 AMNA KHAN (CDC) 45,266,472 11.3089
+4 ABDUR RAFIQUE KHAN (CDC) 38,467,722 9.6103
+
+All trades in the shares of the listed company, carried out by its Directors, Executives and their
+spouses and minor children shall also be disclosed:
+
+NAME SALE PURCHASE
+1 ABDUR RAFIQUE KHAN (CDC) 52,500,000 -
+2 MUHAMMAD TOUSIF PERACHA (CDC) - 1,124,560
+3 AMNA KHAN (CDC) - 22,500,000
+4 ALI RASHID KHAN (CDC) - 30,000,000
+
+
+
+
+GHARIBWAL CEMENT LIMITED 15
+ 36 ANNUAL REPORT 2026
+----
+The Company's calculations are primarily based on the 2006 IPCC Guidelines for National Greenhouse
+ Gas Inventories, supported by relevant emission and energy-conversion factors from the U.S. EPA
+ Climate Leadership Protocols (2024) and UNFCCC/IGES guidance on GHG accounting. Global
+ Warming Potential factors from IPCC AR5 and AR6 are used as applicable.
+
+
+ Scope 1
+ Scope 1 represents direct emissions from sources controlled by the Company, principally emissions
+ from clinker production, coal and other fuel combustion in the kiln, fuel used for captive power
+ generation and other direct fuel consumption under the Company's control.
+
+ Metric FY2026
+ Scope 1 GHG emissions 934,177 tCO2e
+ Scope 1 emissions intensity 0.65200 tCO2e / tonne cement
+
+ Scope 2
+ Scope 2 represents indirect emissions associated with purchased electricity. The Company reports
+ Scope 2 emissions using the location-based method, applying the average emissions factor of the
+ national electricity grid supported by relevant UNFCCC/IGES guidance.
+
+ Metric FY2026
+ Scope 2 GHG emissions - location-based 11,226 tCO2e
+ Scope 2 emissions intensity 0.007835 tCO2e / tonne cement
+
+ Scope 3
+ Scope 3 GHG emissions are not presented for FY2026 under the applicable first-year transition
+ relief. The Company intends to develop its Scope 3 inventory for subsequent reporting periods.
+
+ The Company planted 3,021 trees during the year under review.
+
+8. Energy Consumption and Intensity
+
+ Energy Indicator FY2026
+ Thermal energy consumption 3,546,577 GJ
+ Specific thermal energy 3,255 MJ / tonne clinker
+ Grid electricity purchased 23,145,480 kWh
+ Solar electricity 31,440,323 kWh
+ Waste heat recovery electricity 36,959,970 kWh
+ Total electricity consumption 125,663,889 kWh
+ Specific electricity consumption 87.71 kWh / tonne cement
+
+ The Company monitors energy consumption and specific energy use to identify opportunities for
+ operational improvement.
+
+9. Water Management and Stewardship
+
+ Water is critical to the Company’s operations, and responsible management is central to its
+ sustainability framework. To secure operational supply, the Company operates an 18-kilometer
+ underground pipeline drawing water from the Jhelum River bank. Total water consumption for the
+ financial year ended June 30, 2026, was approximately 711,460 m3. To promote community
+ stewardship, the Company utilizes its pipeline network to supply clean drinking water to local
+ residents. To reduce river abstraction, plans are underway to construct a rainwater harvesting
+ reservoir for manufacturing use, while operational Reverse Osmosis (RO) plants support on-site
+ water recycling and treatment. These measures mitigate water availability risks, build operational
+ resilience, and support long-term environmental stewardship.
+
+
+
+
+GHARIBWAL CEMENT LIMITED 54 ANNUAL REPORT 2026
+----
+STATEMENT OF
+FINANCIAL POSITION
+AS AT JUNE 30, 2026
+ Note 2026 2025
+ASSETS (Rupees in 000s)
+
+ Non Current Assets
+ Property, plant and equipment 4 28,686,747 28,925,756
+ Intangible assets 5 - -
+ Loan and advances 6 - 233,333
+ Deposits 7 47,253 47,253
+
+ 28,734,000 29,206,342
+ Current Assets
+ Inventories 8 4,376,027 5,879,777
+ Trade and other receivables 9 999,323 909,237
+ Loan and advances 10 300,939 304,812
+ Deposits 11 59,538 58,838
+ Prepayments 12 253,654 93,980
+ Tax retunds due from Government - income tax 664,121 337,278
+ Short term Investments 13 3,786,975 1,537,520
+ Cash and cash equivalent 14 2,306,663 352,978
+
+ 12,747,240 9,474,420
+
+TOTAL ASSETS 41,481,240 38,680,762
+
+EQUITY AND LIABILITIES
+
+ Share Capital and Reserves
+ Authorized share capital (800 million ordinary share of Rs. 10 each) 8,000,000 8,000,000
+
+ issued subscribed and paid up capital 15 4,002,739 4,002,739
+ Surplus on revaluation of property, plant and equipment 16 7,707,364 7,861,002
+ Retained earnings 16,330,556 13,992,334
+
+ 28,040,659 25,856,075
+ Non Current Liabilities
+ Borrowings 17 609,908 618,750
+ Deferred taxation 18 7,673,960 8,434,343
+
+ 8,283,868 9,053,093
+ Current Liabilities
+ Trade and other payables 19 4,602,220 3,373,592
+ Borrowings - current portion 17 402,036 275,000
+ Markup and profit payable 20 282 -
+ Employees' benefits obligation 21 90,457 86,815
+ Contract liabilities 22 52,880 27,907
+ Unclaimed dividend 8,838 8,280
+
+ 5,156,713 3,771,594
+
+CONTINGENCIES AND COMMITMENTS 23 - -
+
+TOTAL EQUITY AND LIABILITIES 41,481,240 38,680,762
+
+The annexed notes 1 to 44 form an integral part of these financial statements.
+
+
+
+
+ CHIEF EXECUTIVE OFFICER CHIEF FINANCIAL OFFICER DIRECTOR
+
+
+
+GHARIBWAL CEMENT LIMITED 75 ANNUAL REPORT 2026
+----
+STATEMENT OF
+CASH FLOWS
+FOR THE YEAR ENDED JUNE 30, 2026
+
+ Note 2026 2025
+ (Rupees in 000s)
+CASH FLOW FROM OPERATING ACTIVITIES
+
+ Net profit before levy and income tax 3,459,236 3,589,790
+ Adjustment for non-cash and other items 34 974,847 1,202,496
+
+ Operating profit before working capital changes 4,434,084 4,792,286
+ Net changes in working capital 35 2,427,062 (378,498)
+
+ Cash inflow from operation 6,861,145 4,413,788
+
+ Finance cost paid (134,213) (221,999)
+ Net changes in employees' benefits obligation 3,642 16,800
+ Income tax paid (1,961,603) (1,239,450)
+
+ Net cash inflow from operating activities 4,768,971 2,969,139
+
+CASH FLOW FROM INVESTING ACTIVITIES
+
+ Payment for property, plant and equipment (1,081,472) (1,712,267)
+ Proceeds on disposal of fixed assets 13,679 14,849
+ Short term investments - net (2,229,878) (1,120,369)
+ Markup income on investments 30 123,056 128,198
+ Dividend income on investments 30 6,487 139
+ Capital gain from investments 30 249,753 107,000
+ Loan returned by Balochistan Glass Limited (related party) - net 233,333 58,333
+ Markup received from Balochistan Glass Limited (related party) 86,263 117,355
+ L/G commission received from Balochistan Glass Limited (related party) 5,332 22,966
+
+ Net cash outflow from investing activities (2,593,447) (2,383,796)
+
+CASH FLOW FROM FINANCING ACTIVITIES
+
+ Repayment of borrowings (231,806) (284,871)
+ Proceeds against fresh borrowings 350,000 -
+ Dividend paid to directors and closed family members (net of tax) 17b (302,050) (310,236)
+ Dividend paid to other shareholders (net of tax) (37,983) (28,644)
+
+ Net cash outflow from financing activities (221,839) (623,751)
+
+Net increase / (decrease) in cash and cash equivalent 1,953,685 (38,408)
+
+Cash and cash equivalent at beginning of year 352,978 391,386
+
+Cash and cash equivalent at end of year 14 2,306,663 352,978
+
+
+The annexed notes 1 to 44 form an integral part of these financial statements.
+
+
+
+
+ CHIEF EXECUTIVE OFFICER CHIEF FINANCIAL OFFICER DIRECTOR
+
+
+
+
+GHARIBWAL CEMENT LIMITED 79 ANNUAL REPORT 2026
+----
+Note 2026 2025
+ (Rupees in 000s)
+
+4bb The carrying amount of temporarily idle property, plant
+ and equipment, as included in note 4a, is as under:
+ Building and foundations 100,353 105,635
+
+4bc Heavy earth moving machinery includes used dumpers having book value of Rs. 8.797 million
+ (FY2025: Rs. 10.997 million) which had been purchased with the funds of the Company. These are
+ in the possession of the Company and are being used for transportation of raw material within the
+ factory premise, but these are not yet registered in the name of the Company.
+
+4bd Particulars of immovable property (i.e. land and building) in the name of the Company are as
+ follows:
+
+ Location Usage Area
+ Ismailwal, Tehsil Pind Dadan Khan Manufacturing facility 2,378 Kanals & 5 Marla
+ Ismailwal, Tehsil Pind Dadan Khan - (see Note 23c) Manufacturing facility 400 Kanals
+ Jutana, Tehsil Pind Dadan Khan Infrastructure 127 Kanal & 14 Marla
+ Dewanpur, Tehsil Pind Dadan Khan Pumping station 58 Kanal & 17 Marla
+ Gharibwal, Tehsil Pind Dadan Khan Pumping station 248 Kanal & 19 Marla
+ Sahowal, Tehsil Pind Dadan Khan Pumping station 376 Kanal & 15 Marla
+ First Capital Tower, 1st Floor, 27-H, Gulberg-II, Lahore Head office 17,950 square feet
+
+4be The particulars of items of operating fixed assets disposed of during the year incase where written
+ down value of each itms is Rs. 500,000 or more is as follows:
+
+ Particular Cost Book Value Sales Value Gain / (loss) Buyer and mode
+ Honda Civic 3,838 1,133 5,000 3,867 Farid Masood (ex-employee - market based value)
+ Honda City 2,980 1,167 3,090 1,923 Shams ul Islam (market based value)
+ Wagon R 1,592 648 - (648) Awarded to family of late employee
+
+
+ 2026 2025
+ (Rupees in 000s)
+4c Capital work-in-progress
+ Opening balance 3,442,482 3,182,895
+ Additions / adjustment 867,838 1,631,490
+ Transferred to fixed assets - (1,371,903)
+
+ Closing balance 4,310,320 3,442,482
+ Advances for capital expenditures 193,701 101,088
+
+ 4,504,021 3,543,570
+
+5. INTANGIBLE ASSETS
+
+ The Company’s ERP software, which represents its only intangible asset, has been fully amortised.
+ Notwithstanding its nil carrying amount, the software continues to be used in the Company’s
+ operational and financial processes. In accordance with IAS 38, the asset remains recognised at
+ its nil carrying amount until it is derecognised. Management has assessed that the software
+ continues to provide economic benefits and therefore remains in active use.
+ Note 2026 2025
+ (Rupees in 000s)
+6. LOAN AND ADVANCES
+
+ Secured and considered good
+ Balochistan Glass Limited (related party) 6a 291,667 525,000
+ Less: Current maturity to be recovered in 12 months 10 (291,667) (291,667)
+
+ - 233,333
+
+
+GHARIBWAL CEMENT LIMITED 91 ANNUAL REPORT 2026
+----
+6a In the Annual General Meeting held on 24 October 2024, the members approved a long-term loan
+ to the associated company through the conversion of the outstanding balance against the short
+ term loan, in accordance with the requirements of Section 199 of the Companies Act, 2017.
+
+ The loan is repayable in ten (10) equal quarterly instalments, with the final instalment due on 30
+ June 2027. The facility carries a mark-up rate of KIBOR + 3.5% per annum, which is recognised on
+ an accrual basis. Mark-up is to be serviced bi-annually. The maximum outstanding balance at any
+ month-end during the financial year was Rs. 525 million (2025: Rs. 583 million).
+
+ The loan is secured by the personal guarantee of a common sponsoring director, supported by post
+ dated cheque(s) provided as collateral. Management considers the security arrangements
+ adequate and the loan fully recoverable.
+ Note 2026 2025
+ (Rupees in 000s)
+7. DEPOSITS
+ Considered good but unsecured
+ Utilities companies 47,253 47,253
+8. INVENTORIES
+ Stock in trade 8a 1,441,247 3,370,364
+ Fuel, parts and supplies 8b 2,934,780 2,509,413
+ 4,376,027 5,879,777
+8a STOCK IN TRADE
+ Raw material 167,679 67,186
+ Work in process 1,033,990 3,117,378
+ Finished goods 130,067 128,121
+ Packing material 109,511 57,679
+ 1,441,247 3,370,364
+8b FUEL, PARTS AND SUPPLIES
+ Fuel, supplies, store items 1,641,408 1,229,426
+ Consumable parts 1,311,869 1,266,540
+ Loose tools 6,855 -
+ Inventories in transit 9,283 48,082
+ 2,969,415 2,544,048
+ Less: Provision for slow moving and obsolete items (34,635) (34,635)
+ 2,934,780 2,509,413
+9. TRADE AND OTHER RECEIVABLES
+ Unsecured and Considered good
+ Trade receivable from contracts with customers 9a 980,501 866,902
+ Markup receivable from Balochistan Glass Limited (related party) 18,362 36,543
+ Commission on L/G receivable from
+ Balochistan Glass Limited (related party) - 5,332
+ Other receivables 460 460
+ 999,323 909,237
+9a Credit risk analysis of trade receivables is presented
+ in Note 36b.
+10. LOAN AND ADVANCES
+ Considered good and Secured
+ Advances to employees against salaries 10a 8,126 10,474
+ Advances to employees for expenses 1,146 2,671
+ Current maturity of long term loan to
+ Balochistan Glass Limited 6 291,667 291,667
+ 300,939 304,812
+
+
+GHARIBWAL CEMENT LIMITED 92 ANNUAL REPORT 2026
+----
+10a Advances against salary are granted to unionised employees in accordance with the applicable
+ collective bargaining (peace) agreement. Advances are also provided to officers to meet urgent
+ personal needs, including house construction, education and marriage expenses. Such advances
+ are recoverable through salary deductions in up to 12 monthly instalments and are secured against
+ the employees' post-retirement benefits.
+ Note 2026 2025
+ (Rupees in 000s)
+11 DEPOSITS
+ Considered good but unsecured
+ Margin against letters of guarantee from banks 59,538 58,838
+12 PREPAYMENTS
+ Considered good but unsecured
+ Advances to suppliers 250,678 91,394
+ Prepaid expenses 2,976 2,586
+ 253,654 93,980
+13 SHORT TERM INVESTMENTS
+ FVTPL
+ Mutual funds 3,660,283 1,503,163
+ Listed equity shares 109,272 16,935
+ 3,769,555 1,520,098
+ At amortised cost
+ Term deposit receipts 13a 17,420 17,422
+ 3,786,975 1,537,520
+13a These term deposits receipts are placed with scheduled banks with profit @ 6.70% - 8.36% p.a.
+ (FY2025: 7.70%-10.90% p.a.). These are held under lien against letters of credit facility by the bank.
+ Note 2026 2025
+ (Rupees in 000s)
+14 CASH AND CASH EQUIVALENT
+ Cash in hand 1,938 1,711
+ Cash at banks in local currency
+ Current accounts 723,069 271,4374
+ PLS accounts 14a 1,580,446 78,596
+ 2,303,515 350,033
+ Cash at banks in foreign currency
+ USD accounts 1,210 1,234
+ 2,306,663 352,978
+14a These accounts bear profit ranging from 5.00% to 9.5% p.a. (FY2025: 9.00% to 20.50% p.a.). Out
+ of these balances, Rs. 1,133.587 Million (FY2025: Nil) are held under lien against letter of guarantee
+ and letter of credit facilities by a commercial bank.
+
+ 2026 2025 2026 2025
+ (Numbers) (Rupees in 000s)
+15 SHARE CAPITAL
+ Issued, subscribed and paid up capital
+ Ordinary shares of Rs. 10 each:
+ fully paid in cash 386,842,543 386,842,543 3,868,425 3,868,425
+ fully paid as bonus shares 13,431,417 13,431,417 134,314 134,314
+
+ 400,273,960 400,273,960 4,002,739 4,002,739
+
+
+GHARIBWAL CEMENT LIMITED 93 ANNUAL REPORT 2026
+----
+Note 2026 2025
+ (Rupees in 000s)
+19b Workers' Profit Participation Fund
+ Opening balance 87,131 154,994
+ Allocation for the year 28 182,065 192,792
+ 269,196 347,786
+ Payment made during the year (88,677) (260,655)
+ Closing balance 180,519 87,131
+19c Workers' Welfare Fund
+ Opening balance 73,261 57,768
+ Allocation for the year 28 87,752 73,261
+ 161,013 131,029
+ Payment made during the year (71,332) (57,768)
+ Closing balance 89,681 73,261
+
+20 MARKUP AND PROFIT PAYABLE
+
+ Banks and Financial Institutions
+ Long term borrowings 282 -
+
+
+21 EMPLOYEES' BENEFIT OBLIGATIONS
+
+ Employees' benefit obligations 84,689 84,491
+ Provident Fund Trust (related party) 5,768 2,324
+
+ 90,457 86,815
+
+22 CONTRACT LIABILITIES
+
+ The contract liabilities primarily relate to advance consideration received from customers for the
+ sale of goods, for which revenue is recognised at a point in time when control of the goods is
+ transferred to the customers.
+
+ An amount of Rs. 22.046 million (FY2025: Rs. 9.104 million) that was recognised as contract
+ liabilities at the beginning of the period has been recognised as revenue during the financial year.
+
+23 CONTINGENCIES AND COMMITMENTS
+
+23a The Competition Commission of Pakistan (CCP) initiated suo motu proceedings and issued a Show
+ Cause Notice dated October 28, 2008 under Section 30 of the Competition Ordinance, 2007 to
+ almost all cement manufacturers, including the Company, alleging a coordinated increase in cement
+ prices across the country. The CCP, through its order dated August 27, 2009, imposed a penalty of
+ Rs. 39.126 million on the Company.
+
+ The cement manufacturers, including the Company, challenged the CCP’s order before the Lahore
+ High Court, Lahore (LHC), seeking a declaration that the Competition Ordinance, 2007 and Regulation
+ 22 of the Competition (General Enforcement) Regulations, 2007 are ultra vires the Constitution, and
+ further praying that the Show Cause Notice dated October 28, 2008 and the order dated August 27,
+ 2009 be declared illegal. Appeals were also filed before the Honourable Supreme Court of Pakistan
+ (SCP).
+
+ The LHC, through its order dated August 31, 2009, restrained the CCP from enforcing its order
+ against the Company. Subsequently, the CCP Appellate Tribunal was constituted to hear appeals
+ against penalties imposed by the CCP. The SCP remanded all pending appeals to the Tribunal for
+ adjudication. However, the constitution of the Tribunal has also been challenged by the Company
+ and other stakeholders before the Honourable Sindh High Court (SHC) on various legal grounds,
+ and the SHC has granted a stay order in favour of the Company against the functioning of the
+ Tribunal.
+
+
+
+GHARIBWAL CEMENT LIMITED 96 ANNUAL REPORT 2026
+----
+Note 2026 2025
+ (Rupees in 000s)
+27a Auditors' remuneration
+ Statutory auditors
+ Audit fee 1,985 1,727
+ Half year review fee 725 725
+ Certifications fee 100 84
+ Out-of-pocket expenses 150 150
+
+ 2,960 2,686
+
+28 OTHER EXPENSES
+
+ Workers' Profit Participation Fund 19b 182,065 192,792
+ Workers' Welfare Fund 19c 87,752 73,261
+
+ 269,817 266,053
+
+29 OTHER INCOME
+
+ Gain on disposal of fixed assets 9,213 11,612
+
+30 FINANCE INCOME
+
+ Profit on bank deposits 123,056 128,198
+ Capital gains 249,753 107,000
+ Dividend income 6,487 139
+ Unrealized gain on fair value reassessment of investments 19,577 4,331
+ Markup on advance to Balochistan Glass Limited (related party) 68,082 109,068
+ Commission on LG for Balochistan Glass Limited (related party) - 20,896
+
+ 466,955 369,632
+
+31 FINANCE COST
+
+ Banks and financial institutions
+ Long term borrowings 116,261 192,602
+ Un-winding up of discount and catch up adjustments - 13,928
+ Letters of credit financing cost 2,099 355
+ Bank guarantees commission 13,223 21,742
+ Bank charges 2,912 4,515
+
+ 134,495 233,142
+
+ Default charge on taxes and duties - 2,030
+ Workers Profit Participation Fund (related party) - 17,052
+ Foreign currency exchange loss / (credit) 506 (31)
+
+ 135,001 252,193
+
+32 TOTAL LEVY AND INCOME TAX EXPENSE
+
+ Levy - Final Tax 32a 39,344 16,085
+ Income Tax 32b 1,074,808 1,368,961
+
+ 1,114,152 1,385,046
+
+32a LEVY - FINAL TAX
+ Final tax on dividend u/s 150 1,881 35
+ Final tax on capital gain u/s 37A 37,463 16,050
+
+ 39,344 16,085
+
+ This represents final taxes paid under provisions of Income Tax Ordinance, 2001 (ITO, 2001),
+ representing levy in terms of requirements of IFRIC 21/IAS 37.
+
+
+
+GHARIBWAL CEMENT LIMITED 100 ANNUAL REPORT 2026
+----
+More than More than More than
+ Carrying Contractual Within 6 6 months 1 year and 5 years and Total
+ value cash flows months and up to up to 5 up to 10
+ 12 months years years
+ (Rupees in 000s)
+ As at June 30, 2026
+ Borrowings 1,011,944 1,011,944 200,846 201,190 609,908 - 1,011,944
+ Trade and other payables 1,318,976 1,318,976 1,318,976 - - - 1,318,976
+ Employee benefits obligation 90,457 90,457 90,457 - - - 90,457
+ Markup and profits payable 282 282 282 - - - 282
+ Unclaimed dividend 8,838 8,838 8,838 - - - 8,838
+
+ 2,430,497 2,430,497 1,619,399 201,190 609,908 - 2,430,497
+
+ As at June 30, 2025
+ Borrowings 893,750 893,750 68,750 137,500 687,500 - 893,750
+ Trade and other payables 1,936,433 1,936,433 1,936,433 - - - 1,936,433
+ Employee benefits obligation 86,815 86,815 86,815 - - - 86,815
+ Markup and profits payable - - - - - - -
+ Unclaimed dividend 8,280 8,280 8,280 - - - 8,280
+
+ 2,925,278 2,925,278 2,100,278 137,500 687,500 - 2,925,278
+
+36d Fair value of financial instruments:
+ Fair value is the price that would be received to sell an asset or paid to transfer a liability in an
+ orderly transaction between market participants at the measurement date. Underlying the definition
+ of fair value is the presumption that the Company is a going concern without any intention or
+ requirement to curtail materially the scale of its operations or to undertake a transaction on adverse
+ terms.
+ IFRS 13, ‘Fair Value Measurements’ requires the Company to classify fair value measurements
+ using a fair value hierarchy that reflects the significance of the inputs used in making the
+ measurements.
+ The fair value hierarchy has the following levels:
+ i- Quoted prices (unadjusted) in active markets for identical assets or liabilities that the entity
+ can access at the measurement date (level 1).
+ ii- Inputs other than quoted prices included within Level 1 that are observable for the asset or
+ liability, either directly or indirectly (level 2).
+ iii- Inputs for the asset or liability that are not based on observable market date
+ (unobservable inputs) (level 3).
+
+ The Company has not disclosed the fair values of the current financial assets and current financial
+ liabilities disclosed in note 35 as these are for short term or reprice over short term. Therefore, their
+ carrying amounts are reasonable approximation of fair value. Fair value of short term investment
+ in mutual funds is determined using published unit price (Level 2).
+
+ Transfers between levels of the fair value hierarchy are recognized at the end of the reporting period
+ during which the changes have occurred. During the year, there were no transfers between level 1
+ and level 2 fair value measurements, and no transfers into and out of level 3 fair value measurement.
+
+36e Capital Risk Management:
+ The Board’s policy is to maintain an efficient capital base so as to maintain investor, creditor and
+ market confidence and to sustain the future development of its business. The Board of Directors
+ monitors the return on capital employed, which the Company defines as operating income divided
+ by total capital employed. The Board of Directors also monitors the level of dividends to ordinary
+ shareholders. The Company’s objectives when managing capital are:
+
+ a) to safeguard the entity’s ability to continue as a going concern, so that it can continue to provide
+ returns for shareholders and benefits for other stakeholders; and
+ b) to provide an adequate return to shareholders.
+
+ The Company manages the capital structure in the context of economic conditions and the risk
+ characteristics of the underlying assets. In order to maintain or adjust the capital structure, the
+ Company may, for example, adjust the amount of dividends paid to shareholders, issue new shares,
+ or sell assets to reduce debt.
+
+ The Company monitors capital using a gearing ratio, which is net debt divided by total capital plus
+ net debt. Net debt is calculated as total loans and borrowings less cash and cash equivalents.
+
+
+
+GHARIBWAL CEMENT LIMITED 106 ANNUAL REPORT 2026
+----
+The Chief Executive, executive directors and certain executives are provided company-maintained
+ vehicles and reimbursement of travelling expenses incurred for business purposes. Air travel facilities
+ are also provided to the Chief Executive, executive directors and certain executives for official
+ business.
+40 RELATED PARTIES AND TRANSACTIONS WITH RELATED PARTIES
+
+ Related parties include associated entities, directors and their close family members, key
+ management personnel and post employment benefits / trusts listed as below:
+ 2026 2025
+ Name of related parties Relationship Direct sharehold ing
+ %age in the
+ Company
+ Muhammad Tousif Peracha Chief Executive Officer 56.721% 56.440%
+ Tabbasum Tousif Peracha Spouse of director 0.000% 0.000%
+ Mustafa Tousif Ahmed Peracha Director 0.123% 0.123%
+ Abdur Rafique Khan Director/Chairman 9.610% 22.726%
+ Ali Rashid Khan Director 12.597% 5.102%
+ Amna Khan Director 11.309% 5.688%
+ Faisal Aftab Ahmad Director 0.000% 0.000%
+ Daniyal Jawaid Peracha Director 0.063% 0.063%
+ Khalid Siddiq Tirmizey Director 0.025% 0.025%
+ Shafqaat Ahmed Director 0.000% 0.000%
+ Balochistan Glass Limited Associated company (Common directorship) 0.000% 0.000%
+ Shahpur Commerce (Pvt) Limited Associated company (Common directorship) 0.000% 0.000%
+ MMM Holding (Pvt) Limited Associated company (Common directorship) 0.000% 0.000%
+ GCL Officers' Provident Fund Trust Trust of post employment benefit 0.000% 0.000%
+ GCL WPPF Trust Trust of post employment benefit 0.000% 0.000%
+ Abdul Shoeb Piracha Key management personnel 0.000% 0.000%
+ Muhammad Shamail Javed Key management personnel 0.000% 0.000%
+ Farukh Naveed Key management personnel 0.000% 0.000%
+ Muhammad Tahir Key management personnel 0.000% 0.000%
+ Transactions with Balochistan Glass Limited (as associated company) are disclosed in Note 6, 9,
+ 10, 23k, 30 of these financial statements. Whereas cash movements are disclosed in the Statement
+ of Cash Flow.
+
+ Transactions of WPPF and with GCL WPPF Trust are disclosed in Note 19b and 28 of these financial
+ statements.
+
+ Remuneration of chief executive officer, directors, chairman and meeting fee are disclosed in note
+ 39. Dividend paid to directors is disclosed in Cash Flow Statement.
+
+ Details of transactions with related parties during the year, other than those which have been
+ disclosed elsewhere in these financial statements, are as follows:
+ 2026 2025
+ (Rupees in 000s)
+ Transactions with associates
+
+ Shahpur Commerce (Pvt) Limited
+ Purchase of coal 134,051 207,156
+
+ Transactions with key management personnel
+ Salaries and benefits 118,198 173,894
+ Post employment benefit 1,343 2,294
+ Sales of vehicles - 3,200
+
+ Transactions with post employment benefits (provident funds)
+ Contribution by the Company
+ Cost of sales 20,128 21,638
+ Administrative and general expenses 6,019 5,056
+ Selling and distribution expenses 569 847
+
+
+
+
+GHARIBWAL CEMENT LIMITED 108 ANNUAL REPORT 2026
+----
+2026 2025
+41 CAPACITY AND PRODUCTION - CLINKER (Tons)
+
+ Listed capacity 2,250,000 2,250,000
+
+ Production 1,096,058 1,136,193
+
+ Lower capacity utilization of cement plant as well as change in actual production over the last year
+ is due to gap between demand and supply of cement in local market. The capacity figure of the
+ plant is based on 300 working days in a year.
+
+ Note 2026 2025
+ (Rupees in 000s)
+42 SHARIAH COMPLIANCE DISCLOSURE
+
+ Disclosures Required in relations to the
+ Statement of Financial Position
+
+ Liability Side:-
+ i. Financing (long-term, short-term, or lease financing)
+ obtained as per Islamic mode 17 43,194 -
+ ii. Interest or mark-up accrued on any conventional
+ loan or advance; 20 282 -
+
+ Asset Side:-
+ iii. Long-term and short-term Shariah compliant
+ Investments; 13 1,891,908 1,113,947
+ iv. Shariah-compliant bank deposits, bank balances,
+ and TDRs; 196,302 60,465
+
+ Disclosures Required in relation to the Statement of
+ Comprehensive Income:-
+ v. Revenue earned from a Shariah-compliant
+ business segment; 24 22,312,807 19,686,815
+ vi. Break-up of late payments or liquidated damages; - -
+ vii. Gain or loss or dividend earned on Shariah
+ compliant investments or share of profit
+ from Shariah-compliant associates; 3,910 125
+ viii. Profit earned from Shariah-compliant bank deposits,
+ bank balances, or TDRs; 1,406 1,404
+ ix. Exchange gain earned from actual currency; - 31
+ x. Exchange gains earned using conventional derivative
+ financial instruments; - -
+ xi. Profit paid on Islamic mode of financing; - -
+ xii. Total Interest earned on any conventional loan
+ or advance; 68,082 129,964
+ xiii. Source and detailed breakup of other income,
+ including breakup of other or miscellaneous
+ portions of other income into Shariah-compliant
+ and non-compliant income; 30
+
+ Sharia-Compliant income
+ Gain on disposal of fixed assets 9,213 11,612
+ Profit on bank deposits or TDR 1,406 1,404
+ Capital gains 119,711 664
+ Unrealised capital gains 19,099 2,393
+ Dividend income 4,452 125
+ Exchange gain - 31
+
+ Non-Compliant Income
+ Markup on loan to associated company 68,082 129,964
+ Profit on bank deposits or TDR 121,650 126,794
+ Capital gains 130,042 106,336
+ Unrealised capital gains 478 1,938
+ Dividend income 2,035 14
+
+
+GHARIBWAL CEMENT LIMITED 109 ANNUAL REPORT 2026

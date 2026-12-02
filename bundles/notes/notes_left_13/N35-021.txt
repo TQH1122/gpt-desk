@@ -1,0 +1,916 @@
+Label: N35-021
+Company: Nagina Cotton Mills Limited
+Report year (YEAR): 2025
+
+NAGINA COTTON MILLS LTD.
+ NAGINA
+
+ NAGINA GROUP
+
+
+
+
+ Vision:
+To strive for excellence through commitment, integrity, honesty and team work.
+
+
+ Mission:
+The mission of Company is to operate state of the art spinning machinery capable of
+producing high quality carded and combed, cotton, core spun and blended yarn for knitting
+and weaving.
+
+The Company will conduct its operations prudently assuring customer satisfaction and will
+provide profits and growth to its shareholders through;
+
+ Providing quality products and services to our customers mainly engaged in the
+ ?
+ manufacturing of textile products.
+
+ Manufacturing of cotton, core spun and blended yarn as per the customers'
+ ?
+ requirements and market demand.
+
+ Exploring the global market with special emphasis on Europe and USA.
+ ?
+
+ Keeping pace with the rapidly changing technology by continuously balancing,
+ ?
+ modernization and replacement (BMR) of plant and machinery.
+
+ Enhancing the profitability by improved efficiency and cost controls.
+ ?
+
+ Recruiting, developing, motivating and retaining the personnel having exceptional
+ ?
+ ability and dedication by providing them good working conditions, performance
+ based compensation, attractive benefit program and opportunity for growth.
+
+ Protecting the environment and contributing towards the economic strength of the
+ ?
+ country and function as a good corporate citizen.
+
+
+
+
+ 13
+----
+NAGINA COTTON MILLS LTD.
+ NAGINA
+
+ NAGINA GROUP
+
+
+ PATTERN OF SHAREHOLDING
+ AS AT JUNE 30, 2025
+ CUIN (INCORPORATION NUMBER) 0002500
+ No. of Shareholding Total
+ Shareholders From To Shares Held
+
+
+ 432 1 100 13,029
+ 250 101 500 70,539
+ 70 501 1000 57,947
+ 116 1001 5000 284,166
+ 34 5001 10000 247,742
+ 7 10001 15000 88,111
+ 7 15001 20000 119,548
+ 2 20001 25000 44,500
+ - 25001 30000 -
+ 2 30001 35000 64,868
+ - 35001 115000 -
+ 1 115001 120000 118,736
+ - 120001 225000 -
+ 1 225001 230000 227,000
+ - 230001 390000 -
+ 1 390001 395000 390,284
+ - 395001 695000 -
+ 2 695001 700000 1,400,000
+ - 700001 1015000 -
+ 3 1015001 1020000 3,051,542
+ - 1020001 1395000 -
+ 1 1395001 1400000 1,400,000
+ 1 1400001 1405000 1,400,500
+ - 1405001 3225000 -
+ 2 3225001 3230000 6,454,419
+ - 3230001 3265000 -
+ 1 3265001 3270000 3,267,069
+
+ 933 Total:- 18,700,000
+
+ 33
+----
+ANNUAL REPORT 2025
+ NAGINA
+ CATAGORIES OF SHAREHOLDERS
+ AS AT JUNE 30, 2025 NAGINA GROUP
+
+
+ Sr # Categories of Shareholders Shares Held Percentage
+ 1) Directors, Chief Executive Officer, and their
+ Spouse and Minor Children
+ i) MR. SHAHZADA ELLAHI SHAIKH 3,227,350 17.26
+ ii) MR. SHAUKAT ELLAHI SHAIKH 3,267,069 17.47
+ iii) MR. SHAFQAT ELLAHI SHAIKH 3,227,069 17.26
+ iv) MR. RAZA ELLAHI SHAIKH 1,400,500 7.49
+ v) MR. AMIN ELLAHI SHAIKH 1,400,000 7.49
+ vi) MR. HAROON SHAHZADA ELLAHI SHAIKH 700,000 3.74
+ vii) MR. SHAFIQ UR REHMAN 500 0.00
+ viii) MR. HASAN AHMED 500 0.00
+ ix) MS. TOSHEEBA SARWAR 500 0.00
+ x) MR. NAVEED AKHTER SHARIF 500 0.00
+ xi) MRS. HUMERA SHAHZADA ELLAHI SHEIKH 4,248 0.02
+ xii) MRS. MONA SHAUKAT SHAIKH 4,248 0.02
+ xiii) MRS. SHAISTA SHAFQAT 4,248 0.02
+
+ 13,236,732 70.78
+ 2) Associated Companies, Undertakings and
+ Related Parties
+
+ i) HAROON OMER (PVT) LIMITED 1,017,147 5.44
+ ii) MONELL (PVT) LIMITED 1,017,147 5.44
+ iii) ICARO (PVT) LIMITED 1,017,248 5.44
+ iv) ELLAHI INTERNATIONAL (PVT) LLIMITED 9,000 0.05
+ 3,060,542 16.37
+
+ 3) NIT and ICP 1,430 0.01
+
+ 4) Banks, Development Finance Institutions,
+ Non Banking Finance Institutions
+
+ i) NATIONAL DEVE. FINANCE CORP. 5,560 0.03
+ ii) ESCORTS INVESTMENT BANK LIMITED 30 0.00
+ 5,590 0.03
+
+ 5) Insurance Companies Nil Nil
+
+ 6) Modarabas and Mutual Funds Nil Nil
+
+ 7) Shareholders Holding 10% or more
+
+ i) MR. SHAUKAT ELLAHI SHAIKH 3,267,069 17.47
+ ii) MR. SHAHZADA ELLAHI SHAIKH 3,227,350 17.26
+ iii) MR. SHAFQAT ELLAHI SHAIKH 3,227,069 17.26
+ 9,721,488 51.99
+ 8) General Public
+ i) a. Local 2,388,168 12.77
+ ii) b. Foreign - -
+ 9) Others (Joint Stock Companies) 8,038 0.04
+
+ 34
+----
+ANNUAL REPORT 2025
+ NAGINA
+
+ NAGINA GROUP
+
+
+
+STATEMENT OF FINANCIAL POSITION
+AS AT JUNE 30, 2025
+ 2025 2024
+ Note Rupees Rupees
+EQUITY AND LIABILITIES
+
+SHARE CAPITAL AND RESERVES
+
+Authorized share capital
+50,000,000 (2024: 50,000,000) ordinary shares of Rs. 10 each 500,000,000 500,000,000
+
+
+Issued, subscribed and paid-up capital 5 187,000,000 187,000,000
+Capital reserves 6 265,704,614 262,238,346
+Revenue reserve - unappropriated profit 4,306,826,606 4,279,130,477
+TOTAL EQUITY 4,759,531,220 4,728,368,823
+
+LIABILITIES
+
+NON CURRENT LIABILITIES
+
+Long term finances 7 4,181,862,874 4,797,375,158
+Deferred tax 8 122,612,114 -
+Employee retirement benefits 9 294,457,333 241,031,213
+ 4,598,932,321 5,038,406,371
+
+CURRENT LIABILITIES
+
+Current portion of long-term finances 7 733,852,872 562,649,569
+Trade and other payables 10 1,519,750,487 1,547,579,311
+Contract liability - advance from customers 11 10,151,772 2,675,380
+Unclaimed dividend 12,091,680 11,904,654
+Accrued interest / mark-up 12 159,648,160 150,579,516
+Short-term borrowings 13 2,803,834,134 688,088,033
+
+ 5,239,329,105 2,963,476,463
+
+TOTAL LIABILITIES 9,838,261,426 8,001,882,834
+
+
+CONTINGENCIES AND COMMITMENTS 14
+
+
+TOTAL EQUITY AND LIABILITIES 14,597,792,646 12,730,251,657
+
+
+The annexed notes from 1 to 50 form an integral part of these financial statements.
+
+
+
+
+ Raza Ellahi Shaikh Tariq Zafar Bajwa
+September 30, 2025 Director Chief Financial Officer
+
+ 42
+----
+NAGINA COTTON MILLS LTD.
+ NAGINA
+
+ NAGINA GROUP
+
+
+ 13.4 Running finance facilities are subject to variable markup ranging from 1 to 3 month KIBOR plus 0.12% to 0.75%
+ (2024: from 1 to 3 month KIBOR plus 0.12% to 0.75%) per annum payable on quarterly basis.
+
+ 13.5 The Company can avail foreign currency and running finance facilities from various banks aggregating to Rs. 7,565
+ million (2024: Rs. 5,790 million). These borrowings are secured against hypothecation of stocks and book debts /
+ receivables of the Company and pari passu charge on present and future current assets, demand promissory notes
+ and lien on export orders / contracts.
+
+ 13.6 The aggregate unavailed short-term borrowing facilities available amounted to Rs. 4,761 million (2024 : Rs. 5,102
+ million).
+ 2025 2024
+ Note Rupees Rupees
+ 14. CONTINGENCIES AND COMMITMENTS
+
+ 14.1 Contingencies
+
+ Bank guarantees issued on behalf of the Company 14.1.1 28,253,615 28,253,615
+ Bank guarantee in favor of Excise and Taxation Department 478,442,448 293,442,448
+ Revolving letter of credit favouring SSGC 195,285,460 82,051,880
+
+ 14.1.1 It includes guarantee issued in favor of Hyderabad Electric Supply Corporation (HESCO) amounting Rs. 24.253
+ million (2024: Rs 24.253 million).
+
+ 14.1.2 The Company challenged the imposition of super tax u/s 4C of the Income Tax Ordinance, 2001 (introduced through
+ the Finance Act, 2022) in the High Court of Sindh. The High Court of Sindh vide order dated December 22, 2022
+ passed in CP 5842 of 2022 (Shell Pakistan Limited v/s Federation of Pakistan & other connected matters) allowed
+ the petition holding that, super tax would be payable prospectively from tax year 2024, and the proviso imposing rate
+ of super tax at 10% for tax year 2022 was held to be discriminatory and struck down. The aforesaid order dated
+ December 22, 2022 was applied mutatis mutandis on the Company. The FBR preferredan appeal against the order
+ dated December 22, 2022 of the High Court of Sindh before the Supreme Court, which passed an interim order on
+ February 16, 2024, directing that super tax up to 4% for tax year 2022 would be payable during the pendency of the
+ appeal. The High Court of Sindh vide order dated February 24, 2024, directed that all sureties deposited with the
+ Nazir of the Sindh High Court in petitions challenging super tax u/s 4C were to be discharged to the extent of 4%.
+ Thereafter the High Court of Sindh vide order dated February 28, 2024, directed that those entities who had supplied
+ the Nazir with a cheque for super tax liability at 10% would be allowed to instead submit two cheques, one for super
+ tax liability at 4% and one for super tax liability at 6%, and the remaining would be retained by the Nazir till the
+ decision of the Supreme Court in the aforesaid appeals.
+
+ The Company has therefore submitted the two cheques for a 10% super tax liability pertaining to tax year 2022
+ amounting Rs. 46.215 million. Out of this, 4% (i.e. Rs. 18.486 million) has been paid, while the cheque for remaining
+ 6% (i.e. Rs. 27.729 million) is currently held by the Nazir of the High Court of Sindh. This matter is presently pending
+ in the Supreme Court.
+ 2025 2024
+ Note Rupees Rupees
+ 14.2 Commitments
+
+ Capital work machinery 25,080,348 -
+ Raw material 258,582,803 1,481,895,235
+ Stores and spares - 38,992,366
+ Bills discounted 269,643,677 730,817,471
+
+ Commitments for rentals of assets under short term lease agreements:
+
+ Not later than one year 4,026,519 4,207,472
+
+ 15. PROPERTY, PLANT AND EQUIPMENT
+ Operating fixed assets 15.1 5,557,511,567 5,893,797,509
+ Capital work in progress 15.2 17,793,861 71,177,844
+ 5,575,305,428 5,964,975,353
+
+
+ 65
+----
+ANNUAL REPORT 2025
+ NAGINA
+
+ NAGINA GROUP
+
+
+ 2025 2024
+ Note Rupees Rupees
+15.2 Capital work-in-Progress
+ Civil work 15.2.1 3,246,489 2,076,032
+ Machinery, electrical installations, furniture and equipment 15.2.2 14,547,372 69,101,812
+ 17,793,861 71,177,844
+15.2.1 Civil work
+ Opening balance 2,076,032 450,852,647
+ Additions 16,645,225 102,008,008
+ 18,721,257 552,860,655
+ Transfer to operating fixed assets (15,474,768) (550,784,623)
+ Closing balance 3,246,489 2,076,032
+15.2.2 Machinery, electrical installations, furniture and equipment
+ Opening balance 69,101,812 2,196,658,864
+ Additions 15.2.3 151,211,736 181,566,728
+ 220,313,548 2,378,225,592
+
+ Transfer to operating fixed assets (205,766,176) (2,309,123,780)
+ Closing balance 14,547,372 69,101,812
+
+15.2.3 It includes borrowing cost of Rs. 10.763 million (2024: Rs.73.691 million) capitalised during year. The rate used for
+ determining the amount of borrowing cost eligible for capitalisation is 13.16% to 18.93%.
+16. INVESTMENT PROPERTIES
+ - Cost Model
+ Cost Depreciation
+ Written down Annual
+ Additions
+ Charge value as at rate
+ As at July / As at June As at July As at June
+ for the June 30, of depreciation
+ 01, 2024 (disposals) 30, 2025 01, 2024 30, 2025
+ year 2025
+ -------------------------------------------------------- (Rupees) -------------------------------------------------------------- %
+ Building on freehold
+ land - 16.1 & 16.2 17,539,312 - 17,539,312 13,725,161 190,708 13,915,869 3,623,443 5
+ Land in Lahore -
+ freehold - 16.1 & 8,300,631 - 8,300,631 - - - 8,300,631 -
+ 16.2
+ Land in Sheikhupura -
+ freehold - 16.1 & 751,338 - 751,338 - - - 751,338 -
+ 16.3
+ 2025 26,591,281 - 26,591,281 13,725,161 190,708 13,915,869 12,675,412
+
+ 2024 26,591,281 - 26,591,281 13,524,416 200,745 13,725,161 12,866,120
+
+
+16.1 The fair value of freehold land and building in Lahore was Rs. 1.143 billion and the fair value of land in Sheikhupura was
+ Rs. 185 million at June 30, 2024
+16.2 Freehold land and building there upon is situated at 91-B1, M.M. Alam Road, Gulberg-III, Lahore, having total area of 0.5
+ acres (4 kanals and 12 square feet).
+16.3 Land is situated at 13.5 Km, Sheikhupura, Sharqpur Road, Mouza Ghazi Androon, Dist. Sheikhupura, having total area
+ of 18.5 acres (148 kanals).
+16.4 Valuation Techniques
+ The valuer have performed inquiries and verifications from various estate agents, brokers and dealers, the location and
+ condition of the property, size, utilization and current trends in price of real estate including assumptions that ready
+ buyers are available in the current scenario and analysed through detailed market surveys, the properties that have
+ recently been sold or purchased or offered / quoted for sale into given vicinity to determine the better estimates of the fair
+ value.
+
+ 70
+----
+ANNUAL REPORT 2025
+ NAGINA
+
+ NAGINA GROUP
+
+
+ 2025 2024
+ Note Rupees Rupees
+22. PREPAYMENTS
+ Insurance 2,177,213 2,457,235
+ Rent 986,707 1,310,492
+ Others 30,073 10,023
+ 3,193,993 3,777,750
+23. OTHER RECEIVABLES
+
+ Others 23.1 66,536,305 12,165,011
+
+23.1 It includes profit receivable on term deposits amounting to Rs. 2.46 million (2024: Rs. 3.32 million), a pay order
+ amounting to Rs. 31.45 million (2024: Nil) paid to Nazir High Court against retrospective imposition of off-gride levy
+ and guarantee margins on LC amounting to Rs. 25 million (2024: Rs. 3 million).
+
+ 2025 2024
+24. TAX REFUNDABLE Note Rupees Rupees
+
+ Sales tax refundable 281,782,591 50,378,571
+ Income tax refundable 24.1 131,033,270 14,253,227
+
+ 412,815,861 64,631,798
+24.1 Movement of advance tax is as under:
+
+ Opening balance 14,253,227 59,534,390
+ Provision for levies (210,594,684) (234,030,195)
+ WWF Adjustment - (23,876,921)
+ Income tax provision (62,231,053) -
+ Advance and tax withheld 389,605,780 212,625,953
+
+ 131,033,270 14,253,227
+
+25. OTHER FINANCIAL ASSETS
+
+ Designated at amortised cost
+ Terms deposits with banks having maturity of
+ - More than three months 70,100,000 45,100,000
+ - Three months or less 76,903,615 76,903,615
+ 25.1 147,003,615 122,003,615
+ Designated at fair value through other comprehensive income
+ Investment in listed equity securities 25.2 18,933,600 13,461,600
+
+ Designated at fair value through profit or loss
+ Investment in mutual funds 25.3 750,114 1,019,801,748
+
+ 166,687,329 1,155,266,963
+
+25.1 Markup on term deposits ranges from 4.05% to 20% (2024: 15.97% to 19.99%) per annum.
+
+25.2 Investment in listed equity securities
+
+ 2025 2024 2025 2024
+ Number of shares Name of investee Rupees Rupees
+
+ 120,000 120,000 Bank Al Habib Limited 18,933,600 13,461,600
+
+
+ 72
+----
+NAGINA COTTON MILLS LTD.
+ NAGINA
+
+ NAGINA GROUP
+
+
+25.3 Investment in mutual funds
+ 2025 2024 Name of Fund 2025 2024
+ ----------------- (Number of units) -------------------- Rupees Rupees
+
+ Conventional:
+
+ - 81,877,009 NBP Money Market fund - 969 - 819,441,486
+ - 19,563,384 ABL Cash Fund - 200,307,537
+ - 511 HBL Cash Fund - 52,725
+ 74,766 - NBP Money Market Fund - 57261 750,114 -
+ 750,114 1,019,801,748
+
+25.4 Reconciliation between fair value and cost of investments classified as ‘equity instrument’.
+
+ 2025 2024
+ Through other comprehensive income Note Rupees Rupees
+
+ Fair value of investments
+
+ - in listed equity securities 25.2 18,933,600 13,461,600
+
+
+ Less : unrealized (gain) / loss on remeasurement of
+ 25.5 (13,745,929) (8,273,929)
+ investments as at June 30
+ Cost of investments 5,187,671 5,187,671
+25.5 Unrealized gain / (loss) on remeasurement of equity instruments
+ through other comprehensive income
+ Opening balance 8,273,929 (55,702,216)
+
+ Fair value gain arises for the year 5,472,000 108,644,099
+ Transfer of realized (gain) / loss on sale of investments - (44,667,954)
+ Unrealized fair value gain for the year 5,472,000 63,976,145
+
+ Closing balance 13,745,929 8,273,929
+
+25.6 Unrealized gain on remeasurement of mutual funds
+ through profit or loss
+
+ Fair value of investments in mutual funds 25.3 750,114 1,019,801,748
+ Unrealised gain on remeasurement of investments (1,211) (2,265,560)
+
+ Cost of investments 748,903 1,017,536,188
+
+26. CASH AND BANK BALANCES
+
+ Cash with banks - In current accounts
+ - Local currency
+ - conventional 32,231,028 52,140,690
+ - shariah compliant 50,922,990 50,722,975
+ - Foreign currency 26.1 23,902,540 23,054,757
+ 107,056,558 125,918,422
+
+26.1 It is a current account denominated in USD amounting to USD 84,302.38 (2024: USD 82,886.9).
+
+
+
+
+ 73
+----
+ANNUAL REPORT 2025
+ NAGINA
+
+ NAGINA GROUP
+
+
+27. REVENUE FROM CONTRACTS WITH CUSTOMERS
+
+ 2025
+ Local Export Total
+ Note ------------------------- (Rupees) ---------------------------------
+
+
+
+ Yarn 27.1 & 27.2 17,434,409,736 4,077,152,442 21,511,562,178
+ Waste 1,542,490,306 - 1,542,490,306
+ Raw material 10,478,009 - 10,478,009
+ 18,987,378,051 4,077,152,442 23,064,530,493
+
+
+ Sales tax (2,896,379,702) (310,269,605) (3,206,649,307)
+ 16,090,998,349 3,766,882,837 19,857,881,186
+
+
+
+ 2024
+ Local Export Total
+ ------------------------- (Rupees) ---------------------------------
+
+
+ Yarn 27.1 & 27.2 9,438,410,798 11,080,590,097 20,519,000,895
+ Waste 1,520,039,384 153,473,872 1,673,513,256
+ Raw material 541,524 - 541,524
+ 10,958,991,706 11,234,063,969 22,193,055,675
+
+
+ Sales tax (1,671,697,363) (73,238,075) (1,744,935,438)
+ 9,287,294,343 11,160,825,894 20,448,120,237
+
+
+27.1 Export sales includes exchange gain of Rs. 18.4 million (2024: Rs. 80.21 million).
+
+27.2 Export sales include indirect export of Rs. 1.724 billion (2024: Rs. 5.658 billion) and indirect exports include sales of
+ Rs. 0.465 billion (2024: Rs. 0.527 billion) to related parties (note 39).
+
+ 2025 2024
+ Note Rupees Rupees
+28. COST OF GOODS SOLD
+
+ Opening stock - finished goods and waste 523,441,721 449,592,884
+ Cost of goods manufactured 28.1 18,221,136,913 18,736,091,317
+ Purchase of waste material 25,533,232 68,733,974
+
+ 18,770,111,866 19,254,418,175
+
+
+ Closing stock - finished goods and waste 19 (666,893,498) (523,441,721)
+ Cotton yarn loss claim (1,644,584) -
+ Cost of sale of waste material 147,106,244 103,314,297
+ 18,248,680,028 18,834,290,751
+
+
+
+
+ 74
+----
+NAGINA COTTON MILLS LTD.
+ NAGINA
+
+ NAGINA GROUP
+
+
+ 2025 2024
+ 32. OTHER INCOME Note Rupees Rupees
+ Dividend income
+ - conventional 2,213,452 29,411,229
+ - shariah compliant - -
+ Realized gain on redemption of mutual funds
+ - conventional 100,386,708 4,692,852
+ - shariah compliant - -
+ Unrealized gain on mutual funds 1,211 2,265,560
+ Interest income on term deposit receipt 14,559,946 20,540,468
+ Unrealized gain on revaluation of foreign currency account 454,035 -
+ Scrap sales 4,467,232 5,634,251
+ Gain on disposal of property, plant and equipment - net 15.1.2 7,607,308 7,630,384
+ Realized gain on forward contracts - 97,641
+ Rental income from investment property 36,603,438 33,508,418
+ 166,293,330 103,780,803
+ 33. FINANCE COST
+ Mark-up / interest on:
+ Long term finances
+ - conventional 508,015,175 599,858,343
+ - shariah compliant 12,012,504 -
+ Short term borrowings
+ - conventional 76,653,679 138,087,634
+ - shariah compliant 110,152,749 164,949,857
+ Workers' Profit Participation Fund 10.2.1 10,316 212,233
+ Bank charges and commission 25,365,134 21,135,340
+ 732,209,557 924,243,407
+ Less: amounts included in the cost of qualifying asset 15.2.3 (10,763,115) (73,690,640)
+ 721,446,442 850,552,767
+ 34. LEVIES
+ Final taxes on:
+ - export sales - 111,608,259
+ - local sales - -
+ 34.1
+ - dividend 343,781 4,522,157
+ - capital gain 15,058,007 4,126,589
+ Super tax 3,078,005 -
+ Prior year levies 288,269 (2,317,989)
+ Minimum taxes 34.2 191,826,622 116,091,179
+ 210,594,684 234,030,195
+
+ 34.1 These represent final taxes paid on export sales, dividend income and capital gain account and are recognised as
+ levies in line with the requirements of IFRIC 21 'Levies' or IAS 37 'Provisions, Contingent Liabilities and Contingent
+ Assets' and guide on IAS 12 ‘Income Taxes’ issued by Institute of Chartered Accountants of Pakistan.
+ 34.2 This represents provision for minimum tax under section 113 and 154, of the Income Tax Ordinance, 2001. The
+ provision for minimum tax has been recognised as levies in these financial statements as per the requirements of
+ IFRIC 21 'Levies' or IAS 37 'Provisions, Contingent Liabilities and Contingent Assets' and guide on IAS 12 ‘Income
+ Taxes’ issued by Institute of Chartered Accountants of Pakistan.
+ 2025 2024
+ Note Rupees Rupees
+ 35. TAXATION
+ Current tax 62,231,053 -
+ Deferred tax 8 119,019,502 -
+ 181,250,555 -
+
+
+
+ 77
+----
+ANNUAL REPORT 2025
+ NAGINA
+
+ NAGINA GROUP
+
+
+ 2025 2024
+ 35.1 Relationship between tax expense and accounting profit Rupees Rupees
+
+ Accounting profit - before taxation 231,667,247 77,024,988
+ Tax @ 29% 67,183,502 22,337,247
+ Effect of:
+ Tax effect of income subject to final tax regime - 42,840,677
+ Tax effect income subject to super tax 5,834,161 -
+ Tax effect on reduced rate (14,054,139) (4,891,893)
+ Prior year 288,269 (2,317,989)
+ Tax effect of other items 121,998,762 (57,968,042)
+ 181,250,555 -
+ 36. EARNINGS PER SHARE - basic and diluted
+ There is no dilutive effect on the basic earnings per share of the Company which is as follows :
+ 2025 2024
+
+ Profit for the year (Rupees) 50,416,692 77,024,988
+ Weighted average number of ordinary shares 18,700,000 18,700,000
+ Earnings per share (Rupees) 2.70 4.12
+
+ 2025 2024
+ 37. CASH (USED IN) / GENERATED FROM OPERATIONS Note Rupees Rupees
+ Profit before taxation 231,667,247 77,024,988
+ Adjustments for:
+ Depreciation on property, plant and equipment 15.1.1 598,278,745 555,412,255
+ Depreciation on investment properties 16 190,708 200,745
+ Provision for gratuity 9.3 84,393,013 67,296,081
+ Gain on disposal of property, plant and equipment - net 15.1.2 (7,607,308) (7,630,384)
+ Gain on redemption of mutual funds 32 (100,386,708) (4,692,852)
+ Unrealized gain on mutual funds 32 (1,211) (2,265,560)
+ Profit on term deposits 32 (14,559,946) (20,540,468)
+ Finance cost 33 721,446,442 850,552,767
+ Unrealized loss on foreign currency loan 31 2,259,606 233,897
+ Unrealized (gain) / loss on revaluation of
+ 32 (454,035) 5,063,618
+ foreign currency account
+ Rental income from investment property 32 (36,603,438) (33,508,418)
+ Dividend income 32 (2,213,452) (29,411,229)
+ Levies 210,594,684 234,030,195
+ 1,687,004,347 1,691,765,635
+ Changes in working capital
+ Decrease / (increase) in current assets
+ Stores and spares (29,816,351) (20,995,176)
+ Stock-in-trade (2,297,999,121) 1,160,713,196
+ Trade receivables (469,922,503) (1,217,018,039)
+ Advances (65,033,545) 374,238,141
+ Prepayments 583,757 (1,290,355)
+ Other receivables (54,989,570) 47,430,290
+ Sales tax refundable (231,404,020) 48,166,284
+ (3,148,581,353) 391,244,341
+ (Decrease) / increase in current liabilities
+ Trade and other payables (28,599,842) 49,572,702
+ Contract liability - advance from customers 7,476,392 (6,714,074)
+ Cash (used in) / generated from operations (1,482,700,456) 2,125,868,604
+
+
+ 78
+----
+NAGINA COTTON MILLS LTD.
+ NAGINA
+
+ NAGINA GROUP
+
+
+38. REMUNERATION OF DIRECTORS AND EXECUTIVES
+ 2025 2024
+ Directors Directors
+ Chief Chief
+ Non- Non-
+ Executive Executive Executives Executive Executive Executives
+ Executive Executive
+ ---------------------------- (Rupees) ------------------------------ --------------------------------- (Rupees) ----------------------------------------
+
+
+ Remuneration
+ 13,920,000 13,920,000 - 36,414,399 13,920,000 13,920,000 - 32,962,276
+ House rent
+ 3,480,000 3,480,000 - 16,386,479 3,480,000 3,480,000 - 14,833,024
+ Allowance
+ Other
+ - - - 1,820,720 - - - 1,648,114
+ allowances
+ Retirement
+ - - - 2,729,951 - - - 2,475,203
+ benefits
+ Leave
+ - - - 4,257,821 - - - 416,219
+ encashment
+ Bonus - - - 294,660 - - - -
+ Meeting fee - - 1,207,500 - - - 1,142,500 -
+
+ 17,400,000 17,400,000 1,207,500 61,904,030 17,400,000 17,400,000 1,142,500 52,334,836
+
+ No. of persons 1 1 4 17 1 1 4 16
+
+
+38.1 Chief Executive and Executive Directors are provided with free use of the Company's maintained cars.
+
+39. TRANSACTIONS WITH RELATED PARTIES
+
+ The related parties comprise of associated undertakings, directors of the Company and key management personnel including
+ chief executive and directors, their close family members and post retirement benefit plans. The Company carries out
+ transactions with various related parties and continues to have a policy whereby all such transactions are carried out at agreed
+ terms. There is no balance outstanding with or from associated undertakings. Remuneration of directors and key management
+ personnel are disclosed in note 38 and amount due in respect of staff retirement benefits is disclosed in note 9. Other significant
+ transactions with related parties are as follows:
+
+ 2025 2024
+ Nature of relationship Nature of transactions
+ Rupees Rupees
+
+ Prosperity Weaving Mills Limited Purchase of goods 129,394 1,515,351
+ Sale of goods 1,138,165,622 1,656,901,345
+ Rental income 1,928,566 1,815,642
+
+
+ Ellcot Spinning Mills Limited Sale of goods 31,781,412 -
+ Purchase of goods 36,501,318 -
+ Purchase of machinery 5,900,000 -
+ Rental income 1,441,386 1,372,752
+
+
+ Ellahi International (Private) Limited Dividend paid 13,500 54,000
+
+
+ Haroon Omer (Private) Limited Dividend paid 1,525,721 6,102,882
+
+
+ Monell (Private) Limited Dividend paid 1,525,721 6,102,882
+
+
+ Icaro (Private) Limited Dividend paid 1,525,872 6,103,488
+
+
+ Key management personnel Payment of dividend to directors and their 20,905,098 83,620,392
+ close family members
+
+
+
+ 79
+----
+ANNUAL REPORT 2025
+ NAGINA
+
+ NAGINA GROUP
+
+
+ 39.1 Following are the related parties with whom the Company has entered into transactions or have arrangements /
+ agreements in place.
+ Aggregate % holding
+ Basis of
+ Name of related party Relationship in the Company as at
+ relationship
+ June 30, 2025
+ Ellcot Spinning Mills Limited Associated company Common directorship -
+ Ellahi International (Private) Associated company Common directorship
+ Limited 0.05%
+
+ Prosperity Weaving Mills Associated company Common directorship -
+ Limited
+ Haroon Omer (Private) Limited Associated company Common directorship 5.44%
+
+ Monell (Private) Limited Associated company Common directorship 5.44%
+
+ ICARO (Private) Limited Associated company Common directorship 5.44%
+
+ ARH (Private) Limited Associated company Common directorship -
+ Pacific Industries (Private) Associated company Common directorship
+ Limited -
+
+ Mr. Shaukat Ellahi Shaikh Key management personnel Director 17.47%
+
+ Mr. Shafqat Ellahi Shaikh Key management personnel Director 17.26%
+
+ Mr. Shahzada Ellahi Shaikh Key management personnel Chairman / Director 17.26%
+
+ Mr. Hasan Ahmed Key management personnel Director 0.003%
+
+ Mr. Shafiq Ur Rehman Key management personnel Director 0.003%
+
+ Mr. Naweed Akhter Sharif Key management personnel Director 0.003%
+
+ Mr. Raza Ellahi Shaikh Key management personnel Director 7.49%
+
+ Ms. Tosheeba Sarwar Key management personnel Director 0.003%
+
+ Mr. Amin Ellahi Shaikh Key management personnel Director / CEO 7.49%
+
+ Mr. Haroon Shahzada Ellahi
+ Key management personnel Director 3.74%
+ Shaikh
+
+ Mrs. Humera Shahzada Ellahi Close family member key
+ Spouse of director 0.02%
+ Shaikh management
+ Close family member key
+ Mrs. Mona Shaukat Shaikh Spouse of director 0.02%
+ management
+
+ Close family member key
+ Mrs. Shaista Shafqat Spouse of director 0.02%
+ management
+
+ Close family member key
+ Mr. Omer Ellahi Shaikh Son of director 3.74%
+ management
+ 40. PLANT CAPACITY AND ACTUAL PRODUCTION
+ It is difficult to describe precisely the production capacity and the resultant production converted into base count in
+ the textile industry since it fluctuates widely depending on various factors such as count of yarn spun, raw material
+ used, spindle speed and twist. It would also vary according to the pattern of production adopted in a particular year.
+ 2025 2024
+ Number of Spindle Installed No. 62,508 62,508
+ Total number of Spindle worked No. 62,445 62,508
+ Number of shifts per day No. 3 3
+ Actual number of shifts in a year No. 1,095 1,098
+ Plant Capacity on the basis of utilization converted in to 20s count Kgs 24,574,557 24,641,884
+ Actual production converted into 20s count Kgs 24,112,097 23,237,206
+
+ 80
+----
+ANNUAL REPORT 2025
+ NAGINA
+
+ NAGINA GROUP
+
+
+ The table below analyses financial instrument carried at fair value, by valuation method. The different levels have been
+ defined as follows:
+
+ Level 1 - Quoted prices (unadjusted) in active markets for identical assets or liabilities.
+
+ Level 2 - Inputs other than quoted prices included within level 1 that are observable for the asset or the liability, either
+ directly (that is, as prices) or indirectly (that is, derived from prices).
+ Level 3 - Inputs for the asset or liability that are not based on observable market data (that is, unobservable inputs).
+
+ The valuation techniques used are as follows:
+
+ Level 1: Quoted prices (unadjusted) in active markets
+
+ The fair value of financial instruments traded in active markets is based on Net Asset Values (NAVs) of the units of the
+ mutual funds and quoted market price of the equity instrument at the reporting date. A market is regarded as active when
+ it is a market in which transactions for the asset or liability take place with sufficient frequency and volume to provide
+ pricing information on an ongoing basis.
+
+ The following table presents the Company's financial assets which are carried at fair value:
+ June 30, 2025
+
+ Level 1 Level 2 Level 3 Total
+ ------------------------------------------- Rupees --------------------------------------------
+ Financial assets
+ - measured at fair value through other
+ comprehensive income
+
+ Investment in listed equity securities 18,933,600 - - 18,933,600
+
+ - measured at fair value through profit or
+ loss
+ Investment in mutual funds 750,114 - - 750,114
+
+ 19,683,714 - - 19,683,714
+
+ June 30, 2024
+ Level 1 Level 2 Level 3 Total
+ ------------------------------------------- Rupees --------------------------------------------
+ Financial assets
+ - measured at fair value through other
+ comprehensive income
+
+ Investment in listed equity securities 13,461,600 - - 13,461,600
+
+ - measured at fair value through profit or
+ loss
+
+ Investment in mutual funds 1,019,801,748 - - 1,019,801,748
+
+ 1,033,263,348 - - 1,033,263,348
+
+ At the reporting date, the Company holds above financial assets where the Company has used Level 1 inputs for the
+ measurement of fair values and there is no transfer between levels.
+
+44. DISCLOSURE REQUIREMENT FOR COMPANIES NOT ENGAGED IN SHARIAH NON-PERMISSBILE BUSINESS
+ ACTIVITIES
+ Following information has been disclosed as required under amended part I clause VII of Fourth Schedule to the
+ Companies Act ,2017 as amended via S.R.O.1278(I)/2024 dated August 15, 2024:
+
+
+
+
+ 86

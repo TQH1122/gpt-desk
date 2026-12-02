@@ -1,0 +1,798 @@
+Label: N37-008
+Company: Pak Datacom Limited
+Report year (YEAR): 2024
+
+Pak Datacom Limited
+
+ CONTENTS
+ Page #
+
+Company Information ...................................................................................................2
+
+Vision Statement, Mission Statement & Core Values ......................................................3
+
+PDL Products ................................................................................................................5
+
+Notice of Annual General Meeting.............................................................................. 13
+
+Chairman’s Review ......................................................................................................32
+
+Directors Report ......................................................................................................... 34
+
+Independent Auditors’ Review Report to Members ........................................................58
+
+Statement of Compliance with Listed Companies
+(Code of Corporate Governance) Regulations, 2019 ....................................................59
+
+Independent Auditors’ Report...................................................................................... 63
+
+Statement of Financial Position .................................................................................. 67
+
+Statement of Profit or Loss ......................................................................................... 68
+
+Statement of Comprehensive Income .......................................................................... 69
+
+Statement of Changes in Equity .................................................................................. 70
+
+Statement of Cash Flows ............................................................................................ 71
+
+Notes to and Forming Part of the Financial Statements ................................................ 72
+
+Pattern of Shareholding ............................................................................................ 115
+
+Gender Pay Gap Statement....................................................................................... 117
+
+Dividend Mandate Form ........................................................................................... 118
+
+Income Tax Return Filing Status Form ........................................................................ 119
+
+Investors’ Education ................................................................................................. 120
+
+Form of Proxy ........................................................................................................... 121
+
+
+ 01 Annual Report 2024
+----
+Pak Datacom Limited
+
+Internal Audit
+The Board has set up an independent Audit Function headed by a qualified person reporting to the Audit
+Committee. The scope of internal auditing within the Company is clearly defined which broadly involves review
+and evaluation of its internal control system.
+Funded Gratuity Scheme and Employees' Provident Fund
+The Company operates a funded gratuity scheme, registered under the Income Tax Ordinance, 2001 as PDL
+Employees Gratuity Fund ('the Fund') for all its employees completing the minimum qualifying period of service as
+specified by the scheme. The value of investments of the Fund as at June 30, 2024 amount to Rs. 221.902 million
+as disclosed in the latest audited accounts of the Fund.
+The value of the provident fund based on the latest audited accounts of the fund as at June 30, 2024 amounts to
+Rs. 52.866 million.
+Statement of Compliance with the Code of Corporate Governance
+The Company has fully complied with the requirements of the Listed Companies (Code of Corporate Governance)
+Regulations, 2019, formulated by the Securities and Exchange Commission of Pakistan, except as provided
+otherwise in the Statement of Compliance with the Code of Corporate Governance annexed to the Annual Report.
+Corporate Social Responsibility (CSR), Safety, Health and Quality
+PDL in collaboration with Telecom Foundation (TF) has been initiating various CSRs activities which includes
+provision of quality education to the children of under privileged communities, specially of telecom employees, by
+running schools in various cities. These schools are imparting quality education at subsidized fee for the telecom
+sector families as well as for general public. Further, PDL works with all stakeholders to ensure that it complies with
+all applicable regulations, contributes to community development and welfare programs, provides the highest
+standards of safety, health and environment, and offers competitive wages and benefits to its employees.
+Related Party Transactions
+Transactions involving related parties arising in the normal course of business are conducted at arm's length, at
+normal commercial rates and on the same terms and conditions as third party transactions using valuation mode
+as admissible. The Company has fully complied with the best practice on transfer pricing as contained in the Listing
+Regulation of Pakistan Stock Exchange. All transactions with related parties are reviewed by the Audit Committee
+and recommended to the Board for approval on quarterly basis fulfilling the requirements of section 208 of the
+Companies Act, 2017.
+Principal Risks and Uncertainties
+Risks, uncertainties, and opportunities are discussed in detail in the notes to the attached financials.
+Auditors
+M/s BDO Ebrahim & Co Chartered Accountants have completed their tenure for the year FY 2023-24 and stand
+retired at the conclusion of the 32nd Annual General Meeting. Being eligible, they have offered themselves for
+reappointment for FY 2024-25. The Audit Committee and the Board of Directors recommend M/s BDO Ebrahim &
+Co Chartered Accountants for the FY 2024-25.
+Pattern of Shareholding
+Statement showing the pattern of shareholding as at June 30, 2024 is annexed with this report.
+Acknowledgement
+The Board would like to thank and appreciate shareholders, customers and strategic partners for placing their
+confidence and trust to steer the Company towards the path of success. The Board expresses its gratitude towards
+dedication and commitment presented by its management and employees. The Board also extends its
+appreciation and gratefulness of the regulatory bodies and merchants for their resolute cooperation.
+
+ For and on Behalf of the Board
+
+
+
+
+Islamabad Brig. Syed Zulfiqar Ali (R) Rubina Safir
+September 24, 2024 Chief Executive Director
+
+
+ 43 Annual Report 2024
+----
+Pak Datacom Limited
+
+
+STATEMENT OF FINANCIAL POSITION
+AS AT JUNE 30, 2024
+
+ Note 2024 2023
+ Rupees
+
+NON-CURRENT ASSETS
+Property and equipment 6 199,270,212 208,752,215
+Intangible assets 7 8,046,851 3,847,269
+Deferred taxation 8 79,204,939 94,211,555
+ 286,522,002 306,811,039
+CURRENT ASSETS
+Stock-in-trade 9 8,731,113 -
+Trade debts 10 276,050,924 748,662,850
+Contract assets 11 149,483,613 242,502,038
+Contract work in progress 12 130,178,306 142,827,275
+Advances 13 21,018,130 44,295,406
+Trade deposits and short term prepayments 14 79,126,226 57,552,745
+Taxation - net 24 9,836,493 -
+Other receivables 15 52,793,335 9,413,395
+Interest accrued 2,626,689 3,827,119
+Short term investments 16 177,475,496 144,777,493
+Cash and bank balances 17 787,232,411 352,530,697
+ 1,694,552,736 1,746,389,018
+TOTAL ASSETS 1,981,074,738 2,053,200,057
+
+EQUITY AND LIABILITIES
+SHARE CAPITAL AND RESERVES
+Authorised capital 1,000,000,000 1,000,000,000
+Issued, subscribed and paid up capital 18 118,592,100 118,592,100
+
+Revenue reserves:
+ General reserve 19 700,000,000 650,500,000
+ Unappropriated profits 558,052,396 516,535,060
+ 1,376,644,496 1,285,627,160
+NON-CURRENT LIABILITIES
+
+Deferred employees' benefits 20 62,169,181 38,741,901
+Lease liabilities 21 64,168,905 75,637,643
+ 126,338,086 114,379,544
+CURRENT LIABILITIES
+Current portion of lease liabilities 21 14,552,760 13,304,660
+Customers' deposits 22 101,295,843 112,891,873
+Trade and other payables 23 334,981,749 487,482,879
+Taxation - net 24 - 26,138,986
+Contract liability 25 13,633,145 1,476,093
+Unclaimed dividend 11,878,120 10,829,488
+Unpaid dividend 1,750,539 1,069,374
+ 478,092,156 653,193,353
+TOTAL EQUITY AND LIABILITIES 1,981,074,738 2,053,200,057
+
+CONTINGENCIES AND COMMITMENTS 26
+
+The annexed notes from 1 to 45 form an integral part of these financial statements.
+
+
+ Ahmed Rafiq Brig. Syed Zulfiqar Ali (R) Rubina Safir
+Chief Financial Officer (A) Chief Executive Director
+
+ 67 Annual Report 2024
+----
+Pak Datacom Limited
+
+
+STATEMENT OF CASH FLOWS
+FOR THE YEAR ENDED JUNE 30, 2024
+
+ Note 2024 2023
+ Rupees
+CASH FLOWS FROM OPERATING ACTIVITIES
+Profit before taxation 264,440,717 399,130,444
+Adjustment of non-cash expense and income 36 17,119,089 (67,376,710)
+Operating profit before working capital changes 281,559,806 331,753,735
+
+Working capital changes
+(Increase) / decrease in current assets:
+ Stock-in-trade (8,731,113) -
+ Trade debts 483,644,208 188,391,587
+ Contract assets 112,673,224 9,261,161
+ Contract work in progress 12,648,969 (99,200,176)
+ Advances 23,277,276 (32,203,261)
+ Trade deposits and short term prepayments (21,829,095) 57,393,588
+ Other receivables (32,450,508) 4,444,219
+Increase / (decrease) in current liabilities:
+ Customers deposits (8,601,420) (34,340,063)
+ Contract liability 12,157,052 (5,736,949)
+ Trade and other payables (149,859,240) (180,801,141)
+ 422,929,353 (92,791,035)
+ 704,489,159 238,962,700
+ Taxes paid (93,185,942) (104,695,293)
+ Gratuity paid (33,740,223) (9,672,843)
+ Leave encashment paid (3,150,273) (27,519,391)
+Net cash generated from operating activities 574,412,721 97,075,173
+
+CASH FLOWS FROM INVESTING ACTIVITIES
+ Purchase of property and equipment (21,728,865) (22,341,466)
+ Proceeds from sale of property and equipment 5,812,727 3,488,684
+ Purchase of intangibles (7,462,982) (225,094)
+ (Purchase) / sale of short term investments (29,000,000) 7,000,000
+ Purchase of mutual fund units - (1,126,039)
+ Interest and profit received 42,577,282 29,143,326
+Net cash (used in) / generated from investing activities (9,801,838) 15,939,410
+
+CASH FLOWS FROM FINANCING ACTIVITIES
+ Dividend paid (105,003,093) (70,111,138)
+ Payment of finance lease obligation (18,666,401) (16,926,788)
+ Finance cost paid (3,378,962) (3,665,089)
+Net cash used in financing activities (127,048,456) (90,703,015)
+Net increase in cash and cash equivalents 437,562,427 22,311,568
+Cash and cash equivalents at the beginning of the year 352,613,157 251,196,514
+Effect of movements in exchange rates on cash and cash equivalent (2,796,674) 79,105,075
+Cash and cash equivalents at end of the year 17 787,378,910 352,613,157
+
+The annexed notes from 1 to 45 form an integral part of these financial statements.
+
+
+
+
+ Ahmed Rafiq Brig. Syed Zulfiqar Ali (R) Rubina Safir
+Chief Financial Officer (A) Chief Executive Director
+
+
+
+
+ 71 Annual Report 2024
+----
+Pak Datacom Limited
+
+
+NOTES TO AND FORMING PART OF THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2024
+ 2024 2023
+ Note Rupees
+13 ADVANCES
+
+ Advances - considered good
+ - to Suppliers 13,948,294 26,777,974
+ - to Employees 7,069,836 17,517,432
+ 21,018,130 44,295,406
+
+14 TRADE DEPOSITS AND SHORT TERM PREPAYMENTS
+
+ Margin and guarantees with banks 14.1 30,190,725 28,365,725
+ Trade deposits - net of loss allowance 14.2 32,194,141 22,049,664
+ Prepayments - net of provision 14.3 16,741,360 7,137,356
+ 79,126,226 57,552,745
+
+ 14.1 This includes unconditional bank guarantee equivalent to 10% of the total project value paid to Information,
+ Science & Technology Department originated through Soneri Bank against "IT Industry Academia Bridge Program
+ Under Initiative of Capacity Building" project.
+ 2024 2023
+ Note Rupees
+
+ 14.2 Trade deposits 136,501,408 128,990,555
+ Less: Impairment loss allowance 14.2.1 (104,307,267) (106,940,891)
+ 32,194,141 22,049,664
+
+ 14.2.1 Movement of loss allowance during the year is as follows:
+
+ Balance at beginning of year 106,940,891 81,250,971
+ Impairment reversal for the year - (43,435)
+ Exchange loss (2,633,624) 25,733,355
+ Balance at end of year 104,307,267 106,940,891
+
+ 14.3 Prepayments 106,042,117 99,096,637
+ Less: Provision for doubtful prepayments 14.3.1 (89,300,757) (91,959,281)
+ 16,741,360 7,137,356
+ 14.3.1 Movement of provision for doubtful prepayments during
+ the year is as follows:
+
+
+ Balance at beginning of year 91,959,281 65,982,626
+ Exchange loss (2,658,524) 25,976,655
+ Balance at end of year 89,300,757 91,959,281
+
+
+
+
+ 91 Annual Report 2024
+----
+Pak Datacom Limited
+
+
+ NOTES TO AND FORMING PART OF THE FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED JUNE 30, 2024
+ Note 2024 2023
+ Rupees
+ 15 OTHER RECEIVABLES
+
+ Receivable from staff against provident fund 15.1 52,001 65,483
+ Other receivable from staff 124,725 172,945
+ Due from TF Technologies - related party 15.2 - 118,525
+ Others 15.3 124,194 9,056,442
+ Receivable from gratuity fund 23.1 10,929,432 -
+ Sales tax receivable 41,562,983 -
+ 52,793,335 9,413,395
+
+ 15.1 This amount represents receivable from staff in respective their provident fund contribution from July 2023 to
+ June 2024.
+
+ 15.2 The maximum aggregate amount outstanding at any month-end from the related party during the year was Rs.
+ 118,525 (2023: Rs. 118,525).
+
+ 15.3 This includes input tax amounting to Rs. Nil (2023: 8.943 million) paid to various suppliers. This is recorded as a
+ receivable from the suppliers because they have not deposited the same amount to the tax authority.
+
+ Note 2024 2023
+ Rupees
+ 16 SHORT TERM INVESTMENTS
+
+ At amortised cost
+ Term deposit receipts (TDRs) 16.1 158,000,000 129,000,000
+ Interest accrued 18,137,904 14,651,454
+ 176,137,904 143,651,454
+ At fair value through profit and loss
+ Mutual fund 16.2 1,337,592 1,126,039
+ 177,475,496 144,777,493
+
+ 16.1 The short term investments include following:
+ Investment with maturity period more than 3 months 16.1.1 158,000,000 129,000,000
+
+
+ 16.1.1 These represent local currency TDRs with Soneri Bank and MCB Bank carrying mark-up ranging from 18.5% to
+ 21% per annum (2023: 13.4% to 19.75% per annum) maturing latest by May 14, 2025. TDRs amounting to Rs.
+ 108 million (2023: 108 million) are pledged with Soneri Bank against unfunded bank facility.
+
+ 16.2 This represents investment in the 133,649.576 units @ Rs. 10.0082 of mutual fund with National Bank of
+ Pakistan.
+
+
+
+
+Annual Report 2024 92
+----
+Pak Datacom Limited
+
+
+ NOTES TO AND FORMING PART OF THE FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED JUNE 30, 2024 2024 2023
+ Rupees
+ 23.1.3 The movement in the fair value of plan assets is as follows:
+
+ Fair value of plan assets at beginning of the year 209,528,381 260,575,662
+ Contributions 33,740,223 9,672,843
+ Expected return on plan assets 35,924,387 31,008,754
+ Benefits paid during the year (10,650,685) (90,511,225)
+ Return on plan assets, excluding interest income 9,480,775 (1,217,653)
+ Fair value of plan assets at end of the year 278,023,081 209,528,381
+
+ 23.1.4 Expense recognized is as follows:
+ Current service cost 18,374,260 17,836,365
+ Net interest cost (4,415,160) (3,832,492)
+ 13,959,100 14,003,873
+
+ 23.1.5 Remeasurement (gain) / loss chargeable in
+ other comprehensive income:
+
+ Remeasurement (gain) / loss on defined benefit
+ obligation due to change in:
+
+ Demographic assumptions 2,750,766 -
+ Financial assumptions (597,391) 741,562
+ Experience adjustments 1,800,812 3,993,782
+ 3,954,187 4,735,344
+ Remeasurement (gain) / loss on plan assets (9,480,775) 1,217,653
+ Total remeasurement (gain) / loss chargeable in
+ other comprehensive income (5,526,588) 5,952,997
+
+ 23.1.6 Significant actuarial assumptions used were as follows:
+
+ Valuation discount rate per annum 14.75% 16.25%
+ Salary increase rate per annum 14.75% 16.25%
+ Expected return on plan asset 14.75% 16.25%
+ Morality rate SLIC 2001-2005 SLIC 2001-2005
+ Withdrawal rates Age-Based Age-Based
+ Retirement assumption Age 60 years Age 60 years
+ Weighted average duration of the obligation 7 years 9.4 years
+
+ 23.1.7 Fair value of Plan assets
+
+ Term Deposit Receipts 120,000,000 105,000,000
+ Mutual fund 101,902,293 82,118,010
+ Bank balance 56,120,788 22,410,371
+ Fair value of assets at end of the year 278,023,081 209,528,381
+
+ 23.1.8 The calculation of the defined benefit obligation is sensitive to assumptions set out above. The following table
+ summarizes how the impact on the defined benefit obligation at the end of the reporting period would have
+ increased/(decreased) as a result of a change in respective assumptions:
+ Impact on defined benefit obligation
+ Change in Increase in Decrease in
+ assumption assumption assumption
+ Rupees
+ - Valuation discount rate 1% 202,852,228 235,429,219
+ - Salary increase rate 1% 235,688,483 202,342,359
+
+
+
+Annual Report 2024 96
+----
+Pak Datacom Limited
+
+
+ NOTES TO AND FORMING PART OF THE FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED JUNE 30, 2024
+
+ 26.1.10 The Deputy Commissioner Inland Revenue issued a show cause notice 440 dated February 28, 2022 of sales tax
+ for the tax year 2018 received on March 04, 2022. On March 08, 2022 taxpayer submitted a response against
+ the show cause notice and attended the hearing on March 09, 2022. Subsequently, on March 09, 2022
+ department issue notice no 452 dated March 09, 2022 and demand the record as discussed in the hearing
+ received on March 11, 2022. On March 11, 2022, taxpayer submitted the response along with the tax year
+ 2018 demanded record against the subsequent notice. On 31 March, 2022, Deputy Commissioner issued a
+ order in original no 05/81 of 2022 and demanded the sales tax of Rs. 39.563 million and penalty of Rs 1.988
+ million. On April 25, 2022 taxpayer filed an appeal to CIR against the order and submitted the intimation to
+ Deputy Commissioner. Department issues a recovery notice on May 10, 2022 and demanded tax of Rs. 41.552
+ million. Taxpayer file stay application to Commissioner appeal -I on May 10, 2022. Commissioner Appeal
+ issued stay order no 240/2022 on May 12, 2022 for 20 days. Stay was intimated to department. Commissioner
+ Appeal-I issued an order in appeal no 137/2022 dated May 31, 2022 in favour of department. On June 24,
+ 2022 taxpayer file an Appeal to ATIR. On December 14, 2022 department has issued a recovery notice of
+ Rs.38.685 million. On December 20, 2022 taxpayer filed stay against it. On February 15, 2023 hearing was
+ held at ATIR. On February 22, 2023 ATIR issued an order in favour of taxpayer. Department filed appeal against
+ taxpayer to Islamabad High Court on August 17, 2023. No further progress has been made. The management
+ believes that the case is likely to be decided in the favour of the Company.
+ 26.1.11 The Deputy Commissioner Inland Revenue issued a notice under section 122(9) dated February 26, 2024 under
+ Income Tax Ordinance, 2001 for the tax year 2023. Due response was submitted on March 30, 2024. The
+ hearing was held on May 17, 2024 and July 04, 2024 which is attended by authorised representative. No
+ further progress has been made. The management believes that the case is likely to be decided in the favour of
+ the Company.
+ 26.1.12 The Assistant Commissioner Audit -II has issued and order bearing no 100000142646441 dated January 24,
+ 2023 under section 4c of Income Tax Ordinance, 2001 for the tax year 2022 with the due date of January 26,
+ 2023. Under the notice department calculated Rs. 21.779 million tax under section 4c. Taxpayer submitted the
+ response to department on January 26, 2023. No further progress has been made. The management believes
+ that the case is likely to be decided in the favour of the Company.
+ 26.1.13 Petition for Recovery of Wages is pending before the Authority under the Sindh Payment of Wages Act, Karachi.
+ The case is fixed for Petitioner’s evidence on September 9, 2024. The Petitioner is an ex-employee of PDL. In the
+ petition he has alleged that some of his end of service financial benefits are unpaid and has prayed that PDL be
+ ordered to pay the same. PDL is the Respondent in this Petition. PDL’s management is contesting this Petition
+ eagerly. There is a strong likelihood of the Petition being decided in favour of PDL.
+ 2024 2023
+ Note Rupees
+ 26.2 Commitments
+ The company has following commitments in respect of:
+
+
+ Capital expenditure commitments 25,771,348 48,032,452
+ Outstanding letter of credits 135,429,888 199,636,995
+ 161,201,236 247,669,447
+ 27 REVENUE
+
+ Class Value Added Services (CVAS) / data Communication Services 1,284,257,645 1,132,498,549
+ Specialised projects 581,082,115 453,221,000
+ Solar equipment sales 115,948,103 -
+ Telecom infrastructure services 1,172,279 1,649,053
+ Gross revenue 1,982,460,142 1,587,368,602
+ Less:
+ Sales tax / Federal Excise Duty (233,796,211) (178,420,868)
+ Advance tax (63,269,611) (46,103,816)
+ 1,685,394,320 1,362,843,918
+
+
+
+Annual Report 2024 100
+----
+Pak Datacom Limited
+
+ NOTES TO AND FORMING PART OF THE FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED JUNE 30, 2024
+
+ 35 TRANSACTIONS AND BALANCES WITH RELATED PARTIES
+
+ The Company has related party relationship with its holding Company and associated companies, its directors, key
+ management personnel and employee benefit plan. The Company in the normal course of business carries out
+ transactions with various related parties. There were no transactions with key management personnel other than under
+ the terms of employment. Aggregate transactions with the related parties during the year were as follows:
+ Aggregate % 2024 2023
+ of shareholding Rupees
+ Telecom Foundation - Holding Company 55.08%
+
+ Dividend paid during the year 58,788,054 39,192,036
+ Donations paid during the year 6,000,000 6,000,000
+ Balance as year end - -
+ Advance paid against Solar Project 2,081,862 -
+ Bank guarantee provided against Solar Project 635,130 -
+
+ TF Technologies - Associated Company
+ Receivable against consultancy charges - 118,525
+
+ Other related parties
+ Staff retirement benefit plan - Gratuity fund
+ Contribution to gratuity fund 33,740,223 9,672,843
+ (Receivable from)/Payable to gratuity fund (10,929,432) 14,378,279
+
+ Staff retirement benefit plan - Provident fund
+ Provident fund contribution payable 39,173,695 29,252,200
+ Interest on provident fund balance payable 13,692,300 5,567,959
+
+ Directors
+ Dividend Paid 15,345 10,230
+ Sales of Solar Panels 3,079,125 -
+ Unbilled against solar panels 3,079,125 -
+ Advances against solar panels 480,000 -
+ Key management personnel:
+ Chairman:
+ Meeting fees 830,000 572,500
+ Honorarium 875,000 250,000
+ Others (Vehicle, fuel and maintenance) 825,366 1,175,800
+
+ Chief Executive Officer:
+ Managerial remuneration and benefits of CEO 36,206,595 22,426,410
+
+ Key management personnel of the Company:
+ Managerial remuneration 28,524,166 26,053,513
+ Bonus Incentive 9,055,966 4,065,845
+ Gratuity 1,822,459 1,678,109
+ Earned leaves 911,230 1,096,611
+ Other 3,764,347 3,865,842
+
+ 35.1 Remuneration paid to Chief Executive, directors and key management personnel is disclosed in note 38 to these
+ financial statements.
+
+
+
+
+Annual Report 2024 104
+----
+Pak Datacom Limited
+
+NOTES TO AND FORMING PART OF THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2024
+ 2024 2023
+ Note Rupees
+36 ADJUSTMENT OF NON-CASH EXPENSE AND INCOME
+
+ Depreciation 28,619,347 28,486,956
+ Amortisation 3,263,400 541,971
+ Property and equipment - write off 36,001 821,071
+ (Gain) / loss on disposal of property, plant and equipment (3,290,896) (1,605,235)
+ Impairment reversal on financial assets (41,222,776) 32,060,911
+ Finance cost 12,252,591 13,497,022
+ Unrealised exchange loos/ (gain) 3,920,099 (145,182,295)
+ Interest income (45,074,855) (38,810,254)
+ Provision for gratuity 23.1 13,959,100 14,003,873
+ Provision for provident fund 18,045,836 9,645,052
+ Provision for leave encashment 20 26,611,242 19,164,218
+ 17,119,089 (67,376,710)
+
+37 FINANCIAL INSTRUMENTS AND RISK MANAGEMENT
+
+ 37.1 Financial instruments by category
+ The Company's financial assets and liabilities consist of the following;
+ 2024 2023
+ Financial Assets Note Rupees
+ Maturity up to one year at amortized cost
+ Trade debts 276,050,924 748,662,850
+ Contract assets 149,483,613 242,502,038
+ Advances 21,018,130 44,295,406
+ Trade deposits 62,384,866 50,415,389
+ Other receivables 11,230,352 9,413,395
+ Interest accrued 2,626,689 3,827,119
+ Short term investments 176,137,904 143,651,454
+ Cash and bank balances 787,232,411 352,530,697
+ 1,486,164,889 1,595,298,348
+ At fair value through profit or loss
+ Short term investments-Mutual funds 1,337,592 1,126,039
+ 1,487,502,481 1,596,424,387
+ Financial Liabilities
+ Maturity up to one year at amortized cost
+ Customers' deposits 101,295,843 112,891,873
+ Trade and other payables 323,070,464 470,829,201
+ Unclaimed dividend 11,878,120 10,829,488
+ Unpaid dividend 1,750,539 1,069,374
+ Lease liabilities 14,552,760 13,304,660
+ 452,547,726 608,924,595
+ Maturity after one year at amortised cost
+ Lease liabilities 64,168,905 75,637,643
+ 516,716,631 684,562,238
+
+
+
+
+ 105 Annual Report 2024
+----
+Pak Datacom Limited
+
+ NOTES TO AND FORMING PART OF THE FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED JUNE 30, 2024
+
+ Expected credit loss for short term investments and bank balances
+
+ The credit risk related to balances with banks, in term deposits, savings accounts and current accounts, is managed in
+ accordance with the Company’s policy of placing funds with approved financial institutions and within the limits assigned
+ in accordance with the counter party risk policy. The limits are set to minimize the concentration of risks and therefore
+ mitigate financial loss through potential counter party failure.
+
+ Credit quality of financial assets
+
+ The Company held short term investments in TDRs and Mutual Funds of Rs. 158 million and 1.34 million respectively and
+ cash at bank of Rs. 786.09 million as at June 30, 2024 (2023: Rs. 129 million, Rs. 1.12 million and Rs. 351.46 million). The
+ Company has placed funds in financial institutions with high credit ratings. The Company assesses the credit quality of the
+ counter parties as satisfactory.
+
+ The credit rating of counter parties is as follow:
+ Long term Short term Credit rating 2024
+ rating rating agency Rupees
+ Short-term investments
+ Soneri Bank Limited AA- A1+ PACRA 158,000,000
+ National Bank AAA A-1+ JCR-VIS 1,337,592
+ 159,337,592
+ Bank balances
+ Mashreq Bank Baa1 P-2 Moodys 440,873,042
+ Bank Al-Habib limited AAA A1+ PACRA 84,419,125
+ Faysal Bank AA A-1+ JCR-VIS 9,929,714
+ Habib Bank Limited AAA A-1+ JCR-VIS 801,239
+ MCB Bank AAA A1+ PACRA 109,894,214
+ Soneri Bank Limited AA- A1+ PACRA 134,715,538
+ Meezan Bank Limited AAA A-1+ JCR-VIS 2,346,082
+ CDC SBP Raast Account - - PACRA 3,164,827
+ 786,233,781
+
+ 37.4 Liquidity risk
+ Liquidity risk is the risk that the Company will not be able to meet its financial obligations as they fall due. The
+ Company’s approach to manage liquidity is to ensure, as far as possible, that it will always have sufficient liquidity
+ to meet its liabilities when due, under both normal and stressed conditions, without incurring unacceptable losses
+ or risking damage to the Company’s reputation.
+
+ The Company ensures that it has sufficient cash on demand to meet expected cash outflows during its operating
+ cycle, including the servicing of financial obligations; this excludes the potential impact of extreme circumstances
+ that cannot reasonably be predicted, such as natural disasters. The Company monitors rolling forecasts of its
+ liquidity reserves (comprising undrawn borrowing facilities, if any, and cash and cash equivalents) on the basis of
+ expected cash flows. In addition, the Company's liquidity management policy involves projecting cash flows in
+ major currencies and considering the level of liquid assets necessary to meet sufficient cash flow requirements.
+
+ The table below analyses the Company's financial liabilities into relevant maturity groupings based on the
+ remaining period at the reporting date. The amounts disclosed in the table are the contractual undiscounted cash
+ flows:
+
+
+
+
+Annual Report 2024 108
+----
+Pak Datacom Limited
+
+
+
+ PATTERN OF HOLDING OF THE SHARES HELD BY THE
+ SHAREHOLDERS OF PAK DATACOM LIMITED AS AT JUNE 30, 2024
+ FORM 34 (SECTION 236(1) AND 464)
+
+ NUMBER OF SHAREHOLDING TOTAL
+ SHAREHOLDERS FROM TO SHARES HELD
+
+ 1317 1 100 43,976
+ 551 101 500 153,915
+ 137 501 1000 105,558
+ 135 1001 5000 317,172
+ 44 5001 10000 331,312
+ 8 10001 15000 99,823
+ 4 15001 20000 72,278
+ 1 25001 30000 30,000
+ 1 50001 55000 54,002
+ 1 90001 95000 94,150
+ 1 105001 110000 106,544
+ 1 175001 180000 176,500
+ 1 215001 220000 216,465
+ 1 255001 260000 257,000
+ 1 850001 855000 853,402
+ 1 915001 920000 915,107
+ 1 1495001 1500000 1,500,000
+ 1 6530001 6535000 6,532,006
+
+
+ 2,207 11,859,210
+
+
+
+
+ PERCENTAGE
+ CATEGORIES OF SHAREHOLDERS SHARES HELD
+ %
+
+Associated companies, undertakings
+and related parties 8,032,010 67.728
+Directors and their spouse(s) and minor children 1,705 0.014
+Banks Development Financial Institutions,
+Non-Banking Financial Institutions 853,673 7.198
+Insurance Companies 915,107 7.716
+Modarabas and Mutual Funds 216,465 1.825
+General Public Foreign 28,150 0.237
+Foreign Companies 290,847 2.452
+General Public Local 1,489,080 12.556
+Others 32,173 0.271
+Grand Total 11,859,210 100.000
+
+
+
+ 115 Annual Report 2024
+----
+Pak Datacom Limited
+
+
+
+ NAME WISE DETAIL OF SHAREHOLDERS
+ AS AT JUNE 30, 2024
+
+ Shares
+ Categories of shareholders Physical
+ Held
+ Percentage
+
+ Directors and their spouse(s) and minor children
+
+
+
+ RUBINA SAFIR 1 550 0.00
+
+
+
+ SHAMIM AHMED SHERAZI 1 550 0.00
+
+
+
+ MUHAMMAD WAHEED 1 605 0.01
+
+
+
+ Associated Companies, undertakings and related parties 4 8,032,010 67.73
+
+
+
+ NIT and ICP 0 - -
+
+
+
+ Banks Development Financial Institutions, Non-Banking Financial Institutions 3 853,673 7.20
+
+
+
+ Insurance Companies 1 915,107 7.72
+
+
+
+ Modarabas and Mutual Funds 1 216,465 1.83
+
+
+
+ General Public
+
+
+
+ a. Local 2167 1,489,080 12.56
+
+
+
+ b. Foreign 10 28,150 0.24
+
+
+
+ Foreign Companies 5 290,847 2.45
+
+
+
+ Others 13 32,173 0.27
+
+
+
+ Totals 2207 11,859,210 100.00
+
+
+
+
+ SHAREHOLDERS HOLDING TEN PERCENT OR MORE
+
+ Shareholders More Than 10 % Shares Held Percentage
+
+ BASIT WAHEED 1,500,000 12.56
+
+
+ M/s. TELECOM FOUNDATION 6,532,006 55.08
+
+
+
+
+Annual Report 2024 116

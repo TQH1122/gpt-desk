@@ -1,0 +1,580 @@
+Label: N36-025
+Company: Singer Pakistan 
+Report year (YEAR): 2018
+
+2018 2017
+Note (Rupees in '000)
+22 Stock-in-trade
+Raw and packing materials
+- in stores (in hand) 637,537 494,510
+- in third party premises - 7,677
+- in bonded warehouse 22,1 341,054 477,664
+- in transit 639,419 229.841
+1,618,010 1,209,692
+Work in process 164,841 161,946
+Finished goods
+- own manufactured 1,076,713 1,058,505
+- purchased for resale 262,005 192.055
+1,338,718 1,250,560
+Provision for slow moving and damaged stock 22:2 (29,868) (29,868)
+3,091,701 2.592.330
+22.1 Stock amounting to Rs. 65.63 million (2017: Rs. 426.42) million was cleared subsequent to the year end,
+22.2 Movement in provision for slow moving and damaged stock
+Balance as at 01 January 29,868 28,078
+Provision for the year - 1,790
+Balance as at 31 December 29,868 29,868
+22.3 During the year, fire ut production facility damaged certain items of stock in trade with carrying value of Rs. 186.10
+million. The Group has received claim against such loss from its insurance provider in accordance with relevant
+insurance policies as referred to in note 30,1.
+2018 2017
+23 Trade debts Note (Rupees in '000)
+23.1 Retail network - unsecured
+Considered good
+Hire purchase
+- Retail 789,756 522,630
+- Institutional (employces of the corporate entities) 124,007 133,647
+913,763 656,277
+Unearned carrying charges (53,638) (73,316)
+860,125 $82,961
+Considered doubtful 240,544 240,544
+1,100,669 823,505
+Provision for doubtful debts (240,544) (240,544)
+860,125 582,961
+23.2 Wholesale (dealers) - unsecured
+Considered good 2,386,358 1,573,830
+Considered doubtful 33,821 23,433
+2,420,179 1,597,263
+Provision for doubtful debts (33,821) (23,433)
+23.3. Movement in provision for doubtful debts
+Balance as at 01 January 263,977 177,580
+Provision for the year 10,388 86,397
+Balance as at 31 December 274,365 263,977
+----
+30.1 On 11 May 2018, a fire broke out at production facility located in Lahore [former 'Cool Industries (Private)
+ Limited']. The fire started at the dispatch area and caused damage to the finished goods under dispatch,
+ production facility (i.e. Plant and machinery) along with its related building area and work-in-process which
+ were adequately insured. Although, the production of refrigerators and deep freezers was halted for a month,
+ however, sufficient finished goods inventory of these products was available at off-site warehouses for
+ uninterrupted supplies to the market. The production facilities of air-conditioners, microwave ovens and
+ washing machines remained un-affected and continued un-interruptedly.
+ The Holding Company filed insurance claim in respect of damaged assets and a surveyor was appointed by
+ the insurance company, who completed his survey and assessed the insurance claim at Rs. 432.06 million
+ including salvage value of Rs. 12.06 million scrap retained by the Company. As at 31 December 2018, the
+ Holding has received complete insurance claim including salvage recovery of Rs. 12.06 million. Detail of
+ insurance claim is as follows:
+ Note (Rupees in '000)
+ Carrying value of assets written off due to fire
+ Property, plant and equipment
+ Building 60,016
+ Plant and machinery 177,597
+ Furniture and equipment 12,164
+ 19.3 249,777
+ Stock in trade
+ Finished goods 12,804
+ Raw material 94,535
+ Work in process 78,759
+ 186,098
+ Repair and maintenance adjustment 3,029
+ Carrying value of assets written off due to fire 438,904
+ Insurance claim received 420,000
+ Scrap value 12,066
+ Net loss on insurance claim of assets written off due to fire 6,838
+ 2018 2017
+ 31 Other income Note (Rupees in '000)
+ Income from financial assets
+ Profit on a profit and loss sharing bank balance 46 9
+ Income from non-financial instruments
+ Gain on disposal of property, plant and equipment and
+ investment property net 456,951
+ Unrealized gain on fair value measurement ofinvestment property 30,800
+ Rental income 3,150
+ Service income and others 6,379 3,818
+ Liabilities no longer payable written back 21,134
+ Scrap sales 3,408 1,084
+ Amortization of deferred income 13 6,322 2,452
+ Others 70
+ 37,313 498,255
+ 37,359 498,264
+ Keuujy
+----
+38 Transactions with related parties
+ Related parties comprise of associated undertakings, directors, entities with common directorship, post employment plans and key management personnel. Amounts due
+ from and to related parties are shown under trade and other payables note 14, trade debts note 23 advances, deposits, prepayments and other receivables note 24 and
+ remuneration ofdirectors and key management personnel note 37. Other significant transactions with related parties are as follows:
+ 2018 2017
+ Name of the Company Relationship Nature of transactions (Rupees in '000)
+ i. Associated Undertakings
+ Poseidon Synergies (Private) Limited Shareholding and common directorship Loan received during the year 40,000
+ Repayment ofloan during the year 5,000
+ Employee's Provident Fund Post employee contribution plan Contribution for the year 29,235 16,004
+ Loan received during the year 14,000
+ Repayment ofloan during the year 14,000
+ Employee's Gratuity Fund Post employee benefit plan Contribution for the year 9,074 9,411
+ Loan received during the year 1,000
+ Repayment ofloan during the year (1,000)
+ Employee's Pension Fund Post employee benefit plan Contribution for the year 4,039 3,940
+ Directors Employees Fee for meetings 819
+ Loan received during the year 96,000
+ Repayment ofl loan during the year 96,000
+ khuuin
+----
+39 Plant capacity and actual production
+ 2018 2017
+ Actual Actual
+ Capacity production Capacity production
+ (Units) (Units) (Units) (Units)
+ Particulars
+ Refrigerators 125,000 114,377 115,000 68,639
+ Deep Freezer 115,000 84,664 90,000 32,870
+ Microwave ovens 60,000 12,670 60,000 1,711
+ Air conditioners 60,000 5,558 60,000 9,012
+ Washing Machines 40,000 5,762
+ Gas appliances (water heater and cooking range
+ excluding microwave ovens) 25,000 9,717 25,000 6,723
+ Televisions 22,500 22,500
+ Water dispenser 20,000 800 6,000 1,300
+ Capacity reflects units expected to be produced on the basis of normal production hours (one shift of 8 hours).
+ The under utilization of capacity is mainly attributed to the fact that production was affected during the months
+ from April 2019 to June 2019 due to fire as fully explained in note 30.1. Other than refrigerators and deep
+ freezers, the production / capacity utilization is according to market demand.
+ Factory employees Total employees
+ 2018 2017 2018 2017
+ (Number of persons) (Number of persons)
+ 40 Number of employees
+ Total number of employees as at 31 December 1,431 1,450 3,045 2,585
+ Average number of employees 1,387 1,306 3,136 2,672
+ 41 Operating segments
+ As per IFRS 8, "Operating Segments", Operating segments are reported in a manner consistent with the internal
+ reporting used by the chief operating decision-maker. The Board of Directors (BOD) through the Chief
+ Executive Officer of the Group has been identified as the chief operating decision-maker, who is responsible for
+ allocating resources and assessing performance of the operating segments.
+ The Group has determined the operating segments based on the reports reviewed by the BOD and Chief
+ Executive Officer, which are used to make strategic decisions.
+ The Chief Executive Officer is responsible for the Group's entire product portfolio and considers the business to
+ have two operating segments. The Group's asset allocation decisions are based on an integrated investment
+ strategy. The Group's performance is evaluated on the basis of two operating segments. The internal reporting
+ provided to the Chief Executive Officer for the Group's assets, liabilities and performance is prepared on a
+ consistent basis with the measurement and recognition principles of approved accounting standards as applicable
+ in Pakistan. Contributions to the employee retirement benefits and accrual of liability and expense are made in
+ accordance with the terms of employee retirement benefit schemes and actuarial advice (note 11), as applicable.
+ Contributions to the provident fund are made in accordance with the service rules.
+ keuin
+----
+42.2 Liquidity risk
+ Liquidity risk is the risk that the Group will encounter difficulty in meeting the obligations associated with its financial liabilities that are settled by delivering cash or
+ another financial asset. The Group's approach to managing liquidity is to ensure as far as possible to always have sufficient liquidity to meet its liabilities when due, under
+ both normal and stressed conditions, without incurring unacceptable losses or risking damage to the Group's reputation. The Group's liquidity management involves
+ forecasting future cash flow requirements, monitoring balance sheet liquidity ratios against internal and external regulatory requirements and maintaining debt financing
+ plans. The Group maintains committed lines of credit as disclosed in note 16 to ensure flexibility in funding. In addition, the Group has unavailed facilities of running
+ finances to meet the deficit, if required to meet the short term liquidity commitment.
+ Following are the contractual maturities of the financial liabilities (based on the remaining period as of the period-end), including interest obligations:
+ 31 December 2018
+ Carrying Contractual One year One to Two to five
+ amount cash flows or less two years years
+ Financial liabilities Note (Rupees in '000)
+ Long term loans secured 9 1,013,521 1,242,862 372,408 362,470 507,984
+ Liabilities against assets subject to finance lease 10 65,528 75,835 28,885 19,285 27,665
+ Employee retirement benefit 11 61,823 61,823 61,823
+ Trade and other payables 14 1,577,876 1,577,876 1,577,876
+ Mark-up accrued on borrowings 15 97,338 97,338 97,338
+ Short term borrowings secured and unsecured 16 2,995,286 3,067,868 3,067,868
+ 5,811,372 6,123,602 5,144,375 381,755 597,472
+ 31 December 2017
+ Carrying Contractual One year One to Two to five
+ amount cash flows or less two years years
+ Financial liabilities (Rupees in '000)
+ Long term loans secured 9 649,458 795,088 150,978 206,330 437,780
+ Liabilities against assets subject to finance lease 10 55,654 62,128 20,974 19,285 21,869
+ Employee retirement benefit 11 54,527 54,527 54,527
+ Trade and other payables 14 1,035,629 1,035,629 1,035,629
+ Mark-up accrued on borrowings 15 73,766 73,766 73,766
+ Short term borrowings secured and unsecured 16 2,748,916 3,030,358 3,030,358
+ 4,617,950 5,051,496 4,311,705 225,615 514,176
+ kbgy
+----
+Waves Singer Pakistan Limited
+ Unconsolidated Statement of Financial Position
+ As at. 31 December 2018
+ 2018 2017 2016 2018 2017 2016
+ EQUITY AND LIABILITIES Note (Rupees in '000) ASSETS Note (Rupees in '000)
+ (Restated) (Restated) (Restated) (Restated)
+ Share Capital and Reserves Non-current assets
+ Authorised capital 175,000,000 (2017: 145,000,000) Property, plant and equipment 19 4,316,040 4,229,343 1,657,732
+ ordinary shares off Rs. 10 each 6 1,750,000 1,450,000 700,000 Intangible assets and goodwill 20 2,689,031 2,671,069 22,345
+ Investment property 21 178,300 173,501 317,200
+ Issued, subscribeda and paid-up capital o 1,631,340 454,056 454,056 Investment in subsidiaries 22 573,769 573,769 2,000
+ Shares to be issued pursuant to amalgamation 964,500 Employee retirement benefits obligation 11 9,960
+ Share premium reserve 4,825,764 5,038,548 Long term deposits 23 4.179 10,999 18,514
+ Capital reserve 5,000 5,000 5,000 7,771,279 7,658,681 2,017,791
+ Revenue reserve unappropriated profit/ (accumulated loss) 1,754,670 1,463,020 (150,252)
+ Surplus on revaluation of property,
+ plant and equipment net toftax 8 158,525 159,500 1,095,855
+ 8,375,299 8,084,624 1,404,659
+ Non-current liabilities Current assets
+ Longt term loans secured 9 732,271 568,276 528,125 Stores, spares and loose tools 31,035 22,918 5,112
+ Liabilities against assets subject to finance lease 10 42,454 38,254 10,944 Stock-in-trade 24 2,991,310 2,559,539 509,039
+ Employce retirement benefits obligation 11 42,480 37,436 51,612 Trade debts 25
+ Deferred tax liability net 12 75,628 138,697 216,560 Retail 714,943
+ Deferredi income 13 20,215 12,679 2.340 Wholesale 1,982,771 1,270,931 348,374
+ 913,048 795,342 809,581 Advances, deposits, prepayments
+ and other receivables 26 1,062,145 758,430 33,036
+ Current liabilities Taxation- net 450,001 457,241 157,100
+ Cash and bank balances 27 90,660 243.173 148,092
+ Trade: and other payables 14 1,683,939 1,165,325 473,371 6,607,922 5,312,232 1,915,696
+ Mark-up: accrued on borrowings 15 97,338 73,766 40,005
+ Short term borrowings secured and unsecured 16 2,995,286 2,748,916 1,177,396
+ Unclaimed dividend 1,325 1,325 1,325
+ Unpaid dividend 1,517
+ Current portion oflong term liabilities 17 311,449 101,615 27,150
+ 5,090,854 4,090,947 1,719,247
+ Contingencies and commitments 18
+ 14.379.201 12,970.913 3,933,487 14,379,201 12,970,913 3,933,487
+ The: annexed notes 1 to 48 form an integral part of these unconsolidated financial statements.
+ lPHLL
+ Lahore Director Chief Executive Officer Chief Financial Officer
+----
+2018 2017
+ 13 Deferred income Note (Rupees in '000)
+ Details ofthe movement in thel balance
+ Balance as at 01 January
+ Gross balance of deferred income 32,580 18,627
+ Accumulated amortisation (16,868) (14,416)
+ Unamortized balance of deferred income as on 01 January 15,712 4,211
+ Transactions during the vear
+ Sale and leasel back arrangement 13.1 17,949
+ Grant for the asset recognized on business combination 13.2 13,953
+ Amortisation) for the year
+ on sale and lease back arrangement 13.1 (5,236) (1,871)
+ on grant 13.2 (1,085) (581)
+ (6,321) (2,452)
+ Unamortized balance of deferred income 27,340 15,712
+ Current portion ofdeferred income
+ on sale and lease back arrangement 13.1 (4,955) (1,871)
+ on grant 13.2 (2,170) (1,162)
+ (7,125) (3,033)
+ Balance as at 31 December 20,215 12,679
+ Reconciliation:
+ Gross balance of deferred income 50,529 32,580
+ Accumulated amortisation (23,189) (16,868)
+ Unamortized balance of deferred income 27,340 15,712
+ Details of the closing balance
+ Unamortized balance oft the excess of sale proceeds over the
+ carrying value of assets 13.1 15,053 2,340
+ Unamortized balance of grant 13.2 12,287 13,372
+ 27,340 15,712
+ 13.1 The Company has entered in sale and lease back arrangements of specific items of plant and
+ machinery resulting in a deferred income (representing excess of sale proceeds over the carrying
+ amount of respective assets) of Rs. 17.95 million recognised during the year. The deferred income
+ will be amortized and recognised in the statement of profit or loss over the lease term.
+ 13.2 Grant in aid represents the amount received from the World Bank under a project to phase out the
+ Ozone Depleting Substances (ODS) by acquiring asset (production facility) which manufactures
+ products that are free from such substances. This grant is classified as deferred income and is being
+ amortized over the useful life of the asset. Amortization for the year is based on 8.33% of the balance
+ in accordance with the depreciation charged on plant and machinery for which the grant was
+ received.
+ nduir
+----
+16.7 Short term borrowings from a financial institution
+ This represents short term finance facility from a Development Financial Institution up to a limit of
+ Rs. 725 million (2017: Rs. 725 million). This carries interest at 6 months KIBOR plus 350 basis
+ points per annum, carrying mark-up rates ranging from 9.66% to 10.54%. The amount was repayable
+ by 30 August 2018. The outstanding balance of Rs. 475 million as on 30 August 2018 was converted
+ into a long term finance facility as referred to in note 9.1.
+ 16.8 Loan from a Private Group
+ During the year ended 31 December 2017, the Company received Rs. 80 million from a Private
+ Group. The principal amount of Rs. 68 million was paid offl by the company during the same year as
+ per the agreed repayment schedule and remaining amount was paid during the current year. The
+ borrowing carried fixed profit at 26.15% per annum payable on quarterly basis for each principal
+ repayment.
+ 2018 2017
+ 17 Current portion of long term liabilities Note (Rupees in '000)
+ Long term loans - secured 9 281,250 81,182
+ Liabilities against assets subject to finance lease 10 23,074 17,400
+ Deferred income 13 7,125 3,033
+ 311,449 101,615
+ 18 Contingencies and commitments
+ 18.1 Contingencies
+ 18.1.1 The Company has filed a Constitutional petition before the Honourable Sindh High Court at Karachi,
+ challenging the vires of Rule 58T of the Sales Tax Special Procedure Rules relating to 2% extra sales
+ tax on certain home appliances. This is based on the view that the said vires are not applicable on the
+ Company. The case is pending before the Honourable Sindh High Court. An interim order was
+ received in favour of the Company. The Company is confident that no liability is expected to occur.
+ Amount involved is Rs. 84.80 million as of 31 December 2018 against which no provision has been
+ made as the Company, based on the legal advisor's advice, is confident ofa favourable decision.
+ During the financial year 2014, the Company received a show cause notice from thel Federal Board of
+ Revenue (FBR) in respect of short payment of 2% extra sales tax under the Sales Tax Procedures
+ Rules, 2007 as amended by SRO. 896(1)/2013 dated 4 October 2013 and deduction of input tax more
+ than the limit defined under section 8 read with chapter IV of Sales Tax Rules, 2006. The tax
+ authority in the said notice raised a demand of Rs. 19.91 million and Rs. 11.15 million respectively
+ for the period from 1 January 2014 to 30: September 2014. The Company after consultation with its
+ tax advisors has replied and submitted explanation with the tax authorities along with revised
+ workings for the apportionment of input tax which in the case of the Company for the above period
+ was Rs. 0.52 million (regarding the 2% extra sales tax matter, please refer the above paragraph).
+ Since then, no further action has been initiated by the tax authorities.
+ The Company had earlier received a sales tax recovery order from the sales tax authorities amounting
+ to Rs. 195.63 million, for the financial year ended 31 December 2010 against which the Company
+ had filed an appeal with the Commissioner Inland Revenue - Appeals (CIR-A). CIR-A had deleted
+ one item while the remaining matters were set aside. Moreover, the management, based on
+ consultation with its tax advisor, is of the view that matter would be decided in favour of the
+ Company. However, CIR has filed an appeal against Company on the matters of SRO 647/2007
+ regarding input tax adjustments against 90% output tax and payment of sales tax on instalment sales
+ at the time of receipt of instalment instead_at the time when instalment sales. are actually being made
+ for which no hearing has yet taken place. Amount involved is Rs. 171.71 million. However, as
+ mentioned above no potential liability is expected to occur.
+ VMuih
+----
+19.1.1 Had there been no revaluation of the freehold land and buildings thereon, the net book value as of 31 December
+ 2018 would have been as follows:
+ 2018 2017
+ (Rupees in '000)
+ Land 2,364,500 2,364,500
+ Buildings 393,326 431,922
+ 2,757,826 2,796,422
+ 19.1.2 The latest revaluation was carried on 31 December 2017 by Asif Associates (Private) Limited. As per the
+ revaluation report, forced sale value of freehold land and buildings on free hold land was Rs. 2,128.10 million and
+ Rs. 287.70 million respectively.
+ 19.1.3 Particulars of immovable property (i.e. land and building) in the name of Company are as follows:
+ Total area Covered area
+ Location Usage of immovable property (Kanals) (Square Feet)
+ 9-K.M, Hanjarwal, Multan Road, Lahore. Head Office and manufacturing
+ facility 61.90 340,134
+ Dina Nath, Mouza Rakh Serai Cheenba,
+ Tehsil Pattoki, District Kasur. Manufacturing facility 8.45 18,069
+ 2018 2017
+ Note (Rupees in '000)
+ 19.1.4 Depreciation for the year has been allocated as follows:
+ Cost of sales 29.1 108,080 70,283
+ Marketing, selling and distribution costs 30 16,343 29,726
+ Administrative expenses 31 33,327 15,850
+ 157,750 115,859
+ 19.1.5 During the year, fire at production facility damaged certain items of property, plant and equipment with carrying
+ value of Rs. 249.78 million. The Company has received claim against such loss from its insurance provider in
+ accordance with relevant insurance policies as referred to in note 32.1
+ 2018 2017
+ (Rupees in '000)
+ 19.2 Capital work-in-progress
+ Balance as at 01 January 86,363 72,148
+ Additions during the year 128,853 72,762
+ Acquisition through business combination 86,561
+ Transfers to operating fixed assets (181,709) (145,108)
+ Balance as at 31 December 33,507 86,363
+ Breakup of capital work in progress is as follows:
+ - Building 3,770
+ - Plant and machinery 18,400 85,364
+ - Electric installation 1,155
+ - Advance against purchase of land / vehicle 10,182 999
+ 33,507 86,363
+ wuah
+----
+2018 2017
+ Note (Rupees in '000)
+ 23 Long term deposits
+ Deposits
+ - leases 2,752 9,572
+ - other long term deposits 1,427 1,427
+ 4,179 10,999
+ 24 Stock-in-trade
+ Raw and packing materials
+ in stores (in hand) 637,537 494,510
+ in third party premises 7,677
+ in bonded warehouse 24.1 341,054 477,664
+ in transit 639,419 229,841
+ 1,618,010 1,209,692
+ Work in process 164,841 161,946
+ Finished goods
+ own manufactured 24.2 950,659 1,025,714
+ - purchased for resale 287,668 192,055
+ 1,238,327 1,217,769
+ Provision for slow moving and damaged stock 24.3 (29,868) (29,868)
+ 2,991,310 2,559,539
+ 24.1 Stock amounting to Rs. 65.63 million (2017: Rs. 426.42) million was cleared subsequent to the year end.
+ 24.2 Finished goods having cost of Rs. 424.16 million (2017: Rs. 589.66 million) have been written down by
+ Rs. 5.34 million (2017: Rs. 32.79 million) to its net realizable value.
+ 2018 2017
+ (Rupees in '000)
+ 24.3 Movement in provision for slow moving
+ and damaged stock
+ Balance as at 01 January 29,868 28,078
+ Provision for the year 1,790
+ Balance as at 31 December 29,868 29,868
+ 24.4 During the year, fire at production facility damaged certain items of stock in trade with carrying value of
+ Rs. 186.10 million. The Company has received claim against such loss from its insurance provider in
+ accordance with relevant insurance policies as referred to in note 32.1
+ Huns
+----
+2018 2017
+ 25 Trade debts Note (Rupees in '000)
+ 25.1 Retail network- unsecured
+ Considered good
+ Hire purchase
+ Retail 611,695
+ Institutional (employees of the corporate entities) 160,778
+ 772,473
+ Unearned carrying charges (62,859)
+ 709,614
+ Considered doubtful 166,993 166,993
+ 166,993 876,607
+ Provision for doubtful debts and other receivables (166,993) (166,993)
+ 709,614
+ Assets transferred to the subsidiary company
+ under the Scheme of Arrangement 25.3 (709,614)
+ 25.2 Wholesale unsecured
+ Dealers
+ Considered good 25.4 1,982,771 1,285,791
+ Considered doubtful 33,821 23,433
+ 2,016,592 1,309,224
+ Balance transferred to the subsidiary company under the -
+ Scheme of Arrangement (balance as of30 June 2017) (14,860)
+ 2,016,592 1,294,364
+ Provision for doubtful debts 25.6 (33,821) (23,433)
+ 1,982,771 1,270,931
+ 25.3 Under the Scheme of Arrangement effective 01 July 2017 as explained in nole 2, the trade balance of retail network net of
+ provision was transferred to Electronics Marketing Company (Private) Limited, a wholly owned subsidiary.
+ 25.4 This includes related parties from whom the debts are due and their ageing is as under:
+ Less than 1 1 to 6 months Greater than 6 2018 2017
+ months months
+ Rupees '000
+ Waves Marketing (Private)
+ Limited (WMPL) 405,738 695,777 1,101,515 529,715
+ Electronics Marketing Company
+ (Private) Limited (EMCPL) 169,704 394,046 69,958 633,708 248,106
+ 575,442 1,089,823 69,958 1,735,223 777,821
+ 25.5 Maximum outstanding balance with reference to month end balances:
+ In the In the 2018 2017
+ month of month of (Rupees in '000)
+ Waves Marketing (Private) Limited (WMPL) May-18 Dec-17 2,733,577 529,715
+ Electronics Marketing Company (Private)
+ Limited (EMCPL) Dec-18 Dec-17 607,321 248,106
+ 2018 2017
+ (Rupees in '000)
+ 25.6 Movement in provision for doubtful debts
+ Balance as at 01 January 190,426 177,580
+ Provision for the year 10,388 12,846
+ Balance as at 31 December 200,814 190,426
+ wmm
+----
+41 Plant capacity and actual production
+ Capacity Production
+ 2018 2017 2018 2017
+ (Units) (Units)
+ Refrigerators 125,000 115,000 114,377 68,639
+ Deep Freezer 115,000 90,000 84,664 32,870
+ Microwave ovens 60,000 60,000 12,670 1,711
+ Air conditioners 60,000 60,000 5,558 9,012
+ Washing Machines 40,000 5,762
+ Gas appliances (water heater and
+ cooking range excluding
+ microwave ovens) 25,000 25,000 9,717 6,723
+ Televisions 22,500 22,500
+ Water dispenser 20,000 6,000 800 1,300
+ Capacity reflects units expected to be produced on the basis of normal production hours (one shift of 8 hours).
+ The under utilization of capacity is mainly attributed to the fact that production was affected during the months
+ from April 2019 to June 2019 due to fire as fully explained in note 32.1. Other than refrigerators and deep
+ freezers, the production / capacity utilization is according to market demand.
+ Factory employees Total employces
+ 2018 2017 2018 2017
+ 42 Number of employees (Number of persons) (Number of persons)
+ Total number of employees
+ as at 31 December 1,431 1,450 2,490 2,184
+ Average number of employees 1,387 1,306 2,581 2,271
+ 43 Operating segments
+ As per IFRS 8, "Operating Segments", Operating segments are reported in a manner consistent with the
+ internal reporting used by the chief operating decision-maker. The Board of Directors (BOD) through the Chief
+ Executive Officer of the Company has been identified as the chief operating decision-maker, who is
+ responsible for allocating resources and assessing performance of the operating segments.
+ The Company has determined the operating segments based on the reports reviewed by the BOD and Chief
+ Executive Officer, which are used to make strategic decisions.
+ The Chief Executive Officer is responsible for the Company's entire product portfolio and considers the
+ business to have two operating segments. The Company's asset allocation decisions are based on an integrated
+ investment strategy. The Company's performance is evaluated on the basis of two operating segments. The
+ internal reporting provided to the Chief Executive Officer for the Company's assets, liabilities and performance
+ is prepared on a consistent basis with the measurement and recognition principles of approved accounting
+ standards as applicable in Pakistan. Contributions to the employee retirement benefits and accrual of liability
+ and expense are made in accordance with the terms of employee retirement benefit schemes and actuarial
+ advice (note 11), as applicable. Contributions to the provident fund are made in accordance with the service
+ rules.
+ Segment profit / (loss) before tax is used to measure performance because management believes that this
+ information is the most relevant in evaluating the results of the respective segments relative to other entities
+ that operate in the same industries.
+ KPHUSY
+----
+WAVES SINGER PAKISTAN LIMITED
+ Catagories of Shareholding required under Code of Corporate Governance (CCG)
+ As on December 31, 2018
+ No. of Shares
+Sr. No. Name Percentage
+ Held
+Associated Companies, Undertakings and Related Parties (Name Wise):
+ 1 POSEIDON SYNERGIES (PVT) LTD. (CDC) 9,785,377 5.9984
+
+Mutual Funds (Name Wise Detail) - -
+
+Directors, CEO and their Spouse and Minor Children (Name Wise):
+ 1 MR. UMAIR KHAN (CDC) 1,150 0.0007
+ 2 MR. HAROON AHMAD KHAN (CDC) 61,916,108 37.9541
+ 3 MRS. NIGHAT HAROON KHAN 25,518,500 15.6427
+ 4 MR. MOAZZAM AHMAD KHAN 1,505,981 0.9232
+ 5 MR. MUKHTAR AHMED (CDC) 1,150 0.0007
+ 6 MR. ZAFAR UDDIN MEHMOOD (CDC) 500 0.0003
+ 7 MR. YOUSUF MUHAMMAD FAROOQ (CDC) 1,150 0.0007
+
+
+
+Executives: 2,685 0.0016
+
+Public Sector Companies & Corporations: - -
+
+Banks, Development Finance Institutions, Non Banking Finance 1,000,000 2.2024
+Companies, Insurance Companies, Takaful, Modarabas and Pension Funds:
+
+Shareholders holding five percent or more voting intrest in the listed company (Name Wise)
+
+ 1 MR. HAROON AHMAD KHAN (CDC) 61,916,108 37.9541
+ 2 MRS. NIGHAT HAROON KHAN (CDC) 25,518,500 15.6427
+ 3 MR. JAVAID AKTAR BUTT (CDC) 10,169,841 6.2340
+ 4 POSEIDON SYNERGIES (PVT) LTD. (CDC) 9,785,377 5.9984
+----
+THE COMPANIES ACT, 2017
+ (Section 227(2)(f)
+ PATTERN OF SHAREHOLDING
+
+ 1.1 Name of the Company WAVES SINGER PAKISTAN LIMITED
+
+ 2.1. Pattern of holding of the shares held by the shareholders as at 31-12-2018
+
+ ------Shareholdings------
+ 2.2 No. of Shareholders From To Total Shares Held
+CDC PHY
+ 285 82 367 1 100 8,496
+ 293 117 410 101 500 142,438
+ 446 26 472 501 1,000 347,428
+ 985 112 1,097 1,001 5,000 2,521,911
+ 228 4 232 5,001 10,000 1,676,038
+ 106 5 111 10,001 15,000 1,386,312
+ 48 48 15,001 20,000 858,597
+ 28 1 29 20,001 25,000 661,448
+ 28 28 25,001 30,000 796,806
+ 17 17 30,001 35,000 568,655
+ 10 10 35,001 40,000 375,069
+ 8 8 40,001 45,000 332,250
+ 21 21 45,001 50,000 1,021,750
+ 6 1 7 50,001 55,000 361,921
+ 10 10 55,001 60,000 572,970
+ 5 5 60,001 65,000 312,400
+ 4 4 65,001 70,000 267,950
+ 6 6 70,001 75,000 435,712
+ 2 2 85,001 90,000 176,250
+ 3 3 90,001 95,000 280,025
+ 1 1 95,001 100,000 100,000
+ 2 2 100,001 105,000 203,150
+ 2 2 105,001 110,000 215,225
+ 3 3 110,001 115,000 341,500
+ 1 1 115,001 120,000 115,276
+ 1 1 120,001 125,000 125,000
+ 2 2 125,001 130,000 254,725
+ 1 1 130,001 135,000 132,650
+ 1 1 135,001 140,000 135,100
+ 1 1 145,001 150,000 150,000
+ 1 1 150,001 155,000 151,000
+ 1 1 160,001 165,000 162,500
+ 1 1 170,001 175,000 172,500

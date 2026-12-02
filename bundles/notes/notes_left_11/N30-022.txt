@@ -1,0 +1,693 @@
+Label: N30-022
+Company: TPL Corp Limited
+Report year (YEAR): 2024
+
+The Art of Innovation
+ At TPL, we blend vision and technique to
+ achieve extraordinary outcomes, much like
+ the creative process in art. Combining
+ strategic foresight with innovation, we
+ deliver impactful solutions across various
+Annual Report 2023 - 24
+ sectors. Just as talented artists bring
+ unique perspectives to life, TPL transforms
+ ideas into reality, driving growth,
+ adaptability, and sustainability. Each project
+ reflects our commitment to turning creative
+ concepts into tangible results and keeping
+ forward-thinking at our core.
+
+
+ Cover art by: Hamra Abbas
+ Green Flag
+----
+1
+ Annual
+ Giving
+ At TPL, we remain steadfast in our commitment
+ to uplift the community. Through our annual
+ giving, we continue to support numerous
+ charitable causes and organizations. Over the
+ years, we have dedicated resources to enrich
+ communities, address societal challenges and
+ driving substantial progress.
+ 22
+Annual Report 2023-2024
+----
+Cash Flow Analysis
+ 2024 2023 2022 2021 2020 2019
+
+
+CASH FLOWS FROM OPERATING ACTIVITIES
+ Net profit/(loss) before taxation (4,911,110,742) 1,788,658,542 4,010,871,601 (116,774,298) (1,081,623,602) 181,114,956
+ Adjustment for non cash charges and other items:
+ Depreciation 411,312,507 446,168,067 370,698,508 312,536,675 314,629,558 317,836,993
+ Depreciation ROUA 165,251,169 137,442,222 165,545,759 66,938,503 79,814,409 -
+ Dividend income - (1,952,000) - - - -
+ Bad debts written off - - - - - -
+ Amortisation of intangible assets 13,912,819 40,571,201 70,392,431 76,043,704 89,799,918 102,735,340
+ Share based reserve - - (76,340,000) 237,347,500 - -
+ Finance cost 2,579,737,617 1,749,789,182 1,072,695,825 880,132,987 1,262,316,471 741,592,269
+ Gain on sale of property, plant and equipment - (7,720,416) (21,726,491) - - -
+ Gain on disposal of property, plant and equipment - - - (15,725,420) (540,383) (4,572,085)
+ Gain on investment property - - - (684,723,458) (286,315,367) (592,882,635)
+ Exchange loss / (gain) - net - - 15,422,317 82,830,758 74,326,889 29,953,692
+ Provision for SWWF 6,155,924 5,246,000 2,806,264 - - -
+ Unrealised gain on investments - (2,948,860,541) (8,878,588) - - -
+ Share of (profit)/ loss from investment in associates - net - - 36,516,734 9,349,375 25,649,189 11,491,773
+ Net profit/(loss) attributable to PTF (2,483,091) 51,872,206 (101,279,224) (55,873,168) 189,216,313 86,855,158
+ Impairment loss on investment in associate - - - 11,531,207 - -
+ Provision for bad debts - - - - - -
+ Loss on acquisition of TPL Insurance Limited - - - - - -
+ Reversal of provision for gratuity 196,430,122 18,270,417 19,014,265 2,955,806 278,860 364,130
+ Fair value gain on investment in TME - - - (33,327,406) - -
+ Fair value gain on investment property - - - (645,949,089) - -
+ Gain on Bargain Purchase - - - (89,486,545) - -
+ Reversal of provision for GIDC - - - (29,822,466) - -
+ Remeasurement gain on GIDC - - - (4,675,267) - -
+ Investment property written off - - - 33,675,653 - -
+ Amortisation of government grant - (797,103) (8,863,524) (15,210,981) (3,692,836) -
+ Allowance for Expected Credit Losses 26,929,281 37,287,417 79,126,748 18,863,151 (30,076,185) 25,678,986
+ Gain on investment in mutual fund 9,081,338 55,036,911 - (44,730,791) (11,414,736) 51,097,948
+ Unwinding of PTF - - - - (3,786,209) (4,604,005)
+ 3,406,327,686 (417,646,437) 1,615,131,023 112,680,728 1,700,205,891 765,547,564
+ Operating profit before working capital changes (1,504,783,056) 1,371,012,105 5,626,002,624 (4,093,570) 618,582,289 946,662,520
+ (Increase) / decrease in current assets
+ Stock-in-trade 112,578,717 11,264,362 43,424,989 (214,274,896) 20,224,891 (141,246,066)
+ Trade debts 358,331,924 (178,762,318) 376,713,540 (178,683,649) 263,773,740 (49,315,091)
+ Deferred commission expense (27,269,141) (53,917,244) (44,436,969) (34,606,847) 48,091,747 (45,157,963)
+ Loans and advances 78,124,864 (774,901,096) 89,488,223 (65,459,764) 186,148,166 (212,337,743)
+ Trade deposits and prepayments (303,674,914) (116,059,864) (123,641,864) (74,829,560) 251,775,178 (88,429,210)
+ Other receivables (594,509,986) (191,192,087) 4,989,065 (364,365,368) (516,159,673) (12,583,895)
+ Interest accrued (62,258,463) (145,297,750) (104,327,126) (62,468,081) (93,709,582) (2,078,848)
+ Short Term Investments - - - - - -
+ Premium due but unpaid - - - - - -
+ Due from related parties 498,564,190 324,129,461 (524,077,243) (176,787,160) (494,547,319) (68,510,712)
+ 59,887,191 (1,124,736,535) (281,867,385) (1,171,475,326) (334,402,852) (619,659,528)
+ Increase / (decrease) in current liabilities
+ Trade and other payables 746,656,050 1,505,480,580 822,098,402 595,476,812 464,149,369 65,562,490
+ Due to a related party (1,391,729,453) 1,779,545,442 (86,297,783) (724,630,281) (196,868,725) 668,763,747
+ Liabilities against insurance contracts 512,740,295 388,200,387 (137,189,083) 490,184,799 (372,557,235) 85,898,994
+ Underwriting provisions 411,705,570 94,332,173 517,679,274 211,665,112 551,448,758 (36,844,248)
+ Claims Paid - - - - - -
+ Advance monitoring fees 29,382,481 (22,158,692) 52,514,145 (1,287,059) (9,511,537) 8,827,594
+ Cash generated from operations (1,136,140,922) 3,991,675,460 6,512,940,194 (604,159,513) 720,840,067 1,119,211,569
+ Receipts / (payments) for : (2,212,256,736) (984,161,058) (1,032,387,581) (1,135,364,543) (1,124,319,551) (634,660,548)
+ Finance cost - (1,200,000) (2,593,710) (2,563,850) - -
+ Gratuity paid (236,018,174) (342,046,640) (88,756,418) (77,666,396) 30,894,377 (147,044,208)
+ Income taxes (2,448,274,910) (1,327,407,698) (1,123,737,709) (1,215,594,789) (1,093,425,174) (781,704,756)
+ Net cash generated from operating activities (3,584,415,831) 2,664,267,762 5,389,202,485 (1,819,754,302) (372,585,107) 337,506,813
+CASH FLOWS FROM INVESTING ACTIVITIES
+ Purchase of - property and equipment (279,521,797) (230,035,819) (906,533,469) (257,024,699) (58,385,225) (185,960,989)
+ - capital work-in-progress (4,986,775) - (27,066,623) (84,066,500) - (50,888,577)
+ - intangible (3,600,000) (258,638) (18,464,389) (27,322,976) (9,488,478) (14,923,910)
+ - intangible assets under development (99,528,363) (61,412,967) (25,205,354) (12,240,333) (78,486,014) (278,110,023)
+ - investment properties 300,000,000 1,817,696,900 193,854,751 (791,396,903) (87,836,349) (3,590,551)
+ - development properties - - 1,833,175,473 (395,787,689) (172,244,814) (174,995,550)
+ Sale proceeds from disposal of property, plant and equipment 84,682,684 75,183,033 164,107,888 - - -
+ Sale proceed from fixed assets - - - 33,135,360 340,970,265 5,579,814
+ Long-term deposits (5,954,899) (11,994,357) (15,333,193) 27,964,876 18,146,462 15,030,588
+ Long-term loans (2,815,543) (112,666,793) (48,000,653) (99,849,338) (3,456,615) (200,859)
+ Investments - mutual funds and listed securities - - - - - -
+ Acquisition of a subsidiary, net of cash acquired - - - 3,335,756 - -
+ Proceeds from disposal of investment properties - - - 7,362,500,000 - -
+ Purchase of shares of TPL Life, TPLI and TPLP (2
+----
+For the financial year ended June 30, 2024, the Company achieved consolidated revenue of PKR 3,214 million, reflecting a
+ 15% increase compared to last year. On a consolidated basis, there were significant improvements in both gross and
+ operating profits, which rose by 32% and 100%, respectively, while operating profit reached PKR 517 million (up from PKR
+ 259 million). On an unconsolidated basis, operating profit reached PKR 602 million from PKR 340 million in the preceding
+ year. The Company is placing special focus on being the market leader in the IoT segment and will continue its cost
+ optimization efforts to enhance revenue and improve profitability.
+
+ Future Outlook - IIoT, Telematics & Trakker Middle East LLC (TME)
+
+ The high-interest rate environment and the increase in the cost of production continue to impact the automotive industry,
+ leading to a downturn in the Telematics sector. However, the Company has expanded its market presence in the IOT industry
+ by offering increasingly advanced solutions and analytics.
+
+ The strategic expansion in the IoT industry is driving revenue growth. The Company has introduced Genset solutions tailored
+ to business needs, catering to financial institutions, retail businesses, and other entities. Further, fuel monitoring solutions
+ have been customized to meet the needs of large corporations managing fleets of vehicles, such as distribution houses,
+ logistics firms, and utility companies. This strategic focus has led to significant growth in the IOT revenue.
+
+ As part of our commitment to customer service, the Company is working on improving customer experience and accessibility
+ by setting up facilitation centers across Pakistan. These centers will allow customers to visit on a walk-in basis and receive
+ service based on availability and convenience. Five facilitation centers are in operation in Karachi, with plans for further
+ expansion in other major cities of Pakistan.
+
+ Trakker Middle East (TME)
+
+ Trakker Middle East (TME) has entered into an agreement with Gargash Enterprises LLC (UAE) for an equity investment
+ aligned with its expansion and diversification plans to advance its growth strategy. This collaboration will enable TME to
+ explore new markets, particularly in the MENA region, and secure institutional business within the UAE market. This
+ collaboration will further create synergy, leveraging Gargash's local marketing expertise alongside TME's technological
+ capabilities to benefit both entities.
+
+ Future Outlook - Digital Mapping & Location-Based Services (Astra Location Services)
+
+ To increase its market outreach, TPL Maps has initiated the partner reseller program and onboarded a select group of
+ resellers who will be pivotal in promoting and distributing TPL Maps products and services. This strategic move allows us
+ to leverage our partners' expertise and networks to reach a broader audience and drive sales growth. During FY 2024, TPL
+ Maps onboarded customers operating in the retail, delivery, food, and financial sectors.
+
+b. TPL Insurance Limited
+
+ A performance summary for the year ended June 30th, 2024 is as follows:
+
+
+ For the year ended
+
+ 30-Jun-24 30-Jun-24
+
+ ------- PKR. In 000's -------
+
+ Gross Written Premium 4,562,270 3,990,194
+
+ Net Premium 3,151,502 3,092,958
+
+ Profit Before Tax 1,114,357 262,057
+
+ Profit After Tax 1,068,365 123,317 57
+ Annual Report 2023-2024
+
+
+
+
+ During the year, the Company reported a Gross Written Premium of PKR 4,562 million Vs. PKR 3,990 million in the preceding
+ year (including Window Takaful Operations), registering 14% growth compared to the previous year. Automotive portfolio
+ reported the GWP at Rs.3.0 billion compared to last year of PKR 2.8 billion. The Company continued to expand its footprint
+ in other lines of business. Property portfolio registered growth of 26% at PKR 759 million (Last year - PKR 604 Million). The
+----
+Unconsolidated Statement of Financial Position
+As at June 30, 2024
+
+ 2024 2023
+ Note (Rupees)
+ASSETS
+ NON-CURRENT ASSETS
+ Property and equipment 7 133,980,560 203,849,638
+ Intangible assets 8 - -
+ Long-term investments 9 6,203,180,728 9,853,459,528
+ Long-term deposit 10 14,600,000 14,600,000
+ 6,351,761,288 10,071,909,166
+ CURRENT ASSETS
+ Loans and advances 11 94,131,968 58,458,092
+ Trade deposits and prepayments 12 68,994,289 52,264,546
+ Interest accrued 13 13,997,979 29,684,455
+ Due from related parties 14 107,695,169 261,753,542
+ Taxation  net 15 17,897,222 17,419,562
+ Cash and bank balances 16 16,795,770 172,928,957
+ 319,512,397 592,509,154
+TOTAL ASSETS 6,671,273,685 10,664,418,320
+EQUITY AND LIABILITIES
+ CAPITAL AND RESERVES
+ Authorized capital
+ 330,000,000 (2023: 330,000,000) ordinary shares of Rs. 10 each 3,300,000,000 3,300,000,000
+
+ Issued, subscribed and paid-up capital 17 2,672,977,630 2,672,977,630
+ Capital reserve 60,855,762 60,855,762
+ Revenue reserve (3,363,010,319) (1,964,145,451)
+ Other component of equity
+ Fair value reserve of financial assets designated at FVOCI (565,611,485) 3,370,367,315
+ Subordinated Loan From Parent Company 17.5 2,000,000,000 -
+ 805,211,588 4,140,055,256
+ NON-CURRENT LIABILITIES
+ Long-term financing 18 3,047,911,512 4,581,656,889
+ Lease liabilities 19 85,763,167 155,625,366
+ 3,133,674,679 4,737,282,255
+ CURRENT LIABILITIES
+ Trade and other payables 20 432,108,268 322,044,362
+ Accrued mark-up 21 550,576,432 276,701,543
+ Short-term financing 22 85,352,223 88,236,381
+ Current portion of non-current liabilities 23 1,634,929,512 120,190,029
+ Due to related parties 24 24,691,400 975,178,912
+ Unclaimed dividend 1,729,583 1,729,583
+ Dividend payable 3,000,000 3,000,000
+ 2,732,387,418 1,787,080,810
+TOTAL EQUITY AND LIABILITIES 6,671,273,685 10,664,418,321
+CONTINGENCIES AND COMMITMENTS 25
+
+The annexed notes from 1 to 41 form an integral part of these unconsolidated financial statements.
+
+ 87
+ Annual Report 2023-2024
+
+
+
+
+ CHIEF EXECUTIVE OFFICER DIRECTOR CHIEF FINANCIAL OFFICER
+----
+Notes to the Unconsolidated Financial Statements
+ For the year ended June 30, 2024
+
+ 2024 2023
+ 23 CURRENT PORTION OF NON-CURRENT LIABILITIES Note -------- ( Rupees ) --------
+
+
+ Long-term financing 18 1,565,067,312 64,063,673
+ Lease liabilities 19 69,862,200 56,126,356
+ 1,634,929,512 120,190,029
+
+
+
+ 24 DUE TO RELATED PARTIES
+ Holding company
+ TPL Holdings (Private) Limited 24.1 5,157,129 958,833,582
+
+ Subsidiary company
+ TPL Property Management (Private) Limited 16,330,329 16,345,330
+ TPL Insurance Limited 2,616,175 -
+ TPL Properties Limited 587,767 -
+ 24,691,400 975,178,912
+
+
+
+ 24.1 It represents current account balance carrying mark-up at a variable rate of 6 months KIBOR plus 3% (2023: 6 months
+ KIBOR plus 3%) per annum and is repayable on demand.
+
+
+
+ 2024 2023
+ 25 CONTINGENCIES AND COMMITMENTS -------- ( Rupees ) --------
+
+ 25.1 Contingencies
+
+ 25.1.1 Corporate guarantees 60,000,000 60,000,000
+
+
+
+ 25.1.2 During the year, the Company received Show Cause Notice (SCN) u/s 11(B) of the Sales tax Act, 1990 in respect of remand
+ back proceedings for tax periods from July 2015 to June 2016. The learned DCIR compared the revenue declared in audited
+ financial statements for the year ended June 30, 2016, and sales tax returns filed with Federal Board of Revenue (FBR)
+ during the same period. Management in response to the notice submitted that Companys primary activity previously was
+ to provide vehicle tracking and monitoring services which are subject to provincial sales tax. Tracking devices sold to
+ customers are subject to federal sales tax. Therefore, revenue as disclosed in the financial statements cannot be compared
+ alone with sales tax returns filed with FBR. The learned officer accepted the contentions except for rental of equipment
+ charged. Further explanation with documentary evidence were given that rental of equipment was not subject to Federal
+ or provincial sales tax therefore cannot be found in any of the returns filed. This service became taxable from July 01, 2019
+ under Sindh Sales Tax on Services Act, 2011. However, the learned officer charged the amount of sales tax @ 17% on the
+ revenue earned from rental of equipment and passed the order amounting to Rs 95.428 million including penalty. The
+ management of Company has preferred appeal before Appellate Tribunal Inland Revenue which is pending for hearing on
+ 112 the date of this communication. On the basis of the assessment and opinion of tax consultant, the Company believes that
+ merits of the case are in favour of the Company therefore expect favourable outcome.
+Annual Report 2023-2024
+
+
+
+
+ 25.2 Commitments
+
+ There were no commitments at reporting date (2023: nil).
+----
+Notes to the Unconsolidated Financial Statements
+For the year ended June 30, 2024
+
+33.5 Capital management
+
+ The primary objective of the Companys capital management is to ensure that it maintains healthy capital ratios in order
+ to support its business sustain future development of the business and maximise shareholders value. No changes were
+ made in the objectives, policies or processes during the year ended June 30, 2024.
+
+ The Company manages its capital structure and makes adjustment to it in the light of changes in economic conditions.
+ The Company monitors capital using a debt equity ratio, which is net debt divided by total capital plus net debt. Equity
+ comprises of share capital and revenue reserves. The gearing ratio as at June 30, 2024 and June 30, 2023 are as follows:
+
+
+ 2024 2023
+ Note -------- ( Rupees ) --------
+
+
+ Long-term financings 18 4,612,978,824 4,645,720,562
+ Accrued mark-up 21 550,576,432 276,701,543
+ Short term financings 22 85,352,223 88,236,381
+ Due to related parties 24 24,691,400 975,178,912
+ Lease liabilities 19 155,625,367 211,751,722
+ Total debts 5,429,224,246 6,197,589,120
+ Less: Cash and bank balances 16 (16,795,770) (172,928,957)
+ Net debt 5,412,428,476 6,024,660,163
+ Share capital 17 2,672,977,630 2,672,977,630
+ Capital reserve 60,855,762 60,855,762
+ Revenue reserve (3,363,010,319) (1,964,145,451)
+ Other component of equity (565,611,485) 3,370,367,315
+ Subordinated loan from TPL Holdings 2,000,000,000 -
+ Total equity 805,211,588 4,140,055,256
+ Total capital 6,217,640,064 10,164,715,419
+ Gearing ratio 87% 59%
+
+
+34 REMUNERATION OF CHIEF EXECUTIVE, DIRECTORS AND EXECUTIVES
+ The aggregate amounts charged in these unconsolidated financial statements for the year are as follows:
+
+ Chief Executive Directors Executives
+
+ 2024 2023 2024 2023 2024 2023
+ -------- ( Rupees ) -------- -------- ( Rupees ) -------- -------- ( Rupees ) --------
+
+ Basic salary 38,712,000 38,712,276 - 3,074,400 37,550,640 36,464,168
+ Allowances and benefits:
+ - house rent 17,420,400 17,420,400 - 1,388,676 16,897,788 16,408,818
+ - medical 3,867,600 3,867,324 - 308,286 3,751,572 3,642,885
+ - vehicle allowance - - 5,100,000 5,347,757
+ Provision for ESOP- - - - - - -
+ Bonus - 11,250,000 - - - - 119
+ Staff retirement benefits: - 3,224,736 - 257,062 2,354,040 2,692,036
+ Annual Report 2023-2024
+
+
+
+
+ 60,000,000 74,474,736 - 5,028,424 65,654,040 64,555,664
+
+ Number of person(s) 1 1 - 1 30 30
+----
+Consolidated Statement of Financial Position
+ As at June 30, 2024
+
+ 2024 2023
+ Note Rupees Rupees
+
+ NON-CURRENT LIABILITIES
+ Long-term financing 25 3,668,851,644 5,467,326,115
+ Lease liabilities 26 320,185,877 406,280,696
+ Deferred liabilities 27 60,020,597 55,002,052
+ 4,049,058,118 5,928,608,862
+ CURRENT LIABILITIES
+ Trade and other payables 28 5,653,561,116 4,905,616,832
+ Accrued mark-up 29 843,522,558 476,041,677
+ Short-term financing 30 2,340,663,471 1,991,047,151
+ Liabilities against insurance contracts 31 2,131,005,560 1,618,265,265
+ Underwriting provisions 32 2,432,686,343 2,020,980,773
+ Running finance under mark-up arrangements 33 732,104,955 794,368,862
+ Current portion of non-current liabilities 34 2,598,671,055 1,103,116,034
+ Due to related parties 35 553,771,129 1,945,500,582
+ Taxation  net 36 75,438,142 49,747,096
+ Unclaimed dividend 4,316,598 51,558,214
+ Unpaid dividend 3,000,000 3,000,000
+ Advance monitoring fees 37 95,591,038 66,208,557
+ 17,464,331,965 15,025,451,042
+ Liabilities classified as held for sale 25 -
+ TOTAL EQUITY AND LIABILITIES 30,067,498,276 33,007,801,410
+ CONTINGENCIES AND COMMITMENTS 38
+
+ The annexed notes from 1 to 55 form an integral part of these consolidated financial statements.
+
+
+
+
+ 128
+Annual Report 2023-2024
+
+
+
+
+ CHIEF EXECUTIVE OFFICER DIRECTOR CHIEF FINANCIAL OFFICER
+----
+Consolidated Statement of Cash Flows
+ For the year ended June 30, 2024
+
+ 2024 2023
+ Note Rupees Rupees
+
+ CASH FLOWS FROM OPERATING ACTIVITIES
+ Net profit before taxation (4,911,110,742) 1,788,658,542
+ Adjustment for non-cash items:
+ Depreciation on owned assets 411,312,507 446,168,067
+ Dividend income - (1,952,000)
+ Depreciation on right-of-use-assets 165,251,169 137,442,222
+ Amortization of intangible assets 13,912,819 40,571,201
+ Allowance for expected credit losses 26,929,281 37,287,417
+ Charge for gratuity provision 196,430,122 18,270,417
+ Finance cost 2,579,737,617 1,749,789,182
+ Gain on disposal of property, plant and equipment - (7,720,416)
+ Gain/(loss) on investments in mutual funds 9,081,338 55,036,911
+ Provision for SWWF 6,155,924 5,246,000
+ Unrealised gain on investments - (2,948,860,541)
+ Net loss/(gain) attributable to PTF (2,483,091) 51,872,206
+ Amortization of government grant - (797,103)
+ 3,406,327,686 (417,646,437)
+ Operating profit before working capital changes (1,504,783,056) 1,371,012,105
+ (Increase) / decrease in current assets
+ Stock-in-trade 112,578,717 11,264,362
+ Trade debts 358,331,924 (178,762,318)
+ Loans and advances 78,124,864 (774,901,096)
+ Trade deposits and prepayments (303,674,914) (116,059,864)
+ Interest accrued (62,258,463) (145,297,750)
+ Other receivables (594,509,986) (191,192,087)
+ Due from related parties 498,564,190 324,129,461
+ Deferred commission expense (27,269,141) (53,917,244)
+ 59,887,191 (1,124,736,535)
+ Increase / (decrease) in current liabilities
+ Trade and other payables 746,656,050 1,505,480,580
+ Liabilities against reinsurance contracts 512,740,295 388,200,387
+ Underwriting provisions 411,705,570 94,332,173
+ Due to related parties (1,391,729,453) 1,779,545,442
+ Advance monitoring fees 29,382,481 (22,158,692)
+ 308,754,943 3,745,399,890
+ Net cash flows from operations (1,136,140,922) 3,991,675,460
+
+ Finance cost paid (2,212,256,736) (984,161,058)
+ Gratuity paid - (1,200,000)
+ Income taxes paid -net 36 (236,018,174) (342,046,640)
+ (2,448,274,910) (1,327,407,698)
+ Net cash generated from operating activities (3,584,415,831) 2,664,267,762
+ 132
+Annual Report 2023-2024
+----
+Notes to the Consolidated Financial Statements
+ For the year ended June 30, 2024
+
+ 21.2 The Group has the following investment in open ended mutual funds:
+
+
+ Financial assets designated at FVTPL
+ ------------------------------------ Rupees ------------------------------------
+ No. of Units Carrying value
+
+ 2024 2023 2024 2023
+
+
+ ABL Stock Fund - 122,140 - 1,545,803
+ Atlas Stock Market Fund - 1,538 - 1,402,012
+ AKD Islamic Income Fund 98 840,828 6,000 27,984,504
+ AKD Islamic Stock Fund 1,922,523 819,091 53,830,651 73,207,903
+ AKD Security Limited 2,609 - 134,241 -
+ MCB Pakistan Stock Market Fund - 7,558 - 678,806
+ Lakson Equity Fund - 3,884 - 2,225,254
+ Meezan Islamic Income Fund - 124,146 - 1,220,017
+ AKD Aggressive Income 2,533 358,667 152,000 25,224,903
+ AKD Opportunity 3,096,825 7,370 92,904,742 31,385
+ Askari High Yield Scheme - 18,403 - 1,545,627
+ Alfalah GHP Stock Fund - 10,204 - 697,624
+ Faysal Money Market - 27,191 - 559,341
+ HBL Equity Fund - 198,952 - 2,684,974
+ Pak Oman Advantage Islamic Income Fund 6,550 - 349,940 -
+ Faysal Cash Fund - 285,743 - 29,028,546
+ 5,031,138 2,825,715 147,377,573 168,036,699
+
+
+
+ 2024 2023
+ 22 DUE FROM RELATED PARTIES  unsecured, considered good Note Rupees Rupees
+
+ TPL Holdings (Private) Limited 22.1 254,957,181 313,694,371
+ Others related parties
+ TPL Direct Finance (Private) Limited 850,070 850,070
+ TPL REIT FUND I 186,404,000 626,232,000
+ TRG Pakistan Limited 9,380,446 9,380,446
+ TPL Rupiyah (Private) Limited 1,000 -
+ TPL Logistic (Pvt) Limited 1,342,635 1,342,635
+ 197,978,151 637,805,151
+ 22.2 452,935,332 951,499,522
+
+
+ 22.1 This represents current account balances carrying mark-up at the variable rate of 3 months to 6 months KIBOR plus 3
+ 178 percent (2023: 3 months to 6 months KIBOR plus 3 percent) per annum and are repayable on demand.
+Annual Report 2023-2024
+
+
+
+
+ 22.2 These are neither past due nor impaired.
+
+ 22.3 The maximum aggregate amount outstanding at any time during the year calculated by reference to month end balances
+ are as follows:
+----
+Notes to the Consolidated Financial Statements
+ For the year ended June 30, 2024
+
+ 35.1 It represents current account balance carrying mark-up at a variable rate of 6 months KIBOR plus 3% (2023: 6 months
+ KIBOR plus 3%) per annum and is repayable on demand.
+
+
+
+ 2024 2023
+ 36 TAXATION - NET Note Rupees Rupees
+
+
+ Opening balance (49,747,096) 21,512,270
+ Less: Provision for current and prior taxation 46 (261,709,220) (413,306,006)
+ Add: Advance tax withheld 236,018,174 342,046,640
+ Closing balance (75,438,142) (49,747,096)
+
+
+
+ 37 ADVANCE MONITORING FEES
+
+
+ Opening balance 66,208,557 88,367,248
+ Additions during the year 590,839,161 493,221,910
+ Less: Transferred to revenue during the year 39 (561,456,680) (515,380,602)
+ Closing balance 37.1 95,591,038 66,208,557
+
+
+
+ 37.1 This represents monitoring fee invoiced in advance, which is taken to income as per the appropriate monitoring period.
+
+ 38 CONTINGENCIES AND COMMITMENTS
+
+ 38.1 Contingencies
+
+ 38.1.1 TPLT is defending various suits filed against it in various courts in Pakistan for sums, aggregating to Rs. 13.279 million
+ (2023: 13.279 million), related to its business operations. The legal counsel is confident that these suits are expected to
+ be decided in the favor of TPLT and, accordingly, no provision has been made for any liability against these law suits in
+ these financial statements. Details of these legal cases are given below:
+
+
+ Court Factual Description Party Relief Sought
+
+ High Court of Dispute arising on the Geofizyka Krakow Limited Reimbursement of Rs.10.929 million
+ Sindh reimbursement on return vs TPL Trakker Limited being the price paid for the equipment in
+ of tracking device and respect of returned units and un-utilised
+ un-utilised monitoring monitoring charges
+ charges
+
+ District and Dispute arising due to the Muhammad Aziz Khan vs Recovery of Rs. 1.350 million being the
+ Session Court non-functionality of TPL Trakker Limited cost of the car and Rs.1 million as
+ (East) tracking device damages
+ 186
+Annual Report 2023-2024
+
+
+
+
+ 38.1.2 The Deputy Commissioner, Inland Revenue has passed an Order-in-Orignal u/s 11 (2) of the Sales Tax Act, 1990, dated
+ June 05, 2023, where the difference between sales revenue as declared in financial statements for the year ended June
+ 30, 2017 and the returns filed by the company for the same tax periods was made taxable, after considering reconciliation
+ submitted by TPLT and has raised tax demand of Rs. 56.869 million.
+----
+Notes to the Consolidated Financial Statements
+ For the year ended June 30, 2024
+
+ 2024 2023
+ 45 OTHER INCOME Note Rupees Rupees
+ Income from financial assets:
+ Interest income on loan given to employees 11.3 52,402 108,202
+ Income on term deposits receipts 21 145,462,320 113,502,175
+ Mark-up on saving accounts 340,242,775 175,440,890
+ Markup on long-term loan 16,030,806 185,702,164
+ Mark-up on related parties 101,247,157 170,578,955
+ Dividend income - 268,859
+ Reversal of expected credit loss 323,862,550 -
+ Unrealized gain/(loss) on investment in mutual funds 21 9,081,338 (55,036,911)
+ 935,979,348 590,564,334
+
+ Income from assets other than financial assets:
+ Amortisation of government grant 30.1 - 797,103
+ Surplus on merger 1,078,861,009 -
+ Gain on disposal of property, plant and equipment - 7,720,416
+ Exchange gain - 38,432,083
+ Others 114,261,855 56,013,455
+ 1,193,122,864 102,963,057
+ 2,129,102,212 693,527,391
+
+
+
+ 46 TAX
+
+ 46.1 MINIMUM TAX DIFFERENTIAL
+
+ This represents portion of minimum tax paid under section 113 of Income Tax Ordinance (ITO,2001), representing levy in
+ terms of requirements of IFRIC 21/IAS 37.
+
+
+ 2024 2023
+ 46.2 TAXATION Rupees Rupees
+
+
+ Current 139,517,634 244,697,361
+ Prior 10,963,234 22,727,655
+ 150,480,868 267,425,016
+ Deferred 55,565,726 80,659,080
+ 206,046,593 348,084,096
+
+
+
+ 46.2.1 The returns of the total income of the Holding Company have been filed for and upto tax year 2023 which are considered
+ 192 as deemed assessments, except for tax years 2016 and 2017. In respect of tax year 2016, the Holding Company had
+ received an order from Deputy Commissioner Inland Revenue (DCIR) whereby, a demand of Rs. 1.08 million was raised on
+Annual Report 2023-2024
+
+
+
+
+ account of disallowance of certain expenses. Being aggrieved the Holding Company filed an appeal before Commissioner
+ Inland Revenue (Appeals) CIR(A) against which appeal effect order was issued by CIR(A) in favour of the Holding Company.
+ Thereafter, the Tribunal has filed an appeal against the said order which is pending adjudication.
+----
+Notes to the Consolidated Financial Statements
+For the year ended June 30, 2024
+
+ 2024 2023
+ Note Rupees Rupees
+
+ Long-term financings 25 6,071,778,017 6,399,040,864
+ Lease liabilities 26 515,930,559 577,681,901
+ Accrued mark-up 29 843,522,558 476,041,677
+ Trade and other payables 28 1,776,230,456 288,002,455
+ Short-term financings 30 2,340,663,471 1,991,047,151
+ Running finance under mark-up arrangements 33 732,104,955 794,368,862
+ Trade payable - 324,169,198
+ Due to related parties 35 553,771,129 1,945,500,582
+ Total debts 12,834,001,145 12,795,852,690
+
+ Less: Cash and bank balances 23 (4,639,723,502) (4,027,903,925)
+ Net debt 8,194,277,643 8,767,948,765
+ Share capital 24 2,672,977,630 2,672,977,630
+ Reserves - total (2,278,293,147) 973,151,051
+ Subordinated loan from parent company 2,000,000,000 -
+ Participants' Takaful Fund (PTF) (33,683,652) (36,166,743)
+ Total equity 2,361,000,831 3,609,961,938
+
+ Total capital 10,555,278,474 12,377,910,703
+
+ Gearing ratio 77.63% 70.84%
+
+
+49 REMUNERATION OF CHIEF EXECUTIVE, DIRECTORS AND EXECUTIVES
+
+ The aggregate amounts charged in these consolidated financial statements for the year are as follows:
+
+ Chief Executive Directors Executives
+ 2024 2023 2024 2023 2024 2023
+ Rupees Rupees Rupees Rupees Rupees Rupees
+
+
+ Basic salary 119,396,419 38,712,276 - 3,074,400 445,401,560 300,911,057
+ Allowances and benefits
+ -House rent allowance 247,286,996 17,420,400 - 1,388,676 234,157,764 170,833,095
+ -Medical 24,583,524 3,867,324 - 308,286 46,384,046 1,902,859
+ -Vehicle allowances 739,474 - - - 95,322,000 29,103,757
+ Provision for ESOP - - - - - (28,337,141)
+ Bonus 4,000,000 11,250,000 - - 16,743,750 48,391,000
+ Staff retirement benefits 16,917,553 3,224,736 - 257,062 35,679,100 21,341,308
+ Others 10,863 - - - 303,326 33,337,532
+
+ 203
+ 412,934,829 74,474,736 - 5,028,424 873,991,546 577,483,467
+ Annual Report 2023-2024
+
+
+
+
+ Number of person(s) 1 1 1 1 165 159

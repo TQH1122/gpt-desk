@@ -1,0 +1,168 @@
+Label: N210-009
+Company: BLUEX
+Report year (YEAR): 2021
+
+UNIVERSAL NETWORK SYSTEMS LIMITED
+3.10 Impairment of non-financial assets other than operating fixed assets
+The Company assesses at each reporting date whether there is an indication that an asset may be
+impaired. If any indication exists, or when annual Impairment testing for an asset Is required, the
+Company estimates the asset's recoverable amount. An asset's recoverable amount is the higher of an
+asset's fair value less costs to sell and its value In use, Where the carrying amount of an asset
+exceeds its recoverable amount, the asset is considered Impaired and Is written down to its
+recoverable amount.
+In assessing value in use, the estimated future cash flows are discounted to their present value using
+@ pre-tax discount rate that reflects current market assessments of the time value of money and the }
+risks specific to the asset. The fair value less costs to sell calculation is based on available data from
+binding sales transactions, conducted at arm’s length, for similar assets or observable market prices
+less incremental costs to sell of the asset.
+In determining fair value less costs to sell, the recent market transactions are taken into account. If
+no such transactions can be identified, an appropriate valuation model is used. These calculations are
+corroborated by valuation multiples, quoted share prices for publicly traded companies or other fair }
+value indicators |
+Intangible assets with indefinite useful lives are tested for impairment annually at year end either
+individually or at cumulative group level, as appropriate, and when circumstances indicate that the |
+Carrying value may be impaired
+For such assets, an assessment is made at each reporting date as to whether there is any Indication |
+that previously recognised impairment losses may no longer exist or may have decreased, If such
+indication exists, the Company estimates the asset's recoverable amount.
+A Previously recognised impairment loss Is reversed only if there has been a change in the
+assumptions used to determine the asset’s recoverable amount since the last impairment loss was
+recognised. The reversal Is limited so that the carrying amount of the asset does not exceed its )
+recoverable amount, nor exceed the Carrying amount that would have been determined, net of |
+3.11 Revenue Recognition: |
+Revenue Is recognized to the extent that It Is probable that the economic benefits will flow to the
+Company and the revenue can be reliably measured. Revenue Is measured at the fair value of the
+Consideration received or receivable in the normal course of business.
+1) Courier, cargo and allied services are recorded as and when the invoices are raised,
+li) Commission income Is recognized on accrual basis,
+iil) Return on bank deposits Is recoanized on receipt basis.
+3.12 Related party transactions
+Related parties comprises of major shareholders, associated companies with or without common
+directorship, other companies with common directorship, directors of the Company, key management
+personnel and their close family members. The Company continues to have a policy whereby
+transactions with related parties are entered into; at commercial terms, approved policy or at rate
+agreed under a contract/arrangement/agreement.
+Key management personnel are those persons having authority and responsibility for planning,
+directing and controlling the activities of the Company. The Company considers its Chief Executive
+Officer, Chief Financial Officer, Chief Strategy Officer, Company Secretary and departmental heads to
+be its kev management personnel,
+3.13 Contingent liabilities
+A contingent liability is disclosed when the Company has a Possible obligation as a result of past
+events, whose existence will be confirmed only by the occurrence or non-occurrence, of one or more
+uncertain future events not wholly within the Control of the Company; or the Company has a present
+legal or constructive obligation that arises from Past events, but it is not probable that an outflow of
+resources embodying economic benefits will be required to settle the obligation, or the amount of the
+obligation cannot be measured with sufficient reliability.
+abe)
+----
+UNIVERSAL NETWORK SYSTEMS LIMITED
+|
+12.4 The company has entered into a Ijarah financing agreement and conventional lease agreement
+for different vehicles. Further as disclosed in note 3.1.1 the company has adopted requirements of '
+IFRS 16 related to rental properties. Lease rentals are payable on monthly basis and Include finance
+charges are applied at the respective discount rates applicable to different kind of transactions
+Including Right of Use Assets. The company has the option to purchase vehicle upon completion
+of lease period and has the intention to exercise such option, The Company has intention to
+continue operations from rental properties which are currently available from Jul 1, 2021 to Jun 30,
+2025.
+2021 2020
+Note eoeeeeo---(Rupees)-----------
+13 DEFERRED TAX LIABILITIES - Net
+| Deferred tax liabilities on taxable
+temporary differences:
+~ accelerated tax depreciation:
+~ Property and equipment 8,862,495 8,420,631
+- right of use assets 13,726,650 :
+- surplus on revaluation of plant and equipment 12,717,384 :
+35,306,529 8,420,631
+Deferred tax assets on deductible
+temporary differences: }
+“rt at | eee
+~ lease liabilities 876,954
+18,901,116 1,434,033
+16,405,413 ___6,986,598 _
+14 TRADE AND OTHER PAYABLES
+Creditors 195,436,648 131,798,894
+Accrued liabilities 38,951,975 31,931,000
+Advance from customers 1,712,308 1,933,297
+Income tax payable 787,843 858,243
+Sales tax payable 4,235,881 3,761,467
+Workers welfare fund 602,845 602,845
+241,727,500 170,885,746
+15 DUE TO RELATED PARTIES - unsecured,
+considered good
+Companies - interest bearing 15.1 - 27,928,612
+- non - interest bearing - 67,838,564
+~ Trade related 15.2 2,434,610 :
+Directors - non - interest bearing - 1,200,000
+2,434,610 96,967,176
+15.1 During the year, these amounts were converted Into fully paid ordinary shares as part of
+shareholders’ equity.
+15.2 This amount represents the amounts payable to related parties for services provided to the
+Company.
+AYe/
+----
+A UNIVERSAL NETWORK SYSTEMS LIMITED
+2021 2020
+Note woreeenene(RUPCES)---2------~
+16 SHORT TERM BORROWINGS
+Book overdraft - 86,404,855
+Bank overdraft- secured 16.1 [SRNR ot ial, OE ke
+- 86,404,855
+16.1 This represents a bank overdraft facility of Rs 23.8 million (2020: Rs. 23.8 million) for financing
+working capital requirement. It carries markup @ 6 month kibor + 4% (2020: markup @ 6 month
+kibor + 4%) and Is secured against ist registered hypothecation charge over receivable of the
+company and personal guarantee of all the directors.
+17 CONTINGENCIES AND COMMITMENTS
+17.1 Contingencies
+Corporate Guarantees given by the Company in favour of Serene Air (Private) Limited aggregating to
+Rs. 20.00 million (2020:16.72 million ).
+17.2 Commitments
+There were no commitments as at June 30, 2021 (2020: Nil).
+2021 2020
+Note nooenene==(RUPCOS)------=-="=
+18 Income :
+International freight
+- Income 549,040,969 405,868,685
+~ Cost of sales (544,473,418) 401,023,121
+4,567,551 4,845,564
+Courier and allied services
+- Income 958,832,233 742,064,139
+- CBC handling charges income 25,657,978 25,192,978
+~ Cost of sales (833,315,722) 678,754,108
+151,174,489 88,503,009
+Commission income 1,740,347 927,185
+1,740,347 927,185
+6] e, 157,482,387 94,275,758
+----
+UNIVERSAL NETWORK SYSTEMS LIMITED
+
+24 REMUNERATION OF CHIEF EXECUTIVES, DIRECTORS AND EXECUTIVES
+
+Chief Executive Executive Chief Executive Executive
+Officer Director Executives Officer Director Sao
+ee eeenecccececsececcenseseeeees Rupees sence ee ee ee cee ce cwececscesceeees
+
+Baic Salary 2,368,725 2,368,725 7,208,750 1,500,000 1,500,000 3,997,500
+Allowances 2,131,853 2,131,853 6,487,875 1,350,000 1,350,000 3,597,750
+Medical 236,873 236,873 720,875 150,000 150,000 399,750
+4,737,451 4,737,451 14,417,500 3,000,000 3, 000,000 7,395,000
+
+Number of Persons 1 1 6 1 1 4
+
+24.1 The Chief Executive and certain executives are provided with the Company maintained vehicles.
+
+2021 2020
+
+25 NUMBER OF EMPLOYEES
+Total number of employees as at June 30 129 73
+Average number of factory employees during the year 124 67
+
+26 AUTHORIZATION FOR ISSUE
+These financial statements were authorized for issue on 1 1 SEP 2 71 by the Board
+of Directors of the Company.
+
+27 GENERAL |
+Figures have been rounded off to the nearest rupee,
+CHIEF 4 j
+EXECUTIVE DIRECTOR

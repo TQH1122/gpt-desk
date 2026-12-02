@@ -1,0 +1,905 @@
+Label: N07-002
+Company: Siemens (Pakistan) Engineering
+Report year (YEAR): 2025
+
+Siemens (Pakistan) Engineering Co. Ltd.
+Statement of Financial Position
+As at September 30, 2025
+ 2025 2024
+ Note (Rupees in ‘000)
+Equity and liabilities
+
+Share capital and reserves
+Share capital
+ - Authorised
+ 20,000,000 (2024: 20,000,000) Ordinary shares of Rs 10 each 200,000 200,000
+
+- Issued, subscribed and paid-up 5 82,470 82,470
+
+Reserves
+Capital 6 624,192 624,192
+Revenue 6 5,479,531 4,690,151
+ 6,103,723 5,314,343
+Total equity 6,186,193 5,396,813
+
+Non-current liabilities
+Lease liabilities 7 375,483 -
+Deferred liabilities 8 803,753 863,634
+Retention money - 105,837
+ 1,179,236 969,471
+Current liabilities
+Trade and other payables 9 4,400,528 15,175,613
+Contract liabilities 10 1,594,305 4,105,624
+Current portion of lease liabilities 7 63,644 20,079
+Short-term borrowings 11 - 4,000,497
+Provisions 12 313,993 960,212
+Taxation - net 13 435,567 839,375
+Unclaimed dividend 29,746 29,828
+ 6,837,783 25,131,228
+Total liabilities 8,017,019 26,100,699
+
+Contingencies and commitments 13
+
+Total equity and liabilities 14,203,212 31,497,512
+
+Assets
+
+Non-current assets
+Property, plant and equipment 14 217,492 395,695
+Right-of-use assets 15 481,442 14,265
+Intangible assets - 6,329
+Long-term loans and trade receivables 17 80,455 2,253,196
+Long-term deposit 22,500 -
+Deferred tax asset - net 18 811,789 1,461,188
+ 1,613,678 4,130,673
+Current assets
+Inventories 19 1,181,469 1,857,824
+Trade receivables 20 2,042,599 15,189,763
+Contract assets 21 459,106 3,026,608
+Loans and advances 22 4,444 365,783
+Deposits and short-term prepayments 23 111,179 172,529
+Derivative financial instruments 24 - 764,944
+Other receivables 25 2,080,148 1,682,190
+Cash and bank balances 26 6,710,589 4,307,198
+ 12,589,534 27,366,839
+Total assets 14,203,212 31,497,512
+
+The annexed notes 1 to 56 form an integral part of these financial statements.
+
+
+
+
+Syed Muhammad Daniyal Syed Muhammad Ahsan Ghazali Adnan Afridi
+ Managing Director Chief Financial Officer Director
+
+
+
+ Siemens Annual Report 2025 39
+----
+Notes to the Financial Statements
+
+
+
+ 2025 2024
+9. TRADE AND OTHER PAYABLES Note (Rupees in ‘000)
+
+ Trade creditors [including retention money of Rs 25.212 million
+ (2024: Rs 455.800 million)] 9.1 2,891,139 9,601,086
+ Accrued liabilities 887,946 2,385,413
+ Payable against pending contracts 9.2 230,698 560,835
+ Accrued interest 228,482 986,856
+ Workers’ Profit Participation Fund (WPPF) 12,433 38,269
+ Workers’ Welfare Fund (WWF) 59,759 131,921
+ Derivative financial instruments 24.1 - 1,381,281
+ Withholding tax payable 38,806 38,610
+ Other liabilities 51,265 51,342
+ 4,400,528 15,175,613
+
+
+9.1 These include sums aggregating to Rs 2,065.880 million (2024: Rs 3,114.859 million) due in respect of related parties.
+
+9.2 This represents net balance payable to TMC (Private) Limited amounting to Rs 58.631 million (2024: Rs 560.835 million) pursuant
+ to pending legal transfer of certain contracts related to the Company’s discontinued ERP value added solution and service business
+ and Siemens Energy Pakistan (Private) Limited amounting to Rs 172.067 million (2024: nil) on account of pending contracts as
+ mentioned in note 1.3 to these financial statements.
+ 2025 2024
+10. CONTRACT LIABILITIES Note (Rupees in ‘000)
+
+ Advances from customers
+ - for goods 584,867 1,035,674
+ - for projects and services 10.1 643,897 2,473,499
+ 10.2 1,228,764 3,509,173
+
+ Refund liabilities 365,541 596,451
+ 1,594,305 4,105,624
+
+10.1 This includes advance from a related party, Rousch (Pakistan) Power Limited having aggregate amount due of Rs nil
+ (2024: Rs 194.321 million) as per the contractual payment terms.
+
+10.2 This includes billings in excess of Rs 41.130 million (2024: Rs 1,845.408 million) as per the contractual milestones.
+
+ 2025 2024
+11. SHORT-TERM BORROWINGS (Rupees in ‘000)
+
+ Secured
+ Short-term loans - 4,000,497
+
+11.1 Facilities for secured bank overdraft arranged with commercial banks in Pakistan aggregated to Rs 4,500 million (2024: Rs 12,800 million)
+ at interest rate ranging from 12.59% to 18.04% per annum (2024: 19.80% to 23.16% per annum). These are secured against joint
+ hypothecation charges over inventories and trade receivables of the Company. These include facility under Islamic mode obtained
+ during the year from a commercial bank in Pakistan aggregated to Rs 1,000 million. As of reporting date, these remained fully unutilized
+ by the Company.
+
+11.2 Facility for unsecured bank overdraft arranged with a commercial bank in the United Arab Emirates (UAE) aggregated
+ to Rs 193.628 million (2024: Rs 190.329 million) at interest rate ranging between 7.22% to 8.01% per annum
+ (2024: 7.46% to 9.20% per annum). As of reporting date, this remained fully unutilized by the Company.
+
+11.3 Facility is available from Siemens Financial Services (SFS) of Siemens AG, in respect of the projects in the United Arab Emirates
+ (UAE). The mark-up on this facility ranges between 5.04% to 5.94% per annum (2024: 5.99% to 6.30% per annum). As of reporting
+ date, this remained fully unutilized by the Company.
+
+
+
+
+ Siemens Annual Report 2025 55
+----
+Notes to the Financial Statements
+
+
+
+ Losses on sales
+ Warranties Total
+ contracts
+
+ 12. PROVISIONS --------------- (Rupees in ‘000) ---------------
+
+ 2025
+ Balance at beginning of the year 880,130 80,082 960,212
+ Additional provision 66,693 13,888 80,581
+ Cost incurred (7,916) (1,652) (9,568)
+ Transferred to discontinued operations (576,761) (41,086) (617,847)
+ Reversal of unutilised amounts (91,594) (7,791) (99,385)
+ Balance at end of the year 270,552 43,441 313,993
+
+ 2024
+ Balance at beginning of the year 641,274 567,167 1,208,441
+ Additional provision 438,882 4,417 443,299
+ Cost incurred (37,543) (472,884) (510,427)
+ Reversal of unutilised amounts (162,483) (18,618) (181,101)
+ Balance at end of the year 880,130 80,082 960,212
+
+
+
+ 13. CONTINGENCIES AND COMMITMENTS
+
+ 13.1 Contingencies
+
+ There are no material contingencies requiring disclosure in these financial statements as of reporting date.
+
+ 13.2 Commitments
+
+ 13.2.1 As at September 30, 2025, capital expenditure contracted for but not incurred amounted to Rs 11.962 million (2024: Rs 57.981 million).
+
+ 2025 2024
+ 13.2.2 Guarantees (Rupees in ‘000)
+
+ - limit 11,103,392 21,044,930
+
+ - utilised portion 4,192,088 19,355,211
+
+ - unutilised portion 6,911,304 1,689,719
+
+ 13.2.3 Letters of credit
+
+ - limit 8,500,000 10,447,674
+
+ - utilised portion 3,431,811 5,955,631
+
+ - unutilised portion 5,068,189 4,492,043
+
+ 13.2.4 The aggregate amount of commitments against various short-term lease arrangements for rental premises:
+
+ Note 2025 2024
+ (Rupees in ‘000)
+
+ - Not later than one year 2,666 13,494
+
+ 13.2.5 Other commitments
+
+ - guarantees issued by Siemens AG (parent company) on behalf of the Company - 1,245,326
+
+
+
+ 14. PROPERTY, PLANT AND EQUIPMENT
+
+ Operating assets 14.1 181,653 370,024
+ Capital-work-in-progress 35,839 25,671
+ 217,492 395,695
+
+
+
+
+56 Siemens Annual Report 2025
+----
+Notes to the Financial Statements
+
+
+
+ 17. LONG-TERM LOANS AND TRADE RECEIVABLES
+
+ Loans
+ Due from employees - 2,527
+
+ Less: Due within one year shown under current assets 22 - (1,506)
+ Long term portion - 1,021
+ Discounting to present value - (176)
+ - 845
+ Trade receivables
+ Considered good 80,455 2,252,351
+ Considered doubtful 13,882 1,140,898
+ 20.2 94,337 3,393,249
+ Loss allowance (13,882) (1,140,898)
+ 80,455 2,252,351
+
+ 80,455 2,253,196
+ 18. DEFERRED TAX ASSET - NET
+
+ Debit / (credit) balance arising in respect of:
+ Unused tax losses and credits 426,987 - 
+ Provisions 218,945 495,237
+ Loss allowance 133,907 748,132
+ Defined benefit plan 26,876 46,176
+ Decelerated tax depreciation and amortisation 12,234 28,327
+ Lease liabilities 74,301 4,625
+ Derivative financial instruments - 141,977
+ 893,250 1,464,474
+
+ Right-of-use assets (81,461) (3,286)
+
+ 811,789 1,461,188
+
+ 18.1 Deferred tax expense of Rs 7.363 million (2024: Rs 13.332 million) routed through other comprehensive income relates to
+ remeasurement loss on post-employment beneﬁts. All other movements for deferred tax income / expense have been routed
+ through proﬁt or loss.
+
+ 2025 2024
+ 19. INVENTORIES Note (Rupees in ‘000)
+
+ Raw materials and components 527,736 664,548
+ Work-in-process 849,539 1,129,978
+ Finished goods 194,169 367,528
+ 1,571,444 2,162,054
+ Provision for slow moving and obsolete items (501,992) (515,622)
+ 1,069,452 1,646,432
+ Goods-in-transit 112,017 211,392
+ 1,181,469 1,857,824
+
+ 20. TRADE RECEIVABLES
+
+ Considered good
+ Due from related parties 20.1 - 6,675
+ Due from others 2,042,599 15,183,088
+ 2,042,599 15,189,763
+ Considered doubtful 477,809 1,435,474
+ 20.2 2,520,408 16,625,237
+ Loss allowance (477,809) (1,435,474)
+ 2,042,599 15,189,763
+
+ 20.1 Represents amounts due from Rousch (Pakistan) Power Limited having an aggregate amount of Rs nil (2024: Rs 6.675 million). Further,
+ the maximum aggregate amounts due at the end of any month during the year was Rs 17.922 million (2024: Rs 97.909 million).
+
+ 20.2 Information relating to trade receivable ageing is presented in note 50.2 to these financial statements.
+
+
+
+
+60 Siemens Annual Report 2025
+----
+Notes to the Financial Statements
+
+
+
+ 2025 2024
+ 25. OTHER RECEIVABLES Note (Rupees in ‘000)
+
+ Considered good
+ Due from related parties 25.1 7,486 5,457
+ Costs reimbursable from customers - 203,189
+ Sales tax refundable 1,973,841 1,382,592
+ Interest accrued 92,238 81,686
+ Others 6,583 9,266
+ 2,080,148 1,682,190
+ Considered doubtful
+ Costs reimbursable from customers 5,120 40,483
+ Others 92,608 96,679
+ 97,728 137,162
+ 2,177,876 1,819,352
+ Loss allowance (97,728) (137,162)
+ 2,080,148 1,682,190
+
+ 25.1 Represents amount due from Siemens Industry Software (Private) Limited having an aggregate amount due of Rs 7.486 million 
+ (2024: Rs 5.457 million). Further, the maximum aggregate amount due at the end of any month during the year from Siemens
+ Industry Software (Private) Limited was Rs 12.231 million (2024: Rs 13.054 million).
+
+ 2025 2024
+ 26. CASH AND BANK BALANCES Note (Rupees in ‘000)
+
+ With banks in
+ Current accounts 418,003 540,933
+ Deposit accounts 26.1 6,292,586 3,766,123
+ 6,710,589 4,307,056
+ Cash in hand - 142
+ 6,710,589 4,307,198
+
+ 26.1 Include amounts in deposit accounts having effective interest rates as disclosed in note 50.1 to these financial statements.
+
+ 2025 2024
+ 27. NET SALES AND SERVICES Note (Rupees in ‘000)
+
+ Sales disaggregation by type of contracts
+ Execution of contracts 1,525,763 924,039
+ Sale of goods 5,764,629 5,347,960
+ Rendering of services 1,564,156 3,425,993
+ 27.1 8,854,548 9,697,992
+ Sales tax 1,335,671 1,598,577
+ Gross sales and services 10,190,219 11,296,569
+ Sales tax (1,335,671) (1,598,577)
+ 8,854,548 9,697,992
+
+ 27.1 The transaction price is generally fixed as per the contract with customers. Any variable consideration is estimated by using the
+ most likely amount which is the single most likely amount in a range of possible consideration amounts.
+
+ In some cases, the transaction price needs to be allocated on the basis of relative stand-alone selling prices among the distinct
+ performance obligations. The best evidence of a stand-alone selling price is the observable price of goods or services when the
+ Company sells those goods or services separately in similar circumstances and to similar customers.
+ The revenue generated from execution of contracts is accounted for under the percentage-of-completion method wherein, the
+ plan costs are estimated. These estimates are based on the prices of materials and services applicable at that time, forecasted
+ increases and expected completion date at the time of such estimation. Such estimates are reviewed at regular intervals. Any
+ subsequent changes in the prices of materials and services compared to forecasted prices and changes in the time of completion
+ affect the results of the subsequent periods.
+
+ The payment terms are governed by the contractual rights and obligations as defined in the contracts with customers. Generally,
+ in case of sales of goods and rendering of services, the Company has the present right to payment when the same has been
+ delivered, rendered or accepted. Whereas, in case of execution of contracts, the right to payment is established on achieving 
+ performance-related contractual milestones.
+
+ 27.2 Revenue recognised during the year from execution of contracts related to Energy Business is Rs 2,880.281 million
+ (2024: Rs 19,491.709 million).
+
+ 27.3 Revenue recognised during the year from the contract liability balance at the beginning of the year is Rs 1,095.039 million 
+ (2024: Rs 1,735.929 million).
+
+
+62 Siemens Annual Report 2025
+----
+Notes to the Financial Statements
+
+
+
+ 2025 2024
+ 41. CASH AND CASH EQUIVALENTS Note (Rupees in ‘000)
+
+ Cash and bank balances 26 6,710,589 4,307,198
+
+ 42. AUDITOR’S REMUNERATION
+
+ Audit fee 6,621 9,124
+ Fee for certifications, review of half yearly interim
+ financial information, code of corporate
+ governance and audits of retirement funds 5,424 5,771
+ Out of pocket expenses 1,290 1,200
+ 13,335 16,095
+
+ 42.1 During the year, remuneration amounting to Rs 4.814 million has been paid in respect of audit of special purpose financial
+ statements relating to the sale of Energy Business. This is included in expenses in relation to disposal transaction as disclosed in
+ note 38 to these financial statements.
+
+ 43. PROVIDENT FUND
+
+ Investments out of provident fund have been made in accordance with the provisions of the Section 218 of the Act and the rules
+ formulated for this purpose.
+
+ 44. EMPLOYEES 2025 2024
+ 
+ Total number of employees as of reporting date 221 487
+
+ Average during the year 267 497
+
+ 45. REMUNERATION OF THE CHIEF EXECUTIVE, DIRECTORS AND EXECUTIVES
+ The aggregate amounts charged in these financial statements in respect of remuneration and benefits of the chief executive and
+ executives of the Company are as follows:
+
+ Chief Executive Executives
+ 2025 2024 2025 2024
+
+ ----------------------------------------(Rupees in ‘000)----------------------------------------
+
+ Salaries and allowances - fixed 38,083 22,321 1,004,888 1,654,859
+ Salaries and allowances - bonus 9,991 4,872 310,693 469,441
+ Retirement benefits and Company’s
+ contribution to provident fund 4,180 2,437 105,311 121,483
+ Perquisites and benefits:
+ - Medical / social security 194 164 17,139 28,963
+ - Share based benefits 5,933 1,651 35,528 18,634
+ 58,381 31,445 1,473,559 2,293,380
+
+ 1 1 181 313
+
+ 45.1 The Chief Executive has been provided with car along with security in accordance with the entitlements.
+
+ 45.2 The aggregate amount charged in these financial statements in respect of directors’ fee paid to three non-executive directors
+ (2024: three) was Rs 4.550 million (2024: Rs 4.675 million).
+
+ 45.3 One of the executives of the Company is also provided with free use of Company’s car and security in accordance with the
+ entitlements.
+
+ 45.4 An amount of Rs 115.456 million (2024: Rs 65.480 million) was incurred on account of compensation to key management
+ personnel, the details of which are as follows:
+ 2025 2024
+ (Rupees in ‘000)
+
+ Short-term benefits 95,819 57,735
+ Post-employment benefits 5,922 3,730
+ Share based benefits 13,715 4,015
+ 115,456 65,480
+
+
+
+
+68 Siemens Annual Report 2025
+----
+Notes to the Financial Statements
+
+
+
+46. SHARE BASED BENEFITS
+
+ Certain employees are entitled to participate in the share based payment plans of Siemens AG. Siemens AG grants stock awards
+ as a form of share-based payment to the employees. These awards are subject to a restriction period of three to four years. Stock
+ awards forfeit if the employment with the Company terminates prior to the expiration of the restriction period and can not be
+ transferred, sold, pledged or otherwise encumbered.
+
+ The allocation of stock awards as a share-based payment has been increasingly tied to corporate performance criteria. The target
+ achievement for the performance criteria ranges between 0% and 200%.
+
+ Further, the Share Matching Plan gives employees an opportunity to invest in Siemens AG’s shares. After a holding period of three
+ years, the Company will match every three shares bought with one free share.
+
+ These stocks are remeasured to their fair value at each reporting date. Details of stock awards are as follows:
+
+ 2025 2024
+ Number of Awards
+
+ Balance as at beginning of the year 4,769 7,615
+ Granted during the year 2,089 1,846
+ Expired / paid during the year (2,935) (4,692)
+ Balance as at end of the year 3,923 4,769
+
+ Total expenses for share based benefits during the year ended September 30, 2025 was Rs 60.491 million (2024: Rs 47.487 mil-
+ lion). The liabilities as of September 30, 2025 aggregated to Rs 52.370 million (2024: Rs 65.883 million) and is reported under
+ accrued and deferred liabilities.
+
+47. TRANSACTIONS WITH RELATED PARTIES
+
+ Related parties comprise of Siemens AG (parent company), its subsidiaries and associates and other companies with common
+ directorship with significant influence on other companies, employees retirement benefit funds and key management employees.
+
+ Transactions with related parties are carried at agreed terms as approved by the Board of Directors of the Company. Transactions
+ with related parties can be summarised as follows:
+
+ 2025 2024
+ Note (Rupees in ‘000)
+ Parent company
+ Sales of goods and rendering of services 8,352 -
+ Purchases of goods and receipt of services 3,476,492 3,194,641
+
+ Associated companies
+ Sales of goods and rendering of services 766,675 542,322
+ Purchases of goods and receipt of services 569,805 4,541,999
+ Commission and allowances earned - 7,259
+ Costs reimbursements 26,944 26,679
+ Financial income 1,842 1,353
+
+ Key management personnel
+ Compensation to key management personnel 45.4 115,456 65,480
+ Sale of office equipment 10 -
+
+ Others
+ Contribution to employees’ retirement benefit funds 305,924 150,043
+
+47.1 Amounts due from and due to related parties, amounts due from executives and remuneration of the Chief Executive, directors
+ and executives are disclosed in the relevant notes to these financial statements.
+
+47.2 Key management personnel are those persons having authority and responsibility for planning, directing and controlling the
+ activities of the entity directly or indirectly. The Company considers the chief executive officer, chief financial officer and directors
+ (executive and non-executive), to be key management personnel.
+
+
+
+
+ Siemens Annual Report 2025 69
+----
+Notes to the Financial Statements
+
+
+
+ 47.3 During the year, the Company entered into various transactions, arrangements or agreements with related parties, including
+ those incorporated outside Pakistan. The Company has no shareholding / common directorship in any of the below mentioned
+ companies:
+
+ Name and Country of Incorporation
+ Parent Company
+ Siemens AG, Germany
+ Affiliated Companies
+ Rousch (Pakistan) Power Limited, Pakistan
+ Siemens Canada Ltd., Canada
+ Siemens Capital Middle East Ltd., UAE
+ Siemens Circuit Protection System, China
+ Siemens Healthcare Pakistan (Private) Limited, Pakistan
+ Siemens Industrial LLC, Egypt
+ Siemens Industrial LLC, UAE
+ Siemens Industry Inc., USA
+ Siemens Industry Software (Private) Limited, Pakistan
+ Siemens Industry Software Pte Ltd., Singapore
+ Siemens Ltd., Saudi Arabia
+ Siemens Ltd., Vietnam
+ Siemens Malaysia Sdn. Bnd, Malaysia
+ Siemens Middle East Ltd., UAE
+ Siemens Pte. Ltd., Singapore
+ Siemens Regional Head Quarters, KSA
+ Siemens s.r.o, Czech Republic
+ Siemens SA, Portugal
+ Siemens Sanayi VE Ticaret AS, Turkey
+ Siemens Standard Motors Ltd., China
+ Siemens Switchgear Ltd., Shanghai
+ Siemens WLL, Qatar
+ 48. SHARIAH COMPLIANCE
+ 2025 2024
+ Shariah Shariah
+ Conventional Total Conventional Total
+ Compliant Compliant
+ Note ----------------------------------------------------(Rupees in ‘000)----------------------------------------------------
+ Statement of financial position
+
+ Liabilities
+ Lease liabilities 7 375,483 - 375,483 - - -
+ Current portion of lease liabilities 7 63,644 - 63,644 20,079 - 20,079
+ Short-term borrowings 11 - - - - 4,000,497 4,000,497
+ Accrued mark-up 9 228,482 - 228,482 313,351 673,505 986,856
+
+ Assets
+ Cash and bank balances 26 6,670,091 40,498 6,710,589 4,304,987 2,069 4,307,056
+
+ Statement of profit or loss
+
+ Net sales and services 53.1 - 12,427,111 12,427,111 - 35,166,298 35,166,298
+
+ Cost of sales and services
+ Liquidated damages on contracts - 5,349 5,349 - 204,122 204,122
+
+ Unrealised gain on derivatives - net 705,082 - 705,082 - - -
+
+ Financial income
+ Interest on term deposit receipts 34 - 182,820 182,820 - - -
+ Income on amounts placed with
+ banks under deposit accounts 34 196,506 - 196,506 35,839 - 35,839
+ Interest on other receivables 34 10,354 - 10,354 13,107 - 13,107
+
+ Financial expenses
+ Interest on short-term borrowings 85,683 44,568 130,251 1,328,310 673,505 2,001,815
+
+ Other income
+ Gain on sale of property, plant and - 542 542 - 7,707 7,707
+ equipment - net
+ Liabilities no longer payable written - 2,584 2,584 - 22,687 22,687
+ back
+
+
+
+
+70 Siemens Annual Report 2025
+----
+Notes to the Financial Statements
+
+
+
+
+ Actual Actual 
+ Capacity Production Production 
+ 2025 2024
+49. PLANT CAPACITY AND ACTUAL PRODUCTION
+
+ Switchgears (in numbers) 2,200 538 1,305
+
+49.1 The utilisation is based on market demand.
+
+50. FINANCIAL RISK MANAGEMENT OBJECTIVES AND POLICIES
+
+ The Company’s financial liabilities mainly comprise of lease liabilities, trade and other payables and short-term borrowings. The
+ main purpose of financial liabilities is to raise finance for the Company’s operations. The Company’s financial assets comprise
+ deposits, loans, trade and other receivables, contract assets and cash and bank balances. The Company is exposed to market risk,
+ credit risk and liquidity risk. No changes were made to policies, procedures and objectives of the Company during the year ended
+ September 30, 2025.
+
+
+ The Board of Directors has the overall responsibility for the establishment and oversight of the Company’s risk management
+ framework. The Board is responsible for developing and monitoring the Company’s risk management policies.
+
+50.1 Market risk
+
+ Market risk is the risk that the fair value of future cash flows of a financial instrument will fluctuate because of changes in market
+ prices such as foreign exchange rates, interest rates and equity price risks. The objective of market risk management is to manage
+ and control market risk exposures within an acceptable range.
+
+ Foreign currency risk
+
+ Foreign currency risk is the risk that the fair value or future cash flows of a financial instrument will fluctuate because of changes
+ in foreign exchange rates.
+
+ The Company manages its foreign currency risk by hedging its exposure to fluctuations on the translations into Rupees through
+ derivatives such as forward covers against its foreign currency denominated payables and receivables, where possible in line with
+ the regulations of State Bank of Pakistan. However, as of reporting date there were no such contracts.
+
+ The Company’s exposure to foreign currency risk in major currencies at their gross values is as follows:
+
+ 2025 2024
+ (AED in ‘000)
+
+ Trade and other receivables 114 4,964
+ Cash and bank balances 764 1,686
+ 878 6,650
+
+ 2025 2024
+ (EUR in ‘000)
+
+ Trade and other receivables 866 5,737
+ Trade and other payables (8,778) (13,023)
+ (7,912) (7,286)
+
+ 2025 2024
+ (USD in ‘000)
+
+ Trade and other receivables 2,408 9,659
+ Cash and bank balances 1,942 2,362
+ Trade and other payables - (6,118)
+ 4,350 5,903
+
+
+
+
+ Siemens Annual Report 2025 71
+----
+Notes to the Financial Statements
+
+
+
+Concentration of credit risk
+
+The sector wise analysis of receivables including trade receivables, contract assets, trade deposits and other receivables based on
+their gross values is given below:
+
+ 2025 2024
+ (Rupees in ‘000) % (Rupees in ‘000) %
+Government sector
+Energy 999,053 29 8,449,588 34
+Aviation 391,178 11 391,178 2
+Housing 366,631 10 402,896 2
+Health and Education 49,307 1 1,307 0
+Petroleum 41,415 1 167,539 0
+Civil works 24,343 1 101,034 0
+Finance 15,834 0 15,662 0
+Engineering - 0 235,914 1
+Others 17,112 0 233,242 1
+Sub-total 1,904,873 53 9,998,360 40
+
+Private sector
+Energy 579,061 16 11,858,594 48
+Civil works 322,489 9 938,112 4
+Sugar 251,101 7 69,996 0
+Engineering 136,120 4 229,524 1
+Fertilizer 92,075 2 253,319 1
+Finance 76,561 2 134,875 1
+Cement 20,656 1 24,839 0
+Dealers and agents 10,842 0 19,264 0
+Petroleum 9,036 0 7,169 0
+Housing 3,591 0 79,799 0
+Steel 1,581 0 9,353 0
+Others 204,474 6 558,393 5
+Sub-total 1,707,587 47 14,183,237 60
+Total 3,612,460 100 24,181,597 100
+
+Trade receivables
+
+To mitigate the credit risk against trade receivables, the Company has a system of assigning credit limits to its customers based
+on an extensive credit rating scorecards. Outstanding customer receivables are regularly monitored. The Company endeavors
+to cover the credit risks on trade receivables, where possible, by restricting credit facility to the projects which are financed by
+multilateral financial institutions and / or financed by special allocation of funds by the provincial / federal governments. Business
+with customers is also secured by way of letters of credit, where possible.
+
+
+
+
+The ageing of trade receivables at the reporting date is as follows: 2025 2024
+ (Rupees in ‘000)
+Related parties
+Not yet due - 6,078
+Past due 1-180 days - 597
+ - 6,675
+Others
+Not yet due 1,545,037 15,217,122
+Past due 1-180 days 376,839 3,208,683
+Past due 181-360 days 151,825 169,134
+Past due 361-720 days 32,029 208,241
+Past due 721-1080 days 54,020 228,792
+Over 1080 days 454,995 979,839
+ 2,614,745 20,011,811
+
+Less: Loss allowance (491,691) (2,576,372)
+
+ 2,123,054 17,442,114
+
+
+
+
+ Siemens Annual Report 2025 73
+----
+Notes to the Financial Statements
+
+
+
+ The table below summarises the maturity profile of the Company’s financial liabilities as at the reporting date:
+
+ Contractual Less than 12
+ 1 to 2 years 2 to 5 years
+ cash flows months
+ --------------------------------------------(Rupees in ‘000)--------------------------------------------
+ Financial liabilities - at amortised cost
+ 2025
+
+
+ Lease liabilities 562,980 103,521 99,000 360,459
+ Trade and other payables 4,289,530 4,289,530 - -
+ Unclaimed dividend 29,746 29,746 - -
+ 4,882,256 4,422,797 99,000 360,459
+
+ Financial liabilities - at amortised cost
+ 2024
+
+
+ Lease liabilities 21,222 21,222 - -
+ Retention money 105,837 - 58,857 46,980
+ Short-term borrowings 4,000,497 4,000,497 - -
+ Trade and other payables 14,966,813 14,966,813 - -
+ Unclaimed dividend 29,828 29,828 - -
+ 19,124,197 19,018,360 58,857 46,980
+
+51. FAIR VALUE MEASUREMENT OF FINANCIAL INSTRUMENTS
+
+ Fair value is the price that would be received to sell an asset or paid to transfer a liability in an orderly transaction in the principal 
+ (or most advantageous) market at the measurement date under current market conditions (i.e. an exit price) regardless of whether
+ that price is directly observable or estimated using another valuation technique.
+
+ The carrying values of all financial assets and liabilities are estimated to approximate their fair values.
+
+52. CAPITAL RISK MANAGEMENT
+
+ The Company’s objectives when managing capital is to safeguard the Company’s ability to continue as a going concern in order to
+ provide returns for shareholders and benefits for other stakeholders and to maintain a strong capital base.
+
+ The Company manages its capital structure by monitoring return on net assets and makes adjustment to it in the light of changes
+ in economic conditions.
+
+ The Company is not subject to externally imposed capital requirements.
+
+ As of the date of statement of ﬁnancial position, the Company does not have any long-term interest bearing loan.
+
+
+53. INFORMATION ABOUT OPERATING BUSINESS SEGMENTS
+
+ The Company is operating through three business portfolios, namely Smart Infrastructure, Digital Industries and Energy
+ (discontinued) focusing on the areas of intelligent infrastructure for buildings and distributed energy systems, automation and
+ digitalization in the process and manufacturing and power generation and distribution.
+
+
+
+
+ Siemens Annual Report 2025 75
+----
+Siemens (Pakistan) Engineering Co. Ltd.
+Incorporation Number: CUIN 0000617
+Pattern of holding of the Shares held by the
+Shareholders
+As at September 30, 2025
+
+ Shareholding
+ Number of Shareholder Total Shares Held
+ From To
+
+ 819 1 100 shares 18,257
+
+ 328 101 500 shares 76,039
+
+ 54 501 1,000 shares 40,781
+
+ 46 1001 5,000 shares 95,542
+
+ 5 5001 10,000 shares 36,115
+
+ 2 10,001 15,000 shares 24,330
+
+ 1 15,001 20,000 shares 17,000
+
+ 1 30,001 35,000 shares 32,700
+
+ 1 85,001 90,000 shares 86,308
+
+ 1 145,001 150,000 shares 148,131
+
+ 1 705,001 710,000 shares 705,662
+
+ 1 1,515,001 1,520,000 shares 1,515,052
+
+ 1 5,450,001 5,455,000 shares 5,451,120
+
+ 1261 8,247,037
+
+
+
+
+ Siemens Annual Report 2025 79
+----
+Siemens (Pakistan) Engineering Co. Ltd.
+ Categories of Shareholders
+ As at September 30, 2025
+
+
+ Particulars Shares held Percentage
+
+
+ DIRECTORS 1,050 0.01%
+
+
+ Mr. Adnan Afridi 500
+ Ms. Ayla Majid 550
+
+
+ Associated companies,undertakings and related parties
+ Siemens AG,Germany 7,671,834 93.03%
+
+
+ Banks 11,809 0.14%
+ MCB Bank Limited 11,280
+ National Bank of Pakistan 529
+
+
+ Insurance Companies
+ Adamjee Insurance Co.Limited 148,131 1.80%
+
+
+ Public Sector Companies
+ Pakistan National Shipping Corporation 6,930 0.08%
+
+
+ General Public 273,348 3.31%
+ Local 238,993
+ Foreign 34,355
+
+
+ Others 133,935 1.62%
+ Trustee National Bank of Pakistan Employees Pension Fund 86,308
+ Trustee National Bank of Pakistan EMP Benevolent Fund Trust 3,029
+ Trustees Al-Bader Welfare Trust 864
+ B.R.R Guardian Limited 200
+ Acacia Partners LP 32,700
+ Acacia Conservation Master Fund (Offshore) LP 6,682
+ Acacia Institutional Partners LP 3,400
+ Acacia II Partners LP 500
+ Fikrees (Private) Limited 250
+ Maple Leaf Capital Limited 1
+ IGI Finex Securities Limited 1
+ Total 8,247,037 100.00%
+
+
+
+
+80 Siemens Annual Report 2025

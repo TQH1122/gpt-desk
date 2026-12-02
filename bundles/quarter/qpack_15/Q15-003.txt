@@ -1,0 +1,36 @@
+Label: Q15-003
+
+FILE r.pdf pages=28 ocr=False consolidated_statements=False
+===== PLS page 9 =====
+   CONDENSED INTERIM STATEMENT OF PROFIT OR LOSS
+   AND OTHER COMPREHENSIVE INCOME (UN-AUDITED)
+   FOR THE QUARTER AND NINE MONTHS PERIOD ENDED JUNE 30, 2026
+   Quarter ended   Nine months period ended
+   June 30,   June 30,   June 30,   June 30,
+   2026   2025   2026   2025
+   Note   - - - - - - - - - - - - - Rupees in '000 - - - - - - - - - - - - -
+Sales - net   19   1,982,828   3,494,434   10,319,828   9,373,687
+Cost of sales   (1,871,221)   (2,995,362)   (9,588,847)   (8,530,788)
+Gross profit   111,607   499,072   730,981   842,899
+Distribution and marketing expenses   (88,178)   (57,149)   (317,860)   (141,342)
+Administrative expenses   (99,213)   (96,851)   (334,223)   (293,606)
+Other income   20   118,193   65,032   535,552   464,999
+Other expenses   19,945   (13,384)   (2,459)   (29,449)
+Profit from operations   62,354   396,720   611,991   843,501
+Finance cost   (247,969)   (219,194)   (579,322)   (458,232)
+(Loss) / profit before minimum
+  and final tax levies   (185,615)   177,526   32,669   385,269
+Minimum and final tax levies   (18,809)   (44,535)   (127,902)   (118,772)
+(Loss) / profit after minimum
+  and final tax levies   (204,424)   132,991   (95,233)   266,497
+Other comprehensive income   -   -   -   -
+Total comprehensive (loss) /
+ income for the period   (204,424)   132,991   (95,233)   266,497
+   - - - - - - - - - - - - - - - - - - Rupees - - - - - - - - - - - - - - - - -
+(Loss) / earnings per share -
+   basic and diluted   (12.38)   8.05   (5.77)   16.13
+The annexed notes 1 to 25 form an integral part of these condensed interim financial statements.
+Abdul Khaliq Khan   Irfan Ahmed   Syed Anees Hassan
+Chief Executive Officer   Director   Chief Financial Officer
+   8
+

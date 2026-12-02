@@ -1,0 +1,837 @@
+Label: N10-013
+Company: First Treet Manufacturing Modaraba
+Report year (YEAR): 2026
+
+STATEMENT OF FINANCIAL POSITION
+As at 30 June 2026
+
+ Note 2026 2025
+ (Rupees in thousand)
+
+Non-current assets
+Property, plant and equipment 5 367,964 260,370
+Long term deposits 6 9,654 9,654
+Deferred taxation 16 - 10,789
+ 377,618 280,813
+Current assets
+Stores and spares 7 87,152 85,038
+Stock in trade 8 552,436 366,098
+Trade debts 9 716,253 802,379
+Advances, deposits, prepayments and other receivables 10 374,731 677,358
+Tax refunds due from Government 11 1,001,182 1,012,735
+Cash and bank balances 12 211,706 469,382
+ 2,943,460 3,412,990
+
+TOTAL ASSETS 3,321,078 3,693,803
+
+Equity and liabilities
+
+Certificate capital and reserves:
+
+Certificate capital 13 1,956,000 1,956,000
+Deposits for purchase of certificates 14 1 1
+
+Capital reserves
+ Statutory reserve 15 612,697 588,712
+
+Revenue reserve
+ Accumulated profit 248,421 445,882
+ 2,817,119 2,990,595
+
+Non-current liabilities
+Deferred taxation 16 3,423 -
+Current liabilities
+Retention money payable 13,097 12,990
+Trade and other payables 17 433,324 638,691
+Provision for taxation 54,115 51,527
+ 500,536 703,208
+
+Contingencies and commitments 18 - -
+
+TOTAL EQUITY AND LIABILITIES 3,321,078 3,693,803
+
+The annexed notes 1 to 37 form an integral part of these financial statements.
+
+
+
+
+LAHORE Syed Shehryar Ali Syed Zeeshan Pervez Syed Shahid Ali Sidra Fatima Sheikh
+September 29, 2026
+
+
+ ANNUAL
+ REPORT 35
+ 2025-26
+----
+Notes to the Financial Statements
+For the year ended 30 June 2026
+
+ 2026 2025
+ Note (Rupees in thousand)
+
+9 TRADE DEBTS
+
+
+ Trade debts - unsecured and considered good 9.1 & 9.2 716,253 802,379
+
+
+ Trade debts - unsecured and considered doubtful 75,648 61,397
+ Less: Impairment allowance for expected credit loss 9.3 (75,648) (61,397)
+ - -
+ 716,253 802,379
+
+ 9.1 These represent the receivable against local sales of corrugation boxes and soap to various corporate
+ parties during the year. These receivables are past due but not impaired and there was no case of default
+ on part of any party. These are non-interest bearing due from parties and are generally on credit of 30 to
+ 60 days. The ageing analysis of trade debts as at the reporting date and information about the Company’s
+ exposure to credit risks for trade debts is given in Note 30(a) of these financial statements. These have
+ been mostly recovered after the reporting date.
+
+
+ 9.2 This includes balances receivable from the following related parties:
+
+
+ Treet Renacon Pharma Limited (formerly Renacon Pharma Limited) 22,590 7,774
+ Treet Corporation Limited 43,063 -
+ 65,653 7,774
+
+
+ 9.2.1 The maximum aggregate balance due from the above named related parties at the end of any month
+ during the year was as follows:
+
+
+ Treet Renacon Pharma Limited (formerly Renacon Pharma Limited) 23,138 7,774
+ Treet Corporation Limited 43,063 -
+ 66,201 7,774
+
+
+ 9.2.2 The ageing analysis of unimpaired and past due balances receivable from the above named related
+ parties is as follows:
+
+
+ Past due but not impaired 18,322 -
+ Past due 1 - 90 days 39,028 7,774
+ Past due 90 - 180 days 8,303 -
+
+
+ 65,653 7,774
+
+
+ 9.3 The reconciliation in this head of account is as follows:
+
+ Balance as at July 01, 61,397 10,513
+ Recognized during the year 23 14,251 50,884
+ Balance as at June 30, 75,648 61,397
+
+
+
+
+ ANNUAL
+ REPORT 57
+ 2025-26
+----
+Notes to the Financial Statements
+ For the year ended 30 June 2026
+
+
+ 2026 2025
+ Note (Rupees in thousand)
+
+
+ 10 ADVANCES, DEPOSITS, PREPAYMENTS AND OTHER RECEIVABLES
+ Advances to/against:
+ Related parties (unsecured):
+ Treet Corporation Limited - holding company - 239,677
+ Treet Battery Limited - associated company 254,537 316,644
+ Treet Packaging Limited - associated undertaking 42 -
+ Treet Renacon Pharma Limited - associated undertaking 888 -
+ 10.1 255,467 556,321
+ Suppliers - unsecured and considered good - local 106,707 110,939
+ Letters of credit 58 -
+ 362,232 667,260
+ Trade deposits- unsecured and considered good: 7,361 7,451
+
+
+ Prepayments
+ Insurance 2,264 1,266
+
+ Other receivables
+ Balance with statutory authorities 10.2 2,642 200
+ Others 232 1,181
+ 2,874 1,381
+ 374,731 677,358
+
+ 10.1 These represent advances given to the above named related parties to meet their working capital
+ requirements. These are unsecured and carry markup at the weighted average cost of capital of the
+ Modaraba.
+
+ 10.1.1 The maximum aggregate balance due from the above named related parties at the end of any month
+ during the year was as follows: 
+
+ Treet Corporation Limited - holding company 433,392 307,878
+ Treet Battery Limited - associated company 373,295 316,644
+ Treet Packaging Limited - associated undertaking 42 -
+ Treet Renacon Pharma Limited - associated undertaking 5,797 -
+ 812,526 624,522
+
+
+ 10.1.2 The ageing analysis of balances due from the related parties at the
+ reporting date is as follows:
+
+ Not past due 65,478 76,239
+ Past due 1 - 90 days 103,935 234,774
+ Past due 90 - 180 days 54,789 73,492
+ Past due 180 days 31,265 171,816
+ 255,467 556,321
+
+ 10.2 This represents amounts given to Collector of Customs which will be adjusted against the letters of credit. This
+ is unsecured, interest free and adjusted subsequent to the reporting date.
+
+
+
+ FIRST TREET
+58 MANUFACTURING
+ MODARABA
+----
+Notes to the Financial Statements
+For the year ended 30 June 2026
+
+ 2026 2025
+ Note (Rupees in thousand)
+
+
+ 16.1.1 Item wise reconciliation in this head of account is as follows:
+
+ Balance as at July 01, (10,789) (19,556)
+
+
+ Recognized in the statement of profit or loss:
+ Accelerated tax depreciation 8,103 31,500
+ Provision for slow moving / obsolete stores (284) (168)
+ Provision for write down of inventory to net realizable value (595) -
+ Provision for doubtful debts (4,889) (14,756)
+ Unused tax depreciation loss 11,877 (7,809)
+ 27 14,212 8,767
+ Balance as at June 30, 3,423 (10,789)
+
+
+ 16.1.2 The applicable corporate income tax rate is 29% (2025: 29%). In addition, a super tax at the rate of 1% was
+ applicable up to June 30, 2026, resulting in an effective tax rate of 30% for the measurement of deferred tax.
+ Consequently,the effective tax rate expected to apply on the reversal of temporary differences has been
+ considered at the rate of 30%. In accordance with IAS 12, “Income Taxes”, deferred tax assets and liabilities
+ have been remeasured using the enacted tax rate expected to apply when the related temporary differences
+ reverse.
+
+ 16.1.3 Deferred tax assets in respect of unused taxable business losses amounting to Rs. 78.291 million (2025:
+ Rs. 350.282 million) has not been recognized during the year as the timing and availability of future taxable
+ profits is not assured with any degree of certainty against which taxable losses will be reversed in the
+ foreseeable future.
+ 2026 2025
+ Note (Rupees in thousand)
+
+17 TRADE AND OTHER PAYABLES
+
+ Trade Creditors for goods and services 281,995 473,983
+ Accrued liabilities 22,751 31,543
+ Withholding sales tax payable 1,632 3,188
+ Contract liabilities 17.1 37,192 38,893
+ Income tax deducted at source payable 7,905 8,019
+ Unclaimed dividend 34 34
+ Payable to charity 17.2 15,295 15,295
+ Modaraba management fee payable 21 9,518 9,774
+ Due to related parties 17.3 44,930 30,839
+ Temporary book overdraft - unsecured 17.4 12,072 18,906
+ Other payables - 8,217
+ 433,324 638,691
+
+ 17.1 These represent advances received from customers against the onward sale of goods by the Modaraba.
+
+
+
+
+ ANNUAL
+ REPORT 61
+ 2025-26
+----
+Notes to the Financial Statements
+ For the year ended 30 June 2026
+
+ 17.2 This represents amount payable to charitable organisations registered under Pakistan Law as charitable
+ organisation under Rule V of Shariah Compliance and Shahriah Audit Mechanism (SCSAM) for Modaraba
+ as per Circular # 8 of 2012 on SCSAM for Modaraba. However, the modaraba is not deriving any profit /
+ return from conventional banks both in the current and comparative period and accordingly no further
+ provision under the aforementioned circular is applicable for both the years presented.
+
+ 17.3 This represents the advance obtained by the modaraba from the following related parties to meet its
+ working capital requirements. It is unsecured, carries markup at the weighted average cost of capital of
+ the lending company and is payable on demand. The party wise detail of balance payable is as follows:
+
+ 2026 2025
+ (Rupees in thousand)
+
+ Name of the related party Relationship with the company
+
+ Treet Holdings Limited Modaraba management company 28,779 30,839
+ Treet Corporation Limited Holding company 16,151 -
+ 44,930 30,839
+
+ 17.4 This represents cheques issued to various parties during the year that remained unpresented at the year
+ end, and have been cleared subsequent to the reporting date.
+
+ 18 CONTINGENCIES AND COMMITMENTS
+
+ 18.1 Contingencies
+
+ 18.1.1 For the tax period July 2017 to June 2018 a sale tax demand of Rs. 14,753,014 along with penalty of Rs.
+ 855,726 (aggregating to Rs. 15,608,740) was created by Deputy Commissioner Inland Revenue, Unit-08,
+ Audit-01, LTO, Lahore after conducting audit u/s 25 of the Sales Tax Act, 1990 mainly on the issue of
+ inadmissible claim of input tax amounting to Rs. 13,574,483, thereby contradicting with the provisions
+ of section 73 of the Sales Tax Act, 1990. Against this order the Modaraba filed appeal before the CIR
+ (Appeals), Zone-1, Lahore on 26-05-2022 and the appeal was heard on 01-08-2022 and CIR Appeals had
+ remanded the case back for re-adjudication. Against this order, the department filed a second appeal
+ before the ATIR on 29-12-2022 which is pending adjudication at the terminal date. The Modaraba and its
+ tax advisor are of the opinion that the outcome in the instant appeal will be decided in their favor.
+
+ 18.1.2 For the Tax Years 2011 and 2012, the Deputy Commissioner Inland Revenue (DCIR) raised tax demands
+ of Rs. 1.136 million and Rs. 23.894 million respectively through its assessment orders under section
+ 161/205/132 of the Income Tax Ordinance, 2001, on the alleged default that the tax at source was
+ not properly deducted by the Modaraba under different accounting heads. Against these orders, the
+ Modaraba filed appeal before the Commissioner Inland Revenue (Appeals - I) on 23-07-2025 which
+ is pending adjudication at the terminal date. Based on the opinion of the Modaraba’s tax advisor, the
+ management expects a favourable outcome and accordingly no provision has been made in these
+ financial statements.
+
+ 18.1.3 For the Tax Years 2022 and 2023, the Deputy Commissioner Inland Revenue (DCIR Refund), R-Range - I,
+ Unit - I, LTO, Lahore, passed orders under section 170 (4) of the Income Tax Ordinance, 2001, on 22-05-
+ 2025 wherein income tax refundable amounting to Rs. 6.870 million and Rs. 90.914 million respectively
+ has been rejected. Against these orders, the Modaraba filed appeals before the Commissioner Inland
+ Revenue (Appeals - I) and Appellate Tribunal Inland Revenue on 19-06-2025 and 20-06-2025 respectively
+ which are pending adjudication at the terminal date. The Modaraba and its tax advisor are of the firm
+ belief that the outcome in the instant appeals will be decided in favor of the Moadaraba as the learned
+ DCIR did not properly examine the documents and records that were submitted during the hearing.
+
+
+
+ FIRST TREET
+62 MANUFACTURING
+ MODARABA
+----
+Notes to the Financial Statements
+For the year ended 30 June 2026
+
+ 2026 2025
+ (Rupees in thousand)
+
+ 18.2 Commitments
+
+ 18.2.1 The company has no capital commitments at the reporting date
+ other than letters of credit for raw material.
+
+ Outstanding letters of credit for raw material 25,724 61,577
+
+ Corrugated Boxes Soaps Total
+ Note 2026 2025 2026 2025 2026 2025
+ ------------------------------(Rupees in thousand) ------------------------------
+
+19 Revenue - net
+
+ External customers - Local 19.1 3,186,241 2,901,998 1,384,358 1,300,620 4,570,599 4,202,618
+
+ Related parties:
+
+ Treet Corporation Limited - holding
+ company 109,578 95,079 - - 109,578 95,079
+ Treet Renacon Pharma Limited -
+ associated company 32,832 46,733 - - 32,832 46,733
+ 3,328,651 3,043,810 1,384,358 1,300,620 4,713,009 4,344,430
+
+ Inter segment sales 20,070 17,592 - - 20,070 17,592
+ Sale of scrap (waste paper) 249,301 185,699 - - 249,301 185,699
+ 3,598,022 3,247,101 1,384,358 1,300,620 4,982,380 4,547,721
+ Less:
+ Sales tax on corrugated boxes and soaps (507,693) (464,446) (252,068) (243,806) (759,761) (708,252)
+ Sales tax on waste paper (38,004) (28,327) - - (38,004) (28,327)
+ Further sales tax (440) - - - (440) -
+ Trade discount (862) (78) (447) - (1,309) (78)
+ (546,999) (492,851) (252,515) (243,806) (799,514) (736,657)
+ Elimination of Inter segment sales 1 (20,070) (17,592) - - (20,070) (17,592)
+ 3,030,953 2,736,658 1,131,843 1,056,814 4,162,796 3,793,472
+
+19.1 Contract liabilities as at the beginning of the year, amounting to Rs. 37.188 million (2025: Rs. 51.264 million) have been adjusted and rec-
+ ognized during the year as revenue from contracts with customers against dispatch of goods to them.
+
+
+
+
+ ANNUAL
+ REPORT 63
+ 2025-26
+----
+Notes to the Financial Statements
+ For the year ended 30 June 2026
+
+
+ 2026 2025
+ Note (Rupees in thousand)
+ 22 SELLING AND DISTRIBUTION EXPENSES 
+
+
+ Outsourcing of manpower 22.1 87,651 71,219
+ Repair and maintenance 898 581
+ Advertisement 44,416 43,157
+ Commission on sale 1,646 161
+ Insurance 2,220 4,098
+ Legal and professional charges - 1,305
+ Travelling and conveyance 13,049 8,198
+ Postage and telephone 591 531
+ Depreciation on operating fixed assets 5.1.3 867 1,228
+ Others 30 298
+ 151,368 130,776
+
+
+ 22.1 Outsourcing of manpower includes Rs. 1.272 million (2025: Rs. 1.907 million) in respect of contribution to
+ “Treet Corporation Limited - Group Employees Gratuity Fund”, Rs. 1.070 million (2025: Rs. 0.990 million) in
+ respect of contribution to “Treet Corporation Limited - Group Employees Provident Fund”, Rs. 1.070 million
+ (2025: Rs. 0.969 million) in respect of contribution to “Treet Corporation Limited - Group Employees Service
+ Fund” and Rs. 1.158 million (2025: Rs. 0.702 million) in respect of contribution to “Treet Corporation Limit-
+ ed - Group Employees Superannuation Fund”.
+
+
+ 23 OTHER EXPENSES
+ Impairment allowance for expected credit loss 9.3 14,251 50,884
+ Provision for slow moving / obsolete stores 7.1 707 579
+ Exchange loss - 204
+ Loss on disposal of operating fixed assets - 203
+ Others - 26
+ 14,958 51,896
+
+ 24 Finance Cost
+
+ Bank charges 3,233 648
+ Markup expense on advances from related parties
+ Treet Renacon Pharma Limited- associated company - 2,689
+ Treet Holdings Limited - Modaraba Management Company 2,781 2,406
+ 2,781 5,095
+ 6,014 5,743
+
+
+
+
+ FIRST TREET
+66 MANUFACTURING
+ MODARABA
+----
+Notes to the Financial Statements
+For the year ended 30 June 2026
+
+ 2026 2025
+ Note (Rupees in thousand)
+25 Other Income
+
+ Income from financial assets
+ Profit on bank deposits 10,716 4,447
+
+ Profit earned on advance to related parties:
+ Treet Battery Limited - associated company 19,353 35,126
+ Treet Renacon Pharma Limited - associated company 162 -
+ Treet Packaging Limited - associated company 4 -
+ Treet Corporation Limited - holding company 3,386 41,059
+ 22,905 76,185
+ Income from non financial assets
+
+ Sale of scrap 5,256 2,508
+ Rental income 25.1 6,978 979
+ 12,234 3,487
+ 45,855 84,119
+
+ 25.1 This represents the rental income earned by the modaraba from the following related parties on arm’s
+ length basis on account of provision of storage facility to them in its factory premises:
+
+ 2026 2025
+ Note (Rupees in thousand)
+
+ Name of the related party Basis of Relationship
+
+ Treet Corporation Limited Holding company 2,028 (3,971)
+ Treet Battery Limited Associated company 4,950 4,950
+ 6,978 979
+
+26 LEVIES 26.1 52,368 47,670
+
+ 26.1 This represents minimum taxes paid under section 113 of the Income Tax Ordinance, 2001, representing levy
+ in terms of requirements of IFRIC 21/ IAS 37.
+
+27 INCOME TAX
+
+ Current year - super tax 1,747 3,857
+ Prior year (7,421) 7,945
+ Deferred 16.1.1 14,212 8,767
+ 8,538 20,569
+
+28 PROFIT PER MODARABA CERTIFICATE - BASIC AND DILUTED
+
+ Profit for the year after taxation Rupees in thousand 119,924 117,463
+
+ Weighted average number of modaraba certificates Number in thousand 195,600 868,511
+
+ Profit per modaraba certificate (basic) (Rupees) 0.613 0.135
+
+
+
+
+ ANNUAL
+ REPORT 67
+ 2025-26
+----
+Notes to the Financial Statements
+ For the year ended 30 June 2026
+
+ a) Credit risk
+
+ Credit risk is the risk of financial loss to the Modaraba if a customer or a counterparty to a financial
+ instrument fails to meet its contractual obligations. To manage credit risk the Modaraba maintains
+ procedures covering the application for credit approvals, granting and renewal of counterparty limits
+ and monitoring of exposures against these limits. As part of these processes the financial viability of all
+ counterparties is regularly monitored and assessed. The credit risk arises principally from the Modaraba’s
+ receivables from customers, refundable deposits and advances, other receivables and bank balances. Out
+ of the total financial assets of Rs. 1,225.840 million (2025: Rs. 1,847.834 million) financial assets which are
+ subject to credit risk amounted to Rs. 1,224.220 million (2025: Rs. 1,847 million).
+
+ The Modaraba has a policy of cash sales or for very limited credit period in case of corrugation segment.
+ Therefore, the Modaraba’s exposure to credit risk is minimum. Timely realization of sale proceeds under
+ the credit period are critical for cash flow management, reduced level of borrowing, efficient utilization of
+ funds and, meeting financial obligations on a timely basis. Wherever the entity allows credit to its cus-
+ tomer, the credit period will be determined on the basis of customer credit history, sales volume, custom-
+ er financial standing, sponsors profile. All resources should be realized within the stipulated credit period.
+ In case of any delays or default, it must be reported through aging report, and the concerned entity head
+ shall be responsible for the realization of funds.
+
+ The carrying amount of financial assets represents the maximum credit exposure before any credit
+ enhancements. The maximum exposure to credit risk at the reporting date is:
+
+ 2026 2025
+ NOTE (Rupees in thousand)
+
+ FINANCIAL ASSETS
+ Long term deposits 6 9,654 9,654
+ Trade debts 9 716,253 802,379
+ Advances, deposits and other receivables 10 265,702 566,419
+ Bank balances 12 210,086 468,548
+ 1,201,695 1,847,000
+
+
+ Credit quality of financial assets is assessed by reference to external credit ratings, where available, or
+ to historical information about counterparty default rates. Banks and financial institutions have external
+ credit ratings determined by various credit rating agencies. Credit quality of customers and other
+ receivables are assessed by reference to historical default rates and present ageing.
+
+ Customers are counterparties to local trade debts against sale of corrugated boxes and soaps. New
+ customer is analyzed individually for creditworthiness before the Modaraba’s standard payment and
+ delivery terms and conditions are offered. Sales limits are established for each customer based on
+ internal rating criteria and reviewed regularly. Any sales exceeding these limits require special approval.
+ Outstanding customer receivables are regularly monitored. The analysis of ages of trade debts of the
+ Modaraba as at the reporting date was as follows:
+
+
+
+
+ FIRST TREET
+72 MANUFACTURING
+ MODARABA
+----
+Notes to the Financial Statements
+For the year ended 30 June 2026
+ 30.2 Market risk
+
+ Market risk is the risk that changes in market prices will affect the Modaraba’s income or the value of its
+ holdings of financial instruments. The objective of the Modaraba’s market risk management is to man-
+ age and control market risk exposures within acceptable parameters, while optimizing the return on risk.
+ There are three types of market risk, which are as follows:
+
+ 30.2.1 Currency risk
+
+ Currency risk is the risk that the fair value of future cash flows of a financial instrument will fluctuate
+ because of the change in foreign exchange risk. The Modaraba is exposed to currency risk to the extent
+ that there is a mismatch between the currencies in which receivables and purchases are denominated
+ and the respective functional currency of the Modaraba i.e. Pakistan Rupee. The Modaraba is exposed
+ to currency risk on import of raw materials and stores and spares mainly denominated in US dollars.
+ Receivables and payables exposed to foreign currency are not covered through any forward foreign
+ exchange contracts or through hedging. The Modaraba is not exposed to any foreign currency risk at the
+ reporting date as it has no outstanding receivables / payables denominated in foreign currency.
+
+ 30.2.2 Profit rate risk
+
+ Profit rate risk is the risk that the fair values or future cash flows of a financial instrument will fluctuate
+ because of changes in profit rates. The Modaraba’s exposure to the profit rates risk arises from
+ the borrowings it has obtained from various banks/ financial institutions at variable rates and any
+ contractual obligation that carries any penal or markup clauses on delayed payments. The profit rate risk
+ is mitigated through managing borrowing at optimal levels that are essential to run the business. Short
+ term borrowings shall be done to match the timing differences between fund receipt and disbursements.
+ Any penal clauses or markup on delayed payments shall be negotiated with the vendor at the time of
+ placement of orders. CFO of the Modaraba shall be responsible to ensure that profit rates from banks/
+ financial institutions is market based that commensurate with the financial standing of the Modaraba.
+ CFO shall also ensure that all contracts/ purchase orders are well negotiated to reduce the exposure.
+ Sensitivity to profit rates risk arises from mismatch of financial assets and financial liabilities that
+ mature or reprice in a given period. The Modaraba manages these mismatches through risk management
+ strategies where significant changes in gap position can be adjusted. The short term borrowings and
+ cash at bank kept in saving accounts by the Modaraba has variable rate pricing that is mostly dependent
+ on Karachi Inter Bank Offer Rate (“KIBOR”) as indicated in respective notes.
+
+ The Modaraba’s profit bearing financial instruments as at the reporting date are as follows:
+
+ 2026 2025
+ Note (Rupees in thousand)
+
+ Variable pricing rate financial assets
+
+ Advance to related parties 10 255,467 556,321
+ Bank balances in saving accounts 12 52,483 16,553
+ 307,950 572,874
+
+ Variable pricing rate financial liabilities
+
+ Payable to related parties 17 44,930 30,839
+
+ The effective profit rates for profit bearing financial instruments are mentioned in the relevant notes to
+ these financial statements.
+
+
+
+ ANNUAL
+ REPORT 75
+ 2025-26
+----
+Notes to the Financial Statements
+ For the year ended 30 June 2026
+
+ 31.2 Amounts due from/ to related parties are disclosed in respective notes to these financial statements. Other significant
+ transactions with related parties are as follows:
+
+ Name of the party Basis of relationship Nature of transactions 2026 2025
+ (Rupees in thousand)
+ Holding company
+
+ Treet Corporation Limited Sale of corrugated boxes 109,578 95,079
+ Net Rental income / (expense) charged to 2,028 (3,971)
+ / by the parent company
+ Finance income charged by the company 3,386 41,059
+ Shareholding and
+ Expenses borne by the parent company 31,513 152,924
+ common directorship
+ - net
+ Funds received from the parent company - 174,345 149,885
+ net of payments
+ Dividend paid 284,906 -
+
+
+ Modaraba Management
+ Company
+
+ Treet Holdings Limited Finance cost charged by the Modaraba 2,781 2,406
+ Management Company
+ Funds paid to the Modaraba Management 4,841 -
+ Company
+ Shareholding and
+ Funds received from Modaraba - 14,157
+ common directorship
+ Management Company
+ Management fee charged by Modaraba 9,518 9,774
+ Management Company
+ Dividend paid 6,505 -
+
+ Associated Undertakings
+ Treet Battery Limited Rental charged to the associated company 4,950 4,950
+ Funds paid to associated company - net 67,186 680
+ Profit earned by the Modaraba 19,353 35,126
+ Expenses borne by the associated 153,596 26,135
+ company - net
+
+ Treet Renacon Pharma Expenses borne by the 726 36,270
+ Limited company
+ Common directorship Markup income / (expense) 162 (2,689)
+ charged to / (by) the
+ associated company
+ Sale of corrugated boxes 32,832 46,733
+
+ Treet Packaging Limited Expenses borne by the modaraba 38 -
+ Markup charged to the associated 4 -
+ company
+
+ Treet HR Management
+ Common control Services received 3,714 4,308
+ (Private) Limited
+ Chief Executive Officer
+ Syed Sheharyar Ali Dividend paid 7 -
+
+
+
+ FIRST TREET
+82 MANUFACTURING
+ MODARABA
+----
+Notes to the Financial Statements
+ For the year ended 30 June 2026
+
+ Annual rated capacity
+ UOM 2026 2025
+
+ 32 Plant capacity and production
+
+ Corrugated boxes Metric Tons 30,000 30,000
+ Soaps Metric Tons N/A N/A
+
+ Annual production
+ 2026 2025
+
+ Corrugated boxes Metric Tons 19,905 17,716
+ Soaps Metric Tons 1,876 2,124
+
+ The reason for shortfall in actual production when compared with installed capacity is primarily on account of
+ demand and supply in the market conditions and the product mix.
+
+ 32.1 Soap actual capacity is not disclosed as the production has been shifted to toll manufacturing with effect
+ from July 01, 2021.
+
+ 33 Entity-wide information and disclosure
+
+ These financial statements have been prepared on the basis of two reportable segments namely; corrugation
+ boxes and soap.
+
+ 33.1 Information about products
+
+ Sale of corrugation boxes and soaps represents 72.81% (2025: 77.67%) and 27.19% (2025: 22.33%) respectively
+ of the total revenue of the Modaraba.
+
+ 33.2 Information about geographical areas
+
+ 100% (2025: 100%) of the sales of Modaraba relate to customers in Pakistan.
+
+ All non-current assets of the Modaraba as at June 30, 2026 and 2025 are also located in Pakistan.
+
+ 33.3 Information about customers
+
+ Segment customers - Corrugation boxes segment
+ In case of sale of corrugation, there are two (2025: two) parties to whom net sales amounting to Rs. 1,105.175
+ million (2025: Rs. 1,073.433 million) were made during the year which constitute 36.46% (2025: 39.22%) of the
+ total sales of corrugation segment.
+
+ Segment customers - Soap segment
+ In case of sale of soap, there are three (2025: one) parties to whom net sales amounting to Rs. 352.363
+ million (2025: Rs. 109.642 million) were made during the year which constitute 31.13% (2025: 10.37%) of the
+ total sales of soap segment.
+
+
+
+
+ FIRST TREET
+84 MANUFACTURING
+ MODARABA
+----
+Notes to the Financial Statements
+For the year ended 30 June 2026
+
+ 34 Number of Employees
+
+ 2026 2025
+ Number
+
+ Total number of employees at the year end 155 166
+
+
+ Average number of employees during the year 158 167
+
+ All the executives, officers and other employees of the Modaraba have been arranged through outsourcing from
+ its related party namely “Treet HR Management (Private) Limited”. The Modaraba has been making payments /
+ contributions of its outsourced employees on account of retirement benefits, which have been maintained by the
+ holding company “Treet Corporation Limited”. Accordingly, the related disclosures regarding employees benefits
+ and all necessary obligations of the employer in respect of provident fund as contained in section 218 of the
+ Companies Act, 2017 being the sole responsibility of the holding company have accordingly been disclosed and
+ recognized in its financial statements.
+
+ 2026 2025
+ (Rupees in thousand)
+
+35 SHARIAH COMPLIANCE DISCLOSURE
+
+ Disclosures Required in relations to the Statement of Financial
+ Position
+
+ Asset Side:-
+ i. Shariah-compliant bank balances; 94,684 16,554
+
+ Disclosures Required in relation to the Statement of
+ Comprehensive Income:-
+ ii. Revenue earned from a Shariah-compliant business segment; 4,162,796 3,793,472
+ iii. Income earned from a Shariah-compliant other source; 12,234 3,487
+ iv. Profit earned from Shariah-compliant bank balances; 10,716 4,447
+
+
+ v. Source and detailed breakup of other income, including breakup of other or miscellaneous portions of other
+ income into Shariah-compliant and non-compliant income;
+
+ Sharia-compliant income
+ Profit on bank deposits and bank balances 10,716 4,447
+ Sale of scrap 5,256 2,508
+ Rental income 6,978 979
+ Profit earned on advance to related parties: 22,905 76,185
+
+
+
+
+ ANNUAL
+ REPORT 85
+ 2025-26
+----
+PATTERN OF SHAREHOLDING
+ THE COMPANIES ACT, 2017
+ (Section 227(2)(f))
+1.1 Name of Company First Treet Manufacturing Modaraba
+2.1 Pattern of holding of the shares held by the shareholders as at 30-06-2026
+
+ SHAREHOLDINGS
+ 2.2 N0. OF SHAREHOLDERS From To TOTAL SHARES HELD
+
+
+ 185 1 100 3,944
+ 132 101 500 31,459
+ 46 501 1,000 38,274
+ 87 1,001 5,000 218,871
+ 15 5,001 10,000 112,580
+ 9 10,001 15,000 121,278
+ 5 15,001 20,000 89,620
+ 6 20,001 25,000 142,119
+ 2 25,001 30,000 54,190
+ 1 45,001 50,000 50,000
+ 2 50,001 55,000 102,298
+ 1 55,001 60,000 57,500
+ 1 90,001 95,000 94,591
+ 1 165,001 170,000 166,691
+ 1 205,001 210,000 209,000
+ 1 4,335,001 4,340,000 4,336,754
+ 1 189,770,001 189,775,000 189,770,825
+ 496 195,599,994
+
+
+ 2.3 Categories of Shareholders Shares Held Percentage
+
+
+2.3.1 Directors, Chief Executive Officer, and their spouse and
+ 4,748 0.0024%
+...........minor children
+2.3.2 Associated Companies, undertakings and related 194,274,270 99.3222%
+ parties. (Parent Company)
+2.3.3 NIT and ICP 0 0.0000%
+2.3.4 Banks Development, Financial Institutions, Non 0 0.0000%
+ Banking Financial Institutions
+2.3.5 Insurance Companies 0 0.0000%
+2.3.6 Modarabas and Mutual Funds 0 0.0000%
+2.3.7 Shareholders holding 10% or more 189,937,516 97.1051%
+2.3.8 General Public
+ a. Local 1,250,976 0.6396%
+ b. Foreign 0 0.0000%
+2.3.9 Others (to be specified)
+1- Joint Stock Companies 70,000 0.0358%
+
+ ANNUAL
+ REPORT 87
+ 2025-26

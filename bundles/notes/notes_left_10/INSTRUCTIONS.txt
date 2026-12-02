@@ -1,0 +1,41 @@
+These are 50 parts of annual reports of companies listed on the Pakistan Stock Exchange, each in its own file named
+by its label (like N03-007), with the company and the report's year at the top. Read each file yourself, with your own eyes on
+the text: never write or run code, and never search the web. Use only what is printed in that file; never mix companies.
+If the report pages clearly belong to a different company than the Company line at the top, answer that file only with
+{"wrong_company": "the name printed on the pages"}.
+
+For each file answer the questions below for that report's year (the year at the top), exactly as the instructions say.
+When all are done, give me ONE file to download named answers_nleft10.json: a JSON object whose keys are the labels and whose
+values are that file's answer (the JSON the instructions ask for). If you must stop part way, give the file for the labels
+done so far (parts of at most 15 labels), then go on.
+
+THE QUESTIONS (the same for every file; YEAR means the year at the top of that file):
+You are reading parts of a Pakistani listed company's annual report for the year YEAR. Answer ONLY from the text.
+Return ONLY JSON:
+{"expansion":{"answer":"yes" or "no","quote":"exact sentence"},
+ "rp_sales":{"value":number or null,"unit":"rupees" or "thousands" or "millions" or "billions","quote":"exact sentence or table row"},
+ "contingent":{"value":number or null,"unit":"rupees" or "thousands" or "millions" or "billions","quote":"exact sentence or table row"},
+ "audit":{"answer":"clean" or "emphasis" or "qualified" or "adverse" or "disclaimer","quote":"exact sentence"},
+ "going_concern":{"answer":"yes" or "no","quote":"exact sentence"},
+ "capacity":{"capacity":number or null,"production":number or null,"unit":"the printed unit, e.g. tons","quote":"exact sentence or table row"},
+ "util":{"value":number or null,"quote":"exact sentence or table row"},
+ "inv_gain":{"value":number or null,"unit":"rupees" or "thousands" or "millions" or "billions","quote":"exact sentence"},
+ "kmp":{"value":number or null,"unit":"rupees" or "thousands" or "millions" or "billions","quote":"exact table row"},
+ "funds":{"value":number or null,"quote":"exact table row"},
+ "segments":{"unit":"rupees" or "thousands" or "millions" or "billions","list":[{"name":"segment name as printed","revenue":number or null,"profit":number or null}]}}
+Rules: expansion is yes only for new capacity, a new plant, line or unit being built or formally announced in this report;
+routine repairs are no. rp_sales is the year's sales or revenue to related parties as printed for the year YEAR (not the
+earlier year column); null if not printed. contingent is the total amount of contingencies and claims not acknowledged as
+debt, as printed; null if only described in words. audit: "emphasis" if the auditor adds an emphasis of matter paragraph.
+going_concern is yes only if a material uncertainty about going concern is stated. capacity: the company's main product, for
+the year YEAR only, both figures in the same unit as printed; null if not printed. util: the capacity utilisation percentage
+for YEAR as printed (e.g. 85 for 85%); null if not printed. inv_gain: only when the report states an inventory gain or loss
+included in the year's profit (common for refineries, oil marketing, steel, fertiliser, textiles); a loss is negative; null
+otherwise. kmp: the TOTAL for the year YEAR of the remuneration note for the chief executive, directors and executives
+(only the total the note itself prints; never add columns or rows yourself; if no total is printed, null). funds: from the pattern of shareholding, the
+percentage of the company's shares held by mutual funds (the "Mutual Funds" category total, e.g. 4.25 for 4.25%); null if that
+category is not printed with a percentage. segments: from the operating segment note (segment information or results), each
+business segment for the year YEAR only: its revenue (net sales, or gross revenue when only that is printed) and its profit or
+result as printed (null if not printed), numbers copied exactly in the note's unit; leave out totals, eliminations and
+unallocated lines; an empty list when there is no segment note. Each quote must be copied exactly.
+

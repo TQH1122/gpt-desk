@@ -1,0 +1,853 @@
+Label: N31-017
+Company: Dewan Farooque Motors Limited
+Report year (YEAR): 2024
+
+Contents
+Company Information 2
+
+Mission Statement 3
+
+Notice of Annual General Meeting 4
+
+Chairmans Review 7
+
+Directors' Report 8
+
+Key Operating and Financial Data 13
+
+Statement of Compliance with listed companies Code of Corporate Governance 14
+
+Independent Auditors Review Report to the members 17
+
+Independent Auditors Report to the members 19
+
+Statement of Financial Position 25
+
+Statement of Profit & Loss Account 26
+
+Statement of Comprehensive Income 27
+
+Statement of Cash Flow 28
+
+Statement of Changes in Equity 29
+
+Notes to the Financial Statements 30
+
+Pattern of Shareholding 66
+
+Form of Proxy 69
+
+Form of Proxy (Urdu) 70
+
+Directors' Report (Urdu) 76
+
+Notice of Annual General Meeting (Urdu) 79
+
+Jama Punji
+
+
+
+
+ ANNUAL REPORT 2024
+----
+Directors Report
+ The Board of Directors of Dewan Farooque Motors Limited is pleased to present its annual
+ report along with the Company's audited Financial Statements for the year ended June 30,
+ 2024 and welcomes you to the 26th Annual General Meeting.
+
+ Industry Overview
+
+ The automobile industry has experienced a significant downturn, facing challenges driven by
+ various macroeconomic factors. Sales in the PC, SUV, and LCV segments declined by 18%, with
+ 103,827 units sold compared to 126,878 units in the prior year. The first half of the fiscal year
+ was marked by considerable currency fluctuations, influenced by domestic and global economic
+ pressures, which impacted automotive production. In response, the central bank adjusted
+ interest rates to stabilize the supply of currency and focused on enhancing the levels of foreign
+ reserves and managed inflation. While the Pakistani Rupee has shown signs of stabilization,
+ challenges persist.
+
+ We recognize the government's initiatives in the Finance Act 2024, which introduced incentives
+ for electric and hybrid technologies. These align closely with our commitment to sustainability
+ and innovation. We remain optimistic that consistent, long-term policies will foster the growth
+ of these technologies.
+
+ Industry has a positive outlook for 2024, anticipating progress in IMF negotiations, relaxed
+ import restrictions, and new incentives for auto manufacturers. The industry is also expected
+ to achieve steady growth, supported by lower interest rates, the launch of new hybrid and
+ electric models, and an increasingly stable market environment.
+
+ Company's performance
+
+ The summary of financial performance for the year, along with the comparative figures is as
+ follows:
+
+ Year ended Year ended
+ June 30, 2024 June 30, 2023
+ ------(Rupees in thousand)------
+
+ Gross Sales 11,980 212
+ Gross loss (282,880) (141,248)
+ Operating loss (427,666) (181,513)
+ Net loss after tax (457,847) (230,805)
+
+ By the grace of Almighty ALLAH, despite the continuously changing and challenging business
+ conditions during the year, we are pleased to announce that your Company has successfully
+ resumed the commercial production of the 'Special Purpose KIA Commercial Vehicles,' with the
+ brand name of KIA 'SHEHZORE'. In addition to the standard variant of the past, the Company
+ has introduced two more variants i.e. King Cabin and Double Cabin, which have been officially
+ launched in June 2024. As the manufacturing operations of the Company were commenced
+ in the last month of the financial year, the loss suffered during the year mainly relates to the
+ period for which the operations of the Company remained suspended.
+
+ During the year, your Company also signed a toll manufacturing agreement with Eco-Green
+ Motors Limited to manufacture / assemble the Honri-VE electric vehicles (with 200km & 300km
+ range), marking a strategic step into the growing electric vehicle market. The company has
+ equipped with the necessary infrastructure and installation of the relevant jigs for electric vehicle
+ manufacturing, signaling a significant advancement in Pakistan's automotive sector. Production
+ of Honri electric vehicles has also commenced in August 2024 at Company's assembly plant
+ with the approval of the Engineering Development Board.
+08 ANNUAL REPORT 2024
+----
+Material Uncertainty Relating to Going Concern
+
+ We draw attention of the members to note 1.1 to the financial Statements for the year ended
+ June 30, 2024 which indicates loss after taxation of Rs. 457.847 (2023: Rs. 230.805) million
+ and as of that date it has accumulated losses of Rs. 5.087 (2023: Rs. 4.629) billion which
+ resulted in net capital deficiency of Rs. 3.700 (2023: Rs. 3.242) billion and its current liabilities
+ exceeded its current assets by Rs. 5.475 (2023: Rs. 4.801) billion and total assets by Rs. 3.679
+ (2023: Rs. 3.226) billion without providing the markup as refer in below para (b). The operations
+ of the company were closed from November 2010 to November 2013 and reclose since
+ February 2014 due to working capital constraints. Furthermore, the company has been unable
+ to ensure timely repayments of debts owing to financial institutions due to liquidity problems
+ and also short term finance facilities have expired and not been renewed by banks as disclosed
+ in note 19 to the Financial statements therefore, the Balance Confirmations from Financial
+ Institutions have not been received. Following course, lenders have gone into litigation for
+ repayment of liabilities through attachment and sale of company's hypothecated / mortgaged
+ properties as disclosed in note 20.4 to the financial Statements. These conditions, along with
+ other matters as set forth in note 1.1 indicates the existence of material uncertainty which may
+ cast significant doubt about Company's ability to Continue as going concern therefore the
+ company may be unable to realize its assets and discharge its liabilities in normal Course of
+ Business. The amounts of the current liabilities and Loss reported in said note do not include
+ the effect of matters discussed in Basis for Qualified opinion. Our opinion is not modified in
+ respect of this matter.
+
+ Key Audit Matters
+
+ Key audit matters are those matters that, in our professional judgment, were of most significance
+ in our audit of the financial statements of the current year. These matters were addressed in
+ the context of our audit of the financial statements as a whole, and in forming our opinion
+ thereon, and we do not provide a separate opinion on these matters. In addition to the matters
+ described in the Basis for Qualified Opinion section we have determined the matters described
+ below to the key audit matters to be communicated in our report
+ Following are the Key Audit Matters:
+
+
+
+ How the matter was
+ S. No. Key Audit Matters
+ addressed in our audit
+
+ 1. Capital expenditure Our audit procedures included the following:
+ (Refer note 3 to the annexed financial
+ statements Assessed, on a sample basis, costs
+ capitalised during the year by comparing
+ During the current year, the Company has the costs capitalised with the relevant
+ incurred significant capital expenditure underlying documentation, which included
+ mainly to enhance production capacity, purchase agreements and invoices;
+ technological upgrades and strengthen the
+ product slate of the Company, as part of Assessed whether the costs capitalized met
+ extension, expansion, balancing and the relevant criteria for capitalization as per
+ modernization activities and has been the applicable financial reporting framework;
+ capitalized during the year.
+
+
+
+
+20 ANNUAL REPORT 2024
+----
+Statement of Financial Position
+As at June 30, 2024
+ Note June 30, June 30,
+ 2024 2023
+ ----------(Rs. in '000)----------
+ASSETS
+
+NON-CURRENT ASSETS
+
+ Property, Plant and Equipment 3 1,034,455 744,984
+ Investment 4 761,521 830,332
+
+CURRENT ASSETS
+
+ Stores and spares 5 68,176 55,093
+ Stock-in-trade 6 889,279 22,972
+ Trade debts - considered good 7 672 672
+ Short term loans to associated undertakings - considered good 8 - 154,879
+ Advances, deposits, prepayments and other
+ receivables- considered good 9 1,036,725 907,744
+ Taxation - net 10 26,934 23,927
+ Cash and bank balances 11 144,862 138,710
+ 2,166,648 1,303,997
+TOTAL ASSETS 3,962,624 2,879,313
+
+EQUITY AND LIABILITIES
+
+SHARE CAPITAL AND RESERVES
+
+ Share Capital
+
+ Authorized
+
+ 150,000,000 (2023: 150,000,000)
+ Ordinary shares of Rs.10 each 1,500,000 1,500,000
+
+ Issued, subscribed and paid-up 12 1,387,353 1,387,353
+ Revenue Reserve
+ Accumulated loss (5,087,240) (4,629,393)
+ (3,699,887) (3,242,040)
+NON-CURRENT LIABILITIES
+ Long term loans - secured 13 - -
+ Long term security deposits 14 16,800 11,700
+ Deferred Liabilities 15 4,231 4,231
+
+CURRENT LIABILITIES
+
+ Short term loan from Related Parties 16 1,696,185 469,022
+ Trade and other payables 17 673,006 441,756
+ Unclaimed Dividend 18 1,802 1,802
+ Short term finances and Book over draft-secured 19 4,173,558 4,095,913
+ Current maturity of long term loans 13 1,096,929 1,096,929
+ 7,641,480 6,105,422
+CONTINGENCIES AND COMMITMENTS 20
+
+TOTAL EQUITY AND LIABILITIES 3,962,624 2,879,313
+
+The annexed notes from 1 to 38 form an integral part of these Financial Statements.
+
+
+
+
+ Muhsin Ali Waseem-ul-Haque Ansari Mehmood-ul-Hassan Asghar
+ Chief Financial Officer Chief Executive Director
+
+ ANNUAL REPORT 2024 25
+----
+Statement Of Cash Flow
+ For the year ended June 30, 2024
+
+
+ Note 2024 2023
+ ----------(Rs. in '000)----------
+ CASH FLOW FROM OPERATING ACTIVITIES
+
+ (Loss) before taxation (457,723) (230,803)
+
+ Adjustments for non-cash and other items:
+ Depreciation 62,881 48,840
+ Amortization of intangible asset 1,394 929
+ Loss due to change in valuation of investment in associates 68,811 79,151
+ Financial charges 200 9
+ Provision for obsolescence / slow moving stocks - 2,556
+ Provision for obsolescence / slow moving stores and spares - 6,347
+ 133,286 137,832
+ (324,437) (92,971)
+ Movement in Working Capital:
+ (Increase) in stores & spares (13,083) (14,883)
+ (Increase) in stock in trade (866,307) (10,672)
+ Decrease / (Increase) in advances, deposits,
+ pre-payments & other receivables 25,898 (61,085)
+ Increase in trade, other payables and borrowings 231,250 42,659
+ Increase in long term security deposits 5,100 -
+ Net Changes in Working Capital (617,143) (43,981)
+
+ Cash generated from operation (941,580) (136,952)
+
+ Tax (paid) (3,131) (209)
+ Financial charges (paid) (200) (9)
+ Net cash flow from operating activities (944,911) (137,170)
+
+ CASH FLOW FROM INVESTING ACTIVITIES
+ Capital expenditures incurred (353,746) (28,794)
+ Net cash flow from investing activities (353,746) (28,794)
+
+ CASH FLOW FROM FINANCING ACTIVITIES
+ Short term loan from Related Parties 1,227,163 175,959
+ Net cash flow from financing activities 1,227,163 175,959
+
+ NET INCREASE / (DECREASE) IN CASH & CASH EQUIVALENTS (71,494) 9,995
+
+ CASH & CASH EQUIVALENTS AT BEGINNING OF THE YEAR (1,839,314) (1,849,309)
+
+ CASH & CASH EQUIVALENTS AT END OF THE YEAR 29 (1,910,808) (1,839,314)
+
+
+ The annexed notes from 1 to 38 form an integral part of these Financial Statements.
+
+
+
+
+ Muhsin Ali Waseem-ul-Haque Ansari Mehmood-ul-Hassan Asghar
+ Chief Financial Officer Chief Executive Director
+
+
+28 ANNUAL REPORT 2024
+----
+Notes to the Financial Statements
+ For The Year Ended June 30, 2024
+ 3.1.2 Freehold land represents 73.47 Acres situated at Jilaniabad, Budhu Talpur, District Sujawal. The
+ value of Freehold land is Rs. 69.721 Million (2023: Rs. 69.721 Million) and leasedhold land is
+ of Rs. 8.311 Million (2023: Rs. 8.311 Million)
+
+ 3.2 Depreciation/Amortisation charge for the year has been allocated as follows:
+
+ Note 2024 2023
+
+ ------(Rs. in '000)------
+
+ Cost of goods manufactured 21.3 58,023 44,885
+ Administration and general expenses 23 6,252 4,884
+
+ 64,275 49,769
+
+ June 30, June 30,
+ 4 INVESTMENT 2024 2023
+ Investment in Ordinary shares of Dewan Cement Limited (DCL) - Related party
+
+ 65,375,455 (2023: 65,375,455)
+ ordinary shares of Rs. 10 each at cost 4.1 804,131 804,131
+
+ Share of (Loss) / Profit (42,610) 26,201
+
+ 761,521 830,332
+
+ Fair value as per Market Price Quoted in
+ Pakisatn Stock Exchange 558,306 271,308
+
+ Market value (Rupees per share) 8.54 4.15
+
+ Percentage of equity held 13.50% 13.50%
+
+
+ 4.1 The summarized financial information of the associates over which the Company exercises
+ significant influence based on audited financial statements for the year ended June 30, 2024
+ are as follows:
+
+ June 30, June 30,
+ 2024 2023
+ ------(Rs. in '000)------
+
+ Total Assets 48,772,185 49,544,242
+
+ Total Liabilities 21,800,507 22,062,852
+
+ Revenues 22,319,082 20,199,555
+
+ (Loss) after tax (509,712) (586,306)
+
+ Accumulated Profit up to June 30 3,197,283 3,264,738
+
+
+46 ANNUAL REPORT 2024
+----
+Notes to the Financial Statements
+ For The Year Ended June 30, 2024
+
+ Note June 30, June 30,
+ 2024 2023
+ ------(Rs. in '000)------
+ 8 SHORT TERM LOAN TO AN ASSOCIATED
+ UNDERTAKING - Considered good
+
+ Dewan Automotive Engineering Limited 8.1 - 154,879
+ - 154,879
+
+ 8.1 The Company has charged mark-up on loan to associated undertaking @1% above 3 months
+ KIBOR. At the end of the year, this loan carried mark-up at the rate of 20.24% (2023:23.91%)
+ per annum. The loan has been recovered during the year under consideration.
+
+ 8.2 The maximum aggregate amount of loan at the end of any month during the year was Rs.
+ 154.879 Million (2023: Rs.154.879 Million).
+
+ 9 ADVANCES, DEPOSITS, PREPAYMENTS AND June 30, June 30,
+ OTHER RECEIVABLES 2024 2023
+ ------(Rs. in '000)------
+ Advances - Considered good
+
+ Suppliers and contractors
+
+ Considered good 9.1 61,215 24,714
+ Considered doubtful 181,467 181,467
+ 181,467 181,467
+ Less: Provision for doubtful advances (181,467) (181,467)
+ 61,214 24,714
+ Employees 9.4 3,168 3,168
+ Sales tax 66,333 4,608
+ 130,715 32,490
+ Deposits
+ Margin against letters of guarantees 9.5 2,050 2,050
+ Others 11,511 11,511
+ 13,560 13,561
+
+ Other receivables
+ Mark-up on loan to associated undertaking (note 8 & 9.2) 892,449 861,692
+ Others 1 1
+ 892,450 861,693
+ 1,036,725 907,744
+
+ 9.1 It includes Adavance to related party against purchase amounting Rs.11.590 (2023:
+ Rs. 6.728) million
+
+ 9.2 The maximum aggregate amount receivable from Related Party at the end of any month
+ during the year was Rs. 892.449 Million (2023: Rs. 861,693 Million).
+
+ 9.3 The age analysis of receivable from related party as follows.
+
+48 ANNUAL REPORT 2024
+----
+Notes to the Financial Statements
+ For The Year Ended June 30, 2024
+
+ 11.1 One of the Company's current account had been blocked by the bank and the Company
+ had gone into litigation against this action of the bank demanding release of the blocked
+ amount. The matter is pending in the Banking Court. Further, confirmation from most of the
+ banks have not been received as the company is in litigation with banks. Further one Other
+ bank Adjusted the Bank Balance with the Loan amount recoverable.
+
+
+
+ 12. ISSUED, SUBSCRIBED AND PAID-UP-CAPITAL
+ June 30, June 30,
+ 2024 2023 2024 2023
+ (No of Shares in 000) ------(Rs. in '000)------
+
+ 135,065 135,065 Ordinary shares of Rs.10/- each fully paid in cash 1,350,651 1,350,651
+
+ 3,670 3,670 Ordinary shares of Rs.10/- each, issued as fully
+ paid bonus shares 36,702 36,702
+ 138,735 138,735 1,387,353 1,387,353
+
+
+
+ 12.1 13,650,000 (2023: 13,650,000) shares are held by related party (Dewan Sugar Mills
+ Limited).
+
+ 12.2 Voting rights, board selection, right of first refusal, block voting and other shareholders'
+ rights are in proportion to the shareholding.
+
+
+
+ June 30, June 30,
+ Note
+ 2024 2023
+ 13 LONG TERM LOANS - secured ------(Rs. in '000)------
+
+ From banking companies and other financial institutions
+
+ Term Finance - I 13.1 71,429 71,429
+ Term Finance - II 13.2 90,000 90,000
+ Term Finance - III 13.3 62,500 62,500
+ Term Finance - IV 13.4 110,000 110,000
+ Term Finance - V 13.5 63,000 63,000
+ Term Finance - VI 13.6 700,000 700,000
+ 1,096,929 1,096,929
+
+ 1,096,929 1,096,929
+ Less:- Current portion shown under current liabilities 13.7 (1,096,929) (1,096,929)
+ - -
+
+
+
+
+50 ANNUAL REPORT 2024
+----
+Notes to the Financial Statements
+For The Year Ended June 30, 2024
+ Note June 30, June 30,
+ 2024 2023
+ ------(Rs. in '000)------
+16 SHORT TERM LOAN FROM RELATED PARTIES
+
+ Sponsor Loan
+ Balance at beginning of the year 469,022 293,063
+ Add: Received during the year 136,090 175,959
+ 605,112 469,022
+
+ Related party
+ Associated company 1,091,073 -
+ 1,696,185 469,022
+
+ 16.1 These represent unsecured interest free loans obtained from Sponsor and associated company
+ for the purpose of working capital requirements and are payable on demand. Subsequent
+ to the year end, members of the company have approved conversion of loans to the extent
+ of Rs.1.612 billion into equity of the company. The relevant formalities for the purpose are
+ in progress.
+
+17 TRADE AND OTHER PAYABLES
+
+ Creditors
+ Trade creditors 108,415 55,321
+
+ Advances from customers 17.1 181,113 19,323
+ Accrued liabilities
+ Accrued expenses 17.2 383,277 367,025
+
+ Sales tax payable 201 87
+ 673,006 441,756
+
+ 17.1 These represent advances received from customers and dealers in respect of sale of vehicles
+ and includes Rs.15.00 million (2023: NIL) from associated company in respect of toll
+ manufacturing.
+
+ 17.2 This includes Rs. 362.883 (2023: Rs. 347.591) million inrespect of final Settlement of
+ Employees which terminated / resigned when the closed production.
+
+ 17.3 The investments by the provident fund in collective investment schemes, have been made
+ in accordance with the conditions specifed in section 218 of the Companies Act, 2017 and
+ rules specified thereunder.
+
+18 UNCLAIMED DIVIDEND
+
+ As per the provision of Section -242 of the Companies Act, 2017 and directives of the Securities
+ and Exchange Commission of Pakistan vide circular no. 18 dated 01 August, 2017, cash dividend
+ will only be paid through electronic mode directly in the bank accounts of shareholders, accordingly
+ this unpaid dividend pertains to those shareholders who did not provide their valid bank accounts
+ details.
+
+
+ ANNUAL REPORT 2024 53
+----
+Notes to the Financial Statements
+For The Year Ended June 30, 2024
+
+ 20.3 Letter of guarantees issued by the banks amounting to Rs. 250.336 (2023: Rs. 250.336)
+ million.
+
+ 20.4 In respect of liabilities towards banks / financial institutions disclosed in note 13 and 19
+ to the financial statements, the banks /financial institutions have filed suits in Honorable
+ High Court of Sindh at Karachi for recovery of their liabilities through attachment and sale
+ of Companys hypothecated / mortgaged properties. The aggregate amount of suits is Rs.
+ 6.884 billion.
+
+ The management has disputed the claim and is strongly contesting the cases. The management
+ has filed counter claims alleging that the banks claims are highly exaggerated as they have
+ charged markup on markup and other levies higher than the rate of markup agreed and
+ other charges in violation of the rules of State Bank of Pakistan and all other applicable
+ laws of Pakistan. The management is hopeful that the decision will be in favor of the company
+ and the base less suits shall be rejected by the concerned courts. Since all the cases are
+ pending before Honorable Courts therefore the ultimate outcome cannot be established at
+ this stage.
+
+ Commitments
+
+ 20.5 Capital expenditure commitments outstanding amounts to Rs. Nil (2023: Nil ).
+
+ 20.6 Commitments in respect of letters of credit other than for capital expenditure amounts to
+ Rs. Nil (2023: Nil).
+
+21 COST OF SALES
+
+ Manufacturing Trading Total
+ Note 2024 2023 2024 2023 2024 2023
+
+ ------------------------------------ Rs. in '000' ------------------------------------
+Sales 11,897 - 83 212 11,980 212
+ Sales tax 1,815 - 12 32 1,827 32
+ Commission and discounts 200 - - - 200 -
+ 2,015 - 12 32 2,027 32
+
+Net sales 9,882 - 71 180 9,953 180
+
+Cost of sales
+ Opening stock-Finished Goods 2,218 2,218 25,563 25,705 27,781 27,923
+ Cost of goods manufactured 21.3 762,452 141,286 - - 762,452 141,286
+ Closing stock- finished Goods (471,878) (2,218) (25,521) (25,563) (497,399) (27,781)
+ 292,791 141,286 42 142 292,833 141,428
+Gross (loss) / profit (282,909) (141,286) 29 38 (282,880) (141,248)
+
+ Marketing & Distribution Expenses 22 106,673 14,787 - - 106,673 14,787
+ Administration And General Expenses 23 38,093 25,477 - - 38,093 25,477
+ 144,766 40,264 - - 144,766 40,264
+Operating (Loss) (427,675) (181,550) 29 38 (427,646) (181,512)
+
+
+
+ ANNUAL REPORT 2024 55
+----
+Notes to the Financial Statements
+For The Year Ended June 30, 2024
+
+
+ Note 2024 2023
+ ------(Rs. in '000)------
+27 TAXATION-NET
+
+ - for Current tax - -
+ - for Prior years tax - -
+ - -
+ Deferred tax - -
+ - -
+
+28 (LOSS) PER SHARE
+
+ 28.1 Basic/Diluted (loss) per share
+
+ Net (loss) for the year Rs. In thousand (457,847) (230,805)
+ Weighted average number of ordinary shares number in thousand 133,421 133,421
+ Basic/Diluted (loss) per share Rupee (3.43) (1.73)
+
+
+29 CASH AND CASH EQUIVALENTS
+
+ Cash and bank balances 144,862 138,710
+ Short term finances and Book overdraft (2,055,669) (1,978,024)
+ (1,910,807) (1,839,314)
+
+
+30 REMUNERATION OF CHIEF EXECUTIVE, DIRECTORS AND EXECUTIVES
+
+ The aggregate amount charged in the accounts for the remuneration to the Chief Executive,
+ Executive Directors and Executives are as follows:
+ 2024 2023
+ Chief Executive Chief Executive
+ Executive Director Executive Executive Director Executive
+ ------------------------------------ Rs. in '000' ------------------------------------
+
+ Managerial remuneration 3,094 - 21,592 3,094 - 13,860
+ House rent, utilities and other benefits 1,706 - 11,918 1,706 - 7,650
+ Retirement benefits 258 - 161 215 - 161
+ Medical - - - - - -
+ Leave passage / assistance - - - - - -
+ 5,058 - 33,671 5,015 - 21,671
+
+ No. of persons 1 - 12 1 - 9
+
+
+ 30.1 The Chief Executive and certain Executives of the Company are provided free use of
+ Company maintained cars.
+ ANNUAL REPORT 2024 59
+----
+Notes to the Financial Statements
+ For The Year Ended June 30, 2024
+
+
+ 31 TRANSACTIONS WITH ASSOCIATED UNDERTAKING / RELATED PARTIES
+
+ The related parties and associate undertaking comprise associated companies, staff retirement
+ funds, directors and key management personnel. Transactions with related parties and
+ associated undertaking, other than remuneration and benefits to key management personnel
+ disclosed in the respective notes, are as follows:
+ June 30, June 30,
+ 2024 2023
+ ------(Rs. in '000)------
+
+ Short term loan from sponsor / associate (Interest free) 1,227,163 175,959
+ Short term Loan recovered 154,879 -
+ Profit on short term loan to associated undertaking 30,757 31,679
+ Advance against Purchase 11,591 6,728
+ Provident Fund 579 619
+ Share of (loss) on equity investment (68,811) (79,151)
+ Purchases 85,295 -
+ Advance received for toll manufacturing 15,000 -
+
+
+ 31.1 The outstanding balance with related parties as at the year-end have been disclosed
+ in the respective notes to the Financial Statements.
+
+ 31.2 Details to compensation to the key management personnel have been disclosed in the
+ note 30 to the Financial Statements.
+
+ 31.3 Following are the related parties with whom the company had entered into transactions
+ or have arrangements/agreements in place.
+
+ Name of the Company Basis of % of
+ relationship shareholding
+
+ Dewan Automative Engineering Limited Common Directorship Nil
+ Dewan Cement Limited Common Directorship 13.50%
+ Dewan Mushtaq Trade Limited Common Directorship Nil
+ Dewan Motors (Private) Limited Common Directorship NIL
+ Eco-Green Motors Limited Common Directorship NIL
+
+ 32 PLANT CAPACITY AND PRODUCTION
+
+ Capacity of the plant on single shift basis is 10,000 (2023:10,000) units. Company resumed
+ its operations from the month of June 2024. Production during the year is 119 (2023: Nil)
+ units.
+
+
+
+60 ANNUAL REPORT 2024
+----
+Notes to the Financial Statements
+For The Year Ended June 30, 2024
+
+ 34.3.1 Currency risk
+
+ Currency risk is the risk that the fair value or future cash flows of a financial instrument will
+ fluctuate because of changes in foreign exchange rates. The company manages its currency
+ risk by close monitoring of currency markets. As per central bank regulations, As on June
+ 30, 2024 the company does not have any financial assets or financial Liabilities which are
+ denominated in foreign currencies.
+
+ 34.3.2 Interest rate risk
+
+ Interest / markup rate risk is the risk that the fair value or future cash flows of the financial
+ instruments will fluctuate because of changes in market interest / markup rates. Sensitivity
+ to interest / markup rate risk arises from mismatches of financial assets and financial
+ liabilities that mature or reprice in a given period. The company manages this mismatches
+ through risk management strategies where significants changes in gap position can be
+ adjusted. The company exposed to interest / markup rate risk in respect of the following
+
+
+
+ Interest / Markup bearing Non-Interest / Markup bearing Total
+ Interest/ Maturity upto Maturity after Maturity upto Maturity after June 30,
+ mark-up rate one year one year Sub-total one year one year Sub-total 2024
+ % -------------------------------------------------------(Rupees in 000)-------------------------------------------------------
+
+34.1.1 ON-STATEMENT OF FINANCIAL POSITION FINANCIAL INSTRUMENTS
+
+ June 30, 2024
+
+ FINANCIAL ASSETS
+ Trade debts - - - 672 - 672 672
+ Loans to associated undertakings - - - - - - -
+ Advances, deposits and other receivables - - - 909,178 - 909,178 909,178
+ Investment - - - 761,521 - 761,521 761,521
+ Cash and bank balances - - - 144,862 - 144,862 144,862
+ - - - 1,816,233 - 1,816,233 1,816,233
+
+ FINANCIAL LIABILITIES
+ Long term loans 14.51-16.01 1,096,929 - 1,096,929 - - - 1,096,929
+ Long term deposits - - - - 16,800 16,800 16,800
+ Trade and other payables - - - 673,006 - 673,006 673,006
+ Short term finances 8.74-20.00 4,095,913 - 4,095,913 77,645 - 77,645 4,173,558
+ 5,192,842 - 5,192,842 750,651 16,800 767,451 5,960,293
+
+ OFF-STATEMENT OF FINANCIAL POSITION FINANCIAL INSTRUMENTS
+ Commitment in respect of letters of credit - - - - - - -
+ Outstanding bank guarantee - - - 250,336 - 250,336 250,336
+ - - - 250,336 - 250,336 250,336
+
+
+
+
+ ANNUAL REPORT 2024 63
+----
+Notes to the Financial Statements
+ For The Year Ended June 30, 2024
+
+
+ Interest / Markup bearing Non-Interest / Markup bearing Total
+ Interest/ Maturity upto Maturity after Maturity upto Maturity after June 30,
+ mark-up rate one year one year Sub-total one year one year Sub-total 2023
+ % -------------------------------------------------------(Rupees in 000)-------------------------------------------------------
+ ON-STATEMENT OF FINANCIAL POSITION FINANCIAL INSTRUMENTS
+
+ June 30, 2023
+
+ FINANCIAL ASSETS
+ Trade debts - - - 672 - 672 672
+ Loans to associated undertakings 20.42% 154,879 - 154,879 - - - 154,879
+ Advances, deposits and other receivables - - - 878,422 - 878,422 878,422
+ Investment - - - 830,332 - 830,332 830,332
+ Cash and bank balances - - - 138,710 - 138,710 138,710
+ 154,879 - 154,879 1,848,136 - 1,848,136 2,003,015
+
+ FINANCIAL LIABILITIES
+ Long term loans 14.51-16.01 1,096,929 - 1,096,929 - - - 1,096,929
+ Long term deposits - - - - 11,700 11,700 11,700
+ Trade and other payables - - - 441,669 - 441,669 441,669
+ Short term finances 8.74-20.00 4,095,913 - 4,095,913 - - - 4,095,913
+ 5,192,842 - 5,192,842 441,669 11,700 453,369 5,646,211
+
+ OFF-STATEMENT OF FINANCIAL POSITION FINANCIAL INSTRUMENTS
+ Commitment in respect of letters of credit - - - - - - -
+ Outstanding bank guarantee - - - 250,336 - 250,336 250,336
+ - - - 250,336 - 250,336 250,336
+
+
+
+ 34.3.3 Fair value of financial instruments
+
+ Fair value is an amount for which an assets could be exchanged, or a liability settled,
+ between knowledgeable willing parties in arm's length transaction. Consequently,
+ differences may arise between the carrying value and the fair value estimates.
+
+ As at the reporting date the fair value of all financial assets and liabilities are estimated
+ to approximate their carrying values.
+
+ 35 Capital risk management
+
+ The Companys objective when managing capital are to safeguard the Companys ability
+ to continue as a going concern in order to provide returns for shareholders and benefits for
+ other stakeholders and to maintain an optimal capital structure to reduce the cost of capital.
+ In order to maintain or adjust the capital structure the Company may adjust the amount of
+ dividends paid to shareholders, issue new shares and take other measures commensuration
+ to the circumstances.
+
+
+64 ANNUAL REPORT 2024
+----
+Form 34
+PATTERN OF SHAREHOLDING UNDER REGULATION
+37(XX)(I) OF THE CODE OF CORPORATE GOVERNANCE
+AS AT JUNE 30, 2024
+
+5. Categories of Shareholders Number of Number of Percentage of
+ Shareholders Shares held Shareholding
+
+ Directors, CEO, their Spouses & Minor Children
+ Mr. Aziz-ul-Haq 1 500 0.00%
+ Mr. Waseem-ul-Haque Ansari 1 500 0.00%
+ Mr. Ghazanfar Baber Siddiqi 1 500 0.00%
+ Mrs. Nida Jamil 1 500 0.00%
+ Mr. Abdul Basit 1 500 0.00%
+ Mr. Mehmood-ul-Hassan Asghar 1 500 0.00%
+ Mr. Muhammad Hanif Greman (Nominee Dirctor By DSML) - - 0.00%
+
+ Associated Companies
+ Dewan Sugar Mills Limited 1 13,650,000 9.84%
+
+ NIT and ICP - - 0.00%
+
+ Executives - - 0.00%
+
+ Banks, Development Financial Institutions,
+ Non-Banking Finance Companies 3 79,500 0.06%
+
+ Insurance Companies - - 0.00%
+
+ Modarabas and Mutual Funds 1 125 0.00%
+
+ General Public
+ a. Local 6,995 115,168,183 83.01%
+ b. Foreign 4 22,500 0.02%
+
+ Others (Joint Stock Companies, Brokrage Houses,
+ Employees Funds & Trustees) 64 9,811,934 7.07%
+
+ TOTAL 7,074 138,735,242 100.00%
+
+
+SHAREHOLDERS HOLDING FIVE PERCENT OT MORE VOTING RIGHTS
+
+ Categories of Shareholders Number of Number of Percentage of
+ Shareholders Shares held Shareholding
+
+
+
+ Dewan Muhammad Yousuf Farooqui 2 63,414,268 45.71%
+ Dewan Sugar Mills Limited 1 13,650,000 9.84%
+
+
+DETAILS OF TRADING IN THE SHARES OF THE COMPANY BY DIRECTORS, CEO, CFO, COMPANY SECRETARY, THEIR
+SPOUSES AND MINOR CHILDREN
+
+During the year under review, none of the CEO, CFO, Directors, Company Secretary, their spouses and minor children have traded
+in the shares of the Company.
+
+
+
+
+ ANNUAL REPORT 2024 67

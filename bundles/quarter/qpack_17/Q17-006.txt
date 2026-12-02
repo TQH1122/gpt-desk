@@ -1,0 +1,30 @@
+Label: Q17-006
+
+FILE r.pdf pages=180 ocr=False consolidated_statements=True
+===== PLC page 100 =====
+   INDUS DYEING & MANUFACTURING COMPANY LIMITED
+   CONSOLIDATED STATEMENT OF PROFIT OR LOSS
+   FOR THE YEAR ENDED JUNE 30, 2026
+   2026   2025
+   Note ------------ (Rupees in '000) ------------
+Revenue   29   112,895,771   106,623,158
+Directly attributable cost for generating revenue   30   (102,037,405)   (98,971,941)
+Gross profit   10,858,366   7,651,217
+Other income   31   2,102,602   896,096
+Distribution cost   32   (1,662,359)   (1,711,856)
+Administrative expenses   33   (1,387,551)   (1,553,467)
+Provision against expected credit loss   12.3   (109,763)   (24,976)
+Other operating expenses   34   (314,838)   (177,548)
+Finance cost   35   (4,458,579)   (3,970,100)
+   (7,933,090)   (7,437,947)
+Share of profit from associate - net of tax   7.1   4,390   9,434
+Profit before levies and taxation   5,032,268   1,118,800
+Levies   36   (799,396)   (1,175,194)
+Profit / (loss) before taxation   4,232,872   (56,394)
+Taxation   37   (1,475,493)   631,741
+Profit for the year   2,757,379   575,347
+   --------------- (Rupees) ---------------
+Earnings per share - basic and diluted   38   50.85   10.61
+The annexed notes from 1 to 52 form an integral part of these consolidated financial statements.
+   99   Annual Report 2026
+

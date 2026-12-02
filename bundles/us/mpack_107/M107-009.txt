@@ -1,0 +1,12 @@
+Label: M107-009
+Company: Tempus Ai, Inc. (TEM)
+Filed: 2026-12-01 (statement to investors)
+
+CHICAGO, December 1, 2026 — Tempus AI, Inc. (NASDAQ: TEM) today announced it has completed its acquisition of Personalis, Inc.
+(formerly NASDAQ: PSNL), a recognized leader in tumor-informed minimal residual disease (MRD) testing.
+November 2023, through which Tempus invested in Personalis and commercialized the company’s NeXT Personal ® MRD test, the acquisition brings together Tempus’ multimodal data platform, AI capabilities and precision oncology portfolio with Personalis’ best in class tumor-informed MRD technology. Together, the combined capabilities will expand patient access to longitudinal monitoring, drive biomarker discovery and improve personalized cancer care.
+“We are entering an era where precision oncology doesn’t stop at initial diagnosis, but follows the patient continuously over time,” said Eric Lefkofsky, founder and CEO of Tempus. “Combining Personalis’ industry-leading, tumor-informed MRD capabilities with our AI-enabled platform and commercial scale builds on our leadership across oncology diagnostics, and uniquely positions us to make longitudinal monitoring a standard of care for millions of patients.”
+Tempus announced on July 20, 2026, that it had reached an agreement to acquire Personalis for a total enterprise value of approximately $1.5 billion, net of Tempus’ existing ownership interest. At closing, Tempus paid Personalis shareholders approximately $600 million in cash and issued approximately $900 million worth of Tempus’ Class A common stock to such shareholders. To fund the cash consideration, in part, Tempus also entered into a new credit agreement with funds managed by Ares Capital Corporation.
+Tempus is making precision medicine a reality by unlocking a more complete view of patients, supporting better clinical decision making, accelerating better medicines and improving care through the power of connected AI, diagnostics and workflows. With one of the world’s largest libraries of de-identified multimodal data, Tempus has created an intelligent ecosystem that continuously turns data into actionable insights, helping ensure that every patient benefits from the treatment of those who came before.
+For more information, visit tempus.com and follow Tempus on LinkedIn , Instagram , and X .
+“could,” “estimate,” “expect,” “going to,” “intend,” “may,” “plan,” “potential,” “predict,” “project,” “should,”

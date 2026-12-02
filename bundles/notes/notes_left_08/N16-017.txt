@@ -1,0 +1,735 @@
+Label: N16-017
+Company: Crescent Fibres Limited
+Report year (YEAR): 2026
+
+CONTENTS
+
+COMPANY INFORMATION 2
+
+
+NOTICE OF ANNUAL GENERAL MEETING 3
+
+
+MISSION STATEMENT 5
+
+
+CHAIRMAN’S REVIEW 6
+
+
+DIRECTORS’ REPORT 7
+
+
+REVIEW REPORT ON CODE OF CORPORATE GOVERNANCE 13
+
+
+STATEMENT OF COMPLIANCE-CODE OF CORPORATE GOVERNANCE 14
+
+
+FINANCIAL SUMMARY 17
+
+
+AUDITORS REPORT 18
+
+
+STATEMENT OF FINANCIAL POSITION 23
+
+
+STATEMENT OF PROFIT OR LOSS 24
+
+
+STATEMENT OF COMPREHENSIVE INCOME 25
+
+
+STATEMENT OF CASH FLOWS 26
+
+
+STATEMENT OF CHANGES IN EQUITY 27
+
+
+NOTES TO FINANCIAL STATEMENT 28
+
+
+PATTERN OF SHAREHOLDING 67
+ Annual Report 2026
+
+
+
+
+PROXY FORM
+
+
+BALLOT PAPER
+----
+GENDER PAY GAP STATEMENT
+The Company does not discriminate on the basis of gender; compensation is provided according to the type of employment contra ct.
+
+FUTURE OUTLOOK
+The year under review remained very challenging for the textile industry. The IMF's July 2026 World Economic Outlook Update
+projects global growth of 3.0 percent in 2026 and 3.4 percent in 2027, with energy-price shocks arising from geopolitical conflict and
+persistent inflation identified as key risks. Subdued external demand will continue to weigh on the industry.
+
+The Pakistani economy remains fragile, characterized by high deficits, a low tax base, high external indebtedness and exorbitant
+energy prices. After easing in the previous year, headline inflation has risen back above 11%, and the State Bank of Pakistan has held
+the policy rate at 11.5%, limiting further relief on financing costs. The textile industry faces other challenges, including the high cost
+of doing business, the burden of minimum taxes on turnover, exchange rate and commodity market volatility, low domestic cotto n
+yield and quality, and supply chain issues. Without a regionally competitive energy tariff, Pakistan's textile sector will continue to
+suffer. In light of the global economic scenario and Pakistan's own challenges, we expect the next year to be a difficult one for the
+textile industry.
+
+Cognizant of the negative outlook, the Management will continue to rely on sound, low-risk decision-making to protect the interests of
+the shareholders. With production now consolidated at Unit 2, the disposal of Unit 1 machinery completed after the year end, and Unit
+2 operating partially on solar power, the Company enters the new year with a leaner cost base and lower debt.
+
+Management's priorities are to improve capacity utilisation, further reduce energy and financing costs, strengthen collection of
+receivables and improve liquidity.
+CORPORATE GOVERNANCE & FINANCIAL REPORTING FRAMEWORK
+Under rules framed by the regulatory authorities, the Management is required to include the following statements relating to Corporate
+Governance and Financial Reporting Framework in the Director's Report:
+ ? The financial statements prepared by the Management present fairly its state of affairs, the results of its operations, cash
+ flows and changes in equity.
+ ? Proper books of account have been maintained.
+ ? Appropriate accounting policies have been consistently applied in the preparation of financial statements and accounting
+ estimates are based on reasonable and prudent judgment.
+ ? International Accounting Standards, as applicable in Pakistan, have been followed in the preparation of financial statements,
+ and any departure thereon has been disclosed.
+ ? The system of internal control adopted by the Management is sound in design, and every effort is made to ensure its
+ effective implementation.
+ ? There are no significant doubts with regard to the Company's ability to continue as a going concern.
+ ? Key financial and operating data for the last six years has been included elsewhere in the annual report.
+ ? There has been no significant departure from the best practices of corporate governance, as detailed in the listing regulations.
+ ? All details regarding taxes and levies are disclosed in the financial statements and notes annexed to the audited accounts.
+ ? The value of investments of the provident fund based on audited accounts for the Year Ended June 30, 2026 was
+ Rs. 126,035,420.
+ ? During the year, details of shares purchases by directors CEO, CFO, Company Secretary and their spouses and minor
+ children were as follow:
+ Sr. No. Name Sale Purchase
+ 1. MR. MANSOOR RIAZ (DIRECTOR) - 10,436
+
+AUDITORS
+The present auditors, BDO Ebrahim & Co. retire, and being eligible, have offered themselves for re-appointment. The Audit
+Committee has recommended the re-appointment of BDO Ebrahim & Co Chartered Accountants as auditors for the next year.
+
+APPRECIATION
+The Management expresses appreciation for the hard work and devotion of its workers and the invaluable advice and support of the
+Company's Directors, shareholders, and bankers.
+ Annual Report 2026
+
+
+
+
+ IMRAN MAQBOOL HANYA MAQBOOL
+ Chief Executive Officer Director
+ Dated: October 06, 2026
+
+ 09
+----
+STATEMENT OF FINANCIAL POSITION
+ AS AT JUNE 30, 2026
+ 2026 2025
+ASSETS Note Rupees Rupees
+ NON-CURRENT ASSETS
+ Property, plant and equipment 6 2,255,306,806 1,675,703,701
+ Intangible assets 7 1,886,156 4,067,604
+ Investment Property 8 2,547,608,625 -
+ Long term investments 9 216,885,774 113,598,582
+ Long term deposits 10 52,271,313 53,935,313
+ 5,073,958,674 1,847,305,200
+ CURRENT ASSETS
+ Stores, spares and loose tools 11 57,579,912 82,422,079
+ Stock-in-trade 12 123,019,240 304,352,186
+ Trade debts 13 334,392,165 892,963,580
+ Loans and advances 14 34,167,090 23,383,893
+ Short term deposits 15 9,947,363 9,947,363
+ Other receivables 1,782,843 2,200,496
+ Short term investments 16 82,334,728 26,556,772
+ Tax refunds due from Government 17 135,796,128 147,283,550
+ Advance income tax 80,916,185 84,902,262
+ Cash and bank balances 18 20,716,993 41,943,574
+ 880,652,647 1,615,955,755
+ Assets classified as held for sale 19 137,772,500 2,538,897,200
+TOTAL ASSETS 6,092,383,821 6,002,158,155
+EQUITY AND LIABILITIES
+ SHARE CAPITAL AND RESERVES
+ Authorised share capital
+ 15,000,000 (2025: 15,000,000) ordinary shares of Rs. 10/- each 150,000,000 150,000,000
+ Issued, subscribed and paid up capital 20 124,178,760 124,178,760
+ Capital reserves
+ Surplus on revaluation of property 2,848,447,691 1,996,280,568
+
+ Unrealized gain on investment classified as fair value through other comprehensive income 185,093,266 78,059,963
+ 3,033,540,957 2,074,340,531
+ Revenue reserves
+ Unappropriated profit 462,455,511 1,023,042,689
+ 3,620,175,228 3,221,561,980
+ NON-CURRENT LIABILITIES
+ Long term financing 21 258,326,021 360,696,164
+ Lease liabilities 22 81,683,735 105,378,852
+ Deferred government grant 23 61,578,318 79,573,094
+ GIDC payable 24 - -
+ Deferred taxation 25 - 30,046,735
+ 401,588,074 575,694,845
+ CURRENT LIABILITIES
+ Trade and other payables 26 1,638,528,690 1,557,256,069
+ Interest and mark-up accrued 27 22,852,357 43,014,140
+ Short-term borrowings 28 260,892,286 408,967,875
+ Current portion of long term liabilities 29 145,309,625 192,625,685
+ Unclaimed dividend 30 3,037,561 3,037,561
+ 2,070,620,519 2,204,901,330
+TOTAL EQUITY AND LIABILITIES 6,092,383,821 6,002,158,155
+ Annual Report 2026
+
+
+
+
+CONTINGENCIES AND COMMITMENTS 31
+The annexed notes from 1 to 54 form an integral part of these financial statements.
+
+
+
+
+ IMRAN MAQBOOL HANYA MAQBOOL KAMRAN RASHEED
+ Chief Executive Officer Director Chief Financial Officer
+
+ 23
+----
+NOTES TO THE FINANCIAL STATEMENT
+ FOR THE YEAR ENDED JUNE 30, 2026
+ 1 STATUS AND NATURE OF BUSINESS
+ 1.1 Crescent Fibers Limited ("the Company") was incorporated in Pakistan on August 06, 1977
+ under the repealed Companies Act, 1913, repealed Companies Ordinance, 1984 (now the
+ Companies Act, 2017) as a public limited company. The Company's shares are listed on the
+ Pakistan Stock Exchange. The principal business of the Company is to manufacture and sale of
+ yarn.
+ 1.2 During the year, the Company incurred a gross loss resulting in a net loss before tax amounting
+ to Rs. 610.535 million (2025: Rs. 798.083 million). As of the reporting date the Company's
+ current liabilities exceeded its current assets by Rs. 1,189.567 million.
+
+ The Company faced challenges arising from macroeconomic conditions and political
+ uncertainties. We were informed that these challenges include high inflation, exorbitant energy
+ cost, depressed economic conditions and competitive environment. These unprecedented
+ external factors have led to reduced demand and capacity utilization resulting in slow down of
+ productions activities and decrease in sales. During the year the company has approved the sale
+ of plant and machinery of Nooriabad Unit and such assets have been classified as Asset held
+ for sale.
+ The management has devised strategies to navigate these challenges and lowering operational
+ expenses by transitioning Unit 2 operations to a solar power system to reduce fuel and energy
+ costs. Despite the challenges the management believes that overall textile sector is
+ experiencing a recessionary phase, that, it believes will improve in the near future.
+ 2 GEOGRAPHICAL LOCATION AND ADDRESSES OF BUSINESS UNITS
+ Geographical locations and addresses of all the business units are as under:
+ Locations
+ Karachi, Head Office
+ Office no. 7th Floor, Lakson Square Building No. 3, Sarwar Shaheed Road, Karachi, Pakistan.
+ Lahore, Registered Office
+ 104 Shadman 1, Lahore, Pakistan.
+ Nooriabad
+ B-123, Road no. D-7, Nooriabad SITE, District Jamshoro.
+ Bhikhi
+ 17-KM, Faisalabad Road, Bhikhi, District Sheikhupura in the Province of Punjab.
+ Faisalabad
+ New Lahore Road, Nishatabad, Faisalabad.
+ 3 BASIS OF PREPARATION
+
+ 3.1 Statement of compliance
+ These financial statements have been prepared in accordance with the accounting and reporting
+ standards as applicable in Pakistan. The Accounting and reporting standards applicable in
+ Annual Report 2026
+
+
+
+
+ Pakistan comprise of :
+ - IFRS Accounting Standards issued by the International Accounting Standards Board (IASB)
+ as notified under the Companies Act, 2017; and
+ - Provisions of, directives and notifications issued under the Companies Act, 2017.
+ Where provisions of, directives and notifiactions issued under the Companies Act, 2017 differ
+ from the IFRS Accounting Standards, the provisions of, directives and notifications issued
+ under the Companies Act, 2017 have been followed.
+
+
+28
+----
+2026 2025
+ Note Rupees Rupees
+
+ Unabsorbed tax depreciation (93,933,750) (119,659,870)
+ Unused tax losses (344,015,800) (165,481,360)
+ 26.1.1 (395,680,902) (164,671,471)
+ Unrecognized deferred tax asset 395,680,902 194,718,206
+ - 30,046,735
+ 26.1.1 As at June 30, 2026, the Company has a net deferred tax asset on deductible temporary
+ differences amounting to Rs. 395.68 million. However, due to unavailaibility of future taxable
+ profits, the companys has not recognised the deferred tax asset amounting to Rs. 395.68
+ million.
+ 26 TRADE AND OTHER PAYABLES
+ Creditors 26.1 437,065,329 414,196,103
+ Accrued liabilities 609,848,507 604,092,463
+ Contractual liability 27.2 81,187,978 66,507,019
+ Payable to provident fund 6,390,999 4,492,598
+ Due to related party 27.3 140,005,246 100,844,889
+ Withholding tax payable 26,174,707 16,112,873
+ Workers' Welfare Fund 46,079,959 46,079,959
+ Provision for default surcharge 1,137,423 1,137,423
+ GIDC payable 229,778,482 229,778,482
+ Minimum tax - levy 48,416,882 54,824,010
+ Other liabilities 12,443,178 19,190,250
+ 1,638,528,690 1,557,256,069
+ 26.1 This includes balance amounting to Rs. 25.223 million (2025: Rs.19.121 million) due to an
+ associated company.
+ 27.2 The contract liabilities primarily relate to the advance consideration received from customers
+ for future sales as per the Company's policy, for which revenue is recognised at a point in
+ time. Revenue recognized from contract liabilities during the year amounted to Rs. 8.64
+ million (2025: Rs. 13.29 million).
+ 27.3 This includes due to Chief Executive Officer, Directors and other related party amounting to
+ Rs. 69.837 million (2025: 40.828 million), Rs. 56.455 million (2025: Rs.22.126 million) and
+ Rs. 13.713 million (2025: 37.891 million) respectively. These balances do not carry any
+ interest and are repayable on demand.
+ 2026 2025
+ Note Rupees Rupees
+ 27 INTEREST AND MARK-UP ACCRUED
+ Interest and markup accrued on:
+ Long-term financing from banks
+ With conventional bank 11,825,616 17,517,129
+ Short-term borrowings from Banks
+ Islamic bank 4,079,653 5,287,319
+ Conventional bank 6,947,088 20,209,692
+ 11,026,741 25,497,011
+ 22,852,357 43,014,140
+
+ 28 SHORT-TERM BORROWINGS
+ Annual Report 2026
+
+
+
+
+ Secured
+ Islamic
+ National Bank of Pakistan 28.1 55,000,000 75,000,000
+ Conventional
+ MCB Bank Limited 28.2 - 98,055,000
+ JS Bank Limited 28.3 205,892,286 235,912,875
+ 260,892,286 408,967,875
+
+
+50
+----
+28.1 This facility has been obtained from National bank of Pakistan for the purpose of meeting the
+ working capital requirements of the company. The aggregate facilities under mark-up
+ arrangements amounted to Rs. 55 million (2025: Rs. 75 million). The rate of mark up on this
+ finance facilitiy is 1 month KIBOR plus 1.75% spread per annum (2025: 1 month KIBOR plus
+ 1.75% spread per annum) and is payable quarterly. It is secured against all present and future
+ current assets of the company, including but not limited to stock-in-trade, trade deposits, cash
+ and all other assets which are/or may be treated as current assets of the company.
+
+28.2 This facility was obtained from MCB Bank Limited for the purpose of meeting the working
+ capital requirements of the company. The aggregate facilities under mark-up arrangements
+ amounted to Rs. Nil (2025: Rs. 98.055 million). The rate of mark up on this finance facilitiy is
+ 1 month KIBOR plus 1.25% spread per annum (2025: 1 month KIBOR plus 1.25% spread per
+ annum) and is payable quarterly. It is secured against first pari passu charge of PKR 460
+ million over all present and future fixed assets of the company.
+28.3 This facility has been obtained from JS Bank Limited for the purpose of meeting the working
+ capital requirements of the company. The aggregate facilities under mark-up arrangements
+ amounted to Rs.205.90 million (2025: Rs. 235.90 million). The rate of mark up on this finance
+ facilitiy is 3 month KIBOR plus 1.25% spread per annum and is payable quarterly. It is
+ secured against lien over deposit in Roshan Digital Account (RDA) maintained with JS Bank
+ Limited and lien over Naya Pakistan Certificate (NPC) in the name of directors.
+ 2026 2025
+29 CURRENT PORTION OF LONG Note Rupees Rupees
+ TERM LIABILITIES
+
+ Long term financing 21 104,992,911 144,599,655
+ Lease liabilities 22 22,024,673 28,205,691
+ Deferred government grant 23 18,292,041 19,820,339
+ 145,309,625 192,625,685
+30 UNCLAIMED DIVIDEND
+
+ Unclaimed dividend 3,037,561 3,037,561
+31 CONTINGENCIES AND COMMITMENTS
+31.1 Contingencies
+ Crescent Cotton Mills Limited formerly (Crescent Sugar Mills and Distillery Limited) has
+ filed a case against the Company for an amount of Rs. 53.850 million (2025: 53.850 million)
+ on the basis of case documents filed. The Company has a recorded liability of Rs. 17.542
+ million (2025: 17.542 million) as the best estimate of amounts owed. No provision for the
+ difference amount has been made as management is of the view that the basis is frivolous and
+ in view of counter claims available with the Company, management is confident that the
+ balance amount shall not be payable.
+31.2 Commitments
+ Annual Report 2026
+
+
+
+
+ a) letter of credit against import of Machinery and Yarn amounting to Rs. 27.800 million (2025:
+ Rs. Nil) and Rs. 21.439 million (2025: Rs. Nil).
+
+ b) The guarantees have been issued by banking companies in normal course of business
+ amounting to Rs. 121.966 million (2025: Rs. 121.966 million).
+
+ 51
+----
+44 REMUNERATION OF CHIEF EXECUTIVE OFFICER, DIRECTORS AND
+ EXECUTIVES
+ The aggregate amounts charged in the financial statements for remuneration, including all
+ benefits to Chief Executive, Directors and Executives of the Company were as follows:
+ 2026 2025
+ Chief Executive Executive Chief Executive Executive
+ Executives Executives
+ Office r Direc tors Officer Directors
+
+ Rupees Rupees
+ Managerial remuneration 8,300,004 8,300,004 23,224,224 8,300,004 8,300,004 22,116,312
+ House rent 3,735,000 3,735,000 9,932,460 3,735,000 3,735,000 9,433,896
+ Company's contribution to Provident Fund Trust 830,000 830,000 2,322,428 830,000 830,000 2,211,637
+ Reimbursable expenses 628,035 1,620,666 1,390,800 628,035 1,620,666 1,274,400
+ Total 13,493,039 14,485,670 36,869,912 13,493,039 14,485,670 35,036,245
+ Number of persons 1 1 8 1 1 8
+
+ 44.1 The Chief Executive Officer, a Director and some executives are also provided with
+ Company's maintained cars.
+ 44.2 Aggregate amount charged in these financial statements in respect of Directors fee is Rs. 0.800
+ million (2025: Rs. 0.800 million).
+ 44.3 The current and corresponding year figures include remunerations of Company’s Executives
+ whose basic salary exceeds twelve hundred thousand rupees in a financial year.
+ 45 TRANSACTIONS AND BALANCES WITH RELATED PARTIES
+ Related parties of the company comprise the associated company, companies with common
+ directorship, retirement funds, directors and key management personnel. All the transactions
+ with related parties are entered into at agreed terms in the normal course of business as
+ approved by the Board of directors of the company. Detail of transactions with related parties
+ during the year, other than disclosed elsewhere in the financial statements, are as follows:
+ Nature of related party and Nature of Percentage of 2026 2025
+ relationship with the company transaction shareholding in Rupees Rupees
+ Associated companies / the company
+ undertaking
+
+ Premier Insurance Limited Insurance premium 0.24 26,829,641 30,904,837
+ Amil Exports (Pvt.) Limited Rent received Nil - 777,384
+ Retirement benefit plans
+ Employees' Provident Fund Contribution Nil 17,415,528 19,038,776
+
+ Key management personnels
+ Rent paid 24.58 4,380,000 4,380,000
+ Remunration and 22.63 63,176,151 63,014,955
+ other benefits
+ Annual Report 2026
+
+
+
+
+ Relationship with Company Nature of transaction 2026 2025
+ Rupees Rupees
+ 45.1 Year end balances
+ Premier Insurance Ltd. Trade and other payables 25,223,278 19,121,185
+ Retirement benefit plans Trade and other payables 6,390,999 4,492,598
+ Directors and close relative Trade and other payables 140,005,246 100,844,889
+
+
+56
+----
+45.2 Names of related parties, nature and basis of relationship
+a) Associated companies / undertakings
+ Amil Exports (Private) Limited (Common Directorship)
+ Crescent Essentials (Private) Limited (Common Directorship)
+ Premier Insurance Limited (Common Directorship)
+b) Board of Directors
+ Mrs. Naila Humayun Maqbool (Chairperson)
+ Mr. Imran Maqbool (Chief Executive Officer)
+ Mr. Humayun Maqbool (Executive Director)
+ Mr. Sheikh Muhammad Ali Asif (Independent Director)
+ Ms. Hanya Maqbool (Non-Executive Director)
+ Mr. Mansoor Riaz (Non-Executive Director)
+ Mr. Syed Rizwan Husain (Independent Director)
+c) Key Executives
+ Mr. Sajid Muneer (General Manager Sales and Marketing)
+ Mr. Kamran Rasheed (Chief Financial Officer)
+ Mr. Mohammad Nasarullah (Technical Director)
+45.3 All transactions with related parties have been carried out on commercial terms and
+ conditions.
+46 CAPACITY AND PRODUCTION
+ 2026 2025
+ Spinning units
+ Unit - I Unit - II Total Unit - I Unit - II Total
+ Number of spindles installed - 47,568 47,568 28,608 47,568 76,176
+ Number of spindles worked - 47,568 47,568 28,608 47,568 76,176
+ Number of shifts per day - 3 3 3 3 3
+ Installed capacity after conversion into 20/s
+ count - kgs - 18,428,662 18,428,662 11,083,232 18,428,662 29,511,894
+ Actual production of yarn after conversion
+ into 20/s count - kgs - 9,658,993 9,658,993 2,371,519 6,264,812 8,636,331
+46.1 The difference between installed and actual production capacity is due to general deteriorating
+ economic condition of country, less demand and competitive environment lead to under
+ utilization of capacity.
+47.2 The Board of Directors of the Company in its meeting held on February 27, 2026, resolved to
+ approve the sale of the entire plant, machinery and equipment of Spinning Unit-1 located at
+ Nooriabad.
+47 FINANCIAL INSTRUMENTS AND RELATED DISCLOSURES
+47.1 Financial risk management
+ The Board of Directors of the Company has the overall responsibility for the establishment
+ and over sight of the Company's risk management framework. The Company has exposure to
+ the following risks from its use of financial instruments:
+ Annual Report 2026
+
+
+
+
+ - Credit risk
+ - Liquidity risk
+ - Market risk
+ The Company finances its operations through equity, borrowings and management of working
+ capital with a view to maintaining an appropriate mix between various sources of finance to
+ minimize risk.
+
+ 57
+----
+2026 2025
+ Expected Credit Expected Credit
+ Gross Gross
+ Credit loss impaired Credit loss impaired
+ ---------------------------------------- Rupees ------------------------------------------
+
+
+ Current (not past due) 282,426,862 - No 211,600,327 - No
+ 1-30 days past due 958,289 1,429 No 75,289,488 524,437 No
+ 31-90 days past due 17,211,215 271,987 No 70,973,975 2,667,420 No
+ 90-180 days past due 12,242,650 448,804 No 394,044,523 35,970,284 No
+ 181-360 days past due 24,479,736 2,204,366 No 243,672,599 64,932,402 No
+ 360 above days past due 387,293,863 387,293,863 Yes 116,768,579 115,291,368 Yes
+ 724,612,614 390,220,449 1,112,349,491 219,385,911
+ Impaired assets
+ During the year, the Company has charged an allowance for expected credit loss on trade debts
+ amounting to Rs. 170.834 million (2025: Rs. 53.32 million).
+47.3 Liquidity risk
+ Liquidity risk is the risk that the Company will encounter difficulty in meeting its financial
+ obligations as they fall due. Liquidity risk arises because of the possibility that the Company
+ could be required to pay its liabilities earlier than expected or difficulty in raising funds to meet
+ commitments associated with financial liabilities as they fall due. The Company's approach to
+ managing liquidity is to ensure, as far as possible, that it will always have sufficient liquidity to
+ meet its liabilities when due, under both normal and stressed conditions, without incurring
+ unacceptable losses or risking damage to the Company's reputation. For the purpose the Company
+ has credit facilities available from banks and financial support from associated company. The
+ company liquidity risk category is as follows:
+ Following are the contractual maturities of undiscounted financial liabilities, including interest
+ payments (based on the remaining year to maturity):
+ Total contractual
+ Carrying amount Upto one year Two to five years Over five years
+ cash flows
+ Rupees
+ 2026
+ Long term financing 546,785,748 546,785,748 148,070,791 366,411,233 32,303,724
+ Lease liabilities 123,237,605 141,685,283 42,141,228 99,544,055 -
+ Trade and other payables 1,517,857,142 - - - -
+ Interest and markup accrued 22,852,357 103,545,237 42,411,374 60,080,139 1,053,724
+ Short-term borrowings 205,892,286 286,981,515 286,981,515 - -
+ 2,416,625,138 1,078,997,783 519,604,907 526,035,427 33,357,449
+
+ Contractual Cash
+ Carrying amount Upto one year Two to five years Over five years
+ Flows
+ Rupees
+ 2025
+ Long term financing 671,371,369 671,371,369 116,982,229 452,454,583 101,934,557
+ Lease liabilities 141,685,283 141,685,283 42,141,228 99,544,055 -
+ Trade and other payables 1,440,239,227 - - - -
+ Interest and markup accrued 43,014,140 171,419,289 55,050,118 109,071,356 7,297,815
+ Short-term borrowings 408,967,875 408,967,875 408,967,875 - -
+ 2,705,277,894 1,393,443,816 623,141,450 661,069,994 109,232,372
+
+ All financial liabilities of the Company are unsecured except as mentioned in note 22 and 30 to
+ the financial statements.
+ Annual Report 2026
+
+
+
+
+47.4 Market risk
+ Market risk is the risk that the value of the financial instrument may fluctuate as a result of
+ changes in market interest rates or the market price due to a change in credit rating of the issuer or
+ the instrument, change in market sentiments, speculative activities, supply and demand of
+ securities and liquidity in the market. Market risk comprises of currency risk, inherent rate risk
+ and other risk. The Company is exposed to currency risk, price risk and interest rate risk only.
+
+ 59
+----
+49 CAPITAL RISK MANAGEMENT
+ The objective of the Company when managing capital is to safeguard its ability to continue as a
+ going concern so that it can continue to provide returns for shareholders and benefits for other
+ stakeholders; and to maintain a strong capital base to support the sustained development of its
+ businesses.
+
+ The Company manages its capital structure by monitoring return on net assets and makes
+ adjustments to it in the light of changes in economic conditions. The company monitors capital
+ using a debt equity ratio, which is net debt divided by total capital plus net debt. Equity comprises
+ of share capital and reserve. the gearing ratios as at June 30, 2026 and June 30, 2025 are as
+ follows:
+ The debt-to-adjusted capital ratio at the end of the reporting period were as follows:
+
+ 2026 2025
+ Rupees Rupees
+
+ Total Borrowings (notes 21, 22, 28 & 29) 727,919,626 1,047,848,237
+ Less: Cash and bank balances (note 18) (20,716,993) (41,943,574)
+ Net debt 707,202,633 1,005,904,663
+ Total equity 771,727,537 1,225,284,412
+ Total capital 1,478,930,170 2,231,189,075
+ Gearing ratio 48% 45%
+
+ 2026 2025
+ No. of employees
+50 NUMBER OF EMPLOYEES
+ Number of employees as at June 30, 585 532
+ Average number of employees 595 726
+
+ 2026 2025
+ Note Rupees Rupees
+
+51 SHARIAH COMPLIANT DISCLOSURE
+ Statement of Financial Position
+ Shariah compliant
+ Sales 32 3,841,176,077 4,330,539,341
+ Short-term borrowing 28 55,000,000 75,000,000
+ Financial Charges 38 8,512,553 13,485,637
+ Mark-up accrued 27 4,079,653 5,287,319
+ Bank balances 18 155,599 1,354,907
+ Annual Report 2026
+
+
+
+
+ Non-Shariah complaint
+ Short-term borrowing 28 205,892,286 333,967,875
+ Financial Charges 38 125,935,249 185,973,868
+ Mark-up accrued 27 18,772,704 37,726,821
+ Bank balances 18 20,489,601 40,482,631
+
+
+
+ 65
+----
+PATTERN OF SHAREHOLDING
+ FORM 20
+ THE COMPANIES ACT, 2017
+ COMPANIES REGULATIONS, 2024
+ [Section 227(2)(f) and Regulation 30]
+ 1.1 Name of the Company CRESCENT FIBRES LIMITED
+
+ 2.1. Pattern of holding of the shares held by the shareholders as at June 30, 2026
+
+ 2.2 No. of Shareholdings Total shares
+ Percentage
+ Shareholders From To Held
+ 752 1 100 22,707 0.18
+ 445 101 500 100,042 0.81
+ 90 501 1,000 62,032 0.50
+ 119 1,001 5,000 222,771 1.79
+ 26 5,001 10,000 175,817 1.42
+ 9 10,001 15,000 113,645 0.92
+ 6 15,001 20,000 99,614 0.80
+ 8 20,001 25,000 175,699 1.41
+ 8 25,001 30,000 228,806 1.84
+ 2 30,001 35,000 65,838 0.53
+ 2 35,001 40,000 74,160 0.60
+ 3 40,001 45,000 127,500 1.03
+ 1 50,001 55,000 50,853 0.41
+ 2 55,001 60,000 115,585 0.93
+ 1 65,001 70,000 69,183 0.56
+ 2 70,001 75,000 145,320 1.17
+ 2 75,001 80,000 153,897 1.24
+ 1 135,001 140,000 137,641 1.11
+ 1 140,001 145,000 143,705 1.16
+ 1 145,001 150,000 150,000 1.21
+ 2 155,001 160,000 315,948 2.54
+ 1 235,001 240,000 237,466 1.91
+ 1 240,001 245,000 241,623 1.95
+ 1 350,001 355,000 351,657 2.83
+ 1 400,001 405,000 401,065 3.23
+ 1 630,001 635,000 633,015 5.10
+ 2 795,001 800,000 1,600,000 12.88
+ 1 850,001 855,000 852,681 6.87
+ 1 1,230,001 1,235,000 1,232,355 9.92
+ 1 1,305,001 1,310,000 1,306,831 10.52
+ 1 1,395,001 1,400,000 1,396,045 11.24
+ 1 1,410,001 1,415,000 1,414,375 11.39
+ 1,495 12,417,876 100.00
+
+ 2.3 Categories of Shareholders Shares Held Percentage
+
+ 2.3.1 Directors, Chief Executive Officer, 4,602,341 37.06
+ and their spouse and minor children
+ 2.3.2 Associated Companies, Undertakings and 30,000 0.24
+ Related Parties. (Parent Company)
+ 2.3.3 NIT and ICP 858,438 6.91
+ 2.3.4 Banks Development Financial Institutions, 130,308 1.05
+ Non Banking Financial Institutions
+ 2.3.5 Insurance Companies 1,102 0.01
+ Annual Report 2026
+
+
+
+
+ 2.3.6 Modarabas and Mutual Funds 94,028 0.76
+ 2.3.7 Shareholders holding 10% or more 5,750,671 46.31
+ 2.3.8 General Public
+ a. Local 6,009,128 48.39
+ b. Foreign 1,152 0.01
+ 2.3.9 Others (to be specified)
+ Joint Stock Companies 582,741 4.69
+ Pension Funds 77,956 0.63
+ Others 30,682 0.25
+
+
+ 67
+----
+Categories of Shareholding required under Code of Corporate Governance (CCG)
+ As on June 30, 2026
+ No. of Shares
+ Sr. No. Name Percentage
+ Held
+ Associated Companies, Undertakings and Related Parties (Name Wise Detail):
+ 1 PREMIER INSURANCE LIMITED (CDC) 30,000 0.24
+
+ Mutual Funds (Name Wise Detail)
+ 1 CDC -TRUSTEE AKD OPPORTUNITY FUND (CDC) 35,407 0.29
+ 2 CDC - TRUSTEE GOLDEN ARROW STOCK FUND (CDC) 42,000 0.34
+
+ Directors and their Spouse and Minor Children (Name Wise Detail):
+ 1 MR. IMRAN MAQBOOL (CDC) 1,414,375 11.39
+ 2 MR. HUMAYUN MAQBOOL (CDC) 1,396,045 11.24
+ 3 MRS. NAILA HUMAYUN MAQBOOL 500 0.00
+ 4 MS. HANYA MAQBOOL 500 0.00
+ 5 MR. MANSOOR RIAZ (CDC) 1,633,420 13.15
+ 6 SYED RIZWAN HUSSAIN (CDC) 500 0.00
+ 7 MR. SHEIKH MUHAMMAD ALI ASIF (CDC) 500 0.00
+ 8 MRS. ASMA IMRAN MAQBOL W/O IMRAN MAQBOOL (CDC) 6,501 0.05
+ 9 MRS. SADIA MANSOOR RIAZ W/O MR. MANSOOR RIAZ (CDC) 150,000 1.21
+
+ Executives: 1,050 0.01
+
+ Public Sector Companies & Corporations:
+ Joint Stock Companies 582,741 4.69
+
+ Banks, Development Finance Institutions, Non Banking Finance 225,987 1.82
+ Companies, Insurance Companies, Takaful, Modarabas and Pension Funds:
+
+ Shareholders holding five percent or more voting intrest in the listed company (Name Wise Detail)
+
+ S. No. NAME Holding %Age
+ 1 MR. MANSOOR RIAZ (CDC) 1,633,420 13.15
+ 2 MR. IMRAN MAQBOOL (CDC) 1,414,375 11.39
+ 3 MR. HUMAYUN MAQBOOL (CDC) 1,396,045 11.24
+ 5 MR. NADEEM MAQBOOL (CDC) 1,306,831 10.52
+ 6 CDC - TRUSTEE NATIONAL INVESTMENT (UNIT) TRUST (CDC) 852,681 6.87
+ 7 MR. SAIF MAQBOOL (CDC) 800,000 6.44
+ 8 MR. TAYYAB IMRAN MAQBOOL (CDC) 800,000 6.44
+ 9 MR. BASHIR AHMAD (CDC) 633,015 5.10
+ Annual Report 2026
+
+
+
+
+ All trades in the shares of the listed company, carried out by its Directors, Executives and their
+ spouses and minor children shall also be disclosed:
+
+ Sr. No. Name Sale Purchase
+ 1 MR. MANSOOR RIAZ (CDC) - 10,436
+
+
+68

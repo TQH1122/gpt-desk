@@ -1,0 +1,950 @@
+Label: N06-006
+Company: Nishat Chunian Power Limited
+Report year (YEAR): 2026
+
+ANNUAL REPORT 2026
+
+
+
+ VISION
+ Nishat Chunian Power Limited prides itself on being
+ an innovative and forward-thinking company. At
+ NCPL we value honesty, commitment, passion and
+ innovation at our workplace. The aim is to strive for
+ excellence and contribute in the power sectors of
+ Pakistan and remain at the forefront of the industry
+ while generating value for our stakeholders, through
+ commitment and integrity.
+
+
+
+
+ MISSION
+ To be a responsible corporate entity providing
+ economical power generation under a safe working
+ environment while creating value for our
+ stakeholders.
+
+
+
+
+2
+----
+ANNUAL REPORT 2026
+remains in place to ensure a respectful and supportive work environment.
+
+We assess and manage sustainability risks, including climate-related ones, with strategies to ensure business
+resilience. Our efforts are regularly reviewed to align with long-term goals.
+
+Dividends
+
+The Board has announced 10% i.e. PKR 1 per share as final dividend for the shareholders. This is in addition to
+15% i.e. PKR 1.50 per share already declared and distributed as interim dividend.
+
+Auditors
+
+The retiring auditors’ M/s Riaz Ahmad & Co. Chartered Accountants, being eligible, offered themselves for
+re-appointment. The Audit Committee has recommended their re-appointment as auditors of the Company for
+the year 2026-27.
+
+Pattern of Shareholding
+
+The pattern of shareholding as of June 30, 2026, is annexed with the Annual Report.
+
+Related Parties:
+
+The transactions between the related parties were carried out on the basis of arm’s length prices. The Company
+has fully complied with the best practices on transfer pricing as contained in the Act and the Code.
+
+Board of Directors and its Committees
+
+The following persons served as directors of the company during the financial year 2026.
+
+ Sr. # Names of Directors
+ 1 Mian Hassan Mansha
+ 2 Mr. Farrukh Ifzal
+ 3 Mr. Ghazanfar Hussain Mirza
+ 4 Mr. Aftab Ahmad Khan
+ 5 Ms. Leila Khan
+ 6 Mr. Sheikh Muhammad Iqbal
+ 7 Mr. Mustaqeem Talish
+
+
+Composition Of Board:
+
+ Total number of Directors:
+ (a) Male 6
+ (b) Female 1
+ Composition:
+ (i) Independent Directors 2
+ (ii) Other Non-executive Directors 3
+ (iii) Executive Directors 2
+
+
+
+
+ 16
+----
+ANNUAL REPORT 2026
+STATEMENT OF FINANCIAL POSITION
+AS AT JUNE 30, 2026
+
+
+ 2026 2025
+ Note (Rupees in thousand)
+
+EQUITY AND LIABILITIES
+
+SHARE CAPITAL AND RESERVES
+
+Authorized share capital
+385,000,000 (2025: 385,000,000)
+ordinary shares of Rupees 10 each 3,850,000 3,850,000
+
+Issued, subscribed and paid-up share capital 4 3,673,469 3,673,469
+Reserves 5 21,479,605 19,553,551
+Total equity 25,153,074 23,227,020
+
+LIABILITIES
+
+NON-CURRENT LIABILITIES
+Deferred income tax liabilty - net 6 226,872 -
+
+CURRENT LIABILITIES
+
+Trade and other payables 7 481,304 307,205
+Accrued mark-up / profit on short term borrowings 15,890 237
+Short term borrowings 8 3,309,926 749,746
+Unclaimed dividend 46,293 48,046
+ 3,853,413 1,105,234
+TOTAL LIABILITIES 4,080,285 1,105,234
+
+CONTINGENCIES AND COMMITMENTS 9
+
+TOTAL EQUITY AND LIABILITIES 29,233,359 24,332,254
+
+
+
+
+The annexed notes form an integral part of these financial statements.
+
+
+
+
+CHIEF EXECUTIVE OFFICER
+
+
+ 38
+----
+ANNUAL REPORT 2026
+4 ISSUED, SUBSCRIBED AND PAID-UP SHARE CAPITAL
+
+ 2026 2025 2026 2025
+ (Number of shares) (Rupees in thousand)
+
+ Ordinary shares of Rupees 10
+ 367,346,939 367,346,939 each fully paid-up in cash 3,673,469 3,673,469
+
+ 2026 2025
+ (Number of shares)
+
+4.1 Ordinary shares of the Company held by associated undertakings:
+
+ Nishat Mills Limited 88,627,993 88,627,993
+ D.G. Khan Cement Company Limited 5,683,067 5,683,067
+ Adamjee Life Assurance Company Limited 8,050,000 11,520,475
+ Security General Insurance Company Limited 11,464,400 11,464,400
+ Nishat Chunian Power Limited - Employees Provident Fund Trust - 102,342
+ 113,825,460 117,398,277
+
+4.2 All ordinary shares rank equally with regard to the Company’s residual assets. Holders of these shares are
+ entitled to dividends as declared from time to time and are entitled to one vote per share at general
+ meetings of the Company.
+
+4.3 Capital risk management
+
+ The Company's objectives when managing capital are to safeguard the Company's ability to continue as
+ a going concern in order to provide returns for shareholders and benefits for other stakeholders and to
+ maintain an optimal capital structure to reduce the cost of capital. In order to maintain or adjust the capital
+ structure and make adjustments to it in the light of changes in economic conditions, the Company may
+ adjust the amount of dividends paid to shareholders. Consistent with others in the industry and the
+ requirements of the lenders, the Company monitors the capital structure on the basis of gearing ratio. This
+ ratio is calculated as net borrowings divided by total equity. Net borrowings are calculated as short term
+ borrowings as disclosed in note 8 less cash and bank balances as disclosed in note 20 to these financial
+ statements. Total capital employed includes equity as shown in the statement of financial position, plus
+ net borrowings.
+
+ 2026 2025
+ (Rupees in thousand)
+
+ Short term borrowings 3,309,926 749,746
+ Less: Cash and bank balances (48,204) (125,669)
+ Net borrowings 3,261,722 624,077
+ Equity 25,153,074 23,227,020
+ Total capital employed 28,414,796 23,851,097
+
+ Gearing ratio 12.97% 2.69%
+
+ The increase in gearing ratio is due to increase in short term borrowings of the Company.
+
+
+ 60
+----
+2026 ANNUAL REPORT
+ 2026 2025
+ Note (Rupees in thousand)
+
+5 RESERVES
+
+ Composition of reserves is as follows:
+ Capital reserves
+
+ Overhauling reserve 5.1 5,812,480 5,509,465
+ Fair value reserve FVTOCI investment - net of deferred
+ income tax 5.2 (2,862) -
+ 5,809,618 5,509,465
+
+ Revenue reserve
+ Un-appropriated profit 15,669,987 14,044,086
+ 21,479,605 19,553,551
+
+5.1 This capital reserve is set aside from retained earnings for the purpose of repair and maintenance costs
+ associated with overhauling of the plant. Any utilization of overhauling reserve is transferred to retained
+ earnings in the period in which actual overhauling is carried out.
+
+5.2 This represents the unrealized loss on re-measurement of investment at fair value through other
+ comprehensive income and is not available for distribution. Reconciliation of fair value reserve - net of
+ deferred tax is as under:
+ 2026 2025
+ (Rupees in thousand)
+
+ Balance as at 01 July - -
+ Fair value adjustment (3,717) -
+ (3,717) -
+ Related Deferred income tax 855 -
+ Balance as at 30 June (2,862) -
+
+6 DEFERRED INCOME TAX LIABILITY - net
+
+ The net deferred income tax liability comprised of
+ temporary differences relating to:
+
+ Taxable temporary differences
+ Unrealized gain on FVTPL investments 3,150 -
+ Investment in associated company under equity method 270,474 -
+ 273,624 -
+ Deductible temporary differences
+ Equity investment at FVTOCI (46,752) -
+ Net deferred income tax liability 226,872 -
+
+
+
+
+ 61
+----
+ANNUAL REPORT 2026
+6.1 Movement in deferred income tax balances during the year is as follows:
+
+
+ 2026
+ Recognised in
+ Recognise statement of
+ Opening in statement Closing
+ Balance other balance
+ of proﬁt comprehensive
+ or loss income
+
+ ..................... Rupees in thousand ......................
+
+ Equity investment at FVTOCI - (45,897) (855) (46,752)
+ Investment in associated company
+ under equity method - 270,474 - 270,474
+ Unrealized gain on FVTPL investments - 3,150 - 3,150
+ - 227,727 (855) 226,872
+
+
+
+ 2026 2025
+ Note (Rupees in thousand)
+
+7 TRADE AND OTHER PAYABLES
+
+ Creditors 7.1 203,296 215,937
+ Accrued liabilities 119,538 49,179
+ Sindh infrastructure cess payable 42,380 39,893
+ Workers' profit participation fund payable 7.2 52,168 -
+ Workers' welfare fund payable 7.3 60,613 2,114
+ Income tax deducted at source 3,309 82
+ 481,304 307,205
+
+7.1 This includes an amount of Rupees 3.853 million (2025: Rupees 3.872 million) due to D.G. Khan Cement
+ Company Limited and Rupees 0.856 million (2025: Rupees Nil) due to Security General Insurance Company
+ Limited, both are related parties.
+
+ 2026 2025
+ Note (Rupees in thousand)
+
+7.2 Workers' profit participation fund payable
+
+ Balance as at 01 July - 897,482
+ Allocation for the year 24.1 52,168 -
+ Prior years adjustment 17.3 - 346
+ 52,168 897,828
+ Payments made during the year - (897,828)
+ Balance as at 30 June 52,168 -
+
+
+
+
+ 62
+----
+2026 ANNUAL REPORT
+ 2026 2025
+ Note (Rupees in thousand)
+
+7.3 Workers' welfare fund payable
+
+ Balance as at 01 July 2,114 369,943
+ Allocation for the year 24.2 58,499 2,114
+ 60,613 372,057
+ Payments made during the year - (369,943)
+ Balance as at 30 June 60,613 2,114
+
+8 SHORT TERM BORROWINGS
+
+ From banking companies - secured
+
+ Running musharakah and musawwamah 8.1 1,499,995 749,746
+ Running finances 8.2 1,809,931 -
+ 3,309,926 749,746
+
+8.1 These musharakah and musawwamah facilities are obtained from banking companies aggregating to
+ Rupees 2,100 million (2025: Rupees 2,700 million) at profit rates ranging from one month to three months
+ KIBOR plus 0.05% to 0.50% (2025: one month to three months KIBOR plus 0.05% to 0.50%) per annum.
+ Profit on musawwamah is payable at the maturity of the respective musawwamah transaction, whereas,
+ the profit on musharakah is payable quarterly on the balance outstanding. These facilities are secured
+ against first joint pari passu hypothecation charge on the present and future current assets of the Company
+ comprising of fuel stocks, inventories and total receivables from CPPA-G. The profit rate charged during
+ the year on the outstanding balance ranges from 10.79% to 12.53% (2025: 11.83% to 21.33%) per annum.
+
+8.2 These running finances facilities are obtained from banking companies aggregating to Rupees 3,000 million
+ (2025: Rupees 1,500 million) at mark-up rates ranging from one month to three months KIBOR plus 0.05%
+ to 0.50% (2025: Nil) per annum.These facilities are secured against first joint pari passu hypothecation
+ charge on the present and future current assets of the Company comprising of fuel stocks, inventories
+ and total receivables from CPPA-G. The mark-up rate charged during the year on the outstanding balance
+ ranges from 11.50% to 13.53% (2025: Nil) per annum.
+
+9 CONTINGENCIES AND COMMITMENTS
+
+9.1 Contingencies
+
+9.1.1 Contingent liabilities:
+
+ i) Assistant Commissioner Inland Revenue ('ACIR') has raised a demand of Rupees 1,161.548 million
+ through its order dated 28 November 2013 by disallowing input sales tax for the tax periods from July
+ 2010 to June 2012. Such amount was disallowed on the grounds that the revenue derived by the
+ Company on account of ‘capacity purchase price’ was against a non-taxable supply and thus, the entire
+ amount of input sales tax claimed by the Company was required to be apportioned with only the input
+ sales tax attributable to other revenue stream i.e. ‘energy purchase price’ admissible to the Company.
+
+
+ 63
+----
+ANNUAL REPORT 2026
+ will be resolved through arbitration under the 'Arbitration Submission Agreement' between the Company
+ and GoP. On 15 November 2021, the Company had authorized GoP / CPPA-G to retain Rupees 8,360
+ million of its trade debts until the Arbitration Tribunal renders the Award which shall be final and binding.
+ During the year ended 30 June 2023, Arbitration Tribunal was constituted under the terms of 'Arbitration
+ Submission Agreement'. On 29 September 2023, mutually agreed Terms of Reference were formally
+ adapted and proceedings under these Terms of Reference were initiated. During the year ended 30 June
+ 2025, the Government of Pakistan (‘GoP’) through 'Amendment Agreement' has unconditionally and
+ irrevocably agreed to withdraw and extinguish all claims against the Company under the ‘Arbitration
+ Submission Agreement’ after its formal approval from the Cabinet. During the year ended 30 June 2025,
+ the 'Amendment Agreement' has been executed. After the execution of the 'Amendment Agreement', the
+ 'Arbitration Submission Agreement' stands terminated. However, both parties shall issue a joint
+ communication to the tribunal established under the ‘Arbitration Submission Agreement’ requesting its
+ termination and the relinquishment of arbitration. Based on the facts stated above, no provision in respect
+ of this matter has been made in these financial statements.
+
+ x) Letter of guarantees of Rupees 353.147 million (2025: Rupees 348.195 million) are given by the banks
+ of the Company to Director, Excise and Taxation, Karachi under direction of Honourable Supreme Court
+ of Pakistan in respect of suit filed for levy of infrastructure cess, Collector of Customs under the direction
+ of Honourable Lahore High Court, Lahore in respect of suit filed for custom duty, Federal Board of
+ Revenue and Punjab Revenue Authority in respect of stay granted by various Courts of Pakistan
+ pertaining to pending tax cases and infrastructure development cess respectively.
+
+ 2026 2025
+ (Rupees in thousand)
+
+9.2 Commitments
+
+ Commitments in respect of other than capital expenditure - 7,482
+
+ Following represent commitments arising from low value leases recognized on a straight-line basis as
+ expense under the practical expedients applied by the Company. The amount of future payments under
+ these leases and the period in which these payments will become due are as follows:
+
+ 2026 2025
+ Note (Rupees in thousand)
+
+ Not later than 1 year 4,091 2,786
+
+ Later than 1 year 7,581 -
+
+10 PROPERTY, PLANT AND EQUIPMENT
+
+ Operating fixed assets 10.1 7,417,798 8,037,120
+ Capital work-in-progress 10.2 - 283
+ Major spare parts and standby equipment 10.3 549,364 549,433
+ 7,967,162 8,586,836
+
+
+
+ 68
+----
+ANNUAL REPORT 2026
+ 2026 2025
+ Note (Rupees in thousand)
+
+13 LONG TERM INVESTMENTS
+
+ Equity investment - at FVTOCI 13.1 6,722,767 -
+ Investment in associated company (with significant
+ influence) - under equity method 13.2 3,303,491 -
+ 10,026,258 -
+
+13.1 Equity investment - at FVTOCI
+
+ Related party:
+
+ Rafhan Maize Products Company Limited - quoted
+ 706,196 (2025: Nil) fully paid ordinary shares of Rupees 10 each
+ Equity held 7.65% (2025: Nil) 6,726,484 -
+ Fair value adjustment (3,717) -
+ Closing balance 6,722,767 -
+
+13.2 Investment in associated company (with significant
+ influence) - under equity method
+
+ Related party:
+ Nexgen Auto (Private) Limited - unquoted
+ 200,000,000 (2025: Nil) fully paid ordinary shares of Rupees 10 each
+ Equity held 33.33% (2025: Nil) 3,303,491 -
+
+13.2.1 Reconciliation of investment in associated company
+ under equity method:
+
+ Cost 2,000,000 -
+ Share of post acquisition reserves:
+ Opening balance - -
+ Share of profit after levy and taxation 1,303,485 -
+ Share of other comprehensive income 6 -
+ 1,303,491 -
+ Closing balance 3,303,491 -
+ Summarized statement of financial position:
+ Current assets 48,846,952 -
+ Non-current assets 3,186,687 -
+ Total assets 52,033,639 -
+ Current liabilities 39,697,121 -
+ Non-current liabilities 2,808,250 -
+ Total liabilities 42,505,371 -
+ Net assets at end of the year 9,528,268 -
+
+
+
+ 72
+----
+2026 ANNUAL REPORT
+ 2026 2025
+ (Rupees in thousand)
+
+ Reconciliation to carrying amounts:
+
+ Opening balance - -
+ Net assets at acquisition date 5,617,405 -
+ Profit after levy and taxation 3,910,844 -
+ Other comprehensive income 19 -
+ Closing balance 9,528,268 -
+
+ Percentage of holding 33.33% -
+
+ Company's share 3,175,772 -
+
+ Goodwill 127,719 -
+
+ Carrying amount 3,303,491 -
+
+ For the period from 01 January
+ 2026 to 30 June 2026
+
+ (Rupees in thousand)
+
+ Summarized statement of comprehensive income:
+
+ Revenue 68,676,870 -
+
+ Profit after levy and taxation 4,026,922 -
+ Other comprehensive income 19 -
+ Total comprehensive income 4,026,941 -
+
+3.2.2 The Company directly holds 200,000,000 fully paid ordinary shares of Rupees 10 each, in its associate,
+ Nexgen Auto (Private) Limited (NAPL), representing its 33.33% equity. NAPL is a private limited company
+ incorporated in Pakistan. The principal activity of the Company to carry on the assembly and distribution
+ of New Energy Vehicles (NEV). The address of the registered office of NAPL is 53-A, Lawrence Road,
+ Lahore. NAPL is a private company therefore, no quoted market price is available for its shares. The
+ Company's share in contingencies and commitments of associated company accounted for under equity
+ method are Rupees 266.318 million (2025: Rupees Nil) and Rupees 5,001.096 million (2025: Rupees Nil)
+ respectively.
+
+14 STORES AND SPARES
+
+14.1 Most of the items of stores and spares are of interchangeable nature and can be used as machine spares
+ or consumed as stores. Accordingly, it is not practicable to distinguish stores from spares until their actual
+ usage.
+
+
+
+ 73
+----
+ANNUAL REPORT 2026
+ 2026 2025
+ (Rupees in thousand)
+
+15 INVENTORIES
+
+ Furnace oil 2,642,249 884,403
+ Diesel 2,788 5,256
+ Lubricating oil 19,828 27,996
+ 2,664,865 917,655
+
+16 TRADE DEBTS
+
+ Other than related parties - considered good 5,459,652 1,464,169
+
+16.1 These represent trade receivables from CPPA-G and are considered good. These are secured by a guarantee
+ from the Government of Pakistan (GoP) under the Implementation Agreement and are in the normal course
+ of business and interest free. However, rate of delayed payment mark-up at the rate of three months
+ KIBOR plus 1.00% per annum without compounding is charged in case amounts are not paid within due
+ dates.The rate of delayed payment mark-up charged during the year on outstanding amounts ranged from
+ 11.49% to 13.23% (2025: 12.15% to 22.80%) per annum.
+
+ 2026 2025
+ Note (Rupees in thousand)
+
+16.2 As at 30 June, age analysis of trade debts - net is as follows:
+
+ Neither past due nor impaired 657,857 411,336
+ Past due but not impaired:
+ - 1 to 30 days 4,801,795 948,043
+ - 31 to 90 days - 104,790
+ 4,801,795 1,052,833
+ 5,459,652 1,464,169
+
+17 LOANS, ADVANCES, DEPOSITS, PREPAYMENTS AND
+ OTHER RECEIVABLES
+
+ Current portion of long term loans to employees 12 1,216 368
+ Advances to suppliers - unsecured and considered good 140,215 11,328
+ Margin against letters of credit 4,190 6,723
+ Advances to employees against salaries 1,599 975
+ Advances to employees against expenses 105 -
+ Sales tax receivable 17.1 406,306 50,653
+ Margin against bank guarantees 58,919 58,919
+ Prepayments 17.2 3,008 3,952
+ Recoverable from CPPA-G as pass through item:
+ Workers' profit participation fund 17.3 48,123 399,536
+ Workers' welfare fund 17.4 18,803 -
+ Security deposits 2,072 2,072
+ Others 17.5 9,024 3,557
+ 693,580 538,083
+
+
+
+ 74
+----
+2026 ANNUAL REPORT
+ 2026 2025
+ Note (Rupees in thousand)
+
+17.1 Sales tax receivable
+
+ Considered good 406,306 50,653
+ Considered doubtful 15,102 15,102
+ Provision against doubtful sales tax receivable (15,102) (15,102)
+ - -
+ 406,306 50,653
+
+17.2 These include amounts prepaid to Adamjee Life Assurance Company Limited - related party, on account
+ of insurance amounting to Rupees Nil (2025: Rupees 1.166 million).
+
+ 2026 2025
+ Note (Rupees in thousand)
+
+17.3 Workers' profit participation fund
+
+ Opening balance 399,536 897,482
+ Allocation for the year 24.1 48,123 -
+ Prior years adjustment 7.2 - 346
+ 447,659 897,828
+ Amount received during the year (393,908) (463,978)
+ Written off during the year 24 (5,628) (34,314)
+ Closing balance 48,123 399,536
+
+17.4 Workers' welfare fund
+
+ Opening balance - 369,943
+ Allocation for the year 24.2 18,803 -
+ 18,803 369,943
+ Amount received during the year - (353,954)
+ Written off during the year 24 - (15,989)
+ Closing balance 18,803 -
+
+17.5 These include amounts from the following related parties:
+
+ Adamjee Insurance Company Limited 425 -
+ Nishat Power Limited 2,039 -
+ Nishat Hotels and Properties Limited 159 -
+ Nishat Mills Limited 470 -
+ D.G. Khan Cement Company Limited 5,931 -
+ 9,024 -
+
+18 ADVANCE INCOME TAX AND LEVY - NET
+
+ Advance tax and prepaid levy 287,589 273,028
+ Provision for taxation (252,962) (219,374)
+ Levy payable (625) (15,518)
+ (253,587) (234,892)
+ 34,002 38,136
+
+
+
+ 75
+----
+ANNUAL REPORT 2026
+ 2026 2025
+ Note (Rupees in thousand)
+
+19 SHORT TERM INVESTMENTS
+
+ Equity instruments 19.1 1,139,089 11,410,753
+ Debt instrument 19.2 396,529 395,844
+ 1,535,618 11,806,597
+
+19.1 Equity instruments
+
+ At fair value through profit or loss
+
+ Quoted - related party:
+ Adamjee Life Assurance Company Limited - quoted
+ 999,201 (2025: 956,174) fully paid ordinary shares of
+ Rupees 10 each 26,687 33,705
+ Alhamra Cash Management Optimizer
+ 497,097 (2025: Nil) units 50,000 -
+ Pakistan Cash Management Fund
+ Nil (2025: 7,300) units - 368
+ MCB Pakistan Sovereign Fund
+ Nil (2025: 36,724,617) units - 2,015,447
+ MCB Cash Management Optimizer
+ 10,285,272 (2025: 28,845,940) units 1,052,856 2,947,685
+ MCB Investment Saving Plan
+ Nil (2025: 25,880,734) units - 2,591,156
+ MCB Government Securities Plan I
+ Nil (2025: 38,033,403) units - 3,810,724
+ 1,129,543 11,399,085
+ Unrealized gain on remeasurement of investments
+ at fair value through profit or loss 25 9,546 11,668
+ 1,139,089 11,410,753
+
+19.1.1 The fair values of funds are based on the Net Asset Value (NAV) being the current bid price at reporting
+ date as quoted by the Asset Management Company.
+
+ 2026 2025
+ Note (Rupees in thousand)
+
+19.2 Debt instrument
+
+ At amortized cost:
+ Government Treasury Bill 19.2.1 373,372 372,103
+ Add: Interest accrued thereon 23,157 23,741
+ 396,529 395,844
+
+19.2.1 Government Treasury Bill having maturity period of 12 months and having face value of Rupees 415,215
+ million (2025: Rupees 415.215 million) is under lien with the bank of the Company against bank guarantees
+ issued by the bank. This carries interest rate during the year ranging from 11.21% to 11.59% (2025: 11.59%
+ to 19.93%) per annum.
+
+
+ 76
+----
+2026 ANNUAL REPORT
+ 2026 2025
+ Note (Rupees in thousand)
+
+20 CASH AND BANK BALANCES
+
+ Cash in hand 61 48
+ Cash with banks on:
+ Saving accounts 20.1 44,893 1,094
+ Current accounts 20.2 3,250 124,527
+ 48,143 125,621
+ 48,204 125,669
+
+20.1 Saving accounts carry profit at the rates ranging from 6.29% to 10.00% (2025: 2.78% to 19.00%) per
+ annum.
+
+20.2 These include Rupees 28.337 million (2025: Rupees 24.303 million) in MCB Bank Limited and Rupees
+ 0.001 million (2025: Rupees Nil) in MCB Islamic Bank Limited, both are related parties.
+
+ 2026 2025
+ Note (Rupees in thousand)
+
+21 REVENUE FROM CONTRACT WITH CUSTOMER
+
+ Energy purchase price revenue - net 21.1 6,718,847 1,886,745
+ Capacity purchase price revenue 2,595,316 3,176,613
+ Delayed payment mark-up 112,894 502,791
+ 9,427,057 5,566,149
+
+21.1 Energy purchase price revenue is net of sales tax amounting to Rupees 1,212.082 million (2025: Rupees
+ 350.872 million).
+
+ 2026 2025
+ Note (Rupees in thousand)
+
+22 COST OF SALES
+
+ Raw materials consumed 6,271,087 1,756,147
+ Salaries and other benefits 22.1 229,836 209,650
+ Stores and spares consumed 149,682 166,034
+ Electricity consumed in-house 53,310 68,848
+ Insurance 530,630 511,714
+ Travelling and conveyance 31,153 27,911
+ Postage and telephone 2,401 2,770
+ Repair and maintenance 5,436 19,616
+ Entertainment 30 106
+ Depreciation on operating fixed assets 10.1.4 648,337 617,047
+ Fee and subscription 9,047 9,144
+ Miscellaneous 22.2 21,818 20,640
+ 7,952,767 3,409,627
+
+
+
+ 77
+----
+32 REMUNERATION OF CHIEF EXECUTIVE OFFICER, DIRECTORS AND EXECUTIVES
+
+ The aggregate amount charged in the financial statements for remuneration including all benefits to Chief Executive Officer, Directors and Executives of
+ the Company is as follows:
+
+ Chief Executive Officer Non-executive Directors Executive Director Executives
+ 2026 2025 2026 2025 2026 2025 2026 2025
+ - - - - - - - - - - - (Rupees in thousand) - - - - - - - - - -
+
+ Managerial remuneration 22,593 17,455 - - 29,891 12,010 146,319 125,979
+ Bonus 4,142 2,670 - - 5,480 2,740 23,928 1,941
+
+ Allowances
+ Housing rent - - - - - - - -
+ Medical expenses 2,259 1,745 - - 2,989 1,201 14,632 12,598
+ Leave encashment 1,255 921 - - - - 8,178 6,915
+ Meeting fee 210 245 1330 1,435 210 35 - -
+
+ Contribution to provident
+
+
+
+
+84
+ fund trust 2,259 1,745 - - - - 13,961 12,347
+ 32,718 24,781 1,330 1,435 38,570 15,986 207,019 159,780
+
+ Number of persons 1 1 6 6 1 - 54 56
+
+
+
+ 32.1 Certain executives are provided with Company maintained vehicles.
+
+ 33 TRANSACTIONS WITH RELATED PARTIES
+
+ The related parties include associated companies, related parties on the basis of common directorship, key management personnel of the Company and
+ post employment benefit plan (Provident Fund). Key management personnel are those persons having authority and responsibility for planning, directing
+ and controlling the activities of the Company, directly or indirectly, including any director (whether executive or otherwise) of that company. The Company
+ in the normal course of business carries out transactions with various related parties. Details of transactions with related parties, except for remuneration
+ to key management personnel as discussed in note 32, are as follows:
+ ANNUAL REPORT
+ 2026
+----
+2026 ANNUAL REPORT
+ 2026 2025
+ (Rupees in thousand)
+
+i) Nature of relationship Nature of transactions
+ Associated company
+
+ Nishat Hotels and Properties Limited Boarding and lodging 1,085 2,234
+ Reimbursement of expenses 44 -
+ Pakgen Limited (Formerly Pakgen Purchase of goods 149 215
+ Power Limited) Reimbursement of expenses 1,214 -
+ Lalpir Limited (Formerly Lalpir Purchase of goods - 3,050
+ Power Limited) Reimbursement of expenses 800 -
+ Security General Insurance Company Insurance premium paid 340,347 328,710
+ Limited Insurance claim received 60 8
+ Dividend paid 15,907 80,251
+ Pakistan Aviators and Aviation (Private) Flying services 150,059 128,855
+ Limited
+ Hyundai Nishat Motor (Private) Limited Vehicle repair charges 7,919 267
+ Nishat Power Limited Reimbursement of expenses 564 -
+ Nishat Mills Limited Dividend paid 122,971 620,396
+ Reimbursement of expenses 130 -
+ Rafhan Maize Products Company
+ Limited Investment made 6,926,034 -
+ Nexgen Auto (Private) Limited Loan given 500,000 -
+ Loan repaid 500,000 -
+ Investment made 2,000,000 -
+ Interest income 1,326 -
+ Purchase of fixed assets 26,653 -
+
+ Key management personnel
+
+ Chief executive officer Dividend paid 1 3
+
+ Other related parties
+ D.G. Khan Cement Company Limited Dividend paid 7,885 39,781
+ Reimbursement of expenses 7,583 6,871
+ Adamjee Life Assurance
+ Company Limited Insurance premium paid 1,983 2,430
+ Dividend Paid 12,075 60,900
+ Dividend Received 2,498 1,912
+ Bonus shared received 1,522 -
+ Other related parties
+ Adamjee Insurance Company Limited Insurance premium paid 274,481 263,666
+ Insurance claim received - 216,924
+ MCB Bank Limited Profit on bank deposits received 9,539 29,811
+ Markup on short term borrowings paid - 137
+
+ Mutual funds of MCB Investment Investments made 34,682,876 43,971,705
+ Management Limited Investments disposed of 45,781,868 35,111,024
+ Capital gain on mutual funds 817,779 663,092
+ Dividend received on mutual funds 2 42,423
+
+ Mr. Mian Hassan Mansha Dividend paid 19,676 99,266
+ Mr. Ghazanfar Hussain Mirza Dividend paid 1 7
+ Mr. Aftab Ahmad Khan Dividend paid -* -*
+ Mr. Mustaqeem Talish Dividend paid -* -*
+ Mr. Sheikh Muhammad Iqbal Dividend paid 1* 4
+ Ms. Leila Khan Dividend paid 2 11
+ Post employment benefit plan Company's contribution to provident
+ fund trust 21,205 20,447
+
+ * Dividend of Rupees 1.5 (2025: Rupees 7), Rupees 65 (2025: Rupees 406 ), Rupees 694 (2025: Rupees: 3,500) has
+ been paid to Mr. Aftab Ahmad Khan, Mr. Mustaqeem Talish and Mr. Sheikh Muhammad Iqbal respectively.
+
+
+
+
+ 85
+----
+ANNUAL REPORT 2026
+
+PATTERN OF SHAREHOLDING
+AS ON JUNE 30, 2026
+
+
+ Number of Shareholdings Total Number of Percentage of
+ Shareholders From To Shares Held Total Capital
+
+ 9171 1 100 323,775 0.0881
+ 7200 101 500 2,208,239 0.6011
+ 4205 501 1,000 3,450,664 0.9393
+ 6978 1,001 5,000 17,807,786 4.8477
+ 1815 5,001 10,000 13,859,880 3.7730
+ 626 10,001 15,000 7,875,274 2.1438
+ 370 15,001 20,000 6,749,002 1.8372
+ 216 20,001 25,000 5,010,804 1.3641
+ 182 25,001 30,000 5,156,841 1.4038
+ 100 30,001 35,000 3,294,470 0.8968
+ 66 35,001 40,000 2,550,378 0.6943
+ 56 40,001 45,000 2,415,382 0.6575
+ 105 45,001 50,000 5,141,938 1.3997
+ 39 50,001 55,000 2,070,047 0.5635
+ 28 55,001 60,000 1,637,077 0.4456
+ 25 60,001 65,000 1,564,487 0.4259
+ 22 65,001 70,000 1,489,580 0.4055
+ 29 70,001 75,000 2,138,454 0.5821
+ 17 75,001 80,000 1,329,846 0.3620
+ 18 80,001 85,000 1,499,988 0.4083
+ 9 85,001 90,000 793,580 0.2160
+ 14 90,001 95,000 1,306,419 0.3556
+ 38 95,001 100,000 3,787,970 1.0312
+ 14 100,001 105,000 1,429,535 0.3892
+ 5 105,001 110,000 538,166 0.1465
+ 3 110,001 115,000 343,000 0.0934
+ 5 115,001 120,000 591,730 0.1611
+ 4 120,001 125,000 491,657 0.1338
+ 5 125,001 130,000 639,900 0.1742
+ 4 130,001 135,000 533,039 0.1451
+ 4 135,001 140,000 556,698 0.1515
+ 3 140,001 145,000 430,956 0.1173
+ 4 145,001 150,000 598,144 0.1628
+ 6 150,001 155,000 930,000 0.2532
+ 2 155,001 160,000 320,000 0.0871
+
+
+ 100
+----
+ANNUAL REPORT 2026
+
+CATEGORIES OF SHAREHOLDERS
+AS ON JUNE 30, 2026
+
+ No. of Shares Held Percentage
+Categories of Shareholders Shareholder
+
+Directors, Chief Executive Officer and their spouse and minor children
+1 MUSTAQEEM TALISH 58 0.00
+2 FARRUKH IFZAL 391 0.00
+3 SHEIKH MUHAMMAD IQBAL 500 0.00
+4 GHAZANFAR HUSAIN MIRZA 1,000 0.00
+5 LEILA KHAN 1,500 0.00
+6 MIAN HASAN MANSHA 14,180,914 3.86
+7 MR. AFTAB AHMAD KHAN 1 0.00
+ 7 14,184,364 3.86
+
+Associated Companies, Undertaking and Related Parties:
+1 ADAMJEE LIFE ASSURANCE COMPANY LTD-IMF 1,300,000 0.35
+2 ADAMJEE LIFE ASSURANCE COMPANY LIMITED 8,050,000 2.19
+3 D.G. KHAN CEMENT COMPANY LIMITED 5,683,067 1.55
+4 SECURITY GENERAL INSURANCE CO LTD 11,464,400 3.12
+5 NISHAT MILLS LIMITED 88,627,993 24.13
+ 5 115,125,460 31.34
+
+NIT & ICP 3 4,174 0.00
+
+Banks Development Financial Institutions, Non Banking
+Financial Instituations: 16 3,679,168 1.00
+
+Modarabas and Mutual Funds 14 13,683,557 3.72
+
+Insurance Companies 5 1,057,500 0.29
+
+Joint Stock Companies 134 20,691,429 5.63
+
+Funds 15 7,157,448 1.95
+
+General Public
+ Local: 31,328 191,558,290 52.15
+ Foreign: 0 - 0.00
+
+
+Others 11 205,549 0.06
+
+ Total 31,538 367,346,939 100.00
+
+ Shareholders Holding 5% or more voting rights:
+ Name of Shareholder Shares Held Percentage
+ NISHAT MILLS LIMITED 88,627,993 24.13
+
+
+
+
+ 104

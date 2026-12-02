@@ -1,0 +1,41 @@
+Label: Q16-004
+
+FILE r.pdf pages=242 ocr=False consolidated_statements=False
+===== PLS page 168 =====
+STATEMENT OF PROFIT OR LOSS AND
+OTHER COMPREHENSIVE INCOME
+FOR THE YEAR ENDED JUNE 30, 2026
+   NOTE   2026   2025
+   (Rupees in '000)
+Revenue from contracts with customers   26   33,978,969   29,520,136
+Cost of sales   27   (21,893,006)   (21,121,238)
+Gross profit   12,085,963   8,398,898
+Selling and distribution expenses   28   (3,645,068)   (3,012,206)
+Administrative expenses   29   (700,667)   (529,165)
+Other (expenses) / income - net   30   (309,750)   (202,080)
+Impairment loss on financial assets   9.3   (2,475)   (39,228)
+Profit from operations   7,428,003   4,616,219
+Finance income   43,106   34,667
+Finance cost   (1,875,145)   (3,078,573)
+Finance income / (cost) - net   31   (1,832,039)   (3,043,906)
+Profit before taxation   5,595,964   1,572,313
+Taxation   32   (1,811,494)   (757,317)
+Profit after taxation   3,784,470   814,996
+Other comprehensive loss:
+Items that are or may be reclassified subsequently to profit or loss
+Changes in fair value of cash flow hedges   1,020,320   712,604
+Adjustment for amounts transferred to profit or loss   (1,020,320)   (712,604)
+   -   -
+Actuarial loss on remeasurement of defined benefit obligations   (77,748)   (7,968)
+Related deferred tax   28,767   3,108
+   (48,981)   (4,860)
+Other comprehensive loss for the year - net of tax   (48,981)   (4,860)
+Total comprehensive income for the year   3,735,489   810,136
+   Rupees
+Earnings per share   33
+-Basic   2.86   0.44
+-Diluted   2.72   0.44
+The annexed notes from 1 to 42 form an integral part of these financial statements.
+   CHIEF FINANCIAL OFFICER   CHIEF EXECUTIVE   DIRECTOR
+166   POWER CEMENT LIMITED
+

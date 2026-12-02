@@ -1,0 +1,768 @@
+Label: N05-002
+Company: TRG Pakistan Limited
+Report year (YEAR): 2025
+
+Our income statement is primarily driven by the changes in value of our share in TRGIL. Our share of
+the net profit in our equity accounted investee, TRGIL, was Rupees 5.3 billion. This is primarily due to
+the mark-to-market gain booked on Ibex shares held by TRGIL which was offset by loss in the shares
+held by Greentree Holdings Limited. The Company recognized interest income of Rupees 1.9 million in
+its income statement, whereas it incurred expenses of Rupees 546.9 million. Deferred tax amounting to
+Rupees 0.8 billion was booked during the year. Consequently, the Company posted an overall net profit
+of Rupees 3.9 billion for the year ended June 30, 2025.
+
+Corporate and Financial Reporting Framework
+
+As required by the Corporate Governance Regulations, the directors are pleased to report the
+following:
+
+a) The financial statements prepared by the management of the Company present fairly its state of
+ affairs, the result of its operations, cash flows and changes in equity;
+
+b) Proper books of accounts of the Company have been maintained;
+
+c Appropriate accounting policies have been consistently applied in preparation of financial statements
+ and accounting estimates are based on reasonable and prudent judgment;
+
+d) International Accounting Standards, as applicable in Pakistan, have been followed in preparation of
+ financial statements;
+
+e) The system of internal control is sound in design and has been effectively implemented and
+ monitored;
+
+f) There are no significant doubts upon the Company’s ability to continue as a going concern;
+
+g) There has been no material departure from the best practices of corporate governance, as detailed
+ in the listing regulations;
+
+h) The directors’ report has been prepared in accordance with the provisions of the Companies Act,
+ 2017 & regulations made thereunder;
+
+i) The Directors, CEO, CFO, Company Secretary and their spouses and minor children did not trade
+ in shares of the Company except as disclosed in the Pattern of Shareholding and;
+
+j) The value of investments of the recognized provident fund for TRG Pakistan Limited as at June 30,
+ 2025 was Rupees 22.11 million (unaudited) and as at June 30, 2024 was Rupees 14.30 million.
+
+Chairman’s Review
+
+The Board of Directors endorse the contents of the Chairman’s Review annexed (page 5).
+
+
+
+
+ Annual Report 2025 07
+----
+Pattern of Shareholding
+As at June 30, 2025
+
+ Number of Shares Number of Shares
+ No. of Total Shares No. of Total Shares
+ From To From To
+Shareholders Held Shareholders Held
+ 2,909 1 100 117,140 2 215001 220000 438,569
+ 2,919 101 500 991,582 2 220001 225000 450,000
+ 1,896 501 1000 1,659,388 1 225001 230000 225,178
+ 3,352 1001 5000 8,857,887 3 240001 245000 730,500
+ 952 5001 10000 7,468,235 2 245001 250000 500,000
+ 352 10001 15000 4,509,758 2 255001 260000 518,500
+ 178 15001 20000 3,243,978 1 265001 270000 270,000
+ 152 20001 25000 3,575,388 1 270001 275000 273,813
+ 69 25001 30000 1,976,378 2 275001 280000 555,500
+ 72 30001 35000 2,370,216 1 290001 295000 292,452
+ 54 35001 40000 2,054,739 5 295001 300000 1,496,000
+ 35 40001 45000 1,515,726 2 305001 310000 617,300
+ 58 45001 50000 2,831,095 1 310001 315000 313,879
+ 30 50001 55000 1,600,274 2 315001 320000 639,606
+ 23 55001 60000 1,358,891 2 325001 330000 654,320
+ 20 60001 65000 1,257,360 2 335001 340000 672,290
+ 16 65001 70000 1,099,389 1 345001 350000 350,000
+ 23 70001 75000 1,691,866 3 350001 355000 1,060,376
+ 9 75001 80000 715,493 1 370001 375000 374,000
+ 9 80001 85000 755,714 2 375001 380000 760,000
+ 7 85001 90000 625,820 2 385001 390000 777,094
+ 5 90001 95000 463,101 2 395001 400000 800,000
+ 31 95001 100000 3,084,330 1 405001 410000 408,853
+ 7 100001 105000 714,470 1 410001 415000 411,172
+ 10 105001 110000 1,081,150 1 415001 420000 417,000
+ 7 110001 115000 788,072 2 420001 425000 847,167
+ 8 115001 120000 949,669 1 445001 450000 450,000
+ 7 120001 125000 868,000 1 465001 470000 470,000
+ 2 125001 130000 257,500 1 475001 480000 478,000
+ 7 135001 140000 962,739 1 490001 495000 493,500
+ 3 140001 145000 432,500 5 495001 500000 2,500,000
+ 10 145001 150000 1,491,588 1 500001 505000 501,274
+ 8 150001 155000 1,221,102 1 505001 510000 509,936
+ 4 155001 160000 637,500 2 520001 525000 1,050,000
+ 2 160001 165000 327,402 1 525001 530000 527,000
+ 1 165001 170000 170,000 2 530001 535000 1,063,928
+ 3 170001 175000 524,175 2 545001 550000 1,095,890
+ 2 175001 180000 358,000 1 570001 575000 570,966
+ 2 180001 185000 367,000 1 580001 585000 582,840
+ 4 185001 190000 754,810 1 595001 600000 600,000
+ 1 190001 195000 193,500 1 600001 605000 604,095
+ 17 195001 200000 3,394,990 1 625001 630000 630,000
+ 1 200001 205000 204,425 1 645001 650000 650,000
+ 1 205001 210000 210,000 1 650001 655000 653,885
+ 2 210001 215000 426,105 1 655001 660000 657,674
+
+
+
+ Annual Report 2025 25
+----
+Category of Shareholding
+As at June 30, 2025
+
+ Categories Shareholders Shareholding Percentage
+ DIRECTORS, CEO, AND THEIR SPOUSE
+ AND MINOR CHILDREN 10 644,348 0.1181
+ ASSOCIATED COMPANIES 5 197,432,497 36.2002
+ BANKS, DFI & NBFI 5 28,879,160 5.2951
+ INSURANCE COMPANIES 1 50,612 0.0093
+ MODARABAS AND MUTUAL FUNDS 5 1,601,669 0.2937
+ GENERAL PUBLIC - LOCAL 12,264 201,615,215 36.9671
+ GENERAL PUBLIC - FOREIGN 976 48,352,354 8.8656
+ OTHERS 140 63,815,622 11.7009
+ FOREIGN COMPANIES 5 2,999,188 0.5499
+
+ Total 13,411 545,390,665 100.00
+
+
+Directors, Chief Executive Officer, and their spouse Number of Shares Held
+ and minor children
+ MR. MOHAMMEDULLA KHAN KHAISHGI 612,840
+ MR. HASNAIN ASLAM 1
+ MR. JOHN LEONE 3
+ MS. MARLENE PELLER 1
+ MR. MUSTAFA KIRDAR 1
+ MR. PATRICK MCGINNIS 1
+ MR. AHMAD AZIZ ZUBERI 20,000
+ MR. ASAD NASIR 500
+ MR. SULEMAN LALANI 10,001
+ MR. ABID HUSSAIN 1,000
+
+
+
+
+ Annual Report 2025 27
+----
+Pattern of Shareholding
+ As Per Requirement of Code of Corporate Governance
+ As at June 30, 2025
+
+ Banks, Development Financial Institutions, Non Banking Financial Institutions, Insurance
+ Number of Shares Held
+ Companies, Modarabas, Brokerage House and Mutual Funds
+ ESCORTS INVESTMENT BANK LIMITED 6,500
+ J S BANK LIMITED. 24,583,760
+ NATIONAL BANK OF PAKISTAN 276
+ NATIONAL BANK OF PAKISTAN 1,542,391
+ MCB BANK LIMITED - TREASURY 2,746,233
+ GHAF LIMITED 50,612
+ CDC - TRUSTEE AKD INDEX TRACKER FUND 118,995
+ CDC - TRUSTEE AKD AGGRESSIVE INCOME FUND 737,500
+ MCBFSL - TRUSTEE PAK OMAN ADVANTAGE ASSET ALLOCATION FUND 72,500
+ CDC - TRUSTEE GOLDEN ARROW STOCK FUND 657,674
+ AL-ZAMIN MODARABA MANAGEMENT (PRIVATE) LIMITED 15,000
+ IGI FINEX SECURITIES LIMITED 1
+ PRUDENTIAL SECURITIES LIMITED 534
+ CAPITAL FINANCIAL SERVICES (PVT.) LIMITED 12,000
+ BULK MANAGEMENT PAKISTAN (PVT.) LTD. 326,115
+ VALIKA ART FABRICS LTD 2,000
+ VALIKA PROPERTIES (PVT) LTD 1,000
+ WESTBURY (PRIVATE) LTD 80,000
+ VALIKA TRADING HOUSE (PRIVATE) LIMITED 1,000
+ TRUSTEE NATIONAL BANK OF PAKISTAN EMPLOYEES PENSION FUND 45,035
+ TRUSTEE NATIONAL BANK OF PAKISTAN EMP BENEVOLENT FUND TRUST 1,580
+ QAISER BROTHERS (PVT.) LTD. 45,000
+ SHAFIQ ASHFAQ (PRIVATE) LIMITED 500
+ QAISER-LG PETROCHEMICALS (PVT) LTD 390,000
+ TRUSTEES OF JS BANK LIMITED-STAFF GRATUITY FUND 3,500,000
+ JS INFOCOM LIMITED 20,077,842
+ ZAHID LATIF KHAN SECURITIES (PVT) LTD. 1,653,500
+ D.S.INDUSTRIES LTD 1,000
+ NH SECURITIES (PVT) LIMITED. 32,909
+ SERVICE INDUSTRIES LIMITED 775,000
+ MAPLE LEAF CAPITAL LIMITED 1
+ MANAGEMENT AND EDUCATIONAL SERVICES (PRIVATE) LIMITED 16,800
+ TARIQ CAPITAL (PRIVATE) LIMITED 1,000
+ EXCEL SECURITIES (PVT.) LTD. 450
+ PEARL SECURITIES LIMITED 9,000
+ PEARL SECURITIES LIMITED 135,930
+ IMGC GLOBAL (PVT.) LIMITED 65,122
+ MEMON SECURITIES (PVT.) LIMITED 64,500
+ FAWAD YUSUF SECURITIES (PVT.) LIMITED 470,000
+ MRA SECURITIES LIMITED 258,500
+ ASSET CARE (PVT.) LIMITED 40,500
+ RAFI SECURITIES (PRIVATE) LIMITED 33,911
+ DALAL SECURITIES (PVT) LTD. 35,000
+ HAMID ADAMJEE TRUST 5,000
+ ADAM SECURITIES LIMITED 844,500
+ ZAFAR MOTI CAPITAL SECURITIES (PVT) LTD. 93
+ SHERMAN SECURITIES (PRIVATE) LIMITED 243,500
+ ENERGY INFRASTRUCTURE HOLDING (PRIVATE) LIMITED 3,500,000
+ DYNASTY FINANCIAL ADVISORS (PRIVATE) LIMITED 7
+ HH MISBAH SECURITIES (PRIVATE) LIMITED 20,000
+ NCC - PRE SETTLEMENT DELIVERY ACCOUNT 15,236,689
+ ARSHAD CORPORATION (PVT) LTD.EMPLOYEES PROVIDENT FUND TRUST 1,000
+
+
+
+28 TRG Pakistan Limited
+----
+Banks, Development Financial Institutions, Non Banking Financial Institutions, Insurance
+ Number of Shares Held
+Companies, Modarabas, Brokerage House and Mutual Funds
+DARSON SECURITIES (PRIVATE) LIMITED 100,000
+ARIF HABIB LIMITED 701,451
+VALIKA TRADING HOUSE (PRIVATE) LIMITED 4,000
+VALIKA ART FABRICS LIMITED 2,000
+VALIKA PROPERTIES (PRIVATE) LIMITED 4,000
+ARSHAD TEXTILE MILLS LIMITED 25,000
+MZW LOGISTICS (PVT.) LIMITED 500
+MOHAMMAD MUNIR MOHAMMAD AHMED KHANANI SECURITIES LIMITED 1,275,000
+MAYARI SECURITIES (PVT) LIMITED 106,500
+BHAYANI SECURITIES (PVT) LTD. 48,500
+ALTAF ADAM SECURITIES (PVT) LTD. 111,000
+DR. ARSLAN RAZAQUE SECURITIES (PVT.) LIMITED 2,336
+FALCON-I (PRIVATE) LIMITED 1
+KIRAN BUILDERS & DEVELOPERS (PRIVATE) LIMITED 136,214
+Y.H. SECURITIES (PVT.) LTD. 1,325,000
+DAWOOD EQUITIES LTD. 45,000
+TRUSTEE-FIRST DAWOOD INV. BANK LTD. & OTHER EMPOLYEES P.FUND 110,000
+PAKISTAN RESOURCES DEVELOPMENT SERVICES (PRIVATE) LIMITED. 30,000
+H.S.Z. SECURITIES (PRIVATE) LIMITED 1
+MUHAMMAD AHMAD NADEEM SECURITIES (SMC-PVT.) LIMITED 5,950
+PATEL SECURITIES (PVT) LTD. 11,000
+AKD SECURITIES LIMITED - AKD TRADE 500
+ALI AKBAR SPINNING MILLS LIMITED 29
+ABA ALI HABIB SECURITIES (PVT) LIMITED 417,000
+BRAVISTO (PVT) LIMITED 1
+EFG HERMES PAKISTAN LIMITED - MF 110,200
+PEARL SECURITIES LIMITED - MF 90,000
+BMA CAPITAL MANAGEMENT LTD. - MF 5,000
+IMPERIAL INVESTMENT (PVT) LTD. 3,200
+JS GLOBAL CAPITAL LIMITED - MF 1,031,542
+ASDA SECURITIES (PVT.) LTD. 40,000
+TRADE SMART SECURITIES (PRIVATE) LIMITED 532,000
+M. F. STOCKS (PRIVATE) LIMITED 3,000
+KTRADE SECURITIES LIMITED 724,001
+INTERACTIVE SECURITIES (PVT) LIMITED 95,500
+NINI SECURITIES (PRIVATE) LIMITED 11,500
+R.T. SECURITIES (PVT) LIMITED 112,112
+YUSUF DYEING AND BLEACHING MILLS (PRIVATE) LIMITED 122,000
+BAWANY SECURITIES (PRIVATE) LIMITED 300,000
+SEMAAB TRADERS (PRIVATE) LIMITED 16,804
+BACKERS & PARTNERS (PRIVATE) LIMITED - MF 1,000
+GROWTH SECURITIES (PRIVATE) LIMITED - MF 5,000
+MRA SECURITIES LIMITED - MF 570,966
+MOHAMMAD MUNIR MOHAMMAD AHMED KHANANI SECURITIES LTD. - MF 1,373,014
+FAWAD YUSUF SECURITIES (PRIVATE) LIMITED - MF 200,000
+ORIENTAL SECURITIES (PRIVATE) LIMITED - MF 5,000
+DARSON SECURITIES (PRIVATE) LIMITED - MF 11,000
+TRUST SECURITIES & BROKERAGE LIMITED - MF 100,390
+GPH SECURITIES (PRIVATE) LIMITED 3,000
+HIGH LAND SECURITIES (PRIVATE) LIMITED 2,000
+K & I GLOBAL CAPITAL (PRIVATE) LIMITED 191
+CMA SECURITIES (PVT.) LIMITED 25,000
+SHAFFI SECURITIES (PVT) LIMITED 60
+ADAM USMAN SECURITIES (PRIVATE) LIMITED 1,034,000
+OCEAN SECURITIES LIMITED 21,000
+TPS PAKISTAN (PRIVATE) LIMITED 2,000
+ABCDATA (PRIVATE) LIMITED 2,500
+ABBASI & COMPANY (PRIVATE) LIMITED 95,000
+
+
+
+ Annual Report 2025 29
+----
+Banks, Development Financial Institutions, Non Banking Financial Institutions, Insurance
+ Number of Shares Held
+ Companies, Modarabas, Brokerage House and Mutual Funds
+ SHEFFIELD (PRIVATE) LIMITED 25,000
+ GLOBE MANAGEMENTS (PRIVATE) LIMITED 210,000
+ B. P. INDUSTRIES (PRIVATE) LIMITED 245,000
+ RJS TEXTILE INDUSTRIES (PRIVATE) LIMITED 900,000
+ H & RS INTERNATIONAL (SMC-PRIVATE) LIMITED 150,000
+ BAWA SECURITIES (PVT) LTD. 3,000
+ BAWA SECURITIES (PVT) LTD. 107,500
+ RAO SYSTEMS (PVT.) LTD. 1,000
+ FDM CAPITAL SECURITIES (PVT) LIMITED 25,000
+ ALOO & MINOCHER DINSHAW CHARITABLE TRUST 1,403
+ AKHAI SECURITIES (PRIVATE) LIMITED 1,020
+ JS GLOBAL CAPITAL LIMITED 60,876
+ CROSBY PAKISTAN (PRIVATE) LIMITED 100,000
+ MAAN SECURITIES (PRIVATE) LIMITED 352,000
+ B & B SECURITIES (PRIVATE) LIMITED 50
+ GROWTH SECURITIES (PVT) LTD. 190,000
+ AXIS GLOBAL LIMITED 31,000
+ TS SECURITIES (PVT) LTD. 25,000
+ B.R.R. GUARDIAN LIMITED 60,000
+ B. R. R. INVESTMENT (PRIVATE) LIMITED 36,756
+ AKD SECURITIES LIMITED. 500,000
+ AQEEL KARIM DHEDHI SECURITIES (PVT.) LIMITED STAFF PRO.FUND 525,000
+ AKD REIT MANAGEMENT COMPANY LIMITED 270,000
+ TMT PRIVATE EQUITY FUND LIMITED 387,094
+ NATIONAL ACADEMY OF PERFORMING ARTS (NAPA) 100,000
+ VENUS SECURITIES (PVT.) LIMITED 22,511
+ ADAM SECURITIES LTD. - MF 4,000
+ BAWA SECURITIES (PVT) LTD. - MF 11,000
+ TIME SECURITIES (PVT.) LIMITED - MF 2,000
+ CREATIVE CAPITAL SECURITIES (PRIVATE) LIMITED - MF 60,000
+ SALMAN MAJEED SECURITIES (PRIVATE) LIMITED 67,375
+ SYED FARAZ EQUITIES (PRIVATE) LIMITED 24,500
+ HASHMANIS (PRIVATE) LIMITED 200,000
+ ORBIT SECURITIES (PRIVATE) LIMITED - MF 48,500
+ RAFI SECURITIES (PRIVATE) LIMITED - MF 10,000
+ SARMAAYA FINANCIALS (PRIVATE) LIMITED 5,000
+ AHSAM SECURITIES (PRIVATE) LIMITED 500
+ MUHAMMAD AMER RIAZ SECURITIES (PVT.) LIMITED 3,455
+ ABA ALI HABIB SECURITIES (PVT) LIMITED - MF 2,000
+ MANAGER TO THE OFFER - TRG PAKISTAN LIMITED 12,600
+
+
+
+
+30 TRG Pakistan Limited
+----
+Pattern of Shareholding
+As at June 30, 2025
+
+
+ Shareholders Holding 5% or More Voting Interest Number of Shares Held Voting Interest
+
+ GREENTREE HOLDINGS LIMITED 162,010,636 28.54
+
+ MR. MUHAMMAD ZIAULLAH KHAN CHISHTI 87,915,789 16.12
+
+
+
+
+ Annual Report 2025 31
+----
+Statement of Financial Position
+As at June 30, 2025
+
+
+ 2025 2024
+ Note ---------- (Rupees in '000) ----------
+ASSETS
+
+Non-current assets
+Operating fixed assets 4 602 1,292
+Long term investment 5 46,654,867 40,544,488
+Long term deposit 75 75
+ 46,655,544 40,545,855
+Current assets
+Accrued interest 6 254 235
+Prepayment 973 887
+Taxation - net 4,627 3,399
+Cash and bank balances 7 27,164 31,654
+ 33,018 36,175
+Total assets 46,688,562 40,582,030
+
+EQUITY AND LIABILITIES
+
+Share capital and reserves
+Authorized share capital 8 7,330,000 7,330,000
+
+Share capital
+Issued, subscribed and paid-up capital 8 5,453,907 5,453,907
+
+Revenue reserves
+Foreign currency translation reserve 28,850,885 28,127,185
+Unappropriated profit / (loss) 3,628,910 (295,075)
+ 37,933,702 33,286,017
+Non-current liabilities
+Deferred tax liabilities - net 9 7,660,610 6,744,053
+
+Current liabilities
+Payable to related parties 10 1,051,094 520,106
+Accrued and other liabilities 11 28,141 16,284
+Unclaimed dividend 12 14,654 15,259
+Payable to provident fund 361 311
+ 1,094,250 551,960
+Total equity and liabilities 46,688,562 40,582,030
+
+Contingencies and commitments 13
+
+
+The annexed notes 1 to 29 form an integral part of these financial statements.
+
+
+
+
+ Chief Executive Officer Chief Financial Officer Director
+
+
+ Annual Report 2025 39
+----
+9. DEFERRED TAX LIABILITIES - net
+
+ Breakup and treatment of deferred tax balances are as follows:
+
+ 2025
+ At July 1, Recognized Recognized At June 30,
+ 2024 in Profit and in OCI 2025
+ Loss
+ ------------------------------------ (Rupees in '000) ------------------------------------
+ Taxable / (deductible) temporary
+ differences on:
+
+ Equity accounted investee 6,744,091 788,845 127,712 7,660,648
+
+ Accelerated tax depreciation (38) - - (38)
+ 6,744,053 788,845 127,712 7,660,610
+
+ 2024
+ At July 1, Recognized Recognized At June 30,
+ 2023 in Profit and in OCI 2024
+ Loss
+ ------------------------------------ (Rupees in '000) ------------------------------------
+ Taxable / (deductible) temporary
+ differences on:
+
+ Equity accounted investee 12,371,045 (5,386,015) (240,939) 6,744,091
+
+ Accelerated tax depreciation (38) - - (38)
+ 12,371,007 (5,386,015) (240,939) 6,744,053
+
+ 9.1 As on June 30, 2025, deferred tax asset amounting to Rs. 304.565 million (June 30, 2024: Rs. 151.907 million) in respect of unabsorbed
+ tax losses has not been recognised in these financial statements.
+
+ 10. PAYABLE TO RELATED PARTIES
+
+ 10.1 This includes payable to TRGIL, an associate of the Company, for funds advanced by TRGIL to the Company for meeting its day to
+ day operational expenses. During the year, funds amounting to US$ 0.935 million (2024: US$ 0.615 million) equivalent to Rs. 261.123
+ million (2024: Rs. 173.869 million) were advanced by TRGIL. Furthermore, expense incurred by TRGIL on behalf of the Company
+ amounted to US$ 0.888 million (2024: US$ 0.628 million) equivalent to Rs. 247.388 million (2024: Rs. 177.132 million), whereas,
+ foreign exchange loss recognised in respect of this foreign liability amounted to Rs.18.164 million (2024: foreign exchange gain of
+ Rs.10.524 million).
+
+ 10.2 This also includes payable to TRG Private Limited, an associate of the Company, with respect to shared administrative expenses
+ incurred by TRG Private Limited on behalf of the Company amounting to Rs. 5.111 million (2024: Rs. 0.798 million). During the year,
+ an amount of Rs. 5.111 million (2024: Rs. 2.868 million) has been charged in this respect by the associated company.
+
+
+ 11. ACCRUED AND OTHER LIABILITIES 2025 2024
+ --------- (Rupees in '000) ---------
+
+ Accrued expenses payable 25,962 11,976
+ Other liabilities 2,179 4,308
+ 28,141 16,284
+
+
+ 12. UNCLAIMED DIVIDEND
+
+ This represents the unclaimed dividends pertaining to the years 2009 and 2021. The Company declared and paid the dividends but
+ certain shareholders are yet to claim their dividends.
+
+
+
+
+54 TRG Pakistan Limited
+----
+13. CONTINGENCIES AND COMMITMENTS
+
+13.1 Contingencies
+
+13.1.1 The deemed assessments for the tax years 2003 and 2004 had been amended by the Taxation Officer (TO) whereby the exemption
+ claimed under clause (101) Part I of the Second Schedule to the Income Tax Ordinance, 2001 (the Ordinance) were rejected in
+ both these years and tax demands of Rs. 0.60 million and Rs. 0.09 million had been created respectively. The first appeal filed by the
+ Company before Commissioner Inland Revenue (Appeals) against the amended orders had been rejected. The Company preferred
+ second appeal in both the years before the Appellate Tribunal Inland Revenue (ATIR) which decided the appeal in the favor of the
+ Company through consolidated order dated March 28, 2013. Application has been filed with the tax authorities for passing the
+ appeal effect orders which are currently pending. Accordingly, no provision has been made for the said matters in these financial
+ statements.
+
+13.1.2 The Assistant/Deputy Commissioner Inland Revenue (ACIR) through his order dated May 29, 2024 for the Tax Year 2022 raised a
+ tax demand of Rs. 354,547,720 in respect of super tax under section 4C of the Income Tax Ordinance, 2001 (the Ordinance) on
+ unrealized dilution gain recognized on its long-term investment in its associated Company i.e. The Resource Group International
+ Limited (TRGIL), because of redemption of shares by certain other shareholders of TRGIL. The Company being aggrieved by this
+ order of ACIR, filed an appeal before Appellate Tribunal Inland Revenue (ATIR) which is still pending. The Company also filed a suit
+ in honourable High Court of Sindh which granted an order prohibiting tax authorities from taking any coercive measures for
+ recovery of the impugned demand. Based on the views of tax advisor of the Company, the management believes that the matters
+ will ultimately be decided in the favour of the Company. Accordingly, no provision has been made in these financial statements.
+
+13.1.3 During the year, deemed assessment for the tax year 2021 has been amended by the Taxation Officer whereby deductions claimed
+ were questioned and a tax demand of Rs. 9.38 million has been raised. Being aggrieved by the said order, the Company filed an
+ appeal before the Commissioner Inland Revenue (Appeals) and paid 10% of the demanded income tax in order to restrict recovery
+ proceedings. The appeal is currently pending and is yet to be heard. Based on the views of tax advisor of the Company, the
+ management believes that the matter will ultimately be decided in Company's favour. Accordingly, no provision has been made in
+ these financial statements and 10% paid tax demand has been recorded as advance tax at year end.
+
+13.2 There are no other contingencies as on June 30, 2025 unless disclosed elsewhere in these financial statements.
+
+13.3 Commitments
+
+ There were no commitments outstanding as at June 30, 2025 and June 30, 2024.
+
+14. INTEREST INCOME
+
+ This represents interest income earned on conventional bank deposits.
+
+
+15. ADMINISTRATIVE AND OTHER EXPENSES 2025 2024
+ Note --------- (Rupees in '000) ---------
+
+ Auditors' remuneration 15.1 & 15.2 2,500 2,500
+ Exchange loss / (gain) 10.1 18,164 (10,524)
+ Others 526,268 337,937
+ 546,932 329,913
+
+15.1 Auditors' remuneration
+
+ Audit fee 1,265 1,265
+ Half yearly review and other certifications 705 705
+ Sales tax 185 185
+ Out of pocket expenses 345 345
+ 2,500 2,500
+
+15.2 Auditors’ remuneration for the years ended June 30, 2025, June 30, 2024 & for the year ended June 30, 2023 is subject to approval
+ at Annual General Meeting.
+
+
+
+
+ Annual Report 2025 55
+----
+16. TAXATION 2025 2024
+ Note --------- (Rupees in '000) ---------
+ Current tax:
+ - Current year - -
+ - Prior years 16.1 1,153 -
+ - Deferred tax 9 788,845 (5,386,015)
+ 789,998 (5,386,015)
+
+ 16.1 During the year, the Assistant/Deputy Commissioner Inland Revenue (ACIR)/(DCIR) issued a notice on account of failure to pay
+ advance tax on due tax for the Tax Year 2021 and raised a demand of Rs. 1.153 million as default surcharge U/S 205/147 of the Income
+ Tax Ordinance, 2001 (the Ordinance). The Company has paid the said demand within due date in compliance with the said notice.
+
+ 16.2 Reconciliation of income tax expense and accounting profit 2025 2024
+ --------- (Rupees in '000) ---------
+
+ Profit / (Loss) before taxation 4,713,983 (36,234,115)
+ Taxation (789,998) 5,386,015
+ Profit / (Loss) after taxation 3,923,985 (30,848,100)
+
+ Income tax using applicable tax rate of 29% (2024: 29%) 1,367,055 (10,507,893)
+ Effect of tax on income charged at different rate (736,255) 5,026,947
+ Others 159,198 94,931
+ 789,998 (5,386,015)
+
+ 17. EARNINGS / (LOSS) PER SHARE - basic and diluted
+
+ Profit / (Loss) after tax for the year attributable to ordinary shareholders 3,923,985 (30,848,100)
+
+ ------- (Number of shares) -------
+ Weighted average number of ordinary shares
+ outstanding during the year 545,390,665 545,390,665
+
+ 2025 2024
+ ---------- (Rupee) ----------
+
+ Earnings / (Loss) per share 7.19 (56.56)
+
+ 17.1 There is no dilution effect of potential ordinary shares on the Company's earnings per share.
+
+ 2025 2024
+ 18. NET CASH USED IN OPERATIONS Note --------- (Rupees in '000) ---------
+
+ Net profit / (loss) before taxation 4,713,983 (36,234,115)
+ Adjustments for:
+ Depreciation 4 690 666
+ Interest income on bank balance (1,948) (2,562)
+ Share of (profit) / loss in equity accounted investee (5,258,967) 35,906,764
+ Effect on cash flows of working capital changes 18.1 542,809 339,608
+ (4,717,416) 36,244,476
+ (3,433) 10,361
+
+ 18.1 Working capital changes
+
+ Increase in current Assets:
+ Prepayments (86) (689)
+
+ Increase in current liabilities:
+ Accrued and other liabilities 11,857 903
+ Payable to Provident fund 50 59
+ Payable to related parties 530,988 339,335
+ 542,895 340,297
+ 542,809 339,608
+
+56 TRG Pakistan Limited
+----
+19. REMUNERATION OF CHIEF EXECUTIVE, DIRECTORS AND EXECUTIVES
+
+ The aggregate amount charged in the financial statements for remuneration to Chief Executive Officer, Director and Executives of
+ the Company is as follows:
+ 2025
+
+ Chief Executive Directors Executives
+ Officer
+ -------------------------- (Rupees in '000) --------------------------
+
+ Fees / remuneration - 42,600 -
+ Managerial remuneration - - 71,607
+ Bonus - - 8,481
+ Other benefits - - 7,814
+ Company's contribution to provident fund - - 4,336
+
+ -------------------------- (Number) --------------------------
+
+ Number of persons 1 8 6
+
+
+ 2024
+
+ Chief Executive Directors Executives
+ Officer
+ -------------------------- (Rupees in '000) --------------------------
+
+ Fees / remuneration - 27,600 -
+ Managerial remuneration - - 57,073
+ Bonus - - 9,368
+ Other benefits - - 6,140
+ Company's contribution to provident fund - - 3,448
+ -------------------------- (Number) --------------------------
+
+ Number of persons 1 7 6
+
+
+20. RECONCILIATION OF MOVEMENT OF EQUITY AND LIABILITIES TO CASH FLOWS ARISING FROM
+ FINANCING ACTIVITIES
+
+ Unclaimed
+ dividend
+ (Rupees in '000)
+
+ Balance as at July 1, 2024 15,259
+
+ Changes from financing cash flows
+ Dividend paid (605)
+ Total changes from financing cash flows (605)
+
+ Balance as at June 30, 2025 14,654
+
+
+
+
+ Annual Report 2025 57
+----
+The following are the contractual maturities of financial liabilities:
+ 2025
+ Carrying Contractual Maturity
+ amount cash flows up to one
+ year
+ ------------------ (Rupees in '000) ------------------
+ Financial liabilities
+ Accrued and other liabilities 28,141 28,141 28,141
+ Payable to provident fund 361 361 361
+ Payable to related parties 1,051,094 1,051,094 1,051,094
+ 1,079,596 1,079,596 1,079,596
+
+
+ 2024
+ Carrying Contractual Maturity
+ amount cash flows up to one
+ year
+ ------------------ (Rupees in '000) ------------------
+ Financial liabilities
+ Accrued and other liabilities 16,284 16,284 16,284
+ Payable to provident fund 311 311 311
+ Payable to related parties 520,106 520,106 520,106
+ 536,701 536,701 536,701
+
+
+21.3 Market risk
+
+ Market risk is the risk that the value of the financial instruments may fluctuate as a result of changes in market interest rates or the
+ market price due to a change in credit rating of the issuer or the instrument, change in market sentiments, speculative activities,
+ supply and demand of securities and liquidity in the market.
+
+ Management believes that fair values of the Company's financial assets and liabilities are not materially different from their carrying
+ values since all of the financial instruments of the Company are classified as amortized cost except for Company's share of profit
+ from equity accounted associate which is indirectly exposed due to fair valuation risk of mark to market treatment of certain
+ portfolio investments.
+
+21.3.1 Currency risk
+
+ Foreign currency risk is the risk that the value of financial asset or a liability will fluctuate due to a change in foreign exchange rates.
+ It arises mainly where receivables and payables exist due to transactions entered into foreign currencies.
+
+ Exposure to currency risk
+
+ The Company primarily has foreign currency exposure in USD, however, the Company has not hedged its foreign currency
+ exposure as the Company believes that foreign currency exposure is not significant to the Company's financial position and
+ performance.
+
+ A one percent strengthening / (weakening) of the US Dollar against Rupee at June 30, 2025 would have (decreased) / increased
+ equity and statement of profit or loss account by Rs. 52.408 million (June 30, 2024: Rs. 358.962 million). This analysis assumes that
+ all other variables, in particular interest rates, remain constant. The analysis was performed on the same basis for 2024.
+
+ The sensitivity analysis prepared is not necessarily indicative of the effects on profit or loss for the year and assets / liabilities of
+ the Company.
+
+21.3.2 Interest rate risk
+
+ Interest rate risk is the risk that the fair value or future cash flows of a financial instrument will fluctuate because of changes in
+ market interest rates.
+
+ Management believes that interest rate exposure is not significant to the Company's financial position.
+
+
+
+
+ Annual Report 2025 59
+----
+21.3.3 Fair values of financial assets and liabilities
+
+ Fair value is the price that would be received to sell an asset or paid to transfer the liability in an orderly transaction between
+ market participants at the measurement date. The carrying value of all financial assets and financial liabilities disclosed in these
+ financial statements are approximate to their fair values. Fair value of the company's financial assets and liabilities are not
+ significantly different from their carrying value.
+
+ 22. CAPITAL RISK MANAGEMENT
+
+ The Company’s objectives when managing capital are to safeguard the Company’s ability to continue as a going concern in order
+ to provide returns for shareholders and benefits for other stakeholders and to maintain a strong capital base to support the
+ sustained development of its business.
+
+ The Company manages its capital structure by monitoring return on net assets and makes adjustments to it in the light of changes
+ in economic conditions. In order to maintain or adjust the capital structure, the Company may adjust the amount of dividend paid
+ to the shareholders or issue bonus / new shares.The Company also monitors capital using a gearing ratio, which is net debt, interest
+ bearing loans and borrowings including finance cost thereon. Capital signifies equity as shown in the balance sheet plus net debt.
+
+ The Company is not subject to any externally imposed capital requirements.
+
+ 23. OPERATING SEGMENTS
+
+ The financial information has been prepared on the basis of a single reportable segment.
+
+ 24. RELATED PARTY DISCLOSURES
+
+ Related parties comprise of associates, subsidiaries, directors and their close family members, staff retirement benefit fund and key
+ management personnel of the Company. Transactions with related parties are carried out on agreed basis and are settled in
+ ordinary course of business. Remuneration and benefits to executives of the Company are in accordance with the terms of the
+ employment while contribution to the provident fund is in accordance with Staff Service Rules.
+
+ Key management personnel are those persons having authority and responsibility for planning, directing and controlling the
+ activities of the Company. The Company considers its Chief Executive Officer, Chief Financial Officer, Company Secretary,
+ Non-Executive Directors and departmental heads to be its key management personnel. There are no transactions with key
+ management personnel other than their terms of employment / entitlement.
+
+ Related party transactions and balances other than those disclosed elsewhere in these financial statements are as follows:
+
+
+ Name of Related Party Nature of Transactions 2025 2024
+ ---- (Rupees in '000) ----
+ Payable to related parties
+
+ Directors Board and other meeting fees 900 900
+ Key management personnel Remuneration 4,748 4,107
+ Staff retirement fund - TRG Pakistan Staff
+ Employees Provident Fund Company's Contribution 361 311
+ 6,009 5,318
+
+
+
+
+60 TRG Pakistan Limited

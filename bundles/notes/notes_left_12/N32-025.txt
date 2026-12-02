@@ -1,0 +1,63 @@
+Label: N32-025
+Company: HBL Growth Fund
+Report year (YEAR): 2009
+
+CASH FLOWS FROM FINANCING ACTIVITIES
+Dividend paid
+Net cash used in financing activities (289,015) (1,610,957)
+ (289,015) (1,610,957)
+Net decrease in cash and cash equivalents (570,706) (637,780)
+Bank balances at the beginning of the year 867,546 1,505,326
+Bank balances at the end of the year 5 296,840 867,546
+=======================================================================================
+STATEMENT OF CHANGES IN EQUITY FOR THE YEAR ENDED JUNE 30, 2009=================================================================================================================================
+ Issued, Premium Reserve Unappropriated Unrealised Total
+ subscribed on issue for issue Profit / appreciation on
+ and paid up of of bonus (accumulated re-measurement
+ capital certificates certificates loss) classified as
+ of investments
+ 'available for
+ sale' - net
+=================================================================================================================================
+ Rupees in '000'
+=================================================================================================================================
+Balance as at July 01, 2007 2,835,000 2,992,500 - 4,561,137 3,100,296 13,488,933
+Final cash dividend @ 42.5% for the
+year ended June 30, 2007
+(Rs. 4.25 per certificate) - - - (1,204,875) - (1,204,875)
+Loss for the year - - - (598,981) - (598,981)
+Interim cash dividend @ 15% for the
+year ended June 30, 2008
+(Rs. 1.5 per certificate) - - - (425,250) - (425,250)
+Unrealised appreciation on
+re-measurement of investments
+classified as 'available for sale' - ne - - - - 24,601 24,601
+Balance as at June 30, 2008 2,835,000 2,992,500 - 2,332,031 3,124,897 11,284,428
+Final cash dividend @ 10% for the
+year ended June 30, 2008
+(Re. 1 per certificate) - - - (283,500) - (283,500)
+Loss for the year - - - (2,342,951) - (2,342,951)
+Unrealised diminution on
+re-measurement of investments
+classified as 'available for sale' - ne - - - - (2,135,120) (2,135,120)
+Balance as at June 30, 2009 2,835,000 2,992,500 - (294,420) 989,777 6,522,857
+=================================================================================================================================
+NOTES TO AND FORMING PART OF THE FINANCIAL STATEMENTS FOR THE YEAR ENDED JUNE 30, 2009
+
+1. STATUS AND NATURE OF BUSINESS
+
+1.1. PICIC Growth Fund (the Fund) is a closed end scheme. The registered office of the Fund is situated at Karachi, Pakistan. The certificates of the Fund are listed on all Stock Exchanges of Pakistan. The principal business of the Fund is to invest in listed equity securities with an objective to generate capital growth.
+
+The Fund is being managed by PICIC Asset Management Company Limited which is the Management Company. Central Depository Company of Pakistan Limited is the Trustee of the Fund.
+
+JCR-VIS Credit Rating Company Limited has assessed the fund's performance ranking at 'MFR - 1' Star for the one year period ended March 31, 2009. Management quality rating of 'AM 3' has been assigned by JCR-VIS Credit Rating Company Limited to PICIC Asset Management Company Limited.
+1.2. The Securities and Exchange Commission of Pakistan (SECP) notified the Non-Banking Finance Companies and Notified Entities Regulations, 2008 during the year. As per clause 65 of these regulations a closed end fund shall, upon expiry of every 5 years from November 21, 2007, hold a meeting of certificate holders to seek the approval of the certificate holders (by special resolution) to convert into an open end scheme or revoke the closed end scheme. However, as the Funds 'Available for sale' portfolio is frozen as a result of an agreement with the Privatization Commission, Government of Pakistan, the Fund is required to hold the aforementioned meeting on the completion of one year from the date of removal of freezing of the portfolio or five years from November 21, 2007 whichever is later.
+2. STATEMENT OF COMPLIANCE
+
+2.1. These financial statements have been prepared in accordance with approved accounting standards as applicable in Pakistan. Approved accounting standards comprise of such International Financial Reporting Standards (IFRS) issued by the International Accounting Standards Board as are notified under the Companies Ordinance, 1984, the requirements of the Trust Deed, the Non-Banking Finance Companies (Establishment and Regulation) Rules, 2003 (the NBFC Rules), the Non-Banking Finance Companies and Notified Entities Regulations, 2008 (the NBFC Regulations) and directives issued by the Securities and Exchange Commission of Pakistan (SECP). Wherever the requirements of the Trust Deed, the NBFC Rules, the NBFC Regulations or directives issued by SECP differ with the requirements of IFRS, the requirements of the Trust Deed, the NBFC Rules, the NBFC Regulations or the directives issued by SECP prevail.
+2.2. Standards, interpretations and amendments to published approved accounting standards that are effective in the current year During the year ended June 30, 2009, IFRS 7 'Financial Instruments: Disclosures' became effective. IFRS 7 has superseded IAS 30 and disclosure requirements of IAS 32. Adoption of this standard has only resulted in additional disclosures which have been set out in note 17 to these financial statements.
+
+There are other standards, amendments and interpretations that were mandatory for accounting periods beginning on or after July 1, 2008 but were considered not to be relevant or did not have any significant effect on the Fund's operations.
+2.3. Standards, interpretations and amendments to published accounting standards that are not yet effective IAS 1 (Revised), 'Presentation of financial statements' (effective for annual periods beginning on or after January 1, 2009), was issued in September 2007. The revised standard requires an entity to present, in a statement of changes in equity, all owner changes in equity.
+
+All non-owner changes in equity (i.e. comprehensive income) will be required to be presented separate

@@ -1,0 +1,60 @@
+Label: Q17-015
+
+FILE r.pdf pages=12 ocr=False consolidated_statements=False
+===== PLS page 3 =====
+ TPL REIT Fund   -   |
+ Unconsolidated Statement of Profit or Loss
+ For the year ended 30 June 2026
+   2026   2025
+ CONTINUING OPERATIONS   Note   (Rupees in '000)
+ INCOME
+ Unrealised gain on remeasurement of investments
+  through profit or loss   5   1,054,432   1,208,748
+ Dividend income   17   5,000   285,000
+ Profit on bank deposits and loans   156   29,074
+ Total income   1,059,588   1,522,821
+ EXPENSES
+ Management fee of the REIT Management Company   10.2   561,155   574,018
+   10.3   133,822
+ Performance fee of the REIT Management Company
+ Remuneration of the Trustee   11.1   16,693   15,307
+   12.1   25,000   25,000
+ SECP monitoring fee
+ Auditor's remuneration   18   7,527   6,844
+   7.068   9,878
+ Legal and professional fee
+   4   5,123   5,123
+ Amortisation of preliminary expenses and floatation costs
+   513   467
+ Fund rating fee
+   339   345
+ Share registrar fee
+   2,801   329
+ Listing fee
+   1,151   1,156
+ Bank and custody charges
+   522   369
+ Printing charges
+ Total expenses
+   (627,891)   (772,658)
+ OPERATING PROFIT   431,697   750,163
+ Finance cost   13.1   (40,063)   (38,481)
+ PROFIT BEFORE TAXATION   391,634   711,682
+ Taxation   19
+ PROFIT FROM CONTINUING OPERATION   391,634   711,682
+ DISCONTINUED OPERATIONS:
+   6   (1,969,234)   46,602
+ (Loss) / profit from discontinued operations   -   net of tax
+   (1,577,600)   758,284
+ (LOSS)/PROFIT FOR THE YEAR
+   (Rupees)
+   20   (0.86)   0.41
+ (LOSS)/EARNINGS PER UNIT   -   BASIC AND DILUTED
+   20   0.21   0.39
+ EARNINGS PER UNIT   -   FROM CONTINUING OPERATIONS
+ The annexed notes 1 to 27 form an integral part of these financial statements.
+KM
+   27
+   CHIEF FINANCIAL OFFICER   DIRECTOR
+   CHIEF EXECUTIVE OFFICER
+

@@ -1,0 +1,31 @@
+Label: Q16-008
+
+FILE r.pdf pages=60 ocr=False consolidated_statements=False
+===== PLS page 28 =====
+   STATEMENT OF PROFIT OR LOSS AND OTHER COMPREHENSIVE INCOME
+   FOR THE YEAR ENDED JUNE 30, 2026
+   2026   2025
+   Note   Rupees   Rupees
+Income   17   28,771,434   41,742,544
+Provision of ECL in respect of Diminsihing Musharaka Financing   6   496,784   -
+Operating expenses   18   7,549,743   8,884,417
+Depreciation of property and equipment-Ijarah   5   2,347,916   4,551,958
+   10,394,443   13,436,375
+Other income   19   1,055,493   2,458,099
+Profit before management fee   19,432,484   30,764,268
+Management fee   971,624   1,538,213
+Sales tax on management fee   145,744   230,732
+Provision for worker's welfare fund   395,368   579,906
+   1,512,736   2,348,852
+Profit before taxation   17,919,748   28,415,416
+Taxation   20   2,883,812   2,706,683
+Profit after taxation   15,035,936   25,708,733
+Other comprehensive income   -   -
+Total comprehensive income   15,035,936   25,708,733
+Earnings per certificate - basic & diluted   21   0.75   1.39
+The annexed notes from 1 to 34 form an integral part of these financial statements.
+   For Popular Islamic Modaraba Management Company (Private) Limited (Management Company)
+   --SD--   --SD--   --SD--   --SD--
+Chief Executive Officer   Chief Financial Officer   Director   Director
+   -26-
+

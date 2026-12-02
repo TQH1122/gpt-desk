@@ -1,0 +1,632 @@
+Label: N15-020
+Company: Emco Industries Limited
+Report year (YEAR): 2026
+
+Directors Report for FY2026
+ EMCO Industries Limited | Year ended June 30, 2026
+ On behalf of the Board of Directors, we welcome shareholders to the 71st Annual General Meeting of EMCO
+ Industries Limited and present the audited financial statements, together with the Auditors' Report, for the
+ year ended June 30, 2026. EMCO increased revenue, production and exports during a year of significant
+ disruption, while delivery-related charges and financing costs constrained profitability. The financial results
+ are summarised below:
+ 2026 2025
+ Rupees Rupees
+
+ Profit before levy and taxation 112,693,454 42,089,544
+ Taxation (43,250,977) 13,650,830
+
+ Profit after Tax 69,442,477 55,740,374
+ Net Loss on Actuarial Valuation (1,713,518) (1,510,064)
+
+ Total Comprehensive Profit 67,728,959 54,230,310
+ Incremental Depreciation on Revaluation Surplus-PPE 28,071,846 24,932,674
+
+ 95,800,805 79,162,984
+ Reserves Including Accumulated Profit brought forward 1,101,473,324 1,022,310,340
+
+ Reserves including Accumulated Profit carried forward 1,197,274,129 1,101,473,324
+
+ Earnings per Share 1.98 1.59
+
+ REVIEW OF OPERATING RESULTS
+
+ Global Economic and Industry Environment
+
+ The financial year from July 1, 2025 to June 30, 2026 was marked by changing trade policies, persistent
+ geopolitical conflict and renewed disruption to energy and transport markets. Higher United States tariffs,
+ including measures introduced in August 2025, and continuing uncertainty in United States-China trade
+ relations influenced sourcing decisions, investment and cross-border trade. For EMCO, customer interest
+ in a broader supplier base presents an opportunity, although tariff changes can also affect the landed cost
+ and competitiveness of Pakistani products. Any benefit therefore depends on product-specific market access
+ and commercial terms.
+
+ The continuing Russia-Ukraine war and instability in the Middle East, including the Gaza conflict and Red
+ Sea shipping insecurity, sustained uncertainty over international supply chains. Diversion of shipping away
+ from established routes increased voyage distances and complicated delivery planning. The escalation
+ involving Iran from late February 2026, and the effective closure of the Strait of Hormuz during part of the
+ second half of the financial year, added a major energy and logistics shock. Despite an agreement announced
+ on June 14, 2026 that included reopening the Strait; this did not imply an immediate return to normal
+ shipping conditions.
+
+ These developments exposed manufacturers and customers to volatile fuel prices, freight charges, insurance
+ costs and delivery lead times. For EMCO, the principal implications are pressure on production and transport
+ costs, greater uncertainty over shipment schedules and the need to assess customers' ability to receive goods
+ on agreed dates.
+
+ Alongside these risks, the long-term requirement for electricity networks continued to strengthen. Electrification,
+ renewable generation, energy storage and the expansion of data centres are increasing the need for reliable
+ transmission and distribution infrastructure. The International Energy Agency's Electricity 2026 report
+ identifies inadequate grid capacity as a major constraint and estimates that annual grid investment needs
+ to rise by approximately 50% by 2030 from about US$400 billion. Management considers this a favourable
+ demand backdrop for EMCO's substation insulators and substation products in particular, subject to customer
+ qualification, competitive pricing and dependable delivery.
+
+12
+----
+Pakistan Economic and Operating Environment
+Pakistan's economy entered FY2025-26 with improving macroeconomic conditions under the IMF-supported
+reform programme. The IMF's May 2026 assessment recorded a recovery in activity during the first half,
+broadly balanced external accounts and stronger reserve accumulation. However, the Middle East conflict
+weakened the near-term outlook through higher import costs and renewed inflationary pressure. The year
+therefore combined progress towards stability with continuing vulnerability to external shocks.
+The earlier easing of financial conditions was followed by renewed monetary tightening: the State Bank of
+Pakistan increased its policy rate by 100 basis points to 11.50%, effective April 28, 2026. Its July assessment
+reported headline inflation of 11.1% in June and a slowdown in economic activity during the final quarter
+of FY2026.
+
+The severe monsoon floods of 2025 added to Pakistan's economic and humanitarian challenges, disrupting
+communities, agriculture and infrastructure. They also reinforced the importance of resilient transport routes,
+supplier continuity and industrial contingency planning.
+
+For the power-equipment industry, fiscal restraint and the financial condition of public-sector utilities
+continued to influence the timing of tenders, project execution and collections. Structural inefficiencies and
+circular debt in the power and gas sectors remained central reform issues. Energy tariff adjustments, tax
+compliance requirements and exposure to imported fuel and materials continued to affect industrial
+competitiveness. Although reform can improve sector viability over time, it does not immediately translate
+into predictable procurement or lower manufacturing costs presently.
+
+Company Financial Performance
+Sales revenue increased by 29.7% to Rs. 4,679.41 million. Profit before levy and taxation was Rs. 112.69
+million, compared with Rs. 42.09 million in the preceding year, while profit after tax rose to Rs. 69.44 million
+from Rs. 55.74 million. Earnings per share increased to Rs. 1.98 from Rs. 1.59. The improvement demonstrates
+progress in expanding the business, although the post-tax margin remained modest at approximately 1.5%.
+Domestic demand remained uneven, with constrained public-sector expenditure affecting the timing and
+composition of orders. Management continued to adapt EMCO's business through production improvements,
+export development and a broader portfolio of high-voltage switchgear and metal components for the energy
+sector. Finished goods inventories remained elevated at year end. There was an improvement in demand
+during the subsequent audit period, which is expected to support inventory conversion, subject to delivery
+and collection schedules.
+
+Direct exports increased by 43%, providing a growing contribution to revenue and a broader market base.
+This progress supports the Company's strategy of reducing its dependence on the timing of domestic utility
+procurement, while recognising that international business also carries freight, tariff, credit and execution
+risks.
+
+Liquidated damages of Rs. 99.17 million were recognised during the year, equivalent to approximately 2.1%
+of annual sales. Management attributes delivery pressure in part to higher logistics costs, regional supply-
+chain disruption and conflict zone triggered transshipment delays. These charges materially affected
+profitability and underline the importance of realistic delivery commitments, closer coordination between
+production and sales, and timely shipment planning. Management expects further exposure to reduce as
+delayed orders are completed.
+
+Financing costs and working-capital requirements remained significant constraints. Management continued
+to pursue component localisation to reduce import dependence and exposure to foreign-currency procurement.
+Export receipts can provide a partial offset to foreign-currency input costs, although the benefit depends
+on the timing, currency and value of receipts and payments. Sustained improvement in profitability will
+require tighter control over inventories, collections, production losses and delivery-related charges.
+
+Production Capacity and Product Diversification
+Insulator production increased to 3,737 tons from 3,224 tons, an improvement of approximately 15.9%.
+EMCO's product mix is increasingly directed towards larger apparatus and substation insulators and products
+developed for export customers. These products differ from conventional line insulators in physical dimensions,
+less dense kiln loading density and longer firing cycle requirements, which affects the annual tonnage
+achievable from the installed infrastructure.
+
+
+
+
+ ANNUAL REPORT 2026 13
+----
+Accordingly, the historical rated tonnage should be understood in the context of its underlying product mix.
+ A lower achievable tonnage under the present mix does not, by itself, establish a reduction in installed
+ capability or operating efficiency. Production planning and capacity utilisation may be assessed more
+ accurately against the relevant product mix and available kiln cycles in the relevant production mix configuration.
+
+ Tenders announced towards the end of the financial year and orders received subsequently indicate improving
+ domestic demand. The order book presently exceeds four months of production capacity. Converting these
+ orders into revenue will depend on product-specific production availability, customer requirements and
+ delivery schedules.
+
+ The development of high-voltage disconnect switches, instrument transformers and metal components
+ broadens EMCO's participation in the energy sector and supports import substitution. We foresee encouraging
+ demand for these products. Further expansion will depend on the completion and maintenance of relevant
+ testing, customer approvals and economically viable local manufacturing arrangements.
+
+ Export Development and Growth Potential
+ Direct export sales reached Rs. 660.41 million, representing growth of 43% over the previous year and
+ approximately 14.1% of total revenue. Products were supplied to the United States, the United Arab Emirates,
+ Turkey, Brazil, Argentina, Hong Kong and Colombia. The presence established in North America and Latin
+ America is particularly significant in extending EMCO's reach beyond its domestic customer base.
+
+ The principal achievement over the past year is the broader commercial foundation created through actual
+ overseas deliveries, experience in meeting different customer specifications and a larger base of international
+ business. Management reports that substantially larger export orders have been secured and are under
+ execution. These developments provide a basis for deeper customer relationships and further repeat business.
+
+ Management sees the United States as a potential leading export market, alongside opportunities to deepen
+ existing relationships in Latin America, Turkey and other destinations. International grid investment and
+ customers' interest in diversifying supply sources support this opportunity. EMCO's ability to capture it will
+ depend on consistent product quality, customer acceptance, competitive total landed cost and reliable lead
+ times.
+
+ The immediate priority is to convert the export order book into sustainable earnings and cash flows. This
+ requires production commitments aligned with kiln availability, pricing that reflects the full cost of quality
+ and delivery, and shipment schedules agreed with customers. Freight increases can delay customer collection
+ even where freight is contractually borne by the buyer. Customer and geographic diversification, together
+ with careful credit assessment, will remain important as the export business grows.
+
+ CODE OF CORPORATE GOVERNANCE
+
+ The requirements of the Code of Corporate Governance set out in the Pakistan Stock Exchange Listing
+ Regulations, as applicable for the year ended June 30, 2026, have been adopted and duly complied with by
+ the Company. A statement to this effect is annexed to this report.
+
+ The Board confirms that:
+
+ The financial statements for the year ended June 30, 2026 fairly present the Company's state of affairs,
+ results of operations, cash flows and changes in equity.
+ Proper books of account have been maintained.
+ Appropriate accounting policies have been applied consistently in preparing the financial statements,
+ and accounting estimates are based on reasonable and prudent judgment.
+ International Accounting Standards, as applicable in Pakistan, have been followed in preparing the
+ financial statements.
+ The system of internal control is sound in design and has been effectively implemented and monitored.
+ There has been no material departure from the applicable best practices of corporate governance,
+ as detailed in the relevant regulations.
+ All members of the Board of Directors have either completed the Directors' Training Program or are
+ exempt from it.
+ The value of Provident Fund assets, including accrued interest, was Rs. 9.9 million, based on its
+ audited accounts as at December 31, 2025.
+
+
+
+14
+----
+STATEMENT OF FINANCIAL POSITION
+AS AT JUNE 30, 2026
+ 2026 2025
+ Note Rupees Rupees
+
+EQUITY AND LIABILITIES
+
+Share Capital and Reserves
+Authorized share capital
+120,000,000 (2025: 120,000,000) ordinary shares of Rs. 10 each 1,200,000,000 1,200,000,000
+
+Issued, subscribed and paid up capital
+35,000,000 (2025: 35,000,000) ordinary shares of Rs. 10 each 5 350,000,000 350,000,000
+Reserves 6 1,197,274,129 1,101,473,324
+Sponsors' loan 7 115,708,828 115,708,828
+Surplus on revaluation of property, plant and equipment 8 1,768,521,469 1,744,162,885
+
+ 3,431,504,426 3,311,345,037
+
+Non Current Liabilities
+Long term financing 9 336,545,067 464,340,306
+Post employment benefits 10 221,848,337 189,175,068
+Deferred tax liability 11 182,721,253 252,935,381
+Long term security deposits 11,406,116 4,567,584
+
+ 752,520,773 911,018,339
+
+Current Liabilities
+Trade and other payables 12 469,469,625 442,914,232
+Unclaimed dividends 768,578 768,578
+Accrued finance cost 13 56,737,825 55,041,582
+Short term borrowings 14 1,362,021,484 1,196,499,836
+Current portion of non-current liabilities 15 205,166,127 176,088,051
+
+ 2,094,163,639 1,871,312,279
+
+Contingencies and Commitments 16 - -
+
+Total Equity and Liabilities 6,278,188,838 6,093,675,655
+
+ASSETS
+
+Non Current Assets
+Property, plant and equipment 17 3,231,734,750 3,192,525,667
+Investment properties 18 113,385,532 113,385,532
+Intangible assets 19 9,924 3,467,504
+Long term prepayments 20 85,320,551 57,562,935
+Long term loans 21 606,922 877,482
+Long term deposits 5,046,916 5,096,916
+
+ 3,436,104,595 3,372,916,036
+
+Current Assets
+Stores, spares and loose tools 22 84,954,264 91,903,355
+Stock in trade 23 1,428,010,780 1,656,546,020
+Trade receivables 24 945,515,695 562,234,255
+Advances, deposits, prepayments and other receivables 25 107,972,501 150,786,010
+Income tax refundable from the Government 265,450,316 215,298,095
+Cash and bank balances 26 10,180,687 43,991,884
+
+ 2,842,084,243 2,720,759,619
+
+Total Assets 6,278,188,838 6,093,675,655
+
+The annexed notes from 1 to 48 form an integral part of these financial statements.
+
+
+
+
+ CHIEF EXECUTIVE OFFICER DIRECTOR CHIEF FINANCIAL OFFICER
+
+
+40
+----
+11.2 Deferred tax assets / liabilities on temporary differences are measured at effective rate of 29% (2025:
+ 35%).
+
+ Statement of Statement of
+11.3 Analysis of change in deferred tax Financial Position Profit or Loss
+ 2026 2025 2026 2025
+ Rupees Rupees Rupees Rupees
+ Deferred tax Liability / (Asset)
+ Accelerated tax depreciation and
+ amortisation 87,897,274 92,457,134 (4,559,860) 9,122,914
+ Revaluation of property, plant and
+ equipment 241,947,779 305,844,175 (11,465,966) (13,425,286)
+ Provision for doubtful debts (17,675,137) (21,332,061) 3,656,924 (445,845)
+ Minimum tax (43,378,796) (43,378,796) - (43,378,796)
+ Provision for obsolete stores and
+ spares (4,351,624) (4,201,168) (150,456) -
+ Provision for obsolete stock (14,564,601) (6,507,747) (8,056,854) -
+ Provision for staff gratuity (64,336,018) (66,211,274) 2,575,144 (8,102,492)
+ Others (2,817,624) (3,734,882) 917,258 11,426,854
+
+ 182,721,253 252,935,381 (17,083,810) (44,802,651)
+
+11.4 Deferred tax asset on deductible temporary differences arising due to minimum tax available for
+ carry forward under section 113 of the Income Tax Ordinance, 2001 has been recognised as sufficient
+ taxable profits would be available for adjustment / utilisation in the foreseeable future. The minimum
+ tax would expire as follows:
+
+ Accounting year to which Amount of minimum tax Accounting year in which
+ minimum tax relates minimum tax will expire
+ Rupees
+ 2025 43,378,796 2027
+
+ 2026 2025
+12 TRADE AND OTHER PAYABLES Note Rupees Rupees
+
+ Trade creditors - unsecured 12.1 254,057,555 261,511,191
+ Accrued liabilities 132,480,476 129,943,284
+ Employees retirement benefit funds 9,191,024 7,495,117
+ Contract liabilities for goods - unsecured 12.2 34,292,962 21,752,356
+ Sales tax payable 18,717,115 -
+ Withholding tax payable 11,014,548 12,116,879
+ Workers' (profit) participation fund 12.3 6,031,586 2,565,013
+ Workers' welfare fund 12.4 3,684,359 7,530,392
+
+ 469,469,625 442,914,232
+
+12.1 Trade creditors include Rs. 341,322 (2025: Rs. 4,479,799) due to related party M/s Imperial Electric
+ Company (Private) Limited.
+
+12.2 Contract liabilities are expected to be satisfied during year ending on June 30, 2027.
+
+
+
+
+64
+----
+2026 2025
+12.3 Workers' (Profit) Participation Fund Note Rupees Rupees
+
+ Opening balance 2,565,013 24,124,726
+ Expense recognised during the year 31 6,135,985 2,565,013
+ Interest on workers' (profit) participation fund 31 205,898 4,486,884
+
+ 8,906,896 31,176,623
+ Payments / adjustments made during the year (2,875,310) (28,611,610)
+
+ Closing balance 6,031,586 2,565,013
+
+12.4 Workers' Welfare Fund
+
+ Opening balance 7,530,392 15,768,833
+ Expense recognised during the year 31 3,684,359 884,967
+
+ 11,214,751 16,653,800
+ Payments / adjustments made during the year (7,530,392) (9,123,408)
+
+ Closing balance 3,684,359 7,530,392
+
+ 2026 2025
+13 ACCRUED FINANCE COST Rupees Rupees
+
+ Accrued finance cost on:
+ - Long term financing from banking companies 15,215,747 19,780,211
+ - Long term financing from related parties 6,391,541 6,391,541
+ - Short term borrowings from banking companies 29,553,852 22,760,226
+ - Short term borrowings from related parties 5,576,685 6,109,604
+
+ 56,737,825 55,041,582
+
+ 2026 2025
+14 SHORT TERM BORROWINGS Note Rupees Rupees
+
+ Interest bearing
+ From banking companies - secured:
+ - Running finance, local bills discounting,
+ export and import finances 14.1 1,227,977,339 1,080,455,691
+ From related parties and directors - unsecured:
+ - Directors and close relatives thereof 79,497,999 69,997,999
+ - ICC (Private) Limited 14.2 6,700,000 6,700,000
+
+ 1,314,175,338 1,157,153,690
+ Interest free
+ From related parties - unsecured:
+ - Directors and close relatives thereof 14.3 45,230,454 36,730,454
+ - The Imperial Electric Company (Private) Limited 2,615,692 2,615,692
+
+ 47,846,146 39,346,146
+
+ 1,362,021,484 1,196,499,836
+
+
+
+
+ ANNUAL REPORT 2026 65
+----
+15.2 Nature of leasing activities
+
+ The Company's leases comprise space taken from a related party (M/s Imperial Electric Company
+ (Private) Limited) for office operations. Periodic rentals are fixed over the lease term. These neither
+ contain any variable lease payments nor any lease incentives. The Company is not committed to any
+ lease not yet commenced as at the reporting date.
+
+15.3 Summary of amounts relating to leases charged in different line items of the financial statements
+ as follows:
+ 2026 2025
+ Included in Note Rupees Rupees
+
+ Carrying amount of ROU assets Statement of financial 17.9 - 3,272,911
+ position
+ Depreciation charge Administrative 17.9 & 29 3,272,911 3,272,917
+ expenses
+ Interest expense Finance cost 33 357,892 1,013,894
+
+15.4 Maturity analysis of contractually undiscounted cash flows
+
+ Up to one year - 3,936,872
+ 2-5 Years - -
+
+ Total lease liability - 3,936,872
+
+15.5 Remaining lease term of existing lease contract is Nil (2025: 1 years) for which lease liability is
+ recorded. The agreement is renewed on July 01, 2026.
+
+16 Contingencies and Commitments
+
+ Contingencies
+16.1 The Company has indemnified the Trustees of EMCO Industries Limited Provident Fund and the
+ beneficiaries thereof, from any and all events wherein they or anyone suffers any loss and / or
+ damage for allowing the Company rescheduled time frame to repatriate the borrowed sum into the
+ fund.
+
+16.2 On February 28, 2020, the Deputy Commissioner Inland Revenue (DCIR) passed an order under
+ Section 122(1)/(5) of the Income Tax Ordinance, 2001, amending the assessment under Section 120
+ and creating a tax liability of Rs. 18,206,669 against the Company. The Company appealed, and on
+ November 10, 2021, the Commissioner Inland Revenue (Appeals-I), Lahore, annulled the order,
+ directing the DCIR to issue a fresh assessment after hearing the Company. Subsequently, pursuant
+ to the said order, the DCIR initiated re-assessment proceedings and passed an order dated June 30,
+ 2024 under Section 122(4) of the Income Tax Ordinance, 2001, reducing the net tax refundable to
+ Rs. 10,231,157. The Company filed an appeal against the said order before the Commissioner Inland
+ Revenue (Appeals-I), Lahore, on July 26, 2024. The hearing of the appeal is fixed for August 18, 2026,
+ and the matter remains pending as at June 30, 2026. The Company foresees that no adverse outcome
+ against the Company will be raised based on the opinion of external legal advisor; therefore, no
+ provision is recorded in these financial statements.
+
+16.3 On June 14, 2025, the Additional Commissioner Inland Revenue (ACIR) issued a notice under Sections
+ 122(9)/122(5A) of the Income Tax Ordinance, 2001, requiring the Company to justify its claim of
+ minimum tax under Section 113 amounting to Rs. 32,318,474. Subsequently, the ACIR passed an
+ order dated June 30, 2025, creating a tax demand of Rs. 32,318,474. The Company appealed against
+ the said order before the Commissioner Inland Revenue (Appeals), Lahore, on July 21, 2025. The
+ appeal was dismissed vide order dated June 23, 2026. The Company filed a further appeal before
+ the Appellate Tribunal Inland Revenue (ATIR), Lahore, on July 22, 2026, and the matter remains
+ pending for adjudication. The Company foresees that no adverse outcome against the Company will
+ be raised based on the opinion of the external legal advisor; therefore, no provision is recorded in
+ these financial statements.
+
+ ANNUAL REPORT 2026 67
+----
+As at the reporting date, the gearing ratio of the Company was worked out as under:
+
+ 2026 2025
+ Rupees Rupees
+ Borrowings 1,904,287,834 1,834,144,607
+ Cash and bank balances (10,180,687) (43,991,884)
+
+ 1,894,107,147 1,790,152,723
+ Equity 3,431,504,426 3,311,345,037
+
+ Total capital employed 5,325,611,573 5,101,497,760
+
+ Gearing ratio 35.57% 35.09%
+
+ 2026 2025
+44. PLANT CAPACITY AND PRODUCTION Note Tons Tons
+
+ Insulators
+
+ Capacity 44.1 6,500 6,500
+
+ Configuration capacity 3,900 4,200
+
+ Total production 3,737 3,224
+
+44.1 The total capacity represents the rated capacity of plant. Actual production depends on various
+ factors like product mix and product type demanded. Under utilization of capacity was due to lower
+ demand during the year.
+
+44.1.1 The capacity is a reference measure and is not uniformly achievable across all product combinations.
+ The Company manufactures porcelain insulators of different sizes and designs, for which kiln loading
+ density and firing-cycle duration vary. A greater proportion of larger post and apparatus insulators
+ reduces the weight of product accommodated within the usable kiln space and requires longer firing
+ cycles to achieve the specified product quality. These requirements reduce effective tonnage capacity
+ even when kiln space and processing time are substantially committed.
+
+45 PROVIDENT FUND RELATED DISCLOSURES
+
+ The Company operated a recognized provident fund for all its permanent workers that was discontinued
+ effective from March 06, 2018 pursuant to a rescheduling agreement between the Company and
+ the Trustees of the fund as detailed in note 9.8. Owing to its working capital needs, the Company
+ has utilized funds of the Provident Fund (the Fund).
+
+ 2026 2025
+46 NUMBER OF EMPLOYEES Number Number
+
+ Number of employees as at June 30, 416 425
+
+ Average number of employees during the year 421 444
+
+
+
+
+90
+----
+PATTERN OF SHARE HOLDING
+AS ON JUNE 30, 2026
+No. of Shareholders Shareholding Total Shares Held
+ From To
+ 376 1 100 8,535
+ 371 101 500 96,844
+ 117 501 1,000 97,607
+ 194 1,001 5,000 483,288
+ 35 5,001 10,000 257,020
+ 17 10,001 15,000 208,686
+ 5 15,001 20,000 88,817
+ 7 20,001 25,000 150,905
+ 2 25,001 30,000 53,770
+ 3 30,001 35,000 100,406
+ 2 35,001 40,000 74,104
+ 3 45,001 50,000 148,920
+ 1 60,001 65,000 63,207
+ 1 80,001 85,000 84,000
+ 1 85,001 90,000 89,000
+ 1 105,001 110,000 107,590
+ 1 110,001 115,000 110,760
+ 1 125,001 130,000 125,811
+ 1 130,001 135,000 132,582
+ 2 140,001 145,000 285,278
+ 1 145,001 150,000 149,233
+ 1 170,001 175,000 171,702
+ 1 175,001 180,000 177,125
+ 2 235,001 240,000 477,664
+ 1 275,001 280,000 276,902
+ 1 280,001 285,000 280,485
+ 1 360,001 365,000 364,528
+ 1 395,001 400,000 399,668
+ 1 435,001 440,000 436,046
+ 1 530,001 535,000 532,618
+ 2 590,001 595,000 1,184,915
+ 1 595,001 600,000 600,000
+ 2 615,001 620,000 1,236,230
+ 1 635,001 640,000 637,654
+ 1 660,001 665,000 660,492
+ 1 715,001 720,000 718,923
+ 2 755,001 760,000 1,513,422
+ 1 760,001 765,000 763,954
+ 1 1,195,001 1,200,000 1,200,000
+ 1 1,225,001 1,230,000 1,227,830
+ 2 1,785,001 1,790,000 3,574,772
+ 1 1,815,001 1,820,000 1,819,810
+ 1 1,850,001 1,855,000 1,853,005
+ 1 1,995,001 2,000,000 2,000,000
+ 1 2,010,001 2,015,000 2,010,575
+ 1 2,370,001 2,375,000 2,375,000
+ 1 2,655,001 2,660,000 2,658,133
+ 1 2,930,001 2,935,000 2,932,184
+ 1,174 35,000,000
+
+
+ 2.3 Categories of Shareholders Shares Held Percentage
+
+ 2.3.1 Directors, Chief Executive Officer, and their spouse and minor children 10,378,029 29.6515%
+ 2.3.2 Associated Companies, undertakings and related parties. (Parent Company) 5,250,257 15.0007%
+ 2.3.3 NIT and ICP 1,057 0.0030%
+ 2.3.4 Banks Development Financial Institutions, Non Banking Financial Institutions. 924 0.0026%
+ 2.3.5 Insurance Companies 12,550 0.0359%
+ 2.3.6 Modarabas and Mutual Funds 0 0.0000%
+ 2.3.7 Shareholders holding 10% or more 0 0.0000%
+ 2.3.8 General Public
+ a. Local 19,193,194 54.8377%
+ b. Foreign 3,065 0.0088%
+ 2.3.9 Others (to be specified)
+ 1- Joint Stock Companies 83,482 0.2385%
+ 2- Pension Funds 50,000 0.1429%
+ 3- Others 27,442 0.0784%
+
+
+
+
+92
+----
+PATTERN OF SHARE HOLDING
+AS ON JUNE 30, 2026
+
+SR. # NAME No. of Shares Held Percentage
+Associated Companies, Undertakings and Related Parties (Name Wise Detail):
+1 ASSOCIATED ENGINEERS (PRIVATE) LIMITED (CDC) 2,010,575 5.7445
+2 ICC (PVT) LIMITED (CDC) 2,658,133 7.5947
+3 THE IMPERIAL ELECTRIC CO PVT LTD (CDC) 581,549 1.6616
+
+Mutual Funds (Name Wise Detail)
+ - -
+
+Directors and their Spouse and Minor Children (Name Wise Detail):
+1 MR. TARIQ REHMAN - (CDC) 132,582 0.3788
+2 OSMAN HAMEED CHAUDHARY (CDC) 1,167 0.0033
+3 MR SALEM REHMAN (CDC) 1,200,000 3.4286
+4 MR. PERVAIZ SHAFIQ SIDDIQI (CDC) 1,930,025 5.5144
+5 MR. JAVAID SHAFIQ SIDDIQI (CDC) 1,930,025 5.5144
+6 MR. USMAN HAQ (CDC) 1,819,810 5.1995
+7 MR. AHSAN SUHAIL MANNAN (CDC) 2,932,184 8.3777
+8 MR. SALMAN JAVAID SIDDIQI (CDC) 500 0.0014
+9 MR. UMAIR NOORANI (CDC) 20,500 0.0586
+10 CH. IMRAN ALI 500 0.0014
+11 SYED MUHAMMAD MOHSIN 500 0.0014
+12 MRS. AYESHA MUSSADAQUE HAMID 500 0.0014
+13 MRS. SHAHIMA REHMAN W/O TARIQ REHMAN (CDC) 399,668 1.1419
+14 MRS. FAUZIA JAVAID SIDDIQI W/O JAVAID S. SIDDIQI (CDC) 10,068 0.0288
+
+Public Sector Companies & Corporations: - -
+
+Banks, Development Finance Institutions, Non Banking Finance
+Companies, Insurance Companies, Takaful, Modarabas and Pension Funds: 63,474 0.1814
+
+Shareholders holding five percent or more voting intrest in the listed company (Name Wise Detail)
+1 ICC (PVT) LIMITED (CDC) 2,658,133 7.5947
+2 MR. AHSAN SUHAIL MANNAN (CDC) 2,932,184 8.3777
+3 MR. PERVAIZ SHAFIQ SIDDIQI (CDC) 1,930,025 5.5144
+4 MR. JAVAID SHAFIQ SIDDIQI (CDC) 1,930,025 5.5144
+5 AMINA WADALAWALA (CDC) 2,375,000 6.7857
+6 ASSOCIATED ENGINEERS (PRIVATE) LIMITED (CDC) 2,010,575 5.7445
+7 MR. MUHAMMAD ZULQARNAIN MAHMOOD KHAN (CDC) 2,000,000 5.7143
+8 MRS. AYESHA NOORANI (CDC) 1,853,005 5.2943
+9 MR. USMAN HAQ (CDC) 1,819,810 5.1995
+
+All trades in the shares of the listed company, carried out by its Directors, Executives and their spouses and minor
+children shall also be disclosed:
+
+S.No NAME SALE PURCHASE
+
+ Nill Nill
+
+
+
+
+ ANNUAL REPORT 2026 93

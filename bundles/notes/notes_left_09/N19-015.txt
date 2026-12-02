@@ -1,0 +1,801 @@
+Label: N19-015
+Company: Hala Enterprises Limited
+Report year (YEAR): 2026
+
+DIRECTOR’S REPORT
+
+Investing in the Future
+
+The Company continued its programme of self-funded expansion and technological upgradation, investing
+approximately Rs. 136 M in property, plant and equipment during the year.
+
+The principal development was the commissioning of new high-speed AirJet terry weaving machinery,
+including advanced jacquard capabilities. The investment has increased weaving capacity, improved
+productivity and product quality, and enhanced the Company's ability to manufacture more sophisticated
+and higher-value products for international markets.
+
+The Company also continued to beneﬁt from earlier investments in energy optimisation, including its 440 KW
+solar power plant and bio-fuel-based thermal systems. These initiatives have reduced exposure to
+conventional energy costs and strengthened the resilience and sustainability of the Company's
+manufacturing operations.
+
+The Directors believe that the investments undertaken over the past two years have materially strengthened
+Hala's manufacturing platform and positioned the Company to pursue a larger and more diversiﬁed export
+business.
+
+Challenges and Outlook
+
+The year was not without challenges. Pakistan's textile export sector continued to face elevated input and
+energy costs, intense competition from regional producers and disruptions to international shipping and
+supply chains. Higher oil prices due to the ongoing War in the Middle East also posed a major threat to cost
+control and heavily disrupted ongoing shipments to the MENA region. These pressures were particularly
+relevant during a period in which the Company was simultaneously increasing production and export
+volumes. Nevertheless, Hala ended FY2025–26 with a substantially larger revenue base, expanded
+manufacturing capacity and a strengthened product offering.
+
+The Company's journey over the past few years can increasingly be viewed as a progression from recovery
+to stabilisation, followed by scaling. With the expanded production platform now substantially in place,
+management's focus in the coming year will increasingly shift towards optimisation — improving capacity
+utilisation, manufacturing efﬁciency and margins while continuing to develop higher-value export business.
+This progression is consistent with the strategic direction communicated by management during the year.
+The Directors remain cautiously optimistic regarding the Company's prospects and believe that its
+strengthened manufacturing base, established export relationships and continued focus on value-added
+products provide a sound foundation for sustainable long-term growth.
+
+Corporate Governance and Statutory Matters
+
+The Company remains committed to maintaining high standards of corporate governance, transparency,
+internal control and regulatory compliance.
+
+
+
+
+ 12
+----
+DIRECTOR’S REPORT
+
+The Directors conﬁrm that the ﬁnancial statements have been prepared in accordance with applicable
+accounting and reporting standards and present fairly the state of affairs of the Company. Proper books of
+account have been maintained, appropriate accounting policies have been consistently applied, and there
+are no signiﬁcant doubts regarding the Company's ability to continue as a going concern.
+
+The Statement of Compliance with the Listed Companies (Code of Corporate Governance) Regulations,
+pattern of shareholding, details of Board and Committee meetings, related-party transactions and other
+statutory disclosures required under applicable laws and regulations are presented separately in the Annual
+Report.
+
+Acknowledgments
+
+The Board extends its sincere appreciation to the Company's customers, shareholders, bankers, suppliers
+and business partners for their continued conﬁdence and support.
+
+The Directors particularly acknowledge the contribution of the Company's employees and management
+team, whose commitment during a period of signiﬁcant growth and expansion has been instrumental in the
+Company's progress.
+
+The Board looks forward to building upon the stronger operational platform established during the year and
+to creating sustainable long-term value for all stakeholders.
+
+
+
+
+ 13
+----
+STATEMENT OF FINANCIAL POSITION
+AS AT JUNE 30, 2026
+ 2026 2025
+ Note
+ Rupees Rupees
+
+EQUITY AND LIABILITIES
+
+SHARE CAPITAL AND RESERVES
+AUTHORIZED SHARE CAPITAL
+16,000,000 (2025: 16,000,000) ordinary shares of Rs. 10 each 160,000,000 160,000,000
+Issued, subscribed and paid up capital 7 129,963,040 129,963,040
+Capital reserves
+ Surplus on revaluation of property, plant and equipment 8 201,686,659 207,738,432
+ Fair value reserve of ﬁnancial assets at FVOCI 9 11,331,525 15,282,971
+ Other capital reserves 2,274,287 2,274,287
+ 215,292,471 225,295,690
+Revenue reserves
+ Other revenue reserve 7,000,000 7,000,000
+ Accumulated Loss (47,131,024) (63,076,981)
+ (40,131,024) (56,076,981)
+
+Loan from Director 10 238,000,000 120,000,000
+
+Total Share Capital and Reserves 543,124,487 419,181,749
+
+NON CURRENT LIABILITIES
+Deferred liabilities 11 43,674,591 41,715,471
+Long term borrowings 12 - -
+Total Non Current Liabilities 43,674,591 41,715,471
+
+CURRENT LIABILITIES
+Trade and other payables 13 68,969,576 37,867,707
+Accrued mark up 14 2,045,735 1,082,044
+Short term borrowings 15 193,245,000 179,882,000
+Current portion of long term borrowings 12 - 1,308,500
+Due to related parties 16 70,758,474 10,918,247
+Provision for taxation 17 - -
+Total Current Liabilities 335,018,785 231,058,498
+
+
+CONTINGENCIES AND COMMITMENTS 18
+
+TOTAL EQUITY AND LIABILITIES 921,817,863 691,955,718
+
+The annexed notes from 1 to 47 form an integral part of these ﬁnancial statements.
+
+
+
+
+ CHIEF EXECUTIVE CHIEF FINANCIAL DIRECTOR
+ OFFICER OFFICER
+
+ 37
+----
+STATEMENT OF CASH FLOWS
+FOR THE YEAR ENDED JUNE 30, 2026
+
+ 2026 2025
+ Note
+ Rupees Rupees
+
+CASH FLOWS FROM OPERATING ACTIVITIES
+Proﬁt before taxation and levies 24,222,373 19,780,003
+Adjustments for:
+ Depreciation 19.2 21,009,621 12,425,044
+ Provision for gratuity 11.1.2 5,822,395 5,996,890
+ Unrealized exchange loss 32 - -
+ Provision for worker welfare fund 32 836,535 425,376
+ Provision for worker proﬁt participation fund 32 1,397,837 1,063,441
+ Loss on disposal of property, plant and equipment 32 - -
+ Finance cost 33 19,429,358 27,295,862
+ Interest Income on long term deposits 34 - (245,927)
+ Interest Income from related party 34 (12,105) (595,377)
+ Unrealized exchange income 34 - (2,161,344)
+ Loss/(Reversal) of expected credit loss during the year 34 847,226 (549,592)
+Operating proﬁt before working capital changes 73,553,240 63,434,376
+Changes in working capital
+(Increase) / decrease in current assets
+ Stores, spares and loose tools (1,385,960) (60,837)
+ Stock in trade (41,661,072) (21,323,897)
+ Trade debts (4,140,260) (59,168,941)
+ Advances, deposits, prepayments and other receivables (30,230,238) (16,309,328)
+ Tax refund due from Government (33,343,132) (10,699,232)
+ Due from related parties 12,105 7,077,255
+Net increase in current assets (110,748,557) (100,484,980)
+(Decrease) / increase in current liabilities
+ Trade and other payables 30,415,673 (9,453,568)
+ Due to related parties 59,840,227 (9,300,969)
+Net (decrease)/increase in current liabilities 90,255,900 (18,754,537)
+
+Net cash generated from/(used in) operations 53,060,583 (55,805,141)
+
+Income tax and levies paid (17,944,524) (9,659,836)
+Finance cost paid (18,465,667) (30,029,279)
+Gratuity paid 11.1.1 (8,223,380) (7,364,620)
+Payment of worker welfare fund (1,063,441) -
+Net cash generated from/(used in) operating activities A 7,363,571 (102,858,876)
+
+
+
+
+ 42
+----
+(ii) there is a present obligation that arises from past events but it is not probable that
+ an outﬂow of resources embodying economic beneﬁts will be required to settle the
+ obligation or the amount of the obligation cannot be measure with sufﬁcient
+ reliability.
+ In the event that the outﬂow of resources associated with a contingent liability is assessed
+ as probable, and if the size of the outﬂow can be reliably estimated, a provision is
+ recognized in the ﬁnancial statements.
+5.20 Borrowing costs
+ - Borrowing costs are recognized as an expense in the period in which they are incurred except
+ where such costs are directly attributable to the acquisition, construction or production of a
+ qualifying asset in which case such costs are capitalized as part of the cost of the asset until
+ such time as the asset is substantially ready for its intended use or sale.
+ - Borrowing costs includes exchange differences arising from foreign currency borrowings to the
+ extent these are regarded as an adjustment to borrowing costs and net gain / loss on the
+ settlement of derivatives hedging instruments.
+5.21 Dividend and other appropriations
+ - Dividend to the Company's shareholders is recognized as a liability in the Company's ﬁnancial
+ statements in the period in which the dividends are declared and other appropriations are
+ recognized in the period in which these are approved. However, if these are declared/approved
+ after the reporting period but before the ﬁnancial statement are authorized for issue, disclosure
+ is made in the ﬁnancial statements.
+5.22 Share Capital
+ - Ordinary shares are classiﬁed as equity and recognized at their face value. Incremental costs
+ directly attributable to the issue of new shares or options are shown in equity as a deduction,
+ net of tax, from the proceeds.
+5.23 Government Grant
+ - Government grants are recognized at their fair value where there is reasonable assurance that
+ the grant will be received, and all attached conditions will be complied with. As the grant relates
+ to an expense item, it is recognized as income on a systematic basis over the periods that the
+ related costs, for which it is intended to compensate, are expensed.
+ 6 DISCLOSURES RELATING TO SHARIAH COMPLIANCE
+ 2026 2025
+ Rupees Rupees
+ Statement of Financial Position
+ Markup accrued on conventional loans 2,045,735 1,082,044
+ Long term Shariah compliant investments 12,515,159 16,466,605
+ Shariah compliant bank balances and bank deposits - -
+ Statement of Comprehensive Income
+ Revenue earned from a Shariah compliant business segment 848,199,869 553,561,763
+ Exchange gain/(loss) from actual currency (2,932,642) 2,568,528
+ Dividend income on Shariah complaint investments - -
+ Breakup of other income
+ - Shariah Compliant income
+ Dividend income - -
+ Gain on disposal of ﬁxed assets - -
+ Impairment gain on compliant ﬁnancial instruments - 549,592
+ Exchange gain - 2,568,528
+
+ 60
+----
+2026 2025
+ Rupees Rupees
+ - Shariah Non-Compliant income
+ Interest income on conventional bank deposits 920 1,038
+ Interest income from related parties 12,105 595,377
+ Interest income on long term deposits - 245,927
+ Proﬁt on short term investment (TDRs) 1,324,603 -
+
+7 ISSUED, SUBSCRIBED AND PAID UP CAPITAL
+ 2026 2025 2026 2025
+ Particulars
+ Number of shares Rupees Rupees
+
+ Ordinary shares of Rs. 10 each
+ 2,336,920 2,336,920 23,369,200 23,369,200
+ fully paid in cash
+ Ordinary shares of Rs. 10 each
+ 1,443,080 1,443,080 14,430,800 14,430,800
+ issued as bonus shares
+ Ordinary shares of Rs. 10 each
+ 9,216,304 9,216,304 92,163,040 92,163,040
+ issued otherwise than right issue
+ 12,996,304 12,996,304 129,963,040 129,963,040
+
+7.1 Ordinary shares of the Company held by associated companies and directors as at the year end
+ are as follows:
+ 2026 2025
+ Sr# Particulars Note
+ ----------Number of shares---------
+ 1 Teejay Corporation (Private) Limited 3,939,223 3,939,223
+ 2 Premier Garments Limited 40,000 40,000
+ 3 Mr. Tahir Jahangir 3,157,383 3,157,383
+ 4 Ms. Munizae Jahangir 821,941 821,941
+ 5 Mrs. Sulema Jahangir 5,818 5,818
+ 6 Mr. Jillani Jahangir 2,934,887 2,934,887
+ 7 Mrs. Myra Husain Qureshi 2,179 2,179
+ 8 Mr. Abdul Munaf 500 500
+ 9 Ms. Nilofer Afridi Qazi 1,000 1,000
+ 10 Mr. Mommin Malik 1,000 1,000
+ 10,903,931 10,903,931
+
+7.2 Reconciliation of the number of shares outstanding as at the beginning and at the end of the
+ year is as under:
+ 2026 2025
+ Particulars Note
+ ----------Number of shares---------
+
+ Opening shares 12,996,304 12,996,304
+ Issued during the year - -
+ Closing shares 12,996,304 12,996,304
+
+
+
+
+ 61
+----
+11.1.6 Year end sensitivity analysis on deﬁned beneﬁt obligation
+ - Reasonably possible changes at the date of statement of ﬁnancial position to one of the relevant
+ actuarial assumptions, holding other assumptions constant, would have resulted in present value
+ of deﬁned beneﬁt obligation as stated below:
+ Impact on deﬁned beneﬁt obligation
+ Change in Increase in Decrease in
+ Particulars
+ assumption assumption assumption
+ % --------- Rupees ---------
+ Discount rate
+ -2026 1% 41,552,786 45,901,870
+ -2025 1% 39,619,809 43,842,841
+ Salary increase
+ -2026 1% 45,904,794 41,554,660
+ -2025 1% 43,916,120 39,615,872
+
+11.1.7 The expense charged into statement of proﬁt or loss for the year has been allocated as follows:
+ Cost of revenue 29 3,987,770 4,789,145
+ Administrative expenses 31 1,164,479 1,207,745
+ 5,152,249 5,996,890
+
+ 12 LONG TERM BORROWINGS
+ - From banking companies - secured
+ Long term loans 12.1 - 1,308,500
+ Current portion of long-term ﬁnancing - (1,308,500)
+ Total Long Term Borrowing - -
+
+ 12.1 Long Term Loans
+ Finance against machinery 12.1.1 - 1,308,500
+ Total Long Term Loans - 1,308,500
+
+12.1.1 Finance Against Machinery
+ Opening balance of loan 1,308,500 3,351,000
+ Repayment during the year (1,308,500) (2,042,500)
+ - 1,308,500
+ Less: Current portion of loan - (1,308,500)
+ Closing balance of loan - -
+
+12.1.1.1 The long-term ﬁnancing facility (LTFF) was obtained under textile machinery imported to
+ enhance production capacity unit of State Bank of Pakistan for a term of 5 years from
+ disbursement and carry mark up payable quaterly basis at the rate of SBP pricing plus 2.50% per
+ annum. The loan was secured against 1st charge of Rs. 16 Million to be registered with SECP on
+ plant & machinery imported under LTFF plus securities mentioned in note 15.1.1 and 20% equity
+ (to be obtained from cash margin under SLC facility).
+ - The ﬁnal installment of the loan was repaid during the year, and the facility has been fully settled
+ as at the reporting date. Accordingly, no balance is outstanding against this facility as at year
+ end, and the related charge is no longer in force / is being satisﬁed with SECP.
+
+ 65
+----
+with 25% margin, lien over EE-Statement, equitable mortgage with legal mortgage of Rs 100,000
+ and rest against equitable mortgage of factory's land (measuring 24 kanals 18 Marla's, situated at
+ 17.5 KM Lahore-Sheikhupura road, Ferozewala, District Sheikhupura) including building and
+ plant and machinery, equitable mortgage with legal mortgage of Rs 100,000 and rest against
+ equitable mortgage of residential property of director (situated at Plot number 5, St. No 74, G-6/4,
+ Islamabad, pledge of 51,971 shares of M/s Punjab Oil Mills Limited (margin 30%) which shall be
+ held in CDC pledged account of JSBL and personal guarantees of director and Mortgagors along
+ with personal net wealth statements of director.
+15.1.2 This represents utilized portion of short term borrowing facilities obtained from JS bank Limited
+ with a limit of Rs. 80 million (2025: 45 million). The purpose of this facility is to ﬁnance export bills
+ sent on CAD basis. This facility carries mark-up of 3-Month Kibor plus 2.25% and is payable
+ upfront through realization of export documents (Margin 25%) negotiated/discounted by JSBL.
+ This is secured against above mentioned securities in Note 15.1.1 plus lien over export bills and
+ indemnity for discrepant document.
+ 2026 2025
+ 16 DUE TO RELATED PARTIES Rupees Rupees
+ Mian Tahir Jahangir 390,034 390,034
+ Mr. Jillani Jahangir 58,070,853 481,227
+ Punjab Oil Mills Limited (Associated Company) 16.1 12,297,587 10,046,986
+ Premier Garments Limited (Associated Company) 16.1 - -
+ Teejay Corporation (Pvt) Ltd Associated Company) 16.1 - -
+ Total Due to Related Parties 70,758,474 10,918,247
+16.1 Due to related parties (associated undertakings only) carry mark up of 10.75 % to 12.09 % (2025:
+ 11.4% to 19.9% ) per annum. Moreover, the above balances are unsecured.
+
+ 17 PROVISION FOR TAXATION
+ Provision for taxation - -
+ Total Provision for Taxation - -
+
+17.1 Reconciliation
+ Opening balance - -
+ Provision for current year 10,452,819 6,823,664
+ 35
+ Prior year tax adjustment - (901,536)
+ 10,452,819 5,922,128
+ Tax deducted / adjusted during the year (10,452,819) (5,922,128)
+ Total Provision for Taxation - -
+ 18 CONTINGENCIES AND COMMITMENTS
+18.1 Contingencies
+ - The Company has obtained Export Reﬁnance Facility, Foreign Bills Facility, and Machinery
+ Finance Facility from JS Bank Limited and pledged certain asset of the Company. The
+ management is sure that they will repay the above facility within the speciﬁed time and there is
+ no chances of default in this regard. The relevant details are explained in note 12 and 15 to these
+ ﬁnancial statements.
+
+18.2 Commitments
+ - There are no commitments as at June 30, 2026 (2025: Nil ).
+
+ 67
+----
+2026 2025
+ Rupees Rupees
+33 FINANCE COST
+ Mark up on borrowings 14,209,119 21,409,450
+ Bank charges 4,357,828 3,262,585
+ Interest charged by related parties 33.1 862,411 2,623,827
+ Total Finance Cost 19,429,358 27,295,862
+
+33.1 Markup is charged by related parties (associated undertakings only) @ 10.75 % to 12.09 % (2025:
+ 11.4% to 19.9%) per annum.
+
+34 OTHER INCOME
+ Interest income from saving account 920 1,038
+ Interest charged to related parties 34.1 12,105 595,377
+ Interest Income on Long Term Deposits - 245,927
+ Reversal of expected credit loss during the year - 549,592
+ Unrealized exchange income - 2,161,344
+ Realized exchange income - 2,568,528
+ Proﬁt on Short term Investment 1,324,603 -
+ Total Other Income 1,337,628 6,121,806
+
+34.1 Markup is charged to related parties (associated undertakings only) @ 10.75 % to 12.09 % (2025:
+ 11.4% to 19.9%) per annum.
+
+35 LEVIES AND TAXATION
+35.1 LEVIES
+ - For the year 10,452,819 6,823,664
+ - Prior period - (901,536)
+ 10,452,819 5,922,128
+35.2 TAXATION
+ Current Tax
+ - For the year - -
+ - -
+ Deferred tax - -
+ Total Taxation - -
+
+35.3 Relationship between taxes, levies and accounting proﬁt
+ Current tax liability for the year as per applicable tax laws 10,452,819 5,922,128
+ Portion of current tax liability as per tax laws, representing
+ - -
+ income tax under IAS 12
+ Portion of current tax computed as per tax laws, representing (10,452,819) (5,922,128)
+ levy in terms of requirements of IFRIC 21/IAS 37
+ Difference - -
+
+
+
+
+ 76
+----
+2026 2025
+ Rupees Rupees
+36 EARNINGS PER SHARE - BASIC AND DILUTIVE
+ Proﬁt for the year attributable to ordinary shareholders 13,769,554 13,857,875
+ Number of ordinary shares in issue 12,996,304 12,996,304
+ Earnings per Share (Basic) 1.06 1.07
+ Earnings per Share (Dilutive) 1.06 1.07
+
+
+37 REMUNERATION OF CHIEF EXECUTIVE OFFICER, DIRECTORS AND EXECUTIVES
+ The aggregate amount charged in the ﬁnancial statements for the year for remuneration,
+ including certain beneﬁts to the Key Management Personnel of the Company is as follows:
+
+
+ Chief Executive Ofﬁcer Executive Directors Non-Executive Directors Executives
+ Particulars
+ 2026 2025 2026 2025 2026 2025 2026 2025
+
+ Managerial remuneration 1,365,000 1,365,000 1,092,000 1,092,000 - - 1,443,000 1,443,000
+ Retirement Beneﬁts - - 140,000 140,000 - -
+ House rent 614,256 614,256 491,400 491,400 - - 649,356 649,356
+ Conveyance 3,600 3,600 3,600 3,600 - - 3,600 3,600
+ Utilities 117,144 117,144 93,000 93,000 - - 124,044 124,044
+ Travelling - - - - - - - -
+ 2,100,000 2,100,000 1,820,000 1,820,000 - - 2,220,000 2,220,000
+
+ Number of persons 1 1 1 1 5 5 1 1
+
+
+37.1 The Chief Executive Ofﬁcer is provided with Company maintained car and reimbursement of
+ residential telephone bills.
+
+37.2 Non-executive directors have not been paid any remuneration during the year (2025: Nil.)
+37.3 An executive is deﬁned as an employee with basic salary of Rs. 1,200,000 or more per annum.
+ Only one employee of the Company qualiﬁes as an Executive.
+
+
+ 38 TRANSACTIONS WITH RELATED PARTIES
+ Related parties comprise Associated Companies, Chief Executive Ofﬁcer, Directors and Key
+ Management Personnel. Remuneration of key management personnel is disclosed in note 37 to
+ theses ﬁnancial statements. Amounts due from and to related parties are shown under
+ receivables and payables. Signiﬁcant related party transactions have been disclosed in respective
+ notes in these ﬁnancial statements other than the following:
+
+
+
+
+ 77
+----
+2026 2025
+Related Party Relation Shareholding Nature of Transaction
+ --------- Rupees ---------
+
+ Interest charged by the
+ 3,356 870,544
+ Company on balance
+ Interest charged by the related
+ 4,809 -
+ party on balance
+ Amount Paid during the year by
+Premier 776,977 21,622,542
+ 40,000 shares the Company
+Garments Associate
+ (0.3078%) Amount received during the
+Limited 550,000 10,850,000
+ year by the Company
+ Balance transferred to other
+ 225,524 -
+ related party
+ Expenses paid by the Company
+ - 145,010
+ on behalf of related party
+
+ Interest charged by the related
+ 860,958 851,357
+ party on balance
+ Amount Paid during the year by
+ 121,317 465,495
+ the Company
+Punjab Oils Expenses paid by Company on
+ Associate Nil 4,372 -
+Mills Limited behalf of the related party
+ Expenses paid by related party
+ 1,515,332 2,303,780
+ on behalf of the company
+ Amount received during the
+ - 189,495
+ year by the Company
+
+ Interest charged by the
+ 12,105 595,377
+ Company on balance
+ Amount Paid during the year by
+ 547,445 11,000,000
+Tee Jay the Company
+ 3,939,223
+Corporation Amount received during the
+ Associate shares - 15,507,499
+(Private) year by the Company
+ (30.31%)
+Limited Expenses paid by Company on
+ 37,800 150,670
+ behalf of the related party
+ Balance transferred to other
+ 597,350 -
+ related party
+
+ Amount Paid during the year by
+ 99,558,000 33,167,616
+ the Company
+ Amount received during the
+ 157,970,500 33,661,416
+ year by the Company
+ Expenses paid by Company on
+ Chief 2,934,887 - 12,573
+Mr. Jillani behalf of the related party
+ Executive shares
+Jahangir Loan received during the year
+ Ofﬁcer (22.58%) - 129,625,000
+ by the company
+ Balance transferred from other
+ 822,874 -
+ related party
+ Loan repaid during the year by
+ - 9,625,000
+ the company
+
+ Amount Paid during the year by
+ 3,157,383 - 113,366
+Mr. Tahir the Company
+ Director shares
+Jahangir Amount received during the
+ (24.29%) - 503,400
+ year by the Company
+
+
+
+
+ 78
+----
+Sensitivity analysis
+ - The investment of the Company classiﬁed at fair value through OCI would normally be affected
+ due to ﬂuctuation of equity prices in the stock exchange . In case of 10% (2025: 10%) increase /
+ decrease in KSE 100 index on June 30, 2026, the net gain/(loss) for the year relating to
+ securities classiﬁed at fair value through OCI and other components of equity and net assets of
+ the Company would increase / decrease by Rs. 1.25 million (2025: Rs. 1.65 million) as a result
+ of gains / losses on equity securities classiﬁed at fair value through OCI.
+
+ - The above analysis is based on the assumption that the equity index had increased / decreased
+ by 10% (2025: 10%) with all other variables held constant and all the Company's equity
+ instruments moved according to the historical correlation with the index. This represents
+ management's best estimate of a reasonable possible shift in the KSE 100 index, having regard
+ to the historical volatility of the index. The composition of the Company's investment portfolio
+ and the correlation thereof to the KSE index, is expected to change over time. Accordingly, the
+ sensitivity analysis prepared as at June 30, 2026 is not necessarily indicative of the effect on the
+ Company's net assets of future movements in the level of KSE100.
+(iii) Interest rate risk
+ - Interest rate risk is the risk that fair values or future cash ﬂows of a ﬁnancial instrument will
+ ﬂuctuate because of changes in interest rates.
+(a) Interest rate risk management
+ The Company manages interest rate risk by analysing its interest rate exposure on a dynamic
+ basis. Cash ﬂow interest rate risk is managed by simulating various scenarios taking into
+ consideration reﬁnancing, renewal of existing positions and alternative ﬁnancing. Based on
+ these scenarios, the Company calculates impact on proﬁt after taxation and equity of deﬁned
+ interest rate shift, mostly 100 basis points. There were no changes in Company's approach to
+ interest rate risk management during the year.
+
+(b) Interest/markup/proﬁt bearing ﬁnancial instruments
+ The effective interest/markup/proﬁt rates for interest/markup/proﬁt bearing ﬁnancial instruments
+ are mentioned in relevant notes to the ﬁnancial statements. The Company's
+ interest/markup/proﬁt bearing ﬁnancial instruments as at the reporting date are as follows:
+
+ 2026
+ Exposed to Yield / Interest risk Not exposed
+ Particulars Up to one year More than one year to Yield / Total
+ Variable rate Fixed rate Variable Fixed rate Interest rate
+ Rupees
+
+ Financial assets as per statement of ﬁnancial position
+ Long term investments - - 12,515,159 12,515,159
+ Long term deposits - - 6,569,548 6,569,548
+ Trade debts - - 115,818,093 115,818,093
+ Deposits and other - - 20,596,716 20,596,716
+ Due from related parties - - - -
+ Cash and bank balances 14,218 - 357,716 371,934
+ Total 14,218 - 155,857,232 155,871,450
+
+ 81
+----
+- Contractual maturities of ﬁnancial liabilities as at June 30, 2025
+ Carrying Contractual Within 1 Within 2-5 More than 5
+ Particulars value cash ﬂows Year Years Years
+ Rupees Rupees Rupees Rupees Rupees
+ Long term
+ 1,308,500 1,308,500 1,308,500 - -
+ borrowings
+ Trade and other
+ 19,221,808 19,221,808 19,221,808 - -
+ payables
+ Accrued mark up 1,082,044 1,082,044 1,082,044 - -
+ Short term
+ 179,882,000 179,882,000 179,882,000 - -
+ borrowings
+ Due to related
+ 10,918,247 10,918,247 10,918,247 - -
+ parties
+ Total 212,412,599 212,412,599 212,412,599 - -
+
+ - The contractual cash ﬂows relating to the above ﬁnancial liabilities have been determined on the
+ basis of interest rates / mark up rates effective as at June 30. The rates of interest / mark up have
+ been disclosed in relevant notes to these ﬁnancial statements.
+39.2 Financial instruments by categories
+ The gross carrying amounts of the Company's ﬁnancial instruments by class and category are as
+ follows:
+ Fair Value Fair Value Amortized
+ Total
+ As at June 30, 2026 through P&L through OCI Cost
+ Rupees Rupees Rupees Rupees
+ Assets as per statement of ﬁnancial position
+ Long term investments - 12,515,159 - 12,515,159
+ Long term deposits - - 6,569,548 6,569,548
+ Trade debts - - 115,818,093 115,818,093
+ Deposits and other receivables - - 99,079,093 99,079,093
+ Cash and bank balances - - 4,056,003 4,056,003
+ Total - 12,515,159 225,522,737 238,037,896
+ Fair Value Amortized
+ through
+ As at June 30, 2026 Cost
+ Proﬁt or
+ Loss Rupees
+ Liabilities as per statement of ﬁnancial position
+ Long term borrowings - -
+ Trade and other payables - 37,798,505
+ Accrued mark up - 2,045,735
+ Short term borrowings - 193,245,000
+ Due to related parties - 70,758,474
+ Total - 303,847,714
+
+
+
+
+ 87
+----
+PATTERN OF SHAREHOLDING
+As at June 30, 2026
+
+ Shareholdings
+ No. of Shareholders From To Total Shares Held
+
+ 245 1 100 8,333
+ 254 101 500 69,253
+ 233 501 1,000 166,968
+ 122 1,001 5,000 299,481
+ 25 5,001 10,000 171,364
+ 6 10,001 15,000 79,683
+ 9 15,001 20,000 154,959
+ 5 20,001 25,000 118,616
+ 1 25,001 30,000 29,000
+ 1 30,001 35,000 30,535
+ 3 35,001 40,000 116,719
+ 2 45,001 50,000 97,528
+ 1 55,001 60,000 56,916
+ 1 65,001 70,000 66,818
+ 1 70,001 75,000 75,000
+ 1 75,001 80,000 80,000
+ 1 100,001 105,000 103,166
+ 1 115,001 120,000 119,419
+ 1 120,001 125,000 120,500
+ 1 130,001 135,000 130,227
+ 1 165,001 170,000 168,885
+ 1 575,001 580,000 579,523
+ 1 820,001 825,000 821,941
+ 1 2,930,001 2,935,000 2,934,887
+ 1 3,035,001 3,040,000 3,036,883
+ 1 3,355,001 3,360,000 3,359,700
+
+ 920 12,996,304
+
+
+Classiﬁcation of ordinary shares by Catergories as at June 30, 2026
+
+
+Categories of shareholders Shares held Percentage
+
+Directors, Chief Executive Oﬃcers, and their spouse and minor children 6,924,708 53.2821
+ and their spouse and minor children
+Associated Companies, undertakings and related parties. (parent Company) 3,979,223 30.6181
+ NIT and ICP 19,700 0.1516
+Banks Development ﬁnancial institutions, Non banking Financial Institutions 4,710 0.0362
+Insurance Companies - -
+Modarabas and Mutual Funds 1000 0.0077
+Shares holders holding 10% or more 10,031,493 77.1873
+General Public
+ a. Local 2,065,937 15.8963
+ b. Foreign - -
+
+ Others (to be speciﬁed) - -
+Joint Stock Companies 1,026 0.0079
+
+
+
+ 93
+----
+Catagories of Shareholding required under Code of Corporate Governance (CCG)
+As on June 30, 2026
+
+
+
+
+ No. of Shares
+ Sr. No. Name & Category of shareholders Percentage
+ Held
+
+ Associated Companies, Undertakings and Related Parties
+ 1 M/S TEEJAY CORPORATION (PVT) LTD 3,939,223 30.3103
+ 2 M/S PREMIER GARMENTS LIMITED 40,000 0.3078
+
+ Mutual Funds - -
+
+ Directors and their Spouse and Minor Children
+ 1 MR. TAHIR JAHANGIR 3,157,383 24.2945
+ 2 MRS MUNIZAE JAHANGIR 821,941 6.3244
+ 3 MRS SULEMA JAHANGIR 5,818 0.0448
+ 4 MR. JILLANI JAHANGIR 2,934,887 22.5825
+ 5 MR. ABDUL MUNAF 500 0.0038
+ 6 MR MOMMIN MALIK 1,000 0.0077
+ 7 MRS NILOFER AFRIDI QAZI 1,000 0.0077
+ 8 MRS MYRA HUSAIN QURESHI (CDC) 2,179 0.0168
+
+ Executives: - -
+
+ Public Sector Companies & Corporations: - -
+
+ Banks, Development Finance Institutions, Non Banking Finance 5,710 0.0439
+ Companies, Insurance Companies, Takaful, Modarabas and Pension Funds:
+
+ Shareholders holding ﬁve percent or more voting intrest in the listed company
+
+ No. of Shares
+ Sr. No. Name & Category of shareholders Percentage
+ Held
+
+ 1 M/S TEEJAY CORPORATION (PVT) LTD 3,939,223 30.3103
+ 2 MR. TAHIR JAHANGIR 3,157,383 24.2945
+ 3 MR. JILLANI JAHANGIR 2,934,887 22.5825
+ 4 MRS MUNIZAE JAHANGIR 821,941 6.3244
+
+ All trades in the shares of the listed company, carried out by its Directors, Executives and their
+ spouses and minor children shall also be disclosed:
+
+ Sr. No. Name SALE PURCHASE SP. REIGHT
+
+ NIL NIL
+
+
+
+
+ 94

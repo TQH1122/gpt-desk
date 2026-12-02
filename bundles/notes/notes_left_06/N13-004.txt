@@ -1,0 +1,916 @@
+Label: N13-004
+Company: United Brands Limited
+Report year (YEAR): 2026
+
+DIRECTORS’ REPORT
+
+The Directors of United Brands Limited present their report together with the audited Financial Statements for the year
+ended June 30, 2026. The Directors’ Report is prepared in accordance with Section 227 of the Companies Act, 2017.
+
+Principal Activities
+
+The principal activities of the Company are trading and distribution of consumer goods and allied products. Effective July
+1, 2025, pursuant to the Board’s decision taken in the prior year to optimize operational efﬁciency, the Company continued
+its operations through its single remaining business line, DuPont, following the transfer of its other business lines to a
+related party, IBL Operations (Private) Limited.
+
+
+Summary of Unconsolidated Financial Performance
+ 2026 2025
+ (Rupees in thousand)
+
+
+Revenue 236,690 1,176,764
+Gross profit 23,134 162,810
+Gross proﬁt as a percentage of revenue 10% 14%
+Operating (loss) (65,494) (49,404)
+Loss after taxation (71,487) (70,447)
+
+Financial Performance:
+
+During the year, the Company continued to streamline its business operations and focused on its DuPont business line,
+which continued to generate a positive gross margin. As the comparative year’s results included the trading performance
+of the Company’s other business lines for the full year, prior to their transfer to a related party, IBL Operations (Private)
+Limited, effective July 1, 2025, revenue for the year decreased by PKR 940.074 million (80%) to PKR 236.690 million (2025:
+PKR 1,176.764 million), and gross proﬁt decreased by PKR 139.676 million (86%) to PKR 23.134 million (2025: PKR
+162.810 million), compared to the previous year.
+
+Despite the reduction in revenue, the Company kept its loss broadly in line with the previous year, reporting a loss after
+taxation of PKR 71.487 million compared to a loss of PKR 70.447 million in the previous year, a marginal increase of PKR
+1.040 million (approximately 1.5%). The impact of lower revenue was largely mitigated by effective cost management –
+with marketing and distribution expenses reduced by 83% to PKR 23.818 million (2025: PKR 141.004 million) and
+administrative expenses reduced by 39% to PKR 22.072 million (2025: PKR 36.037 million) reﬂecting the alignment of
+operating expenses with the current scale of operations. This was partly offset by a higher loss allowance recognised
+against trade receivables of PKR 58.191 million (2025: PKR 30.778 million), reﬂecting a more conservative assessment of
+receivable recoverability.
+
+Holding Company
+
+International Brands (Private) Limited is the holding company of United Brands Limited. As at June 30, 2026, International
+Brands (Private) Limited held 88,200,462 shares of PKR 10 each (96.08%).
+
+Basic / diluted earnings per share
+
+Basic / diluted loss per share was PKR (0.78) (2025: PKR (0.77))
+
+
+
+
+ 31 | UNITED BRANDS LIMITED
+----
+UNITED BRANDS LIMITED
+UNCONSOLIDATED STATEMENT OF FINANCIAL POSITION
+AS AT JUNE 30, 2026
+
+ Note 2026 2025
+ (Rupees in ‘000’)
+ ASSETS
+ NON-CURRENT ASSETS
+ Property and equipment 4 - 529
+ Investment in subsidiary 6 25,000 25,000
+ 25,000 25,529
+ CURRENT ASSETS
+ Inventories 7 122,587 379,085
+ Trade and other receivables 8 46,379 190,850
+ Taxation - payments less provision 9 18,213 35,693
+ Prepayments and advances 10 126 13,636
+ Sales tax refunds due from Government - net 11 70,843 79,361
+ Accrued interest 1,527 305
+ Cash and bank balances 12 47,677 93,092
+ 307,352 792,022
+ TOTAL ASSETS 332,352 817,551
+
+ SHARE CAPITAL AND RESERVES
+ Issued, subscribed and paid-up capital 13 918,000 918,000
+ Accumulated losses (1,227,768) (1,156,281)
+ (309,768) (238,281)
+ CURRENT LIABILITIES
+
+ Trade and other payables 14 641,767 980,599
+ Short-term borrowings 15 - 74,002
+ Accrued mark-up - 878
+ Unclaimed dividend 353 353
+ 642,120 1,055,832
+ 642,120 1,055,832
+ TOTAL LIABILITIES
+ CONTINGENCIES AND COMMITMENTS 16
+
+ TOTAL EQUITY AND LIABILITIES 332,352 817,551
+
+
+
+
+The annexed notes from 1 to 36 form an integral part of these unconsolidated ﬁnancial statements.
+
+
+
+
+ Zubair Razzak Palwala Faiza Naeem Mehboob Yasin
+ Chief Executive Ofﬁcer Director Chief Financial Ofﬁcer
+
+
+
+45 | UNITED BRANDS LIMITED
+----
+UNITED BRANDS LIMITED
+NOTES TO AND FORMING PART OF THE UNCONSOLIDATED FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2026
+
+ 2026 2025
+7. INVENTORIES (Rupees ‘000)
+
+ Raw and packaging materials - 28,929
+
+ Finished goods - manufactured - 2,216
+
+ Trading goods - In Hand - note 7.1 123,007 359,521
+
+ Less: Provision for obsolescence - note 7.2 (420) (28,606)
+
+ 122,587 330,915
+
+ - In Transit - 17,025
+
+ 122,587 379,085
+
+
+7.1 As at June 30, 2026, stock has been written down by Rs. Nil (2025: Rs. 0.29 million) to arrive at its net realisable
+ value of Rs. Nil (2025: Rs. 0.89 million).
+
+ 2026 2025
+7.2 Provision for obsolescence (Rupees ‘000)
+ Balance as at July 1 28,606 35,715
+ (Reversal)/charge for the year (1,626) 23,979
+ 26,980 59,694
+ Written off during the year
+ Balance as at June 30 (26,560) (31,088)
+ 420 28,606
+
+8. TRADE AND OTHER RECEIVABLES
+
+ Trade receivables - note 8.1 7,387 91,150
+ Other receivables - note 8.2 38,992 99,700
+ 46,379 190,850
+
+
+8.1 Trade receivables
+
+ Unsecured - Considered good
+
+ - Due from related parties - note 8.1.1 1,371 2,231
+ - Others - note 8.1.2 & 8.1.3 136,389 161,101
+
+ 137,760 163,332
+ Less: Allowance for expected credit
+ loss - note 8.1.4 (130,373) (72,182)
+ 7,387 91,150
+
+
+
+
+ ANNUAL REPORT JUNE 2026 | 60
+----
+UNITED BRANDS LIMITED
+ NOTES TO AND FORMING PART OF THE UNCONSOLIDATED FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED JUNE 30, 2026
+ 8.1.1 As at June 30, 2026, age analysis of trade receivables from related parties is as follows:
+
+ Name of related party Gross Past due Provision Reversal of Amount Net Maximum
+ amount amount for provision due written amount amount
+ due doubtful for off due outstandin
+ receivable doubtful g at any
+ s receivable time during
+ s the year
+ -------------------------------------------------------- (Rupees '000) --------------------------------------------------------
+ Year ended June 30, 2026
+ United Retail (SMC-Private) Limited 290 290 - - - 290 290
+ Universal Retail (Private) Limited 1,081 592 - - - 1,081 1,081
+ 1,371 882 - - - 1,371 1,371
+
+ Year ended June 30, 2025
+ The Searle Company Limited 375 375 - - - 375 375
+ United Retail (SMC-Private) Limited 1,856 1,720 - - - 1,856 3,160
+ 2,231 2,095 - - - 2,231 3,535
+
+
+ 8.1.1.1 As at June 30, 2026, the age analysis of trade receivables due from related parties are as follows:
+
+
+ 2026 2025
+ (Rupees ‘000)
+ Not yet due 489 136
+
+ Past due
+ - Less than 30 days - 25
+ - 31 to 90 days - 213
+ - 91 to 360 days 592 1,061
+ - More than 360 days 290 796
+ 1,371 2,231
+
+
+ 8.1.2 The maximum aggregate amount of receivable outstanding at any time at the end of any month during the year is
+ Rs. 359.76 million (2025 Rs. 320.13 Million).
+
+ 8.1.3 As at June 30, 2026, the age analysis of these trade receivables is as follows:
+
+
+
+
+61 | UNITED BRANDS LIMITED
+----
+UNITED BRANDS LIMITED
+NOTES TO AND FORMING PART OF THE UNCONSOLIDATED FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2026
+
+ 2026 2025
+ (Rupees ‘000)
+ Not yet due 6,834 7,626
+
+ Past due
+ - Less than 30 days - 6,775
+ - 31 to 90 days 434 6,713
+ - 91 to 360 days 798 108,409
+ - More than 360 days 128,323 31,578
+ 129,555 153,475
+ 136,389 161,101
+
+ 2026 2025
+ (Rupees ‘000)
+8.1.4 Allowance for expected credit losses
+ Balance as at July 01 72,182 41,404
+ Recognition of expected credit losses
+ charge during the year 58,191 30,778
+
+ Balance as at June 30 130,373 72,182
+
+8.2 Other receivables - unsecured considered good
+
+ Related parties - note 8.2.1 & 8.2.2 6,118 9,078
+ Others 32,874 90,622
+ 38,992 99,700
+
+8.2.1 This represents amount receivable from IBL Logistics (Private) Limited amounting to Rs. 6.12 million (2025: Rs. Nil)
+ in respect of intercompany cross charge and fund transfer, from IBL Healthcare Limited amounting to Rs. Nil (2025:
+ Rs. 8.93 million) in respect of claims, discounts and bonus relating to sales of Canderel and from The Searle
+ Company Limited amounting to Rs. Nil (2025: Rs. 0.14 million) in respect of salaries and entertainment expense
+ claims.
+
+8.2.2 As at June 30, 2026, age analysis of other receivables from related parties is as follows:
+Name of related party Gross Past due Provision for Reversal of Amount due Net amount Maximum
+ amount due amount doubtful provision for written off due amount
+ receivables doubtful outstanding
+ receivables at any time
+ during the
+ year
+ ------------------------------------------------------ (Rupees '000) ------------------------------------------------------
+Year ended June 30, 2026
+IBL Logistics (Private) Limited 6,118 5,754 - - - 6,118 6,118
+ 6,118 5,754 - - - 6,118 6,118
+
+
+
+Year ended June 30, 2025
+IBL Healthcare Limited 8,935 3,796 - - - 8,935 31,580
+The Searle Company Limited 143 143 - - - 143 1,256
+ 9,078 3,939 - - - 9,078 32,836
+
+
+
+ ANNUAL REPORT JUNE 2026 | 62
+----
+UNITED BRANDS LIMITED
+ NOTES TO AND FORMING PART OF THE UNCONSOLIDATED FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED JUNE 30, 2026
+ 8.2.3 As at 30 June, 2026, the age analysis of other receivables due from related parties are as follows:
+
+ 2026 2025
+ (Rupees ‘000)
+ Not yet due 364 5,140
+
+ Past due
+ - Less than 30 days - -
+ - 31 to 90 days 727 90
+ - 91 to 360 days 5,027 1,189
+ - More than 360 days - 2,659
+ 5,754 3,938
+ 6,118 9,078
+
+ 2026 2025
+
+ 9. TAXATION - PAYMENT LESS PROVISION (Rupees ‘000)
+
+ Balance as at July 01 35,693 30,923
+ Provision for tax
+
+ - Current year (1,917) (2,974)
+ - Prior year - (17,709)
+ Tax paid 2,146 6,351
+
+ Balance as at June 30 18,213 35,693
+
+ 2026 2025
+
+ 10. PREPAYMENTS AND ADVANCES (Rupees ‘000)
+
+ Prepayments - - 170
+ Advances - note 10.1 126 13,466
+ 126 13,636
+ 10.1 Advances
+ Unsecured - Considered good
+
+ - Advance - 6,500
+ - Others 126 6,966
+ 126 13,466
+
+ 11. SALES TAX REFUNDS DUE FROM GOVERNMENT - NET
+
+ 11.1 This includes an amount of Rs. 70.64 million relating to sales tax paid in the prior period for which no input was
+ claimed due to dispute with Collector of Customs. The Collector of Customs raised an issue in relation to payment
+ of Federal Excise Duty (FED) on the import of goods made by Company during the month of June 2020. However,
+ due to restriction placed on the “release of the said consignment” due to FED payment dispute, the sales tax paid
+ could not be adjusted by the Company in that month. The Company had paid sales tax amounting to Rs. 42.43
+ million and Rs. 28.21 million in the months of June 2020 and June 2021 respectively for the above mentioned
+ consignment. Since, the sales tax has been paid in relation to the taxable supplies to be made, the Company
+ intends to claim the same. The Company had asked Customs Department to issue a letter to Federal Board of
+ Revenue requesting it to allow claim of input sales tax in the subsequent sales tax periods for the aforementioned
+ amount.
+
+
+
+63 | UNITED BRANDS LIMITED
+----
+UNITED BRANDS LIMITED
+ NOTES TO AND FORMING PART OF THE UNCONSOLIDATED FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED JUNE 30, 2026
+
+ 2026 2025
+ (Rupees ‘000)
+ 14. TRADE AND OTHER PAYABLES
+
+ Trade creditors 50,103 271,000
+ Accrued liabilities 16,982 29,636
+ Payable to IBL Operations (Private) Limited - note 14.1 450,368 507,253
+ Payable to IBL Healthcare Limited - note 14.2 31,240 90,490
+ Payable to International Brands
+ (Private) Limited - note 14.3 31,595 31,595
+ Payable to The Searle Company Limited - note 14.2 18,426 18,894
+ Payable to IBL Logistics (Private) Limited 26,633 24,937
+ EOBI and SESSI payable 3,955 4,031
+ Payable to employees' provident fund - 789
+ Tax deducted at source and payable to statutory authorities 393 1,805
+ Others 12,072 169
+ 641,767 980,599
+
+ 14.1 This includes amount payable to IBL Operations (Private) Limited - associated company under agreement for
+ sharing of expenses relating to sales and administrative infrastructure. It also includes Rs. 3.22 million as funds
+ transferred to the Company to meet working capital requirements which do not carry mark-up and are repayable
+ on demand.
+
+ 14.2 This represents amount payable in respect of goods purchased from related parties
+
+ 14.3 This represents amount payable on account of corporate service charges.
+
+ 14.4 All investments in collective investment schemes, listed equity and listed debt securities out of provident fund have
+ been made in accordance with the provisions of section 218 of the Companies Act, 2017 and Employees Provident
+ Fund (Investment in Listed Securities) Rules, 2016 and the conditions speciﬁed thereunder.
+
+ 2026 2025
+
+ 15. SHORT-TERM BORROWINGS (Rupees ‘000)
+
+ Finance against short term loans from
+ Islamic banks - 74,002
+
+
+
+ 16. CONTINGENCIES AND COMMITMENTS
+
+ 16.1 Contingencies
+
+ 16.1.1 During the year ended June 30 2022, the Assistant / Deputy Commissioner Inland Revenue issued an order dated
+ December 30, 2021 for recovery of withholding tax along with default surcharge amounting to Rs. 156.55 million
+ under section 161 (1) on account of short deduction of tax at the time of making certain payments during the tax
+ year 2018. The Company had ﬁled an appeal against the aforesaid order before the Commissioner Inland Revenue
+ (Appeals) - (CIRA). The order against the aforesaid appeal was received on September 25, 2023 in which CIRA has
+ remanded back the matters and the appeal against the same matters has been ﬁled before ATIR dated November
+ 22, 2023 which is currently pending to be heard. However, the management based on the opinion of its tax advisor
+ is conﬁdent that the outcome will be in favour of the Company. Therefore, no provision has been made in these
+ unconsolidated ﬁnancial statements.
+
+
+
+
+65 | UNITED BRANDS LIMITED
+----
+UNITED BRANDS LIMITED
+NOTES TO AND FORMING PART OF THE UNCONSOLIDATED FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2026
+
+
+34.1 The following transactions were carried out with related parties during the year:
+
+
+ Nature of relationship Nature of transactions 2026 2025
+ (Rupees ‘000)
+ Parent Company - Sale of goods - 392
+
+ Subsidiary Company - Expense paid by Company on
+ behalf of IBL Logistics (Private) Limited 2,822 5,049
+ - Sale of goods - 121
+ - Services obtained - 10,845
+ - Funds received to working capital 96 17,618
+
+ - Purchase of goods - 135,928
+ Associated - Allocation of expenses - note 34.2 7,585 15,364
+ companies - Expense paid by IBL Operations (Private)
+ Limited on behalf of the Company 7,585 10,735
+ - Expense paid by Company on behalf of
+ IBL Operations (Private) Limited 34,917 49,165
+ - Funds transferred for working 3,322 -
+ - Funds received for working capital - note 14.1 - 32,453
+ - Sale of goods 86,199 2,518
+
+ Employees' Provident - Contributions paid 153 2,548
+ Fund
+
+
+
+34.2 The Company has an agreement with IBL Operations (Private) Limited - associated company, regarding sharing of
+ expenses relating to sales and administrative infrastructure.
+
+34.3 The status of outstanding balances with related parties as at June 30, 2026 is included in the respective notes to the
+ unconsolidated ﬁnancial statements. These are settled in the ordinary course of business.
+
+34.4 Following are the related parties with whom the Company had entered into transactions or have arrangement /
+ agreement in place.
+
+
+
+
+ ANNUAL REPORT JUNE 2026 | 82
+----
+DIRECTORS’ REPORT
+
+The Directors of United Brands Limited present their report together with the audited consolidated ﬁnancial statements of
+the Company and its subsidiary (the Group) for the year ended June 30, 2026. The Directors’ Report is prepared in
+accordance with Section 227 of the Companies Act, 2017.
+
+Principal Activities
+
+The principal activities of the Company are trading and distribution of consumer goods and assembling of electrical
+goods. Effective July 1, 2025, the Company continued its operations through its single remaining business line, DuPont,
+following the transfer of its other business lines to a related party, IBL Operations (Private) Limited. The Company’s
+subsidiary, IBL Logistics (Private) Limited, discontinued its transportation and warehousing services during the year and
+is now engaged in the trading of electrical goods.
+
+Summary of Consolidated Financial Performance
+ 2026 2025
+ (Rupees in thousand)
+
+
+Revenue 685,844 2,660,444
+Gross profit 103,645 412,768
+Gross proﬁt as a percentage of revenue 15% 16%
+Operating (loss)/proﬁt (66,808) 7,767
+Loss after taxation (76,672) (6,412)
+
+Financial Performance:
+
+During the year, revenue decreased by PKR 1,974.600 million (74%) to PKR 685.844 million (2025: PKR 2,660.444 million),
+and gross proﬁt decreased by PKR 309.123 million (75%) to PKR 103.645 million (2025: PKR 412.768 million), representing
+a gross proﬁt margin of approximately 15% (2025: approximately 16%). This decrease was primarily driven by the
+Company’s transition, effective July 1, 2025, to its single remaining business line, DuPont, following the transfer of its other
+business lines to a related party, IBL Operations (Private) Limited, and by the discontinuation during the year of the
+transportation, warehousing and logistics services businesses of the Company’s subsidiary, IBL Logistics (Private)
+Limited, which now operates solely through its Future Technologies electrical goods trading business. As the comparative
+year’s results included the full-year trading and services performance of these business lines, the decline is not indicative
+of the underlying performance of the Group’s continuing operations.
+
+On the cost management front, the Group remained focused on aligning its operating expenses with its reduced scale of
+operations: marketing and distribution expenses reduced by 75% to PKR 53.331 million (2025: PKR 212.272 million), and
+administrative expenses reduced by 61% to PKR 33.459 million (2025: PKR 85.384 million). Finance costs were
+signiﬁcantly reduced by 76% to PKR 4.909 million (2025: PKR 20.427 million), reﬂecting the repayment of ﬁnancing
+facilities and prudent liquidity management. These savings were, however, more than offset by the decline in gross proﬁt,
+together with a loss allowance recognised against trade receivables of PKR 61.952 million (2025: PKR 59.120 million) and
+a net tax expense of PKR 23.230 million (2025: net tax credit of PKR 36.022 million), resulting in a loss after taxation for the
+year of PKR 76.672 million (2025: PKR 6.412 million).
+
+Holding Company
+
+International Brands (Private) Limited is the holding company of United Brands Limited. As at June 30, 2026, International
+Brands (Private) Limited held 88,200,462 shares of PKR 10 each (96.08%).
+
+Basic / diluted earnings per share
+
+
+
+ ANNUAL REPORT JUNE 2026 | 86
+----
+UNITED BRANDS LIMITED
+CONSOLIDATED STATEMENT OF FINANCIAL POSITION
+AS AT JUNE 30, 2026
+
+ Note 2026 2025
+ (Rupees in ‘000’)
+
+ASSETS
+Non-current assets
+Property and equipment 4 8,816 17,411
+Deferred taxation 6 15,668 13,495
+Long-term deposits 7 1,465 4,685
+ 25,949 35,591
+
+Current assets
+Inventories 8 268,065 549,562
+Trade and other receivables 9 175,675 597,190
+Prepayments, deposits and advances 10 37,268 51,296
+Taxation - payments less provision 5,556 45,014
+Sales tax refunds due from Government - net 11 82,446 16,360
+Accrued interest 1,527 305
+Cash and bank balances 12 113,219 118,558
+
+ 683,756 1,378,285
+Total assets 709,705 1,413,876
+
+EQUITY AND LIABILITIES
+Share capital and reserves
+Issued, subscribed and paid-up capital 13 918,000 918,000
+Accumulated losses (1,017,680) (941,008)
+ (99,680) (23,008)
+
+Current Liabilities
+Trade and other payables 14 809,032 1,361,651
+Short-term borrowings 15 - 74,002
+Accrued mark-up - 878
+Unclaimed dividend 353 353
+ 809,385 1,436,884
+Total liabilities 809,385 1,436,884
+Contingencies and commitments 16
+
+Total equity and liabilities 709,705 1,413,876
+
+
+
+
+The annexed notes from 1 to 37 form an integral part of these consolidated ﬁnancial statements.
+
+
+
+
+ Zubair Razzak Palwala Faiza Naeem Mehboob Yasin
+ Chief Executive Ofﬁcer Director Chief Financial Ofﬁcer
+
+
+
+ ANNUAL REPORT JUNE 2026 | 100
+----
+UNITED BRANDS LIMITED
+ NOTES TO AND FORMING PART OF THE CONSOLIDATED FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED JUNE 30, 2026
+ 6. DEFERRED TAX ASSET
+
+ 6.1 Deferred tax asset comprises deductible temporary differences in respect of the following:
+
+ 2026 2025
+ Balance as Recognized Balance as Balance as Recognized Balance as
+ at July 01 in profit or at June 30 at July 01 in profit or at June 30
+ loss loss
+ (Note 25) (Note 25)
+ ------------- Rupees '000 -------------
+ Deductible temporary
+ differences
+
+ - accelerated tax (200) 744 544 - (200) (200)
+ depreciation
+ allowances
+
+ - provision for slow (5,970) (1,826) (7,796) - (5,970) (5,970)
+ moving inventories
+
+ - provision for doubtful (7,325) (1,091) (8,416) - (7,325) (7,325)
+ receivables
+
+ (13,495) (2,173) (15,668) - (13,495) (13,495)
+
+
+
+
+ 6.2 The amount of beneﬁt is determined, based on the ﬁnancial projections of the Company for future years. The
+ determination of future taxable proﬁt is most sensitive to certain key assumptions such as capacity utilisation, gross
+ margin percentage, inﬂation and KIBOR rates. Any signiﬁcant change in the key assumption may have an effect on
+ the realisability of the deferred tax asset.
+
+ 7. LONG-TERM DEPOSITS
+
+ This includes security deposit paid against various warehouses obtained on rental basis.
+
+
+
+ 2026 2025
+
+ 8. INVENTORIES (Rupees ‘000)
+
+ Raw and packaging materials 109,734 152,304
+ Finished goods - manufactured - 2,216
+ Finished goods - assembled 6,347 4,775
+ Trading goods - in hand 151,984 373,242
+ - in transit - 17,025
+ 268,065 549,562
+
+ 8.1 As at June 30 2026, stock of ﬁnished products has been written down by Rs. 19.50 million (2025 : 1.07 million) to
+ arrive at its net realisable value of Rs. 43.13 million (2025: Rs. 1.60 million).
+
+
+
+
+117 | UNITED BRANDS LIMITED
+----
+UNITED BRANDS LIMITED
+NOTES TO AND FORMING PART OF THE CONSOLIDATED FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2026
+
+ 2026 2025
+
+9. TRADE AND OTHER RECEIVABLES (Rupees ‘000)
+
+ Trade receivables - note 9.1 116,408 471,144
+ Other receivables - note 9.2 59,267 126,046
+ 175,675 597,190
+9.1 Trade receivables
+
+ Unsecured - Considered good
+
+ Due from Related party - note 9.1.1 7,855 94,851
+ Others - note 9.1.3 267,946 473,734
+ 275,801 568,585
+
+ Less: Allowance for expected
+ credit loss - note 9.1.4 (159,393) (97,441)
+ 116,408 471,144
+
+9.1.1 As at June 30, 2026, age analysis of trade receivables from related parties is as follows:
+
+
+
+Name of related party Gross Past due Provision Reversal Amount Net Maximum
+ amount amount for of due written amount amount
+ due doubtful provision off due outstanding at
+ receivable for any time
+ s doubtful during the
+ ------------------------------------------------- Rupees '000 -------------------------------------------------
+Year ended June 30, 2026
+The Searle Company Limited 354 69 - - - 354 77,236
+IBL Health Care Limited 173 129 - - - 173 709
+United Retail (Private) Limited 3,359 3,359 - - - 3,359 3,406
+IBL Operations (Private) Limited 568 568 - - - 568 568
+Universal Retail (Private) Limited 3,401 2,912 - - - 3,401 4,675
+ 7,855 7,037 - - - 7,855 86,594
+
+Year ended June 30, 2025
+The Searle Company Limited 77,911 52,652 - - - 77,911 276,610
+IBL Health Care Limited 7,524 3,815 - - - 7,524 11,061
+United Retail (Private) Limited 4,972 57 - - - 4,972 6,219
+Universal Retail (Private) Limited 4,444 2,216 - - - 4,444 2,359
+ 94,851 58,740 - - - 94,851 296,249
+
+
+9.1.1.1 As at June 30, 2026, the age analysis of trade receivables due from related parties are as follows:
+
+
+
+
+ ANNUAL REPORT JUNE 2026 | 118
+----
+UNITED BRANDS LIMITED
+ NOTES TO AND FORMING PART OF THE CONSOLIDATED FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED JUNE 30, 2026
+
+ 2026 2025
+ (Rupees ‘000)
+ Not yet due 818 36,111
+ Past due
+ - Less than 30 days 38 2,922
+ - 31 to 90 days 659 24,504
+ - 91 to 360 days 670 21,499
+ - Older than 360 days 5,670 9,815
+ 7,855 94,851
+
+ 9.1.2 The maximum aggregate amount of receivable outstanding at any time at the end of any month during the year is
+ Rs. 722.58 million (2025: Rs. 815.03 million).
+
+ 9.1.3 As at June 30, 2026, the age analysis of these trade receivables is as follows:
+
+ 2026 2025
+ (Rupees ‘000)
+ Not yet due
+ 31,101 187,396
+ Past due
+ - Less than 30 days 16,615 24,241
+ - 31 to 90 days 35,038 68,630
+ - 90 to 360 days 15,681 141,300
+ - More than 360 days 169,511 52,787
+ 236,845 286,958
+
+ 267,946 474,354
+
+ 9.1.4 Allowance for expected credit losses
+ Balance as at July 01 97,441 52,043
+ Recognition of expected credit losses
+ charge during the year - net 61,952 59,119
+ Written-off against loss allowance - (13,721)
+ Balance as at June 30 159,393 97,441
+
+
+
+
+ 9.2 Other receivables - unsecured Considered good
+
+ Related parties - notes 9.2.1 & 9.2.2 22,089 30,486
+ Others 37,178 95,560
+
+ 59,267 126,046
+
+ 9.2.1 This represents amount receivable from IBL Healthcare Limited amounting to Rs. Nil (2025: Rs. 8.93 million) in
+ respect of claims, discounts and bonus relating to sales of Canderel, amount receivable from Searle Company
+ Limited amounting to Rs. Nil (2025: Rs 0.14 million) in respect of salaries and entertainment expense claims and
+ amount receivable from Universal Retail (Private) Limited amounting to Rs. 22.09 million (2025: Rs. 21.4 million) in
+ respect of warehousing expenses paid on behalf of the associated company.
+
+ 9.2.2 As at June 30, 2026, details of other receivables from related party are as follows:
+
+
+
+119 | UNITED BRANDS LIMITED
+----
+UNITED BRANDS LIMITED
+NOTES TO AND FORMING PART OF THE CONSOLIDATED FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2026
+
+
+ Name of related party Gross Past due Provision Reversal of Amount Net amount Maximum
+ amount amount for doubtful provision due written due amount
+ due receivables for doubtful off outstanding at
+ receivables any time
+ during the
+ ------------------------------------------- Rupees in '000 -------------------------------------------- year
+ Year ended June 30, 2026
+ Universal Retail (Private) Limited 22,089 22,089 - - - 22,089 22,089
+ 22,089 22,089 - - - 22,089 22,089
+
+ Year ended June 30, 2025
+ Universal Retail (Private) Limited 21,408 21,408 - - - 21,408 21,408
+ The Searle Compnay Limited 143 143 - - - 143 1,256
+ IBL HealthCare Limited 8,935 3,796 - - - 8,935 31,580
+ 30,486 25,347 - - - 30,486 54,244
+
+9.2.3 As at 30 June, 2026, the age analysis of other receivables due from related parties are as follows:
+
+
+ 2026 2025
+ (Rupees ‘000)
+ Not yet due - -
+ Past due
+ - Less than 30 days - -
+ - 31 to 90 days - -
+ - 91 to 360 days 681 -
+ - Older than 360 days 21,408 21,408
+ 22,089 21,408
+ 22,089 21,408
+
+
+
+ 2026 2025
+
+10. PREPAYMENTS , DEPOSITS AND ADVANCES (Rupees ‘000)
+
+ Prepayments and deposits - note 10.1 202 5,215
+ Advances - note 10.2 37,066 46,081
+ 37,268 51,296
+10.1 Prepayments and deposits
+
+ Prepayments - unsecured - 170
+ Prepaid rent - 5,045
+ Others 202 -
+ 202 5,215
+
+
+
+
+ ANNUAL REPORT JUNE 2026 | 120
+----
+Pattern of Shareholding
+ As of June 30, 2026
+
+ Number of Shares
+ Categories of Shareholders Percentage
+ Shareholders Held
+ Directors and their spouse(s) and minor children 5 255,273 0.28%
+ Associated Companies, undertaking and related parties 2 88,243,591 96.13%
+ Executive 0 - 0.00%
+ NIT and ICP 1 1,650 0.00%
+ Banks DFIs, NBFIs 1 4 0.00%
+ Insurance Companies 0 - 0.00%
+ Modarabas and Mutual Funds 0 - 0.0%
+ General Public Local 1201 2,951,472 3.22%
+ General Public Foreign 13 32,635 0.04%
+ Foreign Companies 0 - 0.00%
+ Others 10 315,375 0.34%
+ Total 1,233 91,800,000 100%
+
+
+ Number of Shares
+ Percentage
+ Share holders holding 10% or more Shareholders Held
+
+ International Brands Limited 1 88,200,462 96.08%
+
+ Number of Shareholders Shareholding’s Slab Total Shares Held
+
+ 759 1 to 100 13,385
+ 144 101 to 500 48,004
+ 84 501 to 1000 72,155
+ 153 1001 to 5000 399,499
+ 35 5001 to 10000 269,701
+ 12 10001 to 15000 145,386
+ 9 15001 to 20000 164,410
+ 7 20001 to 25000 158,380
+ 5 25001 to 30000 140,608
+ 1 35001 to 40000 38,064
+ 10 40001 to 45000 427,124
+ 2 45001 to 50000 96,025
+ 2 50001 to 55000 103,300
+ 1 70001 to 75000 70,520
+ 1 75001 to 80000 77,125
+ 1 100001 to 105000 100,750
+ 1 105001 to 110000 107,483
+ 1 110001 to 115000 112,000
+ 1 200001 to 205000 201,199
+ 1 215001 to 220000 219,570
+ 1 295001 to 300000 298,100
+ 1 335001 to 340000 336,750
+ 1 88200001 to 88205000 88,200,462
+ 1233 91,800,000
+
+
+
+
+143 | UNITED BRANDS LIMITED
+----
+Pattern of Shareholding
+As of June 30, 2026
+
+ S. No. Folio No./CDS Name of No. of No. of %
+ Account No. Shareholders Shareholders shares
+
+ Directors And Their Spouse(S) And Minor Children
+
+ 1 03277-39675 MUNIS ABDULLA 201,199 0.22
+ 2 843 MR. MONIS ABDULLAH 4,250 0.00
+ 3 02113-1037 Zubair Razzak Palwala 6,200 0.01
+ 4 03277-23215 FAIZA NAEEM 43,124 0.05
+ 5 1009 MR. ABDUL SAMAD 500 0.00
+
+ 5 255,273 0.28
+
+
+
+
+ Associated Companies, undertakings and related parties
+
+ S. No. Folio No./CDS Name of No. of No. of %
+ Account No. Shareholders Shareholders shares
+
+ 1 03277-2937 INTERNATIONAL BRANDS LTD. 88,200,462 96.08
+ 2 03277-12714 SHAKILA RASHID 43,129 0.05
+ 2 88,243,591 96.13
+ Executive
+
+ S. No. Folio No./CDS Name of No. of No. of %
+ Account No. Shareholders Shareholders shares
+
+ 1 NIL
+
+ NIT and ICP
+
+ S. No. Folio No./CDS Name of No. of No. of %
+ Account No. Shareholders Shareholders shares
+
+ 1 00083-36 IDBL (ICP Unit) 1 1,650 0.00
+ 1 1,650 0.00
+
+ Banks, DFIs, NBFCs, insurance companies, takaful, modarbas,pension funds
+ S. No. Folio No./CDS Name of No. of No. of %
+ Account No. Shareholders Shareholders shares
+
+ 1 03889-28 NATIONAL BANK OF PAKISTAN 1 4 0.00
+ 1 4 0.00
+ Insurance Companies
+ S. No. Folio No./CDS Name of No. of No. of %
+ Account No. Shareholders Shareholders shares
+
+ 1 NIL -
+
+
+
+
+ ANNUAL REPORT JUNE 2026 | 144

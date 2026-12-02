@@ -1,0 +1,709 @@
+Label: N30-006
+Company: OLP Financial Services Pakistan Limited
+Report year (YEAR): 2025
+
+UNCONSOLIDATED STATEMENT OF FINANCIAL POSITION
+As at June 30, 2025
+
+ Note 2025 2024
+ASSETS ---------------------- Rupees ----------------------
+
+Non-current assets
+Property and equipment 5 1,339,572,022 1,262,747,791
+Intangible assets 6 12,797,894 679,832
+Net investment in finance lease 7 3,725,705,505 4,099,587,860
+Long-term loans and finances 8 10,979,593,320 9,019,476,144
+Investment in subsidiaries 9 322,374,294 322,374,294
+Investment in associate 10 1,775,618,949 1,707,416,512
+Long-term investments 11 22,095,195 15,580,356
+Long-term deposits 11,120,680 11,294,566
+Defined benefit plan asset 12 64,305,578 21,790,481
+ 18,253,183,437 16,460,947,836
+Current assets
+Short-term finances 13 5,105,107 33,631,427
+Current maturity of non-current assets 14 14,218,466,535 12,234,783,623
+Short-term investments 15 2,182,958,179 2,560,551,321
+Advances and prepayments 16 24,133,836 65,641,154
+Other receivables 17 449,548,970 101,414,918
+Cash and bank balances 18 278,213,665 404,210,109
+Assets classified as held for sale 19 4,950,001 92,704,400
+ 17,163,376,293 15,492,936,952
+
+Total assets 35,416,559,730 31,953,884,788
+
+EQUITY AND LIABILITIES
+
+Share capital and reserves
+Authorised share capital
+ 350,000,000 (2024: 350,000,000) ordinary shares of Rs. 10 each 3,500,000,000 3,500,000,000
+
+Issued, subscribed and paid-up capital 20 1,754,076,470 1,754,076,470
+Capital reserves
+Surplus on revaluation of leasehold land and office building 21 874,562,239 898,306,747
+Other reserves 4,159,610,322 4,072,329,491
+ 5,034,172,561 4,970,636,238
+Revenue reserves 4,109,198,564 3,745,824,134
+ 10,897,447,595 10,470,536,842
+Non-current liabilities
+Long-term finances 22 11,042,498,301 7,082,485,746
+Long-term certificates of deposit 23 644,503,472 893,235,446
+Deferred taxation 24 765,464,995 594,880,979
+Other long-term liabilities 25 206,858,635 150,185,454
+ 12,659,325,403 8,720,787,625
+Current liabilities
+Accrued and other liabilities 26 1,546,228,769 1,574,959,281
+Unclaimed dividend 36,662,289 35,598,795
+Short-term borrowings 27 1,917,443,770 1,683,561,376
+Short-term certificates of deposit 28 2,106,150,587 4,183,106,620
+Taxation - net 186,974,216 235,272,528
+Current maturity of non-current liabilities 29 6,066,327,101 5,050,061,721
+ 11,859,786,732 12,762,560,321
+Total equity and liabilities 35,416,559,730 31,953,884,788
+
+Contingencies and commitments 30
+
+The annexed notes 1 to 53 form an integral part of these unconsolidated financial statements.
+
+
+
+
+ Shaheen Amin Rashid Ahmed Jafer Abid Hussain Awan
+Chief Executive Officer Director Chief Financial Officer
+65 OLP Financial Services Pakistan Limited
+----
+NOTES TO AND FORMING PART OF THE
+UNCONSOLIDATED FINANCIAL STATEMENTS
+For The Year Ended June 30, 2025
+
+7.2 Details of investment in finance lease
+ Gross investment in Present value of investment
+ finance lease in finance lease
+
+ 2025 2024 2025 2024
+ --------------------------------------------------- Rupees ---------------------------------------------------
+
+ Less than one year 5,287,986,068 6,838,982,727 4,221,795,165 5,043,931,312
+ One to five years 4,378,739,155 5,170,792,374 3,735,893,300 4,151,813,772
+ 9,666,725,223 12,009,775,101 7,957,688,465 9,195,745,084
+
+
+7.3 The Company's implicit rate of return on leases ranges from 12.00% to 34.00% (2024: 15.00% to 36.18%) per
+ annum. These are secured against leased assets, security deposits averaging 25.88% (2024: 25.15%) of the cost
+ of leased assets and personal guarantees.
+
+7.4 Lease rentals received during the year amounted to Rs. 6,574 million (2024: Rs. 8,332 million).
+
+
+8 LONG-TERM LOANS AND FINANCES Note 2025 2024
+ ---------------------- Rupees ---------------------
+ Considered good
+
+ Loans to key management personnel, other executives
+ and employees - secured
+ Key management personnel - related parties 8.1 & 8.7 22,685,449 21,123,618
+ Other executives 132,528,771 122,943,656
+ 8.2 155,214,220 144,067,274
+ Other employees 8.7 54,595,034 86,065,345
+ 209,809,254 230,132,619
+ Others - secured
+ Vehicle finance 8.3 18,885,825,659 14,094,371,915
+ Micro finance / small enterprise finance 8.4 3,091,877 29,056,524
+ Term finance 8.5 1,592,788,918 1,617,013,084
+ Musharikah finance 8.6 184,564,164 152,047,890
+ Agri finance 8.8 85,564,183 121,861,915
+ 20,751,834,801 16,014,351,328
+
+ 20,961,644,055 16,244,483,947
+ Considered doubtful
+
+ Others - secured
+
+ Vehicle finance 8.3 196,657,266 157,768,968
+ Micro finance / small enterprise finance 8.4 8,638,147 6,137,003
+ Term finance 8.5 66,308,522 61,886,680
+ Agri finance 8.8 18,797,085 7,045,500
+ 290,401,020 232,838,151
+ Less: expected credit loss / provision on loans and finances 36.2 (51,312,831) (34,570,323)
+ 239,088,189 198,267,828
+
+99 OLP Financial Services Pakistan Limited
+----
+NOTES TO AND FORMING PART OF THE
+UNCONSOLIDATED FINANCIAL STATEMENTS
+For The Year Ended June 30, 2025
+
+ Note 2025 2024
+ ---------------------- Rupees ---------------------
+
+ Less: general provision against micro finance 8.9 & 36.2 (15,459) (1,145,976)
+
+ 21,200,716,785 16,441,605,799
+ Accrued return / profit on loans and finances 374,426,794 484,295,228
+ 21,575,143,579 16,925,901,027
+ Less: current maturity
+ Key management personnel, other executives and employees (36,979,379) (41,468,353)
+ Others (10,558,570,879) (7,864,956,530)
+ 14 (10,595,550,259) (7,906,424,883)
+
+ 10,979,593,320 9,019,476,144
+
+8.1 Loans to Key Management Personnel - related party
+
+ Maximum
+ Names Provisions /
+ amount 2025 2024
+ outstanding (write-off)
+
+ ------------------------------------------------ Rupees ------------------------------------------------
+ Mian Faysal Riaz 2,345,971 - 1,616,524 2,408,678
+ Mr. Imtiaz Ahmad Chaudhary 678,692 - 61,230 730,041
+ Mr. Abid Hussain Awan 2,996,392 - - 5,000,000
+ Mr. Waqas Ahmad Khwaja 1,824,965 - 1,061,030 1,891,551
+ Mr. Adnan Ishaq 1,720,197 - 1,700,084 -
+ Ms. Aseya Qasim 3,539,793 - 3,449,281 514,423
+ Mr. Fahad Shahzad Memon 6,245,574 - 6,245,574 5,018,443
+ Mr. Shafiq Ur Rehman 1,151,154 - - 1,333,129
+ Mr. Hamood Ahmed 497,343 - - 600,649
+ Mr. Muhammad Aslam 3,282,650 - 2,718,015 3,329,329
+ Mr. Shahzad Rana Younus 2,441,207 - 2,067,505 -
+ Mr. Rashid Ahmed 1,370,789 - 905,704 -
+ Mr. Salman Ali 284,485 - 162,546 297,375
+ Mr. Hamid Muhammad Khan 1,219,330 - 520,891 -
+ Mr. Umair Alam 2,177,065 - 2,177,065 -
+ - 22,685,449 21,123,618
+
+
+8.1.1 Loans to the key management personnel include house loan, vehicle loan and personal loan as per the Company's
+ HR policies.
+
+8.2 Movement in loans to the key management 2025 2024
+ personnel and other executives ---------------------- Rupees ---------------------
+
+ Opening balance 144,067,274 141,050,994
+ Disbursements during the year 21,147,632 10,286,498
+ Repayments during the year (10,000,686) (7,270,218)
+ Closing balance 155,214,220 144,067,274
+
+
+ Annual Report 2025 100
+----
+NOTES TO AND FORMING PART OF THE
+ UNCONSOLIDATED FINANCIAL STATEMENTS
+ For The Year Ended June 30, 2025
+
+ 8.3 These represent vehicle financing facilities provided to individual and corporate customers on mark-up basis. The
+ mark-up on these finances ranges from 15.24% to 35.00% (2024: 15.00% to 34.50%) per annum. These finances
+ are repayable within a period of upto 5 years (2024: upto 6 years) and are secured against charge over vehicles
+ and personal guarantees.
+
+ 8.4 These represent long-term micro finance facilities provided to individuals on mark-up basis. The mark-up on these
+ loans ranges from 22.00% to 44.80% (2024: 27.50% to 44.80%) per annum. These finances are repayable within
+ a period of 1.25 to 2 years (2024: 1.25 to 2 years) and are secured against personal guarantees.
+
+ 8.5 These represent term finance facilities provided to commercial business customers on mark-up basis. The mark-up
+ on these finances ranges from 15.21% to 24.00% (2024: 20.00% to 29.55%) per annum. These finances are
+ repayable within a period of upto 4 years (2024: upto 5 years) and are secured against business assets. Additional
+ collateral in form of property mortgage and personal guarantees are also obtained.
+
+ 8.6 These represent musharikah finance facilities provided to customers. The profit rate on these finances ranges from
+ 16.16% to 19.50% (2024: 25.98% to 27.30%) per annum. The facilities have a repayment term of upto 5 years
+ (2024: 3 to 5 years) and are secured by assets subject to musharikah agreement.
+
+ 8.7 These represent loans given to staff in accordance with the terms of the Company's HR policy and include house
+ loans which are repayable within a period of 20 years or retirement date, whichever is earlier. House loans are
+ secured against equitable mortgage on the property by deposit of title documents of the property with the Company
+ and carry mark-up rate ranging from 4% to 17.73% (2024: 4% to 17.73%) per annum.
+
+ Loans (other than house loans) carry mark-up rates ranging from 5.00% to 23.55% (2024: 5.00% to 23.55%) per
+ annum. These are secured against retirement benefits and are repayable within a period of five years.
+
+ Maximum amount outstanding at the end of any month during the year against loans to the key management
+ personnel and other executives was Rs. 162.3 million (2024: Rs. 166.2 million).
+
+ 8.8 These represent long-term finance facilities provided to farmers on mark-up basis. The rates of return on these loans
+ range from 15.00% to 35.00% (2024: 28.00% to 33.00%) per annum. These loans are repayable within a period
+ of 2 years (2024: within a period of 2 years) and are secured against title documents of the immovable properties.
+
+ 8.9 As per Regulation 25(A) of the NBFC Regulations, NBFCs with micro finance portfolio are required to maintain a
+ general provision equivalent to 0.5% of the net outstanding micro finance portfolio (net of specific provisions).
+
+ 9 INVESTMENT IN SUBSIDIARIES Note 2025 2024
+ ---------------------- Rupees ---------------------
+ Related parties
+ - OLP Services Pakistan (Private) Limited - unlisted 9.1 182,430,262 182,430,262
+ - OLP Modaraba - listed 9.2 139,944,032 139,944,032
+ 322,374,294 322,374,294
+
+ 9.1 The Company holds 100% shareholding (4,450,000 shares (2024: 4,450,000 shares)) in OLP Services Pakistan
+ (Private) Limited (OSPPL), a management company managing OLP Modaraba.
+
+
+
+
+101 OLP Financial Services Pakistan Limited
+----
+NOTES TO AND FORMING PART OF THE
+UNCONSOLIDATED FINANCIAL STATEMENTS
+For The Year Ended June 30, 2025
+
+ OSPPL is incorporated in Karachi, Pakistan. The latest available financial statements, which are prepared on a
+ going concern basis for the year ended June 30, 2025, have been audited by Grant Thornton Anjum Rahman,
+ Chartered Accountants.
+
+9.2 The Company holds 10% certificates (4,538,353 certificates (2024: 4,538,353 certificates) in OLP Modaraba,
+ which is being managed by OSPPL as the Modaraba management company. Since the Company holds 100%
+ shareholding in the management company as mentioned in note 9.1 above, therefore has substantive
+ decision-making authority over OLP Modaraba’s key operating and financial policies. OSPPL is entitled to a
+ management fee (including variable returns). There are no substantive removable rights held by any other single
+ party and the remaining holding is also dispersed and passive in nature due to free float to general public.
+ Accordingly, the investment in OLP Modaraba has been accounted for as an investment in subsidiary in view of
+ the control which the Company exercises through the fully owned management company and an aggregate
+ holding of 20% in the certificates of OLP Modaraba by the Company and OSPPL.
+
+ The latest available financial statements, which are prepared on a going concern basis for the year ended June 30,
+ 2025, have been audited by KPMG Taseer Hadi and Co., Chartered Accountants.
+
+
+
+10 INVESTMENT IN ASSOCIATE Note 2025 2024
+ ---------------------- Rupees ---------------------
+ Related party
+ Yanal Finance Company 10.1 1,775,618,949 1,707,416,512
+ OPP (Private) Limited* 10.2, 19.2 & 19.3 87,754,399 -
+ SAMA Finance SAE* 10.3 & 19.4 172,043,037 -
+ 2,035,416,385 1,707,416,512
+
+ Less: impairment on investments 37 (259,797,436) -
+ 1,775,618,949 1,707,416,512
+ * Fully provided
+
+10.1 Shares held and carrying value of investment in associate is as follows:
+
+ 2025 2024 Note 2025 2024
+ -----------(Number of shares)----------- ---------------------- Rupees ---------------------
+
+ Unquoted
+ 1,375,000 1,375,000 Yanal Finance Company 10.1.1 1,775,618,949 1,707,416,512
+
+10.1.1 The Company holds 2.5% (2024: 2.5%) ownership interest in Yanal Finance Company (YFC), which was
+ incorporated in Riyadh, Kingdom of Saudi Arabia. The Group’s contractual right to nominate 2 out of 9 directors
+ on YFC board member enables it to participate in and influence its key financial and operational decisions.
+ Moreover, the CEO of the Company is also the MD of YFC. Accordingly, YFC is accounted under equity method of
+ accounting due to the significant influence exercised by the Company. The latest available audited financial
+ statements, which are prepared on a going concern basis, for the year ended December 31, 2024 have been
+ audited by Pricewaterhouse Coopers, Kingdom of Saudi Arabia.
+
+
+
+
+ Annual Report 2025 102
+----
+NOTES TO AND FORMING PART OF THE
+UNCONSOLIDATED FINANCIAL STATEMENTS
+For The Year Ended June 30, 2025
+
+16.1 This includes furnishing allowance provided to the Key Management Personnel.
+
+ Maximum
+ Names aggregate 2025 2024
+ amount
+ --------------------------------------- Rupees ---------------------------------------
+
+ Mr. Imtiaz Ahmad Chaudhary 56,663 16,667 56,667
+ Mr. Abid Hussain Awan 141,680 103,928 141,688
+ Mr. Adnan Ishaq 112,496 87,500 -
+ Mr. Fahad Shahzad Memon 100,004 75,008 100,000
+ Mr. Mohammad Aslam 89,579 64,583 89,583
+ Mr. Mohammad Ikram 89,579 64,583 89,583
+ Mr. Shahzad Rana Younus 124,998 112,500 -
+ Mr. Rashid Ahmed 77,500 63,750 -
+ Mr. Salman Ali 136,213 118,732 36,178
+ Mr. Hamid Muhammad Khan 39,897 24,933 -
+ 732,184 513,699
+
+
+17 OTHER RECEIVABLES Note 2025 2024
+ ---------------------- Rupees ---------------------
+
+ Insurance receivable from lessees 17.4 417,675,411 -
+ Due from related parties - net 17.1 12,760,045 87,886,974
+ Ijarah finance receivable - 58,837
+ Operating lease receivable 2,670,310 2,723,045
+ Insurance commission receivable 6,775,358 2,448,840
+ Others 14,356,354 12,766,431
+ Less: provision against other receivable (4,688,508) (4,469,209)
+ 449,548,970 101,414,918
+
+
+17.1 Other receivable - Due from related parties
+
+ Maximum
+ Amount due amount
+ Name of related party Gross amount due charged off Net amount due outstanding at
+ (note 37) any time during
+ the year
+
+
+ OLP Services Pakistan (Private) Limited (note 17.3) 107,310,054 96,696,751 10,613,303 107,678,152
+ Yanal Finance Company 2,094,320 - 2,094,320 5,141,955
+ ORIX Corporation 52,422 - 52,422 2,848,345
+ 109,456,796 96,696,751 12,760,045
+
+
+
+
+ Annual Report 2025 110
+----
+NOTES TO AND FORMING PART OF THE
+UNCONSOLIDATED FINANCIAL STATEMENTS
+For The Year Ended June 30, 2025
+
+29 CURRENT MATURITY OF NON-CURRENT LIABILITIES Note 2025 2024
+ ---------------------- Rupees ---------------------
+ Current maturity of:
+ Long-term finances 22 5,716,660,024 4,443,473,072
+ Lease liability against right-of-use assets 25.2 43,143,073 28,232,153
+ Long-term certificates of deposit 23 306,524,004 578,356,496
+ 6,066,327,101 5,050,061,721
+
+30 CONTINGENCIES AND COMMITMENTS
+
+30.1 The Additional Commissioner Inland Revenue (ACIR) passed an amended assessment order on July 18, 2014 under
+ section 122(5A) of the Income Tax Ordinance 2001 (the Ordinance) for the tax year 2010 and created a demand of
+ Rs 167 million by disallowing capital loss on sale of shares and certain other matters. The Company preferred an appeal
+ against the amended assessment order passed by the ACIR before the Commissioner Inland Revenue (Appeals) (CIR-A).
+ The CIR-A disposed of the appeal with a minor relief to the Company. The Company has contested the matter in appeal
+ before the Appellate Tribunal Inland Revenue (ATIR) on the issues decided against the Company by the CIR-A. Apart
+ from contesting the matter in appeal before the CIR-A, the Company also filed rectification application with the officer
+ which was rejected. The Company filed an appeal before the CIR-A wherein certain reliefs were allowed. The
+ department filed an appeal against the order passed by the CIR-A. ATIR vide combined order dated September 6, 2023
+ read with difference of opinion dated January 6, 2024 disposed of the cross appeals whereby the matters were decided
+ in the Company’s favour and remanded back to ACIR with directions.
+
+30.2 In the year 2017, the Deputy Commissioner Inland Revenue (DCIR) amended the orders for the tax years 2011 and
+ 2014 creating an aggregate demand of Rs 126.2 million mainly on account of difference in determination of minimum
+ tax liability under section 113 of the Ordinance, disallowance of tax loss on lease terminations and certain other matters.
+ The Company's appeals against these amended orders before the CIR-A were maintained. ATIR vide combined order
+ dated January 18, 2024 disposed of the Company’s appeals whereby it decided most of the issues in the Company’s
+ favor, whereas the matter of tax loss on pre-mature termination of lease was remanded back to DCIR with directions.
+
+ Based on the tax advisor's opinion, the management is confident of a favorable outcome. Accordingly, no tax provision
+ has been made in these unconsolidated financial statements.
+
+30.3 The assessments of Standard Chartered Leasing Limited (SCLL) - amalgamated entity - for the years 1998-99 to 2002-
+ 03 were finalized by the tax officer whereby lease key money amounting to Rs. 239 million was added to income. In
+ appeals with the ATIR, the addition was maintained. SCLL filed a rectification application before ATIR that certain
+ arguments advanced at the time of hearing of appeals were not considered while framing the order. The ATIR vide
+ appellate order dated February 27, 2008 recalled its original appellate order for all these years and referred the case
+ to the Chairman ATIR to constitute a larger bench for rehearing / decision of the case.
+
+ No provision has been made in these unconsolidated financial statements in this respect as the management is of the
+ view that the same will be allowed in the favor of the Company.
+
+
+
+
+ Annual Report 2025 118
+----
+NOTES TO AND FORMING PART OF THE
+ UNCONSOLIDATED FINANCIAL STATEMENTS
+ For The Year Ended June 30, 2025
+
+ 30.16 In December 2022, the Company received a show cause notice from the Sindh Revenue Board (SRB) for short payment
+ against services along with default surcharge amounting to Rs. 1.8 million for the period from September 2019 to April
+ 2022 against income from operating lease and income from services provided to Insurance companies through
+ workshop. The same was adequately responded stating that the services fall under the reduced rate of sales tax.
+ However, the additional commissioner of SRB confirmed the said liability through Order no 2892 of 2022 dated
+ December 9, 2022, which has been challenged by the Company before commissioner appeals SRB. The same is
+ pending for adjudication.
+
+ Based on the tax advisor's opinion, the management is confident of a favourable outcome. Accordingly no tax provision
+ has been made in these unconsolidated financial statements.
+
+ 30.17 There are no (2024: Rs. 1.59 million) commitments relating to capital expenditure at the reporting date.
+
+ 31 OTHER INCOME - NET Note 2025 2024
+ ---------------------- Rupees ---------------------
+ Income from financial assets
+ Return on investments and deposits 9,231,460 15,792,964
+ Interest income on government securities 428,959,794 485,242,726
+ Gain on sale of investments - net 23,819,026 83,478,470
+ Dividend income 14,397,015 9,076,706
+ Ijarah finance income 669,138 862,157
+ Unrealised gain on remeasurement of financial assets
+ at fair value through profit or loss - net 1,547,638 2,549,979
+ 478,624,071 597,003,002
+ Income from other than financial assets
+ Fees and other income 31.1 235,308,113 210,781,785
+ Documentation fee 40,179,970 31,715,832
+ Gain on disposal of property and equipment 5.1.3 35,404,993 3,049,553
+ Gain on sale of lease and finance assets 127,386,736 116,824,682
+ Exchange gain / (loss) - net 120,513 (58,614)
+ 438,400,325 362,313,238
+ 917,024,396 959,316,240
+
+ 31.1 This includes income from unclaimed advance tax from customers amounting to Rs 115 million (2024: Rs 93 million),
+ insurance income of Rs 55 million (2024: Rs 43 million), recoveries against old write offs of Rs 14 million (2024: Rs 18
+ million) and workshop rental of Rs 12 million (2024: Rs 12 million).
+
+ 32 SHARE OF PROFIT FROM ASSOCIATE - NET OF TAX
+
+ 2025 2024
+ Name of associate Share of Associate’s Share of
+ Associate’s
+ associate’s associate’s
+ profit after tax profit after tax profit after tax profit after tax
+ ------------------------------------------------------ Rupees ------------------------------------------------------
+ Un-quoted - related party
+ Yanal Finance Company 6,505,619,683 154,255,506 7,165,043,688 139,598,202
+
+
+
+
+123 OLP Financial Services Pakistan Limited
+----
+CONSOLIDATED STATEMENT OF FINANCIAL POSITION
+ As at June 30, 2025
+
+ Note 2025 2024
+ ASSETS ----------------------Rupees----------------------
+
+ Non-current assets
+ Property and equipment 5 1,412,534,884 1,276,971,474
+ Ijarah assets 5.2 736,741,555 1,260,176,914
+ Intangible assets 6 28,351,799 18,177,501
+ Net investment in finance lease 7 3,725,705,505 4,099,587,860
+ Long-term loans and finances 8 15,725,450,417 12,835,154,164
+ Investment in associate 9 1,775,618,949 1,707,416,512
+ Long-term investments 10 22,095,195 24,986,606
+ Long-term deposits 11,120,680 11,294,566
+ Defined benefit plan asset 11 64,305,578 21,790,481
+ 23,501,924,562 21,255,556,078
+ Current assets
+ Short-term finances 12 5,105,107 33,631,427
+ Current maturity of non-current assets 13 16,353,720,904 13,801,882,128
+ Short-term investments 14 2,342,693,585 2,911,469,558
+ Advances and prepayments 15 292,925,478 379,356,083
+ Other receivables 16 550,615,859 101,216,151
+ Cash and bank balances 17 892,033,218 754,076,529
+ Assets classified as held for sale 18 12,356,661 92,704,400
+ 20,449,450,812 18,074,336,276
+ Total assets 43,951,375,374 39,329,892,354
+
+ EQUITY AND LIABILITIES
+
+ Share capital and reserves
+ Authorised share capital
+ 350,000,000 (2024: 350,000,000) ordinary shares of Rs. 10 each 3,500,000,000 3,500,000,000
+
+ Issued, subscribed and paid-up capital 19 1,754,076,470 1,754,076,470
+ Capital Reserves
+ Surplus on revaluation of leasehold land and office building 20 874,562,239 898,306,747
+ Other reserves 4,159,610,322 4,072,329,491
+ 5,034,172,561 4,970,636,238
+ Revenue Reserves 4,129,356,428 3,688,263,221
+ Total equity attributable to equity holders of the Holding Company 10,917,605,459 10,412,975,929
+ Non-controlling interest 53 1,073,802,734 1,007,154,906
+ Total equity 11,991,408,193 11,420,130,835
+
+ Non-current liabilities
+ Long-term finances 21 11,654,034,351 7,746,643,711
+ Long-term certificates of deposit 22 644,503,472 893,235,446
+ Long-term deposits 23 147,484,426 269,719,334
+ Deferred taxation 24 708,087,182 573,185,939
+ Other long-term liabilities 25 259,270,328 150,185,454
+ Redeemable capital 26 102,100,000 142,400,000
+ 13,515,479,759 9,775,369,884
+ Current liabilities
+ Accrued and other liabilities 27 1,835,867,636 1,844,974,102
+ Unclaimed dividend 96,745,256 93,201,410
+ Short-term borrowings 28 2,073,380,343 1,683,561,376
+ Short-term certificates of deposit 29 2,106,150,587 4,183,106,620
+ Current maturity of non-current liabilities 30 12,104,554,489 10,071,866,736
+ Taxation - net 226,528,398 257,681,391
+ Liabilities directly associated with the assets held for sale 18 1,260,713 -
+ 18,444,487,422 18,134,391,635
+ Total equity and liabilities 43,951,375,374 39,329,892,354
+ Contingencies and commitments 31
+
+ The annexed notes 1 to 56 form an integral part of these consolidated financial statements.
+
+
+
+
+ Shaheen Amin Rashid Ahmed Jafer Abid Hussain Awan
+ Chief Executive Officer Director Chief Financial Officer
+165 OLP Financial Services Pakistan Limited
+----
+NOTES TO AND FORMING PART OF THE CONSOLIDATED
+FINANCIAL STATEMENTS
+For The Year Ended June 30, 2025
+
+44.1 Transactions with related parties during the year are given below:
+ 2025 2024
+
+ ---------------------- Rupees ---------------------
+ ORIX Corporation, Japan - Parent Company - 49.58% Holding
+ Dividend paid 402,192,382 804,384,760
+ Re-imbursement of cost 960,950 277,200
+
+ Yanal Finance Company - Associate / Common directorship
+ 2.5% ownership
+ Dividend received 121,290,321 102,026,298
+ Reimbursement of cost 1,979,997 11,686,400
+
+ SAMA Finance SAE - 23% ownership
+ Impairment charged - 172,043,037
+
+ OPP (Private) Limited - 45% ownership
+ Impairment charged 87,754,399 -
+
+ OLP Financial Services Pakistan Limited - Employees Provident Fund
+ Contribution made 32,935,277 33,346,448
+
+ ORIX Modaraba - Staff Provident Fund
+ Contribution made 6,852,148 6,724,956
+
+ OLP Financial Services Pakistan Limited - Staff Gratuity Fund
+ Contribution made 20,301,804 21,835,992
+
+ ORIX Modaraba - Staff Gratuity Fund
+ Contribution made 5,695,731 5,601,790
+ Refund received by the Modaraba 1,921,331 728,877
+
+ Transactions with related parties during the year are given below:
+
+ Donation paid - Common Directorship
+ The Layton Rahmatullah Benevolent Trust 3,500,000 4,000,000
+ The Patients' Behbood Society for AKU 2,000,000 2,000,000
+
+ Other related party transactions during the year
+
+ Directors and key management personnel
+ Compensation of directors and key management personnel
+ Director fees paid 15,750,000 10,150,000
+ Short-term employee benefits 394,536,993 334,491,139
+ Retirement benefits 22,932,562 22,688,304
+ Total compensation to directors and key management personnel 433,219,555 367,329,443
+
+ Issuance of certificates of deposit to key management personnel - 2,001,172
+
+ Annual Report 2025 246
+----
+NOTES TO AND FORMING PART OF THE CONSOLIDATED
+FINANCIAL STATEMENTS
+For The Year Ended June 30, 2025
+
+ 2024
+
+ Financial assets Level 1 Level 2 Level 3 Total
+
+ -------------------------------------------------- Rupees --------------------------------------------------
+ Financial assets at fair value through
+ other comprehensive income
+
+ Ordinary shares-unlisted - 18,766,206 - 18,766,206
+ Ordinary shares-listed 6,220,400 - - 6,220,400
+
+ Financial assets at fair value through
+ profit or loss
+ Market treasury bills (T-bills) - 2,560,551,321 - 2,560,551,321
+ Mutual funds - 350,918,237 - 350,918,237
+
+ Non-financial assets
+ Leasehold land & building * - 1,000,130,432 - 1,000,130,432
+
+ Total 6,220,400 3,930,366,196 - 3,936,586,596
+
+
+
+ Item Valuation approach and input used
+
+ The fair value of Market Treasury bills is derived using PKRV rates. PKRV rates are is
+ average of the yield-to-maturity on government securities traded in the secondary market
+ and determined at the end of day. The yield-to-maturity on government securities is quoted
+ Market Treasury bills by the six (06) brokerage houses keeping in view the yield-to-maturity on government
+ securities traded in the secondary market.
+
+ Leasehold land and office The revaluation by the valuer is carried out on the basis of professional assessment of
+ building * present market values.
+
+
+ The fair value of listed ordinary shares is determined using quoted price (unadjusted) listed
+ Ordinary Shares on Pakistan Stock Exchange. The fair value of unlisted ordinary shares and units of mutual
+ funds are determined using the Market Value approach.
+
+
+
+
+* Leasehold land and building are carried at revalued amounts (level 2 measurement) determined by professional valuers
+ based on their assessment of the market values as disclosed in notes 5 to these consolidated financial statements. The
+ valuation experts used a market based approach to arrive at the fair value of the Holding Company’s properties. The
+ approach uses prices and other relevant information generated by market transactions involving identical or comparable
+ or similar properties. These values are adjusted to reflect the current condition of the properties.
+
+50 CAPITAL RISK MANAGEMENT
+
+ The objective of the Group when managing capital is to safeguard its ability to continue as a going concern so that it can
+ continue to provide returns for shareholders and benefits for other stakeholders, and to maintain a strong capital base
+ to support the sustained development of its business.
+
+
+
+
+ Annual Report 2025 260
+----
+CATEGORIES OF SHAREHOLDING
+ As At June 30, 2025
+
+ Number of Number of Percentage
+ CATEGORIES OF SHAREHOLDERS
+ Shareholders Shares Held
+
+
+ 1 Directors, Chief Executive Officer, and their spouse
+ and minor children
+ MR. KHALID AZIZ MIRZA 630
+ MR. RASHID AHMED JAFAR 500
+ MR. ANWAR MANSOOR KHAN 2,500
+ MR. RAMON ALFREY 49,908
+ MR. SHAHEEN AMIN 550,630
+ 8 604,168 0.34
+
+ 2 Executives 7 34,179 0.02
+ 3 Associated Companies, Undertakings and related Parties
+ ORIX Corporation 2 86,960,515 49.58
+ 4 NIT and ICP - - -
+ 5 Banks, Development Financial Institutions, Non Banking Financial Institutions 4 262,291 0.15
+ 6 Insurance Companies 4 18,689,151 10.66
+ 7 Modarabas and Mutual Funds 2 714 0.00
+ 8 Share holders holding 10% 2 86,960,515 49.58
+ 9 Foreign Companies 2 6,261,785 3.57
+ 10 General Public :
+ a. local 3,210 59,429,037 33.88
+ b .Foreign - - -
+ 11 Others 44 3,165,807 1.80
+ Total (excluding : share holders holding 10%) 3,283 175,407,647 100
+
+
+ Shareholders holding five percent or more voting rights
+
+ ORIX Corporation 86,960,515 49.58
+ State Life Insurance Corporation of Pakistan 17,537,223 9.99
+ Atiqa Begum 11,334,207 6.46
+ Total 115,831,945 66.03
+
+ Details of purchase / sale of shares by Directors, Executives and their spouses during 2025:
+
+ S. No Name Date of Transaction Number of Purchase
+
+ 1 Mr. Anwar Mansoor Khan 21-Oct-24 2,500 29.58
+ Independent Director
+
+ 2 Mr. Shahzad Rana Younus 4-Nov-24 6,000 29.50
+ Assistant General Manager 5-Nov-24 464 29.50
+
+
+
+
+267 OLP Financial Services Pakistan Limited

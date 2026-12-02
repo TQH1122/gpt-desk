@@ -1,0 +1,712 @@
+Label: N14-012
+Company: Ghani Global Glass Limited
+Report year (YEAR): 2025
+
+CONTENTS
+COMPANY OVERVIEW
+01 Corporate Information
+02 Vision & Mission
+04 Major Customers
+05 Growing Export
+06 Core Values
+07 Corporate Social Responsibility
+08 Quality Management System
+09 Environment Management System
+10 Occupational Health and Management System
+11 Medicinal Products Quality Management System
+12 SHEQ
+
+CORPORATE GOVERNANCE
+13 Pattern of Shareholding
+16 Financial Highlights
+17 Gender Pay Gap
+26 Auditor’s Review Report to the Members
+27 Statement of Compliance
+
+NOTICE & DIRECTORS’ REPORT
+18 Notice of Annual General Meeting
+25 Chairman’s Review
+30 Director’s Report
+42 Director’s Report in Urdu Language
+
+FINANCIAL STATEMENTS
+44 Independant Auditor’s Report
+48 Statement of Financial Position
+49 Statement of Prot or Loss
+50 Statement of Comprehensive Income
+51 Statement of Changes in Equity
+52 Cash Flow Statement
+53 Notes to the Financial Statements
+
+84 Form of Proxy (in English & Urdu)
+
+
+
+
+ Annual Report 2025
+----
+CATEGORIES OF SHARE HOLDERS
+as at June 30, 2025
+ No. of Share
+ Categories of Shareholders Shares Held Percentage
+ Holders
+
+ Director, Chief Executive Ofcer and their Spouse(s) and Children 5 21,600 0.009
+ Associated Companies (Holding Company) 1 120,235,680 50.098
+
+ Treasury Shares 1 1,017,685 0.424
+
+ Financial Institute 1 20,000 0.008
+
+ Modaraba Companies 5 98,500 0.041
+
+ Provident Funds & Mutual Funds 1 1,163,100 0.485
+
+ Joint Stock Companies 25 6,093,896 2.539
+
+ Individual 6,019 111,329,139 46.387
+
+ Executives 2 20,400 0.009
+
+ Total 6,060 240,000,000 100.00
+
+
+ Shareholders holding 5% or more 1 120,235,680 50.10%
+
+
+
+
+Ghani Global Glass Limited 15 Annual Report 2025
+----
+A comparison of your company's key nancial results for the year ended 30 June 2025 with the previous year is as
+follows:
+
+ Rupees in ‘000’ Except
+ Particulars JUNE 30, JUNE 30,
+ 2025 2024
+ Gross sales 3,403,593 2,885,382
+ - Local 3,199,248 2,863,724
+ - Export 204,344 2,658
+ Net Sales 2,931,917 2,439,728
+ -
+ Gross prot 773,332 549,898
+ Administrative expenses (94,827) (99,442)
+ Selling and distribution expenses (18,841) (23,336)
+ Operating prot 659,633 427,119
+ Other Income 95,826 175,767
+ Finance cost (345,446 (406,705)
+ Levy / Income & Final Taxation (49,457) (30,442)
+ Prot after taxation 300,153 144,818
+ Earnings per share 1.25 0.60
+
+OPERATIONS, DEVELOPMENT AND PERFORMANCE:
+To meet the demand from Pakistan and strengthen the position in the export market, your Company's management
+successfully conducted a BMR of the existing furnace to increase capacity for Neutral Borosilicate Glass Tubes USP
+Type I. Additionally, another furnace with three lines is being expanded with two extra lines. With these improvements,
+your Company will be better positioned to expand its presence in local as well as export markets such as South Africa,
+Latin America and Eastern Europe.
+
+Furthermore, during the period under review, your Company has acquired six new European ampoule manufacturing
+machines. This addition has increased the capacity to produce nearly 55 million ampoules per month, making it the
+largest state-of-the-art plant in Pakistan with this level of capacity.
+During the year under review, the pharmaceutical market remained under pressure, which prevented it from producing
+its vital products, particularly injectable preparations, due to the unavailability or slowdown of APIs and price controls
+on pharma products. However, with the addition of ve new high-tech ampoule lling lines, production capacity has
+increased by over 50 million units per month.
+Alhamdulillah, your Company's glass tubes are recognized by all leading companies, including MNCs and high-end
+local pharmaceutical rms, to which we supply our glass tubes, ampoules, and vials.
+
+FUTURE OUTLOOK
+The installation of new machines for ampoules and vials has substantially boosted your Company's capacity for both
+products. Consequently, your Company has become the market leader in manufacturing glass ampoules and vials
+and has attained self-sufciency with its own tubes.
+
+Your Company is also focusing on increasing vial manufacturing by introducing advanced machines from Italy. This
+addition will not only signicantly boost the volume and sales of glass vials but also help conserve valuable foreign
+exchange and benet the export segment.
+Ghani Global Glass Limited 31 Annual Report 2025
+----
+GHANI GLOBAL GLASS LIMITED
+ STATEMENT OF FINANCIAL POSITION
+ AS AT JUNE 30, 2025
+ 2025 2024
+ Note Rupees Rupees
+
+ ASSETS
+
+ Non Current Assets
+
+ Property, plant and equipment 5 3,065,633,439 2,522,939,969
+ Intangible assets 6 19,794,072 19,794,072
+ Long term deposits 7 35,565,900 14,149,900
+
+ 3,120,993,411 2,556,883,941
+ Current Assets
+
+ Stores, spares and loose tools 8 343,582,365 237,075,828
+ Stock in trade 9 735,030,100 1,085,959,141
+ Trade debts 10 904,558,771 579,602,538
+ Short term investments 11 - 75,000,000
+ Advances 12 66,356,683 62,487,587
+ Trade deposits, prepayments and other receivables 13 259,234,387 101,754,268
+ Tax refunds due from the Government 14 257,076,170 206,633,723
+ Advance income tax - net 15 349,112,643 220,293,713
+ Cash and bank balances 16 170,215,104 93,259,723
+
+ 3,085,166,223 2,662,066,521
+
+ TOTAL ASSETS 6,206,159,634 5,218,950,462
+
+ EQUITY AND LIABILITIES
+
+ Share Capital and Reserve
+
+ Authorized share capital
+ 300,000,000 (2024: 300,000,000) ordinary shares of Rs. 10 each 3,000,000,000 3,000,000,000
+
+ Issued, subscribed and paid up share capital 17 2,400,000,000 2,400,000,000
+ Reserves 18 460,181,873 168,460,979
+
+ Total Equity 2,860,181,873 2,568,460,979
+ Non Current Liabilities
+
+ Long term ﬁnancing 19 505,330,424 306,158,008
+ Long term security deposits 20 400,000 400,000
+ Deferred income 21 35,827,955 43,738,141
+ Long term advances 22 7,623,715 8,122,780
+
+ 549,182,094 358,418,929
+ Current Liabilities
+
+ Trade and other payables 23 413,045,850 313,570,517
+ Payable to related parties 24 1,382,813,230 1,121,822,246
+ Short term borrowings 25 751,070,568 729,998,500
+ Accrued ﬁnance cost 26 46,107,957 40,248,469
+ Current portion of long term ﬁnancing 19 203,758,062 86,430,822
+
+ 2,796,795,667 2,292,070,554
+ Contingencies and Commitments 27 - -
+
+ TOTAL EQUITY AND LIABILITIES 6,206,159,634 5,218,950,462
+
+ The annexed notes from 1 to 49 form an integral part of these ﬁnancial statements.
+
+
+
+
+ Chief Executive Oﬃcer Chief Financial Oﬃcer Director
+
+Ghani Global Glass Limited 48 Annual Report 2025
+----
+Note 5, Property, Plant and Equipment - Continued…
+
+ 5.1.1 Details of disposal of property, plant and equipment
+
+ The details of property, plant and equipment disposed oﬀ during the year having individual book value exceeding Rs. 500,000 or more are as follows:
+
+
+
+
+Ghani Global Glass Limited
+ As at June 30, 2025
+ Asset Category
+ Cost Carrying Amount Sale Price Gain / (Loss) Particulars of the Buyer Mode of Disposal Relationship with the Purchaser
+
+ Rupees Rupees Rupees Rupees
+
+ Vehicle 43,098,679 26,638,267 55,000,000 28,361,733 Mr. Saadat Ali Negotiation Third Party
+ Vehicle 10,192,504 5,919,906 10,000,000 4,080,094 Mr. Malik M. Shaﬁq Negotiation Third Party
+ Vehicle 4,032,562 2,055,880 1,570,167 (485,713) Mr. Asim Mahmud As per policy Employee
+ Vehicle 4,076,220 1,970,182 1,448,160 (522,022) Mr. Farzand Ali As per policy Employee
+ Vehicle 2,363,000 779,804 1,088,350 308,546 Mr. Hanif As per policy Employee
+ Vehicle 2,839,890 1,432,299 1,040,033 (392,266) Mr. Bilal Butt As per policy Employee
+ Vehicle 3,402,320 1,908,928 1,334,640 (574,288) Mr. Shahnawaz Zafar As per policy Employee
+ 70,005,175 40,705,266 71,481,350 30,776,084
+
+ As at June 30, 2024
+ Asset Category
+ Cost Carrying Amount Sale Price Gain Particulars of the Buyer Mode of Disposal Relationship with the Purchaser
+
+
+ Rupees Rupees Rupees Rupees
+
+
+
+
+63
+ Vehicle 4,565,961 2,742,216 6,200,000 3,457,784 Mr. Muhammad Shaﬁque Negotiation Third party
+
+ 5.1.2 Depreciation charge for the year has been allocated as follows: 2025 2024
+ Note Rupees Rupees
+
+ Cost of sales 29 166,565,590 183,228,654
+ Administrative expenses 30 11,183,189 14,503,125
+ Selling and distribution expenses 31 1,176,781 598,587
+ 178,925,560 198,330,366
+
+ 5.1.3 Particulars of immovable property (land and building) in the name of the Company are as follow:
+
+ Location Usage of immovable property Total area Covered area
+
+ Pattoki, District Kasur Production plant 108 Kanals 10 Marlas 36 Kanals 17 Marlas
+
+
+ 5.1.4 Certain ﬁnancing from the banks (as disclosed in Note 18 and 24) are secured against ﬁrst pari passu charge on certain property, plant and equipment of the Company.
+
+ 5.1.5 Operating ﬁxed assets contain certain vehicles ﬁnanced through Diminishing Musharaka facility. The cost of these vehicles amounting to Rs. 93.35 million (2024: Rs. 85.71 million) and accumulated depreciation of Rs. 6.69 million (2024: Rs.
+ 25.40 million).
+
+ 5.1.6 The Company rented out 08 ampoule machines costing Rs 26.6 million to NBA Glass (Private) Limited under a rental agreement commencing on September 30, 2023. The said agreement was terminated in September 2024 and consequently, the
+ machines have been returned and are in the custody of the Company as at June 30, 2025.
+
+
+
+
+Annual Report 2025
+----
+Note 23, Trade and Other Payables - Continued… 2025 2024
+ Rupees Rupees
+ Break up of investments - based upon fair value
+
+ Deposit and saving accounts 878,760 31,715,664
+
+ Break up of investment ---%age of size of fund---
+
+ Deposit and saving accounts 0.0428 0.6416
+
+ 23.5.1 All investments out of provident fund have been made in accordance with the provisions of section 218 of the Companies Act, 2017
+ and the rules formulated for the purpose.
+
+ Note 24
+ Payable to Related Parties
+ 2025 2024
+ Note Rupees Rupees
+ Unsecured
+
+ Ghani Chemical Industries Limited 24.1 1,182,272,056 1,019,395,256
+ Ghani Global Holdings Limited 24.2 200,541,174 102,426,990
+ 1,382,813,230 1,121,822,246
+
+ 24.1 This includes an advance of Rs. 1,145.591 million (2024: Rs. 846.591 million) received from related party M/s Ghani Chemical
+ Industries Limited in the shape of revolving line of credit as and when required by the Company at profit rate of not less than 3
+ months KIBOR plus 1.1% (2024: 3 months KIBOR plus 1.5%), per annum. Remaining amount relates to the sharing of common
+ expenses and markup. The advance has been granted after obtaining the required approval of the members in Extraordinary General
+ Meeting by the related party.
+ 24.2 This includes an advance of Rs. 193.9 million (2024: Rs. 93.4 million) received from a related party M/s Ghani Global Holdings Limited
+ in the shape of revolving line of credit as and when required by the Company at profit rate of not less than 3 months KIBOR plus
+ 1.1% (2024: 3 months KIBOR plus 0.85%), per annum. Remaining amount relates to the sharing of common expenses and markup.
+ The advance has been granted after obtaining the required approval of the members in Annual General Meeting by the related party.
+
+
+ Note 25
+ Short Term Borrowings
+ 2025 2024
+ Note Rupees Rupees
+
+ From banking companies - secured (Islamic Financing) 25.1 751,070,568 729,998,500
+
+ 25.1 These ﬁnances are obtained under profit arrangements and are secured against ﬁrst pari passu hypothecation charge / second
+ ranking charge over present and future current assets of the Company, corporate guarantee of Ghani Global Holdings Limited and
+ personal guarantees of sponsoring directors of the Company. The rates of profit on these facilities ranges from relevant KIBOR plus
+ 0.75% to 1.75% (2024: relevant KIBOR plus 0.75% to 2.25%). Total funded credit facilities from banks as at the reporting date were
+ Rs. 785 million (2024: Rs. 785 million). The utilized portion of the funded facility is Rs 751 million (2024: Rs. 730 million). The
+ Company has also un-funded facilities amounting to Rs. 408.07 million (2024: Rs. 976.7 million). Unutilized amount of funded and
+ unfunded facilities are Rs. 171.87 million (2024: Rs. 661.7 million). These facilities have various maturity dates up to February 28,
+ 2026.
+ Note 26
+ Accrued Finance Cost
+ 2025 2024
+ Rupees Rupees
+
+ Finance cost on long term ﬁnancing 17,343,907 4,172,153
+ Finance cost on short term borrowings 28,764,050 36,076,316
+ 46,107,957 40,248,469
+
+ Note 27
+ Contingencies and Commitments
+
+ 27.1 Contingencies
+
+ (i) Guarantees were issued by banks on behalf of the Company in the ordinary course of business amounting to Rs. 81.82 million (2024:
+ Rs. 60.41 million) in the favor of Sui Northern Gas Pipelines Limited against gas connection.
+
+ (ii) Guarantees issued by banks on behalf of the Company in the ordinary course of business amounting to Rs. 14.304 million (2024: Rs.
+ 14.304 million) in favor of Lahore Electric Supply Company (LESCO) against extension of electricity load.
+
+
+
+
+Ghani Global Glass Limited 70 Annual Report 2025
+----
+Note 27, Contingencies and Commitments - Continued…
+
+ (iii) The Company has ﬁled a petition U/S 33 of EOBI Act, 1976 before the Adjudicating Authority EOBI, Lahore to contest self assessed
+ and illegal demands amounting to Rs. 7.008 million issued by Regional Ofﬁce, EOBI. The case has been decided against the Company
+ and according the payment has been made during the year.
+
+ (iv) Department appeal is pending adjudication before the Appellate Tribunal Inland Revenue (ATIR), Lahore since February 28, 2023,
+ against the Commissioner Inland Revenue (CIR) (Appeal- V), Lahore decision for deleting the tax demand of Rs. 30,149,295 created
+ by the Additional Commissioner Inland Revenue (ACIR) through the order passed U/S 161/205 for the tax year 2016. A favorable
+ outcome is expected in the instant appeal, in line with the decision of CIR (Appeal), Lahore.
+ (v) A sales tax demand related to tax period from July 2023 to June 2024, amounting to Rs. 11,434,224, under section 11E(1) of the
+ Sales Tax Act, 1990 ("the Act"), was raised by the Deputy Commissioner Inland Revenue (DCIR), Unit 30, Zone-V, LTO, Lahore. This
+ demand includes default surcharge under section 34(1) and penalty under section 33(5) of the Sales Tax Act, 1990. The demand was
+ issued on the grounds that the Company claimed adjustment of input sales tax on items which are not admissible under the
+ provisions of sections 8(1)(f) and 8(1)(h) of the Act. The Company ﬁled an appeal against this order before ATIR, Lahore on June 03,
+ 2025. The appeal is currently pending adjudication. A favorable outcome is anticipated as the order before passed by the learned
+ DCIR is considered illegal and contrary to the facts of the case.
+ (v) The Company has ﬁled a case before the Honorable Supreme Court of Pakistan titled M/s Ghani Global Glass Limited and others v/s
+ Federation of Pakistan for the refund of the amount paid on account of fuel price adjustment and quarterly tariff adjustment of Rs
+ 222.123 million. The appeal has been accepted on August 28, 2024 where the Honorable Supreme Court of Pakistan has directed all
+ the parties to abide by the its previous judgement passed on October 16, 2023 which stated that "The consumers shall pay future
+ amounts that become due as per their bills, however , the same will be subject to the outcome of the decision in the said appeals, and
+ the arrears claimed by the concerned electricity distribution company (DISCO) from the respondent-customers shall remain in
+ abeyance till the decision of the Appellate Tribunal and the subject thereto." Therefore, the appeal for the refund of above claim have
+ been accepted. The legal advisor is optimistic regarding a favorable outcome in this case.
+
+ (vi) The Company has ﬁled a writ petition against imposition of FC-Surcharge amounting Rs.5.540 million before the Lahore High Court
+ (LHC). The petition ﬁled before LHC is pending adjudication. The legal advisor is optimistic regarding a favorable outcome in this
+ case.
+ 27.2 Commitments
+
+ (i) Commitments in respect of letter of credit for capital expenditure and other than capital expenditure outstanding as at the reporting
+ date were of Rs. Nil (2024: Rs. 331.31) and Rs. 199.42 million (2024: Rs. 39.08 million) respectively.
+
+ Note 28
+ Revenue
+ 2025 2024
+ Note Rupees Rupees
+
+ Local 2,727,573,193 2,418,069,580
+ Export 28.3 204,344,500 21,658,745
+ 2,931,917,693 2,439,728,325
+ 28.1 Disaggregation of revenue from contract with customers
+
+ Net local sales
+
+ Glass products 2,559,594,055 2,418,069,580
+ Toll manufacturing 167,979,138 -
+ 2,727,573,193 2,418,069,580
+
+ Net export sales
+
+ Glass products - 21,658,745
+ Consultancy services 204,344,500 -
+ 204,344,500 21,658,745
+
+ 2,931,917,693 2,439,728,325
+
+ 28.2 Revenue has been recognized at a point in time for local sales during the year . Revenue from services has been recognized over the
+ time.
+
+ 28.3 The Company's revenue based on geographical locations is given as below:
+
+ Pakistan 2,727,573,193 2,418,069,580
+ Egypt - 21,658,745
+ Spain 204,344,500 -
+ 2,931,917,693 2,439,728,325
+
+ 28.4 This represents the revenue earned from shariah compliant activities.
+
+
+
+Ghani Global Glass Limited 71 Annual Report 2025
+----
+Note 34
+ Finance Cost
+ 2025 2024
+ Note Rupees Rupees
+
+ Proﬁt on long term ﬁnancing 27,119,668 26,070,637
+ Proﬁt on short term borrowings 122,222,900 146,485,451
+ Unwinding of loan 5,188,364 2,506,526
+ Proﬁt on advances from related parties 34.1 189,294,276 229,039,998
+ Commission on corporate guarantee 34.2 924,000 258,923
+ Bank charges and commission 1,621,510 2,344,003
+ 346,370,718 406,705,538
+
+ 34.1 This includes a profit on advance of Rs. 169.08 million (2024: Rs. 199.13 million) and Rs. 20.21 million (2024: Rs. 29.91 million)
+ pertains to related party M/s Ghani Chemical Industries Limited and M/s Ghani Global Holdings Limited, at profit rate of not less than
+ 3 months KIBOR + 1.0% per annum (2024: 3 months KIBOR + 1.5% per annum) and 3 months KIBOR + 1.10% per annum (2024: 3
+ months KIBOR + 0.85% per annum) respectively.
+
+ 34.2 This represented commission against corporate guarantee issued by Ghani Global Holdings Limited (Holding Company) to secure
+ ﬁnancing facility for the Company.
+
+ Note 35
+ Levy / Final Taxation
+ 2025 2024
+ Rupees Rupees
+
+ Minimum tax 36,425,462 30,225,870
+ Final taxation 1,004,779 216,587
+ 37,430,241 30,442,457
+
+ Note 36
+ Income Tax
+ 2025 2024
+ Note Rupees Rupees
+ Current tax:
+ - For the year 36.2 10,687,711 -
+ - Prior year 1,339,870 -
+ 12,027,581 -
+ 12,027,581 -
+
+ 36.1 Current tax is charged on the basis of higher of minimum tax on turnover under section 113 and Alternate Corporate Tax (ACT) on
+ accounting profit under section 113-C of Income Tax Ordinance 2001. During the year , the Company falls under minimum tax on
+ turnover under section 113, therefore, no reconciliation of tax expense has been given in the financial statements.
+
+
+ 36.2 Assessment up to tax year 2024 is ﬁnalized (deemed assessment) and the available tax losses of the Company are Rs. 823.119
+ million (2024: Rs. 900.112 million).
+ 36.3 Reconciliation of Levy and Income tax under IAS-12
+
+ Current tax liability as per applicable tax laws 49,457,822 30,442,457
+ Portion of current tax liability representing income tax as per IAS -12 (12,027,581) -
+ Portion of current tax liability representing levy as per IFRIC 21 / IAS 37 (37,430,241) (30,442,457)
+ Difference - -
+
+ Note 37
+ Earnings Per Share - Basic and Diluted
+ 2025 2024
+
+ Proﬁt attributable to ordinary shareholders Rupees 300,627,968 144,818,038
+
+ Weighted average number of ordinary shares (Basic)
+
+ Issued ordinary shares at beginning of the year 240,000,000 240,000,000
+ Less: weighted average number of treasury shares held by the Company (105,580) -
+ Weighted average number of ordinary shares as at June 30, Numbers 239,894,420 240,000,000
+
+ Earnings per share - basic and diluted Rupees 1.25 0.60
+
+ 37.1 The calculation of basic earnings per share has been based on the profit attributable to ordinary shareholders and weighted-average
+ number of ordinary shares outstanding.
+
+ 37.2 Diluted earnings per share has not been presented as the Company does not have any convertible instruments in issue as at the
+ reporting date which would have any eﬀect on the earnings per share if the option to convert is exercised.
+
+
+Ghani Global Glass Limited 74 Annual Report 2025
+----
+Note 40
+Remuneration of Chief Executive Oﬀicer, Directors and Executives
+
+
+The aggregate amount charged to the statement of profit and loss in respect of Chief Executive Oﬀicer, Directors and Executives on account of managerial
+remuneration, allowances and perquisites, post employment beneﬁts and the number of such chief executive, directors, and executives are as follows:
+
+ Chief Executive Oﬀicer Non-Executive Directors / Executives Total
+ 2025 2024 2025 2024 2025 2024 2025 2024
+ Rupees Rupees Rupees Rupees Rupees Rupees Rupees Rupees
+
+Managerial remuneration - 2,901,250 - - 41,464,760 31,561,535 41,464,760 34,462,785
+Medical allowance - 116,050 - - 1,675,894 1,262,461 1,675,894 1,378,511
+Meeting fee - 40,000 1,300,000 1,335,000 - - 1,300,000 1,375,000
+Post employment benefits - 241,674 - - 4,143,360 2,194,062 4,143,360 2,435,736
+ - 3,298,974 1,300,000 1,335,000 47,284,014 35,018,058 48,584,014 39,652,032
+
+Number of persons 1 1 6 6 9 7 16 14
+
+ 40.1 An Executive is deﬁned as an employee, other than the chief executive and directors, whose basic salary exceeds Rs. 1.2 million in a financial year.
+
+ 40.2 No remuneration other than meeting fee was paid to any executive director of the Company.
+
+ 40.3 In addition to above, Chief Executive Oﬀicer, Directors, and certain Executives have been provided with the Company maintained vehicles in accordance
+ with their terms of employment.
+
+Note 41
+Balances and Transactions with Related Parties
+
+
+Related parties comprise of parent company, associated company due to common directorship, directors of the Company, key management personnel and staﬀ
+retirement benefit funds. Key management personnel are those persons having authority and responsibility for planning, directing and controlling the activities of
+the Company, directly or indirectly, including any director (whether executive or otherwise) of that Company. The Company in the normal course of business
+carries out transactions with various related parties. Detail of related parties (with whom the Company has transacted) along with relationship and transactions
+with related parties, other than those which have been disclosed elsewhere in these financial statements, are as follows:
+
+
+ 41.1 Following are the related parties with whom the Company have arrangement / agreement in place.
+
+ Name of related party Basis of relationship Aggregate % of shareholding
+
+ Ghani Global Holdings Limited Parent company 50.10%
+ Ghani Chemical Industries Limited Associated company - Due to common directorship Not applicable
+ Masroor Ahmad Khan Director / shareholder Qualiﬁcation shares only
+ Atique Ahmad Khan Director / shareholder Qualiﬁcation shares only
+ Haﬁz Farooq Ahmad Director / shareholder Qualiﬁcation shares only
+ Provident Fund Trust Employees retirement fund Not applicable
+
+Transactions during the year
+ 2025 2024
+Company name Relationship Transaction Rupees Rupees
+
+Ghani Global Holdings Limited Parent Company Guarantee commission expense 924,000 258,923
+ Amount paid against guarantee commission (693,000) -
+ Purchases 31,482,764 68,107,607
+ Loan / advances received 140,500,000 112,954,597
+ Loan / advances repaid (40,000,000) (111,054,597)
+ Markup on advances received 20,213,057 29,909,202
+ Payment against markup on advances (22,829,873) (23,546,372)
+
+Ghani Chemical Industries Limited Associates Purchases 91,054,218 143,366,981
+ Amount paid against purchases (84,886,046) (158,880,845)
+ Loan / advances received 2,808,700,000 1,273,743,820
+ Loan / advances repaid (2,505,700,000) (1,166,360,000)
+ Markup on advances received 169,081,219 199,130,796
+ Payment against markup on advances (202,329,813) (143,912,132)
+ Sharing of common expenses (465,790,477) (182,238,877)
+ Amount received against sharing of expenses 362,915,871 256,670,248
+
+Director Rent paid - (442,891)
+
+Others Employees Provident Contribution 15,259,794 11,214,387
+ Fund Trust
+
+
+
+
+Ghani Global Glass Limited 76 Annual Report 2025
+----
+Note 42, Financial Risk Management - Continued…
+
+ (iii) Interest rate risk
+
+ This represents the risk that the fair value or future cash ﬂows of a ﬁnancial instrument will ﬂuctuate because of changes in
+ market interest rates. The Company's interest rate risk arises from liabilities. Borrowings obtained at variable rates expose the
+ Company to cash flow interest rate risk.
+
+ At reporting date the interest rate proﬁle of the Company’s interest bearing ﬁnancial instruments was as under:
+
+ Fixed rate instruments 2025 2024 2025 2024
+ Eﬀective rate Carrying amount
+ Financial liabilities (in Percentage) (Rupees)
+
+ Long term ﬁnancing 4.5 4.5 284,269,105 369,882,366
+
+ Financial Assets
+
+ Short term investments - Special Musharakah
+ Certificates - 19.6 - 75,000,000
+
+ Floating rate instruments
+
+ Financial liabilities
+
+ Long term ﬁnancing 3-6 months KIBOR 3-6 months KIBOR 424,819,381 22,706,464
+ plus 1% to 1.75% plus 1%
+
+ Short term borrowings KIBOR plus 0.75% KIBOR plus 0.75% to 751,070,568 729,998,500
+ to 1.75% 2.25%
+
+ Payable to related parties 3 months KIBOR 3 months KIBOR 1,339,491,000 939,991,000
+ plus 1.1% plus 0.85% to 1.5%
+ Financial assets
+
+ Balances in savings bank accounts 6 to 18.30 12.76 to 19.50 111,357,091 81,798,966
+
+ Sensitivity analysis for ﬁxed rate instruments
+
+ The Company have certain financial liabilities at ﬁxed rate. Therefore, no impact on proﬁt or loss of the Company is expected.
+
+ Sensitivity analysis for variable rate instruments
+
+ If interest rates on the Company had been 1% higher / lower with all other variables held constant, profit before tax for the year
+ would have been higher / lower by Rs. 24.040 million (2024: Rs. 16.109 million), mainly as a result of interest exposure on
+ variable rate instruments.
+
+ (b) Credit risk
+
+ Credit risk represents the risk that one party to a ﬁnancial instrument will cause a ﬁnancial loss for the other party by failing to
+ discharge an obligation. Carrying amounts of ﬁnancial assets represent the maximum credit exposure.
+
+ Credit risk of the Company arises from deposits with banks and trade debts. The management assesses the credit quality of the
+ customers, taking into account their ﬁnancial position, past experience and other factors. Individual risk limits are set based on
+ internal or external ratings in accordance with limits set by the Board. The utilisation of credit limits is regularly monitored. For
+ banks and financial institutions, only independently rated parties with a strong credit rating are accepted.
+
+ The Company monitors the credit quality of its ﬁnancial assets with reference to historical performance of such assets and
+ available external credit ratings. Carrying values of ﬁnancial assets exposed to credit risk:
+
+ 2025 2024
+ Note Rupees Rupees
+
+ Trade debts 10 904,558,771 579,602,538
+ Other receivables 13 - 3,695,082
+ Short term investment 11 - 75,000,000
+ Balances with banks 16 169,955,574 92,581,122
+ 1,074,514,345 750,878,742
+
+
+
+
+Ghani Global Glass Limited 78 Annual Report 2025
+----
+Note 43
+ Capital Risk Management
+
+
+ The Company’s objectives when managing capital are to safeguard the Company’s ability to continue as a going concern in order to provide
+ return for shareholders and beneﬁts for other stakeholders and to maintain healthier capital ratios in order to support its business and
+ maximize shareholders value. The Company manages its capital structure and makes adjustments to it, in the light of changes in economic
+ conditions. To maintain or adjust the capital structure, the Company may adjust dividend payments to the shareholders, return on capital to
+ shareholders or issue new shares, selling surplus property, plant and equipment without aﬀecting the optimal operating level and support from
+ related parties.
+ The Company monitors capital using gearing ratio, which is debt divided by equity plus debt which is total capital employed. Debt represents
+ long term ﬁnancing ,short term borrowings and short term support obtained by the Company as referred. Total capital employed includes ‘total
+ equity’ as shown in the statement of ﬁnancial position plus debt. The Company’s strategy, which was unchanged from last year , was to
+ maintain optimal capital structure in order to minimize cost of capital.
+
+ 2025 2024
+ Rupees Rupees
+
+ Total debt 2,886,654,806 2,293,280,462
+ Cash and bank balances (170,215,104) (93,259,723)
+ Net debt 2,716,439,702 2,200,020,739
+ Equity 2,860,181,873 2,568,460,979
+ Total capital employed 5,576,621,575 4,768,481,718
+
+ Gearing ratio 49% 46%
+
+ Note 44
+ Plant Capacity and Annual Production
+
+
+ The production capacity and the actual packed production achieved during the year are as follows:
+
+ Capacity of production Actual production
+ 2025 2024 2025 2024
+ Metric Tons Metric Tons
+
+ Neutral glass tubing clear and amber 6,105 6,105 3,153 6,146
+
+ 44.1 The eﬀiciency of 52% (2024: 101%) in neutral glass tubing was recorded due to a decrease in production as the furnace remained
+ closed from February 18, 2025 to June 30, 2025 during the ﬁnancial year .
+
+ Note 45
+ Segment Reporting
+
+
+
+
+ 45.1 Sales from glassware products represents 80.29% (2024: 91%), rendering of consultancy services represents 6.01% (2024: Nil),
+ toll manufacturing represents 5.18% (2024: Nil) and sale from chemical products represents 8.52% (2024: 9%) of total revenue of
+ the Company. Therefore, there is one reportable segment as per IFRS-8.
+
+ 45.2 The sales percentage by geographic region is as follows:
+ 2025 2024
+ % %
+
+ Pakistan 93.03 99.25
+ Egypt 0.00 0.75
+ Spain 6.97 0.00
+ 100 100
+
+ 45.3 There is no individual customer to whom sales are more than 10% of total revenue
+
+ 45.4 All non-current assets of the Company as at June 30, 2025 are located in Pakistan.
+
+
+
+
+Ghani Global Glass Limited 82 Annual Report 2025

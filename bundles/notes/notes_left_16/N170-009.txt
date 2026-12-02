@@ -1,0 +1,885 @@
+Label: N170-009
+Company: JSGCL
+Report year (YEAR): 2019
+
+Directors’ Report
+Appropriation of Profits
+
+Profit for the year ended, along with distributable profit at year-end, has been appropriated as follows:
+
+
+ Year ended Year ended
+ December 31, 2019 December 31, 2018
+ ---------------- Rupees -----------------
+
+Un-appropriated profit brought forward 410,067,028 384,429,891
+Impact of initial application of IFRS-9
+ (Net of deferred tax) (9,697,830) -
+Distribution of profits through buy back of shares (335,250,000) -
+Profit after tax 47,248,393 25,637,137
+Un-appropriated profit carried forward 112,367,591 410,067,028
+
+Other Comprehensive Income
+Un realized gain on revaluation of AFS Investments 5,510,021 8,158,847
+
+
+The Board of Directors of the Company has not proposed any distribution to shareholders for the year ended December 31,
+2019 on account of future liquidity requirements.
+
+Corporate Governance and Financial Reporting Framework
+
+The Directors confirm compliance for the following matters:
+
+" The financial statements, prepared by the management of the Company, present its state of affairs fairly, the result of
+ its operations, cash flows and changes in equity.
+
+" Proper books of account of the Company have been maintained.
+
+" Appropriate accounting policies have been consistently applied in preparation of financial statements and accounting
+ estimates are based on reasonable and prudent judgment.
+
+" International Financial Reporting Standards (IFRS), as applicable in Pakistan have been followed in preparation of financial
+ statements and any departures therefrom has been adequately disclosed and explained.
+
+" The system of internal control is sound in design and has been effectively implemented and monitored.
+
+" There are no significant doubts upon the Company's ability to continue as a going concern.
+
+" The Company has not defaulted in payment of any debt liability during the year.
+
+" Reasons for significant deviation from the last year's operating results have been explained in the relevant section of the
+ Directors Report.
+
+" There has been no material departure from the best practices of Corporate Governance, as detailed in the listing regulations.
+
+" Key operating and financial data of last six years has been given in annual report.
+
+" Information about outstanding taxes, duties, levies and charges, if any, is given in notes to the accounts.
+
+" The Company operates an approved Contributory Provident Fund for its eligible employees. Value of investments as per
+ audited financial statements for the year ended June 30, 2019 amounts to approximately PKR 99 million (2018: PKR
+ 87.6 million).
+
+" Material changes and commitments (if any) affecting the financial position of the Company that have occurred between
+ the balance sheet date and the date of the Directors' Report is appropriately disclosed in accounts.
+
+
+
+
+ JS Global 21
+ Annual Report 2019
+----
+Statement of Financial Position
+As at December 31, 2019
+ 2019 2018
+ Note ---------------------------- (Rupees) ---------------------------
+EQUITY AND LIABILITIES
+
+Share capital and reserves
+Authorised capital:
+ 150,000,000
+ (December 31, 2018:
+ 150,000,000) ordinary
+ shares of Rs.10 each 1,500,000,000 1,500,000,000
+
+Issued, subscribed and
+ paid-up share capital 4 305,570,000 380,070,000
+Share premium 1,810,104,900 1,810,104,900
+Unrealised gain on revaluation
+ of available-for-sale
+ investments - net - 8,158,847
+Unrealised gain on revaluation
+ of investments at fair value through
+ other comprehensive income 5,510,021 -
+Unappropriated profit 112,367,591 410,067,028
+ 2,233,552,512 2,608,400,775
+
+LIABILITIES
+Non-current liabilities
+Liability against assets
+ subject to finance lease 5 227,454,320 -
+
+Current liabilities
+Creditors, accrued expenses and
+ other liabilities 6 1,602,615,025 2,228,284,374
+Unclaimed dividend 3,361,843 3,361,843
+Current maturity of liability against
+ assets subject to finance lease 24,870,804 -
+ 1,630,847,672 2,231,646,217
+ 4,091,854,504 4,840,046,992
+
+Contingencies and 7
+ commitments
+The annexed notes 1 to 35 form an integral part of these financial statements.
+
+
+
+
+Muhammad Yousuf Amanullah Muhammad Kamran Nasir Fahad Muslim
+ Chairman Chief Executive Officer Chief Financial Officer
+
+
+
+ 48 JS Global
+ Annual Report 2019
+----
+Notes to the Financial Statements
+For the year ended December 31, 2019
+ The Company also applied the available practical expedients wherein it:
+
+ • Used a single discount rate to a portfolio of leases with reasonably similar characteristics.
+
+ • Relied on its assessment of whether leases are onerous immediately before the date of initial application.
+
+ • Excluded the initial direct costs from the measurement of the right-of-use asset at the date of initial application.
+
+ The lease liabilities as at January 01, 2019 can be reconciled to the operating lease commitments as of December
+ 31, 2018 as follows:
+
+
+
+
+2.5.2 IFRS 9 "Financial Instruments"
+
+ IFRS 9 ''Financial Instruments'' has replaced IAS 39 ''Financial Instruments: Recognition and Measurement'' for annual
+ periods beginning on or after January 01, 2018, bringing together all three aspects of the accounting for financial
+ instruments: classification and measurement; impairment; and hedge accounting. The Company has applied IFRS
+ 9, with the initial application date of January 01, 2019 as notified by the Securities and Exchange Commission of
+ Pakistan (SECP).
+
+ (a) Classification and measurement
+
+ The classification and measurement requirements of IFRS 9 have been adopted retrospectively as of the date of initial
+ application on January 01, 2019. However, the Company has chosen to take advantage of the option not to restate
+ comparatives. Therefore, the 2018 figures are presented and measured under IAS 39. The following table shows the
+ original measurement categories in accordance with IAS 39 and the new measurement categories under IFRS 9 for
+ the Company’s financial assets and financial liabilities as at January 01, 2019:
+ Financial assets
+
+ January 01, 2019 IAS 39 Classification Measurement IFRS 9 Classification Measurement
+ --- Rupees --- --- Rupees ---
+ Long term investments Available for sale 141,999,318 Fair value through 141,999,318
+ other comprehensive
+ income*
+ Long term loans and Loans and receivables 28,996,577 Amortised cost 28,996,577
+ advances
+ Short term investments Held for trading 1,019,068,046 Fair value through 1,019,068,046
+ profit or loss
+ Trade debts Loans and receivables 1,085,989,859 Amortised cost 1,080,022,129
+
+ Receivable against Loans and receivables 297,726,631 Amortised cost 297,726,631
+ margin finance
+ Loans and advances - Loans and receivables 11,019,245 Amortised cost 11,019,245
+ considered good
+ Short-term deposits Loans and receivables 126,174,758 Amortised cost 126,174,758
+
+ Interest and mark-up Loans and receivables 12,684,564 Amortised cost 12,684,564
+ accrued
+ Other receivables** Loans and receivables 56,944,676 Amortised cost 49,253,490
+ Cash and Bank Balances Loans and receivables 1,571,601,448 Amortised cost 1,571,601,448
+
+
+ JS Global 57
+ Annual Report 2019
+----
+Notes to the Financial Statements
+For the year ended December 31, 2019
+4. ISSUED, SUBSCRIBED AND PAID-UP SHARE CAPITAL
+
+ 2019 2018 2019 2018
+ (Number of shares) ------------------ (Rupees) ------------------
+ Ordinary shares of Rs.10
+ 20,009,700 20,009,700 each fully paid in cash 200,097,000 200,097,000
+
+ Ordinary shares of Rs.10 each
+ 29,990,300 29,990,300 issued as fully paid bonus shares 299,903,000 299,903,000
+
+ First buy back of 11,993,000 shares
+ (11,993,000) (11,993,000) having face value of Rs.10 each (119,930,000) (119,930,000)
+
+ Second buy back of 7,450,000 shares
+ (7,450,000) - having face value of Rs.10 each (Note 1) (74,500,000) -
+ 30,557,000 38,007,000 305,570,000 380,070,000
+
+4.1 Parent company held 25,525,169 (2018: 25,525,169) ordinary shares of Rs.10 each at year end.
+
+4.2 There is only one class of ordinary shares. Voting rights, board selection, right of first refusal and block voting are in
+ proportion to their shareholding.
+
+4.3 Pattern of shareholding
+
+ 2019 2018 2019 2018
+
+ Number of shares Particulars / name of the shareholders Percentage of holding
+
+ 25,525,169 25,525,169 JS Bank Limited 83.52% 67.15%
+ Kamco Investment Company K.S.C.P
+ 2,358,551 10,166,832 (formerly Global Investment House, Kuwait) 7.72% 26.75%
+ 2,300,916 1,949,037 Others 7.53% 5.13%
+ 340,323 340,323 Insurance company 1.11% 0.90%
+ 32,041 25,639 Joint stock companies 0.11% 0.07%
+ 30,557,000 38,007,000 100% 100%
+
+4.3.1 Kamco Investment Company K.S.C.P is a major foreign shareholder holding 7.72% (2018: 26.75%) of paid up capital
+ in the company. The Chief Executive Officer of the company is Mr. Faisal Mansoor Ebrahim Hassan Muhammad
+ Sorkhou.
+ 2019 2018
+ Note -------------- (Rupees) --------------
+5. LIABILITY AGAINST ASSETS
+ SUBJECT TO FINANCE LEASE
+ As at January 01 2.5.1 312,063,235 -
+ Interest expense 34,904,068
+ Deletion (16,699,459) -
+ Payments (77,942,720) -
+ As at December 31 252,325,124 -
+ Less: Current Maturity (24,870,804) -
+ 227,454,320 -
+
+5.1 This includes rental agreement with a related party.
+
+
+
+ 68 JS Global
+ Annual Report 2019
+----
+Notes to the Financial Statements
+For the year ended December 31, 2019
+ 2019 2018
+ Note --------------------- (Rupees) ----------------------
+6. CREDITORS, ACCRUED EXPENSES AND
+ OTHER LIABILITIES
+
+ Trade creditors 6.1 1,384,491,188 2,044,999,990
+ Accrued expenses 41,646,010 53,808,724
+ Staff Provident Fund 2,372,570 1,669
+ Provision for staff bonus 6.2 17,000,000 20,780,276
+ Provision for Workers' Welfare Fund - Federal 6.3 - 11,730,325
+ Provision for Workers' Welfare Fund - Sindh 29,177,754 26,988,077
+ Others 127,927,503 69,975,313
+ 6.4 1,602,615,025 2,228,284,374
+
+6.1 This includes payables to PSX and National Clearing Company of Pakistan Limited (NCCPL) amounting to Rs.0.131
+ (2018: Rs.0.969) million and Rs.327.858 (2018: Rs.342.511) million respectively in respect of trading in securities,
+ settled subsequent to the year end.
+
+6.2 Movement of provision for staff bonus is as follows:
+
+ Balance at the beginning of the year 20,780,276 39,880,732
+ Paid during the year (14,896,558) (26,600,456)
+ Charged during the year 11,116,282 7,500,000
+ Balance at the end of the year 17,000,000 20,780,276
+
+
+6.3 During the year, based on the legal opinion obtained by the Company, provision against Federal Workers' Welfare
+ Fund amounting to Rs.11.730 (2018: Nil) million has been reversed.
+
+6.4 Included herein is a sum of Rs. 5.604 (2018: Rs.32.234) million payable to related parties.
+
+7. CONTINGENCIES AND COMMITMENTS
+
+7.1 Contingencies
+
+ There are no outstanding contingencies as at December 31, 2019 (2018: Nil) other than tax contingencies disclosed
+ in note 25 of these financial statements.
+
+
+
+
+ JS Global 69
+ Annual Report 2019
+----
+Notes to the Financial Statements
+For the year ended December 31, 2019
+ 2019 2018
+ Note --------------------- (Rupees) ----------------------
+7.2 Commitments
+
+
+ Net - future sale transactions of equity securities
+ entered into by the Company in respect of
+ which the settlement is outstanding 493,102,995 1,003,368,025
+
+
+ Bank Guarantee from a commercial bank in favor
+ of National Clearing Company of Pakistan Limited
+ expiring on May 25, 2020 400,000,000 400,000,000
+
+ Outstanding settlements against
+ margin financing contracts - net 5,304,801 12,348,192
+
+ Outstanding against capital expenditure 89,678,479 112,021,268
+
+
+
+ 2019 2018
+8. PROPERTY AND EQUIPMENT Note --------------------- (Rupees) ----------------------
+
+ Operating assets 8.1 262,065,267 60,518,917
+ Right-of-use assets 8.2 256,391,283 -
+ Capital work-in-progress 8.3 - 156,238,206
+ 518,456,550 216,757,123
+
+
+
+8.1 Operating assets
+ 2019
+ Cost Accumulated Depreciation Written down
+ As at As at As at Charge for the As at value as at
+ January 01, Additions / December 31, Rate January 01, year / December 31, December 31,
+ 2019 (disposals) 2019 (%) 2019 (disposals) 2019 2019
+ -------------------- (Rupees) -------------------- -------------------------------- (Rupees) --------------------------------
+
+ Office equipment 105,174,630 27,451,292 129,695,922 25 - 33 93,520,892 14,289,148 105,047,348 24,648,574
+ (2,930,000) (2,762,692)
+
+ Office furniture 25,857,538 23,300,041 49,157,579 10 12,115,500 3,768,356 15,883,856 33,273,723
+ - -
+
+ Leasehold
+ improvements - 196,148,414 196,148,414 10 - 14,711,130 14,711,130 181,437,284
+ - -
+
+ Motor vehicles 64,474,880 - 52,628,820 20 29,351,739 10,562,501 29,923,134 22,705,686
+ (11,846,060) (9,991,106)
+ 195,507,048 246,899,747 427,630,735 134,988,131 43,331,135 165,565,468 262,065,267
+ (14,776,060) (12,753,798)
+
+
+
+
+ 70 JS Global
+ Annual Report 2019
+----
+Notes to the Financial Statements
+For the year ended December 31, 2019
+9.4 Represents advance paid to Saudi National Technology Group Company Limited situated in Riyadh, Kingdom of Saudia
+ Arabia amounting to Rs.9.510 (2018: Rs.9.510) million equivalent to $ 75,000 for acquisition of software. The remaining
+ payments will be made after the completion of the project.
+
+ 2019 2018
+ Note --------------------- (Rupees) ----------------------
+10. LONG TERM INVESTMENTS
+
+ Available-for-sale
+
+
+ Shares of PSX - at cost
+ (2018: 2,202,953 shares) - 23,060,884
+ Term finance / sukuk certificates - secured 10.1 - 129,000,000
+
+ Surplus on revaluation - net 10.2 - 6,838,434
+ Current maturity 13 - (16,900,000)
+
+
+ - 141,999,318
+
+
+ Classified as 'at fair value through Other Comprehensive Income'
+
+ Shares of PSX - at cost
+ 2019: 2,202,953 shares 23,060,884 -
+
+ Term finance / sukuk certificates 10.1 112,100,000 -
+
+ Surplus on revaluation - net 10.2 4,003,982 -
+
+ Current maturity 13 (29,066,667) -
+
+ Advance against subscription of sukuk certificate 10.3 20,000,000 -
+
+ 130,098,199 -
+
+10.1 Term finance / sukuk certificates
+
+ Number of Certificates Carrying value
+
+ 2019 2018 Name of term finance / sukuks certificates 2019 2018
+ --------------------- (Rupees) ----------------------
+ Listed
+ Jahangir Siddiqui & Co. Limited XI -
+ 3,000 3,000 related party 15,000,000 15,000,000
+ Dawood Hercules Corporation Limited -
+ 520 520 Sukuk - I 41,600,000 52,000,000
+ Dawood Hercules Corporation Limited -
+ 600 600 Sukuk - II 54,000,000 60,000,000
+ BYCO Petroleum Pakistan Limited -
+ 20 20 Sukuk - I 1,500,000 2,000,000
+ 112,100,000 129,000,000
+
+
+
+ JS Global 73
+ Annual Report 2019
+----
+Notes to the Financial Statements
+For the year ended December 31, 2019
+10.1.1 Significant terms and conditions of term finance / sukuk certificates outstanding at the year end are as follows:
+
+
+
+ Face Mark-up
+ Unredeemed
+ value rate
+ face value
+ Name of security (Rupees) (Rupees) (per annum) Maturity Rating
+
+
+ Listed debt securities - secured
+
+
+ Jahangir Siddiqui & Co. -
+ Limited term finance certificate XI - 6 month
+ related party 5,000 5,000 KIBOR +1.75% March 6, 2023 AA+
+
+
+ Dawood Hercules -
+ Corporation Limited 3 month
+ Sukuk - I 100,000 80,000 KIBOR +1.00% November 16, 2022 AA
+
+
+ Dawood Hercules -
+ Corporation Limited 3 month
+ Sukuk - II 100,000 90,000 KIBOR +1.00% March 01, 2023 AA
+
+
+ BYCO Petroleum -
+ Pakistan Limited 3 month
+ Sukuk - I 100,000 83,333 KIBOR +1.05% January 18, 2022 AAA
+
+
+ The term finance / sukuk certificates held by the Company are secured against pledged listed securities and first ranking
+ pari passu floating charge over all movable properties of the issuer. The maximum aggregate amount of term finance
+ / sukuk certificates loans due from the related party at the end of any month during the year was Rs.15 (2018: Rs.15)
+ million.
+
+10.2 Movement of surplus on remeasurement of investment classified as at fair value through Other Comprehensive Income
+ is as follows:
+
+ 2019 2018
+ Note --------------------- (Rupees) ----------------------
+
+ Balance at the beginning of the year 6,838,434 26,285,263
+ Reversed through Other Comprehensive Income
+ during the year (2,834,452) (19,446,829)
+ Balance at the end of the year 4,003,982 6,838,434
+
+
+10.3 This represents advance against subscription of sukuk certificates, Bank Islami Pakistan Limited - Ehad Sukuk I (related
+ party) having perpetual tenure and carrying mark-up at the rate of 2.75% + 3 months KIBOR.
+
+10.4 Investments in associated companies have been made in accordance with the requirements under the Companies Act,
+ 2017.
+
+
+
+
+ 74 JS Global
+ Annual Report 2019
+----
+Notes to the Financial Statements
+For the year ended December 31, 2019
+ 2019 2018
+ Note --------------------- (Rupees) ----------------------
+11. LONG TERM LOANS AND DEPOSITS
+
+ Long term loans - secured and considered good
+
+ - Executives 11.1 10,127,309 5,307,367
+ - Employees 8,455,226 8,521,494
+ 11.2 18,582,535 13,828,861
+ Current maturity 15 (7,026,401) (6,547,352)
+ 11,556,134 7,281,509
+
+ Advance for purchase of office - unsecured 2,500,000 2,500,000
+ Security deposits 11.3 18,422,468 19,215,068
+ 32,478,602 28,996,577
+
+11.1 Reconciliation of carrying amount of loans to executives:
+
+ Balance at the beginning of the year 5,307,367 6,277,706
+ Disbursements 7,837,000 2,834,000
+ Repayments (3,017,058) (3,804,339)
+ Balance at the end of the year 10,127,309 5,307,367
+
+
+11.2 Loan to executives and employees are given for purchase of house, home appliances and other personal goods at
+ variable interest rates per annum in accordance with the Company's policy and terms of employment. The loans are
+ repayable over a period of two to ten years.
+
+11.3 This includes Rs.1.55 (2018: Rs.1.55) million deposited with PSX, Rs.1.05 (2018: Rs.1.05) million with NCCPL, Rs.0.20
+ (2018: Rs.0.20) million with Central Depository Company of Pakistan Limited (CDC), Rs.10.42 (2018: Rs.10.42) million
+ with Pakistan Mercantile Exchange Limited and Rs. 3.035 (2018: 3.035) million with JS Land (related party).
+
+ 2019
+ Impact of (Charge) / Charge to statement
+ adoption of reversal to of other
+ IFRS 9 (see Opening - statement of comprehensive
+ Opening note 2.5.2) adjusted profit or loss income Closing
+ -------------------------------------------- (Rupees) --------------------------------------------
+12. DEFERRED TAXATION - NET
+ Taxable temporary
+ difference
+
+ Difference in accounting
+ and tax base of intangible
+ - assets (3,101) - (3,101) 3,592 - 491
+ Deductible temporary
+ differences
+
+ Unused tax losses 3,355,917 - 3,355,917 (3,355,917) - -
+ Accelerated depreciation
+ for tax purposes 4,517,397 - 4,517,397 (4,154,022) - 363,375
+ Liability against assets
+ subject to finance
+ lease - net - - - (1,179,186) - (1,179,186)
+ Revaluation of investments 1,297,447 - 1,297,447 (224,922) 185,626 1,258,151
+ Provision for doubtful debts 112,929,036 3,961,086 116,890,122 4,033,180 - 120,923,302
+ 122,096,696 3,961,086 126,057,782 (4,877,275) 185,626 121,366,133
+
+
+
+
+ JS Global 75
+ Annual Report 2019
+----
+Notes to the Financial Statements
+For the year ended December 31, 2019
+ 935,000 638,000 International Steels Limited 53,699,984 54,127,150 41,961,260
+ Lotte Chemical
+ 227,000 111,000 Pakistan Limited 3,153,555 3,182,540 1,874,790
+ - 8,500 Lucky Cement Limited - - 3,694,695
+ Maple Leaf Cement
+ 190,000 138,500 Factory Limited 4,188,021 4,396,600 5,630,025
+ 17,000 1,000 Nishat Mills Limited 1,810,361 1,804,380 126,530
+ 513,000 2,849,500 Pak Elektron Limited 13,661,936 13,886,910 70,952,550
+ 153,500 72,000 Pioneer Cement Limited 4,585,350 4,680,215 3,017,520
+ 18,000 3,000 Pakistan Oilfields Limited 8,162,000 8,040,960 1,274,460
+ - 1,069,000 Power Cement Limited - - 8,370,270
+ Sui Northern Gas
+ - 1,453,000 Pipelines Limited - - 111,982,710
+ Sui Southern Gas
+ 559,500 962,000 Company Limited 12,364,795 12,040,442 22,222,200
+ 468,000 857,500 Unity Foods Limited 6,997,099 7,539,480 22,063,489
+ 486,634,381 487,185,287 993,811,509
+ Unrealised gain on
+ remeasurement at fair value
+ through profit or loss - net 550,906 - -
+ 487,185,287 487,185,287 993,811,509
+
+
+ * This has a face value of Rs.3.5 per share.
+
+
+
+13.2 Term Finance / Sukuk Certificates - secured
+
+
+
+ Number of Certificates 2019 2018
+ 2019 2018 Carrying value ----------- Fair value -----------
+ Name of term finance / ------------------------- (Rupees) -------------------------
+ sukuks certificates
+
+
+ Listed
+ Jahangir Siddiqui & Co.
+ - 6,000 Limited VIII - related party - - 5,262,143
+ Engro Corporation Limited
+ - 597 Islamic - Rupiya Sukuk - II - - 3,094,394
+ - - 8,356,537
+
+
+
+
+ 78 JS Global
+ Annual Report 2019
+----
+Notes to the Financial Statements
+For the year ended December 31, 2019
+13.2.1 These TFCs / Sukuks matured during the year.
+
+
+13.3 Privately Placed Term Finance Certificates - Unsecured
+
+ 2019
+ Number of Mark-up Cost
+ certificates rate (%) Name of company Note Maturity date (Rupees)
+
+
+ 12 11.00% Azgard Nine Limited (Privately 13.3.1 October 19, 326,456,184
+ Placed Term Finance Certificates) 2020
+ Provision for impairment (326,456,184)
+ -
+
+
+ 2018 -
+
+
+13.3.1 Considering the financial position of the issuer, the Company has fully provided outstanding amount of the PPTFCs
+ and records mark-up / interest on receipt basis.
+
+13.4 This represents advance against subscription of right shares of Maple Leaf Cement Factory (MLCF). These shares
+ were released by the investee company subsequent to the year end.
+
+ 2019 2018
+ Note --------------------- (Rupees) ----------------------
+14. TRADE DEBTS
+
+ Purchase of shares on behalf of clients 459,764,044 1,031,487,282
+ Advisory services 2,799,786 6,889,484
+ Forex and fixed income commission 7,887,494 5,687,848
+ Commodity 45,258,434 41,925,245
+ 515,709,758 1,085,989,859
+ Considered doubtful 409,285,717 403,317,987
+ 924,995,475 1,489,307,846
+
+
+ Provision for doubtful debts 14.1 (409,285,717) (403,317,987)
+ 14.2 515,709,758 1,085,989,859
+
+
+14.1 Included herein is a sum of Rs.215.397 (2018: Rs.326.567) million receivable from related parties.
+
+ 2019 2018
+15. LOANS AND ADVANCES - considered good Note --------------------- (Rupees) ----------------------
+
+
+
+ Current maturity of long term loans - secured 11 7,026,401 6,547,352
+ Advances to staff 3,962,796 2,606,150
+ Advance to suppliers 6,978,799 1,865,743
+ 17,967,996 11,019,245
+
+ JS Global 79
+ Annual Report 2019
+----
+Notes to the Financial Statements
+For the year ended December 31, 2019
+ 2019 2018
+ Note --------------------- (Rupees) ----------------------
+16. SHORT-TERM DEPOSITS AND PREPAYMENTS
+
+ Deposits 16.1 543,335,326 126,174,758
+ Prepayments
+ - Rent - 1,177,839
+ - Others 9,540,755 8,886,715
+ 552,876,081 136,239,312
+
+16.1 This includes Rs.540.535 (2018: Rs.105.536) million given to NCCPL against ready 2019
+ and future exposure. 2018
+ Note --------------------- (Rupees) ----------------------
+17. INTEREST AND MARK-UP ACCRUED
+
+ Accrued mark-up on margin finance 12,133,320 9,352,285
+ Accrued mark-up on term finance / sukuk certificates 2,435,978 3,285,304
+ Profit receivable on bank deposits 383,825 46,975
+ 14,953,123 12,684,564
+
+
+18. OTHER RECEIVABLES
+
+ Unrealised gain on revaluation of future equity transactions 90,189 44,434,766
+ Dividend receivable - 1,864,891
+ Sales tax paid on account of forex and advisory 16,009,999 16,009,999
+ Others 11,909,393 10,645,019
+ 28,009,581 72,954,675
+ Provision made against sales tax paid and others 18.1 (23,701,185) (16,009,999)
+ 18.2 4,308,396 56,944,676
+
+
+18.1 The movement in provision during the year is as follows:
+
+
+
+
+18.2 Included herein is a sum of Rs.3.153 (2018: Rs.3.114) million receivable from related parties.
+
+19. CASH AND BANK BALANCES
+
+ Cash with banks:
+ - Current accounts 4,043,558 3,008,585
+ - Profit or loss savings (PLS) / deposit accounts 19.1 1,198,257,740 1,368,343,863
+ - Deposits maturing within 12 months 19.2 - 200,000,000
+ 1,202,301,298 1,571,352,448
+ Cash in hand: 756,438 249,000
+ 19.3 1,203,057,736 1,571,601,448
+
+
+
+ 80 JS Global
+ Annual Report 2019
+----
+Notes to the Financial Statements
+For the year ended December 31, 2019
+19.1 These carry profit / mark-up rates ranging from 6.75% to 12.75% (2018: 3.00% to 9.50%) per annum.
+
+19.2 These term deposit certificates carry mark-up rate of Nil (2018: 9.6%) placed with the Parent Company. and have
+ matured during the year.
+
+19.3 These include balances with the Parent Company amounting to Rs.1,191.917 (2018: Rs.1,564.143) million.
+
+19.4 Detail of customer assets held in designated bank accounts and Central Depository Company of Pakistan Limited are
+ as follows:
+
+
+
+ Customers' assets held in the designated bank accounts 1,002,724,903 1,352,363,828
+
+ Customers' assets held in the CDC 33,921,514,583 29,935,147,057
+
+19.5 Securities pledged with financial institutions 3,748,885,157 3,001,505,809
+
+
+20. OPERATING REVENUE
+
+ Brokerage and operating income 331,363,628 388,558,731
+ Advisory and consultancy fee 38,247,089 89,604,278
+ 369,610,717 478,163,009
+
+
+21. CAPITAL GAIN ON SALE OF INVESTMENTS - NET
+
+ Gain on redemption of investment in units of open-end mutual funds 55,104 313,970
+ Gain on sale of quoted equity securities - net 6,347,393 28,171,549
+ Gain on sale of PSX shares - 4,488,264
+ Gain on sale / redemption of term finance / sukuk certificates - net 21,370,062 6,360,524
+ Gain on sale of Government securities - net 1,377,542 373,033
+ 29,150,101 39,707,340
+
+
+ 2019 2018
+ Note --------------------- (Rupees) ----------------------
+22. ADMINISTRATIVE AND OPERATING EXPENSES
+
+ Salaries and benefits 22.1 257,343,483 274,594,879
+ Contribution to provident fund 22.2 13,595,814 14,400,194
+ Fee for directors / committee meetings 27 2,700,000 2,133,225
+ Printing and stationery 2,072,309 3,303,328
+ Telephone, fax, telegram and postage 11,249,863 10,436,701
+ Amortisation of intangible assets 9.3 49,707 321,138
+ Rent, rates and taxes 11,690,284 95,641,729
+ Vehicle running expenses 16,548,915 17,603,175
+ Electricity, gas etc. 11,434,010 8,624,172
+ Legal and professional charges 15,876,115 20,133,147
+ Insurance 10,841,211 13,402,444
+
+
+
+ JS Global 81
+ Annual Report 2019
+----
+Notes to the Financial Statements
+For the year ended December 31, 2019
+27. REMUNERATION OF CHIEF EXECUTIVE, DIRECTORS AND EXECUTIVES
+
+ The aggregate amount charged in the financial statements for remuneration, including certain benefits to the Chief
+ Executive, Directors and Executives of the Company is as follows:
+
+ Chief Executive Directors Executives
+ 2019 2018 2019 2018 2019 2018
+ --------------------------------------------------------------- (Rupees) ---------------------------------------------------------------
+
+
+ Managerial remuneration 26,670,978 21,212,481 - - 115,679,206 109,354,412
+ Medical allowance - - - - 9,331,053 10,670,326
+ House rent allowance 1,580,722 1,472,727 - - - -
+ Utilities allowance 175,633 163,636 - - - -
+ Staff retirement benefits 1,296,000 1,199,999 - - 6,389,821 7,301,783
+ Medical 289,005 471,135 - - - -
+ Fees for attending meetings - - 2,700,000 2,133,225 - -
+
+ 30,012,338 24,519,978 2,700,000 2,133,225 131,400,080 127,326,521
+
+ Number of persons 1 1 7 7 35 42
+
+
+27.1 Managerial remuneration includes Rs.9.670 (2018: Rs.7.500) million charged in the statement of profit or loss in respect
+ of bonus to chief executive and executives of the Company.
+
+28. RELATED PARTY TRANSACTIONS
+
+28.1 Following are the name of associated companies, related parties and associated undertakings with whom the Company
+ had entered into transactions or had agreements in place during the year:
+
+ Aggregate % of
+ Shareholding by Related
+ Parties in JS Global
+ Name of Related parties Relationship Capital Limited
+
+ JS Bank Limited Parent company 83.53%
+ Jahangir Siddiqui & Co. Limited Ultimate parent company 0.00%
+ Aggregate % of
+ Shareholding by Related
+ Parties in JS Global
+ Name of Related parties Relationship Capital Limited
+
+ EFU General Insurance Limited Major shareholding of ultimate parent company 0.00%
+ EFU Life Assurance Limited Major shareholding of ultimate parent company 1.11%
+ JS Global Capital Limited - Staff Provident Fund Post Employment Benefit plan of company 0.00%
+ JS Bank Limited - Staff Provident Fund Post Employment Benefit plan of parent company 0.00%
+ JS Land Private Limited Major shareholding of controlling person 0.00%
+ Mr. Adil Matcheswala Key Management Personnel of parent company 0.00%
+ Mr. Jahangir Siddiqui Controlling person 0.00%
+ Mr. Muhammad Kamran Nasir Key Management Personnel of company 0.00%
+ Mr. Junaid Mirza Key Management Personnel of company 0.00%
+ Mr. Rizwan Khan Key Management Personnel of company 0.00%
+ Mr. Tanzeel ur Rehman Key Management Personnel of company 0.00%
+ Mr. Syed Faran Haider Rizvi Key Management Personnel of company 0.00%
+ Mr. Khalilullah Usmani Key Management Personnel of company 0.00%
+
+
+ JS Global 87
+ Annual Report 2019
+----
+Pattern of Shareholding
+For the year ended December 31, 2019
+Categories of Shareholders Shareholders Shares Held
+
+Associated Companies, undertakings and related parties
+JS Bank Limited 1 25,525,169
+Kamco Investment Company (Formerly: Global Investment House K.P.S.C) 1 2,358,551
+Mr. Jahangir Siddiqui 1 10,377
+Mr. Mahboob Ahmed 1 2,658
+Trustee - Future Trust 1 750,000
+ 5 28,646,755
+
+NIT and ICP Nil Nil
+
+Directors, CEO and their spouse(s) and minor children
+Mr. Muhammad Kamran Nasir 1 1
+Mr. Abdul Hamid Mihrez 1 4
+Mr. Munir Hassan Tahir 1 4
+Mr. Muhammad Yousuf Amanullah 1 1
+Mr. Shahab Anwar Khawaja* 1 1
+Ms. Shireen Raza* 1 1
+Mr. Iftikhar Ahmed Rao* 1 1
+Mr. Khusro Iqbal Mumtaz* 1 1
+ 8 14
+
+Executives Nil Nil
+
+Public Sector Companies and Corporations Nil Nil
+
+
+Banks, Development Finance Institutions, Non-Banking Finance Companies,
+ 1 340,323
+Insurance Companies, Takaful, Modarabas, Mutual and Pension Funds
+
+
+Joint Stock Companies and Others 26 797,969
+
+Individuals 895 1,534,988
+
+Total 924 30,557,000
+
+Mr. Khusro Iqbal Mumtaz, Ms. Shireen Raza,Mr. Iftikhar Ahmed Rao and Mr. Shahab Anwar Khawaja have been appointed
+in place of outgoing directors Mr. Khurshid Hadi, Mr. Junaid Imran, Mr. Ammar Talib Hajeyah and Mr. Khurram Shaikh via
+election of directors held on December 24, 2019. The remaining directors were reelected and the Committees were
+reconstituted in first meeting of directors held after election of directors. Regulatory approval for new elected directors has
+applied and is currently pending.
+
+
+
+
+ 104 JS Global
+ Annual Report 2019

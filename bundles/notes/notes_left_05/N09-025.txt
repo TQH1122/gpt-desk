@@ -1,0 +1,868 @@
+Label: N09-025
+Company: Biafo Industries Limited
+Report year (YEAR): 2026
+
+TABLE OF CONTENTS
+CORPORATE INFORMATION 01
+
+
+NOTICE OF ANNUAL GENERAL MEETING 02
+
+
+CHAIRMAN’S REVIEW 08
+
+
+DIRECTORS' REPORT 11
+
+
+STAKEHOLDERS INFORMATION 20
+
+
+STATEMENT OF COMPLIANCE 22
+
+
+INDEPENDENT AUDITORS' REVIEW REPORT 25
+
+
+INDEPENDENT AUDITORS' REPORT 26
+
+
+STATEMENT OF FINANCIAL POSITION 30
+
+
+STATEMENT OF PROFIT OR LOSS 31
+
+
+STATEMENT OF COMPREHENSIVE INCOME 32
+
+
+STATEMENT OF CHANGES IN EQUITY 33
+
+
+STATEMENT OF CASH FLOWS 34
+
+
+NOTES TO THE FINANCIAL STATEMENTS 35
+
+
+GENDER PAY GAP STATEMENT 84
+
+
+PATTERN OF SHAREHOLDING 85
+
+
+PROXY FORM 87
+
+
+E-DIVIDEND MANDATE FORM 89
+----
+DIRECTORS’ REPORT
+training and development initiatives designed to enhance employee competencies and foster a healthy,
+supportive, and inclusive work environment that encourages personal and professional growth.
+
+The Human Resource and Remuneration Committee of the Board provides strategic oversight of all HR policy
+matters and is convened four times during the year to review, evaluate, and reﬁne organizational policies
+and procedures. Demonstrating our commitment to our valued employees, the Company refrained from
+implementing any workforce reductions during the reporting period, despite challenging market conditions.
+This approach reﬂects the Board's conviction that our people represent a vital competitive advantage and
+are strategic asset essential to the Company's long-term success and resilience.
+
+Return to Shareholders
+The Board of Directors has recommended a ﬁnal cash dividend of Rs.2.50 per share (25%) based on the
+proﬁts for the year ended June 30, 2026. This is in addition to the interim cash dividend of Rs. 2.50 per share
+(25%) declared on February 17, 2026, bringing the total cash dividend to Rs. 5.00 per share (50%).
+
+Business Challenges and Future Prospects
+During the year, the Company faced signiﬁcant challenges arising from the prevailing geopolitical situation
+in the region, rising import costs, and supply chain disruptions, which impacted the sales and proﬁtability of
+the Company. Despite these headwinds, there are signiﬁcant growth prospects through expansion into new
+markets in South Asia and Africa, and capturing emerging opportunities in infrastructure projects,
+hydroelectric developments, and the mining sector. The management is focused on further improving
+operational efﬁciency, managing costs effectively, and investing in research and development to enhance
+product competitiveness. With prudent ﬁnancial management and disciplined execution of our strategic
+initiatives, the Company is well-positioned to capitalize as the economy revives and the Reko Diq project
+transitions to production stage, to deliver better results for all stakeholders in the years ahead.
+
+Despite these difﬁculties, Biafo Industries Ltd. has demonstrated commendable earnings growth over the
+years, reﬂecting our resilience amid market and economic instability. In response to these challenges, we are
+pursuing several strategic initiatives. The Company is well-positioned to beneﬁt from the coming mining
+projects in the country. We are looking to expand our export markets.
+
+New Initiatives & Product Diversiﬁcation
+The Company is focusing on a cross-functional initiative to develop an expanded product portfolio aimed at
+strategic growth and market diversiﬁcation. This comprehensive program encompasses innovation in
+advanced technical solutions to enhance blast performance and precision, trials and commercialization of
+alternative raw material formulations to strengthen supply chain resilience, and the development of
+environmentally friendly alternatives to phase out legacy materials. These initiatives are underpinned by
+targeted capital investments, are expected to improve operational safety and environmental performance,
+optimize production costs, strengthen competitive positioning in large-scale mining contracts, and unlock
+new revenue streams in both domestic and export markets.
+
+COMPOSITION OF THE BOARD
+The total number of directors are 12 as per the following composition:
+
+Male: Eight (8)
+
+Female: Three (3)
+
+The composition of Board is as follows:
+
+
+
+
+ 13
+----
+DIRECTORS’ REPORT
+Auditors
+The current auditors, M/s Yousuf Adil Chartered Accountants, will retire at the end of the ﬁscal year. Being
+eligible for reappointment, they have expressed their willingness to continue in their role. The Audit
+Committee, after careful consideration, recommends the reappointment of M/s Yousuf Adil Chartered
+Accountants as the External Auditors for the Company for the ﬁscal year 2026-27.
+
+Pattern of Share Holding
+Pattern of shareholding is attached.
+
+Acknowledgement
+The Board extends its sincere appreciation to all employees for their unwavering commitment and hard
+work. Their dedication has been instrumental in navigating the challenges and seizing new opportunities. We
+also wish to acknowledge the support and cooperation of our key stakeholders, including our valued
+customers, suppliers, and ﬁnancial partners, particularly Allied Bank Ltd and United Bank Ltd.
+
+
+
+On behalf of the Board
+
+
+
+
+Matin Amjad Ehsan Mani
+Chief Executive Officer Chairman
+
+
+Islamabad
+24 September 2026
+
+
+
+
+ 16
+----
+STATEMENT OF FINANCIAL POSITION
+ AS AT 30 JUNE 2026
+
+
+ 30 June 2026 30 June 2025
+ Note Rupees Rupees
+NON - CURRENT ASSETS
+Property, plant and equipment 6 2,197,319,765 2,183,410,465
+Intangibles 7 6,623,434 7,359,372
+Investment property 8 64,861,716 65,511,510
+Long-term deposits 1,782,900 1,782,900
+ 2,270,587,815 2,258,064,247
+CURRENT ASSETS
+
+Inventories 9 595,068,898 823,271,446
+Trade debts 10 476,527,966 736,861,457
+Short-term advances 11 54,974,914 32,443,924
+Trade deposits, short- term prepayments
+ and other receivables 12 67,246,031 99,866,111
+Short-term investments 13 278,932,997 308,845,537
+Advance tax - net 14 46,315,900 61,786,875
+Cash and bank balances 15 126,677,705 81,067,993
+ 1,645,744,411 2,144,143,343
+CURRENT LIABILITIES
+Trade, other payables and accrued liabilities 16 278,177,150 476,131,817
+Current portion of long-term loan 18 - 62,081,213
+Current portion of lease liabilities 20 6,022,252 -
+Short-term borrowings 17 132,248,462 482,692,688
+Unclaimed dividend 58,875,719 52,866,644
+Unpaid dividend 24,600,041 21,283,646
+
+ 499,923,624 1,095,056,008
+ 1,145,820,787 1,049,087,335
+NET CURRENT ASSETS
+
+NON - CURRENT LIABILITIES
+Employee beneﬁt 19 40,487,721 34,998,790
+Lease liabilities 20 10,170,902 -
+Deferred tax liability - net 21 26,415,288 62,698,833
+
+ 77,073,911 97,697,623
+NET ASSETS 3,339,334,691 3,209,453,959
+
+
+REPRESENTED BY:
+SHARE CAPITAL AND RESERVES
+Share capital 22 463,826,880 463,826,880
+Revenue reserve - unappropriated proﬁt 1,373,932,245 1,249,395,964
+Capital reserve - revaluation surplus on property, plant
+ and equipment - net of tax 23 1,501,575,566 1,496,231,115
+
+ 3,339,334,691 3,209,453,959
+
+CONTINGENCIES AND COMMITMENTS 24
+
+The annexed notes 1 to 46 form an integral part of these ﬁnancial statements.
+
+
+
+
+Chief Financial Ofﬁcer Chief Executive Ofﬁcer Director
+
+
+
+
+ 30
+----
+NOTES TO THE FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED 30 JUNE 2026
+
+
+6.4 Leasehold lands of the Company are located at the following locations:
+
+ Location Usage Area
+
+ Plot 70, Phase 3, Hattar Industrial Estate, Hattar Production Plant 29.40 Acres
+ Plot 23, I&T Centre, G-10/4, Islamabad Head Ofﬁce Building 533.33 Sq Yds
+
+
+ 30 June 2026 30 June 2025
+7 INTANGIBLES Note Rupees Rupees
+
+
+ Computer software - in use 7.1 6,623,434 7,359,372
+
+
+
+
+7.1 Computer software - in use
+ Cost
+ Opening balance 8,221,955 340,000
+ Additions - 7,881,955
+ Closing balance 8,221,955 8,221,955
+
+ Accumulated depreciation on Software
+ Opening balance (862,584) (337,631)
+ Charge for the year 7.2 (735,937) (524,853)
+
+ Closing balance (1,598,521) (862,584)
+ Carrying amount 6,623,434 7,359,371
+
+
+ Rate of amortization per annum 10% - 33.3% 10% - 33.3%
+
+
+7.2 Amortization charge for the year has been allocated to administrative expenses.
+
+
+
+
+ 54
+----
+NOTES TO THE FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED 30 JUNE 2026
+
+19.2.5 The break up of re-measurement adjustments of deﬁned beneﬁt obligations is as follows:
+ 30 June 2026 30 June 2025
+ Rupees Rupees
+
+ Changes in ﬁnancial assumptions - 230,859
+ Experience adjustments 839,971 10,278,549
+ 839,971 10,509,408
+
+19.2.6 The movement in fair value of plan assets:
+ Fair value of plan assets at beginning 155,490,356 125,230,496
+ Expected return on plan assets 19,220,225 17,928,300
+ Re-measurement of plan assets (4,030,227) 6,673,975
+ Contributions 20,754,642 14,316,627
+ Benefits paid (17,935,762) (8,659,042)
+ Fair value of plan assets at end 173,499,234 155,490,356
+
+19.2.7 Contributions expected to be paid to
+ the plan during the next year 24,682,435 20,754,642
+
+19.2.8 Plan assets comprise of:
+ Government bonds 144,024,005 143,191,966
+ Mutual Funds 30,499,235 11,706,394
+ Cash and cash equivalents 382,694 591,996
+ Beneﬁts due (1,406,700) -
+ 173,499,234 155,490,356
+19.2.9 Number of employees eligible
+ Regular employees 189 185
+
+
+19.2.10 Principal actuarial assumptions used in
+ the actuarial valuations are as follows:
+ Discount rate 12.25% 12.25%
+ Salary growth rate 11.25% 11.25%
+ Retirement age 60 years 60 years
+ Mortality rates 70% of the 70% of the
+ EFU (61-66) EFU (61-66)
+19.2.11 Sensitivity analysis
+ The calculation of the deﬁned beneﬁt obligation is sensitive to assumptions set out above. The following
+ table summarizes how the impact on the deﬁned beneﬁt obligation at the end of the reporting period would
+ have increased / (decreased) as a result of a change in respective assumptions by one percent.
+ 2026
+ Defined benefit obligation
+
+ Effect of 1 percent Effect of 1 percent
+ increase decrease
+ Rupees
+
+ Discount rate (15,676,395) 18,031,319
+ Future salary growth 17,897,723 (15,815,818)
+19.2.12 Projected payments
+ The weighted average of plan duration has decreased from 10.3 years on June 30, 2025, to 9.7 years on
+ June 30, 2026. The expected beneﬁt payments are as under
+ Years Amount
+ 2027 13,719,796
+ 2028 19,509,327
+ 2029 14,598,787
+ 2030 13,157,288
+ 2031 16,141,173
+ 2032-36 227,499,706
+ 2032-36 227,499,706
+ 61
+----
+NOTES TO THE FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED 30 JUNE 2026
+
+
+22.2.1 21,394,043 ordinary shares i.e. 46.13% (2025: 13,300,658 ordinary shares i.e. 28.68%) Rs. 10 each are held by the
+ Directors of the Company.
+
+22.2.2 All ordinary share holders have same rights regarding voting, board election, right of ﬁrst refusal and block
+ voting.
+
+22.3 Capital management
+ The Company's objective when managing capital is to safeguard the Company's ability to continue as a
+ going concern so that it can continue to provide returns for share holders and beneﬁts for other stake
+ holders, and to maintain a strong capital base to support the sustained development of its businesses.
+
+ The Company manages its capital structure which comprises capital and reserves by monitoring return on
+ net assets and makes adjustments to it in the light of changes in economic conditions. In order to maintain
+ or adjust the capital structure, the Company may adjust the amount of dividend paid to share holders
+ and/or issue new shares. There were no changes to the Company's approach to capital management
+ during the year and the Company is not subject to externally imposed capital requirement.
+
+ 30 June 2026 30 June 2025
+ Rupees Rupees
+
+ Debt 148,441,616 544,773,901
+ Equity 3,339,334,691 3,209,453,9591
+
+ 3,487,776,307 3,754,227,860
+
+ Gearing Ratio 4.26% 14.51%
+
+
+ 30 June 2026 30 June 2025
+23 REVALUATION SURPLUS ON PROPERTY, Rupees Rupees
+ PLANT AND EQUIPMENT - net of tax
+ Revaluation surplus - gross
+
+
+ Opening balance 1,615,630,165 1,583,623,232
+ Surplus on revaluation for the year - gross 25,638,980 62,828,138
+ 1,641,269,145 1,646,451,370
+
+
+ Transferred to equity in respect of incremental
+ (16,964,701) (18,800,935)
+ depreciation - net of deferred tax
+ Related deferred tax on incremental depreciation (10,846,284) (12,020,270)
+ Incremental depreciation charged to statement of profit or loss (27,810,985) (30,821,205)
+ Closing balance 1,613,458,160 1,615,630,165
+
+ Related deferred tax liability
+
+
+ Opening balance (119,399,050) (131,419,320)
+ Reversed in statement of profit or loss on incremental depreciation 10,846,284 12,020,270
+ Tax on revaluation surplus for the year (3,329,828) -
+ Closing balance (111,882,594) (119,399,050)
+ 1,501,575,566 1,496,231,115
+
+
+23.1 The surplus on revaluation of property, plant and equipment is not available for distribution to the
+ shareholders in accordance with section 241 of the Companies Act, 2017.
+
+
+
+
+ 64
+----
+NOTES TO THE FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED 30 JUNE 2026
+24 CONTINGENCIES AND COMMITMENTS
+24.1 Contingencies
+24.1.1 For contingencies relating to tax matters refer note 33 to the ﬁnancial statements.
+
+24.2 Commitments
+24.2.1 Letters of credit issued by Allied Bank Limited on behalf of the Company for import of raw materials and
+ acquisition of Fixed Assets, outstanding at the year end amounted to Rs. 12,304,947 (2025: Rs.
+ 45,181,734).The Letter of Credit is secured by way of lien over valid import documents.
+
+24.2.2 Letter of guarantee issued by Allied Bank Limited on behalf of the Company for the issuance of
+ performance bond to secure the contracts with different government and private entities outstanding at
+ the year end amounted to Rs. 7,500,000 (2025: Rs. 18,532,500). Letter of Guarantees are secured by 10%
+ cash margin, counter guarantee of Biafo Industries Limited for each LG and Hypothecation charge/
+ mortgage on property as under RF-1 facility.
+
+24.2.3 Letter of guarantee issued by Allied Bank Limited on behalf of the Company for the issuance of
+ performance bond to secure the contracts with export client outstanding at the year end amounted to
+ USD 210.705 (2025: 208,705). Letter of Guarantees are secured by counter guarantee of Biafo Industries
+ Limited for each LG and Hypothecation charge/ mortgage on property as under RF-1 facility.
+
+ 30 June 2026 30 Jun 2025
+ Note Rupees Rupees
+25 REVENUE - net
+
+ Local sales- gross 1,728,315,909 2,531,415,263
+ Sales tax (262,111,037) (385,416,512)
+
+ Local sales-net 1,466,204,872 2,145,998,751
+ Export sales 25.1 1,726,576,905 756,087,760
+
+ 3,192,781,777 2,902,086,511
+
+25.1 Export sales includes sales made through contracts with customers for Saindak, Dudder and Reko Diq
+ within Pakistan (2025: Saindak and Dudder) projects in Baluchistan, Pakistan which has been declared as
+ Export Processing Zone by the Government of Pakistan (Gop).
+
+25.1.1 This also include the export of services, which has been recognised in accordance with the applicable
+ revenue recognition requirements.
+
+25.1.2 Revenue from technical services is recognised over time as the Company satisﬁes its performance
+ obligations. Revenue is recognised based on the progress of services performed up to the reporting date.
+
+ 30 June 2026 30 Jun 2025
+ Rupees Rupees
+25.2 Disaggregation of revenue based on product categories:
+ Tovex water gel explosives 1,244,677,809 1,498,636,654
+ Powder explosives 1,063,637,942 749,919,246
+ Accessories 700,093,850 592,677,778
+ Other finished goods 97,513,613 60,852,833
+ Services 86,858,563 -
+ 3,192,781,777 2,902,086,511
+
+25.3 Disaggregation of revenue based on customer segmentation:
+ Cement sector 539,239,610 475,860,125
+ Oil and gas sector 389,979,673 1,008,319,183
+ Construction sector 302,993,297 392,480,450
+ Large projects 120,932,791 205,238,178
+ Export sector 1,726,576,905 756,087,760
+ Others 113,059,501 64,100,815
+ 3,192,781,777 2,902,086,511
+
+ 65
+----
+NOTES TO THE FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED 30 JUNE 2026
+
+
+33.6 The AdCIR, LTU, Islamabad had issued show cause notice u/s 122(5A) of the ITO'2001 and the
+ Company has duly responded to the notices and provided the details/documents requested.
+ However, the AdCIR, LTU, Islamabad had issued an order u/s 122(5A) of the ITO'2001 dated 27 June
+ 2020 wherein alleged tax demand of Rs. 340,682,982 has been determined.
+
+ The Assessing Ofﬁcer initiated appeal effect proceedings and the Company duly responded to the
+ notice and provided complete detail in this regard. However, the Assessing Ofﬁcer issued appeal
+ effect order with a tax demand aggregating to Rs. 32,352,443. The Company has ﬁled an appeal
+ before ATIR against the above referred order.
+
+ As per the appellate order dated October 25, 2025 issued by the ATIR on December 8, 2025, the
+ addbacks made earlier amounting to Rs. 98,264,881 were reduced to Rs. 12,367,838; whereas the
+ disallowances of expenses to the extent of Rs. 85,897,043 have been deleted.
+
+ Out of the remaining amount aggregating to Rs. 12,367,838, various addback amounting to Rs.
+ 1,974,013 were deleted; Rs. 1,635,252 were remanded back with the direction to re-examine the
+ record presented before the ATIR, whereas no decision was made on amounts aggregating to Rs.
+ 5,697,959. The disallowances to the extent of Rs. 3,060,614 were conﬁrmed since complete details
+ were not available/provided.
+
+33.7 The tax authority has issued letter on 17 June 2017 contending short fall of Rs. 61,401,195 in advance
+ tax paid by the Company for the Tax Year 2017. On writ petition ﬁled by the Company on 29 June
+ 2017, the Islamabad High Court on 3 July 2017 has granted stay against recovery of tax demand till
+ the next date of hearing. Based on tax consultant's advice management expects favorable
+ outcome in this regard.
+
+33.8 The DCIR, Islamabad had issued notice under Section 221(b) of the ITO 2001 for the tax year 2018. The
+ Company has duly responded to the notice and provided the details/documents requested.
+ However, the DCIR, has issued order u/s 221 on of the ITO’2001 and created an alleged tax demand
+ of Rs. 26.681 million. The Company had ﬁled an appeal against the above referred order. However,
+ upon transfer of case to CIR (Appeals V), Islamabad, the case had been heard wherein the learned
+ CIR (Appeals-V), Islamabad had accepted the stance of the Company and had annulled the order
+ in favor of the Company through order dated 31 May 2023.
+
+ The Tax Department has ﬁled an appeal before Appellate Tribunal Inland Revenue on 26 July 2023
+ against the Appellate Order of learned CIR (Appeals-V), Islamabad for which the matter is pending
+ for adjudication. Based on tax consultant's advice management expects favorable outcome in this
+ regard.
+
+33.9 The ACIR, LTO, Islamabad issued notice u/s 122(5A) of the ITO’2001 on 04 June 2025 against the
+ claim of exemption on income from mutual fund for tax year 2019. The Company has duly
+ responded to the notice and provided details/documents requested. However the reply was
+ ignored and the claim of taxes paid amounting to Rs. 7.031 million u/s 150 of the ITO’2001 was
+ disallowed resulting in reduction of the assessed refund.
+
+ The Company has ﬁled an appeal before CIR (Appeals-V), Islamabad on 02 July 2025 against the
+ above referred order. The case has recently been heard for Order. However, to date the Appellate
+ Order has not yet been issued. Based on tax consultant's advice management expects favorable
+ outcome in this regard.
+
+33.10 The ACIR, LTO, Islamabad had issued show cause notice on 12 Febuary 2025 u/s 122(5A) of the
+ ITO’2001. The Company has duly responded to the notice and provided details/documents
+ requested. However the ACIR, LTO, Islamabad had issued an order u/s 122(5A) of the ITO’2001 by
+ disallowing the deductions claimed u/s 60A & 60B of the ITO’2001 on account of WWF and WPPF
+ resulting in reduction of the assessed refund by Rs. 4.635 million.
+
+ The Company has ﬁled an appeal on 11 March 2025 before CIR (Appeals-V), Islamabad against the
+ above referred order. The case has recently been heard for Order. However, to date the Appellate
+ Order has not yet been issued. Based on tax consultant's advice management expects favorable
+ outcome in this regard.
+
+
+ 70
+----
+NOTES TO THE FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED 30 JUNE 2026
+
+36 RECONCILIATION OF MOVEMENTS OF LIABILITIES TO CASH FLOWS ARISING
+ FROM FINANCING ACTIVITIES Liabilities
+
+ Lease Long term loan Unpaid and Total
+ liabilities unclaimed
+ dividend
+ ---------------------------- (Rupees) -----------------------------
+
+ Balance at 01 July 2025 - 62,081,213 74,150,290 136,231,503
+
+ Changes from ﬁnancing cash ﬂows
+
+
+ Dividend paid - - (275,295,517) (275,295,517)
+
+ Repayment of loans and borrowings - (63,298,468) - (63,298,468)
+
+ Lease liability paid 16,193,154 - - 16,193,154
+
+ 16,193,154 (63,298,468) (275,295,517) (322,400,831)
+ Other changes
+ Dividend announced - - 278,296,128 278,296,128
+
+ Markup (paid) / accrued - (net) - 1,217,255 6,324,859 7,542,114
+
+ Balance at 30 June 2026 16,193,154 - 83,475,760 99,668,914
+
+
+ Balance at 01 July 2024 2,218,147 124,142,699 72,193,994 198,554,840
+ Changes from ﬁnancing cash ﬂows
+
+ Dividend paid - - (182,792,117) (182,792,117)
+
+ Repayment of loans and borrowings - (61,301,535) - (61,301,535)
+
+ Lease liability paid (2,218,147) - - (2,218,147)
+
+ (2,218,147) (61,301,535) (182,792,117) (246,311,799)
+
+ Other changes
+ Dividend announced - - 176,254,214 176,254,214
+
+ Markup (paid) / accrued - (net) - (759,951) 8,494,199 7,734,248
+
+ Balance at 30 June 2025 - 62,081,213 74,150,290 136,231,503
+
+
+37 REMUNERATION OF CHIEF EXECUTIVE OFFICER, DIRECTORS AND EXECUTIVES
+
+ Chief
+ Executive
+ Executive Executives Total
+ Directors
+ Ofﬁcer
+
+ 2026 ---------------------------- (Rupees) -----------------------------
+
+ Managerial remuneration 26,400,000 8,528,712 158,840,604 193,769,316
+ Employee beneﬁts - - 18,158,208 18,158,208
+ Bonus 2,200,000 710,726 13,236,717 16,147,443
+
+ Total 28,600,000 9,239,438 190,235,529 228,074,967
+
+ Number of persons 1 1 56
+
+ 2025
+ Managerial remuneration 21,200,000 27,479,432 164,799,492 213,478,924
+ Employee beneﬁts 390,000 - 20,908,032 21,298,032
+ Bonus 2,000,000 1,180,786 13,733,291 16,914,077
+
+ Total 23,590,000 28,660,218 199,440,815 251,691,033
+ Number of persons
+ 1 3 63
+
+
+
+ 72
+----
+NOTES TO THE FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED 30 JUNE 2026
+
+
+37.1 The aggregate amount charged in the ﬁnancial statements in respect of meeting fee paid to other
+ than Chief Executive Ofﬁcer and Executive Directors was Rs. 22,200,000 (2025: Rs. 12,870,000).
+
+37.2 Chief Executive Ofﬁcer, Executive Director, Chief Operating Ofﬁcer & Chief Financial Ofﬁcer are
+ provided with the Company maintained vehicles.
+
+
+37.3 Number of persons include those who worked part of the year.
+
+38 RELATED PARTIES
+ Following are the related parties with whom the Company had entered into transactions during the
+ year;
+
+ Sr. No. Name of related party Relationship Direct % holding in the
+ company
+
+ 1 Syeda Shahbano Abbas Director 12.918%
+ 2 Shirin Safdar Director 7.733%
+ 3 Ayesha Humayun Khan Director 4.534%
+ 4 Khwaja Ahmad Hosain Director 20.521%
+ 5 Ehsan Mani Director 0.397%
+ 6 Himayat Ullah Director 0.008%
+ 7 Anwar Moin CEO 0.006%
+ 8 M. Zafar Khan Director 0.002%
+ 9 Adnan Afridi Director 0.002%
+ 10 Yawar Ikram Director 0.002%
+ 11 Mirza Rehan Baig Director 0.002%
+
+
+
+38.1 Related party transactions and disclosures
+ Related parties comprise of associated undertakings, directors, key management personnel,
+ entities over which the directors are able to exercise inﬂuence, employees' provident fund and
+ gratuity fund. Transactions with related parties and balances outstanding at the year end are only
+ with directors of the company on the basis of their shareholding. Transactions with the related
+ parties are disclosed are as follows:
+ 30 June 2026 30 June 2025
+ Rupees Rupees
+
+
+ Dividend to non - executive directors 88,936,638 37,358,220
+
+ Other related parties
+
+ Remuneration including benefits and perquisites of
+
+ key management personnel 37,839,438 52,250,218
+
+ Dividend to key management personnel (Executive directors) 21,537,540 13,747,688
+ Contribution towards employees' provident fund 16,324,482 14,805,497
+ Contribution towards employees' gratuity fund 20,439,476 14,316,627
+ Disposal of vehicle to director at book value 1,699,435 -
+ Balances
+
+ Payable to Employees Provident Fund 2,662,005 2,532,046
+
+ Payable to Employees Gratuity Fund 39,383,699 33,801,105
+
+
+
+ 73
+----
+NOTES TO THE FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED 30 JUNE 2026
+
+
+ Non - derivative ﬁnancial assets
+
+ The fair value of non-derivative ﬁnancial assets is estimated as the present value of future cash
+ ﬂows, discounted at the market rate of interest at the reporting date. This fair value is determined
+ for disclosure purposes.
+
+ Non - derivative ﬁnancial liabilities
+
+ Fair value, which is determined for disclosure purposes, is calculated based on the present value of
+ future principal and interest cash ﬂows, discounted at the market rate of interest at the reporting
+ date.
+
+
+
+41 CAPACITY AND PRODUCTION
+ 2026 2025
+ Rated
+ Products Units production Actual production
+ capacity
+
+ Tovex water gel and powder explosives Kgs 6,000,000 4,238,475 4,119,845
+ Detonator - plain / electric Nos 9,000,000 1,713,770 792,593
+ Detonating cord Meters 2,500,000 879,810 856,116
+
+ The shortfall in production of certain products is due to the gap between market demand and the
+ available capacity.
+
+
+
+42 DISCLOSURE REQUIREMENTS FOR SHARIAH COMPLIANT COMPANIES
+
+ 30 June 2026 30 June 2025
+ Description Rupees Rupees
+
+ i) Loans / advances obtained as per Islamic mode 17,060,001 60,661,779
+
+ ii) Shariah compliant bank deposits / bank balances - -
+ iii) Profit earned from shariah compliant bank deposits / bank - -
+ balances
+ iv) Net revenue earned from a shariah compliant business
+ 3,192,781,777 2,902,086,511
+ segment
+ v) Gain/loss or dividend earned from shariah compliant - -
+ investments
+ vi) Exchange loss beared (760,910) (431,839)
+
+ vii) Markup paid on Islamic mode of financing - -
+
+ viii) Profits earned or interest paid on any conventional loan or
+ - -
+ advance:
+
+ For proﬁts earned on conventional investments and ﬁnance cost on conventional short-term running
+ ﬁnance facilities, refer notes 30 and 31 respectively.
+
+43 EMPLOYEES FUND
+ All the investments in collective investment schemes and debt securities out of provident fund trust
+ and contributory gratuity fund trust have been made in accordance with the provisions of section 218
+ of the Companies Act, 2017 and rules formulated for this purpose.
+
+
+
+
+ 82
+----
+PATTERN OF SHAREHOLDING
+ AS AT 30 JUNE 2026
+
+
+ NO. OF SHARE HOLDING TOTAL NUMBER
+ SHAREHOLDERS FROM TO OF SHARES HELD
+
+ 961 1 100 33,272
+ 788 101 500 242,890
+ 383 501 1,000 311,543
+ 767 1,001 5,000 1,829,283
+ 153 5,001 10,000 1,115,845
+ 48 10,001 15,000 574,883
+ 27 15,001 20,000 465,972
+ 18 20,001 25,000 410,463
+ 14 25,001 30,000 384,986
+ 6 30,001 35,000 201,253
+ 9 35,001 40,000 336,514
+ 6 40,001 45,000 264,101
+ 3 45,001 50,000 147,100
+ 5 50,001 55,000 271,015
+ 2 55,001 60,000 116,847
+ 3 60,001 65,000 185,821
+ 2 65,001 70,000 138,931
+ 2 70,001 75,000 144,310
+ 1 75,001 80,000 80,000
+ 1 80,001 85,000 82,498
+ 1 85,001 90,000 86,261
+ 2 90,001 95,000 188,600
+ 2 95,001 100,000 200,000
+ 1 100,001 105,000 100,218
+ 1 105,001 110,000 105,125
+ 2 125,001 130,000 257,000
+ 1 130,001 135,000 133,922
+ 1 145,001 150,000 150,000
+ 1 180,001 185,000 184,369
+ 1 190,001 195,000 191,301
+ 1 195,001 200,000 200,000
+ 1 215,001 220,000 219,607
+ 1 220,001 225,000 225,000
+ 1 295,001 300,000 296,875
+ 1 360,001 365,000 362,353
+ 1 385,001 390,000 387,630
+ 1 470,001 475,000 470,505
+ 1 745,001 750,000 750,000
+ 1 940,001 945,000 942,614
+ 1 1,015,001 1,020,000 1,018,323
+ 1 1,090,001 1,095,000 1,093,750
+ 1 2,100,001 2,105,000 2,102,834
+ 1 2,140,001 2,145,000 2,142,028
+ 1 2,150,001 2,155,000 2,150,838
+ 1 3,585,001 3,590,000 3,586,633
+ 1 9,515,001 9,520,000 9,517,963
+ 1 11,980,001 11,985,000 11,981,412
+ 3,229 46,382,688
+
+ NUMBERS OF NUMBERS OF
+SHAREHOLDER'S CATEGORY PERCENTAGE
+ SHAREHOLDERS SHARE HELD
+
+INDIVIDUALS 3,187 44,268,824 95.44%
+JOINT STOCK COMPANIES 29 425,248 0.92%
+INSURANCE COMPANIES 2 1,072,614 2.31%
+MODARABA AND MUUTAL FUNDS 8 212,866 0.46%
+OTHERS 3 403,136 0.87%
+ 3,229 46,382,688 100.00%
+
+
+
+ 85
+----
+PATTERN OF SHAREHOLDING
+ AS AT 30 JUNE 2026
+
+
+ CATEGORIES OF SHAREHOLDERS NUMBER SHARES HELD % AGE
+
+
+ Directors, CEO & their Spouse and Minor Children
+ Khwaja Ahmad Hosain 1 9,517,963 20.521
+ Syeda Shahbano Abbas 1 5,991,787 12.918
+ Shireen Safdar 1 3,586,633 7.733
+ Ayesha Humayun Khan 1 2,102,834 4.534
+ Ehsan Mani 1 184,369 0.397
+ Riffat Moin 1 15,770 0.034
+ Himayat Ullah 1 3,500 0.008
+ Anwar Moin 1 2,957 0.006
+ Muhammad Zafar Khan 1 1,000 0.002
+ Adnan Afridi 1 1,000 0.002
+ Yawar Ikram 1 1,000 0.002
+ Mirza Rehan Baig 1 1,000 0.002
+
+
+ Banks, Development Finance Institutions, Non Banking Finance
+ Institutions, Insurance Companies, & Modarbas 35 1,943,498 4.190
+ Mutual Funds:
+ CDC - Trustee HBL Islamic Stock Fund 1 86,261 0.186
+ CDC - Trustee HBL Islamic Asset Allocation Fund 1 39,876 0.086
+ CDC - Trustee HBLl Ipf Equity Sub Fund 1 35,359 0.076
+ CDC - Trustee UBL Retirement Savings Fund - Equity Sub Fund 1 5,445 0.012
+ CDC - Trustee AKD Opportunity Fund 1 2,950 0.006
+ CDC - Trustee Alfalah GHP Stock Fund 1 308 0.001
+ CDC - Trustee Pakistan Pension Fund - Equity Sub Fund 1 167 0.000
+
+ Other Individuals 3,174 16,869,386 36,370
+ Shareholders holding 5% or more shares in the Company:
+ Syeda Shahnoor Abbas 1 5,989,625 12.913
+
+
+
+
+ TOTAL 3,229 46,382,688 100.00
+
+Details of transactions in the shares by the Director, CEO, CFO, Company Secretary and their Spouses and minor children:
+
+ Shares Purchased / Shares Sold /
+ Gift In Gift Out
+
+ Khwaja Ahmad Hosain 8,969,805 -
+ Adnan Afridi 500 -
+
+
+
+
+ 86

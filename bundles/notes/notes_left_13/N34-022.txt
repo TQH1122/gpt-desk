@@ -1,0 +1,715 @@
+Label: N34-022
+Company: Altern Energy Limited
+Report year (YEAR): 2024
+
+ALTERN ENERGY LIMITED
+
+UNCONSOLIDATED STATEMENT OF FINANCIAL POSITION
+AS AT JUNE 30, 2024
+ 2024 2023
+ASSETS Note (Rupees in thousand)
+
+NON-CURRENT ASSETS
+Property, plant and equipment 5 352,356 368,058
+Intangible assets 6 298 783
+Long term investment 7 3,204,510 3,204,510
+Long term security deposits 8 175 175
+ 3,557,339 3,573,526
+CURRENT ASSETS
+Stores and spares 9 39,892 38,928
+Trade debts - secured 10 8,533 77,003
+Advances, prepayments and other receivables 11 83,041 72,228
+Short term investments 12 187,823 207,886
+Bank balances 13 10,381 10,722
+ 329,670 406,767
+TOTAL ASSETS 3,887,009 3,980,293
+
+EQUITY AND LIABILITIES
+SHARE CAPITAL AND RESERVES
+Authorised share capital
+400,000,000 (2023: 400,000,000)
+ ordinary shares of Rs 10 each 4,000,000 4,000,000
+
+Issued, subscribed and paid up share capital
+363,380,000 (2023: 363,380,000)
+ ordinary shares of Rs 10 each 14 3,633,800 3,633,800
+Capital reserve: Share premium 15 41,660 41,660
+Revenue reserve: Un-appropriated profits 73,828 261,597
+Total equity 3,749,288 3,937,057
+NON-CURRENT LIABILITIES
+Employee benefit obligations 16 9,554 7,813
+CURRENT LIABILITIES
+Trade and other payables 17 22,304 19,510
+Accrued markup on short term borrowings - 10
+Short term borrowings from banking company - secured 18 - 1,165
+Dividend payable 19 88,306 -
+Unclaimed dividend 6,264 5,414
+Provision for taxation 11,293 9,324
+ 128,167 35,423
+
+CONTINGENCIES AND COMMITMENTS 20
+
+ 3,887,009 3,980,293
+
+The annexed notes 1 to 36 form an integral part of these unconsolidated financial statements.
+
+
+
+
+Chief Executive Chief Financial Officer Director
+
+ANNUAL REPORT 2024 32
+----
+ALTERN ENERGY LIMITED
+
+6.1 The amortisation charge for the year has been allocated to administrative expenses.
+
+6.2 ERP system has been implemented by Descon Corporation (Private) Limited, a related party on the basis of
+ common directorship under a Service Level Agreement with the Company.
+
+6.3 The cost of fully amortised intangible assets which are still in use as at June 30, 2024 is Rs 8.395 million (2023:
+ Rs 7.565 million).
+ 2024 2023
+7. LONG TERM INVESTMENT Note (Rupees in thousand)
+
+ Subsidiary - unquoted:
+ Power Management Company (Private) Limited ('PMCL')
+ 320,451,000 (2023: 320,451,000) fully paid ordinary shares
+ of Rs 10 each [Equity held 100% (2023: 100%)] - Cost 7.1 3,204,510 3,204,510
+
+7.1 The Company directly holds 100% shares in its wholly owned subsidiary, PMCL. PMCL is a private company
+ limited by shares incorporated in Pakistan to invest, manage, operate, run, own and build power projects. The
+ investment in PMCL is accounted for using cost method in the unconsolidated financial statements of the
+ Company. PMCL, in turn, directly holds 59.98% (2023: 59.98%) shares in Rousch (Pakistan) Power Limited
+ ('RPPL'). RPPL is an unlisted public company limited by shares incorporated in Pakistan to generate and supply
+ electricity to CPPA from its combined cycle thermal power plant having a gross (ISO) capacity of 450 Mega
+ Watts, located near Sidhnai Barrage, Abdul Hakim town, District Khanewal, Punjab.
+
+8. This majorly represents security deposits with IESCO against service charges. These have not been carried at
+ amortised cost as the effect of discounting is not considered material.
+
+ 2024 2023
+ Note (Rupees in thousand)
+9 STORES AND SPARES
+ Stores - 127
+ Spares 69,893 68,802
+ 69,893 68,929
+ Provision for write-down 9.2 (30,001) (30,001)
+ 39,892 38,928
+
+9.1 Stores and spares include items which may result in fixed capital expenditure but are not distinguishable.
+9.2 There has been no movement in the provision for impairment in the current and prior year.
+
+10 TRADE DEBTS - SECURED
+ Considered good 10.1 8,533 77,003
+ Considered doubtful 13,674 13,674
+ 22,207 90,677
+ Provision for impairment 10.2 (13,674) (13,674)
+ 8,533 77,003
+
+
+10.1 These represent trade receivables from CPPA and are secured by a guarantee from the Government of Pakistan
+ under the IA. These are interest free, however, a delayed payment mark-up of reverse repo rate of State Bank of
+ Pakistan plus 2% per annum is charged in case the amounts are not paid within due dates. The rate of delayed
+ payment mark-up charged during the year on outstanding amounts was nil (2023: nil).
+
+10.2 There has been no movement in the provision for impairment in the current and prior year.
+
+
+
+
+ANNUAL REPORT 2024 54
+----
+ALTERN ENERGY LIMITED
+
+ 2024 2023
+ Note (Rupees in thousand)
+11 ADVANCES, PREPAYMENTS AND OTHER RECEIVABLES
+ Advances:
+ - To suppliers 2,815 1,138
+ - To employees against expenses 184 100
+ Balances with statutory authorities:
+ - Sales tax receivable 35,099 25,344
+ - Receivable against Workers' Welfare Fund ('WWF') 11.1 38,369 38,369
+ 73,468 63,713
+ Recoverable from CPPA for pass through item:
+ - Receivable against Punjab Workers' Welfare Fund 11.2 - -
+ Prepayments 11.3 6,574 7,277
+ 83,041 72,228
+
+
+11.1 This includes WWF contribution amounting to Rs 37.229 million (2023: Rs 37.229 million) based on
+ accounting profit for tax year 2014 paid under protest after demand by taxation authorities. Since the provisions
+ of WWF were not applicable to the Company in the light of Supreme Court's decision, CPPA has not
+ acknowledged this amount as a valid pass through item under the PPA. Therefore, the Company has filed for a
+ refund from the taxation authorities. The Company has not made any provision against the recoverable amount
+ as the management is confident that the ultimate outcome of the matter would be in favour of the Company, inter
+ alia on the basis of the advice of the tax consultant and the relevant law and facts.
+
+ 2024 2023
+ Note (Rupees in thousand)
+11.2 Punjab Workers' Welfare Fund
+ Opening balance - 166,596
+ Reversal during the year 17.2 - (166,596)
+ Closing balance - -
+
+
+
+11.3 This includes prepayment in respect of ERP annual support services cost made to Descon Corporation (Private)
+ Limited, a related party on the basis of common directorship, aggregating to Rs 0.829 million (2023: Rs 0.579
+ million).
+
+12 This represents investment in units of mutual funds of NBP Fund Management Limited that is classified as fair
+ value through profit or loss.
+
+
+13 BANK BALANCES
+ Cash at bank:
+ - On savings accounts 13.1 460 394
+ - On current accounts 9,921 10,328
+ 10,381 10,722
+
+
+13.1 These carry markup at the rates ranging from 20.5% to 23.41% per annum (2023: 12.25% to 19.50%
+ per annum).
+
+
+
+
+ 55 ANNUAL REPORT 2024
+----
+ALTERN ENERGY LIMITED
+
+ Name Relationship Percentage of shareholding
+ of the Company
+ DEL Power (Private) Limited Holding Company 58.18%
+ DEL Processing (Private) Limited Ultimate Parent Nil
+ Power Management Company
+ (Private) Limited Subsidiary Nil
+ Rousch (Pakistan) Power Limited Subsidiary Nil
+ Descon Engineering Limited Common directorship Nil
+ Descon Power Solutions (Private) Limited Common directorship Nil
+ Descon Corporation (Private) Limited Common directorship Nil
+ Inspectest (Private) Limited Common directorship Nil
+ Saudi Arabian Construction &
+ Repair Company Limited Other related party 17.05%
+ Crescent Steel and Allied Products Limited Other related party 16.69%
+ Descon Holdings (Private) Limited Group company 0.00826%
+ Mr. Faisal Dawood Director 0.00619%
+ Mrs. Mehreen Dawood Director 0.000138%
+ Mr. Farooq Nazir Director 0.000138%
+ Mrs. Aliya Saaeda Khan Director 0.000138%
+ Mr. Shah Muhammad Chaudhry Director 0.000138%
+ Mr. Salih Merghani Director Nil
+ Mr. Syed Rizwan Ali Shah Director 0.000138%
+ Mr. Umer Shehzad Sheikh Chief Executive Nil
+
+30. REMUNERATION OF CHIEF EXECUTIVE, DIRECTORS AND EXECUTIVES
+
+30.1 The aggregate amounts charged in these unconsolidated financial statements for remuneration and certain
+ benefits to the Directors and Chief Executive are as follows. There is no executive of the Company. The
+ following are also the key management personnel of the Company.
+
+ Chief Executive Non-executive director
+ 2024 2023 2024 2023
+ (Rupees in thousand) (Rupees in thousand)
+
+ Managerial remuneration 5,162 4,488 - -
+ Bonus 416 378 - -
+ Gratuity 1,475 360 - -
+ Accumulating compensated absences 46 28 - -
+ Reimbursement of personal medical expenses 254 1,568 - -
+ Car allowance 854 854 - -
+ House rent, utilities and allowances 573 499 - -
+ Meeting fee - note 30.2 - - 2,725 1,625
+ 8,780 8,175 2,725 1,625
+
+ Number of person(s) 1 1 2 2
+
+30.2 During the year, the Company paid meeting fee amounting to Rs 2.725 million (2023: Rs 1.625 million) to
+ its non-executive (independent) directors. The total number of non-executive directors is 7 (2023: 7).
+
+31. NUMBER OF EMPLOYEES 2024 2023
+
+ Total number of employees as at June 30 5 5
+
+ Average number of employees during the year 5 5
+
+
+ 65 ANNUAL REPORT 2024
+----
+ALTERN ENERGY LIMITED
+
+ALTERN ENERGY LIMITED AND ITS SUBSIDIARIES
+CONSOLIDATED STATEMENT OF FINANCIAL POSITION
+AS AT JUNE 30, 2024 2024 2023
+ Note (Rupees in thousand)
+ASSETS
+
+NON-CURRENT ASSETS
+Property, plant and equipment 5 10,478,373 11,967,896
+Intangible assets 6 9,784 13,248
+Long term security deposits 608 707
+Long term loans to employees - secured 7 1,988 1,134
+ 10,490,753 11,982,985
+CURRENT ASSETS
+Stores, spares and loose tools 8 736,184 690,335
+Inventory of fuel oil 441,988 444,916
+Trade debts - secured 9 14,229,704 15,324,789
+Loans, advances, prepayments
+ and other receivables 10 2,285,925 1,983,825
+Short term investments 11 3,434,002 1,421,811
+Bank balances 12 552,078 1,776,352
+ 21,679,881 21,642,028
+ 32,170,634 33,625,013
+EQUITY AND LIABILITIES
+
+SHARE CAPITAL AND RESERVES
+Authorised share capital
+400,000,000 (2023: 400,000,000)
+ ordinary shares of Rs 10 each 4,000,000 4,000,000
+
+Issued, subscribed and paid up share capital
+363,380,000 (2023: 363,380,000)
+ ordinary shares of Rs 10 each 13 3,633,800 3,633,800
+Capital reserve: Share premium 14 41,660 41,660
+Revenue reserve: Un-appropriated profits 12,918,847 14,355,636
+Attributable to owners of the Parent Company 16,594,307 18,031,096
+
+Non-controlling interests 11,200,008 12,426,921
+Total equity 27,794,315 30,458,017
+
+NON-CURRENT LIABILITIES
+Employee benefit obligations 15 15,836 16,171
+Deferred taxation 16 1,024,431 1,162,357
+ 1,040,267 1,178,528
+CURRENT LIABILITIES
+Trade and other payables 17 554,289 1,838,069
+Unclaimed dividends 6,264 5,414
+Short term borrowings from banking companies - secured 18 - 1,165
+Accrued markup on short term borrowings - secured 822 34,998
+Dividends Payable 19 2,756,986 -
+Provision for taxation 17,691 108,822
+ 3,336,052 1,988,468
+CONTINGENCIES AND COMMITMENTS 20
+
+ 32,170,634 33,625,013
+
+The annexed notes 1 to 39 form an integral part of these consolidated financial statements.
+
+
+
+
+Chief Executive Chief Financial Officer Director
+
+ 77 ANNUAL REPORT 2024
+----
+ALTERN ENERGY LIMITED
+
+8.1 Stores and spares include items which may result in fixed capital expenditure but are not distinguishable.
+
+8.2 All the stores, spares and loose tools of RPPL are held and managed by Descon Power Solutions (Private)
+ Limited, a related party (due to common directorship), the Operation and Maintenance (O&M) contractor of
+ RPPL for smooth and uninterrupted operation and maintenance of RPPL's plant as per the terms of O&M
+ Agreement dated July 27, 2017.
+ 2024 2023
+9 TRADE DEBTS - SECURED Note (Rupees in thousand)
+ Considered good 9.1 14,229,704 15,324,789
+
+ Considered doubtful 9.2 952,557 201,686
+ Provision for impairment 9.3 (952,557) (201,686)
+
+ 14,229,704 15,324,789
+
+9.1 These represent trade receivables from CPPA and are considered good. These are secured by a guarantee from
+ the GoP under the IA and are in the normal course of business and interest free, however, a delayed payment
+ mark-up at the rate of one month Karachi Inter Bank Offered Rate ('KIBOR')/Reverse Repo discount rate of
+ State Bank of Pakistan plus 2% per annum is charged in case the amounts are not paid within due dates. The rate
+ of delayed payment mark-up charged during the year on outstanding amounts ranges from 19.52% to 25.00%
+ (2023: 12.00% to 25.00%) per annum. Trade debts include unbilled amounts of Rs 1,436.451 million (2023: Rs
+ 1,143.647 million).
+
+9.2 Included in trade debts is an aggregate amount of Rs 5,549.279 million (2023: Rs 5,549.279 million) and Rs nil
+ (2023: Rs 750.871 million) relating to capacity revenue of RPPL and delayed payment markup accrued thereon
+ respectively not acknowledged by CPPA.
+
+ Of this disputed capacity revenue, the amount of Rs 247.695 million (2023: Rs 247.695 million) has not been
+ acknowledged by CPPA on the pretext that no gas was available during the period from December 19, 2019 to
+ January 31, 2020 and hence, this period should be treated as an OFME by the RPPL. The management is of the
+ view that CPPA’s contention is not justified as the plant could not be operated during this period due to technical
+ start-up limits under the PPA being exceeded and as such this has no relevance with gas availability.
+
+ While the remaining amount of Rs 5,301.584 million (2023: Rs 5,301.584 million) relating to capacity invoices
+ is disputed by CPPA for certain days in the months from April 2022 to June 2023 on a similar pretext that gas was
+ not available and hence, this period should also be treated as an OFME by RPPL. However, the management is
+ of the view that CPPA’s claim is not justified as the plant was technically available and RLNG was not allocated
+ to it by SNGPL due to intervention of National Power Control Centre ('NPCC') which is not a party to the
+ Interim RLNG Supply Agreement ('IGSA') and Payment Procedure. The GoP is under an obligation to ensure
+ that its entities act in good faith and prevent a situation where a party to the Agreement is treated unfairly.
+ Whereas, in this case, the Governmental Entities issued despatch instructions but then did not allocate RLNG to
+ RPPL and deprived it of its rightful entitlement to Capacity Payments under the PPA which is against the spirit
+ of the Agreements as well as a non-compliance with the GoP’s obligation to act in good faith. Furthermore, as
+ stated in note 1.4, under the amended IA, RPPL has been provided an assurance by the GoP that RPPL will be
+ provided gas post August 2015, in preference to the new power projects commissioned after RPPL. This
+ obligation has also not been fulfilled by the GoP.
+
+ Currently, RPPL is in discussions with the Governmental Entities on this matter. Based on the legal opinions
+ obtained by RPPL including an opinion from English Law Counsels, the management believes that RPPL has
+ meritorious grounds to succeed if it were to invoke the Arbitration proceedings under the IGSA and/or under the
+ PPA as well as the IA. Consequently, no provision for the disputed amounts has been recognised in these
+ financial statements as the management believes that these matters will eventually be resolved in RPPL’s favour
+ and these amounts will be recovered by RPPL.
+
+
+
+
+ANNUAL REPORT 2024 104
+----
+ALTERN ENERGY LIMITED
+
+9.3 The reconciliation of provision for impairment is as follows:
+ 2024 2023
+ Note (Rupees in thousand)
+ Opening balance (201,686) (193,255)
+ Provision recognized during the year - net 9.4 & 23 (750,871) (8,431)
+ (952,557) (201,686)
+
+
+9.4 This relates to delayed payment markup accrued on trade debts as disclosed in note 9.2. This amount has been
+ provided for on the basis that it might not be recoverable as can be established from the past trend that the
+ delayed payment mark-up on disputed invoices is not acknowledged by the off-taker.
+
+ 2024 2023
+10 LOANS, ADVANCES, PREPAYMENTS AND (Rupees in thousand)
+ OTHER RECEIVABLES
+
+ Advances
+ - To suppliers 10.1 110,222 7,397
+ - To employees 2,151 480
+ Balances with statutory authorities:
+ - Sales Tax receivable 10.2 1,412,327 1,159,863
+ - Receivable against Workers' Welfare Fund (WWF) 10.3 & 10.4 122,717 122,717
+ Claims receivable from CPPA as pass through items:
+ - Workers' Profit Participation Fund 10.5 288,959 370,421
+ - Punjab Workers' Welfare Fund 10.6 115,528 148,113
+ Prepayments 10.7 150,795 125,744
+ Other receivables 10.8 82,311 48,408
+ Current portion of long term loan to employees - secured 7 915 682
+ 2,285,925 1,983,825
+
+10.1 This includes advances amounting to Rs. 48.03 million (2023: Rs nil) and Rs. 1.316 million (2023: Rs nil) to
+ Siemens Pakistan Engineering Company Limited, a related party by virtue of being a group company and
+ Descon Engineering Limited, a related party by virtue of common directorship, respectively. Advances to
+ employees are in the normal course of business.
+
+10.2 In September 2021, the taxation officer rejected the Group's sales tax refund application of Rs 202.870 million
+ on the pretext of apportionment of the input tax claim to capacity purchase price which is not subject to sales tax,
+ similar to the matters disclosed in note 20.1.10 to these financial statements. The Group filed an appeal against
+ the decision of the taxation officer before the Commissioner Inland Revenue - Appeals ['CIR(A)'] which was
+ rejected through an order issued in February 2022. The Group had filed an appeal before the Appellate Tribunal
+ Inland Revenue ('ATIR') against the order of the CIR(A) in November 2022, which is not scheduled for hearing
+ yet.
+
+
+
+
+ 105 ANNUAL REPORT 2024
+----
+ALTERN ENERGY LIMITED
+
+18.2 Letter of Credit & Bank Guarantee
+
+ The main facilities for opening letters of credit aggregate to Rs. 100 million (2023: Rs. 100 million) and letter of
+ guarantee aggregate to Rs. 1,050 million (2023: Rs 1,050 million). The amount utilised as at June 30, 2024, for
+ letters of credit was Nil (2023: Nil) and for letters of guarantee was Rs. 532.68 million (2023: Rs 532.68
+ million). The aggregate facilities for opening letters of credit and guarantee are secured against first
+ hypothecation charge over present and future current assets of the Group, cross corporate guarantee issued by
+ Descon Engineering Limited, a related party and assignment of present and future Energy Purchase Price
+ receivables to the lenders.
+
+18.3 Standby Letter of Credit
+
+ The facility for standby letter of credit from a commercial bank amounts to Rs 5,000 million (2023: Rs 5,000
+ million). The amount utilised as at June 30, 2024 was Rs 4,981 million (2023: Rs 4,981 million). The facility is
+ secured against first ranking pari passu charge over fixed assets except land and building by way of
+ hypothecation and assignment of RPPL’s EPP receivables in favour of the lender.
+
+19 DIVIDEND PAYABLE
+
+ This includes dividend payable to the following related parties, pending approval from the State Bank of
+ Pakistan.
+ 2024 2023
+ (Rupee in thousand)
+ Siemens Project Ventures GmbH 2,241,959 -
+ Saudi Arabian Construction & Repair Company Limited 88,306 -
+ 2,330,265 -
+
+20. CONTINGENCIES AND COMMITMENTS 2024 2023
+ (Rupees in thousand)
+20.1 Contingencies
+
+20.1.1 In financial year 2014, the taxation authorities issued a show cause notice
+ for Rs 157 million on account of input sales tax alleged to be wrongly
+ claimed for the tax periods July 2009 to June 2013. The tax department is of
+ the view that input tax paid by the Group should be split among taxable and
+ non-taxable supplies. The Group based on a legal advice, is of the view that
+ component of capacity revenue is not considered value of supply and rule
+ of apportionment is not applicable in case of Independent Power Producers
+ ('IPPs') for the reason that the ultimate product is electrical energy, which is
+ taxable. The Group submitted reply in respect of the show cause notice,
+ which was rejected by the taxation authorities and a demand for the above
+ mentioned amount was raised. Aggrieved by this order, the Group
+ preferred an appeal before the Commissioner Inland Revenue (Appeals)
+ ['CIR(A)'], wherein relief sought was not provided. Consequently, Group
+ filed an appeal with Appellate Tribunal Inland revenue ('ATIR') against the
+ demand which was also rejected. The Group preferred an appeal before the
+ Lahore High Court ('LHC') which granted stay to the Group after payment
+ of Rs 10.12 million against the total demand of Rs 157 million. The LHC
+ vide its judgement dated October 31, 2016 decided the case in favour of the
+ Group and the deposit amounting to Rs 10.2 million was refunded to the
+ Group. The tax department has challenged the decision of the LHC before
+ Supreme Court of Pakistan on February 4, 2017 and has also preferred an
+ intra court appeal in LHC against such order which are pending
+ adjudication. Since, the case has already been decided in Group's favour on
+ merits by LHC, no provision for this amount has been made in these
+ consolidated financial statements, inter alia on the basis of the advice of the
+ Group's legal counsel. 157,000 157,000
+
+
+ 113 ANNUAL REPORT 2024
+----
+ALTERN ENERGY LIMITED
+
+ 2024 2023
+ (Rupee in thousand)
+20.1.20 The Group has issued following guarantees in favour of:
+ i) Bank guarantees have been issued in favour of the Director, Excise and Taxation, Karachi. 41,842 41,835
+ ii) Bank guarantee has been issued to Collector of Customs. 5,519 2,760
+ iii) Standby letter of credit issued in favour of SNGPL against gas supply. 4,981,492 4,981,492
+ iv) A banking company has issued a bank guarantee on behalf of the Group in favour of
+ SNGPL as a security to cover natural gas/RLNG supply for which payments are made in
+ arrears. The guarantee is due to expire on June 30, 2024 and is renewable. 532,680 532,680
+ v) A bank guarantee favouring Pakistan State Oil Company Limited ('PSO') against fuel
+ supply. 1,200 690
+
+
+20.2 Commitments
+
+i) RPPL has an agreement with Descon Power Solutions (Private) Limited, a related party on the basis of common
+ directorship, for the Operations and Maintenance ('O & M') of the power plant for a period of eight years from
+ the agreement date i.e. July 1, 2017 up till June 30, 2025 as per terms of the O & M Agreement dated July 27,
+ 2017. Under the terms of above mentioned O & M Agreement, RPPL is required to pay a monthly fixed O & M
+ fee which shall be adjusted annually to account for the effect of inflation on the basis of indexation mechanism
+ mentioned in the O & M Agreement.
+
+ii) RPPL has a Long Term Maintenance Service Agreement ('LTMSA') with Siemens Open Consortium consisting
+ of Siemens Gas and Power Gmbh & Co. KG (previously Siemens AG) and Siemens Pakistan Engineering
+ Company Limited starting from the agreement date i.e. June 29, 2017. All the rights, obligations and liabilities
+ were transferred from Siemens AG to Siemens Gas and Power GmbH & Co. KG through Novation Agreement
+ dated April 20, 2020. This agreement shall end for each gas turbine upon completion of the earlier of 110,000
+ equivalent operating hours ('EOHS') on each gas turbine or eight scheduled outages of each gas turbine,
+ whichever is later, and May 31, 2027.
+
+ Under the terms of above mentioned LTMSA, RPPL is required to pay a monthly fixed fee which shall be
+ adjusted annually to account for the effect of inflation on the basis of indexation mechanism mentioned in the
+ LTMSA. Furthermore, RPPL is also required to make a fixed annual payment under the above referred
+ agreement.
+ 2024 2023
+21 REVENUE Note (Rupees in thousand)
+ Energy purchase price - gross 350,061 6,306,534
+ Sales tax (53,399) (951,296)
+ Energy purchase price - net 296,662 5,355,238
+
+ Capacity purchase price 21.1 8,213,456 9,094,263
+ Delayed payment markup 21.2 1,092,346 2,412,505
+ 9,602,464 16,862,006
+
+21.1 This includes disputed revenue amounting to Rs. nil (2023: Rs. 4,462.950 million) relating to capacity purchase
+ price as referred to in note 9.2.
+
+21.2 This includes disputed revenue amounting to Rs. nil (2023: Rs. 736.384 million). During the year, no delayed
+ payment mark-up has been accrued on trade debts not acknowledged by the off-taker, as disclosed in note 9.2,
+ on the premise that its recoverability is highly susceptible due to factors outside the Group's influence. It will be
+ recognized if and when acknowledged by the off-taker.
+
+
+
+ANNUAL REPORT 2024 120
+----
+ALTERN ENERGY LIMITED
+
+ 2024 2023
+Relationship with the Group
+ Natue of transactions (Rupees in thousand)
+Companies
+(i) Holding Company
+DEL Power (Private) Limited Dividends paid 2,434,501 -
+
+(ii) Other related parties
+On the basis of common directorship
+
+Descon Engineering Limited Supply of spares and services 32,076 15,008
+ Common costs charged to the Group 5,349 3,981
+
+Descon Power Solutions (Private) Limited Operations & maintenance contractor's
+ fee 645,268 574,910
+ Purchase of spare parts 2,348 3,416
+ Common costs charged to the Group 1,038 941
+
+Descon Corporation (Private) Limited Supply of spares and services 68,653 47,974
+ Common costs charged to the Group 1,834 1,795
+ Building rent 647 862
+
+Inspectest (Private) Limited Services rendered - 798
+
+Descon Holdings (Private) LImited Dividends paid 342 -
+
+Other related parties
+
+Crescent Steel & Allied Products Limited Dividends paid 698,619 -
+
+Siemens (Pakistan) Engineering Company Purchase of goods and services 64,979 -
+Limited Long term maintenance services 8,339 45,332
+
+(iii) Key management personnel - note 34.2 Short term employee benefits 7,259 7,787
+ Post employment benefits 1,521 388
+ Director's meeting fee 2,725 1,625
+ Dividends paid 2,889 -
+
+
+
+34.1 All transactions with related parties have been carried out on mutually agreed terms and conditions. There are
+ no transactions with key management personnel other than under the terms of employment.
+
+34.2 This represents remuneration of Chief Executive and certain benefits paid to non-executive Directors disclosed
+ in note 30.1 to these consolidated financial statements and dividend paid to a non-executive Director.
+
+34.3 The related parties with whom the Group had entered into transactions or had arrangements/agreements in place
+ along with their basis of relationship with the Group and percentage of shareholding in the Parent Company are
+ as follows:
+
+
+
+
+ 133 ANNUAL REPORT 2024
+----
+ALTERN ENERGY LIMITED
+
+ Percentage of shareholding
+ Name Relationship
+ of the Parent Company
+
+ DEL Power (Private) Limited Holding Company 58.18%
+ DEL Processing (Private) Limited Ultimate Parent Nil
+ Descon Engineering Limited Common directorship Nil
+ Descon Power Solutions (Private) Limited Common directorship Nil
+ Descon Corporation (Private) Limited Common directorship Nil
+ Inspectest (Private) Limited Common directorship Nil
+ Saudi Arabian Construction &
+ Repair Company Limited Other related party 17.05%
+ Crescent Steel and Allied Products Limited Other related party 16.69%
+ Descon Holdings (Private) Limited Group company 0.008260%
+ Mr. Faisal Dawood Director 0.006190%
+ Mrs. Mehreen Dawood Director 0.000138%
+ Mr. Farooq Nazir Director 0.000138%
+ Mrs. Aliya Saaeda Khan Director 0.000138%
+ Mr. Shah Muhammad Chaudhry Director 0.000138%
+ Mr. Salih Merghani Director Nil
+ Mr. Syed Rizwan Ali Shah Director 0.000138%
+ Mr. Umer Shehzad Sheikh Chief Executive Nil
+
+35 PLANT CAPACITY AND ACTUAL GENERATION 2024 2023
+ Installed capacity (MWh) 3,710,356 3,710,356
+
+ Practical maximum output (MWh) 3,256,318 3,256,318
+
+ Actual energy delivered (MWh) 9,710 179,000
+
+
+ Practical maximum output for the power plant is computed taking into account all the scheduled outages and
+ OFME days. Actual output is dependent on the load demanded by CPPA, the plant availability and mean-site
+ conditions.
+ 2024 2023
+36 EARNINGS PER SHARE - BASIC AND DILUTED
+36.1 Earnings per share - Basic
+ Profit for the year attributable to
+ Owners of the Parent Company (Rupees in thousand) 3,085,244 4,279,794
+ Weighted average ordinary shares (Number) 363,380,000 363,380,000
+ Earnings per share (Rupees) 8.49 11.78
+
+
+36.2 Earnings per share - Diluted
+
+ A diluted earnings per share has not been presented as the Group does not have any convertible instruments in
+ issue as at June 30, 2024 and June 30, 2023 which would have any effect on the earnings per share if the option to
+ convert is exercised.
+
+
+
+
+ANNUAL REPORT 2024 134
+----
+ALTERN ENERGY LIMITED
+
+ Categories of Shareholding required under Code of Corporate Governance (CCG)
+ As on June 30, 2024
+ S. No. NAME HOLDING % AGE
+ DIRECTORS, CEO THEIR SPOUSE AND MINOR CHILDREN
+ 1 MR. FAISAL DAWOOD (CDC) 22,500 0.0062
+ 2 MR. FAROOQ NAZIR (CDC) 500 0.0001
+ 3 MR. SHAH MUHAMMAD CHAUDHARY (CDC) 284,500 0.0783
+ 4 SYED RIZWAN ALI SHAH (CDC) 500 0.0001
+ 5 MST. ALIYA SAEEDA KHAN (CDC) 500 0.0001
+ 6 MRS. MEHREEN DAWOOD 500 0.0001
+ 7 MR. SALAIH MARGHANI 0 0.0000
+ 309,000 0.0850
+
+ ASSOCIATED COMPANIES, UNDERTAKING & RELATED PARTIES
+ 1 DEL POWER (PRIVATE) LIMITED (CDC) 211,397,063 58.1752
+ 2 DESCON HOLDINGS (PVT) LIMITED.(CDC) 30,000 0.0083
+ 211,427,063 58.1835
+
+ NIT & ICP 0 0.0000
+
+ FINANCIAL INSTITUTION
+ 0 0.0000
+
+ MODARABAS & MUTUAL FUNDS
+ 0 0.0000
+
+ PENSION FUNDS 0 0.0000
+
+ INSURANCE COMPANIES 0 0.0000
+
+ JOINT STOCK COMPANIES
+ 1 OCTAGON INTERNATIONAL (PVT) LIMITED 1,000 0.0003
+ 2 DARUT TASNIF (PRIVATE) LIMITED (CDC) 26,000 0.0072
+ 3 AHSAM SECURITIES (PRIVATE) LIMITED (CDC) 18,000 0.0050
+ 4 BROADAXIS TECHNOLOGIES (PRIVATE) LIMITED (CDC) 15,000 0.0041
+ 5 ALI ASGHAR TEXTILE MILLS LTD (CDC) 99,000 0.0272
+ 6 CRESCENT STEEL AND ALLIED PRODUCTS LTD. (CDC) 60,663,775 16.6943
+ 7 CS CAPITAL (PVT) LTD. (CDC) 3,303,725 0.9092
+ 8 DOSSA COTTON & GENERAL TRADING (PVT) LIMITED (CDC) 250,000 0.0688
+ 9 ELAHI CAPITAL (PRIVATE) LIMITED (CDC) 1,202,500 0.3309
+ 10 FAZAL HOLDINGS (PVT.) LIMITED (CDC) 1,145,000 0.3151
+ 11 MAPLE LEAF CAPITAL LIMITED (CDC) 1 0.0000
+ 12 MRA SECURITIES LIMITED - MF (CDC) 16,500 0.0045
+ 13 SAPPHIRE HOLDING LIMITED (CDC) 50,500 0.0139
+ 14 SARFRAZ MAHMOOD (PVT) LTD. (CDC) 500 0.0001
+ 15 ALLIANCE INVESTMENT MANAGEMENT LIMITED (CDC) 100,000 0.0275
+ 66,891,501 18.4081
+
+ FOREIGN COMPANY
+ 1 SAUDI ARABIAN CONSTRUCTION & REPAIR CO. LTD. 61,968,939 17.0535
+ 61,968,939 17.0535
+ OTHERS
+ 0 0.0000
+
+ SHARES HELD BY THE GENERAL PUBLIC (FOREIGN): 128,550 0.0354
+ SHARES HELD BY THE GENERAL PUBLIC (LOCAL): 22,654,947 6.2345
+ 22,783,497 6.2699
+
+ TOTAL: 363,380,000 100.0000
+
+
+ANNUAL REPORT 2024 140

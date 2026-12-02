@@ -1,0 +1,609 @@
+Label: N16-003
+Company: Amtex Limited
+Report year (YEAR): 2026
+
+COMPANY PROFILE
+
+
+Amtex Limited is amongst the largest vertically integrated Textile setups in Pakistan having production
+facilities in all sectors of Textile Industry from Spinning, Weaving, Processing, Printing, Finishing, Cut and Sewn
+processes and provides employment opportunities to large number of families. After establishing strong
+foothold in the Textile exports, Amtex successfully switched to Direct to Retail (“DTR”) business model that has
+enabled it to focus on exporting high value added diversified Products directly to premier Retailers in the EU,
+USA and across the globe. Amtex holds an iconic textile position in the Global textile industry, being the “One
+Stop Shop” concept by offering largest variety and combination of products to its diversified customers.
+
+
+
+With state of the art Textile manufacturing facility, internationally recognized R&D Department, Strong
+outsourcing capabilities, Professional management, International display centers and warehouses for
+facilitating procurement of orders and direct dealing with retailing giants, Amtex is marching towards
+becoming a leader. Amtex has shown huge promise in value added Home Textile sector, where it has become
+a leader in exporting high end quality Products. Amtex has maintained its focus and commitment in balancing,
+modernization and value addition activities, as core business philosophy. Amtex aims at developing synergies
+by keeping abreast with their strong vendor base and establishing partnerships with them so as to increase
+the Product portfolio as well as to have the flexibility to react to the dynamics of ever demanding growing
+parameters of market and global business.
+----
+2026 2025
+ Note Rupees Rupees
+ 9. Stock-in-trade
+ Raw material 581,417,312 514,094,156
+ Work-in-process 19,540,181 18,216,998
+ Finished goods 84,500,140 86,101,288
+ Waste 765,625 998,503
+ 9.1. 686,223,258 619,410,945
+
+ 9.1. Stock-in-trade amounting to Rs. 155.121 million (2025: Rs. 155.121 million) was pledged as security with the banks. Due to
+ pending litigation with banks latest pledged stock sheets are not provided / made available by the banks.
+
+ 2026 2025
+ Note Rupees Rupees
+ 10. Trade debts
+ Considered good:
+ Unsecured
+ Foreign 64,536,078 159,683,074
+ Local 10.1 97,350,181 112,886,808
+ 161,886,259 272,569,882
+ Considered doubtful
+ Unsecured
+ Foreign 7,041,998,879 7,041,998,879
+ 7,203,885,138 7,314,568,761
+
+
+ Less: provision for expected credit losses 10.2 (7,042,079,933) (7,048,146,156)
+ 161,805,205 266,422,605
+ 10.1. It includes balance due from related party as follows:
+ Cotton Passion (Pvt.) Limited 22,554,994 77,802,176
+
+ The balance is past due but not impaired. The ageing analysis is as under:
+ Upto 1 month - -
+ Within 1 to 6 months 15,922,692 77,802,176
+ 6 months to 1 year 6,632,302 -
+ 22,554,994 77,802,176
+
+10.1.1. The maximum aggregate amount of receivable due from related party at the end of any month during the year was Rs. 99.323
+ million (2025: Rs. 77.802 million).
+ 2026 2025
+ Note Rupees Rupees
+
+ 10.2. Provision for expected credit losses
+ Balance as at July 01, 7,048,146,156 7,044,683,216
+ Add: recognized during the year 34 81,054 3,462,940
+ Less: reversal of expected credit losses during the year 35 (6,147,277) -
+ Balance as on June 30, 7,042,079,933 7,048,146,156
+
+10.2.1 The provision for expected credit losses related to export debtors, considered doubtful, is in relation to the contingency mentioned in
+ the note 29.1.17 to these financial statements.
+ 10.3. Trade debts in respect of foreign and local jurisdiction is as follows:
+ Jurisdiction
+ USA 41,904,181 85,457,652
+ Canada 3,915,537 -
+ Italy - 14,104,199
+ UK 15,471,792 55,627,995
+ France - 4,493,228
+ Pakistan 97,269,127 106,739,531
+ Scotland 3,244,568 -
+ 161,805,205 266,422,605
+ 10.4. Revenue from the sale of goods is recognized at the time of delivery, while payment is generally due within 25 to 30 days from
+ delivery in case of local sales, and 60 to 90 days in case of export sales.
+----
+2026 2025
+ Note Rupees Rupees
+ 11. Advances
+ Considered good:
+ Advances to suppliers / service providers 35,944,582 31,738,387
+ 12. Short-term deposits
+ Lease deposits 4,799,126 4,799,126
+ 13. Other receivables
+ Considered good:
+ Export rebate 13.1. 15,905,896 21,069,820
+ Receivable from related party 13.2. - 90,235,000
+ 15,905,896 111,304,820
+13.1. Movement of export rebate
+
+ Balance as at July 01, 21,069,820 23,934,191
+ Add: recognized during the year 30. 12,037,742 8,315,008
+ Less: received during the year (17,201,666) (11,179,379)
+ Balance as on June 30, 15,905,896 21,069,820
+
+13.2. It represents receivable from Cotton Passion (Pvt.) Limited, a related party, in respect of sale of land. The balance is past due not
+ impaired, the aging analysis is as under:
+ Upto 1 month - -
+ Within 1 to 6 months - 90,235,000
+ - 90,235,000
+
+13.3. The maximum aggregate amount of receivable due from related party at the end of any month during the year was Rs. 90.235
+ million (2025: Rs. 128.735 million).
+ 2026 2025
+ Note Rupees Rupees
+ 14. Prepaid levy and advance income tax - net
+ Prepaid levy - net
+ 30,198,497 29,634,887
+ Prepaid levy (minimum tax)
+ (30,198,497) (29,634,887)
+ Less: levy payable
+ - -
+
+ Advance income tax - net
+ 88,728,308 61,244,867
+ Advance income tax
+ (8,169,349) (4,185,566)
+ Less: provision for taxation
+ 80,558,959 57,059,301
+ 80,558,959 57,059,301
+
+
+ 15. Sales tax refundable 220,349,536 225,365,338
+
+ 16. Cash and bank balances
+
+ Cash in hand 53,520,684 64,961,969
+ Cash at banks:
+ On current accounts (including $1,420.11 (2025: $4,327.52)) 66,126,239 27,020,091
+ On saving account 16.1. 24,935 23,157
+ 66,151,174 27,043,248
+ 119,671,858 92,005,217
+
+
+16.1. Profit on saving account was at prevailing market rate ( 2025: at prevailing market rate.)
+16.2. Information / records were not made available by the banking companies to confirm the year end balances amounting to Rs. 5.399
+ million (2025: Rs. 0.069 million) out of total outstanding amount due to pending litigation.
+----
+2026 2025
+ Note Rupees Rupees
+ 21. Long term financing
+ From banking companies and financial institutions 21.1. 4,014,658,932 1,054,373,411
+ Due to related party - unsecured 21.2. 329,170,057 239,540,546
+ 4,343,828,989 1,293,913,957
+ 21.1. From banking companies and financial institutions-secured
+ Under mark up arrangements
+ Demand finance 21.1.1 1,163,765,941 1,320,765,941
+ Long term finances under SBP 21.1.1 19,807,250 19,176,163
+ Morabaha finance 21.1.1 9,594,052 9,594,052
+ Morabaha finance II 21.1.1 104,000,000 104,000,000
+ Not subject to markup
+ Demand finance 21.1.1 3,536,203,932 276,917,932
+ 4,833,371,175 1,730,454,088
+ Less: current portion shown under current liabilities
+ Installments overdue 21.1.10 (510,837,243) (337,105,215)
+ Payable within one year (307,875,000) (338,975,462)
+ 28. (818,712,243) (676,080,677)
+ 4,014,658,932 1,054,373,411
+21.1.1 Terms of finances are as under:
+
+ 2026 2025 Number of Commencement
+ Nature of finance Note Payment rests Ending date Mark up rate
+ Rupees Rupees installments date
+
+ Under mark up arrangements:
+ Demand finance
+ United Bank Limited - DFI 21.1.2 & 21.1.11 742,722,110 849,722,110 39 Quarterly Aug 31, 2023 Aug 31, 2030 5.69% p.a.
+ Soneri Bank Limited - DFI 21.1.3 & 21.1.11 118,975,462 153,975,462 2 Annually Dec 31, 2024 Dec 31, 2025 6% p.a.
+ Askari Bank Limited - DF 21.1.4 & 21.1.11 302,068,369 317,068,369 11 Semi annually Dec 31, 2023 Dec 31, 2028 5.45% p.a.
+ 1,163,765,941 1,320,765,941
+
+ Long term finances under State Bank
+ of Pakistan Scheme
+ Faysal Bank Limited - II 21.1.8 4,875,000 4,243,913 4 Monthly Jun 15, 2026 Sep 15, 2026 -
+ SBP rate +3.65%
+ Pak Kawait - III 21.1.11 14,932,250 14,932,250 18 Quarterly Mar 31, 2007 Mar 31, 2012
+ p.a
+ 19,807,250 19,176,163
+ First National Bank Modaraba
+ Morabaha finance 21.1.11 9,594,052 9,594,052 8 Quarterly Aug 27, 2019 Aug 27, 2021 11.00% p.a
+
+ 1 year kibor-3%
+ Al Baraka Islamic Bank Limited
+ 21.1.5 & 21.1.11 104,000,000 104,000,000 36 Quarterly Dec 31, 2013 Dec 31, 2022 with cap at 7 %
+ Morabaha finance II
+ p.a.
+ Not subject to mark up:
+ Demand finances
+ Soneri Bank Limited - DFII 21.1.6 & 21.1.11 134,835,000 134,835,000 8 Quarterly Jun 30, 2023 Jun 30, 2023 -
+ BankIslamic Pakistan Limited - DF 21.1.7 & 21.1.11 134,582,932 142,082,932 27 Quarterly Jul 31, 2025 Oct 31, 2031 -
+ The Bank of Punjab 21.1.9 3,266,786,000 - 40 Quarterly Jun 30, 2026 Mar 31, 2036 -
+ 3,536,203,932 276,917,932
+ 4,833,371,175 1,730,454,088
+
+
+ JPP charge for Rs. 255 million over all present and future current assets, exclusive charge on machinery for Rs. 125 million and
+ joint parri passu charge on current assets of the Company in respect of long term financing and short term borrowing mentioned
+ in Note 27. These are further secured against ranking charge over current assets, pledge of sponsor's 45 million shares in the
+ Company, counter bank guarantee of Rs. 340 million and personal guarantee of all directors of the Company. Bank guarantee is
+ secured against first charge over current assets of the Company. The effective rate of mark up ranges from 5.45% to 6.00% per
+ annum (2025: 5.45% to 6.00% per annum).
+21.1.2 It represents amount payable to United Bank Limited restructured during the financial year 2024. The Company entered in to
+ triparte settlement agreement with the bank and Abwa Knowledge Village Private Limited (AKVPL) in November 2023
+ according to which Company has paid an amount of Rs. 110 million as down payment and balance principal that includes
+ Demand finance Rs. 967.124 million, export finance Rs. 109.725 million and LG encashment Rs. 30.872 million along with IRIS
+ cost of Rs. 18.033 million will be paid in seven years in 28 quarterly installments commencing from December 2023 till
+ September 2030. Mark up at cost of funds i.e., 5.69% will be accrued and will be paid after entire adjustment of principal in eight
+ equal quarterly installments of Rs. 28.899 million each commencing from December 2030 to September 2032. Further Mark-up
+ decretal liability and cost of funds from the date of decree till execution of settlement agreement shall be waived off amounting to
+ Rs. 834.242 million by the bank at the tail end subject to regular payments in accordance with the agreement. The fair value
+ adjustment in accordance with the requirements of IFRS 9 ' Financial Instruments' arising in respect of restructuring of loan is not
+ considered material and hence not recognised. Till reporting date an amount of Rs. 370 million has paid other than down
+ payment.
+----
+21.2. Due to related party - unsecured: 2026 2025
+ Note Rupees Rupees
+
+ Opening balance 239,540,546 143,776,819
+ Add: received during the year - net 109,500,000 132,000,000
+ Fair value adjustment during the year 36 14,124,180 8,417,451
+ Less: gain on recognition of loan at fair value 35 (33,994,669) (44,653,724)
+ Closing balance 329,170,057 239,540,546
+
+
+21.2.1. It represents balance due to Abwa Knowledge Village (Pvt.) Limited (AKVPL), a related party, against the repayment of long
+ term loan to United Bank Limited and Bank Islami Pakistan Limited on behalf of the Company under the triparte agreement dated
+ November 15, 2023 and letter dated June 2, 2025 respectively. The fair value adjustment in accordenec with requirements of
+ IFRS 9 "Financial Instruments' arising in respect of payable to AKVPL has been recognised. The rent receivable from AKVPL is
+ adjusted from the amount due to related party against the investment property during the year.
+
+
+ 21.3 Reconciliation of liabilities arising from long term financing activities
+
+ 2026 2025
+ Long term Due to related Long term Due to related
+ Total Total
+ financing party financing party
+
+
+ ---------------------------------------------------------------------------Rupees----------------------------------------------------------------------------
+
+ Balance as at July 01, 1,730,454,088 239,540,546 1,969,994,634 1,851,371,156 143776819 1,995,147,975
+ Add: Obtained / transferred from short-term
+ 3,269,042,087 109,500,000 3,378,542,087 147,082,932 132,000,000 279,082,932
+ borrowings during the year - net
+ Less: Repaid / transferred / adjustment
+ (166,125,000) (19,870,489) (185,995,489) (268,000,000) (36,236,273) (304,236,273)
+ made during the year
+ Balance as on June 30, 4,833,371,175 329,170,057 5,162,541,232 1,730,454,088 239,540,546 1,969,994,634
+
+ 2026 2025
+ Note Rupees Rupees
+ 22. Lease liabilities
+ Opening balance 54,326,108 54,326,108
+ Less: paid / adjusted during the year (1,000,000) -
+ 53,326,108 54,326,108
+
+ Less: current portion - installments overdue 28. (53,326,108) (54,326,108)
+ - -
+
+ These represent plant and machinery acquired under separate lease agreements.
+ The purchase option is available to the Company on payment of last installment and surrender of deposit at the end of the lease
+ period.
+ The principal plus financial charges are payable over the lease period in 16, 24 and 16 quarterly installments. The whole amount
+ is overdue. The liability represents the total minimum lease payments. Furthermore, information / records were not made
+ available by the financial institution to confirm the year end balance of the outstanding amount due to pending litigation. During
+ the year payment of Rs. 1 million made detail is mentioned in note 29.1.3 to these financial statements.
+
+ Reconciliation of lease liabilities is given below:
+ 2026 2025
+ Present value Present value
+ Minimum
+ Minimum Finance cost for of minimum Finance cost for of minimum
+ lease
+ lease payments future periods lease future periods lease
+ payments
+ payments payments
+ ------------------------------------------------------Rupees---------------------------------------------------
+ Installments overdue 72,945,214 19,619,106 53,326,108 73,945,214 19,619,106 54,326,108
+ Due within one year - - - - - -
+ Due after one year but
+ Not later than five years - - - - - -
+ 72,945,214 19,619,106 53,326,108 73,945,214 19,619,106 54,326,108
+----
+29.1.12. The Company is defendant in various legal proceedings initiated by ex-employee in labor courts. The Company expects
+ decisions in its favor based on grounds of case and legal opinion hence, no provision has been made.
+ 29.1.13. M/S. First National Bank Modaraba (FNBM) has instituted a suit under Financial Institutions (Recovery of Finances)
+ Ordinance, 2001 for recovery of Rs. 36.013 million along with Cost of Funds before the Honorable Judge Banking Court,
+ Lahore. Court has passed the decree in favor of FNBM. The Company entered into a settlement agreement with FNBM,
+ however due to overall economic situation, the Company could not adhere to terms of settlement. The Company has
+ approached FNBM for rescheduling of the liability.
+
+ 29.1.14. Amtex Limited has filed appeal in the District Court, Faisalabad of Additional Session Judge, Faisalabad against M/s S.A
+ Rehmat Private Limited for recovery of Rs. 28.230 million, Rendition of account and cancellation of documents. Same is
+ pending adjudication.
+ 29.1.15. M/S Albaraka Bank Pakistan Limited has instituted a suit for recovery of Rs. 929.222 million under Financial Institutions
+ (Recovery of finances) Ordinance, 2001 in the Honorable Lahore High Court, Lahore against the Company in September
+ 2020. The Company has filed its petition for leave to defend in the said matter and same is pending adjudication. The
+ Company has approached the bank for settlement of the liability.
+ 29.1.16. The Soneri Bank Limited has instituted a suit for recovery of Rs. 674.939 million under Financial Institutions (Recovery
+ of finances) Ordinance, 2001 in the Honorable High Court Lahore against the company. However, the Company has
+ entered into Settlement Agreement with the Bank through consent decree and accordingly selling its assets and entire
+ proceeds were paid to the bank towards outstanding principal liability. As at reporting date the Company have
+ outstanding liability amounting to Rs. 253.810 million ( 2025: Rs. 288.810 million ).
+
+ 29.1.17. The Company has filed writ petition in the Honorable Islamabad High Court against Securities and Exchange
+ Commission of Pakistan (SECP) and Federation of Pakistan, in the case of appointment of inspectors for investigation of
+ affairs of the Company by the SECP. The Honorable Islamabad High Court has granted stay in the matter. Moreover, in
+ another case SECP appointed inspectors for investigation regarding publication of Prospects during process of Initial
+ public offering. Said investigation was also stayed by Honorable Islamabad High Court. In current year, the writ was
+ dismissed by the Court and inspectors started to investigate the matters related to publication of prospectus. Company is
+ fully co-operating with the inspectors in said investigation.
+
+ 29.1.18. The Company filed complaint before adjudicating officer of “The Punjab Employees Social Security Institution” Lahore
+ under Section 57 of the Social Security Ordinance, 1965 against the unlawful demand of unpaid contribution amounting
+ Rs. 2.402 million and prayed to set-aside the demand. The adjudicating officer rejected the complaint and allowed the
+ respondent for recovery of disputed amount. However, the Company filed appeal before the Honorable Lahore High
+ Court, Lahore in which the Honorable Court granted the stay order and same is pending adjudication.
+ 29.2. Financial impact, if any, of the above (Note 29.1.1 - Note 29.1.18) has not been acknowledged in these financial
+ statements because of pending litigations.
+
+29.3. Commitments
+ There was no known commitment of the Company as at reporting date (2025: Nil).
+
+ 2026 2025
+ Note Rupees Rupees
+
+ 30. Revenue from contracts with customers
+ Export sales - Made ups / garments 30.1. 2,523,628,001 1,915,719,825
+ Local sales 30.2. 533,761,964 446,756,140
+ Add: Export rebate 13.1. 12,037,742 8,315,008
+ 3,069,427,707 2,370,790,973
+
+30.1. Exchange loss due to currency rate fluctuation amounting to Rs. 9,282,854/- (2025: exchange loss Rs. 517,548/-) has been
+ included in direct export sales.
+
+30.2. Local sales
+ Services to exporter 467,156,203 331,434,985
+ Yarn 61,766,746 -
+ Made ups 54,524,002 50,654,161
+ Cloth 12,325,440 109,943,403
+ Waste and left over 34,066,727 35,139,703
+ 629,839,118 527,172,252
+ Less: Sales tax (96,077,154) (80,416,112)
+ 533,761,964 446,756,140
+----
+2026 2025
+ Note Rupees Rupees
+ 33. Administrative expenses
+ Directors' remuneration 15,000,000 15,000,000
+ Salaries and benefits 56,716,858 36,970,536
+ Staff retirement benefits 23.1.3.1 2,719,859 2,077,559
+ Utilities 3,875,292 2,353,769
+ Postage and telecommunication 994,852 2,846,228
+ Repair and maintenance 2,090,659 2,740,760
+ Traveling and conveyance 12,116,025 11,472,555
+ Printing and stationery 1,670,005 1,536,471
+ Entertainment 9,242,547 7,516,405
+ Fees and subscriptions 4,945,330 3,100,417
+ Legal and professional 3,404,798 8,371,134
+ Rent, rate and taxes 857,931 422,784
+ Sales tax penalty 33.1 2,250,000 2,752,404
+ Debit balance written off 1,331,280 9,374,497
+ Auditor's remuneration 33.2 2,900,000 2,600,000
+ Depreciation 5.1.2 860,147 806,221
+ Other 2,037,982 1,873,449
+ 123,013,565 111,815,189
+
+33.1. Sales tax penalty represents penalty paid by the Company for the tax period July 2024 to June 2025 (2025: May 2024) charged by
+ FBR through Order- in-Original No. 422/2026 (2025: order no AK0920240625 ).
+
+33.2. Auditor's remuneration
+ Audit fee 2,200,000 2,000,000
+ Half yearly review 700,000 600,000
+ 2,900,000 2,600,000
+
+
+ 34. Other expenses
+ Workers' welfare fund 3,559,338 -
+ Provision for expected credit losses 81,054 3,462,940
+ 3,640,392 3,462,940
+
+
+ 35. Other income
+ Income from financial assets:
+ Net exchange gain 3,734,493 12,589,232
+ Reversal of expected credit losses 10.2. 6,147,277 -
+ Profit on saving account and deposit 219,037 -
+ Income from non-financial assets:
+ Gain on disposal of property, plant and equipment 5.1.5 6,749,702 41,400,455
+ Rental income 35.1. 6,942,000 6,900,000
+ Gain on remeasurement of investment properties - net 6.3 177,175,585 43,426,140
+ Gain on recognition of loan at fair value 33,994,669 44,653,724
+ 234,962,763 148,969,551
+
+35.1. It includes rental income from related parties as follows:
+ Abwa Knowledge Village (Pvt.) Limited 6,000,000 6,000,000
+ Cotton Passion (Pvt.) Limited 180,000 180,000
+ I.A Textiles 180,000 180,000
+ Shama Exports (Pvt.) Limited 180,000 180,000
+ Amfort (Pvt.) Limited 180,000 180,000
+ Musaif (Pvt.) Limited 180,000 180,000
+ Qatan Linens 42,000 -
+ 6,942,000 6,900,000
+----
+39. Remuneration of Chief Executive Officer, Director and Executives
+ The aggregate amount charged in the financial statements in respect of remuneration including certain benefits to Chief
+ Executive Officer, directors and executives of the Company are given below:
+
+ 2026 2025
+ Chief Chief
+ Executive Director Executives Total Executive Director Executives Total
+ Officer Officer
+ --------------------------------------------------------------------------Rupees--------------------------------------------------------------------
+
+ Remuneration 5,226,000 4,824,000 16,552,978 26,602,978 5,226,000 4,824,000 17,987,256 28,037,256
+ - -
+ House rent allowance 2,106,000 1,944,000 5,911,775 9,961,775 2,106,000 1,944,000 6,424,017 10,474,017
+ - -
+ Utility allowance 468,000 432,000 1,182,358 2,082,358 468,000 432,000 1,284,807 2,184,807
+ 7,800,000 7,200,000 23,647,111 38,647,111 7,800,000 7,200,000 25,696,080 40,696,080
+ Number of persons 1 1 17 1 1 16
+
+39.1 Chief Executive Officer and directors are provided with the Company’s maintained vehicles, free medical facilities and
+ residential telephone facilities for both business and personal use.
+39.2 Executives are provided with the Company’s maintained vehicles in accordance with the Company’s policy.
+39.3 No meeting fee paid to any director of the Company in respect of directors’ meeting fee (2025: Nil).
+39.4 No remuneration was paid to non-executive directors of the Company.
+ 2026 2025
+ Unit (FIGURES IN THOUSAND)
+40. INSTALLED CAPACITY AND ACTUAL PRODUCTION
+
+ Dyeing and finishing
+ Production capacity for 3 shifts per day for 1095 shifts
+ (2025: 1095 shifts) Mt. 43,159 43,159
+ Actual production for Nil shifts per day (2025: Nil) - -
+
+ Coating & Flocking Mt. - -
+
+ Production capacity for 3 shifts per day for 1095 shifts Mt. 960 960
+ (2025: 1095 shifts)
+ Actual production of 3 shifts (2025: 3 shifts) per day Mt. 825 719
+
+ Processing, Stitching and Apparel
+ The production capacity and its comparison with actual production of Processing, Home Textile and Apparel segments is
+ impracticable to determine due to varying manufacturing processes, run length of order lots and various other factors.
+
+
+ Reason for low production
+ Actual production is planned to meet the demand from customers.
+ 2026 2025
+
+41. NUMBER OF EMPLOYEES
+ 48 59
+ Number of employees as at June 30,
+ 186 221
+ Number of factory employees as at June 30,
+ 52 62
+ Average number of employees during the year
+ 201 215
+ Average number of factory employees during the year
+42. ENTITY-WIDE INFORMATION
+
+ The Company constitutes of a single reportable segment. The Company does not hold non-current asset in any foreign
+ country. There is three major customers (2025: one major customer) of the Company representing revenue of Rs. 1,127.544
+ million (2025: Rs. 253.774 million).
+----
+RECOGNIZED FAIR VALUE MEASUREMENTS - FINANCIAL INSTRUMENTS
+ Certain financial assets and financial liabilities are not measured at fair value if the carrying amounts are a reasonable
+ approximation of fair value. Due to short term nature, carrying amounts of certain financial assets and financial liabilities are
+ considered to be the same as their fair value. For the majority of the non-current receivables, the fair values are also not
+ significantly different to their carrying amounts. Judgements and estimates are made in determining the fair values of the
+ financial instruments that are recognized and measured at fair value in these financial statements. To provide an indication
+ about the reliability of the inputs used in determining fair value, the Company classifies its financial instruments into
+ following three levels. However, as at the reporting date, the Company has no such type of financial instruments which are
+ required to be grouped into these levels. These levels are explained as under:
+ Level 1: Quoted prices (unadjusted) in active market for identical assets or liabilities.
+ Level 2: The fair value of financial instruments that are not traded in an active market (for example, over-the-counter
+ derivatives) is determined using valuation techniques which maximize the use of observable market data and rely as little as
+ possible on entity-specific estimates. If all significant inputs required to fair value an instrument are observable, the
+ instrument is included in level 2.
+ Level 3: Inputs for the asset or liability that are not based on observable market data (i.e. unobservable inputs).
+
+45. Capital risk management
+ The Company's objectives when managing capital are to safeguard the Company's ability to continue as a going concern, so
+ that it can continue to provide returns for shareholders and benefits for other stakeholders and to maintain an optimal capital
+ structure to reduce the cost of capital. In order to maintain or adjust the capital structure, the Company may adjust the
+ amount of dividends to be paid to shareholders, issue new shares or obtain / repay long term financing from / to financial
+ institutions.
+ The Company manages its capital risk by monitoring its debt levels and liquid assets and keeping in view future investment
+ requirements and expectation of the shareholders. Debt is calculated as total borrowings ('redeemable capital', 'long term
+ financing', 'liabilities against assets subject to finance lease' and 'short term borrowings' as shown in the statement of financial
+ position). Equity comprises of shareholders’ equity as shown in the statement of financial position under 'share capital and
+ reserves'.
+
+ The salient information relating to capital risk management of the Company as of June 30, 2026 and 2025 were as follows:
+
+ 2026 2025
+ Note Rupees Rupees
+ Total debt 21, 27 & 28. 7,016,372,835 7,068,139,975
+ Total equity (8,118,293,760) (8,584,816,531)
+ Total capital employed (1,101,920,925) (1,516,676,556)
+
+ Gearing ratio -86% -82%
+ The decrease in gearing is primarily due to heavy losses sustained by the Company.
+46. Transactions with related parties
+ The related parties comprise associated undertakings, directors of the Company and key management personnel. The
+ Company in the normal course of business carries out transactions with related parties. Detail of transactions with related
+ parties other than those disclosed in relevant notes are as follows:
+
+ Nature of 2026 2025
+ Name of related party Basis of relationship
+ transactions Rupees Rupees
+ Associated undertakings
+ Cotton Passion (Pvt.) Limited Close family member Sales 84,335,818 133,140,670
+ Rental income 180,000 180,000
+ Sale of land - 181,735,000
+
+ Abwa Knowledge Village (Pvt.) Limited Close family member Loan obtained 114,500,000 138,000,000
+ Rental income 6,000,000 6,000,000
+
+ I.A Textiles - AOP Common directorship Rental income 180,000 180,000
+ Shama Exports (Pvt.) Limited Common directorship Rental income 180,000 180,000
+ Amfort (Pvt.) Limited Common directorship Rental income 180,000 180,000
+ Musaif (Pvt.) Limted Common directorship Rental income 180,000 180,000
+ Qatan Linens Close family member Rental income 42,000 -
+
+ 46.1 Detail of compensation to key management personnel comprising of Chief Executive Officer, director and executives of the
+ Company is disclosed in Note 39.
+
+
+47. Non Adjusting Event after the reporting period.
+ There are no significant activities since June 30, 2026 causing any adjustment or disclosure in the financial statements.
+ DISCLOSURE REQUIREMENTS FOR COMPANY NOT ENGAGED IN SHARIAH NON-PERMISSIBLE BUSINESS
+----
+Categories of Shareholding
+
+ No. of No. of Shares Percentage
+Categories of Members
+ Shareholders Held
+Directors, Chief Executive Officer, and their spouse
+ and minor children 7 154,944,348 59.72
+Associated Companies, undertakings and
+ related parties - -
+NIT / Funds 2 752,644 0.29
+Banks Development Financial Institutions, Non
+ banking Financial institutions 1 23,172,472 8.93
+Insurance Companies - -
+Modarabas and Mutual Funds - -
+Share holders holding 10% 3 154,943,348 59.72
+General Public
+ Local 3030 56,790,088 21.89
+ Foreign -
+ Joint stock companies 20 1,215,582 0.47
+Others (Government Institution) 1 22,555,000 8.69
+
+Total (Excluding Shareholders holding 10% or more) 3061 259,430,134
+----
+Pattern of Shareholding
+As at June 30, 2026
+Other Information
+ Categories of Shareholders Number Shares Held Percentage
+Associated Companies, Undertakings and Related Parties - -
+
+NIT & ICP / FUNDS
+NIT 2 752,644 0.29
+
+Directors, CEO their Spouses & Minor Children
+Mr. Khurram Iftikhar 1 51,594,656 19.89
+Mr. Shahzad Iftikhar 1 55,092,912 21.24
+Mr. Nadeem Iftikhar 1 48,255,780 18.60
+Mr. Muhammad Asif 1 100 0.00
+Mr. Muhammad Ahsan 1 650 0.00
+Mr. Muhammad Mubeen 1 100 0.00
+Mrs. Bushra Bibi 1 150 0.00
+
+Executives - -
+
+Public Sector Companies & Corporations
+Joint Stock companies 20 1,215,582 0.47
+
+Banks, Development Finance Institutions, Non Banking
+ Finance Institutions, Insurance Companies, Takaful, 1 23,172,472 8.93
+ Modarabas & Pension Funds
+
+Shareholders Holding Five Percent or More Voting Intrest in the
+ Listed Company
+Mr. Khurram Iftikhar Chief Executive 51,594,656 19.89
+Mr. Shahzad Iftikhar Director 55,092,912 21.24
+Mr. Nadeem Iftikhar Director 48,255,780 18.60
+EMPLOYEES OLD-AGE BENEFITS INSTITUTION 22,555,000 8.69
+NATIONAL BANK OF PAKISTAN 23,172,472 8.93
+
+None of the Directors , Executives and their spouses and minor children has traded in the shares of
+the company during the year.

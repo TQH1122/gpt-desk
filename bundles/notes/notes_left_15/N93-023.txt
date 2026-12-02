@@ -1,0 +1,873 @@
+Label: N93-023
+Company: DLL
+Report year (YEAR): 2011
+
+Operating Highlights
+ Ten Years at a Glance
+
+ Sr# Particulars 2011 2010 2009 2008
+ Restated
+ A) INCOME STATEMENT
+ 1 Sales Value Rs. in Million 6,310 8,716 11,040 7,429
+ 2 Gross Profit Rs. in Million 2,266 3,501 3,960 3,116
+ 3 Operating Profit Rs. in Million 1,462 3,145 57 2,952
+ 4 EBITDA Rs. in Million 4,637 5,308 207 4,943
+ 5 Profit Before Taxation Rs. in Million 3,632 4,191 (928) 3,900
+ 6 Profit After Taxation Rs. in Million 2,893 3,247 (1,781) 3,063
+ B) DIVIDEND
+ 1 Cash Dividend % 10 40 25
+ 2 Stock Dividend % 300 10 10
+ C) BALANCE SHEET
+ 1 Fixed capital expenditure Rs. in Million 2,117 2,238 2,075 1,396
+ 2 Long term investments Rs. in Million 24,701 22,424 19,290 19,206
+ 3 Current Assets Rs. in Million 5,145 5,690 5,987 5,027
+ 4 Current Liabilities Rs. in Million 1,116 2,320 2,983 1,577
+ 5 Paid Up Capital Rs. in Million 4,813 1,203 1,094 1,094
+ 6 Reserves Rs. in Million 20,315 21,156 16,761 16,289
+ 7 No. of Ordinary Shares Million 481.29 120.32 109.38 109.38
+ D) RATIO ANALYSIS
+ 1 Gross Profit % 36% 40% 36% 42%
+ 2 Net Profit to Sales % 46% 37% -16% 41%
+ 3 Earnings Per Share Rs. 6.01 6.75 (14.80) 28.00
+ 4 Inventory Turnover Time - 34.83 81.92 9.01
+ 5 Age of Inventory Days 16.58 10.48 4.46 40.61
+ 6 Debtors Turnover Time 2,619.73 1,433.6 1,171.4 1,095.4
+ 7 Average Collection Period Days 0.14 0.25 0.31 0.33
+ 8 Operating Cycle Days 16.72 10.73 4.77 40.95
+ 9 Total Assets Turnover Time 0.20 0.32 0.40 0.29
+ 10 Fixed Assets Turnover % 289.77 404.14 636.09 536.30
+ 11 Break-up Value of Share Rs. 52.21 185.83 163.23 158.91
+ 12 Dividend Yield % 2.36 2.52 2.22 1.13
+ 13 Dividend Payout Ratio % 16.64 28.00 (27.02) 8.93
+ 14 Return on Equity % 11.51 14.53 (9.98) 17.62
+ 15 Debt Equity Ratio Time 0.19 0.26 0.35 0.36
+ 16 Current Ratio Time 4.61 2.46 2.01 3.19
+ 17 Quick Ratio Time 3.30 1.59 1.24 2.01
+ 18 Operating Profit Margin % 23.17 36.09 0.52 39.74
+ 19 Total Debt Ratio Time 0.15 0.21 0.27 0.25
+ 20 Interest Cover Ratio Time 5.48 4.26 0.06 5.33
+ 21 Dividend Cover Ratio Time 6.01 3.57 (3.70) 11.20
+ 22 Return on capital employed % 14.40 17.97 0.23 12.27
+ 23 EBITDA margin % 73.48 60.89 1.87 66.53
+ 24 Market Value per Share Rs. 42.39 198.36 179.81 220.30
+ 25 Market Capitalization Rs. in Million 20,402 23,867 19,668 24,097
+ 26 Price Earning Ratio Times 7.05 11.11 (12.15) 7.87
+ E) PRODUCTION
+ 1 Designed Production (for 12 months) Thousand M.T. 445.50 445.50 445.50 445.50
+ 2 Actual Production Thousand M.T. 199.90 456.12 513.32 508.05
+ 3 Capacity Utilization % 45 102 115 114
+ 4 Sales Thousand M.T. 207.24 441.51 513.22 527.86
+ F) OTHERS
+ 1 Employees Nos. 572 564 576 478
+ 2 Capital Expenditure Rs. in Million 92 393.12 833.17 163.26
+ 3 Contribution to the National Exchequer Rs. in Million 1,422 783 1,003 1,059
+
+
+
+
+22 Annual Report 2011 07
+----
+Financial performance
+Fertilizer
+In this environment of feast and famine, DHFL has stoppages at short notice are also a potential
+been a victim of a manifestly discriminatory and process safety hazard but were handled with due
+anticompetitive gas allocation by SNGPL in 2011. care by DHFL's competent plant operations team.
+DHFL's urea production was severely constrained Fertilizer sales volume at 207,239 tes was 53%
+due to suspension of gas supply for a total of 197 lower as compared to last year. Very concerted
+days during the year (the highest for any urea plant) efforts were made to contain fixed costs, reducing
+compounded by curtailment of gas supply during these by 31% during the year against the
+the rest of the year. As a result, only 199,900 tes comparable figure in the previous year. The
+of urea was manufactured as compared to 456,120 consolidated profits were impacted by impairment
+tes for the similar period last year. Further due to in the value of DHFL's investment in SNGPL.
+unplanned gas suspension, the DHFL plant,
+designed for continuous operation, had to be shut A summary of operating results of the Company
+down and restarted a number of times during the for the year 2011 along with comparatives for the
+year resulting in conversion inefficiencies adding year 2010 is as under:
+considerably to production costs. Frequent gas
+
+
+
+ Particulars
+ 2011 2010
+ Rupees million
+ Sales 6,309 8,715
+ Gross profit 2,265 3,501
+ Operating costs (567) (816)
+ Impairment loss (587) (2)
+ Share of profit from associate 2,980 1,956
+ Profit before taxation 3,632 4,191
+ Profit after taxation 2,893 3,247
+----
+Notes to the Financial Statements
+ For the year ended 31 December 2011
+
+
+
+ Note 2011 2010
+ Rupees in '000
+ 7 Other operating income
+
+ Income from financial assets:
+ Realized gain on disposal of short term investments - 179,413
+ available for sale
+ Realized gain on disposal of investments 10,750 4,049
+ at fair value through profit or loss
+ Unrealized gain due to fair value adjustment of 94,414 3,681
+ investment at fair value through profit or loss
+ Profit on bank deposits and others 7.1 12,482 63,218
+ 117,646 250,361
+
+ Income from non-financial assets:
+ Sale of scrap - 12,376
+ Profit on sale of property, plant and equipment 17.4 1,150 12,392
+ Liabilities no longer payable written back - 7,657
+ Insurance claim - 16,347
+ Other income 101 22,756
+ 1,251 71,528
+ 118,897 321,889
+
+ 7.1 This includes interest amounting to Rs. 0.76 million received from DH Fertilizers Limited with respect
+ to its incorporation expenses paid on its behalf.
+
+ 2011 2010
+ Rupees in '000
+
+ 8 Dividend income
+
+ Related parties
+ Engro Corporation Limited (ECL) 741,080 727,170
+ Sui Northern Gas Pipelines Limited (SNGPL) - 139,964
+ 741,080 867,134
+
+
+ 9 Finance cost
+
+ Mark-up:
+ Short term borrowings - 68,803
+ Long term loans - 840,340
+ Interest on workers' profits participation fund - 453
+ Bank Charges 17 -
+ 17 909,596
+
+
+
+
+76 Annual Report 2011 07
+----
+Notes to the Financial Statements
+ For the year ended 31 December 2011
+
+
+
+ 2011 2010
+ Number of shares
+ 11.2 Shares held by related parties
+
+ Dawood Lawrencepur Limited 77,931,896 19,482,974
+ Percentage of equity held 16.19% (2010: 16.19%)
+ Dawood Corporation (Private) Limited 101,844 25,461
+ Percentage of equity held 0.02% (2010: 0.02%)
+ The Dawood Foundation 18,911,988 4,752,997
+ Percentage of equity held 3.93% (2010: 3.95%)
+ Cyan Limited 8,780,760 3,574,940
+ (Formerly Central Insurance Company Limited)
+ Percentage of equity held 1.82% (2010: 2.97%)
+ Patek (Private) Limited 155,284 38,821
+ Percentage of equity held 0.032% (2010: 0.032%)
+ Sach International (Private) Limited 6,996 1,749
+ Percentage of equity held 0.001% (2010: 0.001%)
+
+ Note 2011 2010
+ Rupees in '000
+
+ 12 Long term loans
+
+ Paricipatory redeemable capital
+
+ Opening balance 5,702,500 6,302,500
+ Redemption during the year under call option - (600,000)
+ Transferred to Fertilizer Undertaking 1.3 (5,702,500) -
+ Closing balance - 5,702,500
+
+ Transfer to current portion - (660,500)
+ - 5,042,000
+
+ 13 Deferred taxation
+
+ Deferred liability arising due to accelerated
+ depreciation allowance - 286,520
+ Deferred (asset) arising in respect of provision
+ for compensated absences - (18,056)
+ - 268,464
+
+ 13.1 The taxable business income of the Company comprises of capital gain and dividend income and is
+ taxed as separate block of income at lower rates under the Income Tax Ordinance, 2001, while the
+ Company is under taxable losses in respect of other sources of income. Taxable profit will not be available
+ in the forseeable future, accordingly deferred tax asset has not been recognized in respect of tax losses.
+
+
+
+
+78 Annual Report 2011 07
+----
+Notes to the Financial Statements
+ For the year ended 31 December 2011
+
+
+
+ Note 2011 2010
+ Rupees in '000
+ 14.1.2 Movement in fair value of plan assets
+
+ Fair value of plan assets as at 01 January 107,904 106,171
+
+ Plan asset transferred to Fertilizer Undertaking 1.3 (84,323) -
+ 23,581 106,171
+
+ Expected return on plan assets 3,066 12,740
+ Funds receivable from Workers Gratuity Fund - 7,990
+ Contributions made during the year 2,291 16,700
+ Benefits paid during the year (25,920) (40,280)
+ Actuarial (loss) / gain on plan assets (307) 4,583
+ Fair value of plan assets as at 31 December 2,711 107,904
+
+ Plan assets consist of the following:
+ Funds placed under mark up arrangements with banks 100,525 88,334
+ Investment company - 11,580
+ Open ended mutual funds
+ Funds receivable from Workers Gratuity Fund 613 7,990
+ Funds payble to DHFL Gratuity fund 1.3 (98,427) -
+ 2,711 107,904
+
+ 14.1.3 Charge to profit and loss account
+
+ Current service cost 2,054 16,323
+ Interest cost 4,075 17,852
+ Expected return on plan assets (3,066) (12,741)
+ Actuarial losses recognised during the year 516 (7,990)
+ Past service cost charge - 3,058
+ 3,579 16,502
+
+ 14.1.4 Actual return on plan assets of funded gratuity scheme was Rs. 2.76 million (2010: Rs. 17.3 million).
+
+ 14.1.5 Historical information
+ 2011 2010 2009 2008 2007
+ ------------------------Rupees in '000-------------------------
+ Present value of defined
+ benefit obligation 7,593 143,455 148,767 112,044 101,938
+ Fair value of plan assets (2,711) (107,904) (106,171) (92,608) (72,006)
+ Deficit in the plan 4,882 35,551 42,596 19,436 29,932
+
+ Experience adjustment (3,967) 793 16,877 2,113 11,129
+ arising on plan liabilities
+
+ Experience adjustment (307) 4,583 (7,821) 10,857 (8,848)
+ arising on plan assets
+
+
+
+
+80 Annual Report 2011 07
+----
+Notes to the Financial Statements
+ For the year ended 31 December 2011
+
+
+ Note 2011 2010
+ Rupees in '000
+
+ 14.2.3 Charge to profit and loss account
+
+ Current service cost 1,333 4,921
+ Interest cost 431 5,328
+ Actuarial loss charged 1,275 2,723
+ 3,039 12,972
+
+ 2011 2010
+ % per annum % per annum
+
+ 14.2.4 Assumptions used for valuation are as under:
+
+ Discount rate 13 13
+ Expected rate of eligible salary increase in future years 12 12
+
+ 15 Trade and other payables
+
+ Trade creditors
+ Related parties - 177,657
+ Others - 18,722
+ - 196,379
+ Advances from customers - 20,486
+ Unclaimed dividends 19,383 20,130
+ Accrued expenses 14,232 253,743
+ Sales tax payable - 1,215
+ Deposits - 25,609
+ Workers' profits participation fund 15.2 - 95,309
+ Workers' welfare fund - 70,251
+ Others 86 11,595
+ 33,701 694,717
+
+ 15.1 The corresponding amounts of trade and other payables include Rs. 664.083 million transferred to the
+ Fertilizer Undertaking (note 1.2 & 1.3).
+
+
+
+
+82 Annual Report 2011 07
+----
+Note 2011 2010
+ Rupees in '000
+
+15.2 Workers' profits participation fund
+
+ Balance at the beginning of the year 95,309 112,963
+ Transferred to Fertilizer Undertaking 1.3 (95,309) -
+ - -
+ Add: Allocation for the year 6 - 94,856
+ Interest on funds used in the
+ Company's business - 453
+ - 208,272
+
+ Less: Amount paid to the fund - 112,963
+ - 95,309
+
+16 Contingencies and Commitments
+
+16.1 Contingencies
+
+ All contingencies were transferred to the Fertilizer Undertaking as at 01 January 2011 under the Scheme
+ of Arrangement (note 1.3) and there are no material contingencies as at the reporting date.
+
+16.2 Commitments
+
+ During the year, the Company (the Guarantor) issued a Corporate Guarantee to a syndicate of financial
+ institutions through Meezan Bank Limited (Investment Agent) to guarantee the liabiliteis of DH Fertilizers
+ Limited - a subsidiary company with respect to the Islamic Finance Facility (Diminishing Musharika)
+ amounting to Rs 4,800 million. The Guarantee issued shall in no event exceed an aggregate amount
+ of Rs 6,400 million. The Facility is for a period of 05 years.
+
+
+
+
+ Dawood Hercules Corporation Limited
+ formerly Dawood Hercules Chemicals Limited 83
+----
+Note 2011 2010
+ Rupees in '000
+20 Short term investments
+
+ Available for sale 20.1 2,536 1,879,401
+ Financial assets at fair value through profit or loss 20.2 969,282 560,530
+ 971,818 2,439,931
+
+20.1 Available for sale - Quoted
+
+ Sui Northern Gas Pipelines Limited - Related party 20.1.1 - 1,871,322
+ Southern Electric Power Company Limited - Others 20.1.2 2,536 8,079
+ 2,536 1,879,401
+
+20.1.1 Sui Northern Gas Pipelines Limited
+
+ 69,982,155 shares of Sui Northern Gas Pipelines Limited having carrying value of Rs. 1,871.322
+ thousand were transferred to the Fertilizer Undertaking (note 1.3).
+ Note 2011 2010
+ Rupees in '000
+20.1.2 Southern Electric Power Company Limited
+
+ 3,622,900 (2010: 3,622,900) ordinary shares of
+ Rs.10 each - at cost 68,431 68,431
+ Percentage of equity held: 2.65% (2010: 2.65%)
+ Less: Cumulative Impairment loss 65,895 60,352
+ 2,536 8,079
+
+20.2 Financial assets at fair value through profit or loss
+
+ ABL Income Fund
+ 18,242,324 (2010: 2,917,016) units of Rs. 10 each 166,198 27,870
+ Adjustment arising from measurement to fair value 16,561 1,328
+ 182,759 29,198
+ Meezan Cash Fund-Growth Units
+ 4,163,996 (2010: 4,199,685) units of Rs. 50 each 187,966 208,979
+ Adjustment arising from measurement to fair value 20,817 1,174
+ 208,783 210,153
+ UBL Liquidity Plus Fund-Class C
+ 2,960,961 (2010: 800,447) units of Rs. 100 each 270,202 80,000
+ Adjustment arising from measurement to fair value 27,329 202
+ 297,531 80,202
+ ABL Cash Fund
+ 27,952,179 (2010: 24,075,792) units of Rs. 10 each 250,502 240,000
+ Adjustment arising from measurement to fair value 29,707 977
+ 280,209 240,977
+ 969,282 560,530
+
+
+
+
+ Dawood Hercules Corporation Limited
+ formerly Dawood Hercules Chemicals Limited 87
+----
+23 Remuneration of Chief Executive, Directors and Executives
+
+ 2011 2010
+ Chief Chief
+ Directors Executives Directors Executives
+ Executive Executive
+ ----------Rupees in '000------------ ----------Rupees in '000------------
+
+ Managerial remuneration 19,182 52,542 38,474 8,470 31,955 173,283
+ Retirement benefits including ex-gratia 182 2,696 2,561 30,585 24,617 19,731
+ Rent and utilities 1,104 969 3,959 3,760 18,525 56,677
+ Leave fare assistance - - - - 298 -
+ Medical 919 524 1,543 24 1,417 6,646
+ 21,387 56,731 46,537 42,839 76,812 256,337
+
+ Number of employees 2 2 19 1 6 98
+ (including those who worked part of the year).
+
+ Two Chief Executives (2010: two), 02 Directors (2010: six) and some of the Executives of the Company
+ are provided with cars owned and maintained by the Company.
+
+ Meeting fees amounting to Rs. 5 million (2010: Rs. 2.60 million) were paid to six Directors (2010: five
+ Directors).
+
+ Note 2011 2010
+ Restated
+24 Earnings per share
+
+24.1 Basic and diluted
+
+ Profit after taxation Rupees in thousand 560,798 2,148,530
+
+ Weighted average number of ordinary shares No. of shares 481,287,116 481,287,116
+
+ Earnings per share- basic Rupees 1.17 4.46
+
+
+
+
+ Dawood Hercules Corporation Limited
+ formerly Dawood Hercules Chemicals Limited 89
+----
+Notes to the Financial Statements
+ For the year ended 31 December 2011
+
+
+ 25 Financial instruments
+
+ The Company has exposure to the following risks from its use of financial instruments.:
+
+ - Credit risk
+ - Liquidity risk
+ - Market risk
+
+ The Board of Directors have the overall responsibility for the establishment and oversight of Company’s
+ risk management framework. The Board is also responsible for developing and monitoring the Company's
+ risk management policies.
+
+ This note presents information about the Company’s exposure to each of the above risks, the Company’s
+ objectives, policies and processes for measuring and managing risk and the Company’s management
+ of capital.
+
+ The Company's risk management policies are established to identify and analyse the risks faced by
+ the Company to set appropriate risk limits and controls, and to monitor risks and adherence to limits.
+ Risk management policies and systems are reviewed regularly to react to changes in market conditions
+ and the Company's activities.
+
+ 25.1 Credit risk
+
+ Credit risk is the risk of accounting loss to the Company if a customer or counterparty to a financial
+ instrument fails to meet its contractual obligations, and arises principally from the Company's receivables
+ from banks financial institution on account of return on deposits and due from related parties.
+
+ The Company's exposure to credit risk is influenced mainly by the individual characteristics of each
+ of the party. To manage exposure to credit risk in respect of receivables, management reviews credit
+ ratings, total deposits worthiness, and maturities of the investments made, past experience and other
+ factors.
+
+ Concentration of credit risk arises when a number of counter parties are engaged in similar business
+ activities or have similar economic features that would cause their abilities to meet contractual obligation
+ to be similarly effected by the changes in economic, political or other conditions.
+
+ The maximum exposure to credit risk at the reporting date is:
+ Note 2011 2010
+ Rupees in '000
+ Available for sale financial assets 2,536 1,879,401
+ Financial assets at fair value through profit and loss 969,282 560,530
+ Long term loans, advances and deposits and other receiveables - 31,914
+ Trade debts - 2,131
+ Bank balances 435,195 1,249,618
+ 1,407,013 3,723,594
+
+ The Company believes that it is not exposed to major concentration of credit risk.
+
+
+
+
+90 Annual Report 2011 07
+----
+Notes to the Financial Statements
+ For the year ended 31 December 2011
+
+
+
+
+ The debt-to-equity ratios as at 31 December 2011 and at 31 December 2010 were as follows:
+
+ Note 2011 2010
+ Rupees in '000
+
+ Total debt - 5,748,225
+ Less: Cash and Cash equivalents (435,445) (1,250,263)
+ Net Debt (435,445) 4,497,962
+ Total equity 19,849,039 19,544,328
+ Debt -to -equity ratio 0% 23%
+
+ All the debts of the Company were pertaining to the Fertilizer business and accordingly have been
+ transferred to the Fertilizer Undertaking under the Scheme of Arrangement (note 1.2 & 1.3).
+
+ 26 Related party transactions
+
+ The related parties comprise subsidiary company, local associated companies, related group companies,
+ directors of the Company, companies where directors also hold directorship, and key management
+ employees. The Company in the normal course of business carries out transactions with various related
+ parties. Amounts due from and to related parties are shown under receivables and payables. Details
+ of transactions with related parties, other than those which have been specifically disclosed elsewhere
+ in these accounts are as follows:
+ Note 2011 2010
+ Rupees in '000
+ Subsidiary Company
+ Reimbursement of expenses made by the company 52,262 -
+ Reimbursement of expenses made to the company 5,211 6,121
+
+ Associated company
+ Sale of goods and services - 14,400
+ Purchase of goods and services 12,358 2,348,821
+ Dividend Income 741,080 867,134
+ Dividend Income - 16,347
+ Reimbursement of expenses from related party 948 4,757
+ Reimbursement of expenses to related party 81 4,582
+
+ Other related parties
+ Gratuity funds 2,291 18,930
+ Provident funds 4,902 28,892
+
+ Key management personnel
+ Sale of fixed assets 3,676 -
+
+
+
+
+94 Annual Report 2011 07
+----
+Notes to the Consolidated Financial Statements
+ For the year ended 31 December 2011
+
+
+ 8.2 None of the Directors of the Group or any of their spouses have any interest in or are otherwise
+ associated with any of the recipients of donations made by the Group during the year except for the
+ Pakistan Centre for Philanthropy of which Mr. Hussain Dawood is a Board member.
+
+ Note 2011 2010
+ Rupees in '000
+
+ 9 Other operating expenses
+
+ Workers' profits participation fund 18.3 59,163 94,856
+ Workers' welfare fund 22,000 20,000
+ Auditors' remuneration:
+ Audit fee 800 750
+ Half year review and other certifications 250 175
+ Out of pocket expenses 89 85
+ 82,302 115,866
+
+ The provision for workers' profits participation fund is based on profits caused by business and trade,
+ and excludes other income in accordance with the law, as per legal advise.
+
+ 2011 2010
+ Rupees in '000
+
+ 10 Other operating income
+
+ Income from financial assets:
+
+ Realized gain on disposal of short term available for sale investments - 179,413
+ Realized gain on disposal of investments 10,750 4,049
+ at fair value through profit or loss
+ Unrealized gain due to fair value adjustment of 119,028 3,681
+ investment at fair value through profit or loss
+ Profit on bank deposits and others 109,415 63,218
+ 239,193 250,361
+ Income from related parties:
+ Dividend income from Sui Northern Gas Pipelines Limited (SNGPL) 69,982 139,964
+
+ Income from non-financial assets:
+ Sale of scrap 14,334 12,376
+ Profit on sale of property, plant and equipment 3,089 12,392
+ Liabilities no longer payable written back - 7,657
+ Insurance claim - related party - 16,347
+ Other income 23,927 22,756
+ 41,350 71,528
+ 350,525 461,853
+
+
+
+
+116 Annual Report 2011 07
+----
+Notes to the Consolidated Financial Statements
+ For the year ended 31 December 2011
+
+
+ 2011 2010
+ Number of Number of
+ shares shares
+ 13.1 Reconciliation of Issued, subscribed and paid up capital
+
+ Outstanding as at 01 January 120,321,779 109,383,436
+ Bonus shares issued during the year 360,965,337 10,938,343
+ Closing as at 31 December 481,287,116 120,321,779
+
+ 13.2 Shares held by related parties
+
+ Dawood Lawrencepur Limited 77,931,896 19,482,974
+ Percentage of equity held 16.19% (2010: 16.19%)
+ Dawood Corporation (Private) Limited 101,844 25,461
+ Percentage of equity held 0.02% (2010: 0.02%)
+ The Dawood Foundation 18,911,988 4,752,997
+ Percentage of equity held 3.93% (2010: 3.95%)
+ Cyan Limited 8,780,760 3,574,940
+ (Formerly Central Insurance Company Limited)
+ Percentage of equity held 1.82% (2010: 2.97%) 155,284 38,821
+ Patek (Private) Limited
+ Percentage of equity held 0.032% (2010: 0.032%) 6,996 1,749
+ Sach International (Private) Limited
+ Percentage of equity held 0.001% (2010: 0.001%)
+
+ Note 2011 2010
+ Rupees in '000
+
+ 14 Long term loans
+
+ Participatory redeemable capital - secured
+
+ Diminishing Musharaka 14.1 4,800,000 -
+
+ Musharaka arrangement
+ - Long term portion 5,042,000 6,302,500
+ - Current portion 660,500 (660,500)
+ 5,702,500 5,642,000
+ Less: Redemption during the year 14.2 (5,702,500) (600,000)
+ - 5,042,000
+
+ 4,800,000 5,042,000
+
+ 14.1 During the year the Group through Meezan Bank Limited acting as an Investment Agent on behalf of
+ participating banks entered into a Musharaka Agreement for a long term financial facility of Rs. 4,800
+ million based on Diminishing Musharaka. The facility was utilized towards redemption of existing
+
+
+
+
+118 Annual Report 2011 07
+----
+Notes to the Consolidated Financial Statements
+ For the year ended 31 December 2011
+
+
+ 33.1 Credit risk
+
+ Credit risk is the risk of accounting loss to the Group if a customer or counterparty to a financial
+ instrument fails to meet its contractual obligations, and arises principally from trade receivables and
+ investment in debt securities, receivables from banks and financial institutions on account of return
+ on deposits and due from related parties. Out of the total financial assets of Rs.3,756 million (2010:
+ Rs. 3,724 million), the financial assets which are subject to credit risk amounted to Rs. 3,755 million
+ (2010: Rs. 3,723 million).
+
+ The Group's exposure to credit risk is influenced mainly by the individual characteristics of each of the
+ party. To manage exposure to credit risk in respect of trade receivables, management reviews credit
+ ratings, total deposits worthiness, and maturities of the investments made, past experience and other
+ factors. Furthermore, the Subsidiary Company deals its customers receipt against sale on advance
+ basis. The management has set a maximum credit period of one month in respect of its fertilizer sales
+ to reduce the credit risk.
+
+ All investing transactions are settled / paid for upon delivery as per the advice of investment committee.
+ The Group's policy is to enter into financial instrument contract by following internal guidelines such
+ as approving counterparties and approving credits.
+
+ Concentration of credit risk arises when a number of counter parties are engaged in similar business
+ activities or have similar economic features that would cause their abilities to meet contractual obligation
+ to be similarly effected by the changes in economic, political or other conditions.
+
+ 2011 2010
+ Rupees in '000
+
+ The maximum exposure to credit risk at the reporting date is:
+
+ Available for sale financial assets 1,156,926 1,879,401
+ Financial assets at fair value through profit and loss 1,794,162 560,530
+ Loans, advances and deposits and other receivables 71,682 31,914
+ Trade debts 2,686 2,131
+ Bank balances 729,807 1,249,618
+ 3,755,263 3,723,594
+
+
+ The Group believes that it is not exposed to major concentration of credit risk.
+
+ Available for sale investment comprise of ordinary shares of Sui Northern Gas Pipelines Limited (SNGPL)
+ and Southern Electric Power Company Limited (SEPCO) listed on Stock Exchanges. Financial assets
+ at fair value through profit or loss comprise of investments in Open End Mutual Funds.
+
+
+
+
+134 Annual Report 2011 07
+----
+Investments in ordinary shares of listed companies is valued using quoted prices in active market,
+ hence, fair value of such investments fall within level 1 in fair value hierarchy as mentioned above,
+ whereas the investments in mutual funds fall within level 2.
+
+33.5 Capital management
+
+ The Board’s policy is to maintain an efficient capital base so as to maintain investor, creditor and market
+ confidence and to sustain the future development of its business. The board of Directors monitors the
+ return on capital employed, which the Group defines as operating income divided by total capital
+ employed. The board of Directors also monitors the level of dividends to ordinary shareholders.
+
+ The Group's objectives when managing capital are:
+
+ (i) to safeguard the entity's ability to continue as a going concern, so that it can continue to provide
+ returns for shareholders and benefits for other stakeholders, and
+
+ (ii) to provide an adequate return to shareholders.
+
+ The Group manages the capital structure in the context of economic conditions and the risk characteristics
+ of the underlying assets. In order to maintain or adjust the capital structure, the Group may, for example,
+ adjust the amount of dividends paid to shareholders, issue new shares, or sell assets to reduce debt.
+
+ The Group monitors capital on the basis of the debt-to-equity ratio - calculated as a ratio of total debt
+ to equity.
+
+ The debt-to-equity ratios as at 31 Dec 2011 and at 31 Dec 2010 were as follows:
+
+
+ 2011 2010
+ Rupees in '000
+ Restated
+ Total debt 4,800,000 5,748,225
+ Less: Cash and Cash equivalents (730,748) (1,250,263)
+ Net Debt 4,069,252 4,497,962
+ Total equity 25,128,056 22,359,579
+ Debt-to-equity ratio 14% 17%
+
+ The decrease in the debt-to-equity ratio in 2011 resulted primarily due to repayment of long term
+ borrowings and less reliance on short term borrowings
+
+ Neither there were any changes in the Group’s approach to capital management during the year nor
+ the Group is subject to externally imposed capital requirements.
+
+
+
+
+ Dawood Hercules Corporation Limited
+ formerly Dawood Hercules Chemicals Limited 139
+----
+Notes to the Consolidated Financial Statements
+ For the year ended 31 December 2011
+
+
+ 34. Operating Segments
+
+ The financial information has been prepared on the basis of a single reportable segment.
+
+ 34.1 Sales from fertilizer products represent 100% (2010: 100%) of total revenue of the Subsidiary Company.
+
+ 34.2 All sales are made by the Subsidiary Company in Pakistan.
+
+ 35. Related party transactions
+
+ The related parties comprise associated companies, related group companies, directors of the Group,
+ companies where directors also hold directorship, and key management employees. The Group in the
+ normal course of business carries out transactions with various related parties. Amounts due from and
+ to related parties are shown under receivables and payables. Details of transactions with related parties,
+ other than those which have been specifically disclosed elsewhere in these accounts are as follows:
+
+ 2011 2010
+ Rupees in '000
+
+ Associated company
+ Sale of goods and services 16,242 14,400
+ Purchase of goods and services 1,203,337 2,348,821
+ Dividend Income 919,862 867,134
+ Insurance claim receivable - 16,347
+ Loan and markup - Meezan Bank Limited 2,227,299 133,334
+ Reimbursement of expenses from related party 2,616 4,757
+ Reimbursement of expenses to related party 1,057 4,582
+
+ Other related parties
+ Gratuity funds 22,091 18,930
+ Provident funds 30,701 28,892
+
+ Key management personnel
+ Sale of fixed assets 13,781 -
+
+ No buying or selling commission has been paid to any related party.
+
+ 36. Production capacity
+
+ As against the annual production capacity of 445,500 tons (2010: 445,500 tons) of urea fertilizer, the
+ plant produced 199,900 tons (2010: 456,120 tons) which was 44.87 % (2010: 102.38%) of designed
+ capacity. This shortfall in production was due to non-availability of gas.
+
+
+
+
+140 Annual Report 2011 07
+----
+Pattern of Shareholding
+ As at 31 December 2011
+ Disclosure Requirement under the Code of Corporate Governance
+
+ Details of holding on 31.12.2011
+
+
+ 1 Associated Companies, Undertakings and Related Parties
+
+
+ Dawood Lawrencepur Limited 77,931,896
+ Dawood Foundation 18,991,988
+ Cyan Limited 8,780,760
+ Patek (Pvt.) Ltd. 155,284
+ Dawood Corporation (Pvt.) Ltd. 101,844
+ Sach International (Pvt.) Ltd. 6,996
+
+
+ 2 NIT & ICP
+
+ National Bank of Pakistan, Trustee Department 2,120,896
+ IDBP (ICP UNIT) 766
+ National Investment Trust Limited 12,132
+ Investment Corporation of Pakistan 50
+
+ 3 Directors & CEO (including holding of their spouses & minor children)
+
+ Mr. Hussain Dawood - Chairman 38,273,516
+ Mr. Shahzada Dawood 5,111,616
+ Mr. A. Samad Dawood 5,111,616
+ Mr. Isar Ahmad 10,000
+
+ 4 Executives 540
+
+ 5 Public Sector Companies and Corporations -
+
+ 6 Banks, Development Finance Institutions, Non-Banking Finance 34,646,385
+ Institutions, Insurance Companies, Modarabas & Mutual Funds
+
+ 7 Shareholders holding ten percent or more shares
+
+ Faisal Private Bank (Switzerland) SA 66,653,068
+ Dawood Lawrencepur Limited 77,931,896
+
+
+
+
+142 Annual Report 2011 07

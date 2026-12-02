@@ -1,0 +1,893 @@
+Label: N146-023
+Company: AHL
+Report year (YEAR): 2007
+
+Pattern of shareholding as at June 30, 2007
+
+ (Annexure III)
+ No. of Shareholding Total shares
+ shareholders From To held
+ 603 1 100 48,511
+ 2680 101 500 991,692
+ 2077 501 1,000 1,811,940
+ 3145 1,001 5,000 7,837,333
+ 718 5,001 10,000 5,326,556
+ 211 10,001 15,000 2,684,920
+ 108 15,001 20,000 1,941,010
+ 67 20,001 25,000 1,537,881
+ 52 25,001 30,000 1,464,413
+ 28 30,001 35,000 912,905
+ 17 35,001 40,000 633,089
+ 13 40,001 45,000 559,299
+ 18 45,001 50,000 871,545
+ 15 50,001 55,000 782,057
+ 16 55,001 60,000 939,063
+ 11 60,001 65,000 686,642
+ 12 65,001 70,000 811,184
+ 12 70,001 75,000 880,745
+ 6 75,001 80,000 463,432
+ 9 80,001 85,000 742,923
+ 5 85,001 90,000 442,111
+ 4 90,001 95,000 368,571
+ 4 95,001 100,000 400,000
+ 39 100,001 200,000 5,339,963
+ 14 200,001 300,000 3,696,758
+ 9 300,001 400,000 2,985,707
+ 7 400,001 500,000 3,078,297
+ 4 500,001 600,000 2,307,100
+ 4 600,001 700,000 2,605,253
+ 2 700,001 800,000 1,520,500
+ 1 800,001 900,000 873,400
+ 5 900,001 1,000,000 4,838,903
+ 1 1,000,001 2,000,000 1,261,100
+ 4 2,000,001 3,000,000 9,910,599
+ 1 3,000,001 4,000,000 3,444,500
+ 1 4,000,001 6,000,000 6,000,000
+ 1 6,000,001 50,000,000 45,000,000
+ 1 50,000,001 120,000,000 174,000,098
+
+ 9925 300,000,000
+
+
+
+
+13
+----
+Categories of shareholders as at June 30, 2007
+
+
+
+
+Categories of shareholders No. Shares held Percentage
+ (%)
+
+Directors, Chief Executive & their
+Spouse and Minor Childern 9 219,147,865 73.05
+
+ Mr. Arif Habib, Chief Executive - 174,000,098 58.00
+
+ Mrs. Zetun Arif,
+ W/o. Mr. Arif Habib - 45,000,000 15.00
+
+ Mr. Sirajuddin Cassim, Director - 66,666 0.02
+
+ Mr. Nasim Beg, Director - 33,999 0.01
+
+ Syed Ajaz Ahmed, Director - 666 -
+
+ Mr. Kashif A. Habib, Director - 23,333 0.01
+
+ Mr. Rahim Khanani, Director - 666 -
+
+ Mr. Muhammad Akmal Jameel
+ Director - 21,771 0.01
+
+ Mr. Asadullah Khawaja, Director - 666 -
+
+Public Sector Companies and Corporations - - -
+
+Banks, Development Financial Institutions &
+Non Banking Financial Institutions 30 10,603,298 3.53
+
+Insurance Companies 7 174,420 0.06
+
+Modarabas and Mutual Funds 27 7,266,454 2.42
+
+Other Joint Stock Companies & Funds 177 12,735,240 4.25
+
+Foreign Investors 14 393,165 0.13
+
+Individuals - Local 9661 49,679,558 16.56
+
+Total 9925 300,000,000 100.00
+
+
+Shareholders holding 10% or more 2 219,000,098 73.00
+
+
+
+
+ 14
+----
+BALANCE SHEET
+ as at June 30, 2007
+
+
+ (Rupees)
+
+ Note 2007 2006
+
+Share Capital and Reserves
+Authorized capital:
+300,000,000 (2006:50,000,000) ordinary
+shares of Rs. 10/- each 3,000,000,000 500,000,000
+
+
+Issued, subscribed and paid up capital
+Ordinary shares of Rs.10/- each 3,000,000,000 290,000,000
+Buy back of shares - (20,000,000)
+ 4 3,000,000,000 270,000,000
+General reserves 4,000,000,000 4,000,000,000
+Surplus on remeasurement of investments
+- Net of tax 5,833,518,210 1,929,406,463
+Unappropriated profit 5,241,070,168 4,491,235,243
+ 18,074,588,378 10,690,641,706
+
+
+Non current liabilities
+Deferred tax liability 5 1,833,794,116 1,251,296,567
+
+
+Current liabilities
+Short term borrowing 6 - 24,051,162
+Trade and other payables 7 122,339,161 63,091,763
+Markup accrued 380,115 8,249,621
+Taxation 8 18,122,191 22,112,500
+ 140,841,467 117,505,046
+Contingency 9 - -
+
+
+ 20,049,223,961 12,059,443,319
+
+
+The annexed notes form an integral part of these financial statements.
+
+
+
+
+ 22
+----
+3.16 Related Party Transactions
+
+ The Company account for all transactions at arm's length prices using Comparable
+ Uncontrolled Price Method.
+
+ 3.17 Revenue Recognition
+
+ (i) Capital Gain or Loss
+ Capital gains and losses on sale of marketable securities are recorded on the date of
+ sale.
+
+ (ii) Dividend / Return on Securities
+ Dividend income is recognized when the right to receive payment is established.
+ Whereas, return on securities other than shares is recognized on accrual basis.
+
+ (iii) Brokerage
+ Brokerage income is recognized as and when such services are provided.
+
+ (iv) Underwriting Commission
+ Underwriting commission is recognized when the agreement is executed.
+
+ (v) Mark-up Interest
+ Mark-up income is recognized on a time proportion basis that takes into account the
+ effective yield.
+
+ (vi) Income on CFS
+ Income on CFS is recognized on accrual basis.
+
+4 Issued, Subscribed and Paid-up Capital
+ Numbers (Rupees)
+
+ 2007 2006 2007 2006
+
+ 4,000,000 4,000,000 Ordinary shares of Rs.10/-
+ each issued at par fully
+ paid in cash 40,000,000 40,000,000
+
+ 1,000,000 1,000,000 Ordinary shares of Rs.10/-
+ each issued at premium of
+ Rs.30/- per fully paid in cash 10,000,000 10,000,000
+
+ 297,000,000 24,000,000 Ordinary shares of Rs.10/-
+ each issued as fully paid
+ bonus shares 2,970,000,000 240,000,000
+ 3,020,000,000 290,000,000
+
+ - 2,000,000 Ordinary shares of Rs.10/-
+ each buy-backed at Rs.360/-
+ per share (20,000,000) (20,000,000)
+ 3,000,000,000 270,000,000
+
+
+
+
+31
+----
+4.1 During financial year 2005-2006, the company acquired two million shares of Rs.10/- each from its
+ shareholders through tender notice at a price of Rs.360/- per share pursuant to section 95-A of the
+ Companies Ordinance, 1984 and Companies (Buy-back of shares) Rules, 1999. The acquisition
+ resulted in reduction in capital by Rs.20 million and in unappropriated profit by Rs.700 million.
+ (Rupees)
+
+ Note 2007 2006
+
+5 Deferred Tax Liability
+
+ Credit balances arising in respect of:
+ - Surplus on remeasurement of investment in
+ subsidiaries 1,011,110,210 662,676,876
+ - Gain on remeasurement of investment in associate 822,683,906 588,619,691
+ 1,833,794,116 1,251,296,567
+
+
+6 Short Term Borrowing - Secured - 24,051,162
+
+ This represents balance against short term running finance facilities obtained under mark-up arrangements
+ of Rs.5,150 million (2006: Rs.5,150 million) from various commercial banks carrying mark-up rate ranging
+ from 11% to 12.5% (2006: 11% to 12.5%) per annum calculated on a daily product basis payable quarterly.
+ The arrangements are secured against pledge of marketable securities.
+
+7 Trade and Other Payables
+
+ Creditors 10,000,000 51,543,247
+ Payable against securities transactions 101,580,601 -
+ Accrued expenses 10,063,618 6,976,071
+ Unclaimed dividend - 279,695
+ Staff provident fund - 3,487,917
+ Other liabilities 694,942 804,833
+ 122,339,161 63,091,763
+8 Taxation
+
+ Opening balance 22,112,500 56,400,000
+ Provided during the year 18,481,205 22,441,583
+ Adjusted during the year (22,471,514) (56,729,083)
+ Closing balance 18,122,191 22,112,500
+
+
+ The income tax assessments of the company have been finalized upto and including the tax year 2006.
+
+9 Contingency
+
+ The Company is contesting alongwith other defendants, four suits filed by M/s. Diamond Industries Limited
+ and Mr. Iftikhar Shafi (The Plaintiffs), in the year 2002-2003 and by M/s. Shafi Chemicals Industries Limited
+ and Mr. Nisar Elahi (The Plaintiffs), for damages jointly against Mr. Saleem Chamdia, Mr. Arif Habib,
+ Mr. Aqil Karim Dedhi, Mr. A. Ghaffar Usman Moosani, Mr. Shahid Ghaffar, the Karachi Stock Exchange
+ (Guarantee) Limited (KSE), the Securities and Exchange Commission of Pakistan, the Central Depository
+ Company of Pakistan (CDC), M/s. Saleem Chamdia Securities (Private) Limited, M/s. Arif Habib Securities
+ Limited, M/s. Moosani Securities Limited and M/s. Aqil Karim Dedhi Securities Limited. The suits are for
+ recovery of damages amounting to Rs.10,989,948,199/-, Rs.5,606,611,760/-, Rs.1,701,035,843/- and
+ Rs.428,440,971/- respectively against the decision of the Karachi Stock Exchange in respect of Risk
+
+
+
+ 32
+----
+Management System of its Clearing House during the year 2000. As the Chairman and Chief Executive
+ of the Company was the Chairman of the Board of Directors of the KSE for the year 2000, the Company
+ has been made party to the suits by the plaintiff. All the suits at present are pending before the Sindh High
+ Court, Karachi. While individual liability of respective individuals and undertakings is not quantifiable, in
+ the opinion of the legal advisor of the Company the suits are likely to be dismissed as these are not based
+ on factual or legal basis and no financial liability is expected to accrue as a consequence of the said suits
+ against the company. The Company has hence not made any provision in this respect in these financial
+ statements.
+
+10 Property and Equipment
+ C O S T D E P R E C I A T I O N
+ Written down
+ Particulars As at Additions/ As at As at For the year As at value as at
+ Rate
+ July 1, 2006 (Deletions) June 30, 2007 July 1, 2006 /(Adjustment) June 30, 2007 June 30, 2007
+ %
+
+ Computer & allied 4,761,205 283,201 2,582,595 33 2,093,704 496,957 1,431,282 1,151,313
+ (2,461,811) (1,159,379)
+
+ Office equipment 316,375 - 316,375 10 84,121 32,928 117,049 199,326
+ -
+
+ Vehicles 7,640,340 - 6,305,340 20 1,524,437 922,146 2,256,179 4,049,161
+ (1,335,000) (190,404)
+
+ Total Rupees 2007 12,717,920 283,201 9,204,310 3,702,262 1,452,030 3,804,510 5,399,800
+ (3,796,811) (1,349,783)
+
+ Total Rupees 2006 10,685,224 8,246,332 12,717,920 3,929,739 2,240,548 3,702,262 9,015,659
+ (6,213,636) (2,468,026)
+
+ 10.1 Where written down value of a fixed asset falls below Rs.10,000 or any addition is made upto
+ Rs.10,000, the same is charged directly to Profit & Loss Account.
+
+ 10.2 During the period further relevant assets transferred to AHL having cost Rs.3.57 million and written
+ down value Rs.2.45 million.
+
+ (Rupees)
+
+ Note 2007 2006
+
+11 Long Term Investments
+
+ Investments in Related Parties:
+ Subsidiaries & Associated Undertakings 11.1 14,226,560,738 6,271,729,828
+
+ Other Investments:
+ Available for Sale 11.2 282,280,000 268,600,000
+ 14,508,840,738 6,540,329,828
+
+
+
+
+33
+----
+11.1 Investments in Related Parties
+ Subsidiaries & Associated Undertakings
+
+ These shares are of Rs.10/- each unless stated otherwise.
+ Number of Shares Particulars Activity Holding (%) Carrying value Value per share
+ 2007 2006 2007 2006 2007 2006 2007 2006
+ Restated
+ ---------------- Rupees -------------- ---------- Rupees --------
+ 8,112,000 4,056,000 Arif Habib Investment
+ Management Ltd. Asset
+ (Unquoted, subsidiary) management 62.40 62.40 159 296.55
+ Fair value Fair value
+
+ Opening balance 1,202,806,800 1,118,890,047
+
+ Surplus on remeasurement
+ of investment at fair value 87,001,200 83,916,753
+ 1,289,808,000 1,202,806,800
+ 15,000,000 20,000,000 Arif Habib Limited (Quoted,
+ subsidiary) Brokerage 75 100 203.90 72.64
+ Fair value Fair value
+ Opening balance 1,452,876,539 50,030,000
+
+ Addition during the year - 49,970,000
+ (right issue)
+
+ Surplus on remeasurement
+ of investment at fair value 1,605,623,461 1,352,876,539
+ 3,058,500,000 1,452,876,539
+
+ 267,334,042 - Arif Habib Rupali Bank Ltd.
+ (Unquoted, subsidiary) Banking 89.11 - 20 -
+ Fair value
+
+ Opening balance 99,920 99,920
+
+ Addition during the year 2,753,340,500 -
+
+ Surplus on remeasurement
+ of investment at fair value 2,593,240,420 -
+ 5,346,680,840 99,920
+
+ 1,300 1,300 Arif Habib DMCC, Incorporated Brokerage &
+ in Dubai (Unquoted, subsidiary) commodity
+ consultancy 100 100 2,266 23,115
+ Cost Cost
+
+ Opening balance 30,243,769 30,243,769
+
+ Adjustment (297,871) -
+ 29,945,898 30,243,769
+
+ 425,000 - Pakistan Private Equity Venture
+ Management Ltd. capital
+ (unquoted, subsidiary) management 85 - 4,250,000 - 10 -
+ Cost
+
+
+ 22,291,830 22,291,830 Pakarab Fertilizer Limited Manuf. &
+ (Unquoted, associate) sale of fertilizer 30 30 200 160
+ Fair value Fair value
+
+ Opening balance 3,566,692,800 1,324,332,073
+
+ Gain on remeasurement of
+ investment at fair value 891,673,200 2,242,360,727
+ 4,458,366,000 3,566,692,800
+
+ 1,901,000 1,901,000 Rozgar Micrrofinance Bank
+ Limited (Unquoted, associate) Banking 19.01 19.01 19,010,000 19,010,000 10 10
+ Cost Cost
+
+
+ 2,000,000 - Takaful Pakistan Limited Islamic
+ (Unquoted, associate) Insurance 10.00 0.00 20,000,000 - 10 -
+ Cost
+ 14,226,560,738 6,271,729,828
+
+
+
+ 34
+----
+14 Investment - At Fair Value Through Profit & Loss
+ No. of Shares Name of Script / Cost Rate Average Cost Market Rate Market Value Profit / (Loss)
+ June 2007 June 2006 Company June 2007 June 2006 June 2007 June 2006 June 2007 June 2006 June 2007 June 2006 June 2007 June 2006
+
+ Open End Mutual Fund
+ - 40,000 Atlas Stock Mkt Fund - 444 - 17,778,173 - 655.9 - 26,237,200 - 8,459,027
+ 400,000 - HBL Income Fund 100.0 - 40,000,000 - 102.68 - 41,072,000 - 1,072,000 -
+ 100,000 - MCB Dynamic Cash Fund 100.0 - 10,000,000 - 103.36 - 10,335,700 - 335,700 -
+ 500,000 40,000 50,000,000 17,778,173 51,407,700 26,237,200 1,407,700 8,459,027
+
+ Close End Mutual Fund
+ 2,884,250 2,525,000 1st. Dawood M. Fund 8.61 9.90 24,832,114 25,000,000 9.00 9.30 25,958,250 23,482,500 1,126,136 (1,517,500)
+ 492,480 492,480 AKD Index Tracker Fund 10.00 10.00 4,924,800 4,924,800 13.70 9.40 6,746,976 4,629,312 1,822,176 (295,488)
+ - 2,800,954 BSJS Balance Fund - 8.91 - 24,946,700 - 12.15 - 34,031,591 - 9,084,891
+ - - UTP Large Capitl Fund - - - - - - - - - -
+ 1,019,329 1,019,329 Meezan Balance Fund 10.00 10.00 10,193,290 10,193,290 10.25 10.05 10,448,122 10,244,256 254,832 50,966
+30,276,000 33,301,500 Pak Strateg. Alloc. Fund 9.41 9.39 284,775,027 312,651,732 10.50 10.65 317,898,000 354,660,975 33,122,973 42,009,243
+15,191,643 14,177,143 Pakistan Premier Fund 9.81 9.67 149,035,172 137,082,222 15.00 14.25 227,874,645 202,024,288 78,839,473 64,942,066
+49,863,702 54,316,406 473,760,403 514,798,744 588,925,993 629,072,922 115,165,590 114,274,178
+
+ Modaraba
+ - 1,522,500 B.R.R. Int'l Modaraba - 10.40 - 15,834,000 - 6.85 - 10,429,125 - (5,404,875)
+ 5,500 - Allied Rental Modaraba 12.64 - 69,500 - 11.50 - 63,250 - (6,250) -
+ - 400,000 1st ABL Modaraba - 18.00 - 7,198,800 - 18.35 - 7,340,000 - 141,200
+ 5,500 1,922,500 69,500 23,032,800 63,250 17,769,125 (6,250) (5,263,675)
+
+ Investment Bank
+ 1,746,639 1,574,469 1st, Dawoood Inv. Bank 11.05 12.71 19,297,030 20,004,108 28.95 21.80 50,565,199 34,323,424 31,268,169 14,319,316
+10,000,000 - Pervez Ahmed Securities 10.00 - 100,000,000 - 22.70 - 227,000,000 - 127,000,000 -
+ - 400 Jahngir Sidiqi Cap Mkt - 149.19 - 59,676 - 215.0 - 86,000 - 26,324
+ 515,800 - Jahangir Siddiqi (Pref) 10.17 - 5,245,365 - 21.00 - 10,831,800 - 5,586,435 -
+ - 185,100 Jahangir Siddiqui & Co. - 205.2 - 37,979,240 - 204.9 - 37,926,990 - (52,250)
+12,262,439 1,759,969 124,542,395 58,043,024 288,396,999 72,336,414 163,854,604 14,293,390
+
+ Commercial Bank
+ - 2,060,922 Bank of Punjab - 81.67 - 168,311,450 - 82.70 - 170,438,249 - 2,126,799
+ - 4,470,000 Union Bank Limited - 74.66 - 333,735,577 - 74.00 - 330,780,000 - (2,955,577)
+ - 500,000 MCB Bank Limited - 187.85 - 93,927,060 - 210.3 - 105,150,000 - 11,222,940
+ 2,000,000 1,934,400 Askari Bank Limited 103.38 90.40 206,761,715 174,888,918 105.90 77.55 211,800,000 150,012,720 5,038,285 (24,876,198)
+ - 450,000 Faysal Bank Ltd - 68.91 - 31,009,838 - 61.50 - 27,675,000 - (3,334,838)
+ - 2,387 IFIC (NDLC) - 15.69 - 37,455 - 20.50 - 48,934 - 11,479
+ - 55,500 Mybank Limited - 20.87 - 1,158,100 - 19.95 - 1,107,225 - (50,875)
+ - 190,000 National Bank Pak - 179.4 - 34,094,997 - 215.5 - 40,945,000 - 6,850,003
+ 2,000,000 9,663,209 206,761,715 837,163,395 211,800,000 826,157,128 5,038,285 (11,006,267)
+
+ Textile Weaving
+ 55,110 56,100 Kohinoor Weaving 17.75 19.52 978,064 1,095,197 29.50 26.50 1,625,745 1,486,650 647,681 391,453
+
+ Textile Spinning
+ 236,280 208,200 Din Textile 26.07 26.61 6,159,115 5,539,375 27.90 28.50 6,592,212 5,933,700 433,097 394,325
+ 352,200 352,200 Gadoon Textile 79.01 79.01 27,825,581 27,825,581 77.80 72.85 27,401,160 25,657,770 (424,421) (2,167,811)
+ 250,288 227,535 Gulistan Textile 21.89 24.08 5,479,200 5,479,200 25.70 21.50 6,432,402 4,892,002 953,202 (587,198)
+ 2,000,000 - Hira Textile 12.50 - 25,000,000 - 10.00 - 20,000,000 - (5,000,000) -
+ 185 979,185 Dewan Spinning Mills 10.00 10.00 1,850 9,791,850 8.95 6.70 1,656 6,560,539 (194) (3,231,311)
+ 953,400 953,400 Ideal Spinning 8.29 8.29 7,899,290 7,899,290 5.95 7.00 5,672,730 6,673,800 (2,226,560) (1,225,490)
+ 3,792,353 2,720,520 72,365,036 56,535,296 66,100,159 49,717,812 (6,264,877) (6,817,484)
+
+
+
+
+ 36
+----
+(Rupees)
+
+ Note 2007 2006
+
+23 Other Income
+
+ Income from Financial Assets:
+ Profit on bank deposits 40,766 172,358
+ Gain on foreign currency translation - 84,052
+ Other service charges - 146,715
+ Recovery of doubtful debts 4,070,174 -
+ Profit on investment in Pre-IPO of Funds 668,908 -
+
+ Income on Loans from Related Party:
+ Markup on loan to associated undertaking - 2,645,872
+ 4,779,848 3,048,997
+
+24 Provision for Taxation
+
+ Current 18,122,191 22,112,500
+ Prior 359,014 329,083
+ Deferred 234,064,215 588,619,691
+
+ 252,545,420 611,061,274
+
+
+25 Remuneration of Chief Executive, Directors and Executives
+
+ 25.1 The Chief Executive of the company presently draws no remuneration for holding the office.
+
+ 25.2 For the purpose of disclosure those employees are considered as executives whose basic salary
+ exceeds five hundred thousand rupees in a financial year.
+
+ 25.3
+ Directors Executives
+ 2007 2006 2007 2006
+
+ Managerial remuneration - 804,008 - 373,512
+
+ House rent allowance - 294,306 - 168,080
+
+ Conveyance - 3,600 - 2,400
+
+ Utilities - 65,400 - 37,344
+
+ Contribution to provident fund - 81,750 - 46,688
+
+ Medical allowance - 32,700 - 18,672
+
+ - 1,281,764 - 646,696
+
+ Number of persons - 1 - 1
+
+
+
+
+41
+----
+27.2 Concentration of Credit Risk and Credit Exposure of the Financial Instruments.
+
+ Credit risk is the risk that one party to a financial instrument will fail to discharge obligation and
+ cause the other party to incur a financial loss.
+
+ The company is not exposed to major concentration of credit risk as its debt securities are marketable
+ and readily traded on the stock exchange. The company seeks to minimize its credit risk exposure
+ by dealing with customers considered credit worthy against pledge of marketable securities and
+ makes full provision against those balances considered doubtful of recovery.
+
+ 27.3 Fair Value of Financial Instruments
+
+ Fair value is an amount for which an asset could be exchanged or a liability settled between
+ knowledgeable willing parties in arm's length transaction. Consequently, differences may arise
+ between the carrying values and the fair value estimates.
+
+ Underlying the definition of fair value is the presumption that the company is a going concern without
+ any intention or requirement to curtail materially the scale of its operations or to undertake a
+ transaction on adverse terms.
+
+ The carrying value of all the financial assets and liabilities reflected in the financial statements
+ approximate their fair value.
+
+ 27.4 Liquidity Risk
+
+ Prudent liquidity risk management implies maintaining sufficient cash and marketable securities and
+ the availability of funding through an adequate amount of committed credit facilities. Company
+ treasury aims at maintaining flexibility in funding by keeping regular credit lines with the banks.
+ (Rupees)
+
+28 Cash and Cash Equivalents Note 2007 2006
+
+ Cash and bank balances 288,574,762 584,751,815
+ Investments - at fair value through profit and loss 5,134,859,682 3,371,947,570
+ Receivable against securities transactions - 521,066,342
+ Short term borrowing - (24,051,162)
+ 5,423,434,444 4,453,714,565
+
+29 Related Party Transactions
+
+ Brokerage paid to:
+ - Arif Habib Limited 19,574,595 -
+
+ Brokerage earned from
+ - Pakistan Income Fund (PIF) - 268,000
+ - Pakistan Stock Market Fund (PSMF) - 270,000
+ - Pakistan Premier Fund (PPF) - 153,000
+ - Pakistan Capital Market Fund Limited (PCMF) - 267,000
+ - Pakistan Strategic Allocation Fund (PSAF) - 530,000
+
+ Maximum balance due from/(to) at the end of any month
+ - Arif Habib Investment Management Ltd. (4,594,900) 68,600,000
+ - Arif Habib Ltd. 2,152,955,886 500,000,000
+
+ Mark-up income on loan to AHIML - 2,645,872
+
+ Current bank account balance maintained with
+ Arif Habib Rupali Bank Limited (subsidiary) as of
+ balance sheet date 271,477,810 -
+
+
+
+43
+----
+C O N S O L I DAT E D B A L A N C E S H E E T
+ as at June 30, 2007
+
+ (Rupees)
+
+ Note 2007 2006
+
+EQUITY & LIABILITIES
+
+Share Capital and Reserves
+Authorized capital:
+300,000,000 (2006:50,000,000)
+Ordinary shares of Rs. 10/- each 3,000,000,000 500,000,000
+
+Issued, subscribed and paid-up capital:
+
+Ordinary shares of Rs.10/- each 3,020,000,000 290,000,000
+Buy back of shares (20,000,000) (20,000,000)
+
+ 4 3,000,000,000 270,000,000
+
+General reserve 4,019,567,665 4,000,000,000
+
+Surplus on remeasurement of investments - Net 110,842,696 158,668,673
+Exchange differences on translation to
+presentation currency 108,881 (23,279)
+Unappropriated profit 4,426,009,399 3,813,762,493
+ 11,556,528,641 8,242,407,887
+Minority interest 752,403,630 216,081,841
+Total equity 12,308,932,271 8,458,489,728
+
+Long term liabilities 5 202,384,500 74,310,100
+Liability against assets subject to finance lease 6 1,564,806 2,654,067
+Deferred tax liability 7 36,507,428 2,366,234
+
+Current liabilities
+
+Deposits and other accounts 4,568,958,488 -
+Bills Payable 19,612,000 -
+Borrowing from financial institutions 1,183,054,000 -
+Trade and other payables 8 506,004,211 313,943,858
+Short term running finance 9 - 82,925,541
+Taxation 10 119,899,615 106,556,431
+Current portion of long-term liabilities 57,450,000 113,700,000
+Current portion of liability against assets
+subject to finance lease 1,089,225 994,823
+Accrued markup 4,195,581 18,839,364
+Deferred income - 3,262,020
+ 6,460,263,120 640,222,037
+Contingency 11 - -
+ 19,009,652,125 9,178,042,166
+
+
+The annexed notes form an integral part of these financial statements.
+
+
+ 48
+----
+(Rupees)
+
+ Note 2007 2006
+
+8 Trade and Other payables
+
+ Creditors 416,058,461 218,184,735
+ Accrued expenses 58,359,112 82,562,777
+ Due to KSE members 922,446 633,052
+ Unclaimed dividend - 279,695
+ Staff provident fund 2,015,513 4,149,719
+ Commission payable - -
+ Taxation 10,681,524 1,257,503
+ Other liabilities 17,967,155 6,876,377
+ 506,004,211 313,943,858
+
+
+
+9 Short Term Running Finance - Secured - 82,925,541
+
+ This represents balance against short term running finance facilities obtained under mark-up arrangements
+ of Rs.5,175 million (2006: Rs.4,475 million) from various commercial banks carrying mark-up rate ranging
+ from 11% to 12.5% (2006: 4.5% to 9.46%) per annum calculated on a daily product basis payable quarterly.
+ The arrangements are secured against pledge of marketable securities.
+
+10 Taxation
+
+ Opening balance 106,556,431 56,400,000
+ Provided during the year : 120,462,829 106,919,514
+ Adjusted during the year (107,119,645) (56,763,083)
+ Closing balance 119,899,615 106,556,431
+
+11 Contingencies and Commitments
+
+ 11.1 Contingency
+
+ The Parent Company is contesting alongwith other defendants, four suits filed by M/s. Diamond
+ Industries Limited and Mr. Iftikhar Shafi (The Plaintiffs), in the year 2002-2003 and by M/s. Shafi
+ Chemicals Industries Limited and Mr. Nisar Elahi (The Plaintiffs), for damages jointly against Mr. Saleem
+ Chamdia, Mr.Arif Habib, Mr.Aqil Karim Dedhi, Mr. A. Ghaffar Usman Moosani, Mr. Shahid Ghaffar,
+ the Karachi Stock Exchange (Guarantee) Limited (KSE), the Securities and Exchange Commission
+ of Pakistan, the Central Depository Company of Pakistan (CDC), M/s.Saleem Chamdia Securities
+ (Private) Limited, M/s.Arif Habib Securities Limited, M/s.Moosani Securities Limited and M/s.Aqil
+ Karim Dedhi Securities Limited. The suits are for recovery of damages amounting to
+ Rs.10,989,948,199/-, Rs.5,606,611,760/-, Rs.1,701,035,843/- and Rs.428,440,971/- respectively against
+ the decision of the Karachi Stock Exchange in respect of Risk Management System of its Clearing House
+ during the year 2000. As the Chairman and Chief Executive of the Company was the Chairman of
+ the Board of Directors of the KSE for the year 2000, the Company has been made party to the
+ suit by the plaintiff. All the suits at present are pending before the Sindh High Court, Karachi. While
+ individual liability of respective individuals and undertakings is not quantifiable, in the opinion of the
+ legal advisor of the Company the suits are likely to be dismissed as these are not based on factual or
+ legal basis and no financial liability is expected to accrue as a consequence of the said suits against the
+ company. The Company has hence not made any provision in this respect in these financial statements.
+
+
+
+
+ 62
+----
+(Rupees)
+
+ Note 2007 2006
+
+ 11.2 Commitment
+ Commitment to KSE Clearing House in
+ respect of trading in securities-
+ (receivable)/payable (285,741,237) -
+
+ 11.3 Transactions-Related Contingent
+ Liabilities/Commitments
+
+ Guarantees Given in Favor of:
+ Government 4,698,000 -
+ Others 1,620,000 -
+ 6,318,000 -
+
+ 11.4 Trade Related Contingent Liabilities
+
+ Letter of Credit 85,340,000 -
+ Acceptances 7,640,000 -
+ 92,980,000 -
+
+ 11.5 Other Contingencies - Claims Against
+ Banks Not Acknowledged as Debts 83,903,000 83,903,000
+
+ 11.6 Commitments in Respect of Forward Lending
+
+ Forward repurchase agreement lending - 49,286,000
+
+ 11.7 Commitments in Respect of
+ Future Contracts
+
+ Purchase - 3,501,000
+ Sale 16,643,000 26,736,000
+ 16,643,000 30,237,000
+
+ 11.8 Commtments for the Acquisition of
+ Operating Fixed Assets
+
+ Civil works 25,382,000 14,168,000
+ Acquisition of computer software 18,273,000 38,876,000
+ 43,655,000 53,044,000
+
+ 11.9 Underwriting Commitments - 50,000,000
+
+
+ 11.10 In the year 2005, DCIT completed assessment for the tax year 2003 of Rupali Bank Limited - Pakistan
+ Branch (RBL) and created an additional tax demand of Rs.42.241 million on account of disallowance
+ of provision made by RBL against the non performing advances amounting to Rs.89-12 million. the
+ order of CIT was set aside by the Commissioner of Income Tax (Appeals) vide its order No.65,66,
+ dated June 22, 2005 for reconsideration by the DCIT in the light of orders passed by higher forum
+ in this context. RBL as well as the tax department have fieled appeal with ITAT against the order
+ of cCIT appeals which is pending. No provision has been made in this respect in these financial
+ statements as in the opinion of Tax Consultants, the case is likely to be decided in fovour of RBL
+ based on precedence.
+
+
+63
+----
+13 Intangible Assets
+
+ C O S T A M O R T I Z A T I O N
+ Written down
+ Particulars As at Additions/ As at As at For the year As at value as at
+ Rate
+ July 1, 2006 (Transfer) June 30, 2007 July 1, 2006 /(Adjustment) June 30, 2007 June 30, 2007
+ %
+
+ Software 9,945,620 125,084,136 135,029,756 33 6,173,133 1,332,478 7,505,611 127,524,145
+ - -
+
+ Total Rupees 2007 12,717,920 125,084,136 135,029,756 6,173,133 1,332,478 7,505,611 127,524,145
+
+ Total Rupees 2006 9,573,120 372,500 9,945,620 4,401,091 1,772,042 6,173,133 3,772,487
+
+
+ (Rupees)
+
+ Note 2007 2006
+
+14 Capital Work-in-Progress
+
+ Customized software 390,920 120,000
+ Advance for office premises 6,579,119 6,579,119
+ Advance to contractors & suppliers 9,181,823 -
+ Civil works 27,629,668 -
+ Advance for residential appartment 22,813,851 20,789,506
+ 66,595,381 27,488,625
+
+15 Membership and Licenses
+
+ Membership
+ -- Karachi Stock Exchange (Guarantee) Limited 15,000,000 15,000,000
+ -- Islamabad Stock Exchange (Guarantee) Limited 4,000,000 4,000,000
+ -- Lahore Stock Exchange (Guarantee) Limited 7,000,000 7,000,000
+ -- National Commodity Exchange of Pakistan Limited 1,000,000 1,000,000
+ -- Dubai Multi Commodities Centre 5,990,700 5,990,700
+ 32,990,700 32,990,700
+ Offices
+ -- Karachi - five offices 10,500,000 10,500,000
+ -- Lahore - one office 2,000,000 2,000,000
+ 12,500,000 12,500,000
+ Booths
+ -- Karachi - three booths 2,100,000 2,100,000
+ 47,590,700 47,590,700
+
+16 Long Term Investments
+
+ Investments in Related Parties:
+ Associated Undertakings 16.1 2,061,391,236 1,863,782,587
+ Other Investments:
+ Available for Sale 16.2 594,826,461 479,035,680
+
+ 2,656,217,697 2,342,818,267
+
+
+
+
+65
+----
+35.4 Liquidity Risk
+
+ Prudent liquidity risk management implies maintaining sufficient cash and marketable securities and the availability
+ of funding through an adequate amount of committed credit facilities and the ability to clouse out market positions
+ due to dynamic nature of business. Company treasury aims at maintaining flexibility in funding by keeping regular
+ credit lines with the banks.
+ (Rupees)
+
+36 Cash and Cash Equivalents Note 2007 2006
+
+ Cash and bank balances 785,993,951 799,897,498
+ Investments - at fair value through profit and loss 5,247,776,732 3,502,352,170
+ Receivable against securities transaction 220,554,999 548,119,056
+ Short term running finance - (82,925,541)
+
+ 6,254,325,682 4,767,443,183
+
+37 Related Party Transactions
+
+ Related parties comprise parent, subsidiary and associated companies, major shareholders, directors, companies with
+ common directorship, key management staff and employees.
+
+ 37.1 Of Arif Habib Securities Limited :
+
+ Brokerage earned from
+ -- Pakistan Income Fund (PIF) - 268,000
+ -- Pakistan Stock Market Fund (PSMF) - 270,000
+ -- Pakistan Premier Fund (PPF) - 153,000
+ -- Pakistan Capital Market Fund Limited (PCMF) - 267,000
+ -- Pakistan Strategic Allocation Fund (PSAF) - 530,000
+ Brokerage paid to
+ -- Arif Habib Limited 19,574,595 -
+
+ Maximum balance due from/(to) at the
+ end of any month
+ - Arif Habib Investment Management Ltd. (4,594,900) 68,600,000
+ - Arif Habib Ltd. 2,152,955,886 500,000,000
+ Mark-up income on loan to AHIML - 2,645,872
+
+ Current bank account balance maintained with
+ Arif Habib Rupali Bank Limited (subsidiary)
+ as of balance sheet date. 271,477,810 -
+
+
+ 37.1.1 PIF, PCMF and PSMF are open end mutual funds managed by Arif Habib Investment Management Ltd.
+
+ 37.1.2 PPF and PSAF are close end mutual funds managed by Arif Habib Investment Management Limited.
+
+ 37.2 Of Arif Habib Limited :
+
+ Transactions with such, are as follows:
+ Brokerage earned from group companies 36,601,768 4,910,953
+ Long term loan from parent company - interest free - 500,000,000
+ Liabilities transferred by parent company at book value 2,447,028 810,335,752
+
+
+
+
+ 76

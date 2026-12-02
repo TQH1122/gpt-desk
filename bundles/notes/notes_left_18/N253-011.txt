@@ -1,0 +1,872 @@
+Label: N253-011
+Company: CNERGY
+Report year (YEAR): 2021
+
+CONTENT
+05 Vision & Mission
+06 Code of Ethics
+08 Company Information
+10 Environment, Health, Safety & Security Policy
+12 Financial Highlights
+15 Chairmans’ Review
+16 Directors’ Report
+24 Statement of Compliance with the Code of Corporate Governance
+26 Review Report to the members on Statement of Compliance with
+ Best Practices of Code of Corporate Governance
+
+ Unconsolidated Financial Statements
+27 Independent Auditors’ Report
+32 Statement of Financial Position
+33 Statement of Profit or Loss
+34 Statement of Comprehensive Income
+35 Statement of Changes in Equity
+36 Statement of Cash Flows
+37 Notes to the Financial Statements
+
+
+ Consolidated Financial Statements
+76 Independent Auditors’ Report
+80 Statement of Financial Position
+81 Statement of Profit or Loss
+82 Statement of Comprehensive Income
+83 Statement of Changes in Equity
+84 Statement of Cash Flows
+85 Notes to the Financial Statements
+126 Pattern of Shareholding
+135 Notice of 27th Annual General Meeting
+141 Proxy Form (English)
+144 Proxy Form (Urdu)
+----
+Unconsolidated
+ Statement of Financial Position As at 30 June 2021
+
+
+ (Rupees in ‘000)
+
+ Note 2021 2020
+ ASSETS
+ NON-CURRENT ASSETS
+ Property, plant and equipment 4 71,511,881 70,790,402
+ Long-term investment 5 16,931,504 16,931,504
+ Long-term loans and advances 6 568,231 723,207
+ Long-term deposits 7 337,712 112,423
+ Deferred taxation 8 901,548 1,145,880
+ 90,250,876 89,703,416
+ CURRENT ASSETS
+ Stores and spares 2,081,378 2,040,667
+ Stock-in-trade 9 33,584,673 22,878,892
+ Trade debts 10 4,556,175 4,356,855
+ Loans and advances 11 1,560,131 1,362,133
+ Trade deposits and short-term prepayments 12 52,427 22,477
+ Accrued interest 362,032 312,784
+ Other receivables 13 2,162,185 1,979,163
+ Taxation - net 1,138,264 1,040,546
+ Cash and bank balances 14 2,249,958 2,319,220
+ 47,747,223 36,312,737
+ Total assets 137,998,099 126,016,153
+
+ EQUITY AND LIABILITIES
+ SHARE CAPITAL AND RESERVES
+ Share capital 15 53,298,847 53,298,847
+ Reserves (27,547,611) (31,596,513)
+ Surplus on revaluation of property, plant and equipment 3,115,366 3,641,342
+ 28,866,602 25,343,676
+ Contribution against future issue of shares 16 979,418 857,140
+ 29,846,020 26,200,816
+ NON-CURRENT LIABILITIES
+ Long-term financing 17 21,897,037 19,827,184
+ Accrued and deferred mark-up 18 5,774,166 6,525,172
+ Long-term lease liabilities 19 1,029,047 1,200,043
+ Long-term deposits 20 269,500 120,175
+BYCO PETROLEUM PAKISTAN LIMITED
+
+
+
+
+ Deferred liabilities 21 548,129 609,314
+ Deferred income - government grant 22 3,501 12,037
+ 29,521,380 28,293,925
+ CURRENT LIABILITIES
+ Trade and other payables 23 54,179,277 41,085,844
+ Advance from customers 24 2,851,374 2,948,271
+ Accrued mark-up 25 568,226 893,415
+ Short-term borrowings - secured 26 15,069,500 23,907,984
+ Annual Report
+
+
+
+
+ Current portion of non-current liabilities 5,934,329 2,662,236
+ Current portion of deferred income - government grant 22 26,966 22,635
+ Unclaimed dividend 1,027 1,027
+ 78,630,699 71,521,412
+ CONTINGENCIES AND COMMITMENTS 27
+ Total equity and liabilities 137,998,099 126,016,153
+2020-21
+
+
+
+
+ The annexed notes from 1 to 47 form an integral part of these unconsolidated financial statements.
+
+
+
+ 32 Chief Executive Officer Director Chief Financial Officer
+----
+● Mark-up on delayed payment charges are recognised on the time proportionate basis.
+
+● Interest income on short-term deposits and interest bearing advances are recognised on the time
+ proportionate basis.
+
+● Scrap sales, dealership income and rental income are recognised on an accrual basis.
+
+● Gain on disposal is recognised at the time of disposal of operating fixed assets.
+
+3.19 Earnings per share
+ The Company presents basic and diluted earnings per share (EPS) data for its ordinary shares. Basic EPS
+ is calculated by dividing the profit or loss attributable to ordinary shareholders of the Company by the
+ weighted average number of ordinary shares outstanding during the year. Diluted EPS is determined by
+ adjusting the profit or loss attributable to ordinary shareholders and the weighted average number of ordinary
+ shares outstanding for the effects of all dilutive potential ordinary shares.
+
+3.20 Contingencies
+ Contingent liability is disclosed when:
+
+● there is a possible obligation that arises from past events and whose existence will be confirmed only by
+ the occurrence or non-occurrence of one or more uncertain future events not wholly within the control of
+ the Company; or
+
+● there is a present obligation that arises from past events but it is not probable that an outflow of resources
+ embodying economic benefits will be required to settle the obligation or the amount of the obligation cannot
+ be measure with sufficient reliability.
+
+3.21 Share capital
+ Ordinary shares are classified as equity and recognized at their face value. Incremental costs directly attributable
+ to the issue of new shares or options are shown in equity as a deduction, net of tax, from the proceeds.
+
+3.22 Foreign currencies translation
+ Transactions in foreign currencies are accounted for in Pakistan Rupees at the rates prevailing on the date
+ of transaction. Monetary assets and liabilities in foreign currencies are translated into Rupees at the rates
+ of exchange which approximate those prevailing at the unconsolidated statement of financial position date.
+ Exchange differences are recognised in the unconsolidated statement of profit or loss.
+
+3.23 Operating segments
+ Operating segments are reported in a manner consistent with the internal reporting provided to the chief
+ operating decision-maker. The chief operating decision-maker, who is responsible for allocating resources
+ and assessing performance of the operating segments, has been identified as Chief Executive of the Company.
+
+3.24 Dividends and appropriations
+
+
+
+ BYCO PETROLEUM PAKISTAN LIMITED
+ Dividends and reserve appropriations are recognised in the year in which these are declared / approved.
+ The distribution of dividend and other appropriations is subject to the covenant as mentioned in note 17.2.
+
+3.25 Unclaimed dividend
+ Dividend declared and remained unpaid for the period of more than three years from the date it is due and
+ payable.
+
+3.26 Functional and presentation currency
+ These unconsolidated financial statements are presented in Pakistani Rupee, which is the Company’s
+ Annual Report
+
+
+
+
+ functional and presentation currency.
+
+
+4 PROPERTY, PLANT AND EQUIPMENT
+ (Rupees in ‘000)
+
+ Note 2021 2020
+ 2020-21
+
+
+
+
+ Operating fixed assets 4.1 43,466,979 46,473,967
+ Capital work-in-progress 4.2 27,216,293 23,119,047
+ Right-of-use assets 4.3 828,609 1,197,388
+ 71,511,881 70,790,402 47
+----
+17.4 Represents bilateral loans availed from various banks and financial institutions and are secured against the
+ Company’s fixed and current assets.
+
+ 17.5 Represents privately placed long-term Islamic certificates (Sukuk) amounting to Rs. 3,120 million, issued
+ by the Company to meet the expansion plans of the Company. This facility is secured against fixed assets
+ of the Company.
+
+ 17.6 The loans are inferior to the rights of present and future secured financial institutions which are or may be
+ lender to the Company.
+
+ 17.7 During the year, the Company entered into a novation agreement according to which loan and accrued
+ markup amounting to Rs. 14,581.630 million and 4,879.284 million respectively, novated to Integrate Pk
+ (Private) Limited, a related party, from a lender, under the Novation Agreement dated 28 June 2021.
+
+ 17.8 Includes loan amounting to Rs. 250 million obtained during the year from Integrate Pk (Private) Limited, a
+ related party, for the purpose of assembly and construction of certain oil refinery assets. The loan carries
+ interest rate of 4.5% per annum and is repayable on the basis of cash availability and no principal shall be
+ payable during the Assembly period.
+
+ 17.9 A foreign currency loan of USD 0.144 million which carries mark-up at the rate of 6 Months LIBOR+1% per
+ annum, which was due on 22 June 2012 by a bullet payment.
+
+ 17.10 A supplier’s credit amounting to USD 41.927 million novated from Cnergyico Acisal Incorporated during the
+ year ended 30 June 2015 under the agreement. This carries mark-up at the rate of LIBOR+1% per annum,
+ payable semi-annually.
+
+ 17.11 Balance amount of loan novated from the Busientco Incorporated, the Ultimate Parent Company,
+ amounting to USD 16.124 million (principal USD 15.713 million and mark-up USD 0.411 million) is
+ repayable in four unequal semi-annual installments. This carries markup at the rate of LIBOR + 1% per
+ annum, payable semi-annually.
+
+ 17.12 During the year 30 June 2018, the Company has revised its agreement with the Parent Company due to
+ which the exchange rate on principal and mark-up has been frozen on the last date of disbursement.
+ Accordingly, the Company has recognized the difference between the carrying value of the liability under
+ the old agreement and the revised obligation in the capital reserves.
+
+
+ 18 ACCRUED AND DEFERRED MARK-UP
+ (Rupees in ‘000)
+
+ Note 2021 2020
+ Mark-up on long-term financing / loans from related parties
+BYCO PETROLEUM PAKISTAN LIMITED
+
+
+
+
+ - secured 176,053 1,877,550
+ - unsecured 5,598,113 4,647,622
+ 5,774,166 6,525,172
+
+
+ 19 LONG-TERM LEASE LIABILITIES
+ Opening balance 1,449,783 1,514,461
+ Annual Report
+
+
+
+
+ Additions during the year 98,475 51,208
+ Accretion of interest 34 254,298 238,765
+ Less: Lease rentals paid (414,890) (354,651)
+ Balance at end of the year 1,387,666 1,449,783
+2020-21
+
+
+
+
+ Current portion of long-term lease liabilities (358,619) (249,740)
+ Long-term lease liabilities 1,029,047 1,200,043
+
+ 19.1 The rent expense related to short-term leases, included in administrative and, selling and distribution
+ 56 expenses, amounted to Rs. 22.089 million (30 June 2020: Rs. 11.227 million).
+----
+25 ACCRUED MARK-UP
+ (Rupees in ‘000)
+
+ Note 2021 2020
+ Long-term financing - secured 107,943 227,968
+ Short-term borrowings - secured 460,283 665,447
+ 568,226 893,415
+
+
+26 SHORT-TERM BORROWINGS
+ Secured
+ Finance against trust receipts 26.1 13,469,500 23,907,984
+ Running finance 26.2 1,600,000 – ––
+ 15,069,500 23,907,984
+
+
+26.1 The facilities have been extended by commercial banks for import and procurement of crude oil and petroleum
+ products aggregating to Rs. 27,584 million (30 June 2020: Rs. 36,700 million) out of which Rs. 14,114 million
+ (30 June 2020: Rs. 12,792 million) remains unutilized as at the unconsolidated statement of financial position
+ date. The facility carries mark-up ranging from 1 month's KIBOR plus 1.25% to 3% (30 June 2020: 1 month's
+ KIBOR plus 1% to 3%). The facility is secured against documents of title of goods, charge over the stocks of
+ crude oil and petroleum products and receivables, lien on the bank's collection account.
+
+26.2 The Company has running finance facility amounting to Rs. 1,600 million (30 June 2020: Rs. 1,600 million)
+ obtained from a commercial bank. The facility carries mark-up at the rate of three months KIBOR + 1.5%
+ (30 June 2020: three months KIBOR + 1.5%) per annum. The facility is secured by way of first pari passu
+ hypothecation charge of overall present and future current and fixed assets of the Company.
+
+
+27 CONTINGENCIES AND COMMITMENTS
+27.1 Contingencies
+
+27.1.1 Claim against the Company not acknowledged as debt amounting to Rs. 3,353.182 million (30 June 2020: Rs.
+ 3,353.182 million) comprise of late payment charges on account of delayed payments against crude oil supplies.
+
+ Furthermore, Mari Gas Limited and Pakistan Petroleum Limited have filed legal cases in Sindh High Court
+ on 22 May 2012 and 14 February 2013 claiming Rs. 233.550 million (30 June 2020: Rs. 233.550 million)
+
+
+
+ BYCO PETROLEUM PAKISTAN LIMITED
+ and Rs. 404.357 million (30 June 2020: Rs. 404.357 million) respectively for late payment charges on
+ account of delayed payments against crude oil supplies, and based on the opinion of legal advisor, the
+ Company is of the view that there are no specific contractual arrangements with the above suppliers
+ and hence no provision in respect of the same has been made in these unconsolidated financial statements.
+
+27.2 Commitments
+ (Rupees in ‘000)
+
+ 2021 2020
+ Annual Report
+
+
+
+
+27.2.1 Commitments for capital expenditure 3,175,124 731,625
+
+27.2.2 Commitments in respect of purchase of CRL’s shares 877,383 877,383
+ 2020-21
+
+
+
+
+ 61
+----
+38.2 Associated companies, subsidiaries, joint ventures or holding companies incorporated outside Pakistan:
+
+ Name Country of Incorporation
+
+ Cnergyico Mu Incorporated Mauritius
+ Byco Asia DMCC United Arab Emirates
+ Cnergyico Acisal Incorporated British Virgin Islands
+
+
+ 38.3 Transactions with related parties
+ (Rupees in ‘000)
+
+ 2021 2020
+ Parent Company
+ Mark-up charged 74,132 157,335
+
+ Subsidiary Company
+ Product processing charges 86,356 187,457
+ Other expenses incurred 341 333
+
+ Associated Companies
+ Mark-up charged 889,540 1,338,723
+ Receipt of loan 4,661,000 – ––
+ Purchase of operating fixed assets and services 44,324 66,137
+
+ Others
+ Retirement benefit funds 339,292 235,129
+ Key Management Personnel 143,296 125,358
+
+ All transactions with related parties are entered into at agreed terms duly approved by the Board of Directors
+ of the Company.
+
+ 38.3.1 Operating lease commitments — Company as a lessor
+ The Company entered into an operating lease agreement with its subsidiary, for the land on which BIPL
+ operates its isomerisation plant.
+
+ Future minimum rentals receivable under non-cancellable operating leases as at 30 June are, as follows:
+ (Rupees in ‘000)
+
+ 2021 2020
+ Within one year 366 333
+BYCO PETROLEUM PAKISTAN LIMITED
+
+
+
+
+ After one year but not more than five years 1,940 1,903
+ More than five years 3,862 4,265
+ 6,168 6,501
+2020-21 Annual Report
+
+
+
+
+ 66
+----
+38.4 Balances with related parties
+ (Rupees in ‘000)
+
+ 2021 2020
+ Parent Company
+ Contribution against future issue of shares 979,418 857,140
+ Accrued mark-up 718,829 652,028
+ Loan payable 3,935,650 3,935,650
+
+
+ Subsidiary Company
+ Receivable against expenses incurred 706,853 725,816
+
+
+ Associated Companies
+ Advance against shared services 70,069 7,257
+ Accrued mark-up 4,885,134 3,995,594
+ Loan payable 14,831,628 10,170,629
+ Payable against purchases 28,044 31,191
+
+
+ Others
+ Payable to key management person 68,508 68,508
+ Payable to post employment benefit funds 211,907 144,785
+
+ Outstanding balances at the year-end are unsecured and settlement occurs in cash or on a net basis.
+
+38.5 There are no transactions with key management personnel other than under the terms of employment as
+ disclosed in note 39 to the unconsolidated financial statements.
+
+
+39 REMUNERATION OF CHIEF EXECUTIVE, DIRECTORS AND EXECUTIVES
+ The aggregate amount included in these unconsolidated financial statements for remuneration,
+ including the benefits and perquisites, to the Chief Executive, Directors and Executives of the Company
+ are as follows:
+ (Rupees in ‘000)
+ 2021 2020
+
+
+
+
+ BYCO PETROLEUM PAKISTAN LIMITED
+ Chief Director Executives Chief Directors Executives
+ Executive Executive
+
+ Fee –– 1,890 –– – –– 1,080 – ––
+ Managerial remuneration –– –– 621,062 – –– – –– 480,868
+ Staff retirement benefits –– –– 102,021 – –– – –– 77,851
+ Housing and utilities –– –– 189,385 – –– – –– 146,033
+ Leave fare assistance –– –– 51,734 – –– – –– 40,056
+ –– 1,890 964,202 – –– 1,080 744,808
+ Annual Report
+
+
+
+
+ Number of persons 1 2 222 1 1 189
+
+39.1 The number of persons does not include those who left during the year but remuneration paid to them is
+ included in the above amounts.
+ 2020-21
+
+
+
+
+39.2 Few Executives have been provided with company maintained cars.
+
+39.3 The Company's Board of Directors consists of 7 Directors (of which 6 are Non-Executive Directors). Except
+ for two independent Directors, no remuneration and other benefits have been paid to any other Director.
+
+ 67
+----
+43.1 Break-up of cost of investments out of Fund:
+
+ 2021 2020
+ (Rupees in ‘000) % (Rupees in ‘000) %
+
+
+ Debt securities 128,041 26% 131,818 31%
+ Listed equity 129,843 27% 99,068 23%
+ Bank Deposits 162,216 33% 173,782 41%
+ Government securities 67,178 14% 20,000 5%
+ 487,278 100% 424,668 100%
+
+ The management, based on the financial statements of the fund, is of the view that the investments out of
+ provident fund have been made in accordance with the provisions of Section 218 of the Companies Act,
+ 2017 and the rules formulated for this purpose.
+
+
+ 44 CAPACITY AND ANNUAL PRODUCTION
+ Against the designed annual capacity (based on 365 days) of 56.575 million barrels (30 June 2020:
+ 56.575 million barrels), the actual throughput during the year was 14.950 million barrels (30 June 2020:
+ 17.431 million barrels). The Company operated the plants considering the level which gives optimal yield
+ of products.
+
+
+ 45 NUMBER OF EMPLOYEES
+
+ 2021 2020
+ Total number of employees
+ As at June 30 911 867
+ Average number of employees during the year 889 865
+
+
+
+ 46 GENERAL
+ Figures have been rounded off to the nearest thousand rupees, unless otherwise stated. Certain
+ corresponding figures have been reclassified for better presentation.
+BYCO PETROLEUM PAKISTAN LIMITED
+
+
+
+
+ 47 DATE OF AUTHORISATION FOR ISSUE
+ These unconsolidated financial statements were authorised for issue on 23rd September 2021 by the
+ Board of Directors of the Company.
+2020-21 Annual Report
+
+
+
+
+ 74 Chief Executive Officer Director Chief Financial Officer
+----
+Consolidated
+ Statement of Financial Position As at 30 June 2021
+
+
+ (Rupees in ‘000)
+
+ Note 2021 2020
+ ASSETS
+ NON-CURRENT ASSETS
+ Property, plant and equipment 4 83,692,408 83,857,480
+ Long-term loans and advances 5 568,231 723,207
+ Long-term deposits 6 337,712 112,423
+ 84,598,351 84,693,110
+
+ CURRENT ASSETS
+ Stores and spares 2,081,377 2,040,667
+ Stock-in-trade 7 33,584,673 22,878,892
+ Trade debts 8 4,556,175 4,356,855
+ Loans and advances 9 1,560,131 1,362,133
+ Trade deposits and short-term prepayments 10 52,427 22,477
+ Accrued interest 362,032 312,784
+ Other receivables 11 1,464,241 1,253,347
+ Taxation - net 1,128,766 1,029,489
+ Cash and bank balances 12 2,249,958 2,319,220
+ 47,039,780 35,575,864
+ Total assets 131,638,131 120,268,974
+
+ EQUITY AND LIABILITIES
+ SHARE CAPITAL AND RESERVES
+ Share capital 13 53,298,847 53,298,847
+ Reserves (42,341,173) (46,222,343)
+ Surplus on revaluation of property, plant and equipment 9,743,271 10,754,216
+ 20,700,945 17,830,720
+ Contribution against future issue of shares 14 979,418 857,140
+ 21,680,363 18,687,860
+
+ NON-CURRENT LIABILITIES
+ Long-term financing 15 21,897,037 19,827,184
+ Accrued and deferred mark-up 16 5,774,166 6,525,172
+ Long-term lease liabilities 17 1,029,047 1,200,043
+ Long-term deposits 18 269,500 120,175
+ Deferred liabilities 19 548,129 609,314
+BYCO PETROLEUM PAKISTAN LIMITED
+
+
+
+
+ Deferred income - government grant 20 3,501 12,037
+ Deferred taxation 21 1,805,479 1,759,378
+ 31,326,859 30,053,303
+
+ CURRENT LIABILITIES
+ Trade and other payables 22 54,179,487 41,092,243
+ Advance from customers 23 2,851,374 2,948,271
+ Accrued mark-up 24 568,226 893,415
+ Annual Report
+
+
+
+
+ Short-term borrowings - secured 25 15,069,500 23,907,984
+ Current portion of non-current liabilities 5,934,329 2,662,236
+ Current portion of deferred income - government grant 20 26,966 22,635
+ Unclaimed dividend 1,027 1,027
+ 78,630,909 71,527,811
+ CONTINGENCIES AND COMMITMENTS 26
+2020-21
+
+
+
+
+ Total equity and liabilities 131,638,131 120,268,974
+
+ The annexed notes from 1 to 46 form an integral part of these consolidated financial statements.
+
+
+ 80 Chief Executive Officer Director Chief Financial Officer
+----
+3.20 Contingencies
+ Contingent liability is disclosed when:
+
+ ● There is a possible obligation that arises from past events and whose existence will be confirmed only by
+ the occurrence or non-occurrence of one or more uncertain future events not wholly within the control of
+ the Group; or
+
+ ● There is a present obligation that arises from past events but it is not probable that an outflow of resources
+ embodying economic benefits will be required to settle the obligation or the amount of the obligation cannot
+ be measure with sufficient reliability.
+
+ 3.21 Share capital
+ Ordinary shares are classified as equity and recognized at their face value. Incremental costs directly attributable
+ to the issue of new shares or options are shown in equity as a deduction, net of tax, from the proceeds.
+
+ 3.22 Foreign currencies translation
+ Transactions in foreign currencies are accounted for in Pakistan Rupees at the rates prevailing on the date
+ of transaction. Monetary assets and liabilities in foreign currencies are translated into Rupees at the rates
+ of exchange which approximate those prevailing at the consolidated statement of financial position date.
+ Exchange differences are recognised in the consolidated statement of profit or loss.
+
+ 3.23 Operating segments
+ Operating segments are reported in a manner consistent with the internal reporting provided to the chief
+ operating decision-maker. The chief operating decision-maker, who is responsible for allocating resources
+ and assessing performance of the operating segments, has been identified as Chief Executive of the Group.
+
+ 3.24 Dividends and appropriations
+ Dividends and reserve appropriations are recognised in the year in which these are declared / approved.
+ The distribution of dividend and other appropriations is subject to the covenant as mentioned in note 15.2.
+
+ 3.25 Unclaimed dividend
+ Dividend declared and remain unpaid for the period of more than three years from the date it is due and
+ payable.
+
+ 3.26 Functional and presentation currency
+ These consolidated financial statements are presented in Pakistani Rupee, which is the Group’s functional
+ and presentation currency.
+
+
+ 4 PROPERTY, PLANT AND EQUIPMENT
+BYCO PETROLEUM PAKISTAN LIMITED
+
+
+
+
+ (Rupees in ‘000)
+
+ Note 2021 2020
+ Operating fixed assets 4.1 55,647,506 59,541,045
+ Capital work-in-progress 4.2 27,216,293 23,119,047
+ Right-of-use assets 4.3 828,609 1,197,388
+ 83,692,408 83,857,480
+2020-21 Annual Report
+
+
+
+
+ 96
+----
+15 LONG-TERM FINANCING
+ (Rupees in ‘000)
+ Installments
+ Facilities Note Mark-up rate Payment term Number Commencement 2021 2020
+
+ Secured
+ Syndicate loan II 15.2 & 15.3 8% per annum for the Semi-annually 12 June 2017 145,250 298,736
+ first two years from the date
+ of disbursement and six
+ months kibor or 12%
+ whichever is lower for
+ subsequent years
+ Arrangement fee 15.3 – – – 94,748 89,257
+ Bilateral Loan I 15.4 Six months kibor + 4.5% Quarterly 12 June 2019 350,000 400,000
+ Bilateral Loan II 15.4 Three months kibor + 1.5% Quarterly 12 Sep 2020 666,667 1,000,000
+ Bilateral Loan III 15.4 Three months kibor + 4.5% Quarterly 12 June 2019 233,334 266,667
+ Bilateral Loan IV 15.4 Three months kibor + 1.5% Quarterly 12 May 2021 2,200,000 2,200,000
+ Bilateral Loan V 15.4 Three months kibor + 2.5% Quarterly 08 October 2020 318,712 382,454
+ Bilateral Loan VI 20 SBP rate* + (2.5% - 3%) Quarterly 08 January 2021 777,196 458,878
+ 15.1 4,785,907 5,095,992
+
+ Sukuk certificates 15.5 & 15.1 Three months kibor + 1.05% Quarterly 12 April 2019 1,820,000 1,820,000
+ Related parties - unsecured
+ Integrate Pk (Private)
+ Limited - Supplier’s credit 15.6 & 15.12 One year Libor + 1% Semi-annually 20 March 2025 958,890 958,890
+ Integrate Pk (Private) 15.6, 15.7 Nil to 4.5% to
+ Limited - Others &15.8 six months kibor + 4% Semi-annually 05 March 2025 13,554,225 8,758,326
+ Cnergyico Mu Incorporated, 15.6, 15.9, 15.10, Six month to
+ the Parent Company 15.11 & 15.12 one year libor + 1% Semi-annually 04 March 2025 3,935,650 3,935,650
+ 18,448,765 13,652,866
+ 25,054,672 20,568,858
+ Current maturity (3,157,635) (741,674)
+ 21,897,037 19,827,184
+
+ * SBP rate was 0% for the salary refinance scheme.
+
+
+ 15.1 Represent facilities availed from various banks and are secured against the Holding Company’s fixed and
+ current assets.
+
+ 15.2 The loan agreement contains the covenant that the Holding Company cannot pay dividend to its
+ shareholders if an event of default is occurred.
+BYCO PETROLEUM PAKISTAN LIMITED
+
+
+
+
+ 15.3 Represents syndicate facility including Musharaka facility availed from a commercial bank for the purpose
+ of acquiring shares of CRL. The facility is secured against charge on all present and future assets of CRL,
+ personal guarantees and personal properties of sponsors of CRL along with pledge of 80% shares of CRL.
+
+ 15.4 Represents bilateral loans availed from various banks and financial institutions and are secured against the
+ Holding Company’s fixed and current assets.
+
+ 15.5 Represents privately placed long-term Islamic certificates (Sukuk) amounting to Rs. 3,120 million, issued
+ by the Holding Company to meet the expansion plans of the Holding Company. This facility is secured
+ Annual Report
+
+
+
+
+ against fixed assets of the Holding Company.
+
+ 15.6 The loans are inferior to the rights of present and future secured financial institutions which are or may be
+ lender to the Holding Company.
+
+ 15.7 During the year, the Holding Company entered into a novation agreements according to which loan and
+2020-21
+
+
+
+
+ accrued markup amounting to Rs. 14,581.630 million and 4,879.284 million respectively novated to Integrate
+ Pk (Private) Limited, a related party, from a lender, under the Novation Agreement dated 28 June 2021.
+
+
+
+104
+----
+23 ADVANCE FROM CUSTOMERS
+ (Rupees in ‘000)
+
+ Note 2021 2020
+ 23.1 2,851,374 2,948,271
+
+ 23.1 Represents advances received from customers against supply of goods.
+
+
+ 24 ACCRUED MARK-UP
+ Long-term financing - secured 107,943 227,968
+ Short-term borrowings - secured 460,283 665,447
+ 568,226 893,415
+
+
+
+ 25 SHORT-TERM BORROWINGS
+ Secured
+ Finance against trust receipts 25.1 13,469,500 23,907,984
+ Running finance 25.2 1,600,000 – ––
+ 15,069,500 23,907,984
+
+ 25.1 The facilities have been extended by commercial banks for import and procurement of crude oil and
+ petroleum products aggregating to Rs. 27,584 million (30 June 2020: Rs. 36,700 million) out of which
+ Rs. 14,114 million (30 June 2020: Rs. 12,792 million) remains unutilized as at the consolidated statement
+ of financial position date. The facility carries mark-up ranging from 1 month's KIBOR plus 1.25% to 3%
+ (30 June 2020: 1 month's KIBOR plus 1% to 3%). The facility is secured against documents of title of
+ goods, charge over the stocks of crude oil and petroleum products and receivables, lien on the bank's
+ collection account.
+
+ 25.2 The Group has running finance facility amounting to Rs. 1,600 million (30 June 2020: Rs. 1,600 million)
+ obtained from a commercial bank. The facility carries mark-up at the rate of three months KIBOR + 1.5%
+ (30 June 2020: three months KIBOR + 1.5%) per annum. The facility is secured by way of first pari passu
+ hypothecation charge of overall present and future current and fixed assets of the Group. The facility
+ remained unutilized as at the consolidated statement of financial position date.
+
+
+ 26 CONTINGENCIES AND COMMITMENTS
+BYCO PETROLEUM PAKISTAN LIMITED
+
+
+
+
+ 26.1 Contingencies
+
+ 26.1.1 Claim against the Holding Company not acknowledged as debt amounting to Rs. 3,353.182 million (30 June
+ 2020: Rs. 3,353.182 million) comprise of late payment charges on account of delayed payments against
+ crude oil supplies.
+
+ Furthermore, Mari Gas Limited and Pakistan Petroleum Limited have filed legal cases in Sindh High Court
+ Annual Report
+
+
+
+
+ on 22 May 2012 and 14 Febuary 2013 claiming Rs. 233.550 million (30 June 2020: Rs. 233.550 million)
+ and Rs. 404.357 million (30 June 2020: Rs. 404.357 million) respectively for late payment charges on
+ account of delayed payments against crude oil supplies, and based on the opinion of legal advisor, the
+ Holding Company is of the view that there are no specific contractual arrangements with the above
+ suppliers and hence no provision in respect of the same has been made in these consolidated financial
+2020-21
+
+
+
+
+ statements.
+
+
+
+
+110
+----
+Pattern of Shareholding As at 30 June 2021
+
+
+
+ Shareholders Category No. of Shareholders No. of Shares %
+
+ Directors, Chief Executive Officer, and their spouse
+ and minor children 8 55,300 0.00
+ Associated Companies, Undertakings and
+ related Parties 3 4,458,790,696 83.66
+ NIT and ICP – – –
+ Banks, Development Financial Institutions,
+ Non Banking Financial Institutions 8 21,449,567 0.40
+ Insurance Companies 3 7,571,080 0.14
+ Modarabas and Mutual Funds 39 103,564,500 1.94
+ Share holders holding 10% 2 4,194,520,196 78.70
+ General Public:
+ a. local 21,851 631,387,485 11.85
+ b .Foreign – – –
+ Others 153 107,066,078 2.01
+ Total (excluding: share holders holding 10%) 22,065 5,329,884,706 100.00
+
+ Directors, Chief Executive Officer, and their spouse and minor children
+ S. No. Folio Name Holding
+
+ 1 18 Mrs. Uzma Abbasi 5,600
+ 2 1859 Mrs. Fazila Ghulam Ali Raza 600
+ 3 6020 Mr. Amir Abbassciy 2,500
+ 4 6374 Mr. Mohammad Wasi Khan 500
+ 5 6376 Mr. Muhammad Yasin Khan 500
+ 6 6382 Mr. Muhammad Usama Qureshi 500
+ 7 03277-20637 Mr. Syed Arshad Raza 10,600
+ 8 10629-76524 Mr. Amir Waheed Ahmed 34,500
+ Total 55,300
+
+
+ Associated Companies, Undertakings And Related Parties
+ 1 6368 Cnergyico Mu Incorporated 925,411,762
+ 2 03277-111904 Integrate Pk (Private) Limited 264,270,500
+BYCO PETROLEUM PAKISTAN LIMITED
+
+
+
+
+ 3 03277-60633 Cnergyico Mu Incorporated 3,269,108,434
+ Total 4,458,790,696
+
+ Banks, Development Financial Institutions, Non Banking Financial Institutions
+ 1 5937 Crescent Standard Investment Bank Ltd. 12,000
+ 2 6034 Habib Bank Limited 8,167
+ 3 6162 Allied Bank Limited 15,900
+ 4 02246-42 Habib Bank Limited-Treasury Division 895,000
+ Annual Report
+
+
+
+
+ 5 03525-100145 Escorts Investment Bank Limited 3,000
+ 6 03798-52 The Bank of Khyber 5,003,000
+ 7 03889-44 National Bank of Pakistan 9,312,500
+ 8 05132-26 Askari Bank Limited 6,200,000
+ Total 21,449,567
+2020-21
+
+
+
+
+ Insurance Companies
+ 1 03277-15009 Century Insurance Company Ltd. 71,080
+ 2 14357-29 Alfalah Insurance Company Limited 525,000
+ 3 18085-28 EFU Life Assurance Limited 6,975,000
+ Total 7,571,080
+126

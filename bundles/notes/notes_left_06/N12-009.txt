@@ -1,0 +1,791 @@
+Label: N12-009
+Company: Symmetry Group Limited
+Report year (YEAR): 2026
+
+Directors’ Report
+
+
+
+
+strategic overview
+The strategy presented in FY2025 was organised around four pillars: Strengthening Core Services; Investing in Proprietary
+Platforms; Partnerships Driving Scale and Credibility; and Expand Markets. These pillars continued to guide the Group in
+FY2026. Established Transformation, Interactive and Mobility capabilities supported current revenue, while broader use
+of AI in delivery created scope to improve execution and extend the services offered to clients. Proprietary initiatives
+advanced at different rates, and the Board continues to distinguish early validation from commercial scale.
+
+Aurion.AI Limited was incorporated on 6 January 2026 and converted from a private to a public company on 18 May
+2026. These steps advanced the platform development and corporate planning described in the FY2025 report. Its IPO
+application was filed on 28 July 2026, after the reporting date, and the proposed listing remains subject to the relevant
+process and approvals. The Board also approved an investment plan of up to PKR 1.25 billion for selected acquisitions, AI
+and data initiatives, technology infrastructure, capacity, international expansion and working capital. Individual commitments
+remain subject to due diligence, applicable approvals and funding considerations.
+
+Market development remained an important part of the strategy. Exports amounted to PKR 435.5 million, or 42.5 percent
+of consolidated net revenue. Work with established private clients continued, alongside selective opportunities involving
+public institutions. The Strategic Overview later in this report considers the four pillars in greater depth, their FY2026
+progress and the investor proposition that follows from them.
+
+innovation ai and proprietary products
+FY2026 marked an initial step in building AI related commercial activity. Affair Studio (Private) Limited was incorporated
+on 1 September 2025 and generated its first revenue of PKR 8.5 million. CartSight and Influsense were transferred from
+SYM to Aurion during the year and remained in pilot activity; Vidfy was also at the pilot stage. These developments form
+part of a portfolio under validation, and their present revenue contribution should not be read as evidence that AI products
+have reached scale.
+
+The Group’s objective is to achieve better execution and cost efficiency in its core businesses, enhanced offerings that can
+support revenue growth, and products that may create additional income as they prove commercially viable. This calls for a
+different pace of investment for each initiative, informed by client feedback, delivery requirements and evidence of demand.
+The revaluation of CartSight and Influsense during the year is an accounting development; future commercial performance
+will depend on the products’ adoption and execution. The dedicated innovation section describes the initiatives and their
+stage of development in greater detail.
+
+technology experiences and market leadership
+The Group continued to deliver technology and experience work through its established capabilities in Transformation,
+Interactive and Mobility. AI tools were used more widely across creative, content, development and strategy assignments,
+allowing teams to explore options, support production and improve the way work is executed. Client requirements,
+professional judgement and human review continued to determine the final output. The Group’s commercial objective is
+to strengthen the relevance and efficiency of existing services while developing offerings that respond to evolving client
+needs.
+
+This shift also affects the composition of the workforce. As routine tasks are supported by AI tools, management is placing
+greater emphasis on people able to direct, evaluate and integrate those tools within client work. That transition requires an
+appropriate mix of creative, technical, strategic and delivery skills, with accountability for quality remaining with the teams
+serving clients. The full section explains the service capabilities and the changing delivery model without treating pilot
+products as established service revenue.
+
+
+
+
+Symmetry Group Limited | Annual Report 2026 17
+----
+Shareholder Informaton
+
+
+
+
+ shareholder information
+
+
+ pattern of shareholding
+Form 34 · Shareholders statistics as at 30 June 2026
+
+ Number of shareholders Total shares held
+
+
+ 10,416 285,245,524
+ as at 30 June 2026 ordinary shares in issue
+
+
+
+
+shareholders by category
+ SHAREHOLDER CATEGORY SHAREHOLDERS PERCENTAGE
+
+
+ Individuals 10,371 93.70%
+
+ Joint stock companies 41 5.72%
+
+ Insurance companies 2 0.03%
+
+ Others 2 0.56%
+
+ Total 10,416 100.00%
+
+
+
+key shareholders
+ NAME OF SHAREHOLDER PERCENTAGE
+
+
+ Syed Sarocsh Ahmed 20.28%
+
+ Syed Adil Ahmed 28.15%
+
+ Total held by sponsors 48.43%
+
+
+
+shareholding by size of holding
+ SHARES HELD SHAREHOLDERS SHARES % SHARES
+
+
+ 1 – 1,000 4,219 1,715,673 0.60%
+
+ 1,001 – 10,000 4,224 18,283,469 6.41%
+
+ 10,001 – 100,000 1,774 55,392,781 19.42%
+
+ 100,001 – 1,000,000 181 44,761,962 15.69%
+
+ Above 1,000,000 18 165,091,639 57.88%
+
+Size bands summarise the Form 34 statistics on the following page.
+
+
+
+
+ 76
+----
+Shareholder Informaton
+
+
+
+
+ shareholder information
+
+
+ pattern of shareholding
+shareholders statistics (form 34) as at 30 june 2026
+ NUMBER OF TOTAL SHARES NUMBER OF TOTAL SHARES
+ FROM TO FROM TO
+ SHAREHOLDERS HELD SHAREHOLDERS HELD
+ 1,417 1 – 100 45,884 1 260,001 – 265,000 263,042
+ 1,576 101 – 500 568,927 1 265,001 – 270,000 266,200
+ 1,226 501 – 1,000 1,100,862 1 275,001 – 280,000 279,100
+ 3,022 1,001 – 5,000 8,704,841 1 280,001 – 285,000 282,000
+ 1,202 5,001 – 10,000 9,578,628 3 285,001 – 290,000 860,109
+ 473 10,001 – 15,000 6,051,435 1 290,001 – 295,000 292,483
+ 299 15,001 – 20,000 5,512,925 5 295,001 – 300,000 1,495,632
+ 226 20,001 – 25,000 5,278,817 1 300,001 – 305,000 301,100
+ 151 25,001 – 30,000 4,307,401 1 305,001 – 310,000 310,000
+ 120 30,001 – 35,000 3,990,041 1 315,001 – 320,000 318,500
+ 83 35,001 – 40,000 3,203,939 2 330,001 – 335,000 665,000
+ 58 40,001 – 45,000 2,496,550 2 345,001 – 350,000 700,000
+ 111 45,001 – 50,000 5,483,591 1 370,001 – 375,000 375,000
+ 48 50,001 – 55,000 2,558,839 3 375,001 – 380,000 1,139,972
+ 32 55,001 – 60,000 1,904,290 1 385,001 – 390,000 385,006
+ 17 60,001 – 65,000 1,084,303 1 390,001 – 395,000 393,500
+ 18 65,001 – 70,000 1,246,005 2 395,001 – 400,000 800,000
+ 28 70,001 – 75,000 2,056,701 2 400,001 – 405,000 807,633
+ 17 75,001 – 80,000 1,348,682 1 410,001 – 415,000 414,261
+ 10 80,001 – 85,000 835,285 1 420,001 – 425,000 420,480
+ 12 85,001 – 90,000 1,059,123 1 440,001 – 445,000 443,093
+ 17 90,001 – 95,000 1,588,118 3 445,001 – 450,000 1,350,000
+ 54 95,001 – 100,000 5,386,736 1 455,001 – 460,000 457,445
+ 6 100,001 – 105,000 613,797 1 470,001 – 475,000 470,715
+ 12 105,001 – 110,000 1,306,798 5 495,001 – 500,000 2,500,000
+ 6 110,001 – 115,000 671,527 1 515,001 – 520,000 516,400
+ 9 115,001 – 120,000 1,063,348 1 560,001 – 565,000 561,646
+ 10 120,001 – 125,000 1,226,629 2 595,001 – 600,000 1,200,000
+ 7 125,001 – 130,000 897,300 1 670,001 – 675,000 670,422
+ 4 130,001 – 135,000 534,011 1 695,001 – 700,000 700,000
+ 3 135,001 – 140,000 416,500 1 700,001 – 705,000 704,000
+ 4 140,001 – 145,000 566,017 1 725,001 – 730,000 726,289
+ 9 145,001 – 150,000 1,348,000 1 745,001 – 750,000 750,000
+ 4 150,001 – 155,000 607,036 1 790,001 – 795,000 795,000
+ 4 155,001 – 160,000 627,901 1 880,001 – 885,000 883,625
+ 3 160,001 – 165,000 486,307 1 895,001 – 900,000 899,000
+ 2 165,001 – 170,000 336,010 1 995,001 – 1,000,000 1,000,000
+ 4 170,001 – 175,000 694,061 1 1,330,001 – 1,335,000 1,332,856
+ 4 175,001 – 180,000 720,000 1 1,420,001 – 1,425,000 1,422,968
+ 2 180,001 – 185,000 366,000 1 1,445,001 – 1,450,000 1,450,000
+ 1 190,001 – 195,000 195,000 1 1,450,001 – 1,455,000 1,450,500
+ 10 195,001 – 200,000 1,992,583 2 1,495,001 – 1,500,000 3,000,000
+ 4 200,001 – 205,000 811,456 1 1,525,001 – 1,530,000 1,528,384
+ 3 205,001 – 210,000 618,609 1 1,770,001 – 1,775,000 1,774,731
+ 1 210,001 – 215,000 212,992 1 1,995,001 – 2,000,000 2,000,000
+ 4 215,001 – 220,000 873,502 1 2,995,001 – 3,000,000 3,000,000
+ 1 220,001 – 225,000 225,000 1 4,995,001 – 5,000,000 5,000,000
+ 1 225,001 – 230,000 228,000 1 7,995,001 – 8,000,000 8,000,000
+ 1 230,001 – 235,000 235,000 1 8,195,001 – 8,200,000 8,200,000
+ 1 235,001 – 240,000 240,000 1 9,995,001 – 10,000,000 10,000,000
+ 1 240,001 – 245,000 245,000 1 13,990,001 – 13,995,000 13,990,657
+ 2 245,001 – 250,000 500,000 1 31,630,001 – 31,635,000 31,630,163
+ 2 250,001 – 255,000 506,925 2 35,655,001 – 35,660,000 71,311,380
+
+ Total: 10,416 shareholders 285,245,524 shares
+
+
+
+
+ 77
+----
+unconsolidated financial statements
+
+
+ unconsolidated statement of financial position
+ As at June 30, 2026
+
+ 2026 2025
+ Note Rupees
+ ASSETS
+ Non-current assets
+ Property and equipment 4 159,703,501 121,810,715
+ Right-of-use assets 5 340,173,741 92,321,144
+ Intangible assets 6 45,813,416 32,185,581
+ Long term prepayments 7 37,624,837 58,804,485
+ Investment in subsidiaries 8 14,693,840 14,623,840
+ Long term deposits 9 12,751,588 4,479,308
+ 610,760,923 324,225,073
+ Current assets
+ Trade debts 10 236,865,456 204,553,441
+ Loan, advances, deposits and prepayments 11 2,323,152 3,980,107
+ Short term investments 12 73,000,000 73,000,000
+ Due from related parties 13 904,479,360 673,837,291
+ Taxation - net 14 38,802,772 25,628,524
+ Current portion of long term prepayments 7 21,179,646 21,179,644
+ Cash and bank balances 15 27,560 26,510
+ 1,276,677,946 1,002,205,517
+ Total assets 1,887,438,869 1,326,430,590
+
+ EQUITY AND LIABILITIES
+ Share capital and reserves
+ Authorized capital
+ 300,000,000 (2025: 300,000,000)
+ ordinary shares of Re. 1/- each 300,000,000 300,000,000
+ Issued, subscribed and paid-up capital 16 285,245,524 285,245,524
+ Capital reserves
+ Share premium 273,268,397 273,268,397
+ Revenue reserves
+ Unappropriated profits 567,781,816 418,866,582
+ 1,126,295,737 977,380,503
+ Non-current liabilities
+ Lease liabilities 17 293,563,742 88,251,371
+ Staff retirement benefits 18 891,537 418,602
+ Deferred taxation - net 19 1,768,391 1,447,924
+ Long term advance from customer 20 2,086,957 -
+ 298,310,627 90,117,897
+ Current liabilities
+ Trade and other payables 21 67,345,630 70,948,367
+ Short term borrowing 22 114,333,629 114,473,248
+ Due to related parties 23 229,985,840 44,216,045
+ Accrued markup 24 3,718,051 4,786,031
+ Current portion of lease liability 17 46,853,470 23,948,835
+ Unclaimed dividend 595,885 559,664
+ 462,832,505 258,932,190
+ Contingencies and commitments 25 - -
+ Total equity and liabilities 1,887,438,869 1,326,430,590
+
+The annexed notes from 1 to 43 form an integral part of these unconsolidated financial statements.
+
+
+
+
+ Chief Executive Director Chief Financial Officer
+
+
+ 102
+----
+unconsolidated financial statements
+
+
+ unconsolidated statement of cash flows
+ For the year ended June 30, 2026
+
+ 2026 2025
+ Note Rupees
+ CASH FLOWS FROM OPERATING ACTIVITIES
+ Profit before levies and taxation 179,790,902 172,393,773
+ Adjustments for:
+ - Depreciation on property and equipment 4.1.2 46,143,932 43,168,371
+ - Depreciation on right-of-use assets 5 23,447,456 16,461,379
+ - Amortization on long term prepayment 7 21,179,646 21,179,646
+ - Unrealised exchange (gain) / loss 30.1 225,035 (5,178,012)
+ - Interest income on short term investments 29 (7,730,000) (12,293,003)
+ - Gain on disposal of property and equipment 29 (13,842,607) -
+ - Provision for expected credit loss 30 631,105 -
+ - Provision for gratuity 18.2 516,973 418,602
+ - Finance costs 31 37,168,019 39,819,750
+ 107,739,559 103,576,733
+ Operating profit before working capital changes 287,530,461 275,970,506
+ Working capital changes
+ Decrease / (increase) in current assets
+ - Trade debts (33,168,155) 78,575,812
+ - Loan, advances, deposits and prepayments 43.3 1,656,955 39,836
+ - Due from related parties - net (230,642,069) (308,232,439)
+ Increase / (decrease) in current liabilities
+ - Trade and other payables (3,602,737) (2,114,779)
+ (265,756,006) (231,731,570)
+ Cash generated from operations 21,774,455 44,238,936
+ Income tax paid 14 (29,509,862) (12,494,404)
+ Long term deposits 43.3 (8,272,280) (3,845,308)
+ Net cash generated from operating activities (16,007,687) 27,899,224
+ CASH FLOWS FROM INVESTING ACTIVITIES
+ Capital Expenditure (85,065,179) (3,469,408)
+ Sale proceeds on disposal of property and equipment 20,515,000 -
+ Development expenditure on intangible assets 6.2 (13,627,835) (59,314,939)
+ Additions to right-of-use assets 5 (276,943,985) -
+ Investment in Subsidiary 8.4 (70,000) -
+ Interest received on short term investments 29 7,730,000 12,293,003
+ Net cash used in investing activities (347,461,999) (50,491,344)
+ CASH FLOWS FROM FINANCING ACTIVITIES
+ Repayment of lease liability - Principal portion (14,057,402) 7,002,755
+ Long term advance received 20 2,086,957 -
+ Additions to lease liability 17 242,274,408 -
+ Loan obtained from director 338,498,748 109,448,092
+ Loan repaid to director (152,728,953) (65,754,306)
+ Loan repaid to related party - (8,600,000)
+ Dividend paid (14,227,404) (28,070,844)
+ Finance cost paid (38,235,999) (41,942,057)
+ Net cash (used in) / generated from financing activities 363,610,355 (27,916,360)
+ Net decrease in cash and cash equivalents 140,669 (50,508,480)
+ Cash and cash equivalents as at the beginning of the year (114,446,738) (63,938,258)
+ Cash and cash equivalents as at the end of the year 35 (114,306,069) (114,446,738)
+
+The annexed notes from 1 to 43 form an integral part of these unconsolidated financial statements.
+
+
+
+
+ Chief Executive Director Chief Financial Officer
+ 106
+----
+notes to the unconsolidated financial statements
+
+23.2 This represent interest free loan obtained from Mr. Syed Adil Ahmed (executive director of the Company). The loan is
+ payable on demand and has been obtained to meet working capital needs of the Company. The maximum aggregate amount
+ outstanding to the director at any time during the year, calculated by reference to month-end balances is Rs. 32.79 million
+ (2025: Rs. nil).
+
+
+24 accrued markup
+ 2026 2025
+ (Rupees)
+ - Short term borrowing 3,391,429 3,604,242
+ - Financing of payroll - 1,115,562
+ - Lease liability 326,622 66,227
+ 3,718,051 4,786,031
+
+
+
+
+25 contingencies and commitments
+25.1 contingencies
+25.1.1 There were no material contingences known to exist as at reporting date (2025: None).
+
+25.2 commitments
+ Note 2026 2025
+ Rupees
+ Letter of guarantee issued by Bank Al Habib Limited in favour of 3,840,000 -
+ National Bank Limited (100% cash margin)
+
+
+
+26 revenue - net
+ Gross Revenue 571,103,581 551,000,881
+ Less: Sales tax (21,147,227) (24,950,201)
+ 26.1 549,956,354 526,050,680
+
+26.1 The net revenue has been arrived by offsetting an amount of Rs. 32.580 million (2025: Rs. 62.773 million) representing Billing
+ on behalf of vendors with the gross billing made to customer amounting to Rs. 582.536 million (2025: Rs. 585.477 million).The
+ net revenue comprises of following:
+
+ Note 2026 2025
+ (Rupees)
+ Revenue 26.1.1 546,804,252 522,703,748
+ Commission - net 26.1.2 3,152,102 3,346,932
+ 549,956,354 526,050,680
+
+
+
+26.1.1 disaggregation of revenue
+The Company analyses its net revenue by the following streams:
+
+
+
+
+ 128
+----
+notes to the unconsolidated financial statements
+
+Note (c) - Credit risk exposure on bank balances
+The Company's credit risk on liquid funds is limited because the counter parties are banks with reasonably high credit ratings. As of
+the reporting date, the external credit ratings of the Company's bankers were as follows:
+
+Bank balances
+Credit risk rating of the banks and their respective balances are given below:
+
+ Bank Rating June 30, 2026 June 30, 2025
+
+ Agency Short term Long term ----------(Rupees)----------
+
+ Bank AL Habib PACRA A1+ AAA (114,333,629) (114,473,248)
+ Askari Bank Limited PACRA A1+ AA+ 12,476 12,476
+ Meezan Bank JCR-VIS A1+ AAA 6,224 6,224
+ Dubai Islamic Bank JCR-VIS A1+ AA 5,800 5,800
+
+
+Concentration of credit risk
+Concentration of credit risk arises when a number of financial instruments or contracts are entered into with the same party, or
+when counter parties are engaged in similar business activities, or activities in the same geographic region, or have similar economic
+features that would cause their ability to meet contractual obligations to be similarly affected by changes in economic, political or
+other conditions. Concentrations of credit risk indicate the relative sensitivity of the Company’s performance to developments
+affecting a particular industry. As of the reporting date, the Company was exposed to the following concentrations of credit risk:
+
+ 30-Jun-26 30-Jun-25
+
+ % of total % of total
+ Total exposure Concentration exposure Total exposure Concentration exposure
+ Rupees
+ Trade debts 236,865,456 87,186,540 37% 204,553,441 37,471,644 18%
+ Bank balances 24,500 12,476 51% 24,500 12,476 51%
+ Short term investments 73,000,000 73,000,000 100% 73,000,000 73,000,000 100%
+
+ 160,199,016 110,484,120
+
+
+
+38.1.2 Liquidity risk
+Liquidity risk is the risk that the Company will encounter difficulty in meeting obligations associated with financial liabilities that
+are settled by delivering cash or another financial asset. Liquidity risk arises because of the possibility that the Company could be
+required to pay its liabilities earlier than expected or difficulty in raising funds to meet commitments associated with financial liabilities
+as they fall due. The Company’s approach to managing liquidity is to ensure, as far as possible, that it will always have sufficient
+liquidity to meet its liabilities when due, under both normal and stressed conditions, without incurring unacceptable losses or risking
+damage to the Company's reputation.
+
+The following are the contractual maturities of financial liabilities, including estimated interest payments:
+
+ Carrying amount Contractual Payable on Six months or Six to twelve One to five years More than five
+ cash flows demand less months years
+ Rupees
+
+ June 30, 2026
+ Lease liabilities 340,417,212 566,874,802 - (25,401,891) (28,240,148) (308,403,489) (204,829,274)
+ Due to related party 229,985,840 229,985,840 (229,985,840) - - - -
+ Trade and other payables 43,010,074 43,010,074 - (43,010,074) - - -
+ Accrued mark-up 326,622 326,622 - (326,622) - - -
+ Short term borrowings 117,725,058 117,725,058 (117,725,058) - - - -
+
+ 731,464,806 957,922,396 (347,710,898) (68,738,587) (28,240,148) (308,403,489) (204,829,274)
+
+
+
+
+ 137
+----
+notes to the unconsolidated financial statements
+
+ 2026 2025
+
+ Shariah Shariah
+ Note Conventional Compliant Total Conventional Compliant Total
+ Rs. Rs.
+ Cash and bank balances 15 12,476 12,024 24,500 26,510 - 26,510
+ Lease liabilities 17 340,417,212 - 340,417,212 112,200,206 - 112,200,206
+ Long term advance 20 - 2,086,957 2,086,957 - - -
+ Short-term borrowings 22 114,333,629 - 114,333,629 114,473,248 - 114,473,248
+ Due to related parties 23 229,985,840 - 229,985,840 44,216,045 - 44,216,045
+ Accrued interest / mark-up 24 3,718,051 - 3,718,051 4,786,031 - 4,786,031
+
+
+ Statement of profit or loss
+ Income Earned from Business Segment 26 - 549,956,354 549,956,354 - 526,050,680 526,050,680
+ Foreign exchange loss (net) 30.1 - 2,498,245 2,498,245 - - -
+ Foreign exchange gain (net) 30.1 - - - - 4,134,311 4,134,311
+ Gain / (loss) or dividend earned on Shariah compliant - - - - - -
+
+
+ Investments or share of profit / (loss) from Shariah- - - - - - -
+ compliant associate
+ Exchange gains earned using conventional derivative - - - - - -
+ financial instruments
+ Profit on bank deposits - - - - - -
+ Income on intercompany balance due from associate - - - - - -
+
+
+ Scrap sales - - - - - -
+ Late payments or liquidated damages - - - - - -
+ Income from investments 29 7,730,000 - 7,730,000 12,293,003 - 12,293,003
+ Gain on lease modification - - - - - -
+ Gain on disposal of right-of-use asset - - - - - -
+ Gain on disposal of operating assets 29 - 13,842,607 13,842,607 - - -
+ Other income 29 - 1,141,750 1,141,750 - - -
+ Finance costs 31 37,168,019 - 37,168,019 39,819,750 - 39,819,750
+
+
+Other Disclosure Requirements
+Relationship with Shariah-Compliant financial Instituitions, including banks, takaful operators and their windows, etc.
+
+ Name Relationship
+ Dubai Islamic Bank Bank Balance
+ Meezan Bank Limited Bank Balance
+
+
+43.2 utilization of proceeds from initial public offering
+In August 2023, the Company issued its shares to the general public through IPO to finance the development of new Intellectual
+Properties, development of new office, procurement of new equipment and hiring of new staff.
+
+ 2026 2025
+ Rupees
+
+ Proceeds from IPO 379,411,764 379,411,764
+ IPO related expenses (17,908,073) (17,908,073)
+ Development of new intellectual properties (160,324,414) (146,697,285)
+ Development of new office (44,544,978) (44,544,978)
+ Procurement of new equipment (40,994,528) (40,994,528)
+
+
+
+ 142
+----
+consolidated financial statements
+
+
+ consolidated statement of financial position
+ As at June 30, 2026
+
+ 2026 2025
+ (Restated)
+ Note Rupees
+ ASSETS
+ Non-current assets
+ Property and equipment 4 192,709,277 178,014,777
+ Right-of-use assets 5 340,173,741 92,321,144
+ Intangible assets 6 1,428,180,617 1,207,300,338
+ Goodwill 7 42,777,721 42,777,721
+ Long term prepayments 8 65,912,764 110,455,018
+ Deferred Taxation - net 19 3,718,869 -
+ Long-term deposits 9 12,751,588 4,479,308
+ 2,086,224,577 1,635,348,306
+ Current assets
+ Trade debts 10 397,041,073 293,606,689
+ Advances, deposits and prepayments 11 2,484,627 4,159,669
+ Short term investments 12 73,000,000 73,000,000
+ Taxation - net 13 109,703,775 89,314,002
+ Current maturity - long term prepayments 8 44,542,252 44,542,250
+ Cash and bank balances 14 553,934,262 349,896,347
+ 1,180,705,989 854,518,957
+ Total assets 3,266,930,566 2,489,867,263
+
+ EQUITY AND LIABILITIES
+ Share capital and reserves
+ Authorized capital
+ 300,000,000 (June 30, 2025: 300,000,000) ordinary shares of 300,000,000 300,000,000
+ Re. 1/- each
+ Issued, subscribed and paid-up capital 15 285,253,404 285,245,524
+ Capital reserves
+ Share premium 273,268,397 273,268,397
+ Surplus on revaluation of intangible assets - net 16 961,572,348 875,110,632
+ Foreign currency translation reserve (5,449,299) (1,915,101)
+ 1,229,391,446 1,146,463,928
+ Revenue reserves
+ Unappropriated profits 611,428,888 495,398,786
+ 2,126,073,738 1,927,108,238
+ Non-controlling interest 235,541,090 36,118,389
+ 2,361,614,828 1,963,226,627
+ Non-current liabilities
+ Lease liabilities 17 293,563,742 88,251,371
+ Staff retirement benefits - Staff gratuity 18 891,537 418,602
+ Deferred Taxation - net 19 - 89,344,559
+ Long term advance from customer 20 2,086,957 -
+ 296,542,236 178,014,532
+ Current liabilities
+ Trade and other payables 21 211,883,040 160,018,269
+ Short term borrowing 22 114,333,629 114,473,248
+ Due to related parties 23 231,389,427 44,216,045
+ Accrued markup 24 3,718,051 5,410,043
+ Current portion of lease liability 17 46,853,470 23,948,835
+ Unclaimed dividend 595,885 559,664
+ 608,773,502 348,626,104
+ Contingencies and commitments 25
+ Total equity and liabilities 3,266,930,566 2,489,867,263
+
+The annexed notes from 1 to 44 form an integral part of these consolidated financial statements.
+
+
+
+
+ 148
+
+
+
+ Chief Executive Director Chief Financial Officer
+----
+notes to the consolidated financial statements
+
+
+
+24 accrued markup
+ 2026 2025
+ (Rupees)
+ - Short term borrowing 3,391,429 3,604,242
+ - Financing of payroll - 1,739,574
+ - Lease liability 326,622 66,227
+ 3,718,051 5,410,043
+
+
+
+
+25 contingencies and commitments
+25.1 contingencies
+25.1.1 There were no contingences and commitments as at reporting date (June 30, 2025: None).
+
+25.2 commitments
+ 2026 2025
+ Rupees
+ Letter of guarantee issued by Bank Al Habib Limited in favour of 3,840,000 -
+ National Bank Limited (100% cash margin)
+
+
+
+
+26 revenue - net
+ Gross Revenue 1,110,781,357 834,393,935
+ Less: Sales tax (85,193,909) (66,978,817)
+ 1,025,587,448 767,415,118
+
+26.1 The net revenue of the Group has been arrived by offsetting an amount of Rs. 351.220 million (2025: Rs. 404.333 million)
+ representing billing on behalf of vendors with the gross billing made to customers amounting to Rs. 1,376.663 million (2025:
+ Rs. 1,149.013 million).The net revenue comprises of following:
+
+ Note 2026 2025
+ (Rupees)
+ Revenue 26.1.1 1,018,019,310 756,640,027
+ Commission - net 26.1.2 7,568,139 10,775,091
+ 1,025,587,449 767,415,118
+
+
+
+26.1.1 disaggregation of revenue
+The Group analyses its net revenue by the following streams:
+
+ June 30, 2026
+ Local Export Total
+ (Rupees)
+ Transformation
+ Design and development 168,965,060 419,326,063 588,291,123
+ Retainer 199,449,177 8,035,870 207,485,047
+ 368,414,237 427,361,933 795,776,170
+ Interactive
+
+
+
+
+ 176
+----
+notes to the consolidated financial statements
+
+ Tax effect of:
+ - income assessed under final tax regime (39,514,395) (39,030,531)
+ - expense / (income) that are not allowable in determining the taxable 283,187 (2,954,751)
+ income - net
+ - prior tax 2,585,625 134,351
+ 27,596,041 15,264,479
+
+
+
+
+34 earnings per share - basic and diluted
+ (Restated)
+ Profit after taxation attributable to the owner of the Parent 215,828,682 170,888,553
+ Weighted average number of ordinary shares outstanding during the 285,245,524 285,245,524
+ year
+ Earnings per share - basic and diluted 0.76 0.60
+
+There is no dilutive effect on the basic earnings per share of the Group.
+
+
+35 cash and cash equivalents
+ Note 2026 2025
+ Rupees
+
+Cash and cash equivalents comprise of the following items:
+
+ Cash and bank balances 14 553,934,262 349,896,347
+ Short term running finance 22 (114,333,629) (114,473,248)
+ 439,600,633 235,423,099
+
+
+
+
+36 remuneration of chief executive, director and executives
+The aggregate amount charged in these consolidated financial statements for remuneration including all benefits to the Chief
+Executive, Directors and Executives of the Group were as follows:
+ 2026 2025
+
+ Chief Executives Chief Executives
+ Directors Executives Total Directors Executives Total
+ (Rupees)
+
+ Managerial remuneration
+
+ - Basic Salaries 9,045,000 9,045,000 137,174,235 155,264,235 8,952,000 8,952,000 88,063,608 105,967,608
+
+ - Other allowances 10,402,170 10,518,270 97,889,360 118,809,800 8,998,001 8,998,001 65,253,749 83,249,751
+
+ 19,447,170 19,563,270 235,063,595 274,074,035 17,950,001 17,950,001 153,317,357 189,217,359
+
+
+ Number of persons 1 1 67 2 2 46
+
+
+
+
+37 related party disclosures
+The related parties of the Group comprise of the directors and their close family members.
+
+The Group in the normal course of business carries out transactions with various related parties. Details of transactions with related
+parties, other than those which have been specifically disclosed elsewhere are as follows:
+
+
+
+
+ 181
+----
+notes to the consolidated financial statements
+
+ June 30, 2026 June 30, 2025
+
+ % of total % of total
+ Total exposure Concentration exposure Total exposure Concentration exposure
+ Rupees
+ Loan to employees 241,000 241,000 100.00% 283,702 283,702 100%
+ Short term investments 73,000,000 73,000,000 100% 73,000,000 73,000,000 100%
+
+ 833,417,150 498,163,576
+
+
+
+38.1.2 liquidity risk
+Liquidity risk is the risk that the Company will encounter difficulty in meeting obligations associated with financial liabilities that
+are settled by delivering cash or another financial asset. Liquidity risk arises because of the possibility that the Company could be
+required to pay its liabilities earlier than expected or difficulty in raising funds to meet commitments associated with financial liabilities
+as they fall due. The Company's approach to managing liquidity is to ensure, as far as possible, that it will always have sufficient
+liquidity to meet its liabilities when due, under both normal and stressed conditions, without incurring unacceptable losses or risking
+damage to the Company's reputation.
+
+The following are the contractual maturities of financial liabilities, including estimated interest payments:
+
+ Carrying Contractual cash Payble on Six months or Six to twelve One to five More than five
+ amount flows demand less months years years
+ Rupees
+
+ June 30, 2026
+
+ Lease liabilities 340,417,212 566,874,802 - (25,401,891) (28,240,148) (308,403,489) (204,829,274)
+ Due to related parties 231,389,427 231,389,427 (231,389,427) - - - -
+ Trade and other payables 171,383,344 171,383,344 - (171,383,344) - - -
+ Accrued mark-up 326,622 326,622 - (326,622) - - -
+ Short term borrowings 117,725,058 117,725,058 (117,725,058) - - - -
+
+ 861,241,663 1,087,699,253 (349,114,485) (197,111,857) (28,240,148) (308,403,489) (204,829,274)
+
+
+ Carrying Contractual cash Payable on Six months or Six to twelve One to five More than five
+ amount flows demand less months years years
+ Rupees
+
+ June 30, 2025
+
+ Lease liabilities - restated 112,200,206 173,630,169 - (8,981,408) (9,391,570) (98,439,327) (56,817,864)
+ Due from related parties 44,216,045 44,216,045 (44,216,045) - - - -
+ Trade and other payables 117,457,700 117,457,700 - (117,457,700) - - -
+ Accrued markup 1,805,801 1,805,801 - (1,805,801) - - -
+ Short term borrowings 118,077,490 118,077,490 (118,077,490) - - - -
+
+ 393,757,242 455,187,205 (162,293,535) (128,244,909) (9,391,570) (98,439,327) (56,817,864)
+
+
+
+38.1.3 Market risk
+Market risk is the risk that the value of the financial instrument may fluctuate as a result of changes in market interest rates or the
+market price due to a change in credit rating of the issuer or the instrument, change in market sentiments, speculative activities,
+supply and demand of securities and liquidity in the market. Market risk comprises of currency risk, interest rate risk and other price
+risk.
+
+
+
+
+ 184

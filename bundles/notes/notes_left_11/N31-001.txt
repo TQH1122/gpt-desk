@@ -1,0 +1,860 @@
+Label: N31-001
+Company: The Crescent Textile Mills Limited
+Report year (YEAR): 2025
+
+• Incorporated as Private Limited Company and started
+1950 • commercial production with spinning unit
+
+
+
+
+ • Conversion from Private Limited Company into
+1958 • Public Limited Company
+
+
+
+
+1970-1990
+
+
+1991-2000
+
+
+2001-2010
+
+
+2011-2020
+
+ • Inaugration FIEDMC stitching unit
+ • Ground breaking weaving unit#2
+2021-2025 • Installation of 3.5 MW solar power plant
+ • Installation of new 80 Air Jet Looms
+
+
+
+ 2025
+ 7
+----
+DIRECTORS' REPORT
+ for the year ended June 30, 2025
+
+
+ In view of steps taken as mentioned above the overall mark-up amount were down to 12.13% as per table shown
+ as below:
+
+ Finance cost 2025 2024
+ Short term Loans OS Loan M Up % OS Loan M Up %
+ FCY loan 2,122 63 3 656 48 7
+ ERF-II 4,386 508 12 3,630 677 19
+ Running finances 2,196 369 17 2,931 720 25
+ Long term Loans 569 169 30 957 161.74 17
+ Lease liability 52 22 41 - - -
+ Sub Ttl 9,326 1,131 12 8,167 1,607 20
+ Bank charges 35 25
+ G Ttl (Million Rs) 1,165 1,632
+
+ Financial strength Appropriations
+ Overall financial strength of the company has been Due to losses, the Board of Directors of the company do
+ improved as asset base increased by Rs.2,382 million not recommend any dividend for the year ended June 30,
+ against last year due to net increase in current assets by 2025. The Company will be able to provide sufficient
+ Rs.1,405 million and an increase of Rs.977 million non- returns to shareholders in the upcoming years.
+ current assets. Current assets were increased on closing
+ basis over SPLY mainly on account of stock in trade and Auditors
+ increase in market value of short-term investments. The auditors Messrs Riaz Ahmad & Co., Chartered
+ Processing capacity has enhanced in printing section by Accountants, retire and offer themselves for re-
+ addition of Digital Printing Machine and installation of appointment for the FY 2026.
+ Waste Heat Boiler and new Pipeline (in Hattar).
+ Related Party Transactions
+ Financial Statements All the related party transactions are made on arm’s
+ As required under regulation 25 of Listed Companies length basis in the ordinary course of business and are in
+ (Code of Corporate Governance) Regulations, 2019 (“CCG compliance with the applicable provisions of the
+ Regulations, 2019”), the Chief Executive Officer and the Companies Act, 2017, CCG Regulations, 2019 and other
+ Chief Financial Officer present the financial statements, applicable laws and regulations.
+ duly endorsed under their respective signatures, for
+ consideration and approval of the Board of Directors All related party transactions during the FY 2025 were
+ (Board), after consideration and approval, the Board placed before the Board Audit Committee (BAC) and the
+ authorize the signing of financial statements for issuance Board for their review and approval. These transactions
+ and circulation. The financial statements of the Company were reviewed by the BAC and approved by the Board. All
+ have been duly audited by Messrs Riaz Ahmad & Co, these transactions were in line with the transfer pricing
+ Chartered Accountants and their report is attached with methods and the policy for related parties approved by the
+ the financial statements. They have issued an unqualified Board.
+ report to the members. No material changes and
+ commitments affecting the financial position of the Composition of Board
+ Company have occurred between the end of the financial In line with the requirements of the CCG Regulations,
+ year to which these financial statements relate and the 2019, the Company encourages representation of
+ date of the Directors’ Report. independent and non-executive directors, as well as
+ gender diversity on its Board. The current composition of
+ the Board is as follows:
+
+ 2025
+18
+----
+STATEMENT OF FINANCIAL POSITION
+ as at June 30, 2025
+
+
+ (Rupees in '000') Note 2025 2024
+
+ EQUITY AND LIABILITIES
+
+ SHARE CAPITAL AND RESERVES
+
+ Authorized share capital
+ 200 000 000 (2024: 200 000 000) ordinary
+ shares of Rupees 10 each 2,000,000 2,000,000
+
+ Issued, subscribed and paid up share capital 3 1,000,000 1,000,000
+
+ Sponsors' loans 4 252,952 252,952
+
+ Reserves
+ Capital reserves
+ Premium on issue of right shares 5.1 391,559 391,559
+ Fair value reserve 5.1 2,146,663 539,335
+ Surplus on revaluation of operating fixed
+ assets - net of deferred income tax 6 5,903,775 5,904,012
+ 8,441,997 6,834,906
+ Revenue reserves 5.2 3,041,781 3,305,724
+ Total reserves 11,483,778 10,140,630
+ TOTAL EQUITY 12,736,730 11,393,582
+
+ LIABILITIES
+
+ NON-CURRENT LIABILITIES
+ Long term financing 7 569,337 949,621
+ Lease liability 8 52,305 -
+ 621,642 949,621
+
+ CURRENT LIABILITIES
+ Trade and other payables 9 3,616,846 3,313,798
+ Unclaimed dividend 14,103 14,231
+ Accrued mark-up 10 153,603 340,363
+ Short term borrowings 11 8,704,440 7,472,718
+ Current portion of non-current liabilities 12 424,096 405,129
+ 12,913,088 11,546,239
+ TOTAL LIABILITIES 13,534,730 12,495,860
+
+ CONTINGENCIES AND COMMITMENTS 13
+ TOTAL EQUITY AND LIABILITIES 26,271,460 23,889,442
+
+ The annexed notes form an integral part of these financial statements.
+
+
+
+
+ Ahmad Shafi
+ Chief Executive Officer
+
+ 2025
+56
+----
+NOTES TO THE FINANCIAL STATEMENTS
+ for the Year Ended June 30, 2025
+
+
+ 3. ISSUED, SUBSCRIBED AND PAID UP SHARE CAPITAL
+ 2025 2024 2025 2024
+ (Number of Shares) (Rupees in '000')
+
+ 70 571 213 70 571 213 Ordinary shares of Rupees 10 each
+ fully paid in cash 705,712 705,712
+
+ 29 428 787 29 428 787 Ordinary shares of Rupees 10 each
+ issued as fully paid bonus shares 294,288 294,288
+ 100 000 000 100 000 000 1,000,000 1,000,000
+
+ 3.1 Ordinary shares of the Company held by related parties:
+
+ (Number of Shares) 2025 2024
+
+ The Crescent Textile Mills Limited-Employees Provident Fund-Trustee 1 938 177 3 064 252
+ Suraj Cotton Mills Limited 2 060 625 2 060 625
+ Premier Insurance Limited 944 981 944 981
+ Crescent Fibres Limited (Note 3.1.1) - 1 487 926
+ Crescent Group (Private) Limited (Note 3.1.1) 110 -
+ Crescent Steel and Allied Products Limited 565 473 565,473
+ 5 509 366 8 123 257
+
+ 3.1.1 Due to resignation of Mr. Imran Maqbool from the Board of Directors of the Company, Crescent Fibers Limited has
+ ceased to be a related party from 20 July 2024. Consequently since 23 July 2024, Crescent Group (Private) Limited
+ has become a related party due to appointment of new director, Mr. Khurram Mazhar Karim.
+
+ 3.2 All ordinary shares rank equally with regard to the Company's residual assets. Holders of these shares are entitled
+ to dividend as declared from time to time and are entitled to one vote per share at general meetings of the
+ Company.
+
+ 4. SPONSORS' LOANS
+ These represent unsecured interest free loans obtained from some directors and other sponsors of the Company.
+ These loans are repayable at the discretion of the Company. Out of these loans, an amount of Rupees 144.952
+ million (2024: Rupees 165.952 million) were obtained from directors, their spouses and children.
+
+ 5. RESERVES
+ Composition of reserves is as follows:
+
+ 5.1 Capital reserves
+ Premium on issue of right shares (Note 5.1.1) 391,559 391,559
+ Fair value reserve of investments at FVTOCI - net of
+ deferred income tax (Note 5.1.2) 2,146,663 539,335
+ Surplus on revaluation of operating fixed assets - net of
+ deferred income tax (Note 6) 5,903,775 5,904,012
+ 8,441,997 6,834,906
+
+ 2025
+76
+----
+NOTES TO THE FINANCIAL STATEMENTS
+ for the Year Ended June 30, 2025
+
+
+ 9.1 These include Rupees 7.536 million (2024: Rupees 4.343 million) due to Premier Insurance Limited, a related
+ party. This balance is due in ordinary course of business and interest free.
+
+ 9.2 This represents amount payable on account of Gas Infrastructure Development Cess (GIDC) that was levied
+ through GIDC Act, 2015. On 13 August 2020, Honorable Supreme Court of Pakistan upheld the GIDC Act, 2015 to
+ be constitutional and intra vires. Meanwhile the Company along with other industrial gas consumers has obtained
+ interim stay order dated 14 September 2020 from Honorable Lahore High Court, Lahore which restrained Sui
+ Northern Gas Pipelines Limited (SNGPL) from recovering GIDC prior to promulgation of GIDC Act, 2015 and
+ ordered to charge GIDC at the rate of Rupees 100 per MMBTU instead of Rupees 200 per MMBTU against captive
+ gas connections till the final decision on this matter.
+
+ (Rupees in '000') 2025 2024
+
+ 9.3 Workers' profit participation fund
+ Balance as on 01 July 12,462 40,754
+ Interest for the year - 6,832
+ 12,462 47,586
+
+ Less: Payments made during the year 6,609 35,124
+ Balance as on 30 June 5,853 12,462
+
+ 9.4 These include Rupees 0.015 million (2024: Rupees Nil) due to Suraj Cotton Mills Limited, a related party. This
+ balance is due in ordinary course of business and interest free.
+
+ 10. ACCRUED MARK-UP
+ Long term financing 22,883 39,827
+ Short term borrowings 130,720 300,536
+ 153,603 340,363
+
+ 11. SHORT TERM BORROWINGS
+
+ From banking companies - secured
+ Short term finances (Note 11.1 and Note 11.4) 2,193,459 3,015,456
+ State Bank of Pakistan (SBP) refinance (Note 11.2 and Note 11.4) 4,386,064 3,692,870
+ Short term foreign currency finances (Note 11.3 and Note 11.4) 2,122,102 764,392
+ 8,701,625 7,472,718
+
+ Others - unsecured
+ Temporary book overdrawn 2,815 -
+ 8,704,440 7,472,718
+
+ 11.1 The finances aggregating to Rupees 2,816 million (2024: Rupees 4,724 million) are available from banking
+ companies under mark-up agreements and carry mark up ranging from KIBOR plus 1.25 to 2.60 percent (2024:
+ KIBOR plus 1.25 to 2.50 percent) per annum payable quarterly.
+
+
+
+
+ 2025
+82
+----
+NOTES TO THE FINANCIAL STATEMENTS
+for the Year Ended June 30, 2025
+
+
+11.2 Export refinances have been obtained from banking companies under SBP’s refinance scheme on which service
+ charges at the rate of 9.00 to 19.00 percent (2024: 17.50 to 19.00 percent) per annum are charged on quarterly
+ basis. Aggregate borrowing limits of these facilities are of Rupees 4,386 million (2024: Rupees 3,701 million).
+
+11.3 Short term foreign currency finances amounting to Rupees 2,899 million (2024: Rupees 793 million) are available
+ at mark-up ranging from LIBOR plus 1.00 to 4.50 percent (2024: LIBOR plus 0.10 to 4.65 percent) per annum
+ payable quarterly.
+
+11.4 The aggregate short term finances from banking companies are secured by way of joint pari passu charge over
+ fixed and current assets of the Company and pledge of all shares of shakarganj Limited (Note 17) and Crescent
+ Steel and Allied Products Limited (Note 27).
+
+ (Rupees in '000') 2025 2024
+
+12. CURRENT PORTION OF NON-CURRENT LIABILITIES
+ Long term financing (Note 7) 382,305 405,129
+ Lease liability (Note 8) 41,791 -
+ 424,096 405,129
+
+13. CONTINGENCIES AND COMMITMENTS
+
+a) Contingencies
+
+i) Guarantees of Rupees 507.874 million (2024: Rupees 339.001 million) are given by the banks of the Company to
+ Collector of Customs against import of certain items, SNGPL against gas connections and Faisalabad Electric
+ Supply Company Limited (FESCO) against electricity connections.
+
+ii) Post dated cheques and security cheques of Rupees 2,985.834 million (2024: Rupees 2,942.646 million) are
+ issued to custom authorities in respect of duties on imported materials availed on the basis of consumption and
+ export plans, for covering full amount plus profit for three months against diminishing musharaka to bank. If
+ documents of exports / rentals are not provided / paid on due dates, cheques issued as security shall be
+ encashable.
+
+iii) The Company along with its majority shareholders has filed petition in Honorable Lahore High Court, Lahore on 03
+ June 2024 under sections 286 and 287 read with all other enabling provisions of the Companies Act, 2017 against
+ Crescent Bahuman Limited (CBL), its chief executive officer and chairman of board of directors and others praying
+ that the Honorable Lahore High Court, Lahore to: declare the affairs of CBL are being run in a prejudicial and
+ oppressive manner, declare that CBL and others have illegally deprived the majority shareholder of the Company
+ from participating in election of directors of CBL, direct CBL to declare dividends from past 5 years, declare the
+ decision of CBL's board of directors with regards to right issue of 57,120,000 ordinary voting shares of CBL as
+ illegal, declare the illegal land transaction pertaining to purchase of properties by CBL from its chief executive
+ officer and chairman of board of directors and others as unauthorized and without legal effect, and some other
+ prayers. On application for grant of interim relief, Honorable Lahore High Court, Lahore has ordered on 15 July
+ 2024 that CBL will not alienate any of its immovable asset except by following the requirements of section 183(3)
+ of the Companies Act, 2017.
+
+
+ 2025
+ 83
+----
+NOTES TO THE FINANCIAL STATEMENTS
+ for the Year Ended June 30, 2025
+
+
+ 21.1 Raw materials include stock in transit of Rupees 211.487 million (2024: Rupees 462.993 million).
+
+ 21.2 Finished goods include stock in transit of Rupees 297.519 million (2024: Rupees 368.654 million) and stock with
+ third parties amounting to Rupees 253.576 million (2024: Rupees 472.245 million).
+
+ (Rupees in '000') 2025 2024
+
+ 22. TRADE DEBTS
+
+ Considered good:
+ Secured
+ Against confirmed letters of credit 280,267 1,125,708
+
+ Unsecured
+ Related parties (Note 22.3) - 14,700
+ Others - against contract 2,417,377 2,055,273
+ 2,417,377 2,069,973
+ 2,697,644 3,195,681
+
+ Less: Allowance for expected credit losses (Note 22.4) 189,445 188,398
+ 2,508,199 3,007,283
+
+ 22.1 Trade debts in respect of foreign and local jurisdictions is given under:
+
+ Australia 31,020 101,381
+ Belgium - 36,166
+ Denmark 24,910 -
+ France 76,783 205
+ Germany 729,806 317,230
+ Italy 55,230 17,903
+ Netherlands 314,858 -
+ Norway 83,525 45,836
+ Poland 28,818 -
+ Portugal 3,628 233,431
+ Romania - 26,296
+ South Africa 23,744 30,100
+ Spain 123,842 122,789
+ Sweden 112,235 405,786
+ United Kingdom 186,081 762,017
+ United States of America 103 113,795
+ Pakistan 713,616 794,348
+ 2,508,199 3,007,283
+
+
+
+
+ 2025
+92
+----
+NOTES TO THE FINANCIAL STATEMENTS
+for the Year Ended June 30, 2025
+
+
+22.2 Revenue from the sale of goods is recognized at the time of delivery, while payment is generally due within 10 to
+ 60 days from delivery in case of local sales, and within 30 to 120 days from delivering in case of export sales.
+
+ (Rupees in '000') 2025 2024
+
+22.3 These represented amounts due from following related parties:
+
+ Suraj Cotton Mills Limited - 10,512
+ Shams Textile Mills Limited - 4,188
+ - 14,700
+
+22.3.1 The ageing analysis of these trade debts was as follows:
+
+ Not yet due - 10,555
+ Upto 1 month - 4,145
+ - 14,700
+
+22.3.2 The maximum aggregate amount due from the related parties at the end of any month was as follows:
+
+ Suraj Cotton Mills Limited - 14,063
+ Shams Textile Mills Limited - 4,188
+
+22.4 Allowance for expected credit losses
+
+ As at 01 July 188,398 188,446
+ Add: Recognised during the year (Note 34) 1,047 -
+ 189,445 188,446
+
+ Less: Recovered during the year - 48
+ As at 30 June 189,445 188,398
+
+22.5 As at 30 June 2025, trade debts receivable from other than the related parties are aggregating to Rupees
+ 2,508.199 million (2024: Rupees 2,992.583 million) which are not impaired. These relate to a number of
+ independent customers from whom there is no recent history of default. The ageing analysis of these trade debts
+ is as follows:
+
+ Not yet due 154,666 2,201,623
+ Upto 1 month 1,025,695 369,895
+ 1 to 6 months 941,563 55,841
+ More than 6 months 386,275 365,224
+ 2,508,199 2,992,583
+
+
+
+
+ 2025
+ 93
+----
+NOTES TO THE FINANCIAL STATEMENTS
+for the Year Ended June 30, 2025
+
+
+ (Rupees in '000') 2025 2024
+
+26. OTHER RECEIVABLES
+
+ Considered good:
+ Due from related parties (Note 26.1) 1,475 1,227
+ Export rebate and claims 203,132 72,521
+ Sales tax and special excise duty refundable 427,238 351,234
+ Profit on saving accounts and term deposit receipts 3,567 5,291
+ Miscellaneous 1,217 1,191
+ 636,629 431,464
+ Less: Provision for doubtful other receivables (Note 26.2) 53,815 56,719
+ 582,814 374,745
+
+26.1 These represent amounts due from following related parties:
+
+ Shams Textile Mills Limited 530 1,227
+ Mr. Muhammad Anwar, a director 945 -
+ 1,475 1,227
+
+26.1.1 The ageing of amounts receivable from the related parties is as follows:
+
+ Upto 1 month 12 370
+ 1 to 6 months 792 857
+ More than 6 months 671 -
+ 1,475 1,227
+
+26.1.2 The maximum aggregate amount due from the related parties at the end of any month during the year
+ were as follows:
+
+ Shams Textile Mills Limited 1,670 1,227
+ Mr. Muhammad Anwar, a director 945 -
+
+26.2 Provision for doubtful other receivables
+
+ As at 01 July 56,719 56,719
+ Add: Provision for the year (Note 34) 658 -
+ 57,377 56,719
+ Less: Written off during the year 3,562 -
+ 53,815 56,719
+
+
+
+
+ 2025
+ 95
+----
+NOTES TO THE FINANCIAL STATEMENTS
+ for the Year Ended June 30, 2025
+
+
+ (Rupees in '000') 2025 2024
+
+ 27. SHORT TERM INVESTMENTS
+
+ At fair value through other comprehensive income
+ Quoted
+ Related party
+ Crescent Steel and Allied Products Limited
+ 8 538 303 (2024: 8 538 303) fully paid ordinary shares of Rupees 10 each.
+ Equity held 11% (2024: 11%) 190,669 190,669
+
+ Others
+ Samba Bank Limited
+ 6 945 736 (2024: 8 228 956) fully paid ordinary shares of Rupees 10 each.
+ Equity held 0.69% (2024: 0.82%) 21,075 24,969
+ 211,744 215,638
+ Add: Fair value adjustment 841,872 341,466
+ 1,053,616 557,104
+
+ At amortized cost
+ Term deposit receipts (Note 27.1) 70,897 43,097
+ 1,124,513 600,201
+
+ 27.1 These include Term Deposit Receipts (TDRs) issued by National Bank of Pakistan and United Bank Limited having
+ maturity period of 1 year. Rate of profit ranged from 9.50 percent to 20.10 percent (2024: 18.25 percent to 20.10
+ percent) per annum. These include TDRs of Rupees 60.897 million (2024: Rupees 38.097 million) with the banks
+ as lien against guarantees given on behalf of the Company.
+
+ 28. CASH AND BANK BALANCES
+
+ With banks:
+ On current accounts
+ Including US$ 5,116 (2024: US$ 94,850) 6,091 27,080
+ Term Deposit Receipts (Note 28.1) 204,650 162,860
+ On saving accounts (Note 28.2) 252 14,511
+ 210,993 204,451
+ Cash in hand 3,251 1,468
+ 214,244 205,919
+
+ 28.1 These represent Term Deposit Receipts (TDRs) having maturity period of one month to three months and carrying
+ profit ranging from 4.00% to 9.50% (2024: 17.90% to 21.25%) per annum with The Bank of Punjab, United Bank
+ Limited and National Bank of Pakistan. These include TDRs of Rupees 71.790 million (2024: Rupees 35.000
+ million) with the banks as lien against guarantees given on behalf of the Company.
+
+ 28.2 Rate of profit on saving accounts was ranging from 3.94% to 11.50% (2024: 8.00% to 20.05%) per annum.
+
+
+ 2025
+96
+----
+NOTES TO THE FINANCIAL STATEMENTS
+for the Year Ended June 30, 2025
+
+
+ (Rupees in '000') 2025 2024
+
+35.1 The dividend income was received from Crescent Steel and Allied Products Limited, a related party.
+
+36. FINANCE COST
+
+ Mark up on:
+ Long term financing 169,486 161,744
+ Short term borrowings 940,032 1,438,334
+ Lease liability (Note 8.1) 21,170 -
+ Interest on workers' profit participation fund - 6,832
+ Bank charges and commission 34,722 24,855
+ 1,165,410 1,631,765
+
+37. LEVY
+
+ Levy for the year (Note 25) 245,872 261,177
+
+37.1 Minimum tax on turnover along with final tax on dividend under relevant provisions of the Ordinance have been
+ shown as levy payable.
+
+38. TAXATION
+
+ Prior year adjustment - (146,370)
+ Deferred (Note 38.1) (297,105) (7,737)
+ (297,105) (154,107)
+
+38.1 Deferred income tax effect due to:
+
+ Tax depreciation allowance 506,551 532,482
+ Right-of-use asset 46,729 -
+ Lease liability (27,288) -
+ Allowance for expected credit losses (54,939) (54,635)
+ Provision for doubtful loans and advances (668) (375)
+ Provision for doubtful other receivables (15,606) (16,449)
+ Surplus on revaluation of operating fixed assets 3,349 3,445
+ Unused tax losses including unabsorbed tax depreciation (671,450) (476,276)
+ Minimum tax (95,591) -
+ (308,913) (11,808)
+ Opening balance as at 01 July 11,808 6,820
+ Adjustment of surplus on revaluation of operating fixed assets due
+ to re-assessment at year end - (2,749)
+ (297,105) (7,737)
+
+
+
+
+ 2025
+ 101
+----
+NOTES TO THE FINANCIAL STATEMENTS
+ for the Year Ended June 30, 2025
+
+
+ 40.2 Reconciliation of movement of liabilities to cash flows arising from financing activities:
+
+ 2025 2024
+ Long term Lease Short term Total Long term Short term Total
+ (Rupees in '000') financing Liability borrowings financing borrowings
+
+ Balance as at 01 July 1,354,750 - 7,472,718 8,827,468 1,570,122 7,248,114 8,818,236
+ Long term financing obtained - - - - 212,078 - 212,078
+ Lease liability recognized - 144,671 - 144,671 - - -
+ Short term borrowings - net - - 1,230,194 1,230,194 - 223,524 223,524
+ Other changes - exchange rate
+ translation impact - - 1,528 1,528 - 1,080 1,080
+ Repayment of long term financing (403,108) - - (403,108) (427,450) - (427,450)
+ Repayment of lease liability - (50,575) - (50,575) - - -
+ Balance as at 30 June 951,642 94,096 8,704,440 9,750,178 1,354,750 7,472,718 8,827,468
+
+ 41. REMUNERATION OF CHIEF EXECUTIVE OFFICER, DIRECTORS AND EXECUTIVES
+
+ The aggregate amount charged in the financial statements for remuneration including all benefits to Chief
+ Executive Officer, directors and executives of the Company is as follows:
+
+ Chief Executive Officer Directors Executives
+ (Rupees in '000') 2025 2024 2025 2024 2025 2024
+
+ Managerial remuneration 14,000 24,000 14,000 24,000 83,895 116,881
+ Allowances:
+ House rent 6,300 10,800 - - 16,779 23,376
+ Cost of living - - - - 215 235
+ Utilities - - - - 8,389 11,688
+ Medical - - - - 8,389 11,688
+ Special - - - - 8,497 11,806
+ Other allowances - - - - 4,572 2,503
+ Reimbursable expenses 2,782 2,141 100 1,727 - -
+ Contribution to provident fund 875 1,500 875 1,500 3,781 6,106
+ 23,957 38,441 14,975 27,227 134,517 184,283
+ Number of persons 1 1 1 1 55 49
+
+ 41.1 The Chief Executive Officer, directors and certain executives are provided with free use of the Company maintained
+ vehicles while one director is also provided with Company maintained residence.
+
+ 41.2 Aggregate amount charged in the financial statements for meeting fee to five directors (2024: five directors) was
+ Rupees 720,000 (2024: Rupees 580,000).
+
+ 41.3 No remuneration was paid to non-executive directors of the Company.
+
+
+
+
+ 2025
+104
+----
+NOTES TO THE FINANCIAL STATEMENTS
+for the Year Ended June 30, 2025
+
+
+42. PROVIDENT FUND
+ As at the reporting date, the investments out of Provident Fund Trust have been made in accordance with section
+ 218 of the Companies Act, 2017 and the regulations formulated for this purpose by the Securities and Exchange
+ Commission of Pakistan (SECP) with the exception of investment in one listed equity security which exceeds the
+ sub limit prescribed for investment in listed equity security of a particular company.
+
+43. NUMBER OF EMPLOYEES
+
+ (Number of Persons) 2025 2024
+
+ Number of employees as at 30 June 2 367 2 945
+ Average number of employees during the year 2 232 3 767
+
+44. TRANSACTIONS WITH RELATED PARTIES
+ The related parties comprise associated companies, other related parties and key management personnel. The
+ Company in the normal course of business carries out transactions with various related parties. Detail of
+ transactions with related parties along with basis of relationship, other than those which have been specifically
+ disclosed elsewhere in these financial statements are as follows:
+
+ (Rupees in '000') 2025 2024
+
+ Name of related party Basis of relationship Nature of transactions
+
+ Associated companies
+ Premier Insurance Limited Common directorship Insurance premium paid 26,547 24,544
+ Insurance claim received 3,023 7,594
+ Dividend paid - 945
+
+ Crescent Fibres Limited Common directorship Services provided - 4,709
+ (Note 44.1) Dividend paid - 1,488
+
+ Suraj Cotton Mills Limited Common directorship Purchase of goods - 38,475
+ Sale of goods - 16,975
+ Dividend paid - 2,061
+
+ Shams Textile Mills Limited Common directorship Services provided 754 808
+ Sale of goods - 3,549
+
+ Crescent Steel and Allied Common directorship Services received 3,814 3,591
+ Products Limited Dividend received 72,576 17,077
+
+
+
+
+ 2025
+ 105
+----
+NOTES TO THE FINANCIAL STATEMENTS
+for the Year Ended June 30, 2025
+
+
+ (Rupees in '000') 2025 2024
+
+ Power Plant
+ Generation capacity (MWH) 258 258
+ Actual generation (MWH) 82 94
+
+45.1 REASONS FOR LOW PRODUCTION
+ Under utilization of available capacity of spinning facility is mainly due to shutdown for some intervals during the
+ year because of shortage of raw materials and maintenance of installed machinery carried out during the year. For
+ weaving facility, the underutilization is mainly due to maintenance of machinery. Actual power generation in
+ comparison to installed capacity is low due to utilization of electricity supplied by FESCO.
+
+
+
+
+ 2025
+ 107
+----
+PATTERN OF SHAREHOLDING - (FORM “20”)
+ as at June 30, 2025
+
+
+ No. of Shareholding Total No. of Shareholding Total
+ Shareholders Form to Shares Shareholders Form to Shares held
+ 674 1 100 20,561 1 275,001 280,000 278,500
+ 598 101 500 180,449 1 280,001 285,000 280,430
+ 317 501 1,000 266,138 2 295,001 300,000 595,209
+ 564 1,001 5,000 1,554,296 1 305,001 310,000 309,012
+ 188 5,001 10,000 1,484,671 3 315,001 320,000 953,114
+ 57 10,001 15,000 729,365 2 320,001 325,000 644,459
+ 44 15,001 20,000 792,119 1 340,001 345,000 343,536
+ 34 20,001 25,000 794,560 3 345,001 350,000 1,045,488
+ 18 25,001 30,000 498,422 1 350,001 355,000 352,497
+ 16 30,001 35,000 516,295 1 365,001 370,000 365,656
+ 14 35,001 40,000 542,342 1 375,001 380,000 377,500
+ 5 40,001 45,000 216,408 1 380,001 385,000 382,848
+ 7 45,001 50,000 343,297 1 385,001 390,000 388,218
+ 13 50,001 55,000 683,332 1 395,001 400,000 397,221
+ 12 55,001 60,000 698,037 1 405,001 410,000 405,822
+ 10 60,001 65,000 630,108 1 415,001 420,000 416,621
+ 4 65,001 70,000 270,893 1 420,001 425,000 424,428
+ 4 70,001 75,000 290,354 1 425,001 430,000 428,822
+ 2 75,001 80,000 151,742 1 430,001 435,000 430,500
+ 5 90,001 95,000 463,871 1 450,001 455,000 452,827
+ 2 95,001 100,000 198,150 1 460,001 465,000 464,000
+ 2 100,001 105,000 208,449 2 495,001 500,000 1,000,000
+ 2 105,001 110,000 216,500 1 505,001 510,000 507,620
+ 2 110,001 115,000 225,384 1 565,001 570,000 565,473
+ 1 115,001 120,000 115,123 1 605,001 610,000 606,991
+ 4 120,001 125,000 490,413 1 675,001 680,000 677,503
+ 1 125,001 130,000 129,540 1 710,001 715,000 714,810
+ 1 135,001 140,000 140,000 1 730,001 735,000 732,204
+ 5 145,001 150,000 741,919 3 760,001 765,000 2,289,787
+ 4 150,001 155,000 608,159 1 855,001 860,000 859,000
+ 4 155,001 160,000 630,948 1 880,001 885,000 884,756
+ 1 160,001 165,000 162,500 1 895,001 900,000 900,000
+ 1 170,001 175,000 175,000 1 940,001 945,000 944,981
+ 4 185,001 190,000 749,388 1 950,001 955,000 954,972
+ 1 195,001 200,000 200,000 1 1,035,001 1,040,000 1,038,982
+ 3 200,001 205,000 600,926 1 1,120,001 1,125,000 1,121,378
+ 1 205,001 210,000 207,926 1 1,235,001 1,240,000 1,235,748
+ 2 215,001 220,000 438,780 1 1,345,001 1,350,000 1,349,093
+ 1 220,001 225,000 220,443 1 1,390,001 1,395,000 1,393,715
+ 1 225,001 230,000 226,472 1 1,470,001 1,475,000 1,473,804
+ 1 230,001 235,000 230,096 1 1,485,001 1,490,000 1,487,926
+ 2 245,001 250,000 500,000 1 1,620,001 1,625,000 1,620,501
+ 1 260,001 265,000 264,361 1 1,665,001 1,670,000 1,669,629
+
+
+ 2025
+124
+----
+PATTERN OF SHAREHOLDING - (FORM “20”)
+as at June 30, 2025
+
+
+ No. of Shareholding Total No. of Shareholding Total
+ Shareholders Form to Shares Shareholders Form to Shares held
+ 1 1,935,001 1,940,000 1,938,177 1 2,105,001 2,110,000 2,105,126
+ 1 2,055,001 2,060,000 2,059,560 1 3,085,001 3,090,000 3,087,000
+ 1 2,060,001 2,065,000 2,060,625 1 3,775,001 3,780,000 3,779,891
+ 1 2,095,001 2,100,000 2,096,548 1 7,955,001 7,960,000 7,956,705
+ 1 22,340,001 22,345,000 22,343,050
+ 2,694 100,000,000
+
+
+
+
+ 2025
+ 125
+----
+PATTERN OF SHAREHOLDING - (FORM “20”)
+ as at June 30, 2025
+
+
+ Categories of Shareholders Physical CDC Total % age
+ ( N u m b e r o f s h a re s h e l d )
+
+ 1- Directors, Chief Executive Officer, Their Spouses and Minor Childern
+
+ 1.1- Chief Executive
+ Mr. Ahmad Shafi - 22,690,905 22,690,905 22.69
+
+ 1.2- Directors
+ Mr. Amin Anjum Saleem - 31,700 31,700 0.03
+ Mr. Aurangzeb Shafi - 110,780 110,780 0.11
+ Mr. Khurram Mazhar Karim - 2,709 2,709 0.00
+ Mr. Khalid Bashir - 2,059,560 2,059,560 2.06
+ Mr. Muhammad Anwar - 1,156,378 1,156,378 1.16
+ Mrs. Nazia Maqbool - 714,810 714,810 0.72
+
+ 1.3- Directors' Spouses
+ Begum Tanveer Khalid Bashir - 428,822 428,822 0.43
+ Mrs. Abida Anwar - 33,326 33,326 0.03
+ Mrs. Mehreen Ahmad - 64,000 64,000 0.06
+ Mr. Nadeem Maqbool - 424,428 424,428 0.42
+ - 27,717,418 27,717,418 27.71
+
+ 2- Associated Companies, Undertakings & Related Parties
+ Premier Insurance Limited - 944,981 944,981 0.94
+ Suraj Cotton Mills Limited - 2,060,625 2,060,625 2.06
+ Crescent Steel and Allied Products Ltd. - 565,473 565,473 0.57
+ Trustees The Crescent Textile Mills Employees' Provident Fund Trust - 1,938,177 1,938,177 1.94
+ - 5,509,256 5,509,256 5.51
+
+ 3- NIT & ICP
+ CDC - Trustee National Investment (Unit) Trust - 2,105,126 2,105,126 2.11
+ - 2,105,126 2,105,126 2.11
+
+ 4- Mutual Funds
+ M/S. Tri-Star Mutual Fund Limited - 478 478 0.00
+ Aba Ali Habib Securities (pvt) Limited - MF - 1,000 1,000 0.00
+ 1,478 1,478 0.00
+
+ 5- Banks, NBFCs, DFIs, Takaful, Pension Funds
+ Banks 10,957 255,534 266,491 0.27
+ Pension Funds - 466,840 466,840 0.47
+ 10,957 722,374 733,331 0.73
+
+
+
+
+ 2025
+126
+----
+PATTERN OF SHAREHOLDING - (FORM “20”)
+as at June 30, 2025
+
+
+ Physical CDC Total % age
+ ( N u m b e r o f s h a re s h e l d )
+
+ 6- Insurance Companies 704 - 704 0.00
+
+ 7- Modarabas 842 189,875 190,717 0.19
+
+ 8- Other Companies, Corporate Bodies and Trust etc.
+ Other Companies and Corporate Bodies 58,469 19,780,839 19,839,308 19.84
+ Trust 5,434 30,639 36,073 0.03
+ 63,903 19,811,478 19,875,381 19.87
+
+ 9- General Public
+ General Public (Local) 1,803,248 42,063,341 43,866,589 43.87
+ 1,897,654 98,120,346 100,000,000 100.00
+
+ Shareholders more than 10.00%
+ Mr. Ahmad Shafi 22,690,905 22.69
+
+
+
+
+ 2025
+ 127

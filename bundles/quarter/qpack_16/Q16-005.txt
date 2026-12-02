@@ -1,0 +1,39 @@
+Label: Q16-005
+
+FILE r.pdf pages=74 ocr=False consolidated_statements=False
+===== PLS page 36 =====
+   STATEMENT OF PROFIT AND LOSS ACCOUNT
+   FOR THE YEAR ENDED JUNE 30, 2026
+   2026   2025
+Income   Note   Rupees   Rupees
+Remuneration from funds under management - net   21   23,339,796   19,310,743
+Advisory fee - net   22   1,043,478   1,111,112
+Dividend income   111,862   28,793
+Net realized gain on investments   23   31,381,866   39,640,107
+Income on debt securities   24   3,112,813   18,289,552
+   58,989,815   78,380,307
+Net unrealized gain on revaluation of investments at fair value
+through profit or loss   25   6,540,643   2,866,112
+   65,530,458   81,246,419
+Expenses
+Administrative and operating expenses   26   (50,503,351)   (40,250,931)
+Financial charges   27   (1,461,865)   (2,072,436)
+   (51,965,216)   (42,323,367)
+Operating profit   13,565,242   38,923,052
+Other operating income   28   283,588   827,254
+Other operating charges   29   (2,471,265)   (798,867)
+Profit before levy and income tax   11,377,565   38,951,439
+Levy   30   (1,341,230)   (951,203)
+Profit before income tax   10,036,335   38,000,236
+Income tax expense   31   (6,114,222)   (2,582,207)
+Profit for the year   3,922,113   35,418,029
+   Restated
+Earnings per share - basic and diluted   32   0.22   2.25
+The annexed notes from 1 to 41 form an integral part of these financial statements.
+   For 786 Investments Limited
+   (Management Company)
+   ----SD----   ----SD----   ----SD----
+   Chief Executive Officer   Chief Financial Officer   Director
+   10
+   35
+

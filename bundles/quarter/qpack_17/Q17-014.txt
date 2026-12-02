@@ -1,0 +1,35 @@
+Label: Q17-014
+
+FILE r.pdf pages=135 ocr=False consolidated_statements=True
+===== PLC page 93 =====
+GAMMON PAKISTAN LIMITED
+CONSOLIDATED STATEMENT OF PROFIT OR LOSS
+FOR THE YEAR ENDED JUNE 30, 2026
+   2026   2025
+   NOTE   Rupees
+Revenue   27   10,355,259   93,152,023
+Contract expenditure/cost of good sold   28   (34,917,528)   (84,639,502)
+Gross profit/ (loss)   (24,562,269)   8,512,521
+Operating expenses
+ General and administrative expenses   29   (50,006,283)   (73,338,987)
+ Other operating expenses   30   (28,478,129)   (38,799,125)
+   (78,484,412)   (112,138,112)
+Other income   31   70,253,753   50,906,922
+Net operating profit/ (loss)   (32,792,927)   (52,718,669)
+Finance Cost   32   (3,361)   (12,388)
+Fair value gain on investment property   33   2,946,908   7,693,060
+(Loss) before income taxes and minimum taxes   (29,849,380)   (45,037,997)
+Minimum taxes   34   (129,441)   -
+(Loss) before income taxes   (29,978,821)   (45,037,997)
+Taxation   35   20,424,431   (21,634,867)
+(Loss) / Profit after taxation   (9,554,390)   (66,672,864)
+Loss or Profit attributable to:
+Equity holders of the holding company   (1,275,237)   (66,668,954)
+Non-controlling interests   20   (8,279,153)   (3,910)
+   (9,554,390)   (66,672,864)
+(Loss) / Earnings per share:
+(Loss) / Earnings per share - basic and diluted   36   (0.05)   (2.36)
+The annexed notes from 1 to 50 form an integral part of these financial statements.
+CHIEF EXECUTIVE   CHIEF FINANCIAL OFFICER   DIRECTOR
+   90
+

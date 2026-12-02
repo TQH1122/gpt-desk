@@ -1,0 +1,971 @@
+Label: N03-011
+Company: Bank Makramah Limited
+Report year (YEAR): 2026
+
+Customer Complaints Resolution 73
+
+Independent Auditors’ Report to the Members of Bank Makramah
+ Limited on Unconsolidated Financial Statement 78
+
+Unconsolidated Financial Statements 84
+
+Independent Auditors’ Report to the Members of Bank Makramah
+ Limited on Consolidated Financial Statement 198
+
+Consolidated Financial Statements 203
+
+Categories of Shareholders 318
+
+Pattern of Shareholding 319
+
+Notice of Annual General Meeting 321
+
+Branch Network 329
+
+Form of Proxy 339
+----
+U
+ RR
+ Results DrivenResults Driven
+ We create value and
+ We create
+ build relationships
+ value and build relationships
+ with our customers
+ with
+ byour
+ making
+ customers
+ things by making things
+ happen for them.happen for them.
+
+
+
+
+ TT
+ TransparencyTransparency
+ Our commitmentOur to commitment to
+ transparency ensures
+ transparency
+ that you ensures that you
+ have full visibilityhave
+ into our
+ full visibility into our
+ services, so you canservices,
+ trust usso you can trust us
+ with confidence. with confidence.
+
+
+
+
+12 BML Annual Report 2025
+----
+UNCONSOLIDATED STATEMENT OF FINANCIAL POSITION
+ AS AT DECEMBER 31, 2025
+ Restated
+ 2025 2024
+ Note ---------- (Rupees in '000) ----------
+ ASSETS
+ Cash and balances with treasury banks 5 12,915,786 18,352,205
+ Balances with other banks 6 2,760,766 1,472,869
+ Lendings to financial institutions 7 14,199,796 9,697,187
+ Investments 8 86,281,902 175,012,164
+ Advances 9 26,126,936 15,618,918
+ Property and equipment 10 7,717,465 7,026,158
+ Right-of-use assets 11 2,538,778 2,601,271
+ Intangible assets 12 322,592 331,085
+ Deferred tax assets 13 14,251,598 25,668,564
+ Other assets 14 46,530,665 42,442,890
+ Total Assets 213,646,284 298,223,311
+
+ LIABILITIES
+ Bills payable 16 2,749,628 1,900,496
+ Borrowings 17 7,404,522 89,892,925
+ Deposits and other accounts 18 169,172,356 186,014,625
+ Lease liabilities 19 3,313,315 3,284,402
+ Subordinated debt 20 1,495,515 1,495,515
+ Deferred tax liabilities - -
+ Other liabilities 21 5,804,157 7,322,490
+ Total Liabilities 189,939,493 289,910,453
+
+ NET ASSETS 23,706,791 8,312,858
+
+ REPRESENTED BY
+ Share capital - net 22 10,000,000 10,000,000
+ Advance against subscription of shares 23 5,000,000 -
+ Reserves 1,913,138 154,162
+ Surplus / (deficit) on revaluation of assets 24 4,083,222 4,290,745
+ Unappropriated profit / accumulated (losses) 2,710,431 (6,132,049)
+
+ 23,706,791 8,312,858
+
+ CONTINGENCIES AND COMMITMENTS 25
+
+ The annexed notes 1 to 48 and annexure I and II form an integral part of these unconsolidated financial statements.
+
+
+
+
+ President / Chief Executive Chief Financial Officer Director Director Director
+
+84 BML Annual Report 2025
+----
+15. CONTINGENT ASSETS
+
+ There were no contingent assets at the balance sheet date.
+
+ 2025 2024
+ 16. BILLS PAYABLE Note ---------- (Rupees in '000) ----------
+
+ In Pakistan 2,749,628 1,900,496
+ Outside Pakistan - -
+
+ 2,749,628 1,900,496
+
+
+ 17. BORROWINGS
+
+ Secured
+ Borrowings from State Bank of Pakistan
+ - Under export refinance scheme 17.1 2,521,050 3,500,350
+ - Under long-term financing facility 17.2 83,119 111,169
+ - Refinance facility for modernization of SMEs 17.3 - 203
+ - Repurchase agreement borrowings 17.4 4,795,240 86,276,260
+ Total secured 7,399,409 89,887,982
+
+
+ Unsecured
+ Overdrawn nostro accounts 5,113 4,943
+ Total unsecured 5,113 4,943
+
+ 7,404,522 89,892,925
+
+ 17.1 The Bank has entered into an agreement with SBP for extending export finance to its customers. Borrowing under
+ the export refinance scheme of SBP carry interest at rates ranging from 6.00% to 7.00% per annum (2024: 9.00% to
+ 16.50% per annum). These are secured against demand promissory notes and are due to mature latest by June 22,
+ 2026 (2024: latest by June 23, 2025).
+
+ 17.2 These represent borrowings from SBP under scheme for long term financing facility at interest rate of 2.00% per
+ annum (2024: 2.00% per annum) and have varying long term maturities latest due by December 31, 2028 (2024:
+ latest due by December 31, 2028). Under the agreement, SBP has a right to recover the outstanding amount from the
+ Bank at the respective maturity dates of each finance by directly debiting current account of the Bank maintained by
+ the SBP.
+
+ 17.3 These borrowings were obtained from the SBP under a scheme to finance modernization of Small and Medium
+ Enterprises by providing financing facilities for setting up of new units, purchase of new plant and machinery for
+ Balancing, Modernization and Replacement (BMR) of existing units at mark up rate of 2.00% per annum in 2024 and
+ have matured on February 11, 2025.
+
+ 17.4 These represent borrowings from a SBP at mark-up rate of 10.52% per annum (2024: 13.07% to 13.08% ) which will
+ mature latest by January 02, 2026 (2024: January 17, 2025).
+
+ 2025 2024
+ 17.5 Particulars of borrowings with respect to currencies ---------- (Rupees in '000) ----------
+
+ In local currency 7,399,409 89,887,982
+ In foreign currencies 5,113 4,943
+
+ 7,404,522 89,892,925
+
+
+
+
+128 BML Annual Report 2025
+----
+2025 2024
+ Note
+ ------------------ (Rupees in '000) ------------------
+24.3 Surplus on revaluation of Property - Held for sale
+
+ Surplus on revaluation as at January 01, 1,120,749 1,120,749
+ Recognised during the year - -
+ Realised on disposal during the year - net of deferred tax (650,035) -
+ Related deferred tax liability on surplus realised on disposal (470,714) -
+ Surplus on revaluation as at December 31, - 1,120,749
+
+ Less: related deferred tax liability on:
+ - revaluation as at January 01, (470,714) (437,092)
+ - effect of rate change - (33,622)
+ - revaluation recognised during the year - -
+ - surplus realised on disposal during the year 470,714 -
+ - (470,714)
+
+ - 650,035
+
+
+ Restated
+ 2025 2024
+ Note
+ ------------------ (Rupees in '000) ------------------
+25. CONTINGENCIES AND COMMITMENTS
+
+ -Guarantees 25.1 15,727,469 16,239,036
+ -Commitments 25.2 10,939,638 29,354,132
+ -Other contingent liabilities 25.3 17,811,218 21,437,137
+
+ 44,478,325 67,030,305
+
+25.1 Guarantees:
+
+ Financial guarantees 320,470 20,470
+ Performance guarantees 10,328,552 9,857,474
+ Other guarantees 5,078,447 6,361,092
+
+ 15,727,469 16,239,036
+
+
+25.2 Commitments:
+
+ Documentary credits and short-term trade-related transactions
+ - letters of credit 2,846,873 8,381,574
+
+ Commitments in respect of:
+ - forward foreign exchange contracts 25.2.1 2,303,977 14,791,974
+ - forward lending 25.2.2 5,531,853 5,273,768
+
+ Commitments for acquisition of:
+ - operating property and equipment 19,006 816,027
+ - intangible assets 237,929 90,789
+
+ 10,939,638 29,354,132
+
+
+
+
+ BML Annual Report 2025 135
+----
+2025 2024
+ 25.2.1 Commitments in respect of forward foreign exchange contracts ------------------ (Rupees in '000) ------------------
+
+ Purchase 2,303,977 9,476,934
+ Sale - 5,315,040
+
+ 2,303,977 14,791,974
+
+ 25.2.2 Commitments in respect of forward lending
+
+ Forward documentary bills 5,531,853 5,273,768
+
+ 25.3 Other contingent liabilities - claims against the Bank not acknowledged as debts 17,811,218 21,437,137
+
+
+ 25.4 Contingency for tax payable
+
+ Contingency related to tax payable is disclosed in note 35.2.
+
+ 2025 2024
+ 26. MARK-UP / RETURN / INTEREST EARNED ------------------ (Rupees in '000) ------------------
+ Note
+
+ On:
+ Loans and advances 1,687,169 2,542,144
+ Investments 15,760,511 35,619,374
+ Lendings to financial institutions 1,093,770 697,027
+ Balances with banks 71,249 64,475
+
+ 18,612,699 38,923,020
+
+
+ 27. MARK-UP / RETURN / INTEREST EXPENSED
+
+ Deposits 11,870,284 20,511,178
+ Borrowings 6,538,396 21,165,443
+ Subordinated debt 236,599 352,104
+ Cost of foreign currency swaps against
+ foreign currency deposits / borrowings 301,959 506,566
+ Finance cost of lease liability 19 521,111 473,834
+
+ 19,468,349 43,009,125
+
+
+
+
+136 BML Annual Report 2025
+----
+43. SEGMENT INFORMATION
+
+43.1 Segment details with respect to business activities
+
+ 2025
+ Corporate,
+ SME & Treasury Retail Banking Others Total
+ Commercial
+ ------------------------------------------ (Rupees in '000) ------------------------------------------
+ Profit and Loss
+ Net mark-up / return / profit 993,315 10,323,275 (11,512,186) (660,054) (855,650)
+ Inter segment revenue - net (825,322) (9,507,119) 16,494,228 (6,161,787) -
+ Non mark-up / return / interest income 319,565 2,534,874 660,122 4,239,858 7,754,419
+ Total income 487,558 3,351,030 5,642,164 (2,581,983) 6,898,769
+
+ Segment direct expenses 268,015 123,643 5,243,079 3,212,837 8,847,574
+ Inter segment expense allocation 722,729 280,210 1,422,570 (2,425,509) -
+ Total expenses 990,744 403,853 6,665,649 787,328 8,847,574
+
+ Credit loss allowance (19,255,883) (1,671,513) (341) (101,241) (21,028,978)
+
+ Profit / (loss) before tax 18,752,697 4,618,690 (1,023,144) (3,268,070) 19,080,173
+
+
+ 2025
+ Corporate,
+ SME & Treasury Retail Banking Others Total
+ Commercial
+ ------------------------------------------ (Rupees in '000) ------------------------------------------
+
+ Balance Sheet
+ Cash and bank balances 76,291 12,357,081 3,243,180 - 15,676,552
+ Investments - 86,050,151 - 231,751 86,281,902
+ Net inter segment lending - - 158,972,960 - 158,972,960
+ Lendings to financial institutions - 14,199,796 - - 14,199,796
+ Advances - performing 20,564,228 - 245,648 2,368,823 23,178,699
+ Advances - non-performing 2,912,762 - 31,319 4,156 2,948,237
+ Others 426,832 1,834,475 5,231,687 63,868,104 71,361,098
+ Total assets 23,980,113 114,441,503 167,724,794 66,472,834 372,619,244
+
+ Borrowings 2,604,169 4,800,353 - - 7,404,522
+ Subordinated debt - - - 1,495,515 1,495,515
+ Deposits and other accounts 4,666,949 - 164,505,407 - 169,172,356
+ Net inter segment borrowing 16,647,057 109,617,385 - 32,708,518 158,972,960
+ Others 61,938 23,765 3,219,387 8,562,010 11,867,100
+ Total liabilities 23,980,113 114,441,503 167,724,794 42,766,043 348,912,453
+
+ Equity - - - 23,706,791 23,706,791
+
+ Total equity and liabilities 23,980,113 114,441,503 167,724,794 66,472,834 372,619,244
+
+ Contingencies and Commitments 40,991,131 2,303,977 - 1,183,217 44,478,325
+
+
+
+
+ BML Annual Report 2025 153
+----
+2024 - Restated
+ Corporate,
+ SME & Treasury Retail Banking Others Total
+ Commercial
+ ------------------------------------------ (Rupees in '000) ------------------------------------------
+ Profit and Loss
+ Net mark-up / return / profit 963,190 15,443,805 (19,723,249) (769,851) (4,086,105)
+ Inter segment revenue - net (1,072,378) (15,031,455) 25,693,903 (9,590,070) -
+ Non mark-up / return / interest income 313,044 1,807,504 594,569 772,536 3,487,653
+ Total income 203,856 2,219,854 6,565,223 (9,587,385) (598,452)
+
+ Segment direct expenses 291,431 119,154 5,119,802 2,556,007 8,086,394
+ Inter segment expense allocation 678,964 247,620 1,411,144 (2,337,728) -
+ Total expenses 970,395 366,774 6,530,946 218,279 8,086,394
+
+ Provisions (1,506,985) (589) (1,559) 93,626 (1,415,507)
+
+ Profit / (loss) before tax 740,446 1,853,669 35,836 (9,899,290) (7,269,339)
+
+
+ 2024 - Restated
+ Corporate,
+ SME & Treasury Retail Banking Others Total
+ Commercial
+ ------------------------------------------ (Rupees in '000) ------------------------------------------
+ Balance Sheet
+ Cash and Bank balances 97,878 14,489,702 5,237,494 - 19,825,074
+ Investments - 174,780,413 - 231,751 175,012,164
+ Net inter segment lending - - 175,156,126 - 175,156,126
+ Lendings to financial institutions - 9,697,187 - - 9,697,187
+ Advances - performing 12,473,966 - 244,359 1,734,203 14,452,528
+ Advances - non-performing 751,450 - 398,884 16,056 1,166,390
+ Others 418,523 4,670,153 3,871,089 69,110,203 78,069,968
+ Total assets 13,741,817 203,637,455 184,907,952 71,092,213 473,379,437
+
+ Borrowings 3,611,722 86,281,203 - - 89,892,925
+ Subordinated debt - - - 1,495,515 1,495,515
+ Deposits and other accounts 4,663,766 - 181,350,859 - 186,014,625
+ Net inter segment borrowing 5,235,128 117,054,799 - 52,866,199 175,156,126
+ Others 231,201 301,453 3,557,093 8,417,641 12,507,388
+ Total liabilities 13,741,817 203,637,455 184,907,952 62,779,355 465,066,579
+
+ Equity - - - 8,312,858 8,312,858
+
+ Total equity and liabilities 13,741,817 203,637,455 184,907,952 71,092,213 473,379,437
+
+ Contingencies and Commitments 50,598,134 14,791,974 - 1,640,197 67,030,305
+
+ 43.1.1 The Bank does not have any operations outside Pakistan.
+
+
+
+
+154 BML Annual Report 2025
+----
+2025 2024 - Restated
+ Key Key
+ Other related Other related
+ Directors management Subsidiary Directors management Subsidiary
+ parties parties
+ personnel personnel
+
+ ------------------------------------------------------------------------------------ (Rupees in '000) ------------------------------------------------------------------------------------
+ Other Assets
+ Interest / mark-up accrued - 1,791 6,727 21 - 253 1,431 -
+ Advances, deposits, advance rent and other prepayments - 4,012 - - - 6,105 - -
+ Other receivable 4,195 - - 2,250 - - - 2,250
+
+ Credit loss allowance held against other assets - - - - - - - -
+
+ Deposits and other accounts
+ Opening balance 1,495 17,811 154,871 652,361 109,345 15,625 84,129 779,900
+ Received during the year 17,100 584,100 7,356,493 5,857,289 164,481 551,638 6,286,124 976,468
+ Withdrawn during the year (15,136) (564,502) (7,194,873) (5,715,315) (163,230) (548,647) (6,215,382) (1,103,999)
+ Transfer (out) / in - net - 149 - (23,879) (109,101) (805) - (8)
+
+ Closing balance 3,459 37,558 316,491 770,456 1,495 17,811 154,871 652,361
+
+ Other Liabilities
+ Interest / mark-up payable - - - - 10 16 2,165 7,367
+ Payable to defined benefit plan - - - 143,909 - - - 79,541
+ Brokerage payable - - 465 - - - 1,201 -
+ Payable to sponsor - - - 59,583 - - - 14,937
+
+ Advance against subscription of shares - - - 5,000,000 - - - -
+
+ Contingencies and Commitments
+ Guarantees, letters of credit and acceptances - net of ECL - - - - - - - 77,613
+ Commitments to extend credit - - 205,559* - - - 234,972 -
+
+
+
+ *This represents commitment that is revocable at the discretion of the Bank.
+
+
+
+
+BML Annual Report 2025
+157
+----
+47.1.7 Contingencies and Commitments Restated
+ 2025 2024
+ Credit risk by industry sector ------------ (Rupees in '000) ------------
+
+ Agriculture, forestry, hunting and fishing 769,926 2,462,470
+ Automobile and transportation equipment 245,412 2,458,863
+ Banaspati and allied industries 120,300 120,925
+ Carpet 61,700 308,907
+ Cement 346,501 245,500
+ Chemical and pharmaceuticals 404,949 63,049
+ Construction 7,419,899 8,616,594
+ Consumer - 59,545
+ Electronics and electrical appliances 1,430,877 737,764
+ Exports / imports 587,425 527,123
+ Financial 444,325 10,625,934
+ Food, tobacco and beverages 714,656 1,132,170
+ Footwear and leather garments 17,264 6,431
+ Furniture and allied products 39,184 -
+ Glass and ceramics 17,271 750
+ Health care 67,504 130,526
+ Hotels - 1,040
+ Individuals 5,822,906 5,640,432
+ Mining and quarrying 15,881 2,000
+ Miscellaneous manufacturing 459,319 1,080,123
+ Others 1,262,459 986,783
+ Paper and allied products 12,426 28,331
+ Power (electricity), gas, water, sanitary 153,047 1,205,097
+ Printing, publishing and allied industries 8,160 6,671
+ Services 2,275,921 7,225,600
+ Steel and engineering 1,087,155 929,860
+ Sugar 4,785,840 4,785,840
+ Textile 13,273,297 12,712,245
+ Transport, Storage and Communication 467,972 400,900
+ Wholesale and retail trade 2,166,749 4,528,832
+
+ 44,478,325 67,030,305
+ Credit risk by public / private sector
+
+ Public / Government - 2,786,547
+ Private 44,478,325 64,243,758
+
+ 44,478,325 67,030,305
+
+
+
+
+170 BML Annual Report 2025
+----
+Annexure - II
+
+ ISLAMIC BANKING BUSINESS
+
+ The Bank commenced its Islamic Banking Operations in Pakistan on March 07, 2014 and is operating
+ with 12 (2024: 12) Islamic banking branches and 82 (2024: 31) Islamic banking windows at the end of the
+ period.
+
+
+ STATEMENT OF FINANCIAL POSITION
+ AS AT DECEMBER 31, 2025
+ 2025 2024
+ Note -------- (Rupees in '000) --------
+ ASSETS
+ Cash and balances with treasury banks 4,589,844 3,437,009
+ Balances with other banks - 96,128
+ Due from financial institutions 1 8,659,637 26,135,485
+ Investments 2 36,222,721 41,317,673
+ Islamic financing and related assets - net 3 2,380,078 2,423,890
+ Property and equipment 209,295 169,024
+ Right-of-use assets 213,097 148,382
+ Intangible assets - -
+ Due from Head Office - -
+ Deferred tax assets - -
+ Other assets 864,616 1,688,565
+ Total Assets 53,139,288 75,416,156
+
+ LIABILITIES
+ Bills payable 248,357 280,974
+ Due to financial institutions 4 - 3,135,154
+ Deposits and other accounts 5 42,086,905 47,062,215
+ Due to Head Office - -
+ Lease liabilities 240,234 158,396
+ Subordinated debt - -
+ Deferred tax liabilities 19,852 402,987
+ Other liabilities 1,207,751 16,900,389
+ 43,803,099 67,940,115
+
+ NET ASSETS 9,336,189 7,476,041
+
+ REPRESENTED BY
+ Islamic Banking Fund 1,000,000 1,000,000
+ Reserves - -
+ Surplus on revaluation of assets 27,415 556,506
+ Unappropriated profit 7 8,308,774 5,919,535
+ 9,336,189 7,476,041
+ CONTINGENCIES AND COMMITMENTS 8
+
+
+
+
+184 BML Annual Report 2025
+----
+2025 2024
+6. Charity Fund -------- (Rupees in '000) --------
+
+ Opening balance 2,156 4,317
+
+ Additions during the year
+ - Received from customers on account of delayed payment 246 1,839
+ - Dividend purification amount - -
+ - Other Non-Shariah compliant income - -
+ - Profit on charity saving account 48 -
+ 294 1,839
+
+ Payments / utilization during the year
+ - Education (500) -
+ - Health (700) (1,000)
+ - Community development (900) (3,000)
+ (2,100) (4,000)
+
+ Closing balance 350 2,156
+
+7. Unappropriated profit
+
+ Opening balance 5,919,535 3,435,447
+ Effect of adoption of IFRS 9 - (413,535)
+ Add : Islamic Banking profit for the year 2,386,026 2,894,410
+ Transfer in respect of incremental depreciation from surplus
+ on revaluation of property and equipments to accumulated profit 3,213 3,213
+
+ Closing balance 8,308,774 5,919,535
+
+8. CONTINGENCIES AND COMMITMENTS
+
+ -Guarantees 3,709,728 4,129,456
+ -Commitments 743,340 9,145,926
+ -Other contingent liabilities - -
+
+ 4,453,068 13,275,382
+
+9. Profit / Return Earned of Financing, Investments and Placement
+
+ Profit earned on:
+ Financing 195,654 180,483
+ Investments 4,320,489 7,540,572
+ Placements 1,493,193 1,010,697
+ Balances with banks - -
+
+ 6,009,336 8,731,752
+
+10. Profit on Deposits and other Dues Expensed
+
+ Deposits and other accounts 2,913,230 5,013,168
+ Due to Financial Institutions 102,408 164,590
+ Finance cost of lease liability 40,889 23,176
+
+ 3,056,527 5,200,934
+
+ BML Annual Report 2025 189
+----
+CONSOLIDATED STATEMENT OF FINANCIAL POSITION
+AS AT DECEMBER 31, 2025
+ Restated
+ 2025 2024
+ Note ---------- (Rupees in '000) ----------
+ASSETS
+Cash and balances with treasury banks 5 12,915,786 18,352,208
+Balances with other banks 6 2,764,197 1,475,120
+Lendings to financial institutions 7 14,199,796 9,697,187
+Investments 8 86,308,962 174,858,629
+Advances 9 26,032,721 15,574,078
+Property and equipment 10 7,770,752 7,072,284
+Right-of-use assets 11 2,538,778 2,601,271
+Intangible assets 12 325,102 333,599
+Deferred tax assets 13 14,183,802 25,600,837
+Other assets 14 46,642,630 42,655,900
+Total Assets 213,682,526 298,221,113
+
+LIABILITIES
+Bills payable 16 2,749,628 1,900,496
+Borrowings 17 7,404,522 89,892,925
+Deposits and other accounts 18 168,855,864 185,859,754
+Lease Liabilities 19 3,313,315 3,284,402
+Subordinated debt 20 1,495,515 1,495,515
+Deferred tax liabilities - -
+Other liabilities 21 6,146,542 7,536,410
+Total Liabilities 189,965,386 289,969,502
+
+NET ASSETS 23,717,140 8,251,611
+
+REPRESENTED BY
+Share capital - net 22 10,000,000 10,000,000
+Advance against subscription of shares 23 5,000,000 -
+Reserves 1,913,138 154,162
+Surplus / (deficit) on revaluation of assets 24 4,161,127 4,334,869
+Unappropriated profit / accumulated (losses) 2,642,875 (6,237,420)
+
+ 23,717,140 8,251,611
+
+CONTINGENCIES AND COMMITMENTS 25
+
+The annexed notes 1 to 48 and annexures I and II form an integral part of these consolidated financial statements.
+
+
+
+
+ President / Chief Executive Chief Financial Officer Director Director Director
+
+ BML Annual Report 2025 203
+----
+15. CONTINGENT ASSETS
+
+ There were no contingent assets at the balance sheet date.
+ 2025 2024
+ 16. BILLS PAYABLE Note ----------- (Rupees in '000) -----------
+
+
+ In Pakistan 2,749,628 1,900,496
+ Outside Pakistan - -
+
+ 2,749,628 1,900,496
+
+
+ 17. BORROWINGS
+
+ Secured
+ Borrowings from State Bank of Pakistan
+ - Under export refinance scheme 17.1 2,521,050 3,500,350
+ - Under long-term financing facility 17.2 83,119 111,169
+ - Refinance facility for modernization of SMEs 17.3 - 203
+ - Repurchase agreement borrowings 17.4 4,795,240 86,276,260
+ Total secured 7,399,409 89,887,982
+
+ Unsecured
+ Overdrawn nostro accounts 5,113 4,943
+ Total unsecured 5,113 4,943
+
+ 7,404,522 89,892,925
+
+ 17.1 The Group has entered into an agreement with SBP for extending export finance to its customers. Borrowing under
+ the export refinance scheme of SBP carry interest at rates ranging from 6.00% to 7.00% per annum (2024: 9.00% to
+ 16.50% per annum). These are secured against demand promissory notes and are due to mature latest by June 22,
+ 2026 (2024: latest by June 23, 2025).
+
+ 17.2 These represent borrowings from SBP under scheme for long term financing facility at interest rate of 2.00% per
+ annum (2024: 2.00% per annum) and have varying long term maturities latest due by December 31, 2028 (2024:
+ latest due by December 31, 2028). Under the agreement, SBP has a right to recover the outstanding amount from the
+ Group at the respective maturity dates of each finance by directly debiting current account of the Group maintained
+ by the SBP.
+
+ 17.3 These borrowings were obtained from the SBP under a scheme to finance modernization of Small and Medium
+ Enterprises by providing financing facilities for setting up of new units, purchase of new plant and machinery for
+ Balancing, Modernization and Replacement (BMR) of existing units at mark up rate of 2.00% per annum in 2024 and
+ have matured on February 11, 2025.
+
+ 17.4 These represent borrowings from a SBP at mark-up rate of 10.52% per annum (2024: 13.07% to 13.08% per annum),
+ which will mature latest by January 02, 2026 (2024: January 17, 2025).
+
+ 2025 2024
+ 17.5 Particulars of borrowings with respect to currencies ----------- (Rupees in '000) -----------
+
+
+ In local currency 7,399,409 89,887,982
+ In foreign currencies 5,113 4,943
+
+ 7,404,522 89,892,925
+
+
+248 BML Annual Report 2025
+----
+2025 2024
+ Note------------ (Rupees in '000) -----------
+24.3 Surplus on revaluation of Property - Held for sale
+
+ Surplus on revaluation as at January 01 1,120,749 1,120,749
+ Recognised during the year - -
+ Realised on disposal during the year - net of deferred tax (650,035) -
+ Related deferred tax liability on surplus realised on disposal (470,714) -
+ Surplus on revaluation as at December 31 - 1,120,749
+
+ Less: related deferred tax liability on:
+ - revaluation as at January 01 (470,714) (437,092)
+ - effect of change in tax rate - (33,622)
+ - revaluation recognized during the year - -
+ - surplus realised on disposal during the year 470,714 -
+ - (470,714)
+
+ - 650,035
+
+
+25. CONTINGENCIES AND COMMITMENTS
+
+ Guarantees 25.1 15,727,469 16,239,036
+ Commitments 25.2 10,939,638 29,354,132
+ Other contingent liabilities 25.3 17,811,218 21,437,137
+
+ 44,478,325 67,030,305
+
+25.1 Guarantees:
+
+ Financial guarantees 320,470 20,470
+ Performance guarantees 10,328,552 9,857,474
+ Other guarantees 5,078,447 6,361,092
+
+ 15,727,469 16,239,036
+
+
+25.2 Commitments:
+
+ Documentary credits and short-term trade-related transactions
+ - letters of credit 2,846,873 8,381,574
+
+ Commitments in respect of:
+ - forward foreign exchange contracts 25.2.1 2,303,977 14,791,974
+ - forward lending 25.2.2 5,531,853 5,273,768
+
+ Commitments for acquisition of:
+ - operating property and equipments 19,006 816,027
+ - intangible assets 237,929 90,789
+
+ 10,939,638 29,354,132
+
+
+
+
+ BML Annual Report 2025 255
+----
+2025 2024
+ 25.2.1 Commitments in respect of forward foreign exchange contracts ------------- (Rupees in '000) ------------
+
+ Purchase 2,303,977 9,476,934
+ Sale - 5,315,040
+
+ 2,303,977 14,791,974
+
+ 25.2.2 Commitments in respect of forward lending
+
+ Forward documentary bills 5,531,853 5,273,768
+
+ 25.3 Other contingent liabilities - claims against the Group not acknowledged as debts 17,811,218 21,437,137
+
+
+ 25.4 Contingency for tax payable
+
+ Contingency related to tax payable is disclosed in note 35.2.
+
+ 2025 2024
+ 26. MARK-UP / RETURN / INTEREST EARNED Note ------------- (Rupees in '000) ------------
+
+ On:
+ Loans and advances 1,666,993 2,529,046
+ Investments 15,760,511 35,619,374
+ Lending to financial institutions 1,093,770 697,027
+ Balances with banks 74,570 69,956
+
+ 18,595,844 38,915,403
+
+
+ 27. MARK-UP / RETURN / INTEREST EXPENSED
+
+ Deposits 11,855,320 20,490,662
+ Borrowings 6,538,396 21,165,443
+ Subordinated debt 236,599 352,104
+ Cost of foreign currency swaps against foreign
+ currency deposits / borrowings 301,959 506,566
+ Finance cost of lease liability 19 521,111 473,834
+
+ 19,453,385 42,988,609
+
+
+
+
+256 BML Annual Report 2025
+----
+43. SEGMENT INFORMATION
+
+ 43.1 Segment details with respect to business activities
+
+ 2025
+ Corporate,
+ Brokerage
+ SME & Treasury Retail Banking Others Total
+ Business
+ Commercial
+ ----------------------------------------------------- (Rupees in '000) -----------------------------------------------------
+ Profit and loss
+ Net mark-up / return / profit 993,315 10,323,275 (11,512,186) (1,891) (660,054) (857,541)
+ Inter segment revenue - net (825,322) (9,507,119) 16,494,228 - (6,161,787) -
+ Non mark-up / return / interest income 319,565 2,531,985 660,028 206,194 4,239,858 7,957,630
+ Total income 487,558 3,348,141 5,642,070 204,303 (2,581,983) 7,100,089
+
+ Segment direct expenses 268,015 120,754 5,242,985 152,399 3,212,837 8,996,990
+ Inter segment expense allocation 722,729 280,210 1,422,570 - (2,425,509) -
+ Total expenses 990,744 400,964 6,665,555 152,399 787,328 8,996,990
+
+ Credit loss allowance (19,256,047) (1,671,513) (341) (128) (101,241) (21,029,270)
+
+ Profit / (loss) before tax 18,752,861 4,618,690 (1,023,144) 52,032 (3,268,070) 19,132,369
+
+
+ 2025
+ Corporate,
+ Brokerage
+ SME & Treasury Retail Banking Others Total
+ Business
+ Commercial
+ ----------------------------------------------------- (Rupees in '000) -----------------------------------------------------
+ Balance Sheet
+ Cash and bank balances 76,291 12,357,081 2,927,354 319,257 - 15,679,983
+ Investments - 86,050,151 - 258,811 - 86,308,962
+ Net inter segment lending - - 158,972,294 - - 158,972,294
+ Lendings to financial institutions - 14,199,796 - - - 14,199,796
+ Advances - performing 20,470,013 - 245,648 - 2,368,823 23,084,484
+ Advances - non-performing 2,912,762 - 31,319 - 4,156 2,948,237
+ Others 426,832 1,834,475 5,231,687 177,296 63,790,774 71,461,064
+ Total assets 23,885,898 114,441,503 167,408,302 755,364 66,163,753 372,654,820
+
+ Borrowings 2,509,728 4,800,353 - 94,441 - 7,404,522
+ Subordinated debt - - - - 1,495,515 1,495,515
+ Deposits and other accounts 4,666,949 - 164,188,915 - - 168,855,864
+ Net inter segment borrowing 16,647,283 109,617,385 - - 32,707,626 158,972,294
+ Others 61,938 23,765 3,219,387 349,577 8,554,818 12,209,485
+ Total liabilities 23,885,898 114,441,503 167,408,302 444,018 42,757,959 348,937,680
+
+ Equity - - - 311,346 23,405,794 23,717,140
+
+ Total equity and liabilities 23,885,898 114,441,503 167,408,302 755,364 66,163,753 372,654,820
+
+ Contingencies and Commitments 40,991,131 2,303,977 - - 1,183,217 44,478,325
+
+
+
+
+274 BML Annual Report 2025
+----
+278
+ 2025 2024
+ Key Key
+ Other related Other related
+ Directors management Directors management
+
+
+
+
+BML Annual Report 2025
+ parties parties
+ personnel personnel
+ ----------------------------------------------------- (Rupees in '000) -----------------------------------------------------
+ Other Assets
+ Interest / mark-up accrued - 1,791 21 - 253 -
+ Advances, deposits, advance rent and other prepayments - 4,012 - - 6,105 -
+ Other receivable 4,195 - 2,250 - - 2,949
+
+ Credit loss allowance held against other assets - - - - - -
+
+ Deposits and other accounts
+ Opening balance 1,495 17,811 652,361 109,345 15,625 779,900
+ Received during the year 17,100 584,100 5,857,289 164,481 551,638 976,468
+ Withdrawn during the year (15,136) (564,502) (5,715,315) (163,230) (548,647) (1,103,999)
+ Transfer in / (out) - net - 149 (23,879) (109,101) (805) (8)
+
+ Closing balance 3,459 37,558 770,456 1,495 17,811 652,361
+
+ Other Liabilities
+ Interest / mark-up payable - - - 10 16 7,367
+ Payable to defined benefit plan - - 143,909 - - 79,541
+ Other payable - - 59,583 - - -
+
+ Advance against subscription of shares - - 5,000,000 - - -
+
+ Contingencies and Commitments
+ Guarantees, letters of credit and acceptances - net of ECL - - - - - 77,613
+----
+2025 2024
+ 6. Charity Fund -------- (Rupees in '000) --------
+
+ Opening balance 2,156 4,317
+
+ Additions during the year
+ - Received from customers on account of delayed payment 246 1,839
+ - Dividend purification amount - -
+ - Other Non-Shariah compliant income - -
+ - Profit on charity saving account 48 -
+ 294 1,839
+
+ Payments / utilization during the year
+ - Education (500) -
+ - Health (700) (1,000)
+ - Community development (900) (3,000)
+ (2,100) (4,000)
+
+ Closing balance 350 2,156
+
+ 7. Unappropriated profit
+
+ Opening balance 5,919,535 3,435,447
+ Effect of adoption of IFRS 9 - (413,535)
+ Add : Islamic Banking profit for the year 2,386,026 2,894,410
+ Transfer in respect of incremental depreciation from surplus
+ on revaluation of property and equipments to accumulated profit 3,213 3,213
+
+ Closing balance 8,308,774 5,919,535
+
+ 8. CONTINGENCIES AND COMMITMENTS
+
+ -Guarantees 3,709,728 4,129,456
+ -Commitments 743,340 9,145,926
+ -Other contingent liabilities - -
+
+ 4,453,068 13,275,382
+
+ 9. Profit / Return Earned of Financing, Investments and Placement
+
+ Profit earned on:
+ Financing 195,654 180,483
+ Investments 4,320,489 7,540,572
+ Placements 1,493,193 1,010,697
+ Balances with banks - -
+
+ 6,009,336 8,731,752
+
+ 10. Profit on Deposits and other Dues Expensed
+
+ Deposits and other accounts 2,913,230 5,013,168
+ Due to Financial Institutions 102,408 164,590
+ Finance cost of lease liability 40,889 23,176
+
+ 3,056,527 5,200,934
+
+310 BML Annual Report 2025

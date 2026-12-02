@@ -1,0 +1,801 @@
+Label: N97-015
+Company: SAPT
+Report year (YEAR): 2010
+
+A n n u a l R e p o r t 2 0 1 0
+
+ Directors Report
+ t o t h e S h a r e h o l d e r s
+
+SUBSIDIARIES OF SAPPHIRE FIBRES LIMITED
+
+SAPPHIRE ELECTRIC COMPANY LIMITED
+
+Sapphire Electric Company Limited was incorporated in Pakistan as a public unlisted company under Companies
+Ordinance, 1984 on 18 January, 2005. Sapphire Fibres Limited has holding of 58.29% share capital of the subsidiary.
+
+The principal activity of the subsidiary company is to build, own, operate and maintain a combined cycle power station
+having gross capacity of 225 MW.
+
+SFL LIMITED:
+
+The Company is an unlisted public limited company incorporated in Pakistan on April 26, 2010 under the Companies
+Ordinance, 1984 as wholly owned subsidiary of Sapphire Fibres Limited. The principal object of forming this company
+is to de-merge Sapphire Fibres Limited by transferring its Investments in Diamond Fabrics Limited, Sapphire Finishing
+Mills Limited, Amer Cotton Mills (Pvt) Limited and Sapphire Dairies (Private) Limited to SFL Limited.
+
+REMUNERATION OF CHIEF EXECUTIVE AND DIRECTOR
+
+The Board of Directors has revised the monthly remuneration of Chief Executive of the Company Mr. Shahid Abdullah
+to Rs.750,000/- and has fixed remuneration of Mr. Mohammad Abdullah, Director of the Company Rs.500,000/- w.e.f
+July 01, 2010, which includes house rent and utilities.
+
+RELATED PARTIES
+
+The Company has fully complied with the best practices on transfer pricing as contained in the listing regulation of stock
+exchanges in Pakistan. The transactions with related parties were carried out at arms length prices determined in
+accordance with the comparable uncontrolled price method.
+
+ENVIRONMENT, HEALTH, SAFETH AND SOCIAL ACTIONS
+
+The Company maintains working conditions which are safe and without risk to the health of all employees and public
+at large. The management has maintained safe environment in all its operations through out the year.
+
+STATEMENT ON CORPORATE AND FINANCIAL REPORTING FRAME WORK
+
+The Board of Directors periodically reviews the Companys strategic direction. Business plans and targets are set by
+the Chief Executive and reviewed by the Board. The Board is committed to maintain a high standard of corporate
+governance. The Board has reviewed the Code of Corporate Governance and confirms that:
+
+1. The financial statements, prepared by the management of the Company, present fairly its state of affairs, the
+ result of its operations, comprehensive income, cash flows and changes in equity.
+
+2. The company has maintained proper books of account.
+
+3. Appropriate accounting policies have been consistently applied in preparation of financial statements and
+ accounting estimates are based on reasonable and prudent judgment.
+
+4. International Accounting Standards, as applicable in Pakistan, have been followed in preparation of financial
+ statements.
+
+5. The system of internal control, which was in place, is being continuously reviewed by the internal audit and
+ other such procedures. The process of review and monitoring will continue with the object to improve it further
+
+
+6. All liabilities in regard to the payment on account of taxes, duties, levies and charges have been fully provided
+ and will be paid in due course or where claim was not acknowledged as debt the same is disclosed as
+ contingent liabilities in the notes to the accounts.
+
+7. There is no doubt about the Companys ability to continue as a going concern.
+
+
+
+
+Sapphire Fibres Limited 06
+----
+A n n u a l R e p o r t 2 0 1 0
+
+ Balance Sheet
+ a s a t J u n e 3 0 , 2 0 1 0
+ 2010 2009
+ NOTE Rupees Rupees
+ASSETS
+NON-CURRENT ASSETS
+ Property, plant and equipment 8 2,644,111,093 2,633,115,712
+ Investment property 9 136,955,301 138,710,299
+ Intangible assets 10 4,858,164 7,622,215
+ Long term investments 11 5,187,974,835 3,960,505,677
+ Long term loans 12 1,948,510 1,717,706
+ Long term deposits 7,824,600 5,564,600
+ 7,983,672,503 6,747,236,209
+CURRENT ASSETS
+ Stores, spare parts and loose tools 13 119,436,439 98,391,386
+ Stock-in-trade 14 2,237,873,581 1,894,004,419
+ Trade debts 15 1,054,159,539 886,258,499
+ Loans and advances 16 13,452,315 6,012,581
+ Trade deposits and prepayment 17 17,617,337 133,490,044
+ Other receivables 18 149,578,666 122,652,477
+ Short term investments 19 199,867,604 156,411,908
+ Tax refunds due from Government 20 64,916,008 50,413,413
+ Cash and bank balances 21 86,496,666 79,992,217
+ 3,943,398,155 3,427,626,944
+TOTAL ASSETS 11,927,070,658 10,174,863,153
+EQUITY AND LIABILITIES
+Capital and Reserves
+ Authorised Capital
+ 35,000,000 ordinary shares of Rs.10 each 350,000,000 350,000,000
+ Issued, subscribed and paid-up capital 22 196,875,000 175,000,000
+ Reserves 23 2,255,213,955 1,508,998,448
+ Unappropriated profit 4,211,558,939 3,509,665,458
+Shareholders' Equity 6,663,647,894 5,193,663,906
+NON-CURRENT LIABILITIES
+ Long term loans 24 1,401,700,999 1,829,468,664
+ Deferred Liabilities
+ Staff retirement benefits - gratuity 25 102,942,538 81,082,162
+ Deferred taxation 26 99,707,035 108,816,725
+ 1,604,350,572 2,019,367,551
+CURRENT LIABILITIES
+ Trade and other payables 27 574,288,469 676,040,937
+ Accrued mark-up / interest 28 70,348,724 81,712,142
+ Short term borrowings 29 2,337,154,194 1,784,424,830
+ Current maturity of long term loans 24 573,367,669 333,301,000
+ Taxation 30 103,913,136 86,352,787
+ 3,659,072,192 2,961,831,696
+CONTINGENCIES AND COMMITMENTS 31
+TOTAL EQUITY AND LIABILITIES 11,927,070,658 10,174,863,153
+The annexed notes 1 to 47 form an integral part of these financial statements.
+
+
+
+
+Karachi : SHAHID ABDULLAH AMER ABDULLAH
+Dated : October 07, 2010 Chief Executive Director
+
+Sapphire Fibres Limited 13
+----
+A n n u a l R e p o r t 2 0 1 0
+
+Notes to the Financial Statements
+ for the year ended June 30,2010
+
+5. CHANGES IN ACCOUNTING POLICIES AND DISCLOSURES
+
+
+ 5.1 Accounting standards, amendments and interpretations, which have been effective and adopted by
+ the Company:
+
+ (a) IAS 1 (revised) - 'Presentation of Financial Statements', requires presentation of transactions
+ with owners in Statement of Changes in Equity and with non-owners in the Statement of
+ Comprehensive Income. The revised standard requires an entity to opt for presenting such
+ transactions either in a single statement of comprehensive income or in an income statement
+ and a separate statement of comprehensive income. The Company has applied IAS 1
+ (revised) from 01 July, 2009 and has elected to present two statements i.e. profit and loss
+ account and statement of comprehensive income. Comparative information has also been
+ re-presented so it is in conformity with the revised standard. As this change only impacts
+ presentation aspects, there is no impact on profit for the year.
+
+ (b) Revised IAS 23 'Borrowing Costs' (amendment) removes the option to expense borrowing
+ costs and requires that an entity capitalise borrowing costs directly attributable to the
+ acquisition, construction or production of a qualifying asset as part of the cost of that asset.
+ The Company's accounting policy is in compliance with this amendment and, therefore,
+ there is no effect of this change on the Company's financial statements.
+
+ (c) IFRS 7 'Financial Instruments - Disclosures (amendment) requires enhanced disclosures
+ about fair value measurement and liquidity risk. In particular, the amendment requires
+ disclosure of fair value measurements by level of a fair value measurement hierarchy. As
+ this change only results in additional disclosures, there is no impact on profit for the year.
+
+ (d) IFRS 8 'Operating Segments' introduces the 'management approach' to segment reporting.
+ IFRS 8 requires a change in the presentation and disclosure of segment information based
+ on the internal reports regularly reviewed by the Company's decision makers in order to
+ assess each segment's performance and to allocate resources to them. This IFRS has no
+ impact on the separate financial statements of the Company. However, this results in
+ additional disclosure of reportable segments in Consolidated Financial Statements of the
+ Group.
+
+ 5.2 Standards, amendments to published standards and interpretations that are effective for the annual
+ periods beginning on or after 01 July, 2009 but not relevant to the Company' s financial statements
+
+ Other new standards, interpretations and amendments to existing standards, which are mandatory
+ for accounting periods beginning on or after 01 July, 2009 are considered not to be relevant nor have
+ any significant effect on the Company's operations; therefore are not detailed in these financial
+ statements.
+
+6. STANDARDS, INTERPRETATIONS AND AMENDMENTS TO PUBLISHED APPROVED ACCOUNTING
+ STANDARDS AND INTERPRETATIONS NOT YET EFFECTIVE AND HAVE NOT BEEN EARLY ADOPTED
+ BY THE COMPANY
+
+ The following standards, amendments and interpretations of International Financial Reporting Standards will
+ be effective for accounting periods beginning on or after the dates specified below:
+
+ - IAS 1 (amendments resulting from April, 2009 Annual Improvements to IFRSs) 'Presentation of Financial
+ Statements' (effective for annual periods beginning on or after 01 January, 2010).
+
+ - IAS 7 (amendments resulting from April, 2009 Annual Improvements to IFRSs) 'Statement of Cash Flows'
+ (effective for annual periods beginning on or after 01 January, 2010).
+
+ - IAS 17 (amendments resulting from April, 2009 Annual Improvements to IFRSs) 'Leases' (effective for annual
+ periods beginning on or after 01 January, 2010).
+
+ - IAS 24 (revised definition of related parties) 'Related Party Disclosures' (effective for annual periods beginning
+ on or after 01 February, 2010).
+
+
+
+Sapphire Fibres Limited 19
+----
+A n n u a l R e p o r t 2 0 1 0
+
+Notes to the Financial Statements
+ for the year ended June 30,2010
+
+ 2010 2009
+ Note Rupees Rupees
+
+
+23. RESERVES
+
+ Capital reserve - Share premium 145,740,000 145,740,000
+
+ General reserve 550,000,000 550,000,000
+
+ Unrealised gain on available-for-sale investments 1,556,247,069 811,637,132
+
+ Unrealised gain on hedging instruments 3,226,886 1,621,316
+
+ 2,255,213,955 1,508,998,448
+
+24. LONG TERM LOANS
+
+ MCB Bank Limited (MCB)
+ - Demand finance (DF) 24.1 0 66,666,664
+
+ Bank Alfalah Limited (BAL)
+ - Term finance (TF) 24.2 60,000,000 120,000,000
+
+ Habib Bank Limited (HBL) - DF 24.3 120,000,000 180,000,000
+
+ Allied Bank Limited (ABL) - DF 24.4 1,350,000,000 1,366,000,000
+
+ Faysal Bank Limited (FBL)
+ - Long term finance (LTF) 24.5 400,000,000 400,000,000
+
+ Habib Metropolitan Bank Limited (HMBL)
+ - Long term finance facilities 24.6 45,068,668 30,103,000
+
+ 1,975,068,668 2,162,769,664
+
+ Less: current portion grouped under current liabilities (573,367,669) (333,301,000)
+
+ 1,401,700,999 1,829,468,664
+
+
+
+ 24.1 a) The Company had arranged DF amounting Rs.300 million from MCB for balancing,
+ modernising and replacement of machinery.
+
+ b) The DF was repayable in 9 equal semi-annual instalments commenced from 01 June,
+ 2006 and was fully repaid during the year.
+
+ c) The DF carried mark-up at the rates ranging from 13.18% to 13.45%
+ (2009: 13.62% to 16.35%) per annum payable quarterly.
+
+ d) The DF was secured against exclusive charge of Rs.400 million over the specific fixed
+ assets financed by the bank.
+
+
+
+
+Sapphire Fibres Limited 38
+----
+A n n u a l R e p o r t 2 0 1 0
+
+Notes to the Financial Statements
+ for the year ended June 30,2010
+
+
+
+ Short term finance facilities available from various commercial banks under mark-up
+ arrangements on Group basis aggregate Rs.313 million. These facilities remained
+ unutilized during the year and are secured against hypothecation charge on present and
+ future current assets of the Group companies and lien on export documents.
+
+ Facilities available for opening letters of credit and guarantees aggregated
+ Rs.5,226 million (2009: Rs.5,004 million) of which the amount remained unutilised at the
+ year-end was Rs.3,733 million (2009: Rs.3,965 million). These facilities are secured
+ against lien on shipping documents, pledge / hypothecation charge on current and fixed
+ assets of the Company, cash margins and pledge of shares.
+ Facilities available for opening letters of credit and discounting of local and foreign bills
+ from various commercial banks on Group basis aggregate Rs.2,215 million and are
+ secured against lien over export documents / bills, lien over import documents &
+ commodities and lien over discrepant documents negotiated under letters of credits /
+ contracts.
+ These facilities are expiring on various dates by 30 June, 2011.
+ 29.2 These have arisen due to issuance of cheques in excess of balance at bank accounts.
+
+
+ 2010 2009
+30. TAXATION - Net Rupees Rupees
+
+ Opening balance 86,352,787 75,451,552
+
+ Add: provision made during the year:
+ - current 103,913,136 86,352,787
+ - prior year's 8,002,232 (3,209,147)
+ 111,915,368 83,143,640
+ Less: adjustments against completed assessments (94,355,019) (72,242,405)
+
+ 103,913,136 86,352,787
+
+ 30.1 Income tax assessments of the Company have been completed upto the Tax Year 2009;
+ the return for the said year has not been taken-up for audit till 30 June, 2010.
+ 30.2 Provision for current taxation mainly represents tax payable under sections 154 of the
+ Income Tax Ordinance, 2001 (the Ordinance).
+
+ 30.3 No numeric tax rate reconciliation is presented in these financial statements as the
+ Company is liable to pay tax due under sections 15, 113 and 154 of the Ordinance.
+31. CONTINGENCIES AND COMMITMENTS
+ 31.1 Guarantees issued by banks to various Government institutions on behalf of the Company
+ aggregated Rs.180.971 million (2009: Rs.267.790 million).
+ 31.2 Stand by letters of credit issued by Habib Bank Ltd. on request of the Company favouring
+ MCB Bank Ltd. and Sapphire Electric Company Ltd. (a Subsidiary Company) aggregated
+ Rs.400 million as at 30 June, 2010 (2009: Meezan Bank Ltd. on request of the Company
+ favouring United Bank Ltd. and Sapphire Electric Company Ltd. aggregated
+ Rs.300 million).
+Sapphire Fibres Limited 43
+----
+A n n u a l R e p o r t 2 0 1 0
+
+Notes to the Financial Statements
+ for the year ended June 30,2010
+
+
+ 2010 2009
+ 31.3 Commitments in respect of confirmed letters of credit: Rupees Rupees
+
+ Stores, spare parts and chemicals 25,095,475 20,008,703
+ Raw materials 49,030,997 146,935,373
+ Plant & machinery 133,361,696 5,290,906
+ 207,488,168 172,234,982
+
+ 31.4 Commitments in respect of buildings and civil works aggregated Rs.10.347 million
+ (2009: Rs.67.513 million).
+ 31.5 Commitments in respect of forward foreign exchange contracts aggregated
+ Rs.362.972 million (2009: Rs.191.690 million).
+ 31.6 Commitments in respect of foreign bills discounted aggregated Rs.617.367 million.
+
+32. SALES
+ Year ended 30 June, 2010 Year ended 30 June, 2009
+ LOCAL EXPORT TOTAL LOCAL EXPORT TOTAL
+ ------------------------------------------ Rupees ------------------------------------------
+ Yarn 921,497,987 5,059,628,351 5,981,126,338 1,512,174,305 4,097,138,324 5,609,312,629
+ Yarn (indirect export) 0 1,396,166,754 1,396,166,754 0 308,459,982 308,459,982
+ Fabric 18,976,163 386,476,886 405,453,049 20,503,534 344,028,868 364,532,402
+ Garments 20,977,643 971,243,947 992,221,590 7,989,315 769,287,392 777,276,707
+ Raw material 38,018,499 0 38,018,499 19,384,090 0 19,384,090
+ Waste (spinning) 76,956,765 211,497,727 288,454,492 73,611,731 193,756,665 267,368,396
+ Waste (fabrics) 17,463,952 49,633,385 67,097,337 10,437,805 0 10,437,805
+ 1,093,891,009 8,074,647,050 9,168,538,059 1,644,100,780 5,712,671,231 7,356,772,011
+ Processing services 54,954,561 0 54,954,561 81,444,543 0 81,444,543
+ Export rebate 0 12,391,227 12,391,227 0 14,213,041 14,213,041
+ 1,148,845,570 8,087,038,277 9,235,883,847 1,725,545,323 5,726,884,272 7,452,429,595
+
+
+
+ 32.1 Waste spinning includes Comber Noil sales.
+
+33. COST OF SALES 2010 2009
+ Note Rupees Rupees
+ Stocks - opening 277,451,479 208,648,440
+ Cost of goods manufactured 33.1 7,264,914,203 6,129,827,963
+ Cost of raw materials sold 29,702,957 17,111,227
+ 7,294,617,160 6,146,939,190
+ 7,572,068,639 6,355,587,630
+ Stocks - closing (247,028,125) (277,451,479)
+ 7,325,040,514 6,078,136,151
+
+
+
+
+Sapphire Fibres Limited 44
+----
+A n n u a l R e p o r t 2 0 1 0
+
+Notes to the Financial Statements
+ for the year ended June 30,2010
+
+
+
+43. CAPACITY AND PRODUCTION 2010 2009
+
+ 43.1 SPINNING UNITS
+
+ Number of spindles installed 98,928 101,808
+
+ Number of spindles worked 90,764 89,405
+
+ No. of shifts worked per day 3 3
+
+ Total number of days worked 364 364
+
+ Installed capacity after conversion
+ into 20's count Lbs. 60,987,132 60,673,143
+
+ Actual production after conversion
+ into 20's count Lbs. 57,337,811 60,366,472
+
+ 43.2 DYEING
+
+ Yarn / Fibre Dyeing Unit
+
+ Total number of days worked 321 347
+
+ Installed capacity Lbs. 8,002,407 7,243,831
+
+ Actual production Lbs. 2,780,979 3,401,182
+
+ Fabric Dyeing Unit
+
+ Total number of days worked 341 342
+
+ Installed capacity Lbs. 12,929,979 12,929,979
+
+ Actual production Lbs. 10,408,770 9,183,248
+
+ 43.3 KNITTING UNIT
+
+ Total number of days worked 312 303
+
+ Installed capacity Lbs. 15,360,837 14,372,094
+
+ Actual production Lbs. 7,625,534 5,679,798
+
+ 43.4 STITCHING UNIT
+
+ Total number of days worked 346 293
+
+ Installed capacity Pcs. 1,967,000 1,400,000
+
+ Actual production Pcs. 1,508,473 1,244,838
+
+ - The reason for low production is due to market recession and change in production pattern.
+
+
+
+
+Sapphire Fibres Limited 57
+----
+A n n u a l R e p o r t 2 0 1 0
+
+ Pattern of Shareholding
+ a s a t J u n e 3 0 , 2 0 1 0
+
+
+
+
+ CATEGORY OF SHAREHOLDERS Shares Held Percentage
+
+ Directors, CEO, spouses minor.Children 4,389,237 22.2945
+ Associated Companies, undertaking, related parties 11,384,565 57.8264
+ NIT & ICP 587,306 2.9831
+ Banks, DFI & NBFI 109,086 0.5541
+ Insurance Companies 238,218 1.2100
+ Modaraba & Mutual Fund 8,971 0.0456
+ General Public (Local) 1,682,276 8.5449
+ General Public (Foreign) 258 0.0013
+ Public Sector Cos. & Corp. 1,287,583 6.5401
+
+ 19,687,500 100.0000
+
+
+
+
+Sapphire Fibres Limited 61
+----
+A n n u a l R e p o r t 2 0 1 0
+
+ Balance Sheet CONSOLIDATED
+ a s a t J u n e 3 0 , 2 0 1 0
+ 2010 2009
+ NOTE Rupees Rupees
+ASSETS
+NON-CURRENT ASSETS
+ Property, plant and equipment 8 18,451,076,381 15,800,319,479
+ Investment property 9 136,955,301 138,710,299
+ Intangible assets 10 10,471,068 13,235,119
+ Long term investments 11 4,128,472,777 3,054,011,583
+ Long term loans 12 1,948,510 1,717,706
+ Long term deposits and prepayments 42,712,198 12,960,592
+ 22,771,636,235 19,020,954,778
+CURRENT ASSETS
+ Stores, spare parts and loose tools 13 119,436,439 98,391,386
+ Stock-in-trade 14 2,237,873,581 1,894,004,419
+ Trade debts 15 1,066,666,691 886,258,499
+ Loans and advances 16 80,546,725 6,012,581
+ Trade deposits and prepayment 17 458,421,867 133,941,044
+ Other receivables 18 145,079,840 122,199,749
+ Short term investments 19 199,867,604 156,411,908
+ Interest receivable 4,477,182 3,001,758
+ Tax refunds due from Government 20 198,326,508 51,468,020
+ Cash and bank balances 21 661,757,332 108,039,487
+ 5,172,453,769 3,459,728,851
+TOTAL ASSETS 27,944,090,004 22,480,683,629
+EQUITY AND LIABILITIES
+Capital and Reserves
+ Authorised Capital
+ 35,000,000 ordinary shares of Rs.10 each 350,000,000 350,000,000
+ Issued, subscribed and paid-up capital 22 196,875,000 175,000,000
+ Reserves 23 2,259,422,472 1,508,573,516
+ Unappropriated profit 5,409,500,404 4,384,493,803
+ 7,865,797,876 6,068,067,319
+NON-CONTROLLING INTEREST 1,491,006,203 1,077,013,366
+TOTAL EQUITY 9,356,804,079 7,145,080,685
+SHARE DEPOSIT MONEY 24 183,150,633 248,478,283
+NON-CURRENT LIABILITIES
+ Long term loans 25 12,694,511,610 10,800,717,623
+ Deferred Liabilities
+ Staff retirement benefits - gratuity 26 102,942,538 81,082,162
+ Deferred taxation 27 99,909,737 109,543,338
+ 12,897,363,885 10,991,343,123
+CURRENT LIABILITIES
+ Trade and other payables 28 1,566,681,665 1,252,295,751
+ Accrued mark-up / interest 29 371,988,657 436,919,921
+ Short term borrowings 30 2,337,154,194 1,784,424,830
+ Current maturity of long term loans 25 1,123,698,024 532,806,458
+ Taxation 31 107,248,867 89,334,578
+ 5,506,771,407 4,095,781,538
+CONTINGENCIES AND COMMITMENTS 32
+TOTAL EQUITY AND LIABILITIES 27,944,090,004 22,480,683,629
+
+The annexed notes 1 to 49 form an integral part of these financial statements.
+
+
+Karachi : SHAHID ABDULLAH AMER ABDULLAH
+Dated : October 07, 2010 Chief Executive Director
+
+Sapphire Fibres Limited and its subsidiaries 68
+----
+A n n u a l R e p o r t 2 0 1 0
+
+Notes to the Financial Statements CONSOLIDATED
+ for the year ended June 30,2010
+
+ 2010 2009
+31. TAXATION - Net Rupees Rupees
+
+
+ Opening balance 89,334,578 75,451,552
+
+ Add: provision made during the year:
+ - current 105,870,481 88,403,364
+
+ - prior year's 8,002,232 (3,209,147)
+
+ 113,872,713 85,194,217
+
+ Less: adjustments against completed assessments (95,958,424) (71,311,191)
+
+ 107,248,867 89,334,578
+
+ 31.1 Income tax assessments of the Parent Company have been completed upto the Tax Year
+ 2009; the return for the said year has not been taken-up for audit till 30 June, 2010.
+
+ 31.2 Provision for current taxation mainly represents tax payable under sections 154 of the
+ Income Tax Ordinance, 2001 (the Ordinance).
+
+ 31.3 No numeric tax rate reconciliation is presented in these financial statements as the Group is
+ mainly liable to pay tax due under sections 15, 113 and 154 of the Ordinance.
+
+32. CONTINGENCIES AND COMMITMENTS
+
+ 32.1 The Group has issued following guarantees:
+
+ - Guarantees issued by banks to various Government institutions on behalf of the Group
+ aggregated Rs.1,407.185 million (2009: Rs.267.790 million); and
+
+ - Sapphire Electric Company Ltd. (Subsidiary Company) has issued a performance
+ guarantee in favour of National Transmission and Dispatch Company Limited (NTDCL)
+ for US$ 5.748 million (2009: US$ 5.748 million) equivalent to Rs.491.986 million (2009:
+ Rs.467.272 million) under the terms of the Power Purchase Agreement.
+
+ 32.2 Stand by letters of credit issued by Habib Bank Ltd. on request of the Parent Company
+ favouring MCB Bank Ltd. and Sapphire Electric Company Ltd. (Subsidiary Company)
+ aggregated Rs.400 million as at 30 June, 2010 (2009: Meezan Bank Ltd. on request of the
+ Parent Company favouring United Bank Ltd. and Sapphire Electric Company Ltd.
+ (Subsidiary Company) aggregated Rs.300 million).
+
+ 32.3 Commitments in respect of:
+
+ (a) confirmed letters of credit:
+ - stores, spare parts and chemicals 25,095,475 20,008,703
+ - raw materials 49,030,997 146,935,373
+ - plant & machinery 133,361,696 5,290,906
+ - others 0 268,321,951
+
+ 207,488,168 440,556,933
+
+
+
+Sapphire Fibres Limited and its subsidiaries 103
+----
+A n n u a l R e p o r t 2 0 1 0
+
+Notes to the Financial Statements CONSOLIDATED
+ for the year ended June 30,2010
+
+42. CAPITAL RISK MANAGEMENT
+
+ The Group's prime objective when managing capital is to safeguard its ability to continue as a going
+ concern in order to provide adequate returns for shareholders, benefits for other stakeholders and to
+ maintain an optimal capital structure to reduce the cost of capital.
+
+ In order to maintain or adjust the capital structure, the Group may adjust the amount of dividends
+ paid to the ordinary shareholders, issue new shares or sell assets to reduce debt.
+
+ Consistent with others in the industry, the Group manages its capital risk by monitoring its debt levels
+ and liquid assets and keeping in view future investment requirements and expectations of the
+ shareholders. Net debt is calculated as total borrowings ('long term loans' and 'short term
+ borrowings' as shown in the balance sheet) less cash and bank balances. Total capital is calculated
+ as equity plus net debt.
+
+ 2010 2009
+ Rupees Rupees
+
+ Total borrowings 16,155,363,828 13,085,928,497
+
+ Less: Cash and bank balances 661,757,332 108,039,487
+
+ Net debt 15,493,606,496 12,977,889,010
+
+ Total equity 7,865,797,876 6,068,067,319
+
+ Total capital 23,359,404,372 19,045,956,329
+
+ Gearing ratio 66% 68%
+
+
+
+
+ 43. SEGMENT INFORMATION
+
+ A business segment is a group of assets and operations engaged in providing products that are subject to
+ risk and returns that are different from those of other business segments. Management has determined the
+ operating segments based on the information that is presented to the Chief Executive Officer of the respective
+ Company for allocation of resources and assessment of performance. Based on internal management reporting
+ structure and products produced and sold, the Group is organised into the following three operating segments:
+
+ - Spinning;
+
+ - Knitting, processing & garments; and
+
+ - Power.
+
+ Management monitors the operating results of above mentioned segments separately for the purpose of
+ making decisions about resources to be allocated and of assessing performance.
+
+ Segment results and assets include items directly attributable to a segment as well as those that can be
+ allocated on a reasonable basis.
+
+ Other operating income & expenses, share of profit in Associated Companies and taxation are managed at
+ the Group level. Unallocated assets mainly include Investment property, Intangible assets, long term investments,
+ short term investments, advance income tax, tax refunds due from the Government and unrealised gain on
+ forward exchange contracts.
+
+
+
+
+Sapphire Fibres Limited and its subsidiaries 118
+----
+A n n u a l R e p o r t 2 0 1 0
+
+Notes to the Financial Statements CONSOLIDATED
+ for the year ended June 30,2010
+
+45. REMUNERATION OF CHIEF EXECUTIVE, DIRECTOR AND EXECUTIVES
+
+ Chief Executive Director Executives
+ Particulars
+ 2010 2009 2010 2009 2010 2009
+ ------------------------------------- Rupees ------------------------------------
+ -
+ Managerial remuneration 11,963,606 10,328,613 1,700,862 1,156,020 39,634,428 24,754,983
+ Contribution to
+ provident fund trust 0 0 141,678 87,646 2,086,656 1,041,191
+ Perquisites and benefits:
+ House rent 5,383,623 4,647,876 765,388 520,208 18,016,887 11,139,742
+ Utilities 534,646 456,966 72,350 50,172 2,479,603 1,583,732
+ Medical 254,137 236,675 34,014 0 1,415,730 881,164
+ Leave encashment / bonus 0 0 446,523 391,637 7,321,422 4,581,377
+ Other benefits 0 0 908,181 450,421 13,519,110 11,260,437
+ 6,172,406 5,341,517 2,226,456 1,412,438 42,752,752 29,446,452
+
+ 18,136,012 15,670,130 4,068,996 2,656,104 84,473,836 55,242,626
+
+ No. of persons 1 1 1 2 44 32
+
+ 45.1 Chief Executive and director are provided with free use of residential telephones and the
+ Group maintained cars. Some executives are also provided with Group maintained cars.
+
+46. CAPACITY AND PRODUCTION 2010 2009
+
+ 46.1 SPINNING UNITS
+
+ Number of spindles installed 98,928 101,808
+
+ Number of spindles worked 90,764 89,405
+
+ No. of shifts worked per day 3 3
+
+ Total number of days worked 364 364
+
+ Installed capacity after conversion
+ into 20's count Lbs. 60,987,132 60,673,143
+
+ Actual production after conversion
+ into 20's count Lbs. 57,337,811 60,366,472
+
+ 46.2 DYEING
+
+ Yarn / Fibre Dyeing Unit
+
+ Total number of days worked 321 347
+
+ Installed capacity Lbs. 8,002,407 7,243,831
+
+ Actual production Lbs. 2,780,979 3,401,182
+
+ Fabric Dyeing Unit
+
+ Total number of days worked 341 342
+
+ Installed capacity Lbs. 12,929,979 12,929,979
+
+ Actual production Lbs. 10,408,770 9,183,248
+
+
+
+Sapphire Fibres Limited and its subsidiaries 121
+----
+A n n u a l R e p o r t 2 0 1 0
+
+Notes to the Financial Statements CONSOLIDATED
+ for the year ended June 30,2010
+
+ 46.3 KNITTING UNIT 2010 2009
+ Total number of days worked 312 303
+
+ Installed capacity Lbs. 15,360,837 14,372,094
+ Actual production Lbs. 7,625,534 5,679,798
+ 46.4 STITCHING UNIT
+
+ Total number of days worked 346 293
+ Installed capacity Pcs 1,967,000 1,400,000
+
+ Actual production Pcs 1,508,473 1,244,838
+
+ - The reason for low production is due to market recession and change in production pattern.
+
+47. NON ADJUSTING EVENT AFTER THE BALANCE SHEET DATE
+
+ 47.1 The Board of Directors has proposed a dividend of Rs.1.50 per share amounting
+ Rs.29.531 million (2009: 12.50% bonus shares amounting Rs.21.875 million) for the year
+ ended 30 June, 2010 at their meeting held on 07 October, 2010 subject to the approval of
+ the members at the Annual General Meeting to be held on 28 October, 2010. These
+ financial statements do not recognise the appropriation to dividend as a liability as it has
+ been proposed subsequent to the balance sheet date.
+ 47.2 Sapphire Electric Company Limited (Subsidiary Company) has arranged long term loans
+ aggregating Rs.750 million from commercial banks to finance the cost of overrun of the
+ power project.
+
+
+48. DATE OF AUTHORISATION FOR ISSUE
+
+ These financial statements were authorised for issue on 07 October, 2010 by the board of
+ directors of the Parent Company.
+
+
+49. CORRESPONDING FIGURES
+
+ Previous year figures have been rearranged and / or reclassified, whenever necessary, for the
+ purpose of comparison in the financial statements. For better presentation reclassifications made
+ in these financial statements were as follows:
+ Re-classification Amount
+ Note
+ From To Rs.
+
+ Deposit and other Trade deposits and
+ receivables prepayments 17 133,941,044
+
+ Other receivables 18 122,199,749
+
+ As the reclassification is not considered to be material on the face of the balance sheet and do
+ not affect unappropriated profit for the year ended 30 June, 2008, therefore the Group has not
+ presented the balance sheet as at the beginning of the earliest comparative period presented.
+
+
+
+
+Karachi : SHAHID ABDULLAH AMER ABDULLAH
+Dated : October 07, 2010 Chief Executive Director
+
+Sapphire Fibres Limited and its subsidiaries 122

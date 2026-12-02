@@ -1,0 +1,842 @@
+Label: N04-022
+Company: Nimir Industrial Chemicals Limited
+Report year (YEAR): 2026
+
+DIRECTORS’ REPORT
+
+The Board of Directors of Nimir Industrial Chemicals Limited (the “Company”) is pleased to present
+the 33rd Annual Report, together with the audited financial statements, for the financial year
+ended June 30, 2026.
+
+This report has been prepared in accordance with the requirements of Section 227 of the
+Companies Act, 2017, the applicable provisions of the Listed Companies (Code of Corporate
+Governance) Regulations, 2019, and other applicable laws and regulatory requirements. The Annual
+Report, together with the audited financial statements, will be presented to the shareholders for
+their consideration and adoption at the forthcoming Annual General Meeting of the Company.
+
+Economic Overview
+The year under review has witnessed a lot of activities on the global political and security front. The
+gulf war has engulfed the economy of the whole world affecting almost all countries. Pakistan’s
+supply chain specially the cargo coming from the West and the Middle East has been severely
+disturbed causing severe hike in products prices and freight cost.
+
+Pakistan's macroeconomic conditions remained broadly stable during the year, with a cautious
+monetary policy amid low inflation rate, helping restore business confidence. Large-scale
+manufacturing rebounded strongly, recording growth of 6.5% after contracting by 0.7% in the
+corresponding year. During FY26, real GDP, under the umbrella the IMF program expanded by 3.7%,
+showing modest improvement over the previous year. Fiscal discipline improved considerably
+which narrowed down to 2.6% of GDP, a 22-year low. Current account, driven by record remittances,
+recorded a surplus of USD 0.13 billion. Helped by these factors, the central bank was able to keep the
+exchange rates stable. These trends are expected to continue in the coming year as well.
+
+Company Performance
+Following the country's economic recovery, the company had a successful year with a significant
+increase in bottom line performance. Key highlights of the Company's financial results for the year
+ended June 30, 2026, include:
+
+ 2026 2025
+Items % Change
+ June 30 June 30
+ PKR MILLION
+Gross Sales 56,918 53,163 7.06
+Gross Profit 7,593 6,690 13.5
+Operating Profit 6,277 5,399 16.26
+Profit Before Taxation 4,488 2,741 63.74
+Profit After Taxation 2,393 2,022 18.35
+Earning per Shares (PKR) 21.64 18.29 18.32
+
+
+During the year under review, the Company’s financial performance demonstrated a positive trend,
+with both sales and gross profit recording healthy growth compared with the corresponding period
+of the preceding year. Supported by this improved performance, operating profit increased by
+16.2%.
+
+The Company’s profit before tax also increased to PKR 4.48 billion while profit after tax also
+increased to PKR 2.393 billion, compared with PKR 2.022 billion in the preceding year, representing a
+growth of 18.3%. Similarly, Earnings per Share (EPS) increased from PKR 18.29 to PKR 21.64.
+
+Overall, the improved financial results reflect the Company’s strong operational performance,
+effective cost management, and disciplined financial management. These results provide a solid
+foundation for sustainable growth, strengthen the Company’s capacity to pursue future
+opportunities, and support the creation of long-term value for its shareholders and other
+stakeholders.
+
+
+ Annual Report 32
+----
+STATEMENT OF FINANCIAL POSITION
+AS AT JUNE 30, 2026
+
+
+ 2026 2025
+ Note Rupees Rupees
+ASSETS
+NON CURRENT ASSETS
+Property, plant and equipment 7 13,612,431,970 13,837,606,442
+Intangible assets 8 5,053,137 3,105,000
+Long term deposits 9 66,217,465 34,484,110
+ 13,683,702,572 13,875,195,552
+CURRENT ASSETS
+Stores, spare parts and loose tools 10 854,285,648 911,726,492
+Stock-in-trade 11 10,747,986,763 8,417,523,319
+Contract cost 12 27,906,478 67,479,056
+
+Trade receivables 13 8,910,249,377 7,809,807,357
+Loans and advances 14 67,059,311 61,720,633
+Trade deposits and short-term prepayments 9,638,243 8,458,436
+Other receivables 15 165,820,465 47,661,994
+Short term investment 16 - 70,000,000
+Tax refunds due from the Government 17 1,320,027,246 1,857,557,594
+Cash and bank balances 18 209,007,920 184,011,080
+ 22,311,981,451 19,435,945,961
+TOTAL ASSETS 35,995,684,023 33,311,141,513
+EQUITY AND LIABILITIES
+SHARE CAPITAL AND RESERVES
+ Authorized share capital 145,000,000 (2025:145,000,000) shares of Rs. 10 each 1,450,000,000 1,450,000,000
+ Issued, subscribed and paid-up share capital 19 1,105,905,460 1,105,905,460
+ Revenue reserve - Unappropriated profits 10,428,003,046 8,714,091,026
+
+ 11,533,908,506 9,819,996,486
+NON CURRENT LIABILITIES
+Long term loans 20 2,382,127,684 3,282,780,411
+Long term payables 21 64,754,622 72,373,155
+Lease liabilities 22 232,127,859 112,462,886
+Net defined benefit liability - Funded gratuity 23 315,109,956 242,976,227
+Deferred tax liability 24 1,787,581,758 833,846,658
+Deferred grant 25 282,032,428 411,965,620
+
+ 5,063,734,307 4,956,404,957
+CURRENT LIABILITIES
+Trade and other payables 26 3,118,000,417 2,995,333,448
+Contract liabilities 27 344,538,361 361,292,249
+Unclaimed dividend 18,258,447 16,321,218
+Short term borrowings 28 14,280,590,029 12,993,866,785
+Current portion of non current liabilities 29 1,291,970,814 1,857,296,117
+Markup accrued 30 344,683,142 310,630,253
+ 19,398,041,210 18,534,740,070
+TOTAL EQUITY AND LIABILITIES 35,995,684,023 33,311,141,513
+CONTINGENCIES AND COMMITMENTS 31
+
+
+
+The annexed notes from 1 to 52 form an integral part of these financial statements.
+
+
+
+
+ Chief Executive Officer Director Chief Financial Officer
+
+
+ Annual Report 50
+----
+NOTES TO THE FINANCIAL STATEMENTS
+ AS AT JUNE 30, 2026
+
+ 2026 2025
+ Note
+ Rupees Rupees
+15 OTHER RECEIVABLES
+
+
+ Margin against bank guarantee 32,432,350 32,432,350
+ Margin against letter of credit 8,292,471 -
+ Receivable from associated companies 15.1 33,179,506 15,229,644
+ Other receivables 15.3 91,916,138 -
+ 165,820,465 47,661,994
+
+15.1 'This includes amounts due from related parties, specifically Nimir Energy Limited amounting to Rs.
+ 5.29 million (2025: Rs. 0.21), Nimir Resins Limited amounting to Rs. 14.51 (2025: Rs. 14.51 million) and
+ Nimir Chemcoats Limited amounting to Rs. 13.38 million (2025: Rs. 0.50 million).
+
+15.2 Maximum aggregate amount due from Nimir Energy Limited, Nimir Resins Limited and Nimir
+ Chemcoats Limited at the end of any month during the year amount to Rs. 5.29 million (2025: Rs.
+ 3.05 million), Rs. 14.51 million (2025: Rs. 14.51 million) and Rs. 13.38 million (2025: Rs.9 million)
+ respectively.
+15.3 This includes receivable of 25.91 million from Procter & Gamble Pakistan (Private) Limited (P&G) in
+ respect of the exit payment agreed as part of the final settlement following the termination of the
+ commercial agreement relating to the Hub plant.
+
+16 SHORT TERM INVESTMENT
+ At amortised cost
+ Pak Kuwait Investment Company (Private) Limited 16.1 - 70,000,000
+
+16.1 This represented investment made in Term Deposit Receipt (TDR) with Pak Kuwait Investment
+ Company (Private) Limited. This carried mark-up of 10.50% per annum.
+
+17 TAX REFUNDS DUE FROM THE GOVERNMENT
+
+
+ Income tax - net of provision 17.1 (232,949,687) 646,608,229
+ Refundable income tax 1,218,443,419 984,449,931
+ Sales tax 334,533,514 226,499,434
+ 1,320,027,246 1,857,557,594
+
+
+17.1 Income tax-net of provision
+
+
+ Advance income tax 1,301,960,603 1,463,271,111
+ Less: Provision for taxation (1,534,910,290) (816,662,882)
+ Closing (232,949,687) 646,608,229
+
+
+ Note 2026 2025
+ Rupees Rupees
+ CASH AND BANK BALANCES
+18
+ Cash in hand 331,317 1,851,550
+ Balance at bank
+ Local currency current accounts 60,398,521 89,859,337
+ 25,515,539
+ Local currency savings accounts 18.1 116,298,490
+ Foreign currency current accounts 31,979,592 66,784,654
+ 208,676,603 182,159,530
+ 209,007,920 184,011,080
+ Annual Report 74
+----
+NOTES TO THE FINANCIAL STATEMENTS
+ AS AT JUNE 30, 2026
+
+
+ 18.1 These carry mark-up at the rate 9.50 % - 11.50% (2025: 7.50 % - 9.50%) per annum.
+
+ 19 ISSUED, SUBSCRIBED AND PAID-UP SHARE CAPITAL
+
+ Authorised share capital
+
+
+ 2026 2025 2026 2025
+ (Number of shares) Ordinary shares (Rupees)
+
+
+ Ordinary shares of Rs. 10
+ 145,000,000 145,000,000 each 1,450,000,000 1,450,000,000
+
+
+ Issued, subscribed and paid-up share capital
+ Ordinary shares of Rs. 10
+ 110,590,546 110,590,546 each fully paid in cash 1,105,905,460 1,105,905,460
+
+
+ 19.1 The holders of voting ordinary shares are entitled to receive dividends as declared (if any), and are
+ entitled to one vote per share at meetings of members of the Company.
+
+ LONG TERM LOANS
+ 20 Secured
+
+ Term finance 20.1 836,506,193 1,593,418,729
+ Term finance - Under temporary economic
+ refinance facility 20.2 2,549,508,627 2,990,731,885
+ 3,386,014,820 4,584,150,614
+ Markup accrued 132,002,616 87,022,478
+ x 3,518,017,436 4,671,173,092
+ Current maturity of term finance (456,856,457) (756,046,539)
+ Current maturity under temporary economic
+ refinance facility (547,030,679) (545,323,664)
+ Current maturity shown under current liabilities (1,003,887,136) (1,301,370,203)
+ Less: Markup accrued shown under current liabilities (132,002,616) (87,022,478)
+ 2,382,127,684 3,282,780,411
+
+
+ 20.1 These represent long-term finance facilities obtained from financial institutions carrying mark-up
+ at the rate of 1 month KIBOR to 3 months KIBOR plus 125 bps to 150 bps per annum repayable in
+ equal monthly and quarterly instalments over a period of 5 to 6 years including 1 year grace period.
+ These facilities are secured against first joint pari passu charge and mortgage charge (equitable)
+ over present and future fixed assets of the Company.
+ 20.2 These represent loans obtained under the Temporary Economic Refinance Facility offered by the
+ State Bank of Pakistan (the "SBP TERF") for setting up imported and locally manufactured plants and
+ machinery for new projects. The loan carries mark-up at the rate of SBP TERF Refinance rate plus 100
+ bps to 250 bps per annum repayable in equal quarterly installments over a period of 10 years
+ including 2 years grace period. These facilities are secured against first joint pari passu charge over
+ all present and future fixed assets of the Company. The loan was initially recognized at fair value in
+ accordance with IFRS 9 - Financial instruments using interest rate of three (3) month KIBOR plus
+ spread. The difference between the fair value of the loan and loan proceeds has been recognized
+ as deferred income as per requirements of IAS 20 (Accounting for Government grants and
+ disclosure of Government assistance) and as per Circular 11/2020 issued by the Institute of
+ Chartered Accountants of Pakistan.
+
+
+75 Nimir Industrial Chemicals Ltd
+----
+NOTES TO THE FINANCIAL STATEMENTS
+ AS AT JUNE 30, 2026
+
+
+
+ 2026 2025
+
+ Rupees Rupees
+ 23.8 Movements in the present value of defined benefit
+
+ Present value as at July 01, 283,194,019 257,258,916
+ Current service cost 45,769,132 30,941,971
+ Interest cost on defined benefit obligation 31,663,835 34,220,975
+ Benefits paid (27,429,151) (50,504,610)
+ Remeasurement:
+ Experience adjustments 23,710,925 11,891,668
+ Changes in financial assumptions - (614,901)
+ Present value as at June 30, 356,908,760 283,194,019
+
+ 23.9 Movements in the fair value of plan assets:
+
+ Present value as at July 01, 40,217,792 25,309,991
+ Contributions by employer 25,500,000 60,725,000
+ Interest income 4,553,503 4,450,102
+ Benefits paid (27,429,151) (50,504,610)
+ Return on plan assets excluding interest income (1,043,340) 237,309
+ Fair value of plan assets at June 30, 41,798,804 40,217,792
+ 23.10 Components of plan assets
+
+ Mutual funds units 39,795,176 36,135,233
+ Cash and cash equivalents 2,003,628 4,082,559
+ 41,798,804 40,217,792
+
+
+ 23.11 Estimated expense to be charged to statement of 2027
+ profit or loss in next year: Rupees
+ Current service cost 49,272,448
+ Interest cost on defined benefit obligation - Net 37,025,420
+ Amount chargeable to statement of profit or loss 86,297,868
+
+
+
+
+ 23.12 Significant assumptions
+ Qualified actuary had carried out the valuation as on June 30, 2026 using the projected unit credit
+ method, based on the following significant assumptions.
+
+
+ Discount rate for obligation 11.75% 11.75%
+ Expected rates of salary increase in future years 10.75% 10.75%
+ Retirement assumption Age 60 Age 60
+
+
+
+
+79 Nimir Industrial Chemicals Ltd
+----
+NOTES TO THE FINANCIAL STATEMENTS
+ AS AT JUNE 30, 2026
+ 2026 2025
+ Note
+ Rupees Rupees
+ Projected payments (undiscounted)
+ Year 1 30,418,634 24,136,071
+ Year 2 38,085,745 30,219,643
+ Year 3 47,270,407 37,507,335
+ Year 4 54,560,464 43,291,728
+ Year 5 64,640,052 51,289,512
+ Year 6 to Year 10 370,174,842 293,720,169
+
+
+23.13 Sensitivity Analysis:
+ A quantitative sensitivity analysis for significant assumption on defined benefit obligation is as
+ shown below:
+ Defined benefit
+ Sensitivity level Assumption
+ obligation
+
+ +100 bps Discount rate 329,582,684
+ -100 bps Discount rate 386,476,296
+ +100 bps Expected increase in salary 386,500,913
+ -100 bps Expected increase in salary 329,597,550
+
+24 DEFFERED TAX LIABILITY
+
+ The net (assets) / liability for deferred taxation
+ comprises temporary differences relating to:
+
+ Accelerated tax depreciation 2,249,479,068 1,608,701,356
+ Provisions and impairment (100,749,353) (76,647,695)
+ Deferred and unpaid liabilities (361,147,957) (73,271,838)
+ Minimum tax 24.2 - (624,935,165)
+ 1,787,581,758 833,846,658
+
+24.1 Reconciliation of deferred tax liabilities - Net
+ Balance as at July 01, 833,846,658 940,595,669
+ Tax expense recognized in statement of profit or loss 962,894,178 (102,443,622)
+ Deferred tax income recognized in statement of other
+ comprehensive income (9,159,078) (4,305,389)
+ Balance as at June 30, 1,787,581,758 833,846,658
+
+24.2 Below is the expiry tax year of minimum tax on which deferred tax asset has been recognized.
+
+ Expiry tax year Nature Tax year
+
+ 2028 Minimum tax 2025 - 624,935,165
+
+25 DEFERRED GRANT
+ This represents deferred grant recognized on loans received at below market interest rate under
+ SBP temporary economic refinance facility for imported and locally manufactured new plant and
+ machinery to be used for setting up of new projects.
+
+
+
+
+ Annual Report 80
+----
+NOTES TO THE FINANCIAL STATEMENTS
+ AS AT JUNE 30, 2026
+ 31 CONTINGENCIES AND COMMITMENTS
+ 31.1 CONTINGENCIES
+
+ 31.1.1 There are no material contingenices outstanding as at the reporting date.
+
+ 31.2 Commitments
+ Commitments in respect of letters of credit and letters of guarantee are as follows:
+
+ 2026 2025
+ Rupees Rupees
+ Letters of credit established for the import of raw
+ materials, spare parts and machinery 4,636,506,982 5,433,499,589
+
+ For the purchase of land 11,180,500 -
+
+ Letters of guarantee issued by financial institution
+ in favor of Sui Northern Gas Pipeline Limited 156,229,500 156,229,500
+
+ Letter of guarantee issued by financial institution in
+ favor of Pakistan State Oil (PSO) 15,000,000 15,000,000
+
+ Letters of guarantee issued by financial institutions
+ in favor of Total PARCO 7,000,000 7,000,000
+
+ Letter of guarantee issued by financial institution
+ in favor of Sui Southern Gas Company Limited (SSGCL) 8,523,000 -
+
+ 32 REVENUE FROM CONTRACT WITH CUSTOMERS - NET
+ 32.1 Below is the disaggregation of the Company’s revenue from contracts with customers:
+
+ Manufacturing 55,072,088,193 51,538,542,717
+ Toll manufacturing 1,846,434,726 1,624,548,008
+ 56,918,522,919 53,163,090,725
+ Less:
+ Sales tax (8,473,223,765) (7,703,306,339)
+ Trade discounts (154,347,863) (204,294,727)
+ (8,627,571,628) (7,907,601,066)
+ 48,290,951,291 45,255,489,659
+
+ Local sales 46,616,599,244 42,347,491,668
+ Export sales 1,674,352,047 2,907,997,991
+ 48,290,951,291 45,255,489,659
+
+
+ 32.2 Geographical region:
+ Pakistan - South Asia 46,616,599,244 42,347,491,668
+ Export sales - Middle East 778,741,722 880,304,040
+ Export sales - Central Asia 814,977,135 2,027,693,951
+ Export sales - East Africa 53,448,000 -
+ Export sales - South Asia 27,185,190 -
+ 48,290,951,291 45,255,489,659
+
+
+ 32.3 Timing of transfer of goods and services:
+ At a point in time 48,290,951,291 45,255,489,659
+
+
+83 Nimir Industrial Chemicals Ltd
+----
+NOTES TO THE FINANCIAL STATEMENTS
+ AS AT JUNE 30, 2026
+
+
+42.1.1 Trade receivables - Gross 2026 2025
+ Note
+A) Non-related parties Rupees Rupees
+ Not yet due 5,945,334,036 5,434,587,620
+
+ Past due
+ 1-90 days 2,523,143,393 2,153,811,342
+ 91-180 days 287,562,775 118,564,027
+ 181-270 days 88,918,447 16,605,743
+ 271-360 days 65,309,121 9,675,016
+ Over 360 days 39,669,766 101,795,844
+ 3,004,603,502 2,400,451,972
+ 8,949,937,538 7,835,039,592
+
+
+B) Related parties
+ Not yet due 70,765,656 26,288,996
+ Past due
+ 1-90 days 15,290,532 55,350,789
+ 181-270 days - 799,212
+ Over 360 days 51,550 -
+ 86,107,738 82,438,997
+
+C) An impairment analysis is performed at each reporting date using a provision matrix to measure
+ expected credit losses. The provision rates are based on days past due for groupings of various
+ customer segments with similar loss patterns (i.e., by geographical region, product type, customer
+ type and rating). The calculation reflects the probability-weighted outcome, the time value of
+ money and reasonable and supportable information that is available at the reporting date about
+ past events, current conditions and forecasts of future economic conditions. The maximum
+ exposure to credit risk at the reporting date is the carrying value of each class of financial assets.
+ The Company does not hold collateral as security.
+42.1.2 Trade Receivables - Gross
+
+ Set out below is the information about the credit risk exposure on the Company’s trade debts using
+ a provision matrix:
+ Not yet due 1-90 days 91-180 days 181-270 days 271-360 days Over 360 days Total
+
+ As at June 30, 2026
+
+
+ Expected credit loss rate 0.07% 0.31% 11.25% 28.57% 51.99% 55.54%
+
+
+ Estimated total gross carrying amount 6,016,099,692 2,538,433,925 287,562,775 88,918,447 65,309,121 39,721,316 9,036,045,276
+ Expected credit loss 4,229,694 7,780,401 32,364,776 25,407,393 33,951,251 22,062,384 125,795,899
+
+
+ As at June 30, 2025
+
+
+ Expected credit loss rate 0.03% 0.25% 2.57% 35.57% 65.50% 83.20%
+
+
+ Estimated total gross carrying amount 5,460,876,616 2,209,162,131 118,564,027 17,404,955 9,675,016 101,795,844 7,917,478,589
+ Expected credit loss 1,879,013 5,522,905 3,047,095 6,190,942 6,337,135 84,694,142 107,671,232
+
+
+ Concentration Risk
+ Concentration of credit risk exists when the changes in economic or industry factors similarly affect
+ groups of counterparties whose aggregate credit exposure is signiﬁcant in relation to the
+ Company's total credit exposure. The Company's portfolio of ﬁnancial assets is limited to certain
+ sectors, however all transactions are entered into with credit-worthy counterparties there-by
+ mitigating any signiﬁcant concentrations of credit risk. Therefore, the Company does not believe it
+ is exposed to major concentration of credit risk as its exposure is spread over several institutions
+ and customers. However to manage any possible exposure the Company applies approved credit
+ limits to its customers.
+ Annual Report 88
+----
+NOTES TO THE FINANCIAL STATEMENTS
+ AS AT JUNE 30, 2026
+
+
+ 42.1.3 BANK BALANCES
+
+ Credit risk from balances with banks and financial institutions is managed by the Company’s
+ finance department in accordance with the Company’s policy. Investments of surplus funds are
+ made only with approved counterparties and within credit limits assigned to each counterparty.
+ Counterparty credit limits are reviewed by the Company’s Board of Directors on an annual basis.
+ The Company believes that it is not exposed to major concentration of credit risk as its exposure is
+ spread over a large number of counterparties. The limits are set to minimize the concentration of
+ risks and therefore mitigate financial loss through a counterparty’s potential failure to make
+ payments. The credit quality of bank balances that are neither past due nor impaired can be
+ assessed by reference to external credit ratings or to historical information about counterparty
+ default rate:
+
+ Ratings 2026 2025
+ Banks
+ Agency Short term Long term Rupees Rupees
+
+
+ Al Baraka Bank (Pakistan) Limited JCR-VIS A1 AA- 1,199,794 528,284
+ Bank Alfalah Limited PACRA A1+ AAA 233,705 409
+ Bank Islamic Pakistan Limited PACRA A1 AA- 927,333 688,959
+ Habib Bank Limited JCR-VIS A1+ AAA 6,402,598 6,453,391
+ United Bank limited JCR-VIS A1+ AAA 3,948,661 6,922,842
+ Meezan Bank Limited JCR-VIS A1+ AAA 80,242,424 30,821,482
+ MCB Bank Limited PACRA A1+ AAA 3,852,700 4,354,183
+ National Bank of Pakistan JCR-VIS A1+ AAA 1,091,910 984,375
+ Industrial and Commercial Bank of China Moody's P-1 A2 - 4,142,477
+ Soneri Bank Limited PACRA A1+ AA 31,178,667 54,027,088
+ The Bank of Punjab PACRA A1+ AAA 79,057,139 23,757,331
+ Allied Bank Limited PACRA A1+ AAA - 745,378
+ JS Bank PACRA A1+ AA - 47,964,565
+ Bank of Khyber PACRA A1 AA- 541,672 768,766
+ 208,676,603 182,159,530
+
+
+ 42.1.4 OTHER RECEIVABLES
+ Other receivables mainly comprise of cash margin withheld by banks against imports and other
+ deposits. The Company has assessed, based on historical experience and available securities, that
+ the expected credit loss associated with these financial assets is trivial and therefore no impairment
+ charge has been accounted for.
+ 42.1.5 LONG-TERM DEPOSITS
+
+ The Company has assessed, based on historical experience and available securities, that the
+ expected credit loss associated with security deposits is trivial therefore no impairment charge has
+ been accounted for.
+ 42.2 LIQUIDITY RISK
+
+ Liquidity risk is the risk that the Company will not be able to meet its commitments associated with
+ financial liabilities when they fall due. Liquidity requirements are monitored regularly and
+ management ensures that sufficient liquid funds are available to meet any commitments as they
+ arise.
+ Carrying Contractual More than 5
+ Within 1 year 1-2 years 2-5 years
+ Value cash flows years
+ As at June 30, 2026 ------------------------------------- Rupees -------------------------------------
+ Long term loans 3,386,014,820 3,745,949,166 1,163,462,069 876,489,571 1,634,126,940 71,870,586
+ Lease liabilities 305,511,274 375,296,843 102,917,192 100,827,820 171,551,831 -
+ Short term borrowings 14,280,590,029 14,280,590,029 14,280,590,029 - - -
+ Mark up accrued 344,683,142 344,683,142 344,683,142 - - -
+ Long term payables 147,609,926 160,920,474 105,188,784 55,731,690 - -
+ Unclaimed dividend 18,258,447 18,258,447 18,258,447 - - -
+ Trade and other payables 2,711,405,137 2,711,405,137 2,711,405,137 - - -
+ Total financial liabilities 21,194,072,775 21,637,103,238 18,726,504,800 1,033,049,081 1,805,678,771 71,870,586
+
+
+
+89 Nimir Industrial Chemicals Ltd
+----
+NOTES TO THE FINANCIAL STATEMENTS
+ AS AT JUNE 30, 2026
+
+
+
+
+ 47 PRODUCTION CAPACITY 2026 2025
+ Production Actual Production Actual
+ Capacity Production Capacity Production
+ 1. Oleo Chemicals (Metric ton) 140,000 83,228 140,000 87,829
+ 2. Soap Saponification (Metric ton) 18,000 3,611 18,000 1,243
+ 3. Chlor Alkali Products
+ - Caustic Soda (Metric ton) 56,000 37,307 56,000 37,425
+ - By Products (Metric ton) 129,500 76,803 129,500 89,505
+ 4. Chlorinated Paraffin Wax (Metric ton) 13,000 9,151 13,000 7,581
+ 5. Soap Finishing Line (Metric ton) 84,000 40,377 84,000 44,350
+ 6. Aerosol (Cans) 80,000,000 6,726,156 80,000,000 5,715,018
+ 7. Blending (Metric ton) - 17,076 - 14,348
+ 8. Home Care (Bottles) 46,500,000 13,984,368 46,500,000 9,688,296
+ 9. Personal Care (Metric ton) 4,500 2,762 4,500 1,834
+ 10. Dish Wash (Metric ton) 9,000 4,337 9,000 4,707
+
+
+ 47.1 The plants' available capacities were underutilized due to product mix and market demand.
+
+ 48 SHARIAH COMPLIANCE DISCLOSURE
+
+ Following information has been disclosed with the reference to disclousre requirements of fourth
+ schedule of the Companies Act, 2017 relating to all shares Islamic Index:
+ 2026 2025
+ Rupees Rupees
+ Description Explanation
+
+ Statement of financial position
+
+ Liabilities
+
+ Accrued markup Shariah Compliant 58,387,584 69,536,377
+ Long term loan - secured Shariah Compliant 137,871,394 191,487,234
+ Short term borrowings Shariah Compliant 4,001,264,524 3,310,548,010
+
+ Assets
+
+ Short term investment Shariah Compliant - -
+ Bank balances Shariah Compliant 43,196,582 64,060,461
+ Bank deposits Shariah Compliant 39,714,643 18,167,973
+
+ Statement of profit or loss
+
+ Revenue from contracts with customers- net Shariah Compliant 48,290,951,291 45,255,489,659
+
+ Source and detailed breakup of other incomes
+
+ Profit on deposits accounts with bank Shariah Compliant 36,686 34,312
+ Profit on deposits accounts with bank Non-shariah compliant 4,739,409 11,163,487
+ Exchange gain / (loss) Shariah Compliant (32,425) (18,974,997)
+ Gain on disposal of operating fixed asset Shariah Compliant 53,542,582 85,918,206
+ Scrap sales Shariah Compliant 92,674,714 63,625,751
+ Other income Shariah Compliant 214,520,347 -
+
+ Sources and detailed breakup of finance cost
+
+ Finance cost Non-shariah compliant 1,388,343,638 1,848,439,124
+ Finance cost Shariah compliant 416,095,532 512,372,824
+
+
+
+
+97 Nimir Industrial Chemicals Ltd
+----
+PATTERN OF SHAREHOLDING
+ THE COMPANIES ACT, 2017 (SECTION 227(2)(F))
+
+
+
+
+ 1.1 Name of the Company NIMIR INDUSTRIAL CHEMICALS LIMITED.
+
+ 2.1. Pattern of holding of the shares held by the shareholders as at 30-06-2026
+
+ ------Shareholdings------
+ 2.2 No. of Shareholders From To Total Shares Held
+
+ 346 1 100 10,777
+ 911 101 500 263,639
+ 167 501 1,000 145,972
+ 279 1,001 5,000 747,310
+ 94 5,001 10,000 712,869
+ 50 10,001 15,000 624,633
+ 23 15,001 20,000 424,408
+ 23 20,001 25,000 539,817
+ 12 25,001 30,000 338,760
+ 9 30,001 35,000 291,044
+ 5 35,001 40,000 184,894
+ 4 40,001 45,000 170,821
+ 6 45,001 50,000 297,750
+ 4 50,001 55,000 203,514
+ 4 55,001 60,000 228,795
+ 4 60,001 65,000 256,094
+ 3 65,001 70,000 207,500
+ 1 70,001 75,000 74,937
+ 2 75,001 80,000 154,068
+ 2 80,001 85,000 170,000
+ 3 85,001 90,000 267,022
+ 1 90,001 95,000 91,533
+ 2 95,001 100,000 196,882
+ 1 100,001 105,000 105,000
+ 2 105,001 110,000 217,916
+ 1 115,001 120,000 118,190
+ 2 120,001 125,000 249,778
+ 1 130,001 135,000 135,000
+ 1 140,001 145,000 144,000
+ 1 165,001 170,000 166,873
+ 1 170,001 175,000 175,000
+ 1 190,001 195,000 190,345
+ 1 195,001 200,000 197,685
+ 1 200,001 205,000 200,725
+ 1 210,001 215,000 212,978
+ 1 215,001 220,000 219,973
+ 1 220,001 225,000 222,527
+ 2 235,001 240,000 480,000
+ 1 310,001 315,000 311,500
+ 1 370,001 375,000 375,000
+ 1 435,001 440,000 437,435
+
+
+
+
+99 Nimir Industrial Chemicals Ltd
+----
+PATTERN OF SHAREHOLDING
+THE COMPANIES ACT, 2017 (SECTION 227(2)(F))
+
+
+
+
+ ------Shareholdings------
+ 2.2 No. of Shareholders From To Total Shares Held
+
+ 1 810,001 815,000 814,609
+ 1 1,315,001 1,320,000 1,319,258
+ 1 1,325,001 1,330,000 1,328,351
+ 1 1,450,001 1,455,000 1,450,010
+ 1 1,550,001 1,555,000 1,551,199
+ 1 3,455,001 3,460,000 3,458,000
+ 1 5,885,001 5,890,000 5,887,354
+ 1 7,415,001 7,420,000 7,415,886
+ 1 8,510,001 8,515,000 8,511,750
+ 1 9,565,001 9,570,000 9,569,999
+ 1 10,805,001 10,810,000 10,809,760
+ 1 12,750,001 12,755,000 12,754,380
+ 1 13,145,001 13,150,000 13,149,460
+ 1 21,805,001 21,810,000 21,807,566
+
+
+
+
+ 1,990 110,590,546
+
+
+
+
+ 2.3 Categories of Shareholders Shares Held Percentage
+
+ 2.3.1 Directors, Chief Executive Oﬃcer and 43,536,812 39.3676%
+ their spouse and minor childern
+ 2.3.2 Associated Companies, Undertakings 0 0.0000%
+ and related parties.
+ 2.3.3 NIT and ICP 1,500 0.0014%
+ 2.3.4 Banks Development, Financial Institutions, 377,300 0.3412%
+ Non Banking Financial Institutions.
+ 2.3.5 Insurance Companies 0 0.0000%
+ 2.3.6 Modarabas and Mutual Funds 3,207,782 2.9006%
+ 2.3.7 Shareholders holding 10% or more 47,711,406 43.1424%
+ 2.3.8 General Public
+ 1. Local 57,963,715 52.4129%
+ 2. Foreign 0 0.0000%
+
+ 2.3.9 Others (to be speciﬁed)
+ 1- Joint Stock Companies 4,236,392 3.8307%
+ 2- Leasing Companies 11,012 0.0100%
+ 3- Government Holding 0 0.0000%
+ 4- Investment Companies 11,012 0.0100%
+ 5- Pension Funds 519,254 0.4695%
+ 6- Foreign Companies 30,600 0.0277%
+ 7- Others 682,169 0.6168%
+
+ Annual Report 100
+----
+PATTERN OF SHAREHOLDING
+ THE COMPANIES ACT, 2017 (SECTION 227(2)(F))
+
+
+
+
+101 Nimir Industrial Chemicals Ltd
+----
+CATEGORIES OF SHAREHOLDING
+REQUIRED UNDER CODE OF CORPORATE GOVERNANCE (CCG)
+AS ON JUNE 30, 2026
+
+
+
+
+ No. of
+ Sr. No. Name Percentage
+ Shares Held
+
+ Associated Companies, Undertakings and Related Parties :
+
+ 1 CDC - TRUSTEE GOLDEN ARROW STOCK FUND (CDC) 144 0.0001
+ 2 CDC - TRUSTEE MCB PAKISTAN ASSET ALLOCATION FUND (CDC) 70,000 0.0633
+ 3 CDC - TRUSTEE MCB PAKISTAN STOCK MARKET FUND (CDC) 1,450,010 1.3112
+ 4 CDC TRUSTEE PAKISTAN CAPITAL MARKET FUND (CDC) 38,510 0.0348
+ 5 CDC - TRUSTEE UBL ASSET ALLOCATION FUND (CDC) 108,887 0.0985
+ 6 CDC - TRUSTEE UBL RETIREMENT SAVINGS FUND - EQUITY SUB FUND (CDC) 219,973 0.1989
+ 7 CDC - TRUSTEE UBL STOCK ADVANTAGE FUND (CDC) 1,319,258 1.1929
+
+ Mutual Funds :
+ 1 Nil - 0.0000
+
+
+ Directors and their Spouse and Minor Children :
+ 1 MR. ZAFAR MAHMOOD (CEO) (CDC) 21,807,566 19.7192
+ 2 MR. SAEED UZ ZAMAN 1,551,980 1.4034
+ 3 MR. KHALID MUMTAZ QAZI (CDC) 12,754,380 11.5330
+ 4 MR. UMAR IQBAL (CDC) 7,415,886 6.7057
+ 5 MR. JAVAID BASHIR SHEIKH (CDC) 500 0.0005
+ 6 MR. SAQIB ANJUM (CDC) 1,000 0.0009
+ 7 MR. FARRUKH ANSARI (CDC) 500 0.0005
+ 8 MST. HUMAIRA SHAZIA (CDC) 5,000 0.0045
+ 9 MR. ABDUL JALEEL SHAIKH (Nominee - Pak Brunei Incestment Co.) - 0.0000
+
+
+ Executives: 29,883,700 27.0219
+
+ Public Sector Companies & Corporations: - 0.0000
+
+ Banks, Development Finance Institutions, Non Banking Finance
+ Companies, Insurance Companies, Takaful, Modarabas and Pension Funds: 921,564 0.8333
+
+ Shareholders holding ﬁve percent or more voting intrest in the listed company :
+
+ No. of
+ Sr. No. Name Percentage
+ Shares Held
+
+ 1 MR. ZAFAR MAHMOOD - CEO (CDC) 21,807,566 19.7192
+ 2 MR. KHALID MUMTAZ QAZI (CDC) 12,754,380 11.5330
+ 3 MR. IMRAN AFZAL (CDC) 10,830,760 9.7936
+ 4 MR. MUHAMMAD YAHYA KHAN (CDC) 13,149,460 11.8902
+ 5 MR. NADEEM NISAR (CDC) 9,569,999 8.6535
+ 6 MST. SHAHEEN NADEEM (CDC) 8,511,750 7.6966
+ 7 MR. UMAR IQBAL (CDC) 7,415,886 6.7057
+ 8 MR. AMIR JAMIL (CDC) 5,887,354 5.3236
+
+
+
+
+ Annual Report 102

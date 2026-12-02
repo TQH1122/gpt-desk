@@ -1,0 +1,706 @@
+Label: N35-025
+Company: Ecopack Limited
+Report year (YEAR): 2020
+
+KPMG Taseer Hadi & Co.
+
+Chartered Accountants
+
+Sixth Floor, State Life Building, Blue Area
+
+Islamabad, Pakistan
+
+Telephone 92 (51) 282 3558, Fax 92 (51) 282 2671
+
+INDEPENDENT AUDITORS’ REVIEW REPORT
+
+To the members of Ecopack Limited
+
+Review Report on the Statement of Compliance contained in Listed
+Companies (Code of Corporate Governance) Regulations, 2019
+
+We have reviewed the enclosed Statement of Compliance with the Listed
+Gompanies (Cade of Corporate Governance) Regulatons, 2019 ithe
+Regulations) prepared by the Board of Directors of Ecopack Limited for the
+year ended 30 June 2020 in accordance with the requirements of regulation
+36 of the Regulations,
+
+The responsibility tor compliance with the Regulations is that of the Board of
+Directors of the Company. Our responsibility is to review whether the
+Statement of Compliance reflects the status of the Company's compliance
+with the provisions of the Regulations and report if it does not and to highlight
+any non-compliance with the requirements of the Regulations. A review is
+limited primarily to inquiries of the Company's personne! and review of various
+documents prepared by the Company to comply with the Regulations
+
+As a part of our audit of the financial statements we are required to obtain an
+understanding of the accounting and internal control systems sufficient to plan
+the audit and develop an effective audit approach. We are not required to
+consider whether the Board of Directors’ statement on internal contro! covers
+all risks and controls or to form an opinian on the effectiveness of such internal
+controls, the Company's corporate governance procedures and risks,
+
+The Regulations require the Company to place before the Audit Committee,
+and upon recommendation of the Audit Committee, place before the Board of
+Directors tor their review and approval, its related party transactions. We are
+only required and have ensured compliance of this requirement to the extent
+of the approval of the related party transactions by the Board of Directors upon
+fecommendation of the Audit Committee. We have not carried out procedures
+to assess and determine the Company's process for identification of related
+parties and that whether the related party transactions were undertaken at
+arm's length price or not.
+----
+Ecopack Limited
+Statement of Financial Position
+As at 30 June 2020
+ 30 June 30 June
+ Note 2020 2019
+ ---------- Rupees in '000 ----------
+ASSETS
+
+Non-Current Assets
+Property, plant and equipment 5 1,408,042 1,426,872
+Intangibles 6 6,105 6,623
+Advance for capital expenditure - 18,207
+Long-term deposits 12,209 12,143
+ 1,426,356 1,463,845
+Current Assets
+Inventories 7 297,598 388,069
+Trade debts 8 214,694 402,706
+Loans and advances 9 31,183 123,641
+Deposits, prepayments and other receivables 7,381 13,973
+Advance tax - net 10 158,000 138,581
+Cash and bank balances 11 20,278 35,513
+ 729,134 1,102,483
+Total assets 2,155,490 2,566,328
+
+SHARE CAPITAL AND RESERVES
+
+Share capital 12 381,489 346,809
+Revaluation surplus on operating fixed assets 13 138,582 144,962
+Unappropriated profits 14 284,558 415,651
+ 804,629 907,422
+LIABILITIES
+
+Non-Current Liabilities
+Long term loans 15 91,816 66,667
+Deferred grant 15 3,123 -
+Lease liabilities 16 195,660 200,636
+Employee benefits 17 104,884 126,996
+Deferred tax liabilities - net 18 129,878 163,992
+ 525,361 558,291
+Current Liabilities
+Trade and other payables 19 239,665 203,452
+Unclaimed dividend 2,719 2,527
+Short term borrowings 20 525,209 737,682
+Current portion of non-current liabilities 21 57,907 156,954
+ 825,500 1,100,615
+
+Total equity and liabilities 2,155,490 2,566,328
+
+CONTINGENCIES AND COMMITMENTS 22
+
+The annexed notes 1 to 43 form an integral part of these financial statements.
+
+
+
+ __________________ __________________ _______________
+ Chief Executive Director Chief Financial
+ Officer Officer
+----
+Ecopack Limited
+Notes to the Financial Statements
+For the year ended 30 June 2020
+
+1. STATUS AND NATURE OF BUSINESS
+
+ Ecopack Limited (the Company) is a limited liability Company incorporated in Pakistan under repealed
+ Companies Ordinance 1984 (Currently Companies Act 2017) and is listed on Pakistan Stock Exchange
+ Limited. The registered office and manufacturing facility of the Company is located at Hattar Industrial
+ Estate, Khyber Pakhtunkhwa. The principal business activity of the Company is manufacturing and sale
+ of Polyethylene Terephthalate (PET) bottles and preforms for the market of Beverages and other liquid
+ packaging industry.
+ Geographical location and address of business unit / plant:
+
+ Location Address Purpose
+ Hattar Plot - 112,113, Phase V, Hattar Industrial Estate,
+ Hattar, KPK Registered office and factory
+ Rawalpindi 19, Citi villas Near High Court Road Head Office
+ Lahore 5, 1st Floor Al Hafeez View Gulberg III Sales & Marketing
+ Karachi Suite # 306, 3rd Floor, Clifton Diamond, Administration Office
+ Block - 4, Clifton
+
+1.1 The reported loss for the year amounting to Rs. 144.8 million has impelled the Management to evaluate
+ Company’s ability to continue as Going Concern. Considering various internal and external risk factors
+ e.g. market conditions, inflation, future demand and growth, future cash flows, profitability ratios etc. it
+ has been concluded that despite of difficult economic and market conditions there is no material
+ uncertainty about the Company's ability to continue as a going concern
+
+
+2. BASIS OF PREPARATION
+
+2.1 Statement of compliance
+
+ These financial statements have been prepared in accordance with the accounting and reporting
+ standards as applicable in Pakistan. The accounting and reporting standards comprise of:
+
+ - International Financial Reporting Standards (IFRS Standards) issued by the International
+ Accounting Standards Board (IASB) as are notified under the Companies Act, 2017 (the Act), and
+
+ - provisions of and directives issued under the Companies Act, 2017.
+ Where provisions of and directives issued under the Companies Act, 2017 differ from the IFRS
+ Standards, the provisions of and directives issued under the Companies Act, 2017 have been followed.
+
+2.2 Basis of measurement
+
+ These financial statements have been prepared under the historical cost convention except for following
+ items, which are measured on an alternative basis on each reporting date.
+
+ Items Measurement basis
+ Liabilities for cash-settled share-based
+ payment arrangements Fair value
+ Net defined benefit liability Present value of the defined benefit obligation
+ Operating fixed assets Revalued amount (land, building and owned
+ machinery)
+----
+Ecopack Limited
+Notes to the Financial Statements
+For the year ended 30 June 2020
+
+
+4.4.1 Stores, spares and loose tools
+ Stores, spares and loose tools excluding items in transit are valued at lower of weighted average cost
+ and net realizable value. Provision is made for slow moving and obsolete items. Items in transit are
+ valued at cost comprising invoice values plus other charges incurred thereon accumulated to the date of
+ statement of financial position.
+ Net realizable value signifies the estimated selling price in the ordinary course of business, less the
+ estimated costs necessary to make the sale.
+
+ Provisions are made in the financial statements for obsolete and slow moving inventory based on
+ management's best estimate regarding their future usability.
+
+4.4.2 Stock-in-trade
+
+ Raw materials and packing materials are valued at weighted average cost and finished goods are
+ valued at lower of weighted average cost and net realizable value. Raw material and packing material in
+ transit are valued at invoice value plus other charges paid thereon.
+
+ Work-in-process is valued at weighted average cost of raw materials including a proportionate of
+ manufacturing overheads. Cost of finished goods includes an appropriate share of production
+ overheads based on normal operating capacity.
+ Net realizable value signifies the estimated selling price in the ordinary course of business, less the
+ estimated costs of completion and the estimated costs necessary to be incurred to make the sale.
+
+ Provisions are made in the financial statements for obsolete and slow moving inventory based on
+ management's best estimate regarding there future usability.
+
+4.5 Financial Instruments
+
+ i) Recognition and initial measurement
+
+ Trade receivables are initially recognized when they are originated. All other financial assets and
+ financial liabilities are initially recognized when the Company becomes a party to the contractual
+ provisions of the instrument.
+
+ A financial asset (unless it is a trade receivable without a significant financing component) or financial
+ liability is initially measured at fair value plus, for an item not at FVTPL, transaction costs that are directly
+ attributable to its acquisition or issue. A trade receivable without a significant financing component is
+ initially measured at the transaction price.
+
+ ii) Classification and subsequent measurement
+
+ Financial assets
+
+ On initial recognition, a financial asset is classified as measured at: amortized cost; FVOCI – debt
+ investment; FVOCI – equity investment; or FVTPL.
+ Financial assets are not reclassified subsequent to their initial recognition unless the Company changes
+ its business model for managing financial assets, in which case all affected financial assets are
+ reclassified on the first day of the first reporting period following the change in the business model.
+
+ A financial asset is measured at amortized cost if it meets both of the following conditions and is not
+ designated as at FVTPL:
+----
+Ecopack Limited
+Notes to the Financial Statements
+For the year ended 30 June 2020
+
+
+
+ 2020 2019
+ Note ------- Rupees in '000 -------
+
+17.1 Staff retirement gratuity - net
+
+ Present value of defined benefit obligation 17.1.4 133,820 125,695
+ Fair value of plan assets 17.1.2 (30,115) -
+ 103,705 125,695
+
+17.1.1 Movement in the net assets / (liability) recognised in
+ the statement of financial position
+
+ Balance as at 01 July 125,695 106,325
+ Expense recognized in statement of profit or loss 17.1.5 27,535 19,891
+ Contributions to fund (31,002) (950)
+ Benefits directly paid to employees by the Company (3,413) -
+ Remeasurements chargeable in other comprehensive income (15,110) 429
+ Balance as at 30 June 103,705 125,695
+
+17.1.2 Movement in the fair value of plan assets
+
+ Balance at 1 July - -
+ Contributions during the year 31,002 -
+ Return on plan assets 2,151 -
+ Benefits paid (892) -
+ Actuarial loss on plan assets (2,146) -
+ Balance at 30 June 30,115 -
+
+ 2020 2019 2020 2019
+ --- Percentage --- ------- Rupees in '000 -------
+17.1.3 Fair value of plan assets
+
+ Mutual funds 99.94% - 30,098 -
+ Cash / Others 0.06% - 17 -
+ 100.00% 30,115 -
+
+17.1.4 Movement in the present value of defined benefit obligation:
+
+ Present value of defined benefit obligation as at 01 July 125,695 106,325
+ Current service cost 12,086 10,368
+ Interest cost on defined benefit obligation 17,600 9,523
+ Benefits paid (4,305) (950)
+ Remeasurements chargeable in other comprehensive income (17,256) 429
+ Present value of defined benefit obligation as at 30 June 133,820 125,695
+
+17.1.5 Expense recognized in statement of profit or
+ loss is as follows:
+
+ Current service cost 12,086 10,368
+ Interest cost on defined benefit obligation 17,600 9,523
+ Return on plan assets (2,151) -
+ 27,535 19,891
+----
+Ecopack Limited
+Notes to the Financial Statements
+For the year ended 30 June 2020
+
+
+
+20.1 Short-term running finance and other facilities have been obtained from various commercial banks and
+ one Non-Banking Finance Company (NBFC) carrying mark-up ranging from 3 Months KIBOR plus 1.25%
+ to 2% (2019: 3 Months KIBOR plus 1.5% to 2%) per annum calculated on daily product basis.
+
+ These facilities are secured by first pari passu and ranking hypothecation charges of entire present and
+ future current assets, equitable mortgage of property of the Company and personal guarantee of one
+ original founder / sponsor Director of the Company.
+ 2020 2019
+ Note ------- Rupees in '000 -------
+21. CURRENT PORTION OF NON-CURRENT
+ LIABILITIES
+
+ Current portion of long term loans 15 12,979 70,333
+ Current portion of lease liabilities 16 40,220 79,694
+ Accrued markup on long term loans 2,589 2,719
+ Accrued markup on lease liabilities 2,119 4,208
+ 57,907 156,954
+
+22. CONTINGENCIES AND COMMITMENTS
+
+22.1 The Company has filed an appeal to 'Commissioner Inland Revenue Appeals - III, Regional Tax Office,
+ Rawalpindi', against the order passed by the 'Deputy Commissioner Inland Revenue, Audit-I, Zone-I,
+ Haripur' dated 20 May 2020 regarding admissibility of sales tax input amounting Rs. 35.9 million on
+ various products relating to tax year 2017. The Company has not recognized any provision in this respect
+ in these financial statements as in view of its Legal Advisor, the said case is likely to be decided in the
+ Company's favor on legal grounds that a similar case has already been decided in the Company’s favour
+ in recent past.
+22.2 The Company has filed an appeal to 'Collector (Appeals), Khyber-Pakhtunkhwa Regulatory Authority
+ (KPRA)' against the order of 'Additional Commissioner (Withholding)' dated 17 June 2020 regarding
+ sales tax amounting to Rs. 18.9 million, withheld on services relating to tax year 2019. The Company has
+ not recognized provision in this respect in these financial statements as in view of its Legal Advisor the
+ said case is likely to be decided in the Company's favor on legal grounds that the Company has duly
+ discharged its obligations as per sales tax withholding rules.
+
+22.3 Bank guarantees issued by two financial institutions of the Company amounting Rs. 9.15 million (2019:
+ 9.15 million) in favor of the Company's fuel and electricity suppliers.
+
+ 2020 2019
+ ------- Rupees in '000 -------
+23. SALES - Net
+
+ Sales
+ - PET Preforms 1,909,664 2,634,497
+ - PET Bottles 1,667,601 2,133,212
+ 3,577,265 4,767,709
+ Less: Sales tax
+ - PET Preforms (278,085) (380,406)
+ - PET Bottles (242,355) (309,749)
+ (520,440) (690,155)
+ - Sales returns and discounts (2,878) (2,681)
+ 3,053,947 4,074,873
+
+23.1 Revenue recognized during the period includes Rs. 3.8 million (2019: Rs. 3.1 million) which was shown
+ as advances from customers at the beginning of the period.
+----
+Ecopack Limited
+Notes to the Financial Statements
+For the year ended 30 June 2020
+
+
+
+30.3 Income tax assessments of the Company have been finalized up to and including tax year 2019. Tax
+ returns are deemed to be assessed under provisions of the Income Tax Ordinance, 2001 ("the
+ Ordinance"). However, the taxation authorities are empowered to reopen these assessments with five
+ years from the end of the financial year in which the returns have been filed.
+
+31. EARNINGS PER SHARE - BASIC AND DILUTED
+ 2020 2019
+
+31.1 Basic
+
+ (Loss) / profit after taxation (Rupees in '000') (103,700) 74,811
+
+ Weighted average number of ordinary shares 38,148,947 38,148,947
+
+ (Loss) / earnings per share - basic (Rupees) (2.72) 1.96
+
+31.2 The number of shares for the prior period has also been adjusted for the effect of bonus shares issued
+ during the current year.
+
+31.3 Diluted
+
+ There is no dilution effect on the basic earnings per share of the Company as the Company has no
+ convertible potential dilutive instruments outstanding as on 30 June 2020, which would have effect on the
+ basic EPS, if the option to convert would have been exercised.
+
+ 2020 2019
+ Note ------- Rupees in '000 -------
+32. CASH AND CASH EQUIVALENTS
+
+ Cash and bank balances 11 20,278 35,513
+ Short-term running finance 20 (40,371) (13,365)
+ (20,093) 22,148
+
+33. REMUNERATION OF CHIEF EXECUTIVE OFFICER, DIRECTORS AND EXECUTIVES
+
+ The aggregate amount charged in the financial statements for remuneration, including certain benefits to
+ Directors, Chief Executive Officer and Executives of the Company are as follows:
+
+ 2020
+ Chief Executive Executives Total
+ Executive Director
+ Officer
+ ----------------------------- Rupees in '000 -----------------------------
+
+ Managerial remuneration 19,984 - 25,070 45,054
+ Provision for shared based payment (122) - - (122)
+ Employee benefits 2,226 - 15,408 17,634
+ 22,088 - 40,478 62,566
+
+ Number of persons 1 - 10
+----
+Ecopack Limited
+Notes to the Financial Statements
+For the year ended 30 June 2020
+
+ 2019
+ Chief Executive Executives Total
+ Executive Director
+ Officer
+ ----------------------------- Rupees in '000 -----------------------------
+
+ Managerial remuneration 20,925 1,500 23,353 45,778
+ Provision for shared-based payment 1,301 - - 1,301
+ Cash bonus 3,000 - - 3,000
+ Employee benefits 2,595 - 15,590 18,185
+ 27,821 1,500 38,943 68,264
+
+ Number of persons 1 1 9
+33.1 In addition to the above, the Chief Executive Officer and some of the executives have been provided with
+ free use of the Company maintained cars. Charge for the year in respect of staff retirement benefit
+ gratuity is determined on basis of actuarial valuation.
+
+34. PROVIDENT FUND
+ The investments in collective investment scheme out of provident fund have been made in accordance
+ with the provision of Section 218 of the Companies Act, 2017 and the regulations formulated for this
+ purpose.
+ 2020 2019
+35. NUMBER OF EMPLOYEES ------- Number -------
+
+ Number of employees as at 30 June 247 280
+
+ Average number of employees during the year 264 277
+
+36. TRANSACTIONS AND BALANCES WITH RELATED PARTIES
+
+ Related parties comprise of directors, key management personnel, entities over which the directors are
+ able to exercise influence, employees' provident fund and gratuity fund. Balances with related parties
+ have been disclosed in note 12, 17 and 19 and 20.1 to the financial statements. Transactions with related
+ parties during the year are as follows:
+ 2020 2019
+ ------- Rupees in '000 -------
+
+ Cash dividend to Non-Executive Directors 2,117 5,088
+
+ Meeting fee paid to Non-Executive Directors 5,850 5,475
+
+ Remuneration including benefits and perquisites of key management
+ personnel 46,784 56,750
+
+ Cash dividend to Executive Directors 2,974 5,207
+
+ Contribution to employees' provident fund 7,754 7,465
+
+ Payment towards employees' gratuity fund 31,002 -
+----
+Ecopack Limited
+Notes to the Financial Statements
+For the year ended 30 June 2020
+
+
+ Following are the related parties with whom the Company had entered into transactions during the year:
+
+
+ Aggregate
+ Number of
+ Bonus %age
+ shares held in
+ Related Party Basis of relationship shares shareholding
+ the Company
+ issued in the
+ (Closing)
+ Company
+ Mr. Amar Zafar Khan Chairman of the Board 74 818 0.002%
+ Mr. Hussain Jamil Chief Executive Officer 596,289 6,559,182 17.194%
+ Mr. Ahsan Jamil Non-Executive Director 390,737 163,107 0.428%
+ Mr. Shahan Jamil Non-Executive Director 74 818 0.002%
+ Mr. Ali Jamil Non-Executive Director 2,562 28,177 0.074%
+ Mr. Asad Ali Sheikh Non-Executive Director 74 818 0.002%
+ Ms. Sonya Jamil Non-Executive Director 1 514 0.001%
+ Mr. Mohammad Raza Chinoy Key Management
+ Personnel - - 0.00%
+ Mr. Muhammad Ali Adil Key Management
+ Personnel - - 0.00%
+ Mr. Zameer-ul-Hassan Key Management
+ Personnel - - 0.00%
+ Employees' Provident Fund Employees' Post N/A N/A N/A
+ Employees' Gratuity Fund Employment benefit N/A N/A N/A
+
+37. SEGMENT REPORTING
+
+37.1 Description of operating segments
+
+ Business segments are determined based on the Company's management and internal reporting
+ structure. The Company has two operating segments which are also the reporting segments i.e.,
+ injection and blowing.
+
+ Reportable
+ Operations
+ segments
+
+ Injection Engaged in buying PET Resin and other raw materials for the purpose of production of
+ PET preforms (finished product of this segment) which is used as a raw material in
+ Blowing segment for manufacturing of PET bottles.
+
+ Blowing Engaged in using PET preforms produced by the Injection segment, purchasing PET
+ preforms and other raw materials from external suppliers for the purpose of production
+ of PET bottles (finished product of this segment).
+
+ The Company’s Chief Executive officer reviews the internal management reports of each segment at
+ least quarterly.
+----
+Ecopack Limited
+Notes to the Financial Statements
+For the year ended 30 June 2020
+
+38. FINANCIAL INSTRUMENTS – FAIR VALUES AND RISK MANAGEMENT
+
+38.1 Classification and fair values
+
+ Fair value is the amount that would be received on sale of an asset or paid on transfer of a liability in an orderly transaction between
+ market participants at the measurement date. Consequently, differences can arise between carrying values and fair value estimates.
+ Underlying definition of fair value is the presumption that the Company is a going concern without any intention or requirement to
+ curtail materially the scale of its operations or to undertake a transaction on adverse terms.
+
+ IFRS 13 'Fair Value Measurements' requires the Company to classify fair value measurements using a fair value hierarchy that
+ reflects the significance of the inputs used in making the measurements. The fair value hierarchy has the following levels:
+
+ - Quoted prices (unadjusted) in active markets for identical assets or liabilities (level 1).
+ - Inputs other than quoted prices included within level 1 that are observable for the asset or liability, either directly (that
+ is, as prices) or indirectly (that is, derived from prices) (level 2).
+ - Inputs for the asset or liability that are not based on observable market data (that is, unobservable inputs) (level 3).
+
+ Carrying amount Fair value
+ Amortized FVTPL Total Level 1 Level 2 Level 3 Total
+ Cost
+ Note -------------------------------- Rs. in '000 --------------------------------
+ For the year ended 30 June 2020
+
+ Financial assets measured at fair value
+ Long-term deposits - 12,209 12,209 - - 12,209 12,209
+ Short-term deposits - 3,027 3,027 - - 3,027 3,027
+
+ Financial assets not measured at fair value
+ Trade debts - net of allowance for impairment 8 214,694 - 214,694 - - - -
+ Cash and bank balances 11 20,278 - 20,278 - - - -
+ 234,972 15,236 250,208 - - 15,236 15,236
+
+ Financial liabilities not measured
+ at fair value
+ Long-term loans (including current portion) 15 104,795 - 104,795 - - - -
+ Lease liabilities (including current portion) 16 235,880 - 235,880 - - - -
+ Trade creditors and bills payable 19 160,753 - 160,753 - - - -
+ Accrued and other liabilities 19 47,379 - 47,379 - - - -
+ Short-term borrowings 20 525,209 - 525,209 - - - -
+ 1,074,016 - 1,074,016 - - - -
+
+ For the year ended 30 June 2019
+
+ Financial assets measured at fair value
+ Long-term deposits - 12,143 12,143 - - 12,143 12,143
+ Short-term deposits - 4,412 4,412 - - 4,412 4,412
+
+ Financial assets not measured at fair value
+ Trade debts - net of impairment loss 8 402,706 - 402,706 - - - -
+ Cash and bank balances 11 35,513 - 35,513 - - - -
+ 438,219 16,555 454,774 - - 16,555 16,555
+
+ Financial liabilities not measured
+ at fair value
+ Long-term loans (including current portion) 15 137,000 - 137,000 - - - -
+ Liabilities against assets subject to
+ finance lease (including current portion) 16 280,330 - 280,330 - - - -
+ Trade creditors and bills payable 19 132,214 - 132,214 - - - -
+ Accrued and other liabilities 19 43,575 - 43,575 - - - -
+ Short-term borrowings 20 737,682 - 737,682 - - - -
+ 1,330,801 - 1,330,801 - - - -
+----
+Ecopack Limited
+Notes to the Financial Statements
+For the year ended 30 June 2020
+
+38.2.3 Liquidity risk
+
+ Liquidity risk is the risk that the Company will encounter difficulty in meeting the obligations associated with its financial
+ liabilities that are settled by delivering cash or another financial asset. The Company’s approach to managing liquidity is to
+ ensure, as far as possible, that it will have sufficient liquidity to meet its liabilities when they are due, under both normal and
+ stressed conditions, without incurring unacceptable losses or risking damage to the Company’s reputation. Beyond
+ effective working capital and cash management, the Company mitigates liquidity risk by arranging short-term financing
+ from highly rated financial institutions.
+
+ The Company aims to maintain the level of its cash and cash equivalents at an amount in excess of expected cash
+ outflows on financial liabilities. The maturity profile of the Company’s financial liabilities based on the contractual amounts
+ are as follows:
+
+ 2020
+ Carrying Contractual Up to one One to Two to five Five years
+ amount cash flows year two years years onwards
+ Note ----------------------------------- Rupees '000 -----------------------------------
+
+ Short-term borrowings 20 525,209 525,209 525,209 - - -
+ Long-term loans - secured
+ (including current portion) 15 104,795 130,302 21,342 40,290 64,611 4,059
+ Lease liabilities
+ (including current portion) 16 235,880 275,050 60,135 102,300 112,615 -
+ Trade and other payables 19 187,575 187,575 187,575 - - -
+ 1,053,459 1,118,136 794,261 142,590 177,226 4,059
+
+ 2019
+ Carrying Contractual Up to one One to two Two to five Five years
+ amount cash flows year years years onward
+ ----------------------------------- Rupees '000 -----------------------------------
+ Short-term borrowings 20 737,682 737,682 737,682 - - -
+ Long-term loans - secured
+ (including current portion) 15 137,000 162,884 80,793 24,976 57,115 -
+ Liabilities against assets
+ subject to finance lease
+ (including current portion) 16 280,330 339,142 115,777 96,687 242,455 -
+ Trade and other payables 19 175,789 175,789 175,789 - - -
+ 1,330,801 1,415,497 1,110,041 121,663 299,570 -
+
+ It is not expected that the cash flows included in the maturity analysis could occur significantly earlier or at significantly
+ different amounts.
+
+ The contractual cash flows relating to long term borrowings have been determined on the basis of expected mark-up rates.
+ The mark-up rates have been disclosed in note 15 & 16.2 to these financial statements.
+
+
+38.3 Capital risk management
+
+ The Company’s objectives when managing capital are to safeguard the Company’s ability to continue as a going concern
+ in order to provide returns for shareholders and benefits for other stakeholders and to maintain an optimal capital structure.
+
+
+ In order to maintain or adjust the capital structure, the Company may adjust the amount of dividends paid to shareholders,
+ return on capital to shareholders or issue new shares or sell assets to reduce debt.
+
+ Consistent with others in the industry, the Company manages its capital risk by monitoring its debt levels and liquid assets
+ and keeping in view future investment requirements and expectation of the shareholders. Debt is calculated as total
+ borrowings ('long term financing' and 'short term borrowings' as shown in the balance sheet). Total capital comprises
+ shareholders’ equity and surplus on revaluation of fixed assets as shown on the face of the statement of financial position.
+
+
+ There were no changes to the Company’s approach to capital management during the year and the Company is not
+ subject to externally imposed capital requirements.
+----
+Ecopack Limited
+Notes to the Financial Statements
+For the year ended 30 June 2020
+
+
+ 2020 2019
+ Note
+40. PLANT CAPACITY AND ACTUAL PRODUCTION
+
+ Blowing
+ Capacity - no. of bottles (in '000) 327,144 304,200
+ Production - no. of bottles (in '000) 40.1 134,505 176,535
+ Utilization 41% 58%
+
+ Injection
+ Capacity - no. of preforms (in '000) 728,864 796,733
+ Production - no. of preforms (in '000) 40.1 376,837 467,866
+ Utilization 52% 59%
+
+40.1 The reason of shortfall is due to the demand and supply situation of the market and effects of the
+ COVID-19 on overall economy.
+
+41. COMPARATIVE FIGURES
+
+41.1 Reclassifications
+ Statement of Profit or Loss
+ For better presentation, following reclassifications have been made within line items of "Cost of sales"
+ and "Administrative expenses".
+
+ 30 June 2019
+ As Effect of Balance after
+ previously reclassification reclassification
+ reported
+ ---------- Rupees in '000 ----------
+
+ Cost of sales
+ Salaries, wages and other benefits 206,983 (10,572) 196,411
+ Safety and security - (Insurance) 5,471 9,492 14,963
+ Staff welfare expenses 3,220 1,080 4,300
+
+ Administrative expenses
+ Salaries and benefits 58,520 (570) 57,950
+ Safety and security - (Insurance) 61 570 631
+
+ Statement of Financial Position
+ For better presentation, following presentational changes have been incorporated in the comparative
+ Statement of Financial Position.
+ 30 June 2019
+ As Effect of Balance after
+ previously reclassification reclassification
+ reported
+ ---------- Rupees in '000 ----------
+ Stores, spares and loose tools 63,239 (63,239) -
+ Stock in trade 324,830 (324,830) -
+ Inventories - 388,069 388,069
+ Deferred liabilities 289,687 (289,687) -
+ Employee benefits - 126,996 126,996
+ Deferred tax liabilities - 163,992 163,992
+ Long term liabilities 67,968 (67,968) -
+ Long term loans - 66,667 66,667
+ Operating fixed assets
+ Net book value of plant and machinery 818,163 (50,439) 767,724
+ Net book value of factory equipment 63,013 50,439 113,452

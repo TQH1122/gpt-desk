@@ -1,0 +1,770 @@
+Label: N17-007
+Company: Leiner Pak Gelatine Limited
+Report year (YEAR): 2026
+
+2025-2026
+
+STATEMENT OF FINANCIAL POSITION
+AS AT JUNE 30, 2026
+
+ Note 30 June 2026 30 June 2025
+ ---------------Rupees in thousand-----------------
+
+EQUITY AND LIABILITIES
+
+Share capital and reserves
+
+Share capital 6 75,000 75,000
+Revenue Reserve:
+Unappropriated proﬁt 174,315 174,022
+Capital Reserve:
+Surplus on revaluation of property, plant
+and equipment 7 780,709 780,709
+Sponsor’s Loan – Related Party 8 82,500 82,500
+ 1,112,524 1,112,231
+
+Non-current liabilities
+
+Deferred taxation 10 - 3,946
+Lease liabilities 9 4,036 2,234
+ 4,036 6,180
+
+Current liabilities
+
+Trade and other payables 11 905,233 643,052
+Unclaimed dividend 771 771
+Mark-up accrued 12 12,226 10,447
+Short term borrowings 13 493,539 415,171
+Current portion of lease liabilities 9 5,760 4,653
+ 1,417,529 1,074,094
+Contingencies and commitments 14 - -
+ 2,534,089 2,192,505
+
+ASSETS
+
+Non-current assets
+
+Property, plant and equipment 15 991,795 979,567
+Intangible assets 16 - -
+Long term deposits 17 1 1,561
+Deferred taxation 10 11,687 -
+ 1,003,483 981,128
+Current assets
+
+Stores, spare parts and loose tools 18 91,969 24,351
+Stock-in-trade 19 874,544 906,470
+Trade debts 20 272,781 138,978
+Advances 21 179,819 62,395
+Trade deposits and short term prepayments 22 3,524 3,245
+Other receivables 23 7,346 8,602
+Advance tax- net 24 89,103 56,899
+Cash and bank balances 25 11,520 10,437
+ 1,530,606 1,211,377
+
+ 2,534,089 2,192,505
+
+
+The annexed notes 1 to 48 form an integral part of these ﬁnancial statements.
+
+
+
+ KH. IMTIAZ AHMED ABRAR AHMED KH. MUHAMMAD JAVAID
+LAHORE Chief Executive Officer Director Chief Financial Officer
+Dated: October 07, 2026 & Managing Director
+
+
+ 46
+----
+2025-2026
+NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2026
+
+
+
+ 6 SHARE CAPITAL 30 June 2026 30 June 2025
+ ---------------Rupees in thousand-----------------
+ Authorised share capital
+ 10,000,000 (June 30, 2025: 10,000,000) ordinary shares 100,000 100,000
+ of Rupees 10 each
+ Issued, subscribed and paid-up share capital
+ 7,500,000 (June 30, 2025: 7,500,000) ordinary shares
+ of Rupees 10 each issued as fully paid in cash 75,000 75,000
+ 75,000 75,000
+ 6.1 Ordinary shares of the Company held by associated undertaking as at year end are as follows:
+ 30 June 2026 30 June 2025
+ -----------(Number of shares)------------
+ INA Securities (Private) Limited 654,566 647,066
+ 654,566 647,066
+
+ 6.2 All ordinary shares rank equally with regard to the Company's residual assets. Holders of these shares are entitled to dividends and are entitled
+ to one vote per share at general meetings of the Company.
+
+
+
+ 7 SURPLUS ON REVALUATION OF PROPERTY, PLANT AND EQUIPMENT 30 June 2026 30 June 2025
+ ---------------Rupees in thousand-----------------
+ Revaluation surplus -note- 7.1 780,709 780,709
+ 7.1 Revaluation surplus
+ Revaluation surplus relating to revaluation carried out at June 30, 1990 8,873 8,873
+ Revaluation surplus relating to revaluation carried out at June 09, 2008 69,325 69,325
+ Revaluation surplus relating to revaluation carried out at April 05, 2012 85,936 85,936
+ Revaluation surplus relating to revaluation carried out at April 26, 2016 114,780 114,780
+ Revaluation surplus relating to revaluation carried out at May 15, 2019 57,348 57,348
+ Revaluation surplus relating to revaluation carried out at May 12, 2022 229,392 229,392
+ Revaluation surplus relating to revaluation carried out at May 20, 2025 215,055 215,055
+ 780,709 780,709
+
+ 7.2 The Company had revalued its freehold land on June 30, 1990, June 09, 2008, April 05, 2012, April 26, 2016, May 15, 2019, May 12, 2022 and
+ May 20, 2025. The revaluation was carried out by independent valuers Mr. Anwar ul Haq in 1990 and M/S Hamid Mukhtar & Co. (Pvt) Ltd. in
+ 2008, 2012, 2016, 2019, 2022 and 2025 respectively to replace the carrying amount of land with local market values. The following aggregated
+ net appraisal surplus arisen on the revaluation on June 30, 1990, June 09, 2008, April 05, 2012, April 26, 2016 , May 15, 2019, May 12, 2022
+ and May 20, 2025 was credited to surplus on revaluation of property, plant and equipment.
+ Surplus on
+ Book value Re-valued amount
+ revaluation
+ ---------------Rupees in thousand-----------------
+ Free hold land 7,826 788,535 780,709
+ 7,826 788,535 780,709
+
+ 7.3 Since the revaluation relate to freehold land which is a non-depreciable asset, no deferred tax liability arises on revaluation. In the absence of
+ depreciable amount, no incremental depreciation net off deferred tax transferred to unappropriated profit nor any disclosure regarding these have
+ been made in the above note.
+
+ 7.4 The revaluation on freeholdland is a capital reserve and is not available for distribution to the shareholders of the Company in accordance with
+ section 241 of the Companies Act, 2017.
+
+ 30 June 2026 30 June 2025
+ ---------------Rupees in thousand-----------------
+
+ 8 SPONSOR’S LOAN – RELATED PARTY 82,500 82,500
+
+ This represents a loan received from the Chief Executive of the Company to meet the working capital requirements. This loan is unsecured,
+ interest free and repayable at the discretion of the Company. In the light of guidance provided in the T echnical Release – 32 (Accounting
+ Directors’ Loan) issued by the Institute of Chartered Accountants of Pakistan, this loan has been classiﬁed as part of equity.
+
+
+
+ 30 June 2026 30 June 2025
+ 9 LEASE LIABILITIES ---------------Rupees in thousand-----------------
+
+
+ Present value of minimum lease payments 9,796 6,887
+ Less: current portion presented under current liabilities -note- 9.3 5,760 4,653
+ 4,036 2,234
+
+ 9.1 Reconciliation of lease liabilities
+
+ Opening Balance 6,887 13,602
+ Add:
+ Addition during the year 10,753 -
+ Interest on lease liabilities for the year -note- 32 1,409 1,434
+ 12,162 1,434
+ Less:
+ payments / adjustments during the year 9,253 8,149
+ 9,253 8,149
+
+ Closing balance 9,796 6,887
+
+
+ 9.2 Where the implicit rate is available in the lease contract, that has been used which is 3 months KIBOR plus 1.75 % per annum (June 30, 2025: 3
+ months KIBOR plus 1.75 % per annum) in case of vehicles leased from Bank Al-Habib Limited. In case of Right-of-use-asset for the ofﬁce
+ building, the Company’s incremental borrowing rate i.e. 12.89% (June 30, 2025: 18.07%) is used.
+
+ 57
+----
+2025-2026
+NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2026
+
+
+
+ 9.3 Future minimum payments and their present values are regrouped as under:
+
+
+
+
+ 2026 2025
+
+ More than one year More than one year
+ Over one year but less than ﬁve Over one year but less than ﬁve
+ years years
+ ---------------Rupees in thousand-----------------
+
+ T otal minimum lease payments 6,600 4,340 4,919 2,255
+ Less : Finance charges (839) (304) (266) (21)
+ Present value of minimum lease payments 5,760 4,036 4,653 2,234
+
+
+
+ 30 June 2026 30 June 2025
+ 10 DEFERRED TAXATION ---------------Rupees in thousand-----------------
+
+ Deferred tax on temporary differences comprises of :
+ Taxable temporary differences
+ Accelerated tax depreciation 21,244 21,819
+ Right-of-use assets 2,800 1,905
+ 24,044 23,724
+ Deductible temporary differences
+ Minimum tax credits 23,835 9,730
+ Lease liabilities 2,841 1,997
+ Other 9,055 8,051
+ (11,687) 3,946
+
+ Opening Balance as at July 1 3,946 15,738
+ Add: Credited to proﬁt or loss -note- 33.2 (15,633) (11,793)
+ Closing Balance as at June 30 (11,687) 3,946
+
+
+
+ 30 June 2026 30 June 2025
+ 11 TRADE AND OTHER PAYABLES ---------------Rupees in thousand-----------------
+ Creditors 323,478 332,699
+ Accrued liabilities -note- 11.1 90,997 74,777
+ Contract liabilities -note- 11.2 456,393 204,056
+ Payable to provident fund -note- 42.3 768 730
+ Other payables 464 395
+ Income tax withheld payable 1,910 2,633
+ Workers' Proﬁt Participation Fund -note- 11.3 22,196 19,060
+ Workers' Welfare Fund 9,027 8,703
+ 905,233 643,052
+
+
+ 11.1 This includes salaries payable to Kh. Imtiaz Ahmed - Chief Executive and Abrar Ahmad Kh.- Executive Director as at June 30, 2026 of Rupees.
+ 6.243 million (June 30, 2025: Rupees. 5.014 million) and Rupees.7.858 million (June 30, 2025: Rupees. 7.70 million) respectively.
+
+
+ 11.2 Contract liabilities represent unsecured advances from customers for the supply of goods by the Company during the period of one year from the
+ reporting date. Such advances as at June 30, 2025 amounting to Rupees. 81.079 million have been recognized as revenue for the year ended
+ June 30, 2026. It also includes advance of Rupees. 122.976 million (June 30, 2025: Rupees.122.976 million) received from Leiner Gelatine SDN.
+ BHD. Malaysia - Related party, for supply of gelatine manufacturing machinery and equipment. Further, an advance of Rupees.150.205 million
+ has been received from Leiner Gelatine SDN. BHD., Malaysia, against the supply of goods.
+ 30 June 2026 30 June 2025
+ ---------------Rupees in thousand-----------------
+ 11.3 Workers' Proﬁt Participation Fund (WPPF)
+ Balance at the beginning of the year 19,060 17,516
+ Interest on funds utilized in Company's
+ business -note- 32 2,584 3,198
+ Allocation/ expense for the year -note- 31, 35 613 2,206
+ 22,257 22,920
+ Less: Paid during the year 61 3,860
+ Balance at the end of the year 22,196 19,060
+
+ Interest is paid at prescribed rate under the Punjab Companies Profits (Workers' Participation) Act, 2021 on funds utilized by the Company till the
+ date of allocation to workers.
+
+ 12 MARK-UP ACCRUED 30 June 2026 30 June 2025
+ ---------------Rupees in thousand-----------------
+
+ On borrowings from banking companies - secured
+
+ Short term borrowings 12,226 10,447
+ 12,226 10,447
+
+
+
+
+ 58
+----
+2025-2026
+NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2026
+
+
+ 13 SHORT TERM BORROWINGS
+
+ From banking companies - secured
+ 30 June 2026 30 June 2025
+ ---------------Rupees in thousand-----------------
+
+ Export Renance
+ Bank Al-Habib Limited -note- 13.1, 13.5 225,000 224,990
+
+ Export Refinance
+ Habib Bank Limited -note- 13.2, 13.6 99,900 99,800
+
+ Istisna cum wakala
+ Meezan Bank Limited -note- 13.4, 13.7 49,799 -
+
+ Running finance
+ Bank Al-Habib Limited -note- 13.3, 13.5 34,944 34,365
+
+ 409,643 359,155
+
+ From related parties - unsecured
+
+ Loans from director and close relatives thereof -note- 13.10 83,896 56,016
+ 493,539 415,171
+
+
+ 13.1 The Company has finance against packing credit (FAPC) facility having sanctioned limit of Rupees 225 million (June 30, 2025: Rupees 275
+ million) including one-off FAPC facility of Rupees nil (June 30, 2025: Rupees 50 million) from Bank Al-Habib Limited. The rate of mark-up on this
+ facility is three months KIBOR plus 1.75% (June 30, 2025: three months KIBOR plus 1.75%) per annum .The principal is to be repaid through
+ own sources or on demand or upon realization of exports proceeds as per the tenor of respective bill but not later than 120 days from the draw
+ down date or on demand while mark-up is to be serviced upon adjustment of each loan or at the end of each calendar quarter whichever is
+ earlier. The facility is valid till February 07, 2027 with credit review on annual basis.
+
+ 13.2 The finance against packing credit (FAPC-Contract) facility having sanctioned limit of Rupees 100 million (June 30, 2025: Rupees 100 million)
+ has been obtained from Habib Bank Limited. The rate of mark-up on this facility is three months KIBOR plus 1.75% (June 30, 2025: three
+ months KIBOR plus 1.75%). The principal is to be repaid upon realization of the export proceeds as per the tenor of the respective export bill but
+ not later than 180 days while mark-up is to be paid on quarterly basis and/or at the time of maturity. The facility is valid till April 30, 2027.
+
+ 13.3 The running finance facility having sanctioned limit of Rupees 35 million (June 30, 2025: Rupees 35 million) has been obtained from Bank Al-
+ Habib Limited for working capital requirements. It carries mark-up at three months Avg. KIBOR plus 1.75% (June 30, 2025: three months Avg.
+ KIBOR plus 1.75%) per annum payable quarterly. The facility is valid till February 07, 2027 with credit review on annual basis.
+
+
+ 13.4 This represents Istisna facility aggregating to Rupees 100 million obtained during the period repayable with a maximum tenure of 180 days. The
+ amount utilized is to be repaid from the sale proceeds of the istisna goods or through own sources. Rate of profit applicable to istisna cum
+ wakala is 1 month/3 month/6 month KIBOR+1.5% per annum, Kibor may be used as per the tenor of the respective bill.The facility is valid till July
+ 31, 2026.
+
+ 13.5 The facilities mentioned in 13.1 and 13.3 are commonly secured against first parri passu charge of Rupees 365 million (June 30, 2025: Rupees
+ 365 million first charge over current assets) over current assets of the Company registered with SECP. Equitable mortgage supported by first
+ parri passu charge on fixed assets of Rupees 500 million (June 30, 2025: Rupees 450 million first charge on fixed assets) comprising land 90
+ Kanals & 08 Marlas, building, plant and machinery situated at 19 KM G.T. Road Kala Shah Kaku. Lien over export documents under letter of
+ credit and contract, shipping documents, accepted drafts, counter guarantee of the Company and personal guarantees of Directors /
+ Shareholders amounting to Rupees 300 million each (June 30, 2025: Rupees 300 million). The running finance facility at note 13.3 in addition to
+ securities aforesaid is also secured against pro note amounting to Rupees 71.750 million (June 30, 2025 : Rupees 71.750 million).
+
+ 13.6 The facility mentioned in 13.2 is commonly secured against parri passu charge of Rupees 134 million (June 30, 2025: Rupees 134 million) over
+ current assets of the Company registered with SECP.Parri passu charge of Rupees 134 million (June 30, 2025: Rupees 134 million) on fixed
+ assets, comprising land, building, plant and machinery. Personal guarantees of Directors/ shareholders. Lien on export documents under letter
+ of credit and contract.
+
+ 13.7 The facility mentioned in 13.4 is secured against ﬁrst parri passu charge of Rupees 134 million over Current and ﬁxed assets of the Company
+ with 25% margin registered over present & future ﬁxed assets of the Company.Personal guarantees of Directors/Shareholders. Corporate
+ guarantee of the Company.
+
+ 13.8 As at June 30, 2026, the Company has facilities from Bank Al-Habib Limited relating to import letters of credit (sight/ usance) amounting to
+ Rupees 5 million (June 30, 2025: Rupees 5 million). The Company also has letter of credit (sight) from Meezan Bank Limited amounting to
+ Rupees 30 million. Additionally, Company has letter of guarantee facility amounting to Rupees 15 million (June 30, 2025: Rupees 15 million) from
+ Bank Al-Habib Limited.
+
+
+ 13.9 The net aggregate short term borrowing facilities unavailed as at June 30, 2026 amounting to Rupees 50.357 million (June 30, 2025: Rupees
+ 50.845 million) and for letters of credit and bank guarantees amounting to Rupees 38.744 million (June 30, 2025: Rupees 8.744 million).
+
+
+ 13.10 The loans from Chief executive / Director (Khwaja Imtiaz Ahmed) and close relatives (Khwaja Ahmed Hassan) and (Khwaja Qasim Mahmood)
+ amounting to Rupees 18.461 million (June 30, 2025: Rupees 10.168 million) and Rupees 55.434 million (June 30, 2025: Rupees 45.848 million)
+ and Rupees 10 million (June 30, 2025: Rupees nil) respectively, are for working capital requirements. These loans are re-payable on demand
+ and non-interest bearing.
+
+
+ 14 CONTINGENCIES AND COMMITMENTS
+
+ 14.1 Contingencies
+
+ 14.1.1 The Pakistan Environmental Protection Agency has filed a complaint against the Company before the Enviro
+----
+NOTES TO THE FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED JUNE 30, 2026
+ 30 June 2026 30 June 2025
+ 15.3 The depreciation charged for the year has been allocated as follows: ---------------Rupees in thousand-----------------
+
+ Cost of sales -note- 27.3 16,340 14,864
+ Administrative expenses -note- 30 6,185 6,203
+ 22,525 21,067
+
+ 15.4 Plant and machinery, land and buildings are subject to ﬁrst parri passu charge and a equitable mortgage amounting to Rupees 634 million as on June 30, 2026 (June 30, 2025: Rupees 584 million). These charges are against diﬀerent ﬁnancing facilities obtained from various banks as disclosed in note 13 of the ﬁnancial statements.
+
+
+
+ 15.5 The Company has revalued its freehold land on June 30, 1990, June 9, 2008, April 05, 2012, April 26, 2016, May 15, 2019, May 12, 2022 and May 20, 2025. The revaluation was carried out by independent valuers Mr. Anwar ul Haq in 1990 and M/S Hamid Mukhtar & Co. (Pvt) Ltd. in 2008, 2012, 2016, 2019, 2022 and 2025 respectively
+ to replace the carrying amount of land with local market values. The following aggregated net appraisal surplus arisen on the revaluation on June 30, 1990, June 09, 2008, April 05, 2012, April 26, 2016, May 15, 2019, May 12, 2022 and May 20, 2025 was credited to surplus on revaluation of property, plant and equipment. The value has
+ been determined by an independent valuer M/s. Hamid Mukhtar & Co. (Pvt.) Ltd. ("the valuer") on May 20, 2025 on the basis of present market value keeping in view that the land is freehold and is used for the production and sale of Company's product . The revaluation has resulted in aggregate increase in value of freehold land by
+ Rupees 780.709 million as at June 30, 2025 which is included in book value of freehold land.
+
+ Had there been no revaluation, the cost of freehold land would have been as follows:
+ 30 June 2026 30 June 2025
+ ---------------Rupees in thousand-----------------
+ Cost 7,826 7,826
+ Accumulated
+ depreciation - -
+ Freehold land Net book value 7,826 7,826
+
+ 15.6 Forced sale value of the freehold land based on valuation conducted on May 20, 2025 was Rs. 630,828,000
+
+
+ 15.7 Particulars of immovable property (i.e. land and building) in the name of the Company are as follows:
+
+
+ Covered Area
+ Location Usage of immovable property Total Area (acres)
+ (sq.ft)
+
+
+ 19 Kilometer, Shahrah-e-Pakistan, Kala Shah Kaku, District Sheikhupura Manufacturing facility 14.337 159,391
+
+
+
+
+62
+ 15.8 Capital work in progress
+ 30 June 2026 30 June 2025
+ Plant and Building and
+ Total
+ Machinery Civil Works
+ ---------------Rupees in thousand-----------------
+ As at 01 July 9,171 2,978 12,149 13,854
+ Additions - 24,000 24,000 30,168
+ 9,171 26,978 36,149 44,022
+ Transfer to operating ﬁxed assets - - - (31,873)
+ As at 30 June 9,171 26,978 36,149 12,149
+
+
+ 16 INTANGIBLE ASSETS
+
+ COST AMORTISATION
+ Net book value as at 30
+ Additions / Annual Rate
+ PARTICULARS As at 30 June 2025 As at 30 June 2026 As at 30 June 2025 For the year As at 30 June 2026 June 2026
+ (Deletions)
+ ---------------Rupees in thousand-----------------
+
+ Computer software 70 - 70 70 - 70 - 20%
+
+ 30 June 2026 70 - 70 70 - 70 -
+
+ 30 June 2025 70 - 70 70 - 70 -
+
+
+ 16.1 The intangible asset has been fully amortized but still in active use of Company.
+ 2025-2026
+----
+2025-2026
+NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2026
+
+
+ 34 EARNINGS PER SHARE - BASIC AND DILUTED 30 June 2026 30 June 2025
+ ---------------Rupees in thousand-----------------
+
+ There was no dilutive effect on basic earnings per share
+ of the Company which is based on:
+
+ Profit after taxation attributable to ordinary 293 15,822
+ shareholders of the Company
+
+ Weighted average number of ordinary shares (No. of shares) 7,500 7,500
+ outstanding during the year
+
+ Earnings per share (Rupees) 0.04 2.11
+
+ 30 June 2026 30 June 2025
+ 35 CASH GENERATED FROM OPERATIONS ---------------Rupees in thousand-----------------
+
+ Profit before minimum tax and income tax 8,744 37,872
+
+ Adjustments for:
+ Depreciation -note- 15.3 22,525 21,067
+ Provision for employee retirement beneﬁts -note- 30.1,27.2 3,953 4,030
+ Finance cost -note- 32 56,522 73,428
+ Provision for Workers' Proﬁt Participation Fund -note- 11.3 613 2,206
+ Provision for Workers' Welfare Fund -note- 31 324 839
+ Reversal of provision of doubtful trade debt -note- 28 - (6,691)
+ Liabilities no longer required written back -note- 28 (19,854) (3,310)
+ 64,083 91,569
+ Operating proﬁt before changes in working capital 72,827 129,441
+
+ Changes in working capital
+
+ (Increase)/Decrease in current assets:
+
+ Stores, spare parts and loose tools (67,617) (9,496)
+ Stock-in-trade 31,926 86,806
+ Trade debts (133,803) (105,465)
+ Advances (117,425) (56,650)
+ Trade deposits and short term prepayments (263) (83)
+ Other receivables 1,257 10,909
+
+ Increase in current liabilities:
+
+ Trade and other payables 278,536 77,740
+ 65,438 133,202
+
+ 35.1 Reconciliation of movement of liabilities to cashﬂows arising from ﬁnancing activities
+
+
+
+ Net Increase
+ June 30, 2025 due to cash June 30, 2026
+ flows
+ ---------------------Rupees in thousand-----------------------
+ Short term ﬁnance - secured
+
+ Running Finance 34,365 579 34,944
+ Bank-Al-Habib Limited
+
+ Export Reﬁnance 99,800 100 99,900
+ Habib Bank Limited
+
+ Export Reﬁnance 224,990 10 225,000
+ Bank-Al-Habib Limited
+
+ Istisna cum wakala - 49,799 49,799
+ Meezan Bank Limited
+ 359,155 50,488 409,643
+ From related parties - unsecured
+
+ Loans from director and close relatives thereof 56,016 27,880 83,896
+
+ 415,171 78,368 493,539
+
+ Sponsor’s Loan – Related Party 82,500 - 82,500
+
+ 497,671 78,368 576,039
+
+
+
+ 68
+----
+2025-2026
+NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2026
+
+
+
+
+ 41 REMUNERATION OF CHIEF EXECUTIVE, DIRECTORS AND EXECUTIVES
+
+ Chief Executive Executive Director Executives
+
+ 30 June 2026 30 June 2025 30 June 2026 30 June 2025 30 June 2026 30 June 2025
+ --------Rupees in thousand-------- --------Rupees in thousand-------- --------Rupees in thousand--------
+
+ Managerial remuneration 2,568 2,568 1,860 1,860 29,880 27,814
+ Medical expense 562 309 223 690 169 273
+ Contribution to provident fund 121 121 88 88 919 885
+ 3,251 2,998 2,171 2,638 30,968 28,972
+ Number of persons 1 1 1 1 14 14
+
+ 41.1 In addition to above, the Chief Executive and the Executive Director are provided with free use of Company maintained cars.
+ 41.2 In addition to the above, aggregate amount charged in these financial statements in respect of Directors' fee and reimbursement of expenses to Non-Executive Directors amounted to Rs. 0.100 million
+ (2025: Rs. 0.352 million).
+
+ 42 TRANSACTIONS WITH RELATED PARTIES
+
+ The related parties comprise of associated Companies, directors of the Company and their close relatives, key management personnel and post employment contribution plan. The Company in the
+ normal course of business carries out transactions with various related parties. Detail of transactions with related parties with whom the Company had entered into transactions or have arrangements
+ / agreements in place are as follows:
+
+ 30 June 2026 30 June 2025
+ --------Rupees in thousand--------
+ 42.1 Nature of relation Nature of transaction
+
+ Associated Company
+ Advance from Leiner Gelatine SDN. BHD. for supply of gelatine 150,205 -
+ Advance from Leiner Gelatine SDN. BHD. for supply of gelatine machinery and equipments. - 122,976
+ Sale of finished goods - Leiner Gelatine SDN. BHD. 853,428 625,963
+
+ Short-term loan obtained from close relative - Khwaja Qasim Mehmood 30,000 -
+ Shareholder
+ Short-term loan repaid to close relative - Khwaja Qasim Mehmood 20,000 -
+
+ Short-term loan obtained from chief executive - Khwaja Imtiaz Ahmed 16,800 18,360
+ Short-term loan repaid to chief executive - Khwaja Imtiaz Ahmed 8,507 31,308
+ Key management personnel Short-term loan obtained from close reltaive - Khwaja Ahmed Hassan 44,985 25,530
+ Short-term loan repaid to close reltaive - Khwaja Ahmed Hassan 35,399 4,504
+ Managerial remuneration See note - 41
+
+
+ 42.2 Contribution to provident fund Contribution to provident fund trust 3,953 4,030
+
+ 42.3 The outstanding balances with above related parties are included in Equity (note 8) Sponsor's loan as at June 30, 2026 amount to Rs. 82.5 million (June 30, 2025: Rs. 82.5 million ), trade and other
+ payables (note 11) 'Payable to Provident fund', 'Contract Liability from Leiner Gelatine SDN.BHD. Malaysia' and 'Accrued liabilities' as at June 30, 2026 Rs. 0.768 million (June 30, 2025: Rs. 0.730
+ million), Rs.273.181 million (June 30, 2025:Rs. 122.976 million ) and Rs. 14.101 million (June 30, 2025: Rs.12.714 million) respectively, short term borrowings (note 13.10 “Short term borrowings
+ from related parties” as at June 30, 2026 Rs. 83.896 million (June 30, 2025: Rs. 56.016 million)) and trade Debts ( note 20.1 “Receivable from the associated Company, Leiner Gelatine SDN. BHD” as
+ at June 30, 2026 Rs. 236.732 million (June 30,2025: Rs. 125.701 million ))
+
+
+ 42.4 Following is the related party with whom the Company had entered into transactions or have arrangements/agreements in place.
+
+ Aggregate %
+ of
+ Country of
+ Company name Basis of relationship shareholding
+ incorporation
+ in the
+ Company
+
+ LEINER GELATINE SDN. BHD. Malaysia Associate N/A
+
+ INA SECURITIES (PRIVATE) LIMITED Pakistan Associate N/A
+
+
+
+
+ 74
+----
+2025-2026
+NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2026
+
+
+
+ 43 PROVIDENT FUND 30 June 2026 30 June 2025
+ --------Rupees in thousand--------
+
+ Size of the fund - total assets 263,685 222,517
+ Percentage of investment made 64.24% 63.50%
+ Fair value of investments 169,398 141,299
+ Cost of investments made 45,708 37,870
+
+ 43.1 Break up of investments in terms of amount and percentage of the size of the provident fund are as follows:
+
+ 2026 2025
+
+ Investment as Investment as
+ Investments Investments
+ % of size of the % of size of the
+ fund fund
+ Rupees in thousand Rupees in thousand
+
+ Unit Trust Schemes 76,833 29.14% 72,468 32.57%
+ Mutual Funds 2,528 0.96% 2,293 1.03%
+ Savings Schemes of Banks - 0.00% - 0.00%
+ Bank Deposits 20,229 7.67% 19,961 8.97%
+ Listed Securities 69,808 26.47% 46,577 20.93%
+ 169,398 64.24% 141,299 63.50%
+
+ 43.2 Based on the audited financial statements of the provident fund ('the Fund') as at June 30, 2026, investments in collective investment schemes, listed equity and listed debt securities out of the Funds
+ have been made in accordance with the provisions of section 218 of the Act and the conditions speciﬁed thereunder.
+
+ 44 PLANT CAPACITY AND ACTUAL PRODUCTION 30 June 2026 30 June 2025
+ ---------Metric Tons-------
+ Estimated plant capacity in metric tons
+
+ Gelatine (Blended / Unblended) 2,000 2,000
+ Di-Calcium Phosphate (DCP) 9,000 9,000
+
+ Actual production in metric tons
+
+ Gelatine (Blended / Unblended) 532 859
+ Ossein Dried 63.56 -
+ Di-Calcium Phosphate (DCP) 3,018 3,563
+
+ 44.1 The actual production was as per market demand. Under utilization is due to boom and bust of economy, energy crisis, and export of crushed bone out of Pakistan which has created difficulties in
+ procurement of raw materials.
+
+ 45 NUMBER OF EMPLOYEES 30 June 2026 30 June 2025
+ ---------Numbers--------
+ Number of employees as at June 30
+
+ Permanent 138 151
+ Contractual 53 43
+ 191 194
+
+ Average number of employees during the year
+
+ Permanent 144 157
+ Contractual 48 43
+ 192 200
+
+
+
+
+ 75
+----
+2025-2026
+ FORM 20
+ THE COMPANIES ACT, 2017
+ (Section 227(2)(f))
+ PATTERN OF SHAREHOLDING
+
+1.1 Name of the Company LEINER PAK GELATINE LIMITED
+
+2.1. Pattern of holding of the shares held by the shareholders as at 30-06-2026
+
+ ------Shareholdings------
+2.2 No. of Shareholders From To Total Shares Held
+
+ 417 1 100 16,920
+ 432 101 500 112,443
+ 131 501 1,000 110,468
+ 218 1,001 5,000 637,415
+ 24 5,001 10,000 174,223
+ 8 10,001 15,000 96,925
+ 3 15,001 20,000 56,282
+ 1 20,001 25,000 20,800
+ 1 25,001 30,000 28,023
+ 3 30,001 35,000 96,400
+ 2 35,001 40,000 78,300
+ 2 45,001 50,000 100,000
+ 2 50,001 55,000 105,000
+ 1 70,001 75,000 74,000
+ 3 155,001 160,000 479,500
+ 2 170,001 175,000 340,600
+ 1 200,001 205,000 202,500
+ 2 210,001 215,000 429,200
+ 1 225,001 230,000 225,640
+ 1 270,001 275,000 271,300
+ 1 300,001 305,000 304,550
+ 1 315,001 320,000 320,000
+ 1 330,001 335,000 330,020
+ 1 335,001 340,000 337,900
+ 1 415,001 420,000 419,800
+ 1 425,001 430,000 428,926
+ 1 750,001 755,000 751,765
+ 1 950,001 955,000 951,100
+
+ 1,263 7,500,000
+
+
+
+
+ 77
+----
+2025-2026
+
+
+ LEINER PAK GELATINE LIMITED
+ Categories of Shareholding required under Code of Corporate Governance (CCG)
+ As on June 30, 2026
+
+ No. of Shares
+Sr. No. Name Percentage
+ Held
+Associated Companies, Undertakings and Related Parties (Name Wise Detail):
+ 1 INA SECURITIES (PVT) LIMITED. (CDC) 654,566 8.7275%
+
+Mutual Funds (Name Wise Detail) - -
+
+Directors and their Spouse and Minor Children (Name Wise Detail):
+ 1 KH. IMTIAZ AHMED 805,765 10.7435%
+ 2 MRS. AYESHA QASIM 172,200 2.2960%
+ 3 MR. IJAZ AHMED KHAWAJA 304,550 4.0607%
+ 4 MR. RASHID MINHAS 1,000 0.0133%
+ 5 KH. IBRAR AHMED 951,100 12.6813%
+ 6 MR. AHMED ALI RIAZ 74,000 0.9867%
+ 7 SYED RIZWAN HAIDER 500 0.0067%
+ 8 MRS. NAVIDA IMTIAZ W/O KH. IMTIAZ AHMED 657,900 8.7720%
+ 9 MRS. NEELUM NAZ W/O KH. IJAZ AHMED 202,500 2.7000%
+ 10 MRS. NAUSHEEN IBRAR W/O KH. IBRAR AHMED (CDC) 271,300 3.6173%
+ 11 QASIM MAHMOOD KHWAJA 51,000 0.6800%
+
+Executives: 657,900 8.7720%
+
+Public Sector Companies & Corporations: - -
+
+Banks, Development Finance Institutions, Non Banking Finance 2,509 0.0335%
+Companies, Insurance Companies, Takaful, Modarabas and Pension Funds:
+
+Shareholders holding five percent or more voting intrest in the listed company (Name Wise Detail)
+
+ 1 KH. IBRAR AHMED 951,100 12.6813%
+ 2 KH. IMTIAZ AHMED 805,765 10.7435%
+ 3 MRS. NAVIDA IMTIAZ 657,900 8.7720%
+ 4 INA SECURITIES (PVT) LIMITED. (CDC) 654,566 8.7275%
+ 5 KH. AHMED HASSAN 749,820 9.9976%
+
+All trades in the shares of the listed company, carried out by its Directors, Executives and their
+spouses and minor children shall also be disclosed:
+
+ S. No. NAME SALE PURCHASE
+ NIL
+
+
+
+
+ 79

@@ -1,0 +1,736 @@
+Label: N36-020
+Company: Escorts Investment Bank Limited
+Report year (YEAR): 2024
+
+DIRECTORS’
+REPORT
+ The Board of Directors of Escorts Investment Bank Limited (“Company ”) is pleased to present the Annual
+ Report together with the Audited Financial Statements of the Company for the year ended June 30, 2024 and
+ independent auditor’s report thereon.
+
+ FINANCIAL RESULTS
+
+ The financial results are as under:
+
+ Description Year ended
+ 2024 2023
+
+ Revenue 136,492,676 110,650,582
+ Loss before provision & taxation (21,732,249) (43,958,330)
+ Provisions (3,973,753) (3,007,306)
+ Taxation 2,608,094 (1,663,461)
+ Loss after taxation (23,097,908) (48,629,097)
+ Earning per share (0.17) (0.36)
+
+ Company has been able to considerably increase its revenues for the FY 2024 to Rs. 136.493 million as
+ compared to Rs. 110.650 million for FY 2023, showing an increase of 23.35%. Administrative cost has been
+ curtailed to Rs. 151.673 million as compared to Rs. 149.747 million for FY 2023. Despite of high inflation
+ management has been able to keep it almost at the same level. Loss has been reduced to Rs. 23.098 million
+ during FY 2024 as compared to Rs. 48.629 million during FY 2023, which is an improvement of 52.50%.
+ Compliance with the minimum equity requirement under Reg 4 of NBFC Regulations has been specifically
+ elaborated under Note 1 to the financial statements. However, the Company's other important indicators like
+ Capital Adequacy Ratio, liquidity position and leverage ratios strongly reflect the Company's ability to fulfill its
+ obligations. Hence, the accounts are prepared on going concern basis.
+
+ CHAIRMAN’S REVIEW
+ The Chairman’s Review included in the Annual Report deals inter alia with the economy review, nature of
+ business, operations of the Company and future prospects and uncertainties. The Board of Directors has
+ approved the Chairman’s Review.
+
+ DIVIDEND
+
+ No dividend has been recommended by the board of directors for the year June 30, 2024 (2023: Nil).
+
+ CREDIT RATING
+
+ PACRA has revised the Company’s long term credit rating to “BBB+ “ and maintained short-term credit rating to
+ “A2” with negative outlook on September 19, 2023.
+
+ INTENTION TO ACQUIRE MAJORITY SHAREHOLDING OF THE COMPANY AND WITHDRAWAL
+
+ M/S RMS (Private) Limited had shown its intention to acquire up to 87.96% ordinary shares of the Company in
+ August 2023, which was turned down during the period under review, by the sponsors.
+
+ BOARD OF DIRECTORS
+
+ The board of directors held four (04) meetings during the year. Attendance by each Director was as follows;
+
+ Director Name Meetings Attended
+ Mr. Basit Rahman Malik 4
+ Syed Tahir Nawazish 4
+ Ms. Madiha Arooj 4
+ Mr. Muhammad Rasheed Alam 4
+ ANNUAL REPORT 2024 17
+----
+STATEMENT OF FINANCIAL POSITION
+AS AT JUNE 30, 2024
+ 30-Jun-24 30-Jun-23
+ Note Rupees Rupees
+ Restated
+
+ASSETS
+NON-CURRENT ASSETS
+Property and equipment 5 144,410,534 152,905,670
+Intangible assets 6 5,406,270 4,502,622
+Long term investments 7 24,546,125 25,087,500
+Long term finances 8 36,256,539 77,935,344
+Net investment in lease finances 9 - -
+Long term deposits 10 8,476,274 8,222,274
+Deferred tax asset - net 11 122,597,618 118,948,020
+ 341,693,360 387,601,430
+CURRENT ASSETS
+Current portion of non-current assets 12 39,012,851 34,724,427
+Short term investments 13 8,660,157 119,900,864
+Short term finances 14 116,866,350 90,978,260
+Short term advances 15 2,547,539 5,091,968
+Prepayments 16 2,673,314 2,001,113
+Interest receivable 17 14,115,324 11,551,681
+Other receivables 18 7,173,911 6,451,451
+Tax refunds due from the government 19 68,344,410 61,207,475
+Cash and bank balances 20 124,969,042 46,944,371
+ 384,362,898 378,851,610
+
+TOTAL ASSETS 726,056,258 766,453,040
+
+EQUITY AND LIABILITIES
+SHARE CAPITAL AND RESERVES
+Authorized share capital
+300,000,000 (2023: 300,000,000) ordinary shares of Rs. 10 each 21 3,000,000,000 3,000,000,000
+
+Issued, subscribed and paid up capital 21 1,356,000,000 1,356,000,000
+Capital reserves 22 158,042,871 158,584,246
+Revenue reserve (959,992,575) (937,786,103)
+Revaluation surplus on property and equipment 23 16,937,318 17,828,754
+ 570,987,614 594,626,897
+LIABILITIES
+NON-CURRENT LIABILITIES
+Lease liabilities 24 35,298,792 54,317,475
+ 35,298,792 54,317,475
+CURRENT LIABILITIES
+Current portion of non-current liabilities 25 9,338,951 3,817,255
+Trade and other payables 26 107,003,743 109,957,745
+Unclaimed dividend 2,385,654 2,385,654
+Provision for taxation and tax levies 27 1,041,504 1,348,014
+ 119,769,852 117,508,668
+CONTINGENCIES AND COMMITMENTS 28 - -
+TOTAL EQUITY AND LIABILITIES 726,056,258 766,453,040
+
+The annexed notes from 1 to 50 form an integral part of these financial statements.
+
+
+
+
+Cheif Executive Officer Chief Financial Officer Chairman
+
+
+ ANNUAL REPORT 2024 35
+----
+NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2024
+
+3.16 Related party
+ Transactions with related parties are based on the transfer pricing policy that all transactions between the Company and the related
+ party of the Company are at arm's length prices using the comparable uncontrolled price method except in circumstances where it is
+ in the interest of the Company not to do so.
+
+3.17 Dividend distributions and appropriations
+
+ Dividend distribution and appropriations other than statutory appropriations are recognized as a liability in the period in which the
+ dividends are approved by the the Board of Directors.
+
+3.18 Borrowings cost
+ Borrowing costs are recognized as an expense in the period in which they are incurred except where such costs are directly
+ attributable to the acquisition, construction or production of a qualifying asset in which such costs are capitalized as part of the cost
+ of that asset.
+
+3.19 Foreign currency transactions and translations
+ Transactions in foreign currencies are accounted for in Pak rupees at the rates of exchange prevailing at the date of transaction.
+ Monetary assets and liabilities in foreign currencies are translated at rates of exchange prevailing at the reporting date. Gains or
+ losses on are charged to income.
+
+3.20 Earnings per share (EPS)
+
+ Basic EPS is calculated by dividing the profit and loss attributable to ordinary shareholders of the Company by the weighted
+ average number of ordinary shares outstanding during the year.
+ Diluted EPS is calculated by adjusting basic EPS by the weighted average number of ordinary shares that would be issued on
+ conversion of all dilutive potential ordinary shares into ordinary shares and post-tax effect of changes in profit and loss attributable to
+ ordinary shareholders of the Company that would result from conversion of all dilutive potential ordinary shares into ordinary shares.
+
+
+3.21 Contingent liabilities
+
+ A contingent liability is disclosed when the Company has a possible obligation as a result of past events, whose existence will be
+ confirmed only by the occurrence or non-occurrence, of one or more uncertain future events not wholly within the control of the
+ Company; or the Company has a present legal or constructive obligation that arises from past events, but it is not probable that an
+ outflow of resources embodying economic benefits will be required to settle the obligation, or the amount of the obligation cannot be
+ measured with sufficient reliability.
+
+ 4 IAS 12 Application Guidance on Accounting for Minimum Taxes and Final Taxes (the Guidance) issued by ICAP
+ The Institute of Chartered Accountants of Pakistan (ICAP) has issued the aforementioned Guidance through Circular No. 07 / 2024
+ dated May 15, 2024. In light of the said Guidance, as the minimum taxes and final taxes are not calculated on the ‘taxable income’
+ as defined in IAS 12 (Income Taxes) but calculated on turnover or other basis (as per relevant sections of the Income Tax Ordinance,
+ 2001 - the Ordinance); accordingly, minimum taxes and final taxes should be accounted for under IAS 37 (Provisions, contingent
+ liabilities and contingent assets) / IFRIC 21 (Levies) as levies (though these are charged under tax law) and not under IAS 12 as
+ income taxes. Based on the Guidance, the minimum and final taxes under the Ordinance are hybrid taxes, which comprise of a
+ component within the scope of IAS 12 and a component within the scope of IFRIC 21.'The aforesaid Guidance has been applied
+ retrospectively by the Company and the comparative information has been restated, which has not affected current year or prior years'
+ net sales, profit after taxes and levies, equity and cash flows. Impact as of July 01, 2022 is not material to these financial statements.
+ In accordance with the requirements of IAS 1 (Presentation of financial statements), the balances as at June 30, 2023 have been
+ restated and third statement of financial position as of July 01, 2022 has not been presented due to immaterial impact.
+
+
+ 30-Jun-24 30-Jun-23
+ Note Rupees Rupees
+
+
+
+ 5 Property and equipment
+ Operating fixed assets - tangible 5.1 106,025,763 113,402,759
+ Right of use assets 5.2 37,889,109 39,077,457
+ Advances against purchase of assets 5.3 495,662 425,454
+
+ 144,410,534 152,905,670
+
+
+
+
+ ANNUAL REPORT 2024 49
+----
+NOTES TO THE FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED JUNE 30, 2024
+
+ 30-Jun-24 30-Jun-23
+ Note Rupees Rupees
+
+ 10 Long Term Deposits
+
+ Considered good
+ Related party 10.1 7,627,674 7,627,674
+ Others 848,600 594,600
+ 8,476,274 8,222,274
+ Considered doubtful
+ Others 330,350 330,350
+ Less: Allowance for expected credit losses 10.2 330,350 330,350
+ - -
+ 8,476,274 8,222,274
+
+ 10.1 This represents security deposit against leasehold branches located in Bahria Town all over Pakistan being leased by the
+ holding company i.e. Bahria Town (Private) Limited. This security is adjustable against future rental expenditures.
+
+ 30-Jun-24 30-Jun-23
+ Note Rupees Rupees
+
+ 10.2 Allowance for expected credit losses
+
+ Opening balance 330,350 330,350
+ Charge for the year - -
+ Closing balance 330,350 330,350
+
+ 30-Jun-24 30-Jun-23
+ Note Rupees Rupees
+
+ 11 Deferred Tax Asset - Net
+ Deferred taxation comprises the following:
+ Deferred tax liability on taxable temporary differences
+ Property and equipment (9,727,275) (9,686,032)
+ Revaluation surplus on property and equipment (6,918,060) (7,282,167)
+ Short term investment (unrealized gain on remeasurement) (2,511,446) (1,687,694)
+ Right of use assets (10,987,842) (11,332,463)
+ (30,144,623) (29,988,356)
+ Deferred tax asset on deductible temporary differences
+ Intangible assets (231,966) (347,931)
+ Long term finances (Provision for murabaha financing and others) 4,623,427 4,126,786
+ Long term investments 131,624 (25,375)
+ Net investment in lease finance (Provision for doubtful leases) 153,348 153,348
+ Short term finances (Provision for doubtful finances) 4,138,058 3,490,275
+ Other receivables (Provision for doubtful receivables) - -
+ Lease liabilities 12,316,810 16,230,936
+ Tax losses 157,489,448 179,286,687
+ 178,620,749 202,914,726
+ 148,476,126 172,926,370
+ Deferred tax asset not recognized during the year (25,878,508) (53,978,350)
+ 122,597,618 118,948,020
+
+ 11.1 The Company has an aggregate amount of deferred tax assets of Rs. 122.598 million (2023: Rs.118.948 million), which represents
+ management's best estimate of the probable benefits expected to be realized in future years in the form of reduced tax
+ liability as the Company would be able to set off the profits earned in those years against taxable temporary differences relating to
+ prior years. The Company has prepared financial projections for future taxable profits, to assess the recoverability of deferred tax
+ assets. The projections involve certain key management assumptions underlying the estimation of future taxable profits. The
+ determination of future taxable profits is most sensitive to certain key assumptions such as raise of deposits, growth in customer
+ base, investment returns, potential provision against assets, interest rates and expected recoveries of classified loans. Any
+ significant change in such assumptions may have an effect on the recoverability of the deferred tax asset. The management
+ believes that it is probable that the Company will be able to achieve the profits and consequently, the deferred tax asset will be fully
+ realized in future. Defered tax asset not recognized during the year relates to business losses for the tax year 2019, 2020 and
+ certain portion of 2021.
+
+54 ANNUAL REPORT 2024
+----
+NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2024
+
+ 30-Jun-24 30-Jun-23
+ Note Rupees Rupees
+
+11.2 Movement in deferred tax asset - net
+ Opening balance 118,948,020 119,263,467
+ Recognized in statement of profit or loss 36 2,301,584 (315,447)
+ Recognized in other comprehensive income arising on revaluation
+ - -
+ surplus
+ 121,249,604 118,948,020
+ 12 Current Portion of Non-Current Assets
+ Long term finances 8 36,846,866 32,558,442
+ Net investment in lease finance 9 2,165,985 2,165,985
+ 39,012,851 34,724,427
+
+ 13 Short Term Investments
+ Amortized cost
+ Treasury bills
+ Face value 13.1 - 119,000,000
+ Less: Discount - (4,918,771)
+ - 114,081,229
+
+ Fair value through profit or loss (FVTPL)
+ Mutual funds - 494.7811 (2023: 469.4184) units of Rs. 10.4466 (2023:
+ 5,169 3,067
+ Rs. 6.5328) each
+ Shares - others 13.2 8,654,988 5,816,568
+ 8,660,157 119,900,864
+
+ 13.1 Encumbered and un-encumbered Treasury Bill - Face Value
+ Given as
+ Held by Bank Total
+ Collateral
+ Rupees Rupees Rupees
+
+ As at June 30, 2024 - - -
+ As at June 30, 2023 119,000,000 - 119,000,000
+ 13.1.1 Investment in treasury bills is made for 3 months tenure and effectively yield ranging from 21.12% to 22.87% (2023: 14.90%
+ to 21.95%) per annum.
+ 13.2 This represents investments in various listed companies' shares. Due to the changes in NBFC Regulations in 2008, the
+ Company had to conclude its brokerage business under the Investment Finance Services License. The Company started
+ the process of intimating its brokerage clients to close their accounts with the Company in compliance with these
+ regulations. Most of the account holders have closed their accounts accordingly. Certain accounts could not be
+ transferred/closed because of non receipt of response from the holders despite repeated reminders. The management has
+ decided to record these in statement of financial position as an asset and a corresponding liability of the same amount.
+ These shares are kept at fair value and the fair value gain or loss is parked in corresponding liabilities.
+
+ 30-Jun-24 30-Jun-23
+ Note Rupees Rupees
+
+ 14 Short Term Finances
+ Other than related parties:
+ Micro Finance - Considered good 85,672,839 79,315,056
+ Micro Finance - Considered doubtful 29,713,549 23,698,636
+ Gold Finance 30,176,000 -
+ 145,562,388 103,013,692
+ Less: Allowance for expected credit losses 14.1 28,260,408 11,578,255
+ 117,301,980 91,435,437
+ Less: General provision for micro finance portfolio 14.2 435,630 457,177
+ 116,866,350 90,978,260
+
+
+
+
+ ANNUAL REPORT 2024 55
+----
+NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2024
+
+ 24.2 Summary of amounts relating to leases charged in different line items of the financial statements is as follows:
+
+ 30-Jun-24 30-Jun-23
+ Included in Note Rupees Rupees
+
+ Property and
+ Carrying amount of ROU assets 5.2 37,889,109 39,077,457
+ equipment
+ Administrative
+ Expense relating to short-term leases 33 2,724,800 3,684,890
+ expenses
+ Administrative
+ Depreciation charge 33 8,632,369 8,407,248
+ expenses
+ Interest expense Finance cost 34 4,798,986 4,058,917
+
+
+25 Current Portion of Non-Current Liabilities
+ Lease liabilities 24 7,172,966 1,651,270
+ Long term security deposits 25.1 2,165,985 2,165,985
+ 9,338,951 3,817,255
+
+ 25.1 These represent interest free security deposits received on lease contracts and are adjustable at the expiry of the lease
+ contracts. These security deposits have been utilized for business purposes.
+
+ 30-Jun-24 30-Jun-23
+ Note Rupees Rupees
+
+26 Trade and Other Payables
+ Certificate of depositors - deceased, untraceable and others 26.1 67,423,403 67,423,403
+ Accrued expenses and other payables 39,280,886 42,534,342
+ Payable to employee's provident fund 299,454 -
+ 107,003,743 109,957,745
+
+ 26.1 These certificates of deposit remained unpaid due to non-submission of succession certificates (by legal heirs of
+ depositors), lien created by Bahria Town (Private) Limited and other legal issues.
+
+ 30-Jun-24 30-Jun-23
+ Note Rupees Rupees
+
+27 Provision for Taxation and levies
+ Opening balance 1,348,014 2,619,852
+ Add: Current tax levies charge for the year 36 1,041,504 1,348,014
+ Less: Adjusted with advance tax 19 (1,348,014) (2,619,852)
+ 1,041,504 1,348,014
+
+28 Contingencies and Commitments
+ 28.1 Contingencies
+
+ a) For tax year 2009, tax department finalized an order U/S 161/205 of the Income Tax Ordinance, 2001. The Company filed
+ an appeal against the said order in CIR(A) who has directed the assessing officer to look into the matter again. The case is
+ pending for adjudication and the Company expects a favorable outcome in this regard, therefore, no provision has been
+ made in these financial statements.
+
+ b) For tax year 2015, tax department finalized an order U/S 161/205 of the Income Tax Ordinance, 2001. As a result thereof,
+ order dated June 22, 2021 was issued by creating tax demand of Rs. 16.08 million. The Company being aggrieved by the
+ order filed an appeal before CIR(A) on June 22, 2021 which is pending for adjudication and the Company expects a
+ favorable outcome in this regard, therefore, no provision has been made in these financial statements.
+
+ c) Sindh Revenue board has initiated the proceedings by issuing notice u/s 52(1) of the Sindh Sales tax on Services Act, 2011
+ for the scrutiny of Sindh sales tax returns and records for tax years 2012, 2013 and 2014 on January 22, 2018 and February
+ 12, 2018, which was duly complied by the Company on February 7, 2018 and March 9, 2018 and subsequently no further
+ notice was received nor any order was passed in this regard. The Company expects favorable outcome in this regard,
+ therefore, no provision has been made in these financial statements.
+
+
+
+ ANNUAL REPORT 2024 59
+----
+NOTES TO THE FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED JUNE 30, 2024
+
+ d) For tax year 2015, income tax return has been amended by Assistant / Deputy Commissioner (A/DCIR) vide order dated
+ January 31, 2019 u/s 122(5) by creating a tax demand of Rs. 2.78 million. The Company filed an appeal before
+ Commissioner Inland Revenue (Appeals), who vide Order No. 53 dated June 26, 2019 quashed the demand but confirmed
+ the additions of certain expenditures. The Company has filed an appeal before Appellate Tribunal Inland Revenue on
+ August 29, 2019 against the aforesaid additions and same is pending for adjudication. The Company expects favorable
+ outcome in this regard, therefore, no provision has been made in these financial statements.
+
+
+ e) The Company filed a recovery suit on November 8, 1999 against M/s Faran Maize Industries (Private) Limited in the
+ Honorable Banking Court No. VII, Lahore which was decreed in favor of the Company for a decree amount of Rs. 15.43
+ million. However, M/s Faran Maize Industries (Private) Limited has filed objections on auction schedule which is pending for
+ arguments.
+
+ f) Securities and Exchange Commission of Pakistan (SECP) curtailed the deposit taking permission to the Company to raise
+ deposits from individuals, sole proprietors, provident/gratuity funds, trusts, charitable institutions and Section 42 companies.
+ A Constitutional Writ Petition No. 12675/2020 is filed on February 19, 2020 by the Company before the Honorable Lahore
+ High Court, Lahore against the order of SECP. The matter is pending before High Court for adjudication. The Company
+ expects favorable outcome in this regard, therefore, no provision has been made in these financial statements.
+ g) Notices u/s 170(4) of the income tax ordinance have been issued in respect of tax year 2020 and 2021 to verify the
+ authenticity of refund claims amounting to Rs. 10.13 million and Rs. 3.16 million respectively. The company is in the
+ process of compliance of the same. The Company expects favorable outcome in this regard, therefore, no provision has
+ been made in these financial statements.
+
+ 30-Jun-24 30-Jun-23
+ Note Rupees Rupees
+ 28.2 Commitments
+ ERP implementation 3,739,611 4,981,065
+
+ 29 Profit on Financing
+ Long term 26,184,590 33,775,730
+ Short term 44,926,620 36,316,806
+ 71,111,210 70,092,536
+ 30 Return on Investments
+ Amortized cost
+ - Treasury bills
+ 14,959,207 15,754,603
+ Fair value through profit or loss
+ - Mutual funds 2,102 -
+ Fair value through other comprehensive income
+ - Term finance certificates 5,873,842 4,706,237
+ 20,835,151 20,460,840
+ 31 Income from Fee and Commission
+ Documentation charges
+ House finance 154,005 -
+ Micro finance 8,224,950 5,521,555
+ 8,378,955 5,521,555
+ This represents processing income received from house finance and micro finance customers.
+ 30-Jun-24 30-Jun-23
+ Note Rupees Rupees
+
+ 32 Other Income
+ Income from financial assets
+
+ Late payment charges 1,095,176 652,051
+ Broken period income 308,000 97,444
+ Early payment / termination charges 2,623,560 1,269,078
+ Miscellaneous income 13,148,711 1,746,406
+
+ 17,175,447 3,764,979
+
+
+
+60 ANNUAL REPORT 2024
+----
+NOTES TO THE FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED JUNE 30, 2024
+
+ All non-current assets of the Company are located in Pakistan.
+
+ 39 Transactions with Related Parties
+
+ The related parties and associated undertakings comprise, associated companies / undertakings, staff retirement funds, directors
+ and key management personnel. Transactions with related parties and associated undertakings other than remuneration and
+ benefits to key management personnel under the term of employment are as follows:
+
+ Transactions during the year
+ 2024 2023
+ Rupees Rupees
+
+ Related party Relationship Nature of transaction
+
+ Payment made on account of
+ - 10,000,000
+ Pledge and Lien of COD
+ Holding
+ Bahria Town (Private) Limited Rent expense - 3,000,000
+ Company
+ Utilities and maintenance
+ 511,644 575,558
+ expense
+ Associated
+ Bahria Grand Hotel and Resort Company Entertainment expense - 11,600
+
+ Other related
+ Employees Provident Fund Contribution for the year 1,764,385 2,084,323
+ party
+
+ Outstanding balance as at the year end
+
+ Trade and other payables 363,331 292,249
+ Holding Other receivable 836,550 836,550
+ Bahria Town (Private) Limited
+ Company Security deposit against 7,627,674 7,627,674
+ branches
+ Associated
+ Bahria Grand Hotel and Resort Entertainment expense 11,600 11,600
+ Company
+ Employees Provident Fund Other related
+ Payable 299,454 -
+ party
+
+ Basis of relationship with the company
+
+ Following are the related parties with whom the company had entered into transactions or have arrangement / agreement in place.
+
+ Aggregate percentage (%) of
+ Company name Basis of association
+ shareholding in the Company
+
+ Bahria Town (Private) Limited Holding company 87.96%
+
+ Escorts Capital Limited Common control N/A
+
+ Bahria Grand Hotel and Resort Common control N/A
+
+ The Safari Club Common control N/A
+
+
+
+
+64 ANNUAL REPORT 2024
+----
+NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2024
+
+40 Remuneration of Chief Executive Officer, Directors and Executives
+
+
+ 2024
+ Chief Non -
+ Executive
+ Executive Executive Executives Total
+ Director
+ Officer Directors
+ …............ Rupees …............
+
+ Managerial remuneration 14,340,107 1,634,324 - 3,181,977 19,156,408
+ House rent allowance 14,340,107 1,634,313 - 3,181,977 19,156,397
+ Medical allowance 3,186,692 363,186 - 707,112 4,256,990
+ Meeting fee - - 900,000 - 900,000
+ Fuel allowance 466,016 948,761 - 1,620,768 3,035,545
+ Utilities - 48,000 - 36,000 84,000
+ Retirement benefits 3,650 148,495 - 283,338 435,483
+ 32,336,572 4,777,079 900,000 9,011,172 47,024,823
+ Number of persons 1 1 2 3 7
+
+
+
+
+ 2023
+ Chief Non -
+ Executive
+ Executive Executive Executives Total
+ Director
+ Officer Directors
+ …............ Rupees …............
+
+ Managerial remuneration 6,871,933 1,195,430 - 2,826,052 10,893,415
+ House rent allowance 6,871,933 1,195,428 - 2,826,052 10,893,413
+ Medical allowance 1,527,097 265,648 - 547,112 2,339,857
+ Meeting fee - - 4,250,000 - 4,250,000
+ Fuel allowance - 807,597 - 1,132,253 1,939,850
+ Utilities - 237,750 - 398,000 635,750
+ Retirement benefits 1,330 116,848 - 235,900 354,078
+
+ 15,272,293 3,818,701 4,250,000 7,965,369 31,306,363
+ Number of persons 1 1 5 1 8
+
+ 40.1 No remuneration was paid to any non-executive director. Further CEO, certain executives of the Company are provided with
+ Company maintained cars.
+
+ 40.2 An executive is defined as an employee, other than chief executive officer and directors whose basic salary in a year
+ exceeds Rs. 1.2 million.
+
+
+
+
+ ANNUAL REPORT 2024 65
+----
+NOTES TO THE FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED JUNE 30, 2024
+
+ Segment information Financing activities
+ Class of business 2024 2023
+ Percentage
+ Chemical and pharmaceuticals 1.98 4.10
+ Agribusiness 5.72 5.66
+ Education 1.45 8.56
+ Petroleum & Oil fields 2.76 3.62
+ Health care 3.81 6.70
+ Trading 6.43 5.24
+ Apparel and clothing 5.36 4.22
+ Manufacturing 2.37 2.30
+ Services 11.14 9.10
+ Electronics and electrical appliances 0.50 1.20
+ Production and transmission of energy -
+ Food 0.60 0.38
+ Individuals 24.99 21.64
+ Engineering and construction 5.07 5.53
+ Dairy product 23.86 13.84
+ Technology and communications - 1.42
+ Real estate - -
+ Others 3.96 6.49
+ 100.00 100.00
+ Geographical segment
+ The Company has established an allowance for expected credit losses that represent its estimate of expected losses in
+ respect of financing and lease rental receivables. Ageing of the financing and lease rental receivables of the Company
+ outstanding as at year end is as follows:
+ 2024 2023
+ Rupees Rupees
+
+ Not past due 228,084,318 199,117,606
+ Past due 0 - 90 days 4,892,239 4,140,387
+ Past due 91- 180 days 2,065,664 1,283,851
+ 180 days to 1 year 4,128,837 1,486,019
+ More than 1 year 23,858,092 50,102,954
+ 263,029,150 256,130,817
+
+ Less: Allowance for expected credit losses (70,893,410) (52,492,786)
+ 192,135,740 203,638,031
+ The management believes that the unimpaired balances that are past dues are still collectable in full, based on historical
+ payment behaviour. Further, certain receivables are secured by hypothecation / mortgage of assets which can be called
+ upon if the counter party is in default under the terms of the agreement.
+ Collaterals held against term financing
+ 2024
+ Collaterals
+ Description Gross
+ Liquid Net exposure
+ exposure Mortgage Hypothecation
+ collaterals
+ Rupees Rupees Rupees
+
+ Long term finances (Note 8) 114,771,990 260,708,478 - - (145,936,488)
+
+ Short term finances 145,562,388 15,429,000 42,060,845 88,072,543
+
+ 42.1.1 It includes the properties valuing Rs. 28.551 million (2023: Rs. 28.551 million) that are on mortgage through transfer of
+ property in name of 'Escorts Investment Bank Limited'.
+ 2023
+ Collaterals
+ Description Gross
+ Liquid Net exposure
+ exposure Mortgage Hypothecation
+ collaterals
+ Rupees Rupees Rupees
+
+ Long term finances 150,422,353 352,405,689 - - (201,983,336)
+ Short term finances 103,013,692 15,429,000 - 87,584,692
+
+
+68 ANNUAL REPORT 2024
+----
+NOTES TO THE FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED JUNE 30, 2024
+
+ 30-Jun-24 30-Jun-23
+ Note Rupees Rupees
+ Debt 112,061,146 125,558,133
+ Cash and bank balances 124,969,042 46,944,371
+ Net debt (12,907,896) 78,613,762
+ Total equity 554,050,296 576,798,143
+ Total capital employed 541,142,400 655,411,905
+ Gearing ratio (%) 0.00% 11.99%
+
+ 30-Jun-24 30-Jun-23
+ Note Rupees Rupees
+ (Audited)
+ 44 Provident Fund
+ The following information is based on the latest
+ (un-audited) financial statements of the Trust:
+ Size of the fund - total assets 8,901,305 7,973,831
+ Amount Deposited in saving account 44.1 8,496,215 7,498,030
+ Percentage of deposits made 95% 94%
+ Fair value of deposits 8,496,215 7,498,030
+
+ 44.1 The break-up of fair value of deposits is:
+ 2024 2023
+ Rs. Percentage Rs. Percentage
+ Deposits in saving account 8,496,215 100% 7,498,030 100%
+ 8,498,239 100% 7,498,030 100%
+
+ Amount contributed in Provident Fund by the company and its employees have been deposited in a separate PLS account opened
+ in a Scheduled Bank in accordance with the provisions of section 218 of the Companies Act, 2017 and the rules formulated for the
+ purpose. Rate of return ranges from 19.50% to 20.5% per annum during the year.
+ 45 Fair Value Measurements
+ Fair value is the price that would be received so sell an asset or paid to transfer a liability in an orderly transaction between market
+ participants at the measurement date. Underlying the definition of fair value is the presumption that the Company is going concern
+ and there is no intention or requirements to curtail materially the scale of its operation or to undertake a transaction on adverse
+ terms.
+
+ The carrying values of all financial assets and liabilities reflected in the financial statements approximate to their fair values.
+ 45.1 Recognized Fair Value Measurements - Financial Assets
+ (i) Fair value hierarchy
+ Judgments and estimates are made in determining the fair values of the financial instruments that are recognized and
+ measured at fair value in these financial statements. To provide an indication about the reliability of the inputs used in
+ determining fair value, the Company has classified its financial instruments into the following three levels. An explanation of
+ each level follows underneath the table.
+
+
+ As at June 30, 2024 Level 1 Level 2 Level 3 Total
+ Rupees Rupees Rupees Rupees
+ Financial Assets
+ Long term investments 24,546,125 - - 24,546,125
+ Short term investments 8,660,157 - - 8,660,157
+ Total financial assets 33,206,282 - - 33,206,282
+
+ As at June 30, 2023 Level 1 Level 2 Level 3 Total
+ Rupees Rupees Rupees Rupees
+ Financial Assets
+ Long term investments 25,087,500 - - 25,087,500
+ Short term investments 5,819,635 - - 5,819,635
+ Total financial assets 30,907,135 - - 30,907,135
+
+
+72 ANNUAL REPORT 2024

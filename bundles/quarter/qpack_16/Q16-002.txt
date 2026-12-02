@@ -1,0 +1,52 @@
+Label: Q16-002
+
+FILE r.pdf pages=204 ocr=False consolidated_statements=True
+===== PLC page 157 =====
+   ANNUAL REPORT 2026
+ 157
+   Ghandhara Automobiles Limited
+   STRATEGIC REPORT   SUSTAINABILITY REPORT   FINANCIAL STATEMENTS
+   CONSOLIDATED STATEMENT OF PROFIT OR LOSS
+   AND OTHER COMPREHENSIVE INCOME
+   FOR THE YEAR ENDED JUNE 30, 2026
+   2026   2025
+   Note   ---- Rupees in ‘000 ----
+Revenue   28   47,047,453   34,511,909
+Cost of sales   29   (37,473,294)   (28,151,744)
+Gross profit   9,574,159   6,360,165
+Distribution cost   30   (467,220)   (461,319)
+Administrative expenses   31   (614,941)   (509,515)
+Other income   32   732,952   810,275
+Other expenses   33   (338,548)   (640,003)
+Profit from operations   8,886,402   5,559,603
+Finance cost   34   (50,437)   (176,270)
+   8,835,965   5,383,333
+Share of profit of an Associate   7.1   1,238,925   616,648
+Profit before final tax and income tax   10,074,890   5,999,981
+Final tax   35.1   (56,553)   (35,881)
+Profit before income tax   10,018,337   5,964,100
+Income tax
+Current tax - for the year including super tax   35.2   (3,414,021)   (1,682,562)
+   - for the prior years   (40,136)   1,566
+Deferred tax - expense   35.4   (146,499)   (187,395)
+   (3,600,656)   (1,868,391)
+Profit for the year   6,417,681   4,095,709
+Other comprehensive loss
+Items that will not be reclassified to profit or loss
+  Re-measurement of staff retirement benefit obligation   (22,322)   5,892)
+  Impact of deferred tax   3,986   854
+  Share of other comprehensive income of an Associate of:
+  - re-measurement of staff retirement benefit obligation - net   (2,867)   (3,683)
+  Effect of change in tax rate on balance
+   of surplus on revaluation of fixed assets   (103,023)   -
+Other comprehensive loss for the year - net of tax   (124,226)   (8,721)
+Total comprehensive income for the year   6,293,455   4,086,988
+Attributable to:
+  - Shareholders of the Holding Company   6,293,246   4,086,869
+  - Non-controlling interest   209   119
+   6,293,455   4,086,988
+   ---- Rupees ----
+Earnings per share - basic and diluted   36   112.58   71.85
+The annexed notes from 1 to 48 form an integral part of these consolidated financial statements.
+Chief Executive   Director   Chief Financial Officer
+

@@ -1,0 +1,30 @@
+Label: Q16-017
+
+FILE r.pdf pages=59 ocr=False consolidated_statements=False
+===== PLS page 22 =====
+SARDAR CHEMICAL INDUSTRIES LIMITED
+STATEMENT OF PROFIT OR LOSS
+FOR THE YEAR ENDED JUNE 30, 2026
+   2026   2025
+   NOTE
+   RUPEES   RUPEES
+Sales - net   21   528,552,189   533,859,533
+Cost of sales   22   (360,973,887)   (385,455,189)
+Gross profit   167,578,302   148,404,344
+Administrative expenses   23   (66,014,785)   (61,391,686)
+Selling & distribution Costs   24   (24,190,587)   (21,220,619)
+   (90,205,372)   (82,612,305)
+Operating profit   77,372,930   65,792,039
+Other expenses   25   (5,349,621)   (3,961,697)
+Other Income   26   5,565,663   4,101,384
+Financial charges   27   (7,270,357)   (12,477,520)
+   (7,054,315)   (12,337,833)
+Profit before income taxes and final taxes   70,318,615   53,454,206
+Taxation - Final taxes   28   -   -
+Profit before income tax   70,318,615   53,454,206
+Taxation - Income tax   28   (32,360,023)   (7,850,248)
+Profit after income tax   37,958,592   45,603,958
+Earnings per share - basic and diluted   29   6.33   7.60
+The annexed notes from 1 to 44 form an integral part of these financial statements.
+Chief Executive Officer   Chief Financial Officer   Director
+

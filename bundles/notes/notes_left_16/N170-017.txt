@@ -1,0 +1,835 @@
+Label: N170-017
+Company: JSGCL
+Report year (YEAR): 2008
+
+Contents
+ Company Information 04
+
+ Notice of Annual General Meeting 05
+
+ The Team 07
+
+ Financial Highlights 08
+
+ Chairman’s Message 10
+
+ Chief Executive’s Message 11
+
+ Directors' Report 12
+
+ Board of Directors 18
+
+Statement of Compliance with the Code of Corporate Governance 23
+
+ Review Report on Statement of Compliance 25
+
+ Auditors' Report to the Members 26
+
+ Balance Sheet 28
+
+ Profit and Loss Account 29
+
+ Cash Flow Statement 30
+
+ Statement of Changes in Equity 31
+
+ Notes to the Financial Statements 32
+
+ Pattern of Shareholding 57
+
+ Form of Proxy
+----
+14 Annual Report 2008
+
+
+
+
+especially within such a short span of time. Operating expenses grew from PKR 305,771,927 to PKR 458,544,709 in
+2007-08 - an increase of 49.96% over the same period last year mainly due to expansion of branch network, development
+of IT infrastructure and increased human resource costs.
+
+Appropriation of Profits
+Profit for the year, along with distributable profit at year end, has been appropriated as follows:
+
+ 2007-08 2006-07
+ ……..Rupees………
+Profit after tax 624,134,125 402,817,841
+Un-appropriated profit brought forward 788,332,175 385,514,334
+Profit available for appropriation 1,412,466,300 788,332,175
+Appropriations
+ Final Bonus FY 2007 - 50% 119,048,500 -
+ Appropriation out of share premium (119,048,500) -
+ Final Dividend FY 2007 - 100% (238,097,000) -
+ Interim Dividend - FY 2008 - 50% (178,572,750) -
+ Final Bonus FY 2008 - *39.998965% - -
+ Final Dividend FY 2008 - *50% - -
+Un-appropriated profit carried forward 995,796,550 788,332,175
+
+Apart from the final bonus and dividend issue of 50% and 100% respectively for the year ended 2007, company had
+also declared 50% interim cash dividend during the year 2007-08.
+
+* In view of the good financial performance, the Board has recommended a final bonus issue of 39.998965% and cash
+dividend of PKR 5/= per share. The appropriation is to be made out of the amount of share premium reserves and un-
+appropriated profits respectively and will be accounted for in the ensuing year.
+
+Good Corporate Governance
+The directors confirm compliance with the Corporate & Financial Reporting Framework of the Securities and Exchange
+Commission of Pakistan (SECP's) Code of Corporate Governance for the following:
+
+n The financial statements, prepared by the management of the company, present fairly its state of affairs, the
+ result of its operations, cash flows and changes in equity.
+
+n Proper books of account of the Company have been maintained.
+
+n Appropriate accounting policies as more fully explained in notes 3.1 to 3.19 to the financial statements have
+ been consistently applied in the preparation of financial statements and accounting estimates are based on
+ reasonable and prudent judgment.
+
+n International Accounting Standards, as applicable in Pakistan and the Companies Ordinance, 1984 as also stated
+ in note 2.1 to the financial statements, have been followed in preparation of the financial statements.
+
+n The system of internal control, which is sound in design has been effectively implemented and is being
+ continuously reviewed and monitored.
+----
+28 Annual Report 2008
+
+
+
+
+Balance Sheet As at 30 June 2008
+ Note 30 June 30 June Note 30 June 30 June
+ 2008 2007 2008 2007
+ ................(Rupees) ................ ................(Rupees)................
+
+CAPITAL AND RESERVES ASSETS
+
+Share capital Non Current assets
+Authorised
+150,000,000 (2007: 25,000,000) Property and equipment 11 72,321,711 68,076,487
+ Ordinary shares of Rs. 10 each 4 1,500,000,000 250,000,000
+ Intangible assets 12 21,573,291 22,000,001
+Issued, subscribed and
+ paid-up capital 5 357,145,500 238,097,000 Long term loans,
+ advances and deposits 13 4,527,628 2,685,116
+ 98,422,630 92,761,604
+
+Share premium 1,952,959,400 2,072,007,900 Current assets
+
+Unappropriated profit 995,796,550 788,332,175 Short term investments 14 708,110,076 1,038,133,637
+
+Unrealised loss on remeasurement Trade debts - unsecured,
+ of available-for-sale investments considered good 15 1,982,717,833 1,914,577,787
+ at fair value 14.3 (23,686,148) -
+ 3,282,215,302 3,098,437,075 Loans and advances 16 925,854,154 1,243,433
+
+
+LIABILITIES Deposits and short term
+ prepayments 17 1,031,745,763 588,097,838
+
+Non Current Liabilities Mark-up receivable 18 7,556,684 5,867,823
+
+Deferred taxation 6 1,440,366 1,567,285 Other receivables 19 38,745,748 17,950,956
+
+Current liabilities Advance tax 146,712,990 79,169,928
+
+Running finance under Receivable under reverse
+ mark-up arrangements- secured 7 - 246,473,078 repurchase / continuous
+ funding system
+ transactions 20 530,106,289 1,573,890,024
+
+Creditors, accrued expenses Cash and bank balances 21 208,002,126 106,116,654
+ and other liabilities 8 2,264,113,388 2,001,123,891 5,579,551,663 5,325,048,080
+
+Interest and mark-up accrued 9 15,067,150 540,717
+
+Provision for taxation 115,138,087 69,667,638
+ 2,394,318,625 2,317,805,324
+
+Commitments 10
+
+ 5,677,974,293 5,417,809,684 5,677,974,293 5,417,809,684
+
+
+The annexed notes 1 to 37 form an integral part of these financial statements.
+
+
+
+
+ Adil Matcheswala G.M. Malkani Danish Zahoor
+Chairman / Director Chief Executive Chief Financial Officer
+----
+40 Annual Report 2008
+
+
+
+
+8. CREDITORS, ACCRUED EXPENSES AND Note 30 June 30 June
+ OTHER LIABILITIES 2008 2007
+ (Rupees)
+
+ Creditors for sale of shares on behalf of clients 8.1 2,163,967,370 1,959,407,506
+ Accrued expenses 27,633,072 22,274,432
+ Provision for staff bonus 30,803,928 10,093,500
+ Unclaimed dividend 912,731 227,248
+ Retention money 804,031 722,825
+ Unrealised loss on derivatives 8,145,387 -
+ Advance fee from Client 21,193,936 -
+ Others 10,652,933 8,398,380
+ 2,264,113,388 2,001,123,891
+
+8.1 This includes payable to following related parties.
+
+ JS Bank Limited 1,562,595 *37,245,372
+ Directors of the Company - *2,222,455
+ JS Global Capital Limited Staff Provident Fund 994,892 -
+ JS Infocom Limited *27,273,020 -
+ Jahangir Siddiqui & Sons Limited 144,585 -
+ JS Aggressive Income Fund *80,094,400 -
+ Global Investment House 476,282 -
+ Unit Trust of Pakistan 255,068 -
+ BankIslami Pakistan Limited 8,525 *19,802,890
+ JS Investments Limited 721,980 -
+ Jahangir Siddiqui & Company Limited *35,858,761 -
+ Mahvish & Jahangir Siddiqui Foundation *11,427,273 -
+ DCD Factors (Private) Limited (Formerly DCD JS Factors
+ (Private) Limited) 2,511,933 -
+ JS Income Fund *422,537,050 -
+
+ * These amounts were subsequently settled through T+2 settlement system..
+
+9. INTEREST AND MARK-UP ACCRUED
+
+ Accrued mark-up on running finance 9.1 15,067,150 540,717
+
+9.1 It includes mark-up on running finance payable to JS Bank Limited amounting to Rs. 10.658 million
+ (2007: Nil)
+----
+Annual Report 2008 41
+
+
+
+
+10. COMMITMENTS 30 June 30 June
+ 2008 2007
+ (Rupees)
+
+ Continuous Funding System (including transactions to be rolled
+ over) entered into by the Company in respect of which the
+ purchase transactions has not been settled as at 30 June. 16,918,521 (361,768,780)
+
+ Future sale transactions of equity securities entered into
+ by the Company in respect of which the sale transaction
+ has not been settled as at 30 June. 409,725,810 828,283,150
+
+ Commitment for capital expenditure - 12,909,000
+
+ Commitment for purchase of online software 1,695,500 -
+
+11. PROPERTY AND EQUIPMENT
+ Note 30 June 30 June
+ 2008 2007
+ (Rupees)
+
+ Operating fixed assets 11.1 72,321,711 59,470,487
+
+ Advance against capital expenditure - 8,606,000
+ 72,321,711 68,076,487
+
+11.1 Operating fixed assets
+ 2008
+ COST Rate DEPRECIATION Written down
+ As at Additions / As at (%) As at For the As at value as at
+ 01 July (disposal) 30 June 01 July year / 30 June 30 June
+ 2007 2008 2007 (disposal) 2008 2008
+ ---------------------------(Rupees)--------------------------- ---------------------------(Rupees)---------------------------
+
+ Office equipments 32,765,526 13,018,833 45,697,359 25 8,988,661 9,364,507 18,327,793 27,369,566
+ (87,000) (25,375)
+ Office furniture 9,739,265 15,433,701 25,172,966 10 510,925 1,251,338 1,762,263 23,410,703
+
+ Motor vehicles 35,556,272 7,778,589 34,722,390 20 9,090,990 6,564,797 13,180,948 21,541,442
+ (8,612,471) (2,474,839)
+ 78,061,063 36,231,123 105,592,715 18,590,576 17,180,642 33,271,004 72,321,711
+ (8,699,471) (2,500,214)
+
+
+ 2007
+ COST Rate DEPRECIATION Written down
+ As at Additions / As at (%) As at For the As at value as at
+ 01 July (disposal) 30 June 01 July year / 30 June 30 June
+ 2006 2007 2006 (disposal) 2007 2007
+ ---------------------------(Rupees)--------------------------- ---------------------------(Rupees)---------------------------
+
+ Office equipments 15,183,492 19,548,127 32,765,526 25 4,172,940 5,861,470 8,988,661 23,776,865
+ (1,966,093) (1,045,749)
+ Office furniture 739,700 8,999,565 9,739,265 10 90,542 420,383 510,925 9,228,340
+
+ Motor vehicles 19,136,243 19,891,229 35,556,272 20 4,642,711 5,524,158 9,090,990 26,465,282
+ (3,471,200) (1,075,879)
+ 35,059,435 48,438,921 78,061,063 8,906,193 11,806,011 18,590,576 59,470,487
+ (5,437,293) (2,121,628)
+----
+42 Annual Report 2008
+
+
+
+
+11.2 Disposal of operating fixed assets
+ The following is a statement of assets disposed off during the year with written down value exceeding Rs. 50,000:
+
+ Cost Accumulated Written Sale Gain / Particular of Buyers Mode of
+ depreciation down value proceeds (loss) disposal
+ ------------------------------------------(Rupees)------------------------------------------
+
+ Motor vehicle
+ Honda Civic 1,411,850 (164,716) 1,247,134 1,390,000 142,866 Optimus Limited Negotiation
+ Honda City 898,850 (209,732) 689,118 750,000 60,882 Optimus Limited Negotiation
+ Suzuki Cultus 577,202 (317,462) 259,740 300,000 40,260 Syeda Amreen Ghias Negotiation
+ Suzuki Cultus 560,000 (93,333) 466,667 500,000 33,333 Ex-Employee-Ali Khizer Negotiation
+ Suzuki Khyber 301,829 (35,213) 266,616 270,000 3,384 Ex-Employee-Azfar Alam Negotiation
+ Honda Civic 1,371,550 (320,028) 1,051,522 1,200,000 148,478 EFU General Insurance Limited Insurance claim
+ Suzuki Cultus 415,000 (83,002) 331,998 329,997 (2,001) Anwar Ahmed Khan Negotiation
+ Suzuki Cultus 569,580 (104,423) 465,157 506,624 41,467 Jahangir Siddiqui & Sons Negotiation
+ (Related Party)
+ Suzuki Cultus 325,000 (16,250) 308,750 330,000 21,250 Mohammad Fawad Negotiation
+ Suzuki Cultus 570,000 (380,000) 190,000 250,000 60,000 JS Bank (Related Party) Negotiation
+ Suzuki Khyber 350,000 (122,500) 227,500 340,617 113,117 EFU General Insurance Limited Insurance claim
+ Mitsubishi Lancer 1,069,840 (606,244) 463,596 640,000 176,404 Sheikh Nasar Munir Negotiation
+ 8,420,701 (2,452,903) 5,967,798 6,807,238 839,440
+
+ Motorcycle
+ Honda CD-70 KBV-9289 54,000 (9,000) 45,000 50,000 5,000 EFU General Insurance Limited Insurance claim
+ Honda CD-70 KDI-9494 36,790 (3,679) 33,111 32,435 (676) EFU General Insurance Limited Insurance claim
+ Honda CD-70 KDI-6360 50,490 (5,049) 45,441 46,974 1,533 EFU General Insurance Limited Insurance claim
+ Honda CD-70 KDK-4282 50,490 (4,208) 46,282 50,490 4,208 EFU General Insurance Limited Insurance claim
+ 191,770 (21,936) 169,834 179,899 10,065
+
+ Equipment
+ Note book 87,000 (25,375) 61,625 36,000 (25,625) EFU General Insurance Limited Insurance claim
+ 87,000 (25,375) 61,625 36,000 (25,625)
+ 8,699,471 (2,500,214) 6,199,257 7,023,137 823,880
+
+
+12. INTANGIBLE ASSETS
+ Note 30 June 30 June
+ 2008 2007
+ (Rupees)
+
+ Membership card 12.1 21,000,000 21,000,000
+ Computer software 12.2 573,291 1,000,001
+ 21,573,291 22,000,001
+
+12.1 This represents cost of membership card of the Karachi Stock Exchange (Guarantee) Limited with indefinite
+ useful life.
+
+12.2 This represents software which provides an integrated equities broking solution.
+
+ Opening balance - cost 7,300,000 5,800,000
+ Additions during the year 109,921 1,500,000
+ 7,409,921 7,300,000
+
+ Accumulated amortization at beginning of the year 6,299,999 3,866,665
+ Amortization for the year @ 33.33% p.a 25 536,631 2,433,334
+ 6,836,630 6,299,999
+ 573,291 1,000,001
+----
+Annual Report 2008 43
+
+
+
+
+13. LONG TERM LOANS, ADVANCES AND DEPOSITS
+ Note 30 June 30 June
+ 2008 2007
+ (Rupees)
+
+ Long term loans - secured
+ - Executives 13.1 & 13.3 121,197 345,670
+ - Employees 482,232 775,650
+ 13.2 603,429 1,121,320
+ Current maturity 16 (369,095) (769,397)
+ 234,334 351,923
+
+
+ Advances for expenses to contractors and suppliers for cars 116,831 592,980
+ Security deposits 13.4 4,176,463 1,740,213
+ 4,527,628 2,685,116
+
+13.1 Reconciliation of carrying amount of loans to executives:
+
+ Balance at beginning of the year 345,670 564,469
+ Disbursements 188,583 54,180
+ Repayments (413,056) (272,979)
+ Balance at end of the year 121,197 345,670
+
+13.2 Loan to executives and employees are given for purchase of home appliances at an interest rate of 8% to 12%
+ per annum in accordance with the Company's policy and terms of employment. The loans are repayable over
+ a period of two to five years and is secured against provident fund balance of the executives / employees.
+
+13.3 Maximum amount due from executives calculated with reference to the month-end balance was Rs. 0.534 million
+ (2007: Rs. 0.489 million).
+
+13.4 This includes Rs.1.425 million (2007: Rs.1.275 million) deposited with Karachi Stock Exchange (Guarantee) Limited,
+ National Clearing Company of Pakistan Limited and Central Depository Company of Pakistan Limited.
+
+14. SHORT TERM INVESTMENTS
+ Note 30 June 30 June
+ Investments in marketable securities 'at fair value 2008 2007
+ through profit or loss - held for trading' (Rupees)
+
+ Quoted equity securities 14.1 402,427,200 820,128,230
+ Units of MCB Dynamic Fund - 50,043,577
+ 402,427,200 870,171,807
+ Available for sale
+ Unquoted term finance certificates 14.2 70,000,000 98,468,630
+ Quoted - preference shares of Related Parties 14.3 235,682,876 69,493,200
+ 708,110,076 1,038,133,637
+----
+Annual Report 2008 45
+
+
+
+
+14.3 Quoted - Preference shares of Related Parties
+
+ 30 June 30 June Name of company 30 June 2008 30 June 2007
+ 2008 2007 Average Fair Fair
+ (Number of shares) Cost value value
+ (Rupees) (Rupees)
+
+ Pakistan International
+ 6,949,320 6,949,320 Containers Terminal Limited 14.3.1 69,493,200 66,018,540 69,493,200
+
+ 21,208,042 - Azgard Nine Limited 14.3.2 189,875,824 169,664,336 -
+ 259,369,024 235,682,876 69,493,200
+
+ Unrealised loss on
+ remeasurement at fair value (23,686,148)
+ 235,682,876
+
+14.3.1These are fully paid preference shares having issue price of Rs. 10 each and carrying dividend @ 10% per annum
+ payable annually in arrears on the issue price with a term of 7 years from the issue date on 6 November 2005.
+
+14.3.2These are non - convertible preference shares having issue price of Rs.10 each and carrying dividend
+ @ 8.95% per annum payable annually in arrears on the issue price with a term of 6 years from the issue date on
+ 24 September 2004.
+
+15. TRADE DEBTS - unsecured
+ Note 30 June 30 June
+ 2008 2007
+ Trade debts for purchase of shares on (Rupees)
+ behalf of clients
+ Considered good 15.1 1,968,329,120 1,901,409,676
+ Considered doubtful 3,641,219 -
+ 1,971,970,339 1,901,409,676
+ Provision for doubtful debts (3,641,219) -
+ 1,968,329,120 1,901,409,676
+
+ Trade debts of advisory services 3,446,403 3,396,403
+ Bad debts written off (1,660,253) -
+ 1,786,150 3,396,403
+ Forex and fixed income commission receivable 12,602,563 9,771,708
+ 1,982,717,833 1,914,577,787
+
+15.1 Amount due from related parties at the year end was as follows:
+
+ Azgard Nine Limited * 21,455,341 -
+ JS Bank Limited 2,452,472 * 2,210,797
+ Jahangir Siddiqui & Company Limited * 129,869,265 * 643,305,965
+ JS Investments Limited 8,316 * 1,039,782
+ Executives of the Company 6,130,314 * 67,351
+ Global Investment House - * 5,790,717
+ JS Global Staff Provident Fund 67,287 * 29,330
+ EFU Life Assurance Limited * 2,477,094 -
+ JS Income Fund 43,780 -
+ BankIslami Pakistan Limited 30,833 -
+ Unit Trust of Pakistan 2,877 -
+ * These amounts were subsequently settled through T+2 settlement system.
+----
+46 Annual Report 2008
+
+
+
+
+16. LOANS AND ADVANCES Note 30 June 30 June
+ 2008 2007
+ (Rupees)
+
+ Current maturity of long term loans - secured 13 369,095 769,397
+ Advances - staff 485,059 474,036
+ Advance against subscription and
+ offer for sale of shares 16.1 900,000,000 -
+ Advance against purchase of units - Namco
+ Income Fund 25,000,000 -
+ 925,854,154 1,243,433
+
+16.1 This represents amount advanced for subscription of 50,000,000 ordinary shares @ of Rs. 18 per share of Engro
+ Polymer and Chemicals Limited (formerly Engro Asahi Polymer & Chemicals Limited) for offer to general public
+ @ of Rs.18 per share under Subscription and Offer for Sale Agreement dated 13 December 2007.
+
+17. DEPOSITS AND SHORT TERM PREPAYMENTS
+
+ Deposits 17.1 1,020,502,119 580,000,000
+ Prepayments 9,214,216 8,097,838
+ Advance payment for software 17.2 2,029,428 -
+ 1,031,745,763 588,097,838
+
+17.1 This represents deposits with Karachi Stock Exchange (Guarantee) Limited and National Clearing Company of
+ Pakistan Limited against ready and future exposure.
+
+17.2 This represents amount paid to National Technology Group, Saudi Arabia for Online Broking Solution, in terms
+ of agreement dated 9 April 2008.
+
+18. MARK-UP RECEIVABLE Note 30 June 30 June
+ 2008 2007
+ (Rupees)
+
+ Income receivable on reverse repurchase transactions 3,402,136 3,682,339
+ Accrued mark-up on TFCs 4,154,548 2,185,484
+ 7,556,684 5,867,823
+
+19. OTHER RECEIVABLES
+ Out of pocket expenses - 400,329
+ Profit receivable on bank deposits 15,813,803 2,480,313
+ Dividend receivable from related parties 21,510,240 6,949,320
+ Unrealized gain on derivatives - 3,226,115
+ Other receivables 19.1 1,421,705 4,894,879
+ 38,745,748 17,950,956
+----
+48 Annual Report 2008
+
+
+
+
+24. CAPITAL GAIN ON SALE OF INVESTMENTS Note 30 June 30 June
+ 2008 2007
+ (Rupees)
+
+ Gain on sale of investment in open ended mutual funds 15,225,154 20,159,531
+ Capital gain on sale of shares 77,056,674 36,221,222
+ 92,281,828 56,380,753
+
+25. ADMINISTRATIVE AND OPERATING
+ EXPENSES
+
+ Salaries and benefits 194,543,505 118,459,679
+ Contributions to provident fund 2,079,074 1,925,657
+ Fee for Directors / Committee meetings 31.2 890,000 890,000
+ Printing and stationery 3,004,364 8,142,731
+ Telephone, fax, telegram and postage 7,186,763 6,866,905
+ Contract charges 10,509,863 5,860,065
+ Amortization of intangible assets 12.2 536,631 2,433,334
+ Rent, rates and taxes 38,854,120 33,862,748
+ Vehicle running expenses 4,521,008 4,316,152
+ Electricity, gas etc. 3,207,325 2,896,903
+ Legal and professional charges 1,896,398 1,603,404
+ Insurance 5,478,139 4,883,998
+ Newspaper and periodicals 209,091 984,627
+ Entertainment 426,731 504,098
+ Advertisement & business promotion 19,175,487 10,399,002
+ Office supplies 1,026,884 832,291
+ Depreciation expense 11.1 17,180,642 11,806,011
+ Auditors' remuneration 25.1 447,405 396,640
+ Fees and subscription 26,243,144 7,549,562
+ Conveyance and traveling 6,293,623 4,953,732
+ Repairs and maintenance 11,627,172 7,425,736
+ Computer expenses 12,307,071 9,641,846
+ KSE Clearing House and CDC Charges 82,090,579 55,477,061
+ Bad debts expenses 5,684,690 -
+ Royalty 25.2 3,125,000 2,500,000
+ Donation - 1,159,745
+ 458,544,709 305,771,927
+
+25.1 Auditors' remuneration
+
+ Audit fee 225,000 200,000
+ Certification including half year review 185,000 175,000
+ Out of pocket expenses 37,405 21,640
+ 447,405 396,640
+----
+Annual Report 2008 51
+
+
+
+
+31. REMUNERATION OF CHIEF EXECUTIVE, DIRECTORS AND EXECUTIVES
+
+ The aggregate amount charged in the financial statements for remuneration, including certain benefits to the
+ chief executive, directors and executives of the Company is as follows:
+ Chief Executive Director Executives
+ 30 June 30 June 30 June 30 June 30 June 30 June
+ 2008 2007 2008 2007 2008 2007
+ -------------(Rupees)------------ -------------(Rupees)------------ -------------(Rupees)------------
+
+ Managerial remuneration 2,000,000 2,000,000 - - 12,856,437 10,515,439
+ House rent allowance 800,000 800,000 - - 5,142,575 4,206,175
+ Utilities allowance 200,000 200,000 - - 1,285,644 1,051,544
+ Performance bonus 7,000,000 2,000,000 - - 12,650,000 625,000
+ Staff Retirement Benefits 200,000 - - - 696,332 -
+ Medical 83,754 113,598 - - 54,743 79,777
+ 10,283,754 5,113,598 - - 32,685,731 16,477,935
+
+ Number of persons 1 1 - - 15 11
+
+
+31.1 The Company provides the chief executive and certain executives with Company maintained cars.
+
+31.2 The Company has also paid Rs. 0.890 million to 2 non-executive directors (2007: Rs. 0.890 million to 2 non-
+ executive directors) as fee for directors / committee meetings.
+
+32. RELATED PARTY TRANSACTIONS
+ Related parties comprises of major shareholders, associated companies with or without common directors,
+ other companies with common directors, retirement benefit fund, directors, key management personnel and
+ their close family members. Transactions with related parties are entered into at rates negotiated with them.
+
+ Details of transactions and balances at year end with related parties, other than those which have been disclosed
+ elsewhere in these financial statements, are as follows:
+ 30 June 30 June
+ 2008 2007
+ (Rupees)
+
+ Investment in preference shares 189,875,824 -
+ Cash deposit 115,716,148 -
+ Purchase of Term Finance Certificates - 233,460,000
+ Purchase of vehicle 325,000 415,000
+ Sales of fixed assets - cost 1,139,580 625,000
+ Proceeds from issue of shares to Global Investment House - 1,871,605,500
+ Brokerage and advisory income earned from:
+ - Directors 3,267,839 343,426
+ - Associated companies & related parties 133,832,343 34,019,148
+ Contributions to staff retirement fund 2,079,074 1,925,656
+ Payment on account of expenses 38,486,448 31,684,032
+ Royalty 3,125,000 2,500,000
+ Key management compensation 22,893,109 37,011,298
+ Dividend income on preference shares 21,510,240 -
+----
+Annual Report 2008 53
+
+
+
+
+33.4 Liquidity risk
+
+ Liquidity risk is the risk that an enterprise will encounter difficulties in raising funds to meet its obligations and
+ commitments.
+
+ Prudent liquidity risk management implies maintaining sufficient cash and marketable securities, the availability
+ of funding to an adequate amount of committed credit facilities and the ability to close out market positions
+ due to the dynamic nature of the business. The Company's treasury aims at maintaining flexibility in funding
+ by keeping committed credit lines available.
+
+33.5 Interest rate risk exposure
+
+ In respect of income earning financial assets and interest bearing financial liabilities, the following tables indicate
+ their average effective interest rate at the reporting date and the period in which they mature or, if earlier, reprice:
+ Effective 30 June 2008
+ rate of Interest bearing Non- Total
+ mark-up/ Less One month Three One year Interest
+ return than one to three months to to five bearing
+ (%) month months one year years
+ -------------------------------------------------------------------------(Rupees)----------------------------------------------------------------------
+ Financial assets
+ Long term loans, advances
+ and deposits 8 to 12 - - - 234,334 4,293,294 4,527,628
+ Short term investments 8.95 to 13.06 70,000,000 - 235,682,876 - 402,427,200 708,110,076
+ Trade debts - - - - 1,982,717,833 1,982,717,833
+ Loans and advances 8 to 12 - - 369,095 - 925,485,059 925,854,154
+ Deposits and short
+ term prepayments 8 950,000,000 - - - 70,502,119 1,020,502,119
+ Mark-up receivable - - - - - 7,556,684 7,556,684
+ Other receivables - - - - - 38,745,748 38,745,748
+ Receivable under reverse
+ repurchase / continuous
+ funding system transactions 13.91 to 28.91 530,106,289 - - - - 530,106,289
+ Cash and bank balances 1 - 11 203,085,370 - - - 4,916,756 208,002,126
+ 1,753,191,659 - 236,051,971 234,334 3,436,644,693 5,426,122,657
+
+ Financial liabilities
+
+ Creditors, accrued expenses
+ and other liabilities - - - - - 2,264,113,388 2,264,113,388
+ Interest and mark-up accrued - - - - - 15,067,150 15,067,150
+ - - - - - 2,279,180,538 2,279,180,538
+
+ On-balance sheet gap 1,753,191,659 - 236,051,971 234,334 1,157,464,155 3,146,942,119
+
+ Off Balance Sheet
+ Commitments in respect of
+ reverse repo transactions 13.91 to 29.97 (16,918,521) - - - - (16,918,521)
+ Future sale transactions of
+ equity securities entered into
+ by the Company in respect
+ of which the sale transaction
+ has not been settled as at 30
+ June. - - - - - (409,725,810) (409,725,810)
+ Commitment for capital
+ expenditure - - - - - - -
+ Commitment for purchase of
+ online software - - - - - (1,695,500) (1,695,500)
+
+ (16,918,521) - - - (411,421,310) (428,339,831)
+
+ Cummulative Gap 1,736,273,138 1,736,273,138 1,972,325,109 1,972,559,443 2,718,602,288 2,718,602,288
+----
+54 Annual Report 2008
+
+
+
+
+ Effective 30 June 2007
+ rate of Interest bearing Non- Total
+ mark-up/ Less One month Three One year Interest
+ return than one to three months to to five bearing
+ (%) month months one year years
+ -------------------------------------------------------------------------(Rupees)----------------------------------------------------------------------
+ Financial assets
+
+
+
+ Long term loans, advances
+ and deposits 8 to 12 - - - 351,923 2,333,193 2,685,116
+ Short term investments 10 to 16.5 98,468,630 - 69,493,200 - 870,171,807 1,038,133,637
+ Trade debts - - - - - 1,914,577,787 1,914,577,787
+ Loans and advances 8 to 12 - - 769,397 - 474,036 1,243,433
+ Deposits and short
+ term prepayments 8 to 12 580,000,000 - - - - 580,000,000
+ Mark-up Receivable - - - - - 5,867,823 5,867,823
+ Other receivables - - - - - 17,950,956 17,950,956
+ Receivable under reverse
+ repurchase / continuous
+ funding system transactions 11.50 to 16 1,573,890,024 - - - - 1,573,890,024
+ Cash and bank balances 0.3 - 9.5 13,456,280 - - - 92,660,374 106,116,654
+ 2,265,814,934 - 70,262,597 351,923 2,904,035,976 5,240,465,430
+
+ Financial liabilities
+ Running finance under
+ mark up arrangements 12.50 to 13.50 246,473,078 - - - - 246,473,078
+ Creditors, accrued expenses
+ and other liabilities - - - - - 2,001,123,891 2,001,123,891
+ Interest and mark-up accrued - - - - - 540,717 540,717
+ 246,473,078 - - - 2,001,664,608 2,248,137,686
+
+ On-balance sheet gap 2,019,341,856 - 70,262,597 351,923 902,371,368 2,992,327,744
+
+ Off Balance Sheet
+ Commitments in respect of
+ reverse repo transactions 11.5 361,768,780 - - - - 361,768,780
+ Future sale transactions of
+ equity securities entered into
+ by the Company in respect
+ of which the sale transaction
+ has not been settled as at 30
+ June. - - - - - (828,283,150) (828,283,150)
+ Commitment for capital
+ expenditure - - - - - (12,909,000) (12,909,000)
+
+ 361,768,780 - - - (841,192,150) (479,423,370)
+
+ Cummulative Gap 2,381,110,636 2,381,110,636 2,451,373,233 2,451,725,156 2,512,904,374 2,512,904,374
+
+
+
+
+33.6 Fair value of financial instruments
+
+ The fair value of investments categorised as 'financial assets at fair value through profit and loss - held for trading'
+ and 'available for sale' is based on the closing market prices ruling at the day-end. The management is of the
+ view that the fair value of the remaining financial assets and liabilities are not significantly different from their
+ carrying values.
+----
+Annual Report 2008 57
+
+
+
+
+ PATTERN OF SHARE HOLDING FORM "34" SHAREHOLDER'S STATISTICS
+
+ AS AT JUNE 30, 2008
+
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Number of Share Holding Total Shares
+ Shareholders From To Held
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ 270 1 100 17,538
+ 333 101 500 85,450
+ 105 501 1000 80,548
+ 202 1001 5000 348,008
+ 19 5001 10000 126,583
+ 5 10001 15000 60,150
+ 2 15001 20000 35,315
+ 1 20001 25000 25,000
+ 2 30001 35000 68,246
+ 1 35001 40000 40,000
+ 1 50001 55000 50,300
+ 1 55001 60000 60,000
+ 1 65001 70000 68,310
+ 1 80001 85000 83,700
+ 1 120001 125000 123,000
+ 1 155001 160000 156,285
+ 1 205001 210000 208,300
+ 2 225001 230000 454,600
+ 1 405001 410000 409,485
+ 1 450001 455000 450,700
+ 1 495001 500000 500,000
+ 1 1210001 1215000 1,213,054
+ 2 15520001 15525000 31,049,978
+ 955 35,714,550
+
+
+
+ Categories of Number of Total Shares Percentage
+ S.No. Shareholders Shareholders Held
+
+ 1 Individuals 900 3,073,744 8.61%
+ 2 Investment Companies 44 31,355,911 87.80%
+ 3 Insurance Companies 4 579,900 1.62%
+ 4 Joint Stock Companies 2 68,360 0.19%
+ 5 Mudarabas and Mutual Funds 2 8,500 0.02%
+ 6 Foreign Investor 1 208,300 0.58%
+ 7 Other(s)
+ Trustee - Siddiqui Foundation 409,485
+ Kaymo Trading (FZE) 10,350 2 419,835 1.18%
+ 955 35,714,550 100.00%
+
+ * Includes 871 CDC Beneficial Owner as per list appear on CDS.
+----
+58 Annual Report 2008
+
+
+
+
+DISCLOSURE TO PATTERN OF SHAREHOLDING As at June 30, 2008
+Serial No. Description No. of Share Holders No. of
+ Shares Held
+
+ 1 Associated Companies, Undertakings and Related Parties
+
+ M/s Jahangir Siddiqui & Company Limited 1 15,524,983
+ M/s Global Investment House, K.S.C.C 1 15,524,995
+ M/s Jahangir Siddiqui Securities Services Limited 1 228,700
+ 31,278,678
+
+ 2 NIT and ICP Nil Nil
+
+ 3 List of Directors, CEO and their spouses and minor children
+
+ Mr. Adil Matcheswala 1 5,051
+ Mr. Aslam Khaliq 1 6,211
+ Mr. Ahsen Ahmed 1 1
+ Syed Nadir Shah 1 1
+ Mr. Omer M. El-Quqa 1 3
+ Mr. Eyad N. Abu Huwaij 1 3
+ Mrs. Maha K. Al-Ghunaim 1 3
+ 11,273
+
+ 4 List of Executives Nil Nil
+
+ 5 Public Sector Companies and Corporations Nil Nil
+
+ 6 Banks Development Financial Institutions, Non-Banking Finance
+ Institutions, Insurance Companies, Modarabas and
+ Mutual Funds 6 588,400
+
+ 7 Joint Stock Companies & Others 46 773,728
+
+ 8 Individuals 893 3,062,471

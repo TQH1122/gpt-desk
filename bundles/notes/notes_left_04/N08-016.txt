@@ -1,0 +1,755 @@
+Label: N08-016
+Company: Adamjee Life Assurance Company Limited
+Report year (YEAR): 2025
+
+adamjeelife Annual Report 2025
+
+
+
+
+ Strategic Objectives Rating of the Company
+ • Outlook: Stable • Rating Agency: PACRA • Rating Date: 13, August 2025
+ • Action: Upgrade
+
+
+
+
+ Capitalize strategic
+ partnerships to capture
+ digital space
+ AA
+ Increase market share
+ & attain profitability in
+ direct distribution model
+ Achieve excellence in
+ quality of sales and after
+ sale services
+ Create product awareness
+ and its value proposition
+ among masses
+ Prepare for new lines
+ and territories of
+ business
+ Bring product innovation
+ to strengthen long term
+ value for our customers
+
+
+
+
+14 15
+----
+adamjeelife Annual Report 2025
+
+
+
+
+ Directors’ Report
+ Profit before tax amounted to Rs. 2,144.78 million, while profit after tax stood at Rs. 1,314.31 Future Outlook
+ milion, reflecting around 15.2% decrease compared to the previous year due to factors mentioned
+ above in addition to the variation in product mix inclined more towards single premium business. Pakistan’s economy continues its journey of structural reform, with improving macroeconomic
+ indicators expected to support higher liquidity and disposable income over the medium term.
+ New regular premium business from the bancassurance segment recorded a remarkable growth These developments are anticipated to create greater demand for financial protection and long
+ of 57.61% during the year reflecting Company’s distribution strength & reach in bancassurance. term savings products.
+
+ The Company’s Direct distribution channel is more or less at same level as it was in 2024 in line The Company remains focused on product innovation, digital enablement, customer experience
+ with the Company’s continued focus to imporve quality of business, policy compliance and enhancement, and distribution expansion. Declining interest rates in the coming periods may
+ balancing distribution cost. pose challenges for investment returns; however, the Company is actively adjusting its investment
+ strategy to mitigate associated risks.
+ Total new regular premium business amounted to Rs. 4,020 million registering growth of 43%.
+ The final stages of IFRS-17 implementation will remain a key focus area in 2026, requiring sustained
+ Business from the group life segment stood at Rs. 1,427 million, reflecting 29.10% growth during technical effort and resource allocation. The Company has adequately budgeted for this initiative
+ the year. and remains committed to timely compliance.
+ Single premium policies contributed Rs. 20,847 million in gross premium, reflecting 22% growth. The Company continues to be adequately capitalized, with all statutory funds maintaining solvency
+ margins well above regulatory requirements.
+ Renewal premiums amounted to Rs. 10,185 million which is 1% more than the last year net-off
+ increasing maturity commitments paid off by the Company. Earnings Per Share
+ The returns and policyholders’ cash values improved across funds invested predominantly in debt The basic and diluted earnings per share for the year 2025 were Rs. 5.01 as compared to Rs. 5.92
+ and money market instruments. The average return earned on all funds combined during the in 2024.
+ year was 17.32% p.a.
+ Dividends to Shareholders
+ Regulatory & Accounting Developments
+ The Board of Directors has recommended a final cash dividend of Rs. 1.50per share, i.e. 15%. This
+ During the year, developments relating to active court petitions on provincial sales tax on life and is in addition to the interim cash dividend of Rs. 1 per share (10%), making a total cash dividend of
+ health insurance remained under review at the industry level with close co-ordination with the Rs. 2.5 per share, i.e. 25% for the year 2025, subject to approval of shareholders at the Annual
+ legal counsels. The auditors have included an ‘emphasis of matter’ paragarph in their audit report General Meeting to be held on April 27th 2026.
+ owing to its significance.
+ Insurer Financial Strength Rating (IFS)
+ The Company continued its phased implementation of IFRS 17 in line with the roadmap prescribed
+ by the SECP. During 2025, the Company successfully completed Dry Run 1, marking the completion The Pakistan Credit Rating Agency Limited (PACRA) carried out its annual review during August
+ of a key implementation phase, and progressed towards subsequent dry runs and parallel 2025 and enhanced the Company’s IFS rating at AA with a Stable Outlook.
+ reporting readiness. The implementation remains a major strategic initiative, requiring significant
+ system enhancements and specialized actuarial and technical resources. Awards and Accolades
+
+ Window Takaful Operations During the year, Adamjee Life Assurance Co. Ltd. was recognized as the Fastest Growing Brand at
+ the 16th Brand of the Year Awards – Northern Edition 2025, reflecting the Company’s sustained
+ The gross contribution generated from Window Takaful Operations during the year amounted to growth, increasing customer trust, and continued focus on innovation within Pakistan’s life
+ Rs. 6,097 million (2024: Rs. 4,259 million). The profit before tax reported for the year is Rs. 479.34 insurance industry.
+ million, reflecting 13.5% growth compared to last year. The new business mix of takaful posted
+ growth of 57% (2024: 26%). In addition, the Company was awarded a Certificate of Merit at the 40th Corporate Excellence
+ Awards 2025, organized by the Management Association of Pakistan. This recognition marked the
+ Surplus Transfer Company’s first participation in the Corporate Excellence Awards and acknowledged its
+ commitment to organizational excellence, sound governance practices, and customer-focused
+ During the year, a surplus of Rs. 1,250 million was transferred from the statutory funds to the performance.
+ shareholders’ fund, based on the advice of the Appointed Actuary of the Company.
+ In addition, the Company continues to maintain its ISO 9001:2015 (Quality Management System)
+ and ISO 27001:2022 (Information Security Management System) certifications, reinforcing its
+ commitment to operational excellence, customer service quality, and robust information security
+ controls across all business functions.
+
+
+
+84 85
+----
+adamjeelife | Annual Report
+
+
+
+ Statement of Financial Position
+ As at December 31, 2025
+ 2025 2024
+ Note
+-------------------------------------------------------------------------------------------------------------------------------------------------(Rupees in '000)-------------------------------------
+
+ Assets
+ Property and equipment 5 403,889 235,496
+ Intangible assets 6 20,831 21,830
+ Right of use assets 7 502,825 666,460
+ Investment property 8 1,182,300 1,154,800
+ Investments
+ Equity securities 9 18,090,569 15,207,952
+ Government securities 10 92,755,089 79,582,456
+ Debt securities 11 4,665,312 3,539,281
+ Open-ended mutual funds 12 7,951,760 7,421,764
+ Loan secured against life insurance policies 5,977 8,389
+ (Insurance / takaful) / (reinsurance / retakaful) receivables 13 316,514 78,133
+ Loans, advances and other receivables 14 1,566,418 1,668,201
+ Taxation - payments less provision 627,524 561,426
+ Prepayments 15 91,053 52,847
+ Cash at bank 16 6,412,471 6,245,914
+ Total Assets 134,592,532 116,444,949
+
+ Equity and Liabilities
+ Capital and reserves attributable to Company's equity holders
+ Ordinary share capital 17 2,625,000 2,500,000
+ Money ceded to Waqf fund 500 500
+ Retained earnings arising from business other than
+ participating business attributable to shareholders (Ledger account D) 2,049,110 1,894,641
+
+ Revenue reserves
+ Deﬁcit on revaluation of available for sale investments 104,130 (10,972)
+ Unappropriated proﬁt 1,555,262 1,048,560
+ Total Equity 6,334,002 5,432,729
+
+ Liabilities
+ Insurance / takaful liabilities 18 124,289,446 106,352,404
+ Retirement beneﬁt obligation 19 58,296 72,124
+ Deferred taxation 20 1,366,646 1,217,817
+ Lease liabilities 21 569,115 660,903
+ Premium / contribution received in advance 609,889 1,347,412
+ Reinsurance / retakaful payables 22 270,509 164,253
+ Unclaimed dividends 83 104
+ Other creditors and accruals 23 1,094,546 1,197,203
+ Total Liabilities 128,258,530 111,012,220
+
+ Total Equity and Liabilities 134,592,532 116,444,949
+
+ Contingencies and commitments 24
+ The annexed notes 1 to 49 form an integral part of these ﬁnancial statements.
+
+
+
+
+ Umer Mansha Ismail Arif Raﬁ
+
+
+
+
+ 140
+----
+adamjeelife | Annual Report
+
+
+
+
+ the most signiﬁcant eﬀects on the amount recognized in the ﬁnancial statements and information
+ about assumptions and estimation uncertainties with signiﬁcant risk of resulting in a material
+ adjustment to the carrying amounts of assets and liabilities in the subsequent year are described
+ as follows:
+ Note
+ - Policyholders' liabilities and underlying actuarial assumptions 3.1,3.4 & 18
+ - Residual value and useful lives of property and equipment, intangibles and ROUA 3.11, 5, 6 & 7
+ - Retirement beneﬁt obligations 3.5 & 19
+ - Investment property 3.13 & 8
+ - Taxation and deferred taxation 3.19, 20 & 36
+ - Lease liabilities and related assets 3.6 & 21
+ - Classiﬁcation and impairment of investments 3.14, 9, 10, 11 & 12
+ - Provisions 3.8
+ - Contingencies and commitments 24
+
+ 2025 2024
+ Note
+--------------------------------------------------------------------------------------------------------------------------------------------------(Rupees in '000)-------------------------------------
+ 5. PROPERTY AND EQUIPMENT
+ Operating Assets 5.1 403,889 224,176
+ Capital Work in Progress 5.2 - 11,320
+ 403,889 235,496
+ 5.1 Operating assets
+ Cost Depreciation Written
+ down values
+ As at As at As at
+ Transferred (Disposals / As at January (Disposals / as at
+ January 01, Additions December For the year December
+ from CWIP write-oﬀ) 01, 2025 write-oﬀ) December
+ 2025 31, 2025 31, 2025
+ 31, 2025
+ --------------------------------------- (Rupees in '000) -------------------------------------- Rate % -------------------------------------- (Rupees in '000) --------------------------------------
+
+ Leasehold improvements 69,744 11,926 13,035 (1,987) 92,718 14.3% 33,042 11,240 (1,596) 42,686 50,032
+ Furniture and ﬁxtures 61,970 2,229 4,436 (8,904) 59,731 14.3% 40,947 7,139 (7,833) 40,253 19,478
+ Oﬃce equipment 65,154 9,466 1,121 (4,493) 71,248 20% 44,288 8,320 (4,466) 48,142 23,106
+ Computer and related
+ equipment 185,257 121,757 - (4,158) 302,856 33.3% 157,267 26,026 (4,054) 179,239 123,617
+ Motor vehicles 180,485 127,892 - (23,820) 284,557 20% 62,890 44,854 (10,843) 96,901 187,656
+
+ 562,610 273,270 18,592 (43,362) 811,110 338,434 97,579 (28,792) 407,221 403,889
+
+ Cost Depreciation Written down
+ As at Additions Transferred (Disposals / As at As at January For the year (Disposals / As at values as at
+ January 01, from CWIP write oﬀs) December 01, 2024 write oﬀs) December December
+ 2024 31, 2024 31, 2024 31, 2024
+ ---------------------------------------- (Rupees in '000) --------------------------------------- Rate % -------------------------------------- (Rupees in '000) --------------------------------------
+
+ Leasehold improvements 71,594 10,023 1,295 (13,168) 69,744 14.3% 26,091 10,410 (3,459) 33,042 36,702
+ -
+ Furniture and ﬁxtures 61,676 2,307 - (2,013) 61,970 14.3% 34,780 7,239 (1,072) 40,947 21,023
+ -
+ Oﬃce equipment 54,022 12,358 - (1,226) 65,154 20% 38,761 6,643 (1,116) 44,288 20,866
+ -
+ Computer and related
+ equipment 178,059 15,065 - (7,867) 185,257 33.3% 139,218 25,040 (6,991) 157,267 27,990
+ -
+ Motor vehicles 130,689 56,821 - (7,025) 180,485 20% 39,605 29,029 (5,744) 62,890 117,595
+ 496,040 96,574 1,295 (31,299) 562,610 278,455 78,361 (18,382) 338,434 224,176
+
+
+
+
+ 175
+----
+adamjeelife | Annual Report
+
+
+
+
+12.1 Fair value through proﬁt or loss (held for trading)
+
+ 2025 2024
+ Carrying Impairment / Market Carrying Impairment / Market
+ value provision value value provision value
+ ------------------------------------------------------------(Rupees in '000) -----------------------------------------------------------
+
+ Related parties 4,280,428 - 5,611,071 3,804,635 - 5,340,023
+ Others 2,307,102 2,340,689 1,962,526 2,081,741
+ 6,587,530 - 7,951,760 5,767,161 - 7,421,764
+
+ Details of open-ended mutual funds - fair value through proﬁt or loss
+ 2025 2024
+ No. of units Market value No. of units Market value
+ (Rupees (Rupees
+ in 000) in 000)
+
+ Related parties - MCB Funds
+
+ MCB Pakistan Stock Market Fund 8,403,078 3,052,220 8,715,370 1,985,548
+ Alhamra Islamic Stock Fund 26,628,590 811,906 58,448,080 1,281,766
+ Alhamra Islamic Income Fund - - 8,672,001 987,267
+ Alhamra Islamic Asset Allocation Fund 2,640,092 580,239 2,415,312 375,885
+ MCB Pakistan Dividend Yield Plan /
+ Opportunity Fund Opportunity Fund 649,452 232,660 759,297 176,104
+ Pakistan Asset Allocation Fund - - 1,016,279 175,013
+ Alhamra Opportunity Fund-Dividend Strategy Plan 1,215,123 256,761 1,079,336 156,612
+ MCB Cash Management Optimizer - - 1,392,263 154,996
+ Alhamra Cash Management Optimizer 1,203,871 126,936 334,538 36,389
+ MCB Pakistan Sovereign Fund 85,127 4,938 172,630 10,406
+ MCB Pakistan Assets Allocation Fund 1,982,238 480,439 - -
+ MCB Pakistan Dividend Yield Plan 180,923 64,814 - -
+ Pakistan Income Fund 2,725 158 2,328 37
+ 5,611,071 5,340,023
+
+
+ Others
+ Faysal Halal Amdani Fund 3,547,415 378,272 - -
+ Faysal Halal Amdani Fund II 16,869,712 1,706,144 - -
+ Faysal Halal Amdani Fund III 1,437,050 144,185 - -
+ Faysal Islamic Soverign Plan I - - 12,331,796 1,358,716
+ Faysal Islamic Special Income Plan III - - 6,619,336 717,820
+ Faysal Islamic Cash Fund 556,508 55,841 - -
+ NBP Income Fund 542,678 5,740 - -
+ NBP Income Fund of Fund-NBP Cash Plan I - - 474,037 5,205
+ NBP Fixed Term Munafa Plan 4,996,602 50,507 - -
+ 2,340,689 2,081,741
+
+
+ Total 7,951,760 7,421,764
+
+
+
+
+ 185
+----
+adamjeelife | Annual Report
+
+
+
+
+ 21.4 Maturity Analysis
+ 2025 2024
+ Present value Future Minimum Present value of Future Minimum
+ of minimum ﬁnancial lease minimum lease ﬁnancial lease
+ lease charges payments payments charges payments
+ payments
+ ------------------- (Rupees in '000) ------------------ ------------------- (Rupees in '000) --------------------
+
+ Not later than one year 112,855 67,020 179,875 104,752 82,185 186,937
+ Later than one year but
+ not later than three years 156,122 90,944 247,066 274,478 117,798 392,276
+ Later than three years
+ but not later than ﬁve years 300,138 81,932 382,070 281,673 35,215 316,888
+ 569,115 239,896 809,011 660,903 235,198 896,101
+
+ 2025 2024
+ Note
+--------------------------------------------------------------------------------------------------------------------------------------------------(Rupees in '000)-------------------------------------
+ 22. REINSURANCE / RETAKAFUL PAYABLES
+
+
+ Due to reinsurers / retakaful operators 270,509 164,253
+
+ 23. OTHER CREDITORS AND ACCRUALS
+
+ Agents commission payable 564,121 633,764
+ Accrued expenses 23.1 498,537 515,262
+ Other tax payable 24,980 35,200
+ Payable to related parties 6,908 12,977
+ 1,094,546 1,197,203
+
+ 23.1 This includes provision for compensated absences amounting in aggregated to Rs. 102.84 million
+ (December 31, 2024: Rs. 90.87 million) and provision against expenses amounting to Rs. 236.97
+ million (December 31, 2024: Rs. 277.7 million).
+
+ 24. CONTINGENCIES AND COMMITMENTS
+
+ 24.1 CONTINGENCIES
+
+ 24.1.1 Sales tax on life insurance premium
+
+ Sindh Revenue Board (SRB) vide notiﬁcation no. SRB 3-4/5/2019 dated May 8, 2019, extended the
+ exemption on life insurance till June 30, 2019. Subsequently, life insurance was made taxable from
+ July 1, 2019, at the rate of 3% and group life insurance at the rate of 13%. With eﬀect from November
+ 1, 2018 the Punjab Revenue Authority (PRA) withdrew its exemption on life and health insurance
+ and made the same subject to Punjab Sales Tax (PST). The Company collectively through the forum
+ of Insurance Association of Pakistan (“IAP”) ﬁled a constitutional petition in the Lahore High Court
+ (LHC) and in the High Court of Sindh (SHC) at Karachi on September 28, 2019 and November 28,
+ 2019 against PRA and SRB respectively on the following main contentions:
+
+
+
+ 197
+----
+adamjeelife | Annual Report
+
+
+
+
+ 2025 2024
+--------------------------------------------------------------------------------------------------------------------------------------------------(Rupees in '000)-------------------------------------
+
+
+ Balances outstanding as at the end of the year
+
+ Holding company
+
+ Insurance premium receivable - 4
+ Claims and other payable 393 350
+
+ Associated undertakings
+
+ Premium / contribution due but unpaid 18,162 11,555
+ Bank deposits 5,956,607 5,955,836
+ Investments held 10,523,232 8,847,037
+ Commission payable 333,036 408,994
+ Claims payable 14,186 4,036
+ Premium received in advance 1,047 5,021
+
+ Other related parties
+
+ Premium / contribution due but unpaid 6,680 3,744
+ Premium received in advance 773 130
+
+ Key management personnel
+
+ Short term loans (as per policy) 2,801 6,384
+
+ Retirement beneﬁt plan (gratuity fund)
+
+ Payable to gratuity fund (58,296) (72,124)
+
+
+ 39. REMUNERATION OF CHIEF EXECUTIVE, DIRECTORS AND EXECUTIVES
+ Chief Executive Directors Executives
+ 2025 2024 2025 2024 2025 2024
+------------------------------------------------------------------------------------------------------------------------(Rupees in '000)---------------------------------------------------------------
+ Fee - - 1,003 850 - -
+ Managerial remuneration 22,847 20,928 - - 412,336 359,376
+ Compensated absence 1,419 860 - - 21,207 20,117
+ Bonus 10,464 9,513 - - 121,179 107,650
+ Rent and house maintenance 9,139 8,371 - - 164,934 143,751
+ Utilities 2,285 2,093 - - 41,234 35,938
+ Medical 660 630 - - 31,182 28,440
+ Conveyance, other allowance
+ and beneﬁts 60 90 - - 143,810 124,739
+ 46,874 42,485 1,003 850 935,882 820,011
+ Number of persons 1 1 6 6 306 279
+
+
+
+
+ 211
+----
+adamjeelife | Annual Report
+
+
+
+
+ 42.1.6 Liquidity risk
+
+ Liquidity risk is the risk that the Company will encounter diﬃculty in meeting obligations associated
+ with ﬁnancial liabilities that are settled by delivering cash or another ﬁnancial asset. Liquidity risk
+ arises because of the possibility that the Company could be required to pay its liabilities earlier
+ than expected or it encounters diﬃculty in raising funds to meet commitments associated with
+ ﬁnancial liabilities as they fall due.
+
+ The Company is maintaining suﬃcient liquid assets both in the form of cash deposits and liquid
+ securities to meet its long term and short term cash requirements.
+
+ 42.1.7 Credit risk
+
+ Credit risk is the risk which arises with the possibility that one party to a ﬁnancial instrument will fail
+ to discharge its obligation and cause the other party to incur a ﬁnancial loss.
+
+ Concentration of credit risk arises when a number of counter parties have similar types of business
+ activities. As a result, any change in economic, political or other conditions would aﬀect their ability
+ to meet contractual obligations in a similar manner. Major credit risk arises in credit exposure to
+ group life policyholders on account of premiums / contribution due but unpaid and on bank
+ balances.
+
+ The management monitors exposure to credit risk through regular review of credit exposure and
+ assessing credit worthiness of counter parties. The maximum exposure to credit risk at the
+ reporting date is:
+ 2025 2024
+ Note
+--------------------------------------------------------------------------------------------------------------------------------------------------(Rupees in '000)-------------------------------------
+
+
+ Debt securities 4,665,312 3,539,281
+ Open-ended mutual funds 7,951,760 7,421,764
+ Loan secured against life insurance policies 5,977 8,389
+ Insurance / takaful / reinsurance / retakaful receivables 13 316,514 78,133
+ Loans and other receivables 1,553,359 1,603,880
+ Cash at bank 6,402,608 6,233,688
+ 20,895,530 18,885,135
+
+
+
+
+ 219
+----
+adamjeelife | Annual Report
+
+Window Takaful Operations (Un-audited)
+
+Statement of Financial Position
+As at December 31, 2025
+ 2025 2024
+ Operator's Statutory Operator's Statutory
+ Total Total
+ Sub Fund Fund Sub Fund Fund
+
+ Note ---------------------------------------------------- (Rupees in '000) ----------------------------------------------------
+Assets
+
+Right of use assets 6 74,665 - 74,665 87,800 - 87,800
+Investments
+ Equity securities 7 253,200 2,069,846 2,323,046 78,195 1,435,276 1,513,471
+ Government securities 8 624,282 9,153,695 9,777,977 432,710 8,169,290 8,602,000
+ Debt securities 9 - 2,394,203 2,394,203 - 262,332 262,332
+ Open-ended mutual funds 10 114,437 3,095,302 3,209,739 200,753 3,384,700 3,585,453
+Takaful / retakaful receivables - 64,067 64,067 - 24,557 24,557
+Accrued income on investments and others 11 17,925 188,134 206,059 47,214 170,364 217,578
+Interfund receivable - 19,211 19,211 - 28,807 28,807
+Taxation - payments less provision 11,842 178,967 190,809 10,983 179,020 190,003
+Cash and bank 12 182,598 2,738,526 2,921,124 266,243 2,347,778 2,614,021
+Total assets 1,278,949 19,901,951 21,180,900 1,123,898 16,002,124 17,126,022
+
+Equity and Liabilities
+
+Capital contributed from shareholders fund 35,630 - 35,630 35,630 - 35,630
+Money ceded to waqf fund - 500 500 - 500 500
+Retained earnings arising from business other than
+ participating business attributable to shareholders
+ (Ledger account D) 549,200 - 549,200 439,941 - 439,941
+Total equity 584,830 500 585,330 475,571 500 476,071
+
+Liabilities
+
+Takaful liabilities 13 93,905 19,713,926 19,807,831 87,213 15,822,736 15,909,949
+Retirement beneﬁt obligation 5,827 - 5,827 1,224 - 1,224
+Lease liabilities 6 64,812 - 64,812 71,661 - 71,661
+Deferred taxation 352,445 - 352,445 282,367 - 282,367
+Contribution received in advance - 139,743 139,743 - 170,122 170,122
+Retakaful payables - 40,095 40,095 - 8,753 8,753
+Interfund payable 19,212 - 19,212 28,807 - 28,807
+Other creditors and accruals 157,918 7,687 165,605 177,055 13 177,068
+Total liabilities 694,119 19,901,451 20,595,570 648,327 16,001,624 16,649,951
+
+Total equity and liabilities 1,278,949 19,901,951 21,180,900 1,123,898 16,002,124 17,126,022
+
+
+Contingencies and commitments 14
+
+The annexed notes 1 to 34 form an integral part of this ﬁnancial statements.
+
+
+
+
+ Umer Mansha Ismail Arif Raﬁ
+
+
+
+
+254
+----
+adamjeelife | Annual Report
+
+
+
+
+ 2025 2024
+ Note
+--------------------------------------------------------------------------------------------------------------------------------------------------(Rupees in '000)-------------------------------------
+
+ 10. INVESTMENT IN OPEN-ENDED MUTUAL FUNDS
+
+ Fair value through proﬁt and loss (held for trading) 10.1 3,209,739 3,585,453
+
+
+ 10.1 Fair value through proﬁt and loss (held for trading)
+
+ 2025 2024
+ Carrying Provision / Market Carrying Provision / Market
+ value Impairment value value Impairment value
+
+ ------------------------------------------- (Rupees in '000) -----------------------------------------------------
+
+ Related parties
+ 870,716 - 1,195,500 1,414,809 - 1,688,728
+ Others 1,985,010 - 2,014,239 1,782,604 - 1,896,725
+ 2,855,726 - 3,209,739 3,197,413 - 3,585,453
+
+ 10.1.1 Details of open-ended mutual funds - fair value through proﬁt or loss (held for trading)
+
+ 2025 2024
+
+ No. of units Market value No. of units Market value
+ (Rupees in '000) (Rupees in '000)
+
+ Related parties - MCB Funds
+
+
+ Alhamra Islamic Income Fund - - 8,672,001 987,267
+ Alhamra Islamic Stock Fund 18,279,132 671,768 15,561,092 341,255
+ Alhamra Islamic Asset Allocation Fund 1,967,201 432,351 1,819,004 283,084
+ Alhamra Opportunity Fund - Dividend Strategy Plan 291,513 61,598 280,723 40,733
+ Alhamra Cash Management Optimizer 282,464 29,783 334,538 36,389
+ 1,195,500 1,688,728
+ Others
+
+ Faysal Halal Amdani Fund 2,768,433 295,207 - -
+ Faysal Halal Amdani Fund II 16,001,048 1,618,273 - -
+ Faysal Halal Amdani Fund- II 195,992 19,665 - -
+ Faysal Islamic Sovereign Plan I - - 11,593,993 1,277,426
+ Faysal Islamic Special Income Plan - - 5,712,133 619,299
+ Faysal Islamic Cash Fund 556,508 55,841 - -
+ NBP Islamic Fixed Term Munafa Plan IX 2,498,301 25,253 - -
+
+ 2,014,239 1,896,725
+
+ Total 3,209,739 3,585,453
+
+
+
+
+ 279
+----
+adamjeelife | Annual Report
+
+
+
+
+ 2025 2024
+ Note
+--------------------------------------------------------------------------------------------------------------------------------------------------(Rupees in '000)-------------------------------------
+
+ 13.5 Net change in takaful liabilities (other than outstanding claims)
+ Total takaful liabilities 19,807,831 15,909,949
+ reported outstanding claims (including claims in payment) (335,656) (303,813)
+ 19,472,175 15,606,136
+
+ Opening Takaful liabilities (other than outstanding claims) (15,606,136) (11,812,839)
+
+ Net change in takaful liabilities (other than outstanding claims) 3,866,039 3,793,297
+
+ 13.6 This comprises the surplus of the Individual and Group Family Takaful - Participant Takaful Fund,
+ which relates exclusively to participants of the Individual and Group Family Takaful Fund and is not
+ available for distribution to shareholders. The surplus arising in the Participants' Sub-Fund can
+ only be distributed to the participants of that fund with the approval of the appointed actuary. As
+ clariﬁed by SECP, the surplus has been classiﬁed under insurance liabilities.
+
+ 14 Contingencies and commitments
+
+ The contingencies reported in annual ﬁnancial statements of the Company also includes impacts
+ of Window Takaful Operations as at December 31, 2025. Out of reported amount thereon, an
+ amount of Rs. 413.62 million (December 31, 2024: Rs. 225.36 million) pertains to Window Takaful
+ Operations. There are no other material contingencies or commitments as at December 31, 2025.
+
+ 2025 2024
+ Note
+--------------------------------------------------------------------------------------------------------------------------------------------------(Rupees in '000)-------------------------------------
+ 15. Contribution revenue
+
+ Gross Contribution
+ Regular Contribution Individual Policies*
+
+ - First year 1,689,293 1,075,088
+ - Second year renewal 661,901 508,406
+ - Subsequent year renewal 2,019,338 2,165,764
+ Total regular contributions individual policies 4,370,532 3,749,258
+
+ Single contribution individual Policies* 1,393,413 365,345
+ Group policies without cash values 332,624 144,278
+ 1,726,037 509,623
+
+ Total Gross Contribution 6,096,569 4,258,881
+
+
+
+
+ 282
+----
+adamjeelife | Annual Report
+
+
+
+
+ 2025 2024
+--------------------------------------------------------------------------------------------------------------------------------------------------(Rupees in '000)-------------------------------------
+
+ Other related parties
+ Contribution written 14,536 9,301
+ Takaful expense - 500
+ Investments purchased - 20,401
+ Investments sold - 50,500
+ Investment advisor fee 5,289 3,959
+ Key management personnel
+ Remuneration 28,572 27,153
+ Advances given to key management personnels 1,231 914
+ Recoveries against advances to key management personnels 683 772
+ Staﬀ retirement beneﬁt plan (gratuity fund)
+ Charge for the period 13,860 9,656
+ Balances outstanding as at the end of the period
+ Associated undertakings
+ Contribution due but unpaid 8,967 7,128
+ Bank deposits 2,954,218 2,406,533
+ Investments held 986,527 1,706,401
+ Hadia payable 17,057 28,444
+ Key management personnel
+ Short term loans (as per policy) 280 651
+
+ Other related parties
+ Contribution due but unpaid 4,283 2,894
+ Remuneration payable for the management of discretionary
+ investment portfolio - -
+
+ 26. REMUNERATION OF CHIEF EXECUTIVE, DIRECTORS AND EXECUTIVES
+ Chief Executive Directors Executives
+ 2025 2024 2025 2024 2025 2024
+ --------- (Rupees in '000) ---------
+ Fee - - - - - -
+ Managerial remuneration - - - - 31,964 26,861
+ Compensated absence - - - - 1,502 1,147
+ Bonus - - - - 4,296 1,644
+ Rent and house maintenance - - - - 12,785 10,745
+ Utilities - - - - 3,196 2,686
+ Medical - - - - 3,187 2,747
+ Conveyance, other allowances
+ and beneﬁts - - - - 23,515 21,573
+ - - - - 80,445 67,403
+ Number of persons 38 30
+
+
+
+
+ 289
+----
+adamjeelife | Annual Report
+
+
+
+
+ A decrease in 100 basis points in proﬁt yield would result in a gain of Rs. 121.72 million (2024: Rs.
+ 88.643 million).
+
+ 29.1.6 Liquidity risk
+
+ Liquidity risk is the risk that the Operator will encounter diﬃculty in meeting obligations associated
+ with ﬁnancial liabilities that are settled by delivering cash or another ﬁnancial asset. Liquidity risk
+ arises because of the possibility that the Operator could be required to pay its liabilities earlier than
+ expected or it encounters diﬃculty in raising funds to meet commitments associated with ﬁnancial
+ liabilities as they fall due.
+
+ The Operator is maintaining suﬃcient liquid assets both in the form of cash deposits and liquid
+ securities to meet its long term and short term cash requirements.
+
+ 29.1.7 Credit risk
+
+ Credit risk is the risk which arises with the possibility that one party to a ﬁnancial instrument will fail
+ to discharge its obligation and cause the other party to incur a ﬁnancial loss.
+
+ Concentration of credit risk arises when a number of counter parties have similar types of business
+ activities. As a result, any change in economic, political or other conditions would aﬀect their ability
+ to meet contractual obligations in a similar manner. Major credit risk arises in credit exposure to
+ group life policyholders on account of contribution due but unpaid and on bank balances.
+
+ The management monitors exposure to credit risk through regular review of credit exposure and
+ assessing credit worthiness of counter parties. The maximum exposure to credit risk at the
+ reporting date is:
+
+ 2025 2024
+--------------------------------------------------------------------------------------------------------------------------------------------------(Rupees in '000)-------------------------------------
+
+
+ Debt securities 2,394,203 262,332
+ Open-ended mutual funds 3,209,739 3,585,453
+ Takaful / retakaful receivables 64,067 15,804
+ Accrued income on investments and others 206,059 217,578
+ Cash at bank 2,914,368 2,604,748
+ 8,788,436 6,685,915
+
+ The credit quality of the Operator's bank balances (including term deposits) can be assessed with
+ reference to external credit ratings as follows:
+
+
+
+
+ 298

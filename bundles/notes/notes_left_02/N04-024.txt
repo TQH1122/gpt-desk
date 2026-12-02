@@ -1,0 +1,734 @@
+Label: N04-024
+Company: Ghandhara Automobiles Limited
+Report year (YEAR): 2026
+
+STRATEGIC REPORT SUSTAINABILITY REPORT FINANCIAL STATEMENTS
+
+
+
+
+Organization Chart
+
+
+ BOARD OF
+ DIRECTORS
+
+
+
+
+ Human Resource
+ Audit Chief Executive
+ & Remuneration
+ Committee Officer
+ Committee
+
+
+
+
+ Internal Company
+ Audit Secretary
+
+
+
+
+ Supply Chain Plant &
+ Finance Marketing Sales
+ & Procurement Production
+
+
+
+
+ Research
+ Information After Sales Human Resource &
+ Parts Developement
+ Technology & Service Administration
+ & Coordination
+----
+STRATEGIC REPORT SUSTAINABILITY REPORT FINANCIAL STATEMENTS
+
+
+
+
+Directors’ Report
+On behalf of the Board of Directors, we are pleased to present the Directors’ Report together with the Annual Audited Financial
+Statements and Auditors’ Report thereon for the year ended 30th June 2026. The Directors’ Report, prepared under Section 227
+of the Companies Act, 2017 (the Act) will be put forward to the members at the Annual General Meeting of the Company to be
+held on October 13, 2026.
+Principal Activities
+The principal activities of the Company comprise the assembly and progressive manufacturing of vehicles, including JAC trucks
+and pick-ups, the import and sale of spare parts, as well as Dongfeng and Renault vehicles in completely built-up (CBU)
+condition. Additionally, the Company undertakes the assembly of various other vehicles under contractual arrangements.
+Standalone Business, Financial & Operational Review
+The financial results for the year ended 30th June 2026 are summarized below:
+
+
+ 2026 2025
+ (Rupees in thousands)
+
+Revenue 28,833,951 23,171,960
+
+Gross Profit 5,743,122 3,911,919
+
+Profit before tax 5,787,385 3,376,043
+
+Income Tax (2,322,279) (986,473)
+
+Profit for the year 3,465,106 2,389,570
+
+Earnings per share (Rupees) 60.79 41.92
+
+
+
+Appropriations:
+The Board of Directors of the Company, at their meeting held on September 17, 2026 has recommended a final cash dividend
+@120% i.e. Rupees 12/- per share subject to the approval of members in the forth coming Annual General Meeting of the
+Company (AGM). Dividend paid for the year ended June 30, 2025 @Rs.10/- share amounting to Rs.570,025 thousand.
+Future Outlook
+Looking ahead, the economic outlook has improved considerably, supported by a more stable macroeconomic environment,
+better inflation and interest rate trends, strengthening external sector indicators, the Government’s commitment to
+IMF-backed reforms, and a gradual revival in industrial and commercial activity. These positive developments are expected to
+further enhance business confidence and support sustainable growth across key sectors of the economy. The continued
+recovery of automobile industry has also created promising opportunities for vehicle assemblers to expand their product
+portfolios, particularly in the rapidly evolving segment of New Energy Vehicles (NEVs), including hybrid and electric vehicles.
+The Company is actively working on the development of new models to address emerging market demand, while continuing to
+focus on operational efficiency and cost optimization initiatives. It remains cautiously optimistic about its future prospects
+and stays committed to capitalizing on emerging growth opportunities, in line with its long-term strategic vision. The Company
+is working on new models to cater to emerging market demand, cost optimizing, remains cautiously optimistic about its future
+prospects and remains committed to capitalizing on emerging growth opportunities, in line with its long-term strategic vision.
+As part of this commitment, the Company has an expansion plan to upgrade and enhance the productivity and operational
+efficiency of its Paint Shop which is scheduled for completion by the third quarter of the financial year 2026–27.
+As part of the expansion, the Company will also be installing a Robotics Top Coat Line to improve paint quality, enhance
+productivity, and achieve greater cost efficiency in operations.
+Collectively, these initiatives are expected to deliver significant volume growth, improved product quality, and reduced
+consumption of paint materials, further strengthening the Company's competitive position and long-term value creation for
+shareholders.
+----
+STRATEGIC REPORT SUSTAINABILITY REPORT FINANCIAL STATEMENTS
+
+
+
+
+ STATEMENT OF FINANCIAL POSITION
+ AS AT JUNE 30, 2026
+
+ 2026 2025
+ Note ---- Rupees in ‘000 ----
+EQUITY AND LIABILITIES
+Share capital and reserves
+Share capital 19 570,025 570,025
+Capital reserves
+ - share premium 1,102,721 1,102,721
+ - reserve for capital expenditures 1,000,000 1,000,000
+ - surplus on revaluation of fixed assets 20 4,066,336 4,210,177
+ 6,169,057 6,312,898
+Revenue reserve - unappropriated profits 6,526,801 3,606,157
+Total equity 13,265,883 10,489,080
+Liabilities
+Non current liabilities
+Lease liabilities 21 68,266 115,611
+Long term borrowings 22 326,406 433,365
+Deferred income - government grants 23 46,619 75,088
+Long term deposits 24 87,401 77,872
+Deferred taxation 25 831,463 585,434
+ 1,360,155 1,287,370
+Current liabilities
+Customers’ advances and credit balances
+ - contract liabilities 26 3,792,993 10,829,038
+Trade and other payables 27 2,552,009 3,224,186
+Accrued mark-up 3,993 4,755
+Current portion of lease liabilities 21 35,933 41,243
+Current maturity of long term borrowings 22 142,291 142,291
+Current portion of deferred income - government grants 23 28,469 35,332
+Unclaimed dividends 40,811 10,193
+ 6,596,499 14,287,038
+Total liabilities 7,956,654 15,574,408
+Contingencies and commitments 29
+Total equity and liabilities 21,222,537 26,063,488
+
+
+The annexed notes from 1 to 49 form an integral part of these financial statements.
+
+
+
+
+Chief Executive Director Chief Financial Officer
+----
+STRATEGIC REPORT SUSTAINABILITY REPORT FINANCIAL STATEMENTS
+
+
+
+
+ STATEMENT OF CHANGES IN EQUITY
+ FOR THE YEAR ENDED JUNE 30, 2026
+
+
+ Capital reserves Revenue
+ reserve
+
+ Reserve for Surplus on Unappro-
+ Share Share capital revaluation -priated Total
+ capital premium expenditu- of fixed profit
+ -res assets
+
+ ---------------------------------------- Rupees in ‘000 ----------------------------------------
+Balance as at July 1, 2024 570,025 1,102,721 1,000,000 4,267,407 1,158,994 8,099,147
+ Total comprehensive income
+ for the year ended
+ June 30, 2025
+Profit for the year - - - - 2,389,570 2,389,570
+Other comprehensive income - - - - 363 363
+ - - - - 2,389,933 2,389,933
+Transfer from surplus on
+ revaluation of fixed assets on
+ account of surplus pertains
+ to written-off assets and
+ incremental depreciation
+ - net of deferred tax - - - (57,230) 57,230 -
+Balance as at June 30, 2025 570,025 1,102,721 1,000,000 4,210,177 3,606,157 10,489,080
+
+Transaction with owners
+ in their capacity as owners
+Final cash dividend for the year
+ ended June 30, 2025 at the
+ rate of Rs. 10 per share - - - - (570,025) (570,025)
+
+Total comprehensive income
+ for the year ended
+ June 30, 2026
+Profit for the year - - - - 3,465,106 3,465,106
+Other comprehensive loss - - - (103,023) (15,255) (118,278)
+ - - - (103,023) 3,449,851 3,346,828
+Transfer from surplus on
+ revaluation of fixed assets
+ on account of incremental
+ depreciation - net of
+ deferred tax - - - (40,818) 40,818 -
+Balance as at June 30, 2026 570,025 1,102,721 1,000,000 4,066,336 6,526,801 13,265,883
+
+
+
+
+The annexed notes from 1 to 49 form an integral part of these financial statements.
+
+
+
+
+Chief Executive Director Chief Financial Officer
+----
+STRATEGIC REPORT SUSTAINABILITY REPORT FINANCIAL STATEMENTS
+
+
+
+ NOTES TO THE FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED JUNE 30, 2026
+
+27.3.11 Historical information
+ 2026 2025 2024 2023 2022
+ Present value of defined ------------------------------------- Rupees in ‘000 -------------------------------------
+
+ benefit obligation 258,728 187,554 261,898 218,269 198,893
+ Experience adjustment 18,718 (424) (1,609) (13,018) 17,112
+
+27.3.12 Expected maturity analysis of undiscounted retirement benefit plan:
+ Less than Between Between Over
+ Total
+ a year 1-2 years 2-5 years 5 years
+ --------------------------------------- Rupees in ‘000 ---------------------------------------
+ At June 30, 2026 76,557 35,609 64,575 889,855 1,066,596
+
+ 2026 2025
+27.4 Workers’ profit participation fund Note ---- Rupees in ‘000 ----
+ Balance at beginning of the year 157,526 -
+ Allocation for the year 35 153,524 157,526
+ Interest on funds utilised in the
+ Company’s business 36 490 -
+ 311,540 157,526
+ Payment made during the year (158,016) -
+ Balance at end of the year 153,524 157,526
+
+27.5 Includes deposits and instalments under the Company's staff vehicle policy aggregating Rs.50,784 thousand (2025:
+ Rs.46,951 thousand).
+28. SHORT TERM BORROWINGS
+28.1 Running finance and short term facilities available from commercial banks under mark-up arrangement
+ aggregated to Rs.600,000 thousand including sub limit of Rs.500,000 thousand (2025: Rs.725,000 thousand
+ including sub limit of Rs.500,000 thousand) and are secured by way of equitable, hypothecation and pari passu
+ charge over fixed and current assets of the Company. These, during the current financial year, carry mark-up at
+ the rates ranging from Nil (2025: 13.38% to 22.24%) per annum. The arrangements are expiring on March 31, 2027.
+28.2 The facilities for opening letters of credits (LCs) as at June 30, 2026 aggregated to Rs.9,550,000 thousand (2025:
+ Rs.6,405,000 thousand) of which the amount remained unutilised at the year-end was Rs.7,806,858 thousand
+ (2025: Rs.5,196,585 thousand). Further, the Company also has facilities for Finance against Import Merchandise,
+ Finance Against Trust Receipts (FATR) and Short Term finances aggregating Rs.3,200,000 thousand (2025:
+ Rs.1,900,000 thousand) and letters of guarantee facilities aggregating Rs.290,000 thousand (2025: Rs.280,000
+ thousand) as sub limits of these LCs facilities. These facilities are secured against effective pledge of imported
+ consignment, first pari passu charge over land along with buildings and plant & machinery and hypothecation
+ charge over present and future stocks & books debts.
+28.3 Above facilities aggregated to Rs.4,450,000 thousand (2025: Rs.1,950,000 thousand) for opening letters of credits,
+ letter of guarantees facilities and finance against import merchandise facilities are also available to the
+ Subsidiary Company at Group level.
+29. CONTINGENCIES AND COMMITMENTS
+29.1 Certain cases have been filed against the Company in respect of ex - temporary third party jobbers' matters. These
+ cases are pending before High Court of Sindh and National Industrial Relations Commission (NIRC), Karachi. The
+ management is confident that the outcome of these cases will be in the Company's favour.
+29.2 Commitments outstanding for irrevocable letters of credit relating to capital expenditure, raw materials and
+ components as at June 30, 2026 aggregated to Rs.1,178,592 thousand (2025: Rs.272,593 thousand).
+----
+STRATEGIC REPORT SUSTAINABILITY REPORT FINANCIAL STATEMENTS
+
+
+
+ NOTES TO THE FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED JUNE 30, 2026
+
+38.1 Earnings per share ---- Rupees in ‘000 ----
+ Profit for the year 3,465,106 2,389,570
+
+ -- Number of shares --
+ Weighted average ordinary shares in issue 57,002,500 57,002,500
+ -------- Rupees --------
+ Earnings per share - basic and diluted 60.79 41.92
+38.2 Diluted earnings per share
+ No figures for diluted earnings per share has been presented as the Company has not issued any instruments
+ carrying options which would have an impact on earnings per share when exercised.
+39. REMUNERATION OF CHIEF EXECUTIVE, DIRECTOR AND EXECUTIVES
+ 2026 2025
+ Chief Director Executives Chief Director Executives
+ Executive Executive
+ ----------------------------------------- Rupees in ‘000 -----------------------------------------
+Managerial remuneration 46,217 7,600 149,263 15,780 4,357 85,904
+Bonus 137,100 - 91,230 44,800 - 58,388
+Contribution to provident fund 2,484 - 7,003 850 - 4,258
+Gratuity 50,443 - 4,714 850 - 2,914
+Utilities 2,983 - 9,077 1,020 - 5,114
+ 239,227 7,600 261,287 63,300 4,357 156,578
+Number of persons 1 1 32 1 1 20
+
+
+39.1 The Chief Executive is also entitled for the use of the Company maintained car, security, telephone, club and
+ medical expenses at actual. He is also entitled to receive other benefits as per Company policy applicable to all
+ management employees.
+39.2 Certain Executives of the Company are also provided vehicles under company's loan financed car policy.
+39.3 Remuneration to other directors
+ Aggregate amount charged in the financial statements for meeting fee to Directors was Rs.7,400 thousand (2025:
+ Rs.7,350 thousand).
+40. TRANSACTIONS WITH RELATED PARTIES
+ Related parties comprise of the Holding Company, the Subsidiary Company, Associated Companies, directors of
+ the Company, companies in which directors are interested, staff retirement benefit plans, key management
+ personnel and close members of the families of the directors & key management personnel. The Company in the
+ normal course of business carries out transactions with various related parties. Amounts due from and to related
+ parties are shown under receivables and payables. Significant transactions with related parties are as follows:
+
+ Related party name along Nature of 2026 2025
+ with relation transaction ---- Rupees in ‘000 ----
+
+ (i) Holding Company
+ Bibojee Services (Private) Corporate office rent 11,161 10,065
+ Limited - 56% shares Sale of Parts 30 -
+ held in the Company Commission on vehicle sales 41,400 -
+ Dividend 319,219 -
+----
+STRATEGIC REPORT SUSTAINABILITY REPORT FINANCIAL STATEMENTS
+
+
+
+ NOTES TO THE FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED JUNE 30, 2026
+
+ Related party name along Nature of 2026 2025
+ with relation transaction ---- Rupees in ‘000 ----
+ (ii) Subsidiary Company
+ Ghandhara DF (Private) Contract assembly charges 1,033,137 530,095
+ Limited 99.99% shares Sale of vehicles 49,134 21,418
+ held by the Company Sale of parts 313 6,043
+ Long term advances given - net 139,716 5,503
+ Rental income 13,397 12,079
+ Interest income 26,669 25,283
+ Guarantee commission 12,849 6,202
+ Dividend income 299,990 -
+ (iii) Associated Companies
+ Ghandhara Industries Limited Contract assembly charges 2,507,101 1,458,438
+ 17.91% shares held by Sale of vehicles 22,271 35,284
+ the Company (40.1) Reimbursement of expenses 6,357 6,575
+ Purchase of parts 568 1,280
+ Head office rent 5,989 5,402
+ Sale of parts 56 8
+ Dividend income 76,323 -
+ Ghandhara Tyre and Rubber Purchase of tyres, tubes
+ Company Limited (40.1) and flaps 60,708 77,878
+ Gammon Pakistan Sale of vehicle - 10,340
+ Limited (40.1) Office rent 5,580 5,032
+ Janana De Malucho Textile
+ Mills Limited (40.1) Reimbursement of expenses 1,127 3,755
+ Business Vision (Private) Installments for office floor - 261,000
+ Limited (40.1) Net proceeds from the sale
+ of the office floor 548,705 -
+ Rehman Cotton Mills Limited (40.1) Sale of parts - 285
+ Bannu Wollen Mills Limited (40.1) Sale of parts 212 -
+ Reimbursement of expenses 2,053 -
+ The Universal Insurance Insurance premium 17,970 -
+ Company Limited (40.1) Sale of Vehicles 25,704 -
+ Sale of parts 169 -
+ (iv) Others
+ Staff provident fund Contribution made 15,521 12,086
+ Staff gratuity fund Contribution made 2,505 12,852
+ Key management Remuneration and other
+ personnel short term benefits 277,393 127,383
+ Sale of fleet vehicles 7,130 1,252
+40.1 Associated company by virtue of common directorship.
+41. PLANT CAPACITY
+ Against the designed annual production capacity of 11,000 vehicles (2025: 10,800) at the assembly plants on a
+ single-shift basis, during the year the Company assembled 11,673 vehicles (2025: 7,799), comprising JAC, DongFeng,
+ and ISUZU trucks, buses, and pickups, through single-shift operations along with overtime. The Company also
+ processed 11,505 truck cabs and pickups (2025: 7,590) through its paint shop.
+----
+ANNUAL REPORT 2026
+150
+ Ghandhara Automobiles Limited
+
+
+ STRATEGIC REPORT GOVERNANCE FINANCIAL STATEMENTS
+
+
+
+ CATEGORIES OF SHAREHOLDERS
+ AS AT JUNE 30, 2026
+
+S.No. Categories of Shareholders Total Number Category wise Category wise Parcentage
+ of Shares held no. of wise Shares
+ Folios/CDC held
+ Accounts
+ 1 Director, CEO, their Spouses and minor children 14 189,706 0.33
+ Lt. Gen. (Retd.) Ali Kuli Khan Khattak 76,086
+ Mr. Ahmad Kuli Khan Khattak 88,113
+ Mrs. Shahnaz Sajjad Ahmad 23,567
+ Ms. Arjumand Ahmed Shah 50
+ Mr. Muhammad Zia 648
+ Mr. Muhammad Saleem Baig 632
+ Mr. Manzoor Ahmed 10
+ Mr. Salman Rasheed (FCA) 500
+ Mr. Asim Arshid 100
+ 2 Associated companies, undertakings and related parties 4 31,921,887 56.00
+ Bibojee Services (Private) Limited 31,921,887
+
+ 3 NIT & ICP 2 1,057,332 1.85
+ CDC - Trustee National Investment (unit) Trust 1,051,582
+ Investment Corporation of Pakistan 5,750
+
+ 4 Banks, DFI & NBFI 3 364,510 0.64
+ Askari Bank Limited 268,000
+ SINDH BANK LIMITED 95,000
+ NATIONAL BANK OF PAKISTAN 1,510
+
+ 5 Insurance Companies 6 580,241 1.02
+ Gulf Insurance Company Limited 17,800
+ Dawood Family Takaful Limited 6,513
+ E. F. U. GENERAL INSURANCE LIMITED 555,928
+
+ 6 Modarabas & Mutual Funds 6 2,011,230 3.53
+ CDC - TRUSTEE AL MEEZAN MUTUAL FUND 250,000
+ CDC - TRUSTEE ATLAS STOCK MARKET FUND 201,565
+ CDC - TRUSTEE AL HABIB STOCK FUND 767,951
+ ASKARI BANK LIMITED - MT 98,935
+ UNITED BANK LIMITED - MT 221,986
+ CDC - TRUSTEE AL HABIB ISLAMIC STOCK FUND 470,793
+
+ 7 General Public (Local) 12,723 13,131,081 23.04
+ 8 General Public (Foreign) 809 521,848 0.92
+ 9 Foreign Companies 2 4,871,354 8.55
+ 10 Others 99 2,353,311 4.13
+ 13,668 57,002,500 100
+
+ Shareholders holding 10% or more Share held Percentage
+ Voting interest in the Company
+ Bibojee Services (Private) Limited 31,921,887 56.00
+----
+STRATEGIC REPORT GOVERNANCE FINANCIAL STATEMENTS
+
+
+
+
+ CONSOLIDATED STATEMENT OF FINANCIAL POSITION
+ AS AT JUNE 30, 2026
+
+ 2026 2025
+ Note ---- Rupees in ‘000 ----
+EQUITY AND LIABILITIES
+Share capital and reserves
+Share capital 17 570,025 570,025
+Capital reserves
+ - share premium 1,102,721 1,102,721
+ - reserves for capital expenditures 1,000,000 1,000,000
+ - surplus on revaluation of fixed assets - net 18 4,978,494 5,125,282
+ - Items directly credited to equity by an Associate 88,397 85,450
+ 7,169,612 7,313,453
+Revenue reserve - unappropriated profits 12,860,252 6,993,190
+Equity attributable to shareholders of the Holding Company 20,599,889 14,876,668
+Non-controlling interest 437 238
+Total equity 20,600,326 14,876,906
+Liabilities
+Non current liabilities
+Lease liabilities 19 86,429 144,525
+Long term borrowings 20 326,406 433,365
+Deferred income - government grants 21 46,619 75,088
+Long term deposits 22 94,901 85,372
+Deferred taxation - net 23 827,426 581,890
+ 1,381,781 1,320,240
+Current liabilities
+Customers’ advances and credit balances 24 6,551,827 12,134,590
+Trade and other payables 25 4,785,598 5,409,306
+Accrued mark-up 3,993 4,755
+Current portion of lease liabilities 19 43,474 49,606
+Current maturity of long term borrowings 20 142,291 142,291
+Current portion of deferred income - government grants 21 28,469 35,332
+Unclaimed dividends 40,811 10,193
+ 11,596,463 17,786,073
+Total liabilities 12,978,244 19,106,313
+Contingencies and commitments 27
+Total equity and liabilities 33,578,570 33,983,219
+
+
+The annexed notes from 1 to 48 form an integral part of these consolidated financial statements.
+
+
+
+
+Chief Executive Director Chief Financial Officer
+----
+ANNUAL REPORT 2026
+150
+ Ghandhara Automobiles Limited
+
+
+ STRATEGIC REPORT GOVERNANCE FINANCIAL STATEMENTS
+
+
+
+ NOTES TO THE CONSOLIDATED FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED JUNE 30, 2026
+
+ letters of credit facilities. These facilities are secured against effective pledge of imported consignments, first pari
+ passu charge over land along with buildings and plant & machinery and hypothecation charge over present and
+ future stocks & books debts. The arrangements are expiring on March 31, 2027.
+26.3 Facilities aggregated Rs.4,450,000 thousand (2025: Rs.1,950,000 thousand) out of the above mentioned facilities
+ are also available to the Group level.
+27. CONTINGENCIES AND COMMITMENTS
+27.1 Certain cases have been filed against the Group in respect of ex - temporary third party jobbers' matters. These
+ cases are pending before High Court of Sindh and National Industrial Relations Commission (NIRC), Karachi. The
+ management is confident that the outcome of these cases will be in the Group's favour.
+27.2 Commitment in respect of irrevocable letters of credit and bank contract relating to capital expenditure as at
+ June 30, 2026 aggregate to Rs.3,669,274 thousand (2025: Rs.504,803 thousand).
+27.3 Commitments outstanding for capital expenditure other than through letters of credit as at June 30, 2026
+ aggregated to Rs.1,227,508 thousand (2025: Rs.66,616 thousand).
+27.4 Guarantees aggregating Rs.90,475 thousand (2025: Rs.27,334 thousand) are issued by banks of the Group to
+ various government and other institutions. Further, the Holding Company has issued corporate guarantees
+ aggregating Rs.3,586,050 thousand (2025: Rs.487,000 thousand) to the commercial banks against running
+ finances and letters of credit facilities utilised by the Subsidiary Company.
+28. REVENUE - Net 2026 2025
+ Manufacturing activity Note ---- Rupees in ‘000 ----
+
+ Sales 57,727,239 42,991,214
+ Less:
+ - sales tax and federal excise duty 10,223,819 9,019,822
+ - commission 1,019,144 642,085
+ 11,242,963 9,661,907
+ 46,484,276 33,329,307
+ Trading activity
+ Sales 700,966 1,417,923
+ Less:
+ - sales tax 106,926 216,663
+ - discount and commission 30,863 18,658
+ 137,789 235,321
+ 563,177 1,182,602
+ 47,047,453 34,511,909
+
+
+
+
+29. COST OF SALES
+ Finished goods at beginning of the year 1,450,136 1,059,174
+ Cost of goods manufactured 29.1 38,937,090 27,288,221
+ Purchases - trading goods 324,037 1,254,485
+ 39,261,127 28,542,706
+ Finished goods at end of the year 10 (3,237,969) (1,450,136)
+ 37,473,294 28,151,744
+----
+ANNUAL REPORT 2026
+150
+ Ghandhara Automobiles Limited
+
+
+ STRATEGIC REPORT GOVERNANCE FINANCIAL STATEMENTS
+
+
+
+ NOTES TO THE CONSOLIDATED FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED JUNE 30, 2026
+
+37. REMUNERATION OF CHIEF EXECUTIVE, DIRECTORS AND EXECUTIVES
+ 2026 2025
+ Chief Chief
+ Directors Executives Directors Executives
+ Executive Executive
+ ----------------------------------------- Rupees in ‘000 -----------------------------------------
+ Managerial remuneration 66,508 11,600 308,450 27,052 4,357 184,028
+ Bonus 200,456 - 190,000 51,800 - 119,820
+ Contribution to provident fund 3,574 - 12,568 1,456 - 8,681
+ Gratuity 51,385 - 9,457 850 - 5,840
+ Utilities 4,292 - 9,626 1,747 - 10,214
+ 326,215 11,600 530,101 82,905 4,357 328,583
+ Number of persons 1 1 72 1 1 45
+
+37.1 The Chief Executive of the Holding Company is also entitled for the use of the Company maintained car, security,
+ telephone, club and medical expenses at actual. He is also entitled to receive other benefits as per Holding
+ Company policy applicable to all management employees.
+37.2 Certain Executives of the Group are also provided vehicles under company's loan financed car policy.
+37.3 Aggregate amount charged in the Consolidated financial statements for meeting fee to Directors of Holding
+ Company and Subsidiary Company was Rs.9,900 thousand (2025: Rs.8,410 thousand).
+38. TRANSACTIONS WITH RELATED PARTIES
+ Related parties comprise of the Ultimate Holding Company, Associated Companies, directors of the Group,
+ companies in which directors are interested, staff retirement benefit plans, key management personnel and
+ close members of the families of the directors & key management personnel. The Group in the normal course of
+ business carries out transactions with various related parties. Amounts due from and to related parties are shown
+ under receivables and payables. Significant transactions with related parties are as follows:
+
+
+ Name Nature of 2026 2025
+ transaction ---- Rupees in ‘000 ----
+
+ (i) Ultimate Holding Company
+ Bibojee Services (Private)
+ Limited - 56% shares Corporate office rent 22,322 20,131
+ held in the Company Sale of parts 29 -
+ Commission on vehicles sales 217,350 -
+ Dividend 319,219 -
+ (ii) Associated Companies
+ Ghandhara Industries Limited Contract assembly revenue 2,507,101 1,458,438
+ 17.91% shares held by Reimbursement of expenses 11,062 8,984
+ the Company (38.1) Purchase of parts 568 1,280
+ Sale of parts 56 8
+ Head office rent 11,978 10,804
+ Sale of vehicles 22,271 35,284
+ Dividend income 76,323 -
+ Ghandhara Tyre and
+ Rubber Company of Purchase of tyres, tubes
+ Pakistan Limited (38.1) and flaps 60,708 80,514
+----
+ANNUAL REPORT 2026
+150
+ Ghandhara Automobiles Limited
+
+
+ STRATEGIC REPORT GOVERNANCE FINANCIAL STATEMENTS
+
+
+
+ NOTES TO THE CONSOLIDATED FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED JUNE 30, 2026
+
+ Related party name along Nature of 2026 2025
+ with relation transaction ---- Rupees in ‘000 ----
+
+ Gammon Pakistan Regional office rent 5,580 5,033
+ Limited (38.1) Sale of vehicle - 10,340
+
+ Rehman Cotton Mills Rent - 2,704
+ Limited (38.1) Sale of parts - 285
+
+ Business Vision (Private)
+ Limited (38.1) Sale of office floor 548,705 261,000
+
+ Bannu Wollen Mills Sale of parts 212 -
+ Limited (38.1) Reimbursement of expenses 2,053 -
+
+ Janana De Malucho
+ Textile Mills Limited (38.1) Reimbursement of expenses 1,127 3,755
+
+ Universal Insurance
+ Company Limited (38.1) Insurance premium 21,461 -
+ Sale of vehicle 25,704 -
+ Sale of parts 169 -
+ (iii) Others
+ Staff provident funds Contribution made 25,401 19,039
+ Staff gratuity funds Contribution made 20,821 15,259
+ Key management Remuneration and other
+ personnel short term benefits 380,313 161,767
+ Sale of fleet vehicles 7,130 2,066
+
+
+
+38.1 Associated company by virtue of common directorship.
+39. PLANT CAPACITY
+ The Holding Company
+ Against the designed annual production capacity of 11,000 vehicles (2025: 10,800) at the assembly plants on a
+ single-shift basis, During the year, the Holding Company assembled 11,673 vehicles (2025: 7,799), comprising JAC,
+ DongFeng, and ISUZU trucks, buses, and pickups, through single-shift operations along with overtime. The Holding
+ Company also processed 11,505 truck cabs and pickups (2025: 7,590) through its paint shop.
+40. FINANCIAL RISK MANAGEMENT
+40.1 Financial risk factors
+ The Group has exposures to the following risks from its use of financial instruments:
+ - credit risk;
+ - liquidity risk; and
+ - market risk (including foreign exchange risk, interest rate risk and price risk).
+ The Group overall risk management program focuses on having cost effective funding as well as to manage
+ financial risk to minimize earnings volatility and provide maximum return to shareholders. The board of directors
+ has overall responsibility for the establishment and overview of their Group's risk management frame work. The
+ board is also responsible for developing and monitoring their Group's risk management policies.
+----
+ANNUAL REPORT 2026
+150
+ Ghandhara Automobiles Limited
+
+
+ STRATEGIC REPORT GOVERNANCE FINANCIAL STATEMENTS
+
+
+
+ NOTES TO THE CONSOLIDATED FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED JUNE 30, 2026
+
+ Sensitivity analysis
+ At June 30, 2026, if Rupee had strengthened by 5% against RMB and Dollar with all other variables held constant,
+ profit before taxation for the year would have been higher/ (lower) by the amount shown below mainly as a result
+ of net foreign exchange gain / (loss) on translation of net financial liabilities.
+ 2026 2025
+ Effect on profit for the year ---- Rupees in ‘000 ----
+ RMB to Rupee 99,413 134,945
+ U.S. Dollar to Rupee 4,095 2,472
+ 103,508 137,417
+ Interest rate risk
+ Interest rate risk represents the risk that the fair value or future cash flows of a financial instrument will fluctuate
+ because of change in market interest rates.
+ Majority of the interest rate risk of the Group arises from short term borrowings from banks, investments and
+ balances held with banks. At the reporting date the profile of the Group's interest bearing financial instruments is
+ as follows:
+ 2026 2025
+ Fixed rate instruments ---- Rupees in ‘000 ----
+
+ Bank balances - financial assets 2,749,743 5,892,312
+ Long term borrowings - financial liabilities 543,785 686,076
+ Variable rate instruments - financial liabilities
+ Lease liabilities 129,903 194,131
+
+ Sensitivity analysis
+ At June 30, 2026, if the interest rates on the Group's variable rate instruments had been 1% higher / (lower) with all
+ other variables held constant, profit before tax for the year would have been Rs.1,299 thousand (2025: Rs.1,941
+ thousand) lower / higher mainly as a result of net higher / (lower) interest expense
+ Price risk
+ Price risk represents the risk that the fair values or future cash flows of financial instruments will fluctuate
+ because of changes in market prices (other than those arising from foreign exchange risk or interest rate risk),
+ whether those changes are caused by factors specific to the individual financial instrument or its issuer, or factors
+ affecting all similar financial instruments traded in the market.
+ The Group is exposed to equity securities price risk because of investments in mutual fund securities amounting
+ to Rs.3,528,767 (2025: Rs.4,670,329) and classified at fair value through profit or loss. The Group is not exposed to
+ commodity risk.
+ At June 30, 2026, if fair value had been 1% higher / lower with all other variables held constant, the post-tax loss for
+ the year would have Rs.35,288 (2025: Rs.46,703) higher / (lower) as a result of gain / (loss) on investments classified
+ as at fair value through profit or loss.
+40.2 Fair value of financial assets and liabilities
+ Fair value is the price that would be received to sell an asset or paid to transfer a liability in an orderly transaction
+ between market participants at the measurement date. Underlying the definition of fair value is the presumption
+ that the Group is going concern and there is no intention or requirement to curtail materially the scale of its
+ operation or to undertake a transaction on adverse terms.
+ The carrying values of all financial assets and liabilities reflected in the financial statements are a reasonable
+ approximation of their fair values.
+ The table below analyses financial instruments carried at fair value, by valuation method. The different levels
+ have been defined as follows:

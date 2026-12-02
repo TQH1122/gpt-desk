@@ -1,0 +1,498 @@
+Label: N11-011
+Company: Pak Qatar Family Takaful Limited
+Report year (YEAR): 2025
+
+Pak-Qatar Family Takaful Limited Pak-Qatar Family Takaful Limited
+
+
+
+ Statement of Financial Position
+ As at December 31, 2025
+ Aggregate
+ Shareholders' Participants' December 31, December 31,
+ Fund Fund 2025 2024
+ Note ------------------------------------(Rupees)---------------------------------
+ ASSETS
+ Property and equipment 8 644,409,094 - 644,409,094 433,948,479
+ Intangible assets 9 69,500,201 - 69,500,201 76,074,407
+ Investment property 10 - 1,300,000,000 1,300,000,000 1,200,000,000
+ 713,909,295 1,300,000,000 2,013,909,295 1,710,022,886
+ Investments
+ Equity securities 11 24,804,000 - 24,804,000 39,764,835
+ Government securities 12 1,642,664,667 613,648,023 2,256,312,690 1,173,889,055
+ Term deposits 13 - - - 50,000,000
+ Mutual funds 14 409,838,454 60,418,959,374 60,828,797,828 52,490,584,410
+ 2,077,307,121 61,032,607,397 63,109,914,518 53,754,238,300
+
+ Advance against investment property 3,775,000 318,149,000 321,924,000 321,924,000
+ Takaful / Re-takaful receivables 15 - 578,746,855 578,746,855 842,186,279
+ Deposits, loans and other receivables 16 371,811,078 44,981,068 416,792,146 241,954,433
+ Taxation - payments less provision - 952,168,567 952,168,567 941,516,559
+ Prepayments 17 46,455,022 - 46,455,022 27,748,980
+ Cash and bank 18 882,642,855 2,987,853,080 3,870,495,935 4,381,525,712
+ Total Assets 4,095,900,371 67,214,505,967 71,310,406,338 62,221,117,149
+
+ EQUITY AND LIABILITIES
+
+ Share capital 19 2,307,124,400 - 2,307,124,400 1,307,124,400
+ Share premium 20 352,059,274 - 352,059,274 -
+ Unappropriated profit - net 952,328,319 - 952,328,319 802,858,966
+ Shareholders' equity 3,611,511,993 - 3,611,511,993 2,109,983,366
+ Qard -e -Hasna (260,000,000) - (260,000,000) (260,000,000)
+ Total Equity 3,351,511,993 - 3,351,511,993 1,849,983,366
+
+ Waqf / Participant Takaful Fund (PTF)
+ Cede money - 5,500,000 5,500,000 500,000
+ Accumulated surplus - 808,959,488 808,959,488 706,020,945
+ Total PTFs equity - 814,459,488 814,459,488 706,520,945
+ Qard -e -Hasna - 260,000,000 260,000,000 260,000,000
+ Total Participants' Takaful Fund - 1,074,459,488 1,074,459,488 966,520,945
+
+ Liabilities
+ Deferred tax 21 3,237,237 - 3,237,237 7,823,121
+ Takaful liabilities 22 - 65,401,525,558 65,401,525,558 58,104,031,781
+ Staff retirement benefits 24 60,618,096 - 60,618,096 106,019,063
+ Contributions received in advance - 362,714,469 362,714,469 507,886,930
+ Takaful / Re-takaful payable 25 - 134,317,932 134,317,932 143,681,016
+ Other creditors and accruals 26 321,550,319 241,488,520 563,038,839 324,392,252
+ Lease liabilities 27 195,724,891 - 195,724,891 133,995,874
+ Tax provision - payment less provision 163,257,835 - 163,257,835 76,782,801
+ Total Liabilities 744,388,378 66,140,046,479 66,884,434,857 59,404,612,838
+ Total Equity and Liabilities 4,095,900,371 67,214,505,967 71,310,406,338 62,221,117,149
+
+ Contingencies and commitments 28
+
+ The annexed notes from 1 to 54 form an integral part of these financial statements.
+
+
+
+
+ ___________ ___________ ___________ _______________________ _______________________
+ Chairman Director Director Chief Executive Officer Chief Financial Officer
+
+122 Annual Report 2025 Annual Report 2025 123
+----
+Pak-Qatar Family Takaful Limited Pak-Qatar Family Takaful Limited
+
+
+7 ACCOUNTING JUDGEMENTS AND ESTIMATES 8.1 Operating fixed assets
+ Cost Accumulated depreciation
+ The preparation of financial statements in conformity with approved accounting standards requires the use of certain critical accounting Particulars As at As at As at For the year / As at Carrying Rate
+ estimates. It also requires management to exercise its judgment in the process of applying the Company’s accounting polices. The estimates Additions /
+ January 01, December 31, January 01, (disposals) December 31, value
+ / judgments and associated assumptions used in the preparation of the financial statements are based on historical experience and other (disposals)
+ 2025 2025 2025 2025
+ factors, including expectations of future events that are believed to be reasonable under the circumstances. (%)
+ ---------------------------------------------------------------------------------------------------------- (Rupees) ----------------------------------------------------------------------------------------------------------
+
+ The estimates / judgments and associated assumptions are reviewed on an ongoing basis. Revision to the accounting estimates are Building improvements 415,617,731 18,740,224 433,128,580 222,260,892 30,400,499 251,828,082 181,300,498 15
+ recognised in the period in which the estimate is revised, if the revision affects only that period, or in the period of revision and future (1,229,375) (833,309)
+ periods if the revision affects both current and future periods. The areas involving a higher degree of judgment or complexity, or areas
+ where assumptions and estimates are significant to the financial statements, or judgments was exercised in application of accounting Furniture and fixtures 61,244,873 1,608,640 62,681,513 45,828,238 2,396,720 48,108,371 14,573,142 15
+ policies, are as follows: (172,000) (116,587)
+ Office equipment 86,623,631 40,448,249 125,114,811 48,241,321 8,235,757 55,060,113 70,054,698 15
+ Note
+ (1,957,069) (1,416,965)
+
+ - Estimation of technical reserves and underlying actuarial assumption 6.12, 6.13, 6.14 and 6.24 Motor vehicles 8,620,691 3,465,608 12,086,299 7,206,631 629,372 7,836,003 4,250,296 20
+ -
+ - Classification and valuation of investments 6.5,10,11,12,13 and 15 Computer equipment 181,627,654 19,602,449 201,026,738 133,393,055 16,455,595 149,676,780 51,349,958 30
+ (203,365) (171,870)
+ - Useful lives of assets and method of depreciation 6.1, 6.2, 6.3, 6.4, 8 and 9
+ 2025 753,734,580 83,865,170 834,037,941 456,930,138 58,117,943 512,509,349 321,528,592
+ (3,561,809) (2,538,731)
+ - Taxation 6.28 and 40
+
+ - Impairment of assets 6.2, 6.3, 6.4, 6.5 and 6.6
+ Cost Accumulated depreciation
+ Particulars As at Additions / As at As at For the year / As at Carrying Rate
+ - Determination of the lease term for lease contracts with renewal and termination 6.1.6
+ January 01, Transfer / December 31, January 01, (disposals) December 31, value
+ options
+ 2024 (disposals) 2024 2024 2024
+ ---------------------------------------------------------------------------------------------------------- (Rupees) ----------------------------------------------------------------------------------------------------------
+ (%)
+ - Estimating the incremental borrowing rate 6.1.7
+ Building improvements 400,273,684 15,344,047 415,617,731 189,988,080 32,272,812 222,260,892 193,356,839 15
+ - Contingencies and commitments 28 - -
+ Furniture and fixtures 60,952,448 326,812 61,244,873 43,139,751 2,694,353 45,828,238 15,416,635 15
+ December 31, December 31, (34,387) (5,866)
+ Note 2025 2024
+ Office equipment
+ ------------------------------------------------------------------------- (Rupees) ------------------------------------------------------------------------- 75,290,346 12,021,898 86,623,631 43,337,831 5,363,944 48,241,321 38,382,310 15
+8 PROPERTY AND EQUIPMENT (688,613) (460,454)
+ Motor vehicles 8,620,691 - 8,620,691 6,853,117 353,514 7,206,631 1,414,060 20
+ Operating fixed assets 8.1 321,528,592 296,804,442
+ Computer equipment 163,973,466 18,928,280 181,627,654 118,571,459 15,939,727 133,393,055 48,234,599 30
+ Right-of-use assets 8.2 188,194,929 125,558,426
+ (1,274,092) (1,118,131)
+ Capital work in progress 8.3 134,685,573 11,585,611
+ 2024 709,110,635 46,621,037 753,734,580 401,890,239 56,624,350 456,930,138 296,804,442
+ 644,409,094 433,948,479 (1,997,092) (1,584,451)
+
+
+
+
+140 Annual Report 2025 Annual Report 2025 141
+----
+Pak-Qatar Family Takaful Limited Pak-Qatar Family Takaful Limited
+
+
+11. INVESTMENTS IN EQUITY SECURITIES 12.1 Government Securities - Available-for-sale (SHF)
+ December 31, 2025 December 31, 2024
+ Maturity Rate of Impairment / Impairment /
+ December 31, 2025 December 31, 2024 Cost Carrying value Cost Carrying value
+ Year Return Provision Provision
+ Impairment / Impairment -----------(%)----------- -------------------------------------------------------- (Rupees)---------------------------------------------------------
+ Note Cost Carrying value Cost Carrying value
+ Provision / Provision
+ - Government of Pakistan Ijara - Sukuk XXIII FRR 2025 8.37% - - - 794,572,777 - 814,535,549
+ -------------------------------------- (Rupees)---------------------------------
+ -------------------------------------- (Rupees)--------------------------------- - Government of Pakistan Ijara - Sukuk 21 Oct 24 2030 12.74% 217,503 - 311,817 - - -
+ - Government of Pakistan Ijara -26 Jun 23 2028 11.87% 147,350,000 - 144,200,000 147,700,000 - 147,350,000
+ Shareholders' fund:
+ - Neelum Jhelum - Sukuk 2026 12.22% - - - 24,020,431 - 24,000,013
+ - Government of Pakistan Ijara -30 May 25 2030 10.87% 399,733,600 - 402,280,000 -
+ Available for sale - Government of Pakistan Ijara -04 Dec 23 2028 10.90% 101,500,000 - 101,500,000 -
+ - Government of Pakistan Ijara -30 Sep 25 2030 11.14% 285,913,995 - 288,422,850 -
+ Other Listed shares - Government of Pakistan Ijara -26 Oct 22 2027 10.87% 705,950,000 - 705,950,000 -
+
+ Listed shares 11.1 - - 45,644,617 (27,071,624) 24,764,835 1,640,665,098 - 1,642,664,667 966,293,208 - 985,885,562
+
+ 12.1.1 Government securities comprise of GOP Ijara Sukuk certificates, issued by the Government of Pakistan and Neelum Jehlum Sukuk certificates, issued by the Neelum Jhelum Hydropower Company (Private) Limited, guaranteed by
+ Related Parties Government of Pakistan. The Government Securities of 04-Dec-23 & 26-Jun-23 are on lien with SBP.
+
+
+ Pak Qatar Asset Management Limited 11.2 21,000,000 - 24,804,000 15,000,000 - 15,000,000 12.2 Government Securities - Fair value through profit or loss (PTF)
+ December 31, 2025 December 31, 2024
+ Maturity Rate of Impairment / Impairment /
+ Cost Carrying value Cost Carrying value
+ 21,000,000 - 24,804,000 60,644,617 (27,071,624) 39,764,835 Year Return Provision Provision
+ -----------(%)----------- -------------------------------------------------------- (Rupees)---------------------------------------------------------
+
+ - Government of Pakistan Ijara - Sukuk XXIII 2025 8.37% - - - 131,531,982 - 130,904,865
+ - Neelum Jehlum Sukuk 2026 12.22% 27,114,433 - 26,625,612 57,147,203 - 57,098,628
+11.1 Listed shares - Available-for-sale (SHF) - Government of Pakistan Ijara - Sukuk 21-Oct 24 2034 12.74% 241,162,411 241,162,411
+ - Government of Pakistan Ijara -04-Dec 23 2028 10.90% 82,920,000 81,200,000
+ December 31, December 31, December 31, December 31, - Government of Pakistan Ijara -09 Jan 25 11.99% 51,730,000 51,730,000
+ 2030
+ 2025 2024 2025 2024 - Government of Pakistan Ijara -07 Mar 25 2030 11.98% 103,650,000 103,650,000
+ - Government of Pakistan Ijara -18 Sep 25 2030 13.85% 109,280,000 - 109,280,000 - - -
+ Sector wise names of the Investee Number of Face value Carrying amount
+ 615,856,844 - 613,648,023 188,679,185 - 188,003,493
+ companies / organisations units / shares (Rupees) (Rupees)
+ 12.2.1 Government securities comprise of GOP Ijara Sukuk certificates, issued by the Government of Pakistan and Neelum Jehlum Sukuk certificates, issued by the Neelum Jhelum Hydropower Company (Private) Limited, guaranteed by
+ Food and Personal care Government of Pakistan.
+ Aggregate
+ Al - Shaheer Corporation Limited - 3,250,000 10 - 24,764,835 December 31, December 31,
+ 13 INVESTMENTS IN TERM DEPOSITS
+ - 3,250,000 - 24,764,835 2025 2024
+
+ Participants' fund ---------- (Rupees) ----------
+
+ Deposits maturing within 12 months - 50,000,000
+11.2 Unlisted Shares - Available-for-sale (SHF)
+ 13.1 This represents term deposits of fixed maturity maintained with Islamic commercial banks under profit and loss sharing basis. The estimated profit rate on such deposits ranges from (2024: 17 percent to 21.16 percent ) per annum
+ Non-Banking Finance Company with maturity up to March 31, 2025.
+
+ Pak-Qatar Asset Management Company Limited 2,100,000 1,500,000 10 24,804,000 15,000,000
+ December 31, 2025 December 31, 2024
+ Impairment / Impairment
+ 14. INVESTMENTS IN MUTUAL FUNDS Note Cost Carrying value Cost Carrying value
+ The above investment in unlisted related party is carried at cost as there is no major change in the book value of the shares. Therefore, the management considers that the impact of Provision / Provision
+ fair valuation is not material to the financial statements. -------------------------------------------------------- (Rupees)---------------------------------------------------------
+ Shareholders' fund:
+ Available-for-sale
+ Mutual funds 14.1 380,203,675 - 409,838,454 376,668,973 - 379,675,827
+12 INVESTMENTS IN GOVERNMENT SECURITIES
+ Participants' fund
+ December 31, 2025 December 31, 2024
+ Fair value through profit or loss
+ Impairment / Impairment / Mutual funds 14.2 55,045,570,479 - 60,418,959,374 46,674,480,435 - 52,110,908,583
+ Note Cost Carrying value Cost Carrying value
+ Provision Provision 55,425,774,154 - 60,828,797,828 47,051,149,408 - 52,490,584,410
+ -------------------------------------------------------- (Rupees)---------------------------------------------------------
+ Shareholders' fund: December 31, December 31, December 31, December 31,
+ Available-for-sale 2025 2024 2025 2024
+ Sukuk certificates 12.1 1,640,665,098 - 1,642,664,667 966,293,208 - 985,885,562 14.1 Mutual Funds - Available-for-sale (SHF)
+ Number of Face value Carrying amount
+ units / shares (Rupees) (Rupees)
+ Participants' fund
+ Fair value through profit or loss HBL Islamic Asset Allocation Fund Plan I - 154 100 - 354,611
+ Sukuk certificates 12.2 615,856,844 - 613,648,023 188,679,185 - 188,003,493 Investment i
+----
+Pak-Qatar Family Takaful Limited Pak-Qatar Family Takaful Limited
+
+
+
+ December 31, December 31, December 31, December 31, Aggregate
+ 2025 2024 2025 2024
+ Number of Face value Carrying amount
+ Shareholders' Participants' December 31, December 31,
+ units / shares (Rupees) -----------(Rupees)----------- fund funds 2025 2024
+14.2 Mutual Funds - ---------------------------------------(Rupees)---------------------------------------
+ Fair Value Through Profit or Loss (PTF) 17 PREPAYMENTS
+ ABL Islamic Asset Allocation Fund 54,340,617 86,438,370 10 550,317,354 946,447,538
+ Prepaid rent 3,239,322 - 3,239,322 493,610
+ AKD Islamic Income Fund 2,765,986 2,405,616 100 149,796,123 134,867,038
+ Prepaid software 2,261,268 - 2,261,268 5,147,206
+ Al Ameen Islamic Aggressive Income Plan I - 3,551,567 100 - 426,883,733
+ Prepaid marketing / hardware maintenance fee 3,035,770 - 3,035,770 3,952,637
+ Alfalah GHP Islamic Value Fund 5,442,306 8,279,295 100 736,842,017 1,012,271,342
+ Other prepayments 37,918,662 - 37,918,662 18,155,527
+ Faysal Islamic Asset Allocation Fund 5,249,546 7,441,489 100 497,725,719 747,572,012
+ HBL Islamic Asset Allocation Fund Plan I - 2,779,766 100 - 307,620,999 46,455,022 - 46,455,022 27,748,980
+
+ Investment in related parties
+ 17.1 This represent SECP annual supervision fees to be paid by insurer in term of clause (C) of sub section (3) of section 11 of the Insurance
+ Pak Qatar Asset Allocation Plan I 90,769,731 106,428,555 100 11,384,481,395 11,884,285,446 Ordinance, 2000.
+ Pak Qatar Asset Allocation Plan II 205,411,553 136,272,846 100 25,237,243,352 15,057,100,076
+ Pak Qatar Asset Allocation Plan III 51,579,803 68,722,194 100 9,012,910,302 9,805,062,773 Aggregate
+ Pak Qatar Asan Munafa Plan 1,290,536 1,678,717 100 151,571,057 182,356,792
+ Pak Qatar Cash Plan 43,797,067 16,991,857 100 5,205,083,807 1,858,302,081
+ Shareholders' Participants' December 31, December 31,
+ fund funds 2025 2024
+ Pak Qatar Daily Dividend Plan 7,418,056 5,497,697 100 741,925,275 549,139,035
+ Pak Qatar Income Plan 39,573,569 66,712,376 100 4,851,209,590 7,437,914,724 Note ---------------------------------------(Rupees)---------------------------------------
+ Pak Qatar Islamic Stock Fund 4,490,883 4,481,937 100 1,231,123,938 978,232,249 18 CASH AND BANK
+ Pak Qatar Khalis Bachat Plan 1,266,126 2,971,782 100 151,744,472 327,726,317
+ Pak Qatar Monthly Income Plan 5,152,794 4,492,755 100 516,984,974 455,126,429 Cash and cash equivalent
+ 60,418,959,374 52,110,908,583
+ Cash in hand 3,602,572 - 3,602,572 775,067
+14.3 All mutual funds investments are made under shariah guidelines.
+ Stamps in hand 9,982,472 - 9,982,472 9,581,932
+
+ Aggregate Cash at bank
+ Current accounts 13,006,050 33,524,352 46,530,402 162,538,128
+ Shareholders' Participants' December 31, December 31,
+ Note Savings accounts 18.1 856,051,761 2,954,328,728 3,810,380,489 4,208,630,585
+ fund funds 2025 2024
+15. TAKAFUL / RETAKAFUL RECEIVABLES ---------------------------------------------(Rupees)--------------------------------------------- 882,642,855 2,987,853,080 3,870,495,935 4,381,525,712
+ -Unsecured, considered good
+ 18.1 Savings accounts carry profit rates of 6.17% to 9.5% (2024: 8% to 21.6%) per annum.
+ Due from takaful contract holders - 511,728,878 511,728,878 775,434,888
+ Due from retakaful operators - 67,017,977 67,017,977 66,751,391 18.2 All deposits are kept in Shariah-compliant banks.
+ - 578,746,855 578,746,855 842,186,279
+ December 31, December 31,
+16. DEPOSITS, LOANS AND OTHER RECEIVABLES Shareholders' Participants' December 31, December 31, 2025 2024
+ fund funds 2025 2024
+ ---------------------------------------------(Rupees)--------------------------------------------- ------------------------------------------------------------------------- (Rupees) ----------------------------------
+ Cash for the purposes of the cash flow statement consists of:
+ Accrued investment income 34,076,379 29,628,932 63,705,311 94,861,052
+ Cash and other equivalents
+ Security deposit 37,156,826 7,549,477 44,706,303 46,450,471
+ Cash in hand 3,602,572 775,067
+ Advance to supplier 16.1 42,516,959 500,000 43,016,959 12,298,007
+ Stamps in hand 9,982,472 9,581,932
+ Advance to employees 16.2 28,154,578 - 28,154,578 22,053,239
+ Receivable against Banca takaful - 1,697,334 1,697,334 37,379,237 13,585,044 10,356,999
+ Car Ijarah receivable 16.3 16,744,863 - 16,744,863 9,365,428 Current and other accounts
+ Surety against legal expense 16.4 4,022,000 - 4,022,000 4,022,000 Current accounts 46,530,402 162,538,128
+ Advance against Investment 16.5 200,000,000 - 200,000,000 Savings accounts 3,810,380,489 4,208,630,585
+ Other receivables 9,139,473 5,605,325 14,744,798 15,524,999 3,856,910,891 4,371,168,713
+ 371,811,078 44,981,068 416,792,146 241,954,433
+ Deposits maturing within 3 months (encashable on demand) - 50,000,000
+16.1 This represents advance against I.T infrastructure, office renovation and other support services. 3,870,495,935 4,431,525,712
+
+16.2 These are secured against retirement benefit obligations of employees. Repayments are made through deduction from salary paid.
+
+16.3 This includes receivable from employees against the cars given to employees on ijarah agreement.
+
+16.4 The surety against legal expense includes bank guarantees provided against company's ongoing legal cases.
+
+16.5 This represents an advance provided by the shareholder's fund to the Participant's fund against investment in GoP Ijarah Sukuks, which shall be repaid
+ by the Participant's fund to the Shareholder's Fund.
+
+
+ 146 Annual Report 2025 Annual Report 2025 147
+----
+Pak-Qatar Family Takaful Limited Pak-Qatar Family Takaful Limited
+
+
+ Aggregate Further, the management of the Company after due consultation of legal advisor is of the view that since under the Unit Linked Family Takaful
+ Policy, contribution is received for two separate purposes, i.e. “Risk coverage” and “investment” and contributions thus received are
+ December 31, December 31,
+ segregated into separate funds, therefore, only the risk based portion of contribution may potentially be subject to sales tax. This contention
+ Shareholders' Participants' is further strengthened by the underlying provisions of Punjab Sales Tax on Services (Specific Provisions) Rules, 2012 and Sindh Sales Tax on
+ 2025 2024
+ fund funds Services Rules, 2011. These rules clearly state that sales tax shall be calculated on the gross amount of premium charged on risk covered in
+ ----------------------------------------------(Rupees)---------------------------------------------- the insurance policy.
+27 LEASE LIABILITIES
+ Shortly after 2024, the SHC dismissed the cases, other than stay against SST on health insurance merely on technical grounds and without
+ Current portion 99,440,342 - 99,440,342 68,483,288 considering the merits of the arguments that forms the basis of the petition, essentially directing the petitioners to re-approach SRB regarding
+ show cause notices issued by the department on the matter of taxability of the life insurance. The Company along with the other insurance
+ Non current portion 96,284,548 - 96,284,548 65,512,586 companies through the platform of Insurance Association of Pakistan (IAP), has filed appeals in the Federal Constitutional Court of Pakistan
+ 195,724,890 - 195,724,890 133,995,874 dated March 14, 2025. The hearing is yet to be scheduled.
+ -
+ In view of the opinion of the legal advisors, and pending the adjudication of the petitions filed, the Company has neither billed its customers,
+ Opening balance 133,995,874 - 133,995,874 184,547,201
+ nor recognized the contingent liability for PST, SST, which, calculated on the basis of risk premium and excluding the investment amount
+ Increase in lease liability 195,681,022 - 195,681,022 78,880,390 allocated to unit linked policies, aggregated to Rs. 1,245.75 million (2024: Rs. 949.44 million). The management contends that should the
+ Impact of termination (20,677,429) - (20,677,429) (10,912,965) administrative efforts fail, the amount will be charged to the policyholders.
+ Finance cost 29,081,611 - 29,081,611 27,071,624
+ 28.2 Commitments
+ Payments (142,356,187) - (142,356,187) (145,590,376)
+ Closing balance 195,724,891 - 195,724,891 133,995,874 Commitments under ijarah arrangements amounting to Rs. 145.22 million (2024: Rs. 144.21 million).
+
+27.1 Finance cost on lease liabilities for the year ended December 31, 2025 was Rs. 29.081 million (2024: Rs. 27.071 million). December 31 December 31
+ 2025 2024
+27.2 The lease liabilities are discounted using incremental borrowing ranges from 7.99% to 16.09%. 29 NET TAKAFUL CONTRIBUTION REVENUE -----------(Rupees)-----------
+
+27.3 Maturity Analysis December 31, 2025 Gross contributions
+ Present value of Financial charge Minimum lease Regular contribution individual policies
+ minimum lease for the future payment First year 278,232,213 309,511,412
+ payment Second year renewal 189,000,177 351,641,559
+ ----------------------------(Rupees)---------------------------- Subsequent year renewal 2,604,642,285 3,103,486,191
+ Single and top-up contributions 24,215,069,519 21,930,337,828
+ Not later then one year 99,440,342 10,938,438 110,378,780 Group policies without cash values 2,742,649,170 3,122,039,920
+ Later then one year but not later then five years 96,284,548 10,109,878 106,394,426 Total gross contributions 30,029,593,364 28,817,016,910
+
+ 195,724,890 21,048,316 216,773,206 Less: Re-takaful contributions ceded
+ December 31, 2024 On individual life first year business (7,915,706) (8,032,736)
+ On individual life second year business (6,625,080) (11,233,551)
+ Present value of Financial charge for Minimum lease
+ On individual life subsequent renewal business (96,202,293) (134,859,606)
+ minimum lease the future payment
+ On single contributions individual policies (1,215) (17,923)
+ payment
+ On group policies (224,259,354) (263,689,349)
+ ----------------------------(Rupees)---------------------------- (335,003,648) (417,833,165)
+
+ Not later then one year 69,677,854 8,361,343 78,039,198 Net contributions 29,694,589,716 28,399,183,745
+ Later then one year but not later then five years 64,318,020 7,074,982 71,393,002 30 WAKALA FEE
+ 133,995,874 15,436,325 149,432,200
+ Contribution allocated to Shareholders' sub-fund 504,377,590 721,464,050
+28 CONTINGENCIES AND COMMITMENTS Other wakala fee 626,793,518 631,351,298
+ 1,131,171,108 1,352,815,349
+28.1 Contingencies
+ Aggregate
+ The company in the year 2019, together with other Life / Health insurance companies, through writ petitions in the Hon'ble Lahore High December 31, December 31,
+ Court (LHC) and the Sindh High Court (SHC) challenged the levy of Punjab Sales Tax and Sindh Sales Tax on Life and Health Insurances
+ Shareholders' Participants'
+ in Punjab and on Life insurance in Sindh as health insurance in Sindh was granted exemption till June 30, 2023. The LHC in its hearing had 31 INVESTMENT INCOME 2025 2024
+ fund funds
+ directed that no final order shall be passed in pursuance to impugned show cause notices (which were issued by PRA to some of the
+ Life and Health insurance companies) until the next date of hearing. The SHC, in their interim order dated December 02, 2019, directed ---------------------------------------------(Rupees)---------------------------------------------
+ that the request of the petitioners seeking exemption in terms of Section 10 of the Sindh Sales Tax Act, 2011, shall be considered by the -Dividend income
+ Sindh Revenue Board (SRB) in accordance with the law. Further, the SHC, in their interim order dated December 08, 2020, impleaded Listed s
+----
+Pak-Qatar Family Takaful Limited Pak-Qatar Family Takaful Limited
+
+
+
+Statement Under Section 52 (2) of Insurance Pattern of Shareholding
+Ordinance 2000 For the Year Ended December 31, 2025
+
+ Number of Shareholding’s Slab Total Shares Held
+Statement by Appointed Actuary Shareholders
+ 5 1 to 100 203
+I have reviewed the Balance Sheet and Revenue Account and related notes prepared by the company for the 2114 101 to 500 1,023,357
+year ended 31 December 2025, in my opinion. 2381 501 to 1000 2,212,503
+ 2281 1001 to 5000 4,799,995
+ a) The policyholder liability included in the balance sheet has been determined in accordance with the 130 5001 to 10000 1,006,596
+ provisions of the Insurance Ordinance, 2000 (“the Ordinance”) and 21 10001 to 15000 254,404
+ 50 15001 to 20000 852,933
+ b) The combined statutory funds and shareholders fund set up by the Company, after accounting for 11 20001 to 25000 248,374
+ the capital contribution, complies with the solvency requirements of the Ordinance. 2 25001 to 30000 56,265
+ 6 30001 to 35000 194,119
+ 1 35001 to 40000 40,000
+ 4 40001 to 45000 168,102
+ 9 45001 to 50000 437,031
+ 2 50001 to 55000 104,685
+ 2 65001 to 70000 133,136
+ 1 75001 to 80000 77,716
+ Abdul Rahim Abdul Wahab, FSA 4 80001 to 85000 328,316
+ Appointed Actuary 1 90001 to 95000 93,283
+ 2 95001 to 100000 200,000
+ 13 100001 to 105000 1,334,179
+ 26 105001 to 110000 2,801,109
+ 29 110001 to 115000 3,219,724
+ 4 115001 to 120000 464,167
+ 3 120001 to 125000 373,592
+ 1 125001 to 130000 127,470
+ 3 130001 to 135000 400,015
+ 5 135001 to 140000 687,010
+ 1 140001 to 145000 143,084
+ 1 145001 to 150000 150,000
+ 5 155001 to 160000 788,311
+ 4 160001 to 165000 650,936
+ 3 165001 to 170000 504,067
+ 1 185001 to 190000 188,026
+ 2 190001 to 195000 381,027
+ 7 195001 to 200000 1,399,553
+ 1 200001 to 205000 202,000
+ 4 205001 to 210000 834,422
+ 1 210001 to 215000 212,922
+ 4 215001 to 220000 872,450
+ 1 220001 to 225000 225,000
+ 1 225001 to 230000 229,000
+ 1 230001 to 235000 235,000
+ 1 235001 to 240000 238,881
+ 2 245001 to 250000 500,000
+
+
+182 Annual Report 2025 Annual Report 2025 183
+----
+Pak-Qatar Family Takaful Limited Pak-Qatar Family Takaful Limited
+
+
+ Number of
+ Shareholders
+ Shareholding’s Slab Total Shares Held Pattern of Shareholding
+ 2 250001 to 255000 504,278 For the Year Ended December 31, 2025
+ 1 260001 to 265000 264,783
+ 1 265001 to 270000 268,817 Categories of Shareholders Shareholders Shares Held Percentage
+ 1 270001 to 275000 275,000
+ 1 295001 to 300000 300,000
+ 2 305001 to 310000 614,667 Directors, Chief Executive Officer and their spouse(s) and minor
+ children
+ 1 320001 to 325000 324,000
+ 1 325001 to 330000 328,125 Ali Abdulla T. J. Al-Thani 1 13,300,734 5.77
+ 1 385001 to 390000 390,000 Abdul Basit Ahmed Al-Shaibei 1 1,563,484 0.68
+ 2 395001 to 400000 800,000 Said Gul 1 5,614,249 2.43
+ 1 400001 to 405000 402,413 Ali Ibrahim Al Abdul Ghani 1 1 0.00
+ 1 420001 to 425000 421,600
+ Zahid Hussian Awan 1 2,863,932 1.24
+ 1 460001 to 465000 463,050
+ 3 495001 to 500000 1,500,000 Muhammad Kamran Saleem 1 11,670,097 5.06
+ 1 500001 to 505000 505,000 Waqas Ahmad 1 1,050,000 0.46
+ 1 515001 to 520000 519,999
+ 1 540001 to 545000 540,540
+ 1 550001 to 555000 552,000
+ Associated Companies, undertakings and related parties 3 107,593,127 46.64
+ 1 595001 to 600000 600,000
+ 1 610001 to 615000 612,518
+ 1 695001 to 700000 700,000 Executives 12 4,250,903 1.84
+ 1 715001 to 720000 718,461
+ 1 875001 to 880000 878,680 NIT & ICP - - -
+ 1 935001 to 940000 935,041
+ 4 995001 to 1000000 4,000,000
+ Banks Development Financial Institutions, Non-Banking Financial
+ 1 1015001 to 1020000 1,018,657 - -
+ Institutions. -
+ 1 1035001 to 1040000 1,038,654
+ 1 1045001 to 1050000 1,050,000
+ 1 1495001 to 1500000 1,500,000 Insurance Companies 1 3,100,000 1.34
+ 1 1560001 to 1565000 1,563,484
+ 1 1885001 to 1890000 1,887,462 Modarabas and Mutual Funds - - -
+ 1 1895001 to 1900000 1,900,000
+ 1 1915001 to 1920000 1,920,000
+ 1 1920001 to 1925000 1,923,113 General Public
+ 2 1995001 to 2000000 4,000,000 a. Local 6,751 66,957,417 29.02
+ 1 2495001 to 2500000 2,500,000 b. Foreign 415 3,157,295 1.37
+ 1 2860001 to 2865000 2,863,932 Foreign Companies - - -
+ 1 3095001 to 3100000 3,100,000 Others 19 9,591,201 4.16
+ 1 3995001 to 4000000 4,000,000
+ 1 4995001 to 5000000 5,000,000 Totals 7,208 230,712,440 100.00
+ 2 5225001 to 5230000 10,456,996
+ 1 5610001 to 5615000 5,614,249
+ 1 11670001 to 11675000 11,670,097
+ Shareholders holding 10% or more Shares Held Percentage
+ 1 13005001 to 13010000 13,009,223
+ 1 13300001 to 13305000 13,300,734
+ 1 14340001 to 14345000 14,341,019 Pak-Qatar Investment (Pvt.) Limited 80,242,885 34.78
+ 1 80240001 to 80245000 80,242,885
+ 7208 230,712,440
+
+
+184 Annual Report 2025 Annual Report 2025 185

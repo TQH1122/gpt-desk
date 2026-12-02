@@ -1,0 +1,620 @@
+Label: N282-018
+Company: AKZO
+Report year (YEAR): 2008
+
+Operations and business performance I Research, Development & Innovation I AkzoNobel 2008 Report 115
+
+
+
+
+The ability of our products to beautify, protect, stabilize
+and transform owes much to materials science.
+It’s the design and modification of polymers, together
+with technologies which control the way they cure,
+that provide the key to unlocking the functionality of
+many of our coatings and chemicals.
+
+Materials science is all about the properties of matter
+and it is advances in this field which drives the creation
+of new products with new functionalities. These can range
+from decorative paints that produce no odors or reflect
+more light, to chemicals that help to speed up production
+processes or make products more eco-efficiently.
+----
+138
+
+
+
+
+ Segment information
+
+
+
+The segment information is presented according to AkzoNobel’s Decorative Paints, Performance Coatings and Specialty Chemicals.
+business structure in 2008. Following the acquisition of ICI on The 2007 figures have been restated accordingly. The segment
+January 2, 2008, AkzoNobel redesigned its business structure for 2008 information includes items directly attributable to a business area, as
+into three operating segments – business areas – as follows: well as those that can be allocated on a reasonable basis.
+
+Revenue per business area
+
+ IN € MILLIONS REVENUE FROM THIRD PARTIES GROUP REVENUE
+
+ 2008 2007 PF 1 2007 2008 2007 PF 1 2007
+
+ Decorative Paints 5,074 5,257 2,098 5,118 5,303 2,119
+ Performance Coatings 4,425 4,462 4,123 4,463 4,497 4,157
+ Specialty Chemicals 5,636 5,368 3,594 5,687 5,400 3,606
+ Corporate and other 280 168 402 147 55 335
+
+ Total 15,415 15,255 10,217 15,415 15,255 10,217
+
+Operating income/(loss) and amortization and depreciation per business area
+
+ IN € MILLIONS OPERATING INCOME AMORTIZATION AND DEPRECIATION
+
+ 2008 2007 PF 1 2007 2008 2007 PF 1 2007
+
+ Decorative Paints (674) 308 129 197 217 59
+ Performance Coatings 424 429 416 99 102 79
+ Specialty Chemicals 112 557 417 304 293 198
+ Corporate and other (488) (315) (215) 12 24 19
+
+ Total (626) 979 747 612 636 355
+
+Other information per business area
+ INVESTMENTS IN RESULTS FROM
+ ASSOCIATES AND ASSOCIATES AND CAPITAL
+ IN € MILLIONS TOTAL ASSETS TOTAL LIABILITIES JOINT VENTURES JOINT VENTURES EXPENDITURES
+
+ 2008 2007 2008 2007 2008 2007 2008 2007 2008 2007
+
+ Decorative Paints 8,569 2,728 2,010 838 3 3 – – 120 46
+ Performance Coatings 2,793 1,818 2,480 1,026 47 3 5 – 89 107
+ Specialty Chemicals 5,252 2,589 1,416 781 113 110 13 15 305 187
+ Corporate and other 2 2,120 12,108 4,915 5,469 38 26 7 (35) 20 19
+
+ Total 18,734 19,243 10,821 8,114 201 142 25 (20) 534 359
+
+Regional information
+
+ IN € MILLIONS REVENUE BY REGION OF DESTINATION TOTAL ASSETS CAPITAL EXPENDITURES
+
+ 2008 2007 2008 2007 2008 2007
+
+ The Netherlands 867 777 1,930 1,566 86 83
+ Germany 1,141 907 1,228 516 25 17
+ Sweden 478 472 829 859 50 53
+ UK 1,093 552 1,885 735 31 14
+ Other European countries 3,666 3,147 3,105 1,463 81 66
+ US and Canada 3,330 1,855 3,926 1,541 94 56
+ Latin America 1,306 606 1,105 413 49 15
+ China 1,054 687 1,221 142 67 38
+ Other Asian countries 1,866 784 1,452 565 43 10
+ Other regions 614 430 253 182 8 7
+
+ 15,415 10,217 16,934 7,982 534 359
+
+ Corporate and other 2 – – 1,800 11,261 – –
+
+ Total 15,415 10,217 18,734 19,243 534 359
+ 1
+ Pro forma ﬁgures present comparative information for the 2007 operating segments as if we had acquired ICI on January 1, 2007. The pro forma ﬁgures are unaudited.
+ 2
+ Corporate and other includes investment in associates and joint ventures, cash and cash equivalents, borrowings, and assets and liabilities held for sale. In 2007, these items included
+ the temporarily high net cash position from the proceeds from the Organon BioSciences divestment, which were used to acquire ICI in January 2008.
+----
+Financial statements I Notes to the consolidated ﬁnancial statements I AkzoNobel 2008 Report 145
+
+
+
+
+Note 2 Acquisitions and divestments Other intangible assets acquired in ICI at acquisition date
+ AMORTIZATION
+On January 2, 2008, we acquired 100 percent of the share capital of PERIOD
+ IN € MILLIONS AMOUNT (IN YEARS)
+Imperial Chemical Industries plc (ICI). The total cost of the acquisition,
+paid mostly in cash, was €11.6 billion. ICI was one of the world’s leading
+ Brands and trade names with
+coatings, adhesives, starches and synthetic polymer businesses, with indeﬁnite useful life 1,929 –
+products and ingredients developed for a wide range of markets. It had
+ Brands and trade names with
+operations in more than 50 countries around the world and its customers ﬁnite useful life 410 31
+are spread across a diverse range of product sectors.
+ Customer relationships 1,146 15
+
+Additionally, in Performance Coatings we acquired Enviroline, a specialist Other intangibles 278 13
+supplier of corrosion-resistant linings, predominantly for the oil and gas
+ Intangibles acquired 3,763 –
+industries. We acquired our floor coatings portfolio through an
+acquisition from Lord Corporation. In Specialty Chemicals we acquired
+Levasil, a silica sol business. These acquisitions in 2008, both individually As the acquisition of ICI took place on January 2, 2008, our financial
+and in total, were deemed immaterial in respect of the IFRS 3 disclosure outcomes include the full year’s results from ICI. Due to the immediate
+requirements. integration, we cannot determine the amount that the acquisition
+ contributed to operating income in 2008 on a stand alone basis. All
+Acquisition of ICI other acquisitions in 2008 have made a marginal contribution to net
+ PRE-ACQUISITION RECOGNIZED
+ income, even if all acquisitions had occurred on January 1, 2008.
+ CARRYING VALUES AT
+ IN € MILLIONS AMOUNTS ACQUISITION
+ In connection with the acquisition of ICI, we sold all assets and liabilities
+ comprising the businesses known within ICI as the Adhesives business
+ Goodwill 413 4,465
+ and the Electronic Materials business to Henkel, for €3.6 billion in cash
+ Other intangible assets 61 3,763
+ after a pension settlement and before final settlement adjustments. The
+ Property, plant and equipment 1,135 1,382 transaction took place in April 2008.
+ Other non-current assets 545 513
+ Inventories 568 622 In addition, in granting clearance, the EU and Canadian authorities
+ accepted a commitment package from AkzoNobel involving the
+ Trade and other receivables 977 979
+ divestment of a number of AkzoNobel Decorative Paints businesses in
+ Assets held for sale 1,200 4,413 the UK, Ireland, Belgium and Canada. These businesses were sold in
+ Cash and cash equivalents 1,088 1,088 the course of 2008.
+ Provisions (1,271) (1,402)
+ Deferred tax liabilities (21) (884)
+ Long-term borrowings (372) (372)
+ Note 3 Incidentals
+ Trade and other payables (1,915) (1,940) Incidentals included in operating income
+ Liabilities held for sale (554) (581)
+ IN € MILLIONS
+ Net identiﬁable assets
+ and liabilities 1,854 12,046 2008 2007
+
+ Minority interests (435) Impairment of ICI intangibles (1,275) –
+ Restructuring charges (275) (62)
+ Consideration paid 11,611
+ Transformation costs (190) –
+ Fair value adjustments on
+Cash ﬂows used for acquisitions ICI inventories (54) –
+ Special beneﬁts/(charges) (43) (55)
+ IN € MILLIONS
+ Charges related to major legal,
+ Consideration paid for ICI 11,611 antitrust and environmental cases (32) (29)
+ Cash and cash equivalents acquired (1,088) Results on divestments (23) (23)
+ Paid through loan notes (142)
+ Total (1,892) (169)
+ Paid in 2007 (349)
+ Other acquisitions 155
+ Impairment of ICI intangibles
+ Cash flows used for acquisitions 10,187 Goodwill and other intangibles with an indefinite useful life are tested for
+ impairment in the fourth quarter or whenever an impairment trigger
+ exists. As a consequence of the current market conditions and the
+The goodwill recognized is related to ICI’s workforce and the synergies continuing lack of visibility of future global demand, we have assessed
+expected to be achieved from integrating ICI into Decorative Paints and the recoverable amount of our assets against lower growth rates which
+Specialty Chemicals. The major intangibles recognized are acquired we now expect. This has resulted in a non-cash impairment charge of
+brands, the most significant being Dulux. Several brands are expected €1.2 billion after tax, covering the value of ICI intangibles related to the
+to have an indefinite useful life. As a result, they will not be amortized but Decorative Paints and National Starch businesses.
+tested for impairment annually.
+----
+146
+
+
+
+
+Restructuring costs Note 4 Other operating income/(expenses)
+ IN € MILLIONS IN € MILLIONS
+
+ 2008 2007 2008 2007
+
+ Decorative Paints (189) (19) Incidentals (105) (57)
+ Performance Coatings (20) (14) Results on sale of redundant assets 2 9
+ Specialty Chemicals (29) (11)
+ Currency exchange differences:
+ Other (37) (18)
+ - Derivatives (138) 13
+ Total (275) (62) - Loans and receivables 185 (5)
+ - Other ﬁnancial liabilities (19) (12)
+
+Restructuring costs related to the ICI integration and synergy realization Other items 2 –
+program and profit protection measures in Performance Coatings and
+Specialty Chemicals. In Decorative Paints, the charges include termina- Total (73) (52)
+tion benefits for employees in Europe and impairments for European
+logistic and manufacturing activities, mainly in Germany. We have
+assessed strengths and opportunities of all sites in the region in order to The incidental items in other operating income/(expenses) related to
+increase production efficiency and realize cost savings. Non-integration costs of external advisors for the integration of ICI, the costs of our new
+restructuring projects were implemented in the US, such as a closure of coporate indentity as launched in April 2008 and the foreign currency
+a manufacturing site to reduce capacity given the current market condi- results on a legal provision in the UK.
+tions. In addition, our US store business went through a broad based
+redesign of store locations, resources and associated overhead struc-
+ture in order to improve the overall profitability. As the slowdown in Note 5 Financing income and expenses
+demand became more apparent, activity to realign the cost base
+accelerated in Performance Coatings and Specialty Chemicals. The IN € MILLIONS
+
+majority of the restructuring is in the mature markets of Western Europe 2008 2007
+and North America, but there have also been cost reductions in other
+regions, including China. At year-end, the continuing businesses Interest income:
+employed 1,660 employees less than last year. - Interest rate derivatives 36 28
+ - Loans and receivables 113 128
+Other incidental items
+ - Other 5 1
+Transformation costs include the closure of the London-based ICI
+headquarters (€59 million) and an impairment loss of €65 million for the Interest expenses:
+Decorative Paints businesses which were sold due to the commitment
+ - Derivatives (54) (26)
+packages agreed with European and Canadian authorities. This
+impairment charge was recorded in cost of sales and was not allocated - Other ﬁnancial liabilities (236) (193)
+to an operating segment. In addition, transformation costs include costs - ICI ﬁnancing fees – (40)
+of external advisors related to the ICI acquisition and costs to establish - Other (37) (18)
+our new corporate identity.
+ Fair value changes:
+Other incidental charges came from the fair value step-up for inventories - Interest rate derivatives 49 (18)
+acquired from ICI (€54 million, non-cash) and additional costs for the - Other ﬁnancial liabilities (46) 21
+settlement of a claim related to postretirement healthcare benefits for
+retired employees. Furthermore, we incurred a charge of €29 million Other (13) (3)
+due to foreign currency results on a provision in the UK. The mandatory
+divestment of the Decorative Paints businesses in Canada, the UK, Total (183) (120)
+Ireland and Belgium resulted in a loss of €23 million.
+
+The incidentals are included in the following cost lines: The interest charges increased due to debt acquired from ICI, for which
+ we paid €36 million interest during 2008. Under the interest expenses
+Incidentals per cost category from derivatives, a charge of €26 million is included related to foreign
+ currency effects of future interest payments in the UK. These payments
+ IN € MILLIONS
+ are hedged by forward contracts and we do not apply hedge
+ 2008 2007 accounting.
+ Cost of sales (376) (71)
+ Included in the interest expenses was a reduction of €3 million (2007:
+ Selling expenses (53) (26) €1 million) due to the capitalization of financing expenses of capital
+ Impairment of ICI intangibles (1,275) – investment projects under construction. The average interest rate used
+ General and administrative expenses (68) (8) for capitalization of borrowing cost was 5 percent.
+ Research and development expenses (15) (7)
+ Other operating income/(expenses) (105) (57)
+
+ Total (1,892) (169)
+----
+148
+
+
+
+
+Income tax recognized directly in equity On November 19, 2007, AkzoNobel sold Organon BioSciences to
+ Schering-Plough for an amount of €11 billion. During 2007, Organon
+ IN € MILLIONS
+ BioSciences was presented as a discontinued operation.
+ 2008 2007
+ AkzoNobel and Organon BioSciences will have continuing relationships
+ Current tax for:
+ for a limited period, mainly to complete the divestment and facilitate the
+ - Currency exchange differences on transition. Further, AkzoNobel has provided several guarantees and
+ intercompany loans of a permanent
+ indemnities, that are disclosed in note 22.
+ nature 117 12
+ 117 12
+ Balance Organon BioSciences at divestment date
+ Deferred tax for: IN € MILLIONS
+ - Share-based compensation (13) 27 2007
+ - Hedge accounting 17 (7)
+ Intangible assets 158
+ - Other (3) –
+ Property, plant and equipment 1,153
+ 1 20
+ Financial non-current assets 349
+ Total 118 32 Inventories 876
+ Receivables 869
+
+Current tax assets of €53 million (2007: €25 million) represent the Non-current liabilities and provisions (342)
+amount of income taxes recoverable in respect of current and prior Current liabilities (983)
+periods. Current tax liabilities of €525 million (2007: €278 million) relate Net assets and liabilities 2,080
+to the amount of taxes payable for current and prior periods.
+ Cash received 10,971
+ Cash disposed of (274)
+Note 7 Discontinued operations
+ Net cash inflow 10,697
+and assets held for sale
+In connection with the acquisition of ICI, AkzoNobel had entered into an Deal result Organon BioSciences
+agreement with Henkel to sell all assets and liabilities comprising the
+ IN € MILLIONS
+business divisions known within the ICI Group as the Adhesives
+business and the Electronic Materials business for £2.7 billion 2007
+(€3.6 billion) in cash. This transaction took place early April 2008. The
+ Net cash inﬂow 10,697
+businesses that were sold to Henkel in April 2008 qualified as
+discontinued operations during 2008. Net assets and liabilities (2,080)
+ Liabilities assumed and cost allocated to the deal (107)
+During 2008, we classified National Starch as a discontinued operation. Realization cumulative translation reserves (24)
+However, the intended sale did not take place in 2008 and, in accordance
+with IFRS, we have re-classified National Starch within continuing Deal result before tax 8,486
+operations.
+
+Results from discontinued operations In connection with the acquisition of ICI, the European and Canadian
+ authorities had accepted a commitment package from AkzoNobel
+ IN € MILLIONS
+ involving the divestment of a number of AkzoNobel Decorative Paints
+ 2008 2007 businesses in the UK, Ireland, Belgium and Canada, which together
+ contributed approximately €300 million to 2007 revenue. These entities
+ Revenue – 3,285
+ were not ready for immediate sale and therefore did not qualify as assets
+ Expenses – (2,656) held for sale at December 31, 2007. Starting January 1, 2008, these
+ Results from operating activities – 629 businesses were transferred from segment Decorative Paints to the
+ “other” category. In 2008, we recorded an impairment charge of
+ Income tax – (169) €65 million. The result on the sale totaled a loss of €23 million.
+ Interest and other results on Henkel
+ settlement (4) – The assets held for sale amounted to €4 million at December 31, 2008
+ Results from operating activities, and is related to former ICI entities which were sold, but not yet
+ net of income tax (4) 460 disentangled.
+ Gain on the sale of Organon
+ BioSciences 27 8,486
+ Income tax on the sale – (26)
+
+ Profit for the period 23 8,920
+----
+Financial statements I Notes to the consolidated ﬁnancial statements I AkzoNobel 2008 Report 153
+
+
+
+
+Amortization and impairment charges per cost category
+
+ IN € MILLIONS AMORTIZATION IMPAIRMENT TOTAL
+
+ 2008 2008 2008 2007
+
+ Cost of sales (7) (21) (28) (11)
+ Selling expenses (23) – (23) (8)
+ Impairment of ICI intangibles – (1,275) (1,275) –
+ General and administrative expenses – – – (7)
+ Research and development expenses (5) – (5) (2)
+ Other operating income/(expenses) (124) – (124) (5)
+ Discontinued operations – – – (15)
+
+ Total (159) (1,296) (1,455) (48)
+
+
+Goodwill and other intangibles per segment
+ BRANDS WITH INDEFINITE OTHER INTANGIBLES WITH
+ IN € MILLIONS GOODWILL USEFUL LIVES 1 FINITE USEFUL LIVES
+
+ 2008 2007 2008 2007 2008 2007
+
+ Decorative Paints 2,368 251 1,643 – 818 98
+ Performance Coatings 541 140 – – 249 84
+ Specialty Chemicals 655 72 56 – 842 24
+
+ Total 3,564 463 1,699 – 1,909 206
+ 1
+ Mainly Dulux. Dulux is the premier ICI global brand for Decorative Paints. Due to its global presence, high recognition and strategic nature, we have determined that the useful life
+ of the Dulux brand is indeﬁnite.
+
+
+
+Other intangibles include licenses, know-how, intellectual property Average revenue growth rates per forecast period per segment
+rights and development cost. Both at year-end 2008 and 2007, there
+ IN %/YEAR
+were no purchase commitments for individual intangible assets. Neither
+were there any intangible assets registered as security for bank loans. 2009 – 2013 2014 – 2018
+
+ Decorative Paints 4.1 3.6
+Impairment of ICI intangibles
+Goodwill and other intangibles with indefinite useful lives are tested, per Performance Coatings 6.1 3.2
+business unit (one level below segment level), for impairment in the Specialty Chemicals 3.5 2.4
+fourth quarter or whenever an impairment trigger exists. As a
+consequence of the current market conditions and the continuing lack
+of visibility of future global demand, we have assessed the recoverable For almost all business units, a terminal value was calculated using a
+amount of our assets against lower growth rates which we now expect. long-term average market growth rate that did not exceed 2 percent.
+This resulted in a non-cash impairment charge of €1.2 billion after tax,
+covering the value of ICI intangibles (mainly goodwill) related to the The estimated post-tax cash flows are discounted to their present value
+Decorative Paints (€0.8 billion) and National Starch businesses using an adjusted post-tax weighted average cost of capital. The
+(€0.4 billion). discount rates are determined for each business unit and range from
+ 7.3 percent to 11.2 percent, with an average of 8.1 percent.
+The impairment test is based on cash flow projections of the five-year
+operational plan as approved by the Board of Management. The key The outcome of a sensitivity analysis was that reasonably possible
+assumptions used in the projections are: adverse changes in key assumptions of 100 basispoints (lower growth
+• Revenue growth: based on actual experience, an analysis of rates and higher discount rates respectively) would not result in
+ market growth and the expected development of market share significant other conclusions for the impairment test for businesses not
+• Margin development: based on actual experience and manage- affected by the current impairment charge.
+ ment’s long-term projections.
+
+Revenue growth and margin development projections are extrapolated
+beyond this five-year explicit forecast period for another five years with
+reduced growth rates, except for the emerging markets. The average of
+the revenue growth rates used for the explicit forecast period, respectively
+the subsequent five-year period amount to:
+----
+154
+
+
+
+
+Note 10 Property, plant and equipment CONSTRUCTION
+ IN PROGRESS ASSETS NOT
+ PLANT EQUIP- AND PREPAY- USED IN THE
+ BUILDINGS MENT AND OTHER MENTS ON PRODUCTION
+ IN € MILLIONS TOTAL AND LAND MACHINERY EQUIPMENT PROJECTS PROCESS
+
+
+ Balance at January 1, 2007
+ Cost of acquisition 9,179 2,671 5,176 896 276 160
+ Accumulated depreciation/impairment (5,833) (1,292) (3,763) (661) – (117)
+
+ Carrying value 3,346 1,379 1,413 235 276 43
+
+ Changes in carrying value
+ Acquisitions through business combinations 17 6 10 1 – –
+ 1
+ Divestments (1,194) (586) (297) (96) (175) (40)
+ Capital expenditures 511 65 258 61 124 3
+ Transfer between categories – 24 3 8 (38) 3
+ Depreciation (407) (80) (264) (60) – (3)
+ Impairment (3) (1) (1) (1) – –
+ Reversal of impairments 7 1 2 – – 4
+ Changes in exchange rates (74) (34) (30) (3) (6) (1)
+ Total changes (1,143) (605) (319) (90) (95) (34)
+
+ Balance at December 31, 2007
+ Cost of acquisition 6,636 1,597 4,194 616 181 48
+ Accumulated depreciation/impairment (4,433) (823) (3,100) (471) – (39)
+
+ Carrying value 2,203 774 1,094 145 181 9
+
+ Changes in carrying value
+ Acquisitions through business combinations 2 1,400 569 683 75 72 1
+ Divestments (37) – (21) (9) (6) (1)
+ Capital expenditures 534 102 357 58 17 –
+ Transfer between categories – (5) 14 (11) – 2
+ Depreciation (453) (81) (320) (51) – (1)
+ Impairment (134) (67) (56) (5) (3) (3)
+ Changes in exchange rates (156) (55) (57) (33) (11) –
+ Total changes 1,154 463 600 24 69 (2)
+
+ Balance at December 31, 2008
+ Cost of acquisition 7,920 2,146 4,875 627 250 22
+ Accumulated depreciation/impairment (4,563) (909) (3,181) (458) – (15)
+
+ Carrying value 3,357 1,237 1,694 169 250 7
+ 1
+ Mainly Organon BioSciences.
+ 2
+ Mainly ICI.
+
+
+
+In 2008, impairment charges were recognized for an amount of Depreciation per cost category
+€134 million (2007: €3 million), while no impairment charges have been
+ IN € MILLIONS
+reversed (2007: €7 million). The impairment charges were recognized in
+cost of sales. The impairment charges relate to restructuring activities in, 2008
+among others Germany, and divestment activities in the UK.
+ Cost of sales (307)
+
+The carrying value of property, plant and equipment financed by hire Selling expenses (58)
+purchase and leasing and not legally owned by the company was General and administrative expenses (50)
+€17 million (2007: €15 million) and comprised of €10 million to buildings Research and development expenses (14)
+and land, €3 million to plant equipment and machinery and €4 million to
+ Other operating income/(expenses) (24)
+other equipment.
+ Total (453)
+Purchase commitments for property, plant and equipment totaled
+€92 million (2007: €46 million). At December 2008 and 2007, no items
+of property, plant and equipment were registrered as security for
+bank loans.
+----
+158
+
+
+
+
+Note 15 Trade and other receivables The additions to and release of the allowance for impairment have been
+ included in the statement of income under selling expenses.
+ IN € MILLIONS
+
+ 2008 2007 The maximum exposure to credit risk at the reporting date is the carrying
+ value of each class of receivable mentioned above. The company does
+ Trade receivables 2,097 1,644 not hold any collateral for impaired trade receivables.
+ Prepaid expenses 133 81
+ Tax receivables other than income tax 107 86
+ Receivables from associates and
+ Note 16 Cash and cash equivalents
+ joint ventures 38 31
+ IN € MILLIONS
+ Receivables from other related
+ parties – 36 2008 2007
+
+ Forward exchange and commodity Short-term investments 401 11,272
+ contracts 29 13
+ Cash on hand and in banks 1,194 356
+ Other receivables 548 257
+ Included under cash and cash
+ 2,952 2,148 equivalents in the balance sheet 1,595 11,628
+
+ Discounted portion (28) (9) Debt to credit institutions (146) (561)
+
+ Total 2,924 2,139 Total per cash flow statement 1,449 11,067
+
+Trade receivables are presented net of an allowance for impairment of Short-term investments almost entirely consist of cash loans, time
+€137 million (2007: €99 million). In 2008, €40 million of impairment deposits, marketable private borrowings and marketable securities
+losses were recognized in the statement of income (2007: €30 million). immediately convertible into cash. For more information on credit risk
+ management, see note 25.
+Ageing of trade receivables
+ At December 31, 2008, an amount of €616 million in cash and cash
+ IN € MILLIONS
+ equivalents was restricted, mainly due to restrictions in certain countries
+ 2008 2007 to transfer cash.
+ Performing accounts receivable 1,555 1,251
+
+ Past due accounts receivables Note 17 Equity
+ and not impaired:
+ < 3 months 442 295
+ Subscribed share capital
+ The holders of common shares are entitled to receive dividends as
+ 3 – 6 months 24 29
+ declared from time to time and are entitled to one vote per share at the
+ 6 – 9 months 7 4 Annual General Meeting of shareholders. The holders of the priority
+ 9 – 12 months 3 3 shares are entitled to 6 percent per share or the statutory interest in the
+ > 12 months 6 5 Netherlands, whichever is lower, plus any accrued and unpaid dividends.
+ They are entitled to 200 votes per share (in accordance with the
+ Impaired accounts receivables 197 156
+ 200 times higher nominal value per share) at the Annual General Meeting
+ Allowance for impairment (137) (99) of shareholders. In addition, the holders of priority shares have the right
+ to draw up binding lists of nominees for appointment to the Supervisory
+ Total trade receivables 2,097 1,644
+ Board and the Board of Management; amendments to the Articles
+ of Association are subject to the approval of the Meeting of Holders of
+With respect to the trade and other receivables that are neither impaired Priority Shares.
+nor past due, there are no indications as of reporting date that the
+debtors will not meet their payment obligations. Priority shares may only be transferred to a transferee designated by a
+ Meeting of Holders of Priority Shares and against payment of the par
+Allowance for impairment of trade receivables value of the shares, plus interest at the rate of six percent per annum or
+ the statutory interest in the Netherlands, whichever is lower. There are
+ IN € MILLIONS
+ no restrictions on voting rights of holders of common or priority shares.
+ 2008 2007 The Articles of Association set out procedures for exercising voting
+ rights. The General Meeting of Shareholders has in 2008 resolved
+ Opening balance 99 125
+ to authorize the Board of Management for a period of 18 months (i) to
+ Additions charged to income 40 30 issue shares (or grant rights to shares) in the capital of the company up
+ Release of unused amounts (9) (15) to a maximum of 10 percent, which in case of mergers or acquisitions
+ Utilization (18) (25) can be increased by up to a maximum of 10 percent, of the total number
+ of shares outstanding (and to restrict or exclude the pre-emptive rights
+ Acquisitions/divestments 33 (12)
+ to those shares) and (ii) to acquire shares in the capital of the company,
+ Currency exchange differences (8) (4) provided that the shares that will at any time be held will not exceed
+ 10 percent of the issued share capital. The issue or repurchase of shares
+ Closing balance 137 99
+ requires the approval of the Supervisory Board.
+----
+160
+
+
+
+
+Note 18 Provisions
+Movements in provisions
+ PENSIONS AND
+ OTHER POST-
+ RETIREMENT RESTRUCTURING ENVIRONMENTAL
+ IN € MILLIONS TOTAL BENEFITS OF ACTIVITIES COSTS OTHER
+
+
+ Balance at January 1, 2008 2,116 1,391 97 228 400
+ Additions made during the year 521 180 207 37 97
+ Utilization (945) (604) (162) (44) (135)
+ Amounts reversed during the year (76) – (9) (25) (42)
+ Unwind of discount 40 – – 22 18
+ Acquisitions/divestments 1,345 596 51 148 550
+ Pension plans changing to net asset position 142 142 – – –
+ Changes in exchange rates (226) (79) (19) (48) (80)
+
+ Balance at December 31, 2008 2,917 1,626 165 318 808
+
+ Non-current portion of provisions 2,072 1,433 34 253 352
+ Current portion of provisions 845 193 131 65 456
+
+ Total 2,917 1,626 165 318 808
+
+
+Provisions for pensions and other post-retirement We also provide certain healthcare and life insurance benefits for most
+beneﬁts of our retired employees, mainly in the US and the Netherlands. We
+We have a number of defined benefit pension plans. The largest plans accrue for the expected costs of providing such post-retirement benefits
+by far are the ICI Pension Fund and the AkzoNobel (CPS) Pension during the years that the employee renders the necessary services.
+Scheme in the UK. The benefits of these and other plans are based
+primarily on years of service and employees’ compensation. The funding The main changes in 2008 related to our pension obligations were:
+policy for the plans is consistent with local requirements in the countries • The obligations for pensions and other post-retirement benefits
+of establishment. Obligations under the defined benefit plans are have increased substantially due to the acquisition of ICI on
+systematically provided for by depositing funds with trustees or separate January 2, 2008.
+foundations, under insurance policies, or by balance sheet provisions. • In July 2008, we settled our pension obligations in Sweden with
+Plan assets principally consist of long-term interest-earning investments, Alecta for an amount of €115 million, which resulted in a net
+quoted equity securities and real estate. Valuations of the obligations curtailment and settlement loss of €10 million before tax, including
+under the pension and other post-retirement plans are carried out by wage taxes.
+independent actuaries. • We settled a dispute on a post-retirement healthcare plan in
+ the Netherlands and incurred additional costs of €28 million.
+ In 2007 we already incurred additional costs of €66 million.

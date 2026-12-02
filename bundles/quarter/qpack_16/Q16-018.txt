@@ -1,0 +1,48 @@
+Label: Q16-018
+
+FILE r.pdf pages=123 ocr=False consolidated_statements=False
+===== PLS page 56 =====
+ Statement of Profit or Loss & Other Comprehensive Income
+ For the Year Ended June 30, 2026
+  2026
+ 		   2025
+   Note   Rupees in ‘000
+ Sales - net   28   8,632,729   8,253,381
+ Cost of sales   29   (7,242,103)   (7,049,598)
+ Gross profit
+   1,390,626 1,203,783
+ Distribution cost   30   (120,027)   (106,407)
+ Administrative expenses   31   (241,135)   (192,059)
+ Other income   32   12,230   57,470
+ Other expenses   33   (39,742)   (35,890)
+ Profit from operations
+   1,001,952 926,897
+ Finance cost   34   (471,265)   (450,927)
+ Profit before taxation and minimum tax levies		530,687   475,970
+ Minimum tax levies   16   (116,021)   (103,189)
+ Profit before taxation
+   414,666 372,781
+ Taxation   35   (122,720)   (92,015)
+ Profit after taxation
+   291,946 280,766
+ Other comprehensive (loss) / income
+ Items that will not be reclassified subsequently
+   to statement of profit or loss:
+   - (loss) / gain on remeasurement of staff
+   retirement benefit obligation   10.5   (1,290)   16,644
+   - surplus on revaluation of property, plant and equipment   6.2   0   498,087
+   - impact of deferred tax   6.2   0   (57,650)
+ 			   0   440,437
+   - unrealised gain on remeasurement of
+   investment at fair value through
+   other comprehensive income   19 288 17
+ 			   (1,002)   457,098
+ Total comprehensive income
+   290,944 737,864
+ 		   - - - - - Rupees - - - - -
+ Earnings per share - basic   36   14.04   13.50
+ The annexed notes 1 to 47 form an integral part of these financial statements.
+   ASSAD SAIFULLAH KHAN   RANA MUHAMMAD SHAFI   ABID HUSSAIN
+   Chief Executive Officer   Director   Chief Financial Officer
+52   Kohat Textile Mills Limited   Annual Report 2026
+

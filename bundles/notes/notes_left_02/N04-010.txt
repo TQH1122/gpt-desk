@@ -1,0 +1,864 @@
+Label: N04-010
+Company: Fauji Foods Limited
+Report year (YEAR): 2025
+
+PARTNERSHIPS
+We hold various licenses, enabling us to trade a wide range of products both domestically and
+internationally. Our robust partnerships with renowned global brands like KFC and McDonald’s
+highlight our commitment to quality and reliability.
+
+
+
+
+OUR CERTIFICATIONS AND LICENSES
+
+
+
+
+EXPORT LANDSCAPE
+
+
+
+
+ 41
+----
+FINANCIAL PERFORMANCE
+
+ Annual
+ 2025 2024 2023 2022 2021 2020
+ Production
+ Liquid Production - litres (‘000) 69,125 67,225 58,527 59,041 57,078 61,144
+ Non - Liquid Products - Kgs (‘000) 4,230 2,828 3,454 2,791 2,830 1,940
+
+
+ Financial Performance - Profitability
+ Gross profit margin % 17.4 17.6 13.1 7.8 10.7 0.8
+ EBITDA margin to revenue % 7.7 7.3 5.6 (2.6) (0.2) (5.8)
+ Pre tax margin % 6.4 5.3 1.4 (16.3) (17.9) (41.3)
+ Net profit margin % 4.3 3.1 3.1 (17.6) (14.6) (41.5)
+ Return on equity % 11.4 7.5 4.3 (53.6) (35.5) 76.7
+ Return on capital employed % 11.1 7.3 4.3 (22.6) (12.9) (127.8)
+
+
+ Operating Performance / Liquidity
+ Total assets turnover Times 1.4 1.3 1.2 0.9 0.6 0.6
+ Fixed assets turnover Times 3.1 2.6 2.1 1.5 1.0 1.0
+ Debtors turnover Days 25 18 10 17 19 13
+ Inventory turnover Days 34 39 37 31 30 50
+ Creditors turnover Days 26 25 21 25 25 39
+ Operating cycle Days 33 32 25 23 24 24
+ Return on assets % 5.9 3.9 3.7 (15.4) (8.8) (26.1)
+ Current ratio 1.2 1.1 3.4 1.3 1.3 0.4
+ Quick / Acid test ratio 0.9 0.8 2.3 1.0 1.1 0.4
+
+
+ Capital Market / Capital Structure Analysis
+ Market value per share Rs. 20.7 17.9 11.1 4.7 9.2 17.4
+ Breakup value / share Rs. 4.3 3.8 5.6 2.6 2.2 (5.0)
+ Earning per share (after tax) Rs. 0.5 0.3 0.3 (1.4) (0.8) (3.9)
+ Earnings growth % 72.4% 9.6% 119.0% (73.1%) 79.8% 64.2%
+ Price earning ratio 42.2 63.0 42.9 (3.4) (11.6) (4.4)
+ Market price to breakup value 4.8 4.7 2.0 1.8 4.1 (3.5)
+ Debt : Equity 0.6 0.6 0.0 1.9 2.3 (3.6)
+
+
+
+
+46
+----
+UNCONSOLIDATED STATEMENT OF
+ FINANCIAL POSITION
+ As at December 31, 2025
+
+ Note 2025 2024
+ Rupees Rupees
+
+ EQUITY AND LIABILITIES
+
+ Share capital and reserves
+
+ Authorized share capital 5 28,000,000,000 28,000,000,000
+
+ Issued, subscribed and paid up share capital 5 25,199,631,390 25,199,631,390
+ Capital Reserves
+ Share premium 6 1,801,082,303 1,801,082,303
+ Acquisition Reserve 1.1 (2,847,930,692) (2,847,930,692)
+ Share deposit money 7 – –
+ Surplus on revaluation of property, plant and
+ equipment – net of tax 8 2,123,068,119 2,247,212,282
+ Revenue Reserve
+ Accumulated loss (15,476,025,399) (16,824,400,787)
+ 10,799,825,721 9,575,594,496
+ Non–current liabilities
+ Lease liabilities 9 232,318,997 139,925,997
+ Employee retirement benefits 10 99,039,968 79,391,513
+ 331,358,965 219,317,510
+ Current liabilities
+ Current portion of long term liabilities 11 83,808,156 31,118,725
+ Short term borrowings – secured 12 – –
+ Trade and other payables 13 3,095,049,422 2,525,333,459
+ Contract liabilities 14 586,180,204 299,249,089
+ Loans payable to Ultimate Parent Company 15 5,908,554,693 5,908,554,693
+ Income tax provision – net 95,565,229 –
+ Unclaimed dividend 965,752 965,752
+ Accrued finance cost 16 – 2,738,384
+ 9,770,123,456 8,767,960,102
+ Contingencies and commitments 17
+ 20,901,308,142 18,562,872,108
+
+ The annexed notes from 1 to 53 form an integral part of these unconsolidated financial statements.
+
+
+
+
+ Chairman Chief Executive Officer Director Chief Financial Officer
+
+
+
+54
+----
+UNCONSOLIDATED STATEMENT OF
+ CHANGES IN EQUITY
+ For the year ended December 31, 2025
+
+ Revenue
+ Capital reserve
+ reserve
+
+ Surplus on
+ Share revaluation Total
+ capital Share
+ Share of property, Acquisition Accumulated
+ deposit
+ Premium plant and reserve loss
+ money
+ equipment -
+ net of tax
+
+ Rupees
+
+ Balance as at January 1, 2024 25,199,631,390 1,801,082,303 2,350,000,001 2,446,561,207 – (17,741,847,841) 14,055,427,060
+ Profit after taxation for the year – – – – – 717,136,816 717,136,816
+ Other comprehensive income for the year – – – – – 961,313 961,313
+ Total comprehensive income for the year – – – – – 718,098,129 718,098,129
+ Transactions with owners in their capacity as
+ owners recognised directly in equity:
+ Acquisition reserve (note 1.1) – – – – (2,847,930,692) – (2,847,930,692)
+ Reclassification of share deposit money
+ into loan (note 6) – – (2,350,000,001) – – – (2,350,000,001)
+ – – (2,350,000,001) – (2,847,930,692) – (5,197,930,693)
+ Revaluation surplus realized through
+ disposal of operating fixed assets – – – (86,621,177) – 86,621,177 –
+ Incremental depreciation relating to surplus
+ on revaluation – net of tax – – – (112,727,748) – 112,727,748 –
+
+
+ Balance as at December 31, 2024 25,199,631,390 1,801,082,303 – 2,247,212,282 (2,847,930,692) (16,824,400,787) 9,575,594,496
+
+
+ Balance as at January 1, 2025 25,199,631,390 1,801,082,303 – 2,247,212,282 (2,847,930,692) (16,824,400,787) 9,575,594,496
+ Profit after taxation for the year – – – – – 1,236,052,290 1,236,052,290
+ Other comprehensive loss for the year – – – – – (11,821,065) (11,821,065)
+ Total comprehensive income for the year – – – – – 1,224,231,225 1,224,231,225
+ Revaluation surplus realized through disposal
+ of operating fixed assets – – – (18,865,062) – 18,865,062 –
+ Incremental depreciation relating to surplus
+ on revaluation – net of tax – – – (105,279,101) – 105,279,101 –
+
+
+ Balance as at December 31, 2025 25,199,631,390 1,801,082,303 – 2,123,068,119 (2,847,930,692) (15,476,025,399) 10,799,825,721
+ 
+ The annexed notes from 1 to 53 form an integral part of these unconsolidated financial statements.
+
+
+
+
+ Chairman Chief Executive Officer Director Chief Financial Officer
+
+
+
+58
+----
+NOTES TO THE UNCONSOLIDATED
+ FINANCIAL STATEMENTS
+ For the year ended December 31, 2025
+
+ 1 LEGAL STATUS AND OPERATIONS
+ Fauji Foods Limited (the Company) was incorporated in Pakistan on September 26, 1966 as a Public
+ Company under the repealed Companies Act, 1913 (now Companies Act, 2017). The shares of the
+ Company are listed on Pakistan Stock Exchange. The Company is a subsidiary of Fauji Fertilizer Company
+ Limited (intermediate Parent Company). The ultimate controlling parent is Fauji Foundation. The Company
+ is principally engaged in processing and sale of toned milk, milk powder, fruit juices, allied dairy and food
+ products. Following are the business units of the Company along with their respective locations:
+
+ Business Unit Location
+
+ Production Plants Bhalwal, District Sargodha
+ 57 Dhamial Road, Rawalpindi, Punjab
+ Registered Office and Head Office 42 CCA, Ex Park View, DHA Phase–VIII, Lahore
+
+ During the prior year, a Scheme of Arrangement (the Scheme) for merger / amalgamation of Fauji Fertilizer
+ Bin Qasim Limited (FFBL) with and into Fauji Fertilizer Company Limited (FFC) was approved by the Board
+ of Directors and thereafter by the members of the respective Companies. The Scheme was also sanctioned
+ by the Honourable Lahore High Court, Rawalpindi Bench, and was effective from July 1, 2024, i.e. the date
+ at which all assets and liabilities of FFBL were vested with FFC. As a consequence of the proposed merger,
+ upon the sanction the Scheme, and in terms thereof, the Company became a subsidiary of FFC.
+
+ 1.1 Transfer of Fauji Cereals Project to The Company
+ With effect from February 19, 2024, the entire business of Fauji Cereals (the Project) got transferred from
+ Fauji Foundation to the Company. Fauji Cereals is engaged in the manufacturing and sales of cereals. The
+ Project started its operations in collaboration with Quaker Oats, England in 1954. The Project’s main office
+ is located at Dhamial Road, Rawalpindi and has its regional marketing offices in Lahore and Karachi.
+
+ The acquisition of Fauji Cereals Business had been identified as a ‘Common Control Transaction’ in light of
+ the guidance provided in the financial reporting standard ‘Accounting for Common Control Transactions’ as
+ developed by the Institute of Chartered Accountants of Pakistan and notified by the Securities and Exchange
+ Commission of Pakistan (‘SECP’) vide its S.R.O. 53(I)/2022 dated January 12, 2022. In accordance with
+ the said standard, the Company had applied the ‘Predecessor Method’ of accounting and measured all
+ the assets acquired and the liabilities assumed at their carrying amounts as reflected in the statement of
+ financial position of Fauji Cereals Business as at February 18, 2024.
+
+ Following are the details of the assets acquired, liabilities assumed and the consideration transferred:
+
+ Note Rupees
+
+ Assets acquired:
+ Property, plant and equipment 26,364,000
+ Stores, spares and loose tools 3,833,000
+ Stock–in–trade 306,376,000
+ Trade receivables from contracts with customers 124,452,000
+ Loans and advances 2,490,000
+ Deposits, prepayments and other receivables 1.1.1 197,787,000
+ Cash and bank balances 5,351,000
+ 666,653,000
+
+
+
+
+60
+----
+NOTES TO THE UNCONSOLIDATED
+ FINANCIAL STATEMENTS
+ For the year ended December 31, 2025
+
+ Note 2025 2024
+ Rupees Rupees
+
+ 9 LEASE LIABILITIES
+ Present value of lease liabilities against:
+ – leased vehicles 224,478,405 82,253,687
+ – leasehold land 91,648,748 88,791,035
+ 316,127,153 171,044,722
+ Less: Current portion shown under current liabilities (83,808,156) (31,118,725)
+ 9.1 232,318,997 139,925,997
+
+ Plant and Leasehold
+ Leased Vehicles Leasehold Land Total
+ machinery Building
+
+ Rupees
+
+
+ 9.1
+ Movement of lease liabilities
+ 2025
+ Opening balance 82,253,687 88,791,035 – – 171,044,722
+ Lease liability recognized
+ during the year 243,336,930 – – – 243,336,930
+ Finance cost charge 24,838,632 20,464,110 – – 45,302,742
+ Payments (125,950,844) (17,606,397) – – (143,557,241)
+ Closing balance 224,478,405 91,648,748 – – 316,127,153
+ Less: current portion shown
+ under current liabilities (64,441,116) (19,367,040) – – (83,808,156)
+ 160,037,289 72,281,708 – – 232,318,997
+
+ 2024
+ Opening balance – – 34,918,252 17,717,041 52,635,293
+ Lease liability recognized
+ during the year 88,782,300 87,096,495 – – 175,878,795
+ Finance cost charge 5,601,412 16,478,540 1,775,192 437,804 24,292,948
+ Payments (12,130,025) (14,784,000) (36,693,444) (18,154,845) (81,762,314)
+ Closing balance 82,253,687 88,791,035 – – 171,044,722
+ Less: current portion shown
+ under current liabilities (13,512,325) (17,606,400) – – (31,118,725)
+ 68,741,362 71,184,635 – – 139,925,997
+
+ 2025 2024
+ Rupees Rupees
+
+ 9.2 Commitments in relations to leases
+ recognised under IFRS 16 are
+ payable as follows:
+ Payable not later than one year 111,013,749 42,900,412
+ Payable later than one year but not
+ later than five years 307,480,303 207,818,836
+ Payable more than five years 75,219,855 106,410,670
+ 493,713,907 357,129,918
+ Future finance charges (177,586,754) (186,085,196)
+ Total lease liabilities 316,127,153 171,044,722
+
+
+
+
+80
+----
+Note 2025 2024
+ Rupees Rupees
+
+13.1 These include amounts due to the following
+ related parties:
+ Fauji Infraavest Foods Limited 4,568,679 12,502,370
+ Askari Bank Limited – 209,531
+ Fauji Fertilizer Company Limited 40,781,451 2,418,453
+ FonGrow (Private) Limited 341,452 2,222,469
+ Foundation Gas 190,080 –
+ Fauji Foundation 50,613,477 33,449,727
+ 13.1.1 96,495,139 50,802,550
+
+13.1.1 These are un–secured and in the normal course of business activities.
+
+13.2 This includes Rs. 148.75 million (2024: Rs 152.10 million) relating to distributor incentives and allowances.
+ These represent variable consideration in the form of performance–based targets and reimbursements for
+ discounts provided by distributors on behalf of the Company. These obligations are settled in the normal
+ course of business upon the achievement of specified targets or the formal verification of underlying claims.
+
+ 2025 2024
+ Rupees Rupees
+
+13.3 Workers’ Profit Participation Fund payable
+ Balance at the start of the year 78,897,038 15,109,286
+ Acquisition of Fauji Cereals – 14,207,000
+ Charge for the year 102,769,359 66,168,358
+ Payment during the year (67,677,850) (16,587,606)
+ Balance at the end of the year 113,988,547 78,897,038
+
+13.4 Workers’ Welfare Fund payable
+ Balance at the start of the year 30,799,783 5,655,807
+ Charge for the year 43,961,807 25,143,976
+ Balance at the end of the year 74,761,590 30,799,783
+
+13.4.1 Provision for Workers’ Welfare Fund (WWF) is made as per the requirements of the Punjab Workers Welfare
+ Fund Act as promulgated on December 13, 2019. However, payment has not been made due to ambiguity
+ involved regarding institution in favor of whom liability should be discharged i.e. Federal or Provincial.
+
+13.5 Payable to Employees’ Provident Fund
+ All investments out of provident fund have been made in the collective investment schemes, listed equity
+ and listed debt securities in accordance with the provisions of Section 218 of the Companies Act, 2017 and
+ the rules formulated for this purpose.
+
+
+
+
+ 87
+----
+NOTES TO THE UNCONSOLIDATED
+ FINANCIAL STATEMENTS
+ For the year ended December 31, 2025
+
+ 2025 2024
+ Rupees Rupees
+
+ 14CONTRACT LIABILITIES
+ Advances from customers in respect of revenue
+ recognized at a point in time 586,180,204 299,249,089
+
+ 14.1 This represents advance received from customers for future sale of goods. The balance of contract liability
+ as at December 31, 2025 is expected to be recognized as revenue within one year.
+
+ 14.2 As of December 31, 2025, contract liabilities amounting to Rs. 263.82 million from the opening balance have
+ been recognized as revenue during the year and Rs. 35.43 million remain unrecognized. This is primarily
+ attributable to the unallocated receipts pertaining to prior years for which no formal claims or notifications
+ have been received from the respective parties. Management continues to monitor these balances and
+ expects to conclude the underlying performance obligations or reach a final settlement, allowing for the
+ recognition of the associated revenue during the fiscal year 2026.
+
+ 2025 2024
+ Rupees Rupees
+
+ 14.3 These include advances received from
+ associated undertaking as follows:
+ Fauji Fresh n Freeze Limited 1,302,000 –
+ Askari Bank Limited 70,826,255 –
+ 72,128,255 –
+
+ 14.3.1 These balances represent advances received in the normal course of business from related parties for the
+ sale of goods.
+
+ Note 2025 2024
+ Rupees Rupees
+
+ 15 LOANS PAYABLE TO ULTIMATE
+ PARENT COMPANY
+ On account of acquisition related to Fauji Cereals 1.1 3,348,554,692 3,348,554,692
+ On account of acquisition related to Fauji Infraavest 1.2 210,000,000 210,000,000
+ Foods Limited
+ Share deposit money reclassified into loan 7 2,350,000,001 2,350,000,001
+ 5,908,554,693 5,908,554,693
+
+ 16 ACCRUED FINANCE COST
+
+ Mark–up based borrowings from conventional banks
+ – Short term borrowings – secured – 2,738,384
+
+
+
+
+88
+----
+17.1.10 DCIR passed an assessment order u/s 33(5) of the Sales Tax Act, 1990 dated August 23, 2025 creating a
+ demand of Rs. 96.02 million and penalty of Rs. 4.80 million on non–apportionment of input tax regarding
+ taxable and exempt supplies. Being aggrieved, the Company filed an appeal before CIR–A dated October
+ 17, 2025 which is pending adjudication.
+
+ Based on the opinion of the legal and tax advisors handling the above litigations as referred to in note
+ 17.1, the management believes that the Company has strong legal grounds against each case and that
+ no financial liability is expected to accrue. Accordingly, no provision has been made in these financial
+ statements.
+
+17.2 Commitments
+
+17.2.1 Commitments in respect of capital expenditure outstanding at the year end amounted to Rs. 223.09 million
+ (2024: Rs. 272.71 million).
+
+17.2.2 Commitments in respect of letter of credit for the purchase of raw and packing material outstanding at the
+ year end amounted to Rs. 131.01 million (2024: Rs. 89.50 million).
+
+17.2.3 Guarantees aggregating to Rs. 368.00 million (2024: Rs. 194.75 million) have been issued by banks of
+ the Company to Sui Northern Gas Pipeline Limited, Pakistan State Oil, Naval Accounts Karachi, Pakistan
+ Oxygen Limited, Director Genreral Special Education, Director General Remount Veterinary and Programme
+ Director PMIU–PESRP.
+
+ Note 2025 2024
+ Rupees Rupees
+
+18
+ PROPERTY, PLANT AND EQUIPMENT
+ Operating fixed assets 
+ Owned assets 18.1 8,112,844,100 8,441,416,512
+ Right of use assets 358,362,094 172,657,614
+ 8,471,206,194 8,614,074,126
+ Capital work–in–progress 18.1.9 813,482,803 426,304,381
+ 9,284,688,997 9,040,378,507
+
+
+
+
+ 91
+----
+NOTES TO THE UNCONSOLIDATED
+ FINANCIAL STATEMENTS
+ For the year ended December 31, 2025
+
+ Note 2025 2024
+ Rupees Rupees
+
+ 25 TRADE RECEIVABLES FROM CONTRACTS
+ WITH CUSTOMERS
+ Considered good
+ Trade debts – Related parties 25.1 12,971,549 1,890,000
+ Trade debts – Others 2,110,451,212 1,784,042,226
+ 2,123,422,761 1,785,932,226
+ Considered doubtful 12,048,552 18,986,650
+ 2,135,471,313 1,804,918,876
+
+ Allowance for expected credit loss 25.2 (12,048,552) (18,986,650)
+ 2,123,422,761 1,785,932,226
+
+ 25.1
+ Due from related parties – considered good
+ Fauji Fertilizer Company Limited 10,123,031 –
+ Fauji Cement Limited 925,328 –
+ Fauji Foundation 1,923,190 –
+ Fauji Fresh n Freeze Limited – 1,890,000
+ 12,971,549 1,890,000
+
+ 25.1.1 The maximum aggregate amounts outstanding at any time during the year calculated by reference to
+ month–end balances are as follows:
+
+ 2025 2024
+ Maximum Maximum
+ outstanding outstanding
+ Month during the year Month during the year
+ Rupees Rupees
+
+ Fauji Fertilizer Company Limited November 11,932,424 – –
+ Fauji Cement Limited September 1,332,546 – –
+ Fauji Foundation May 5,387,832 – –
+ Fauji Fresh n Freeze Limited February 10,062,475 October 12,768,000
+
+ 2025 2024
+ Rupees Rupees
+
+ 25.2 Allowance for expected credit loss
+ Balance at the start of the year 18,986,650 1,779,553
+ Charge for the year 1,428,869 17,207,097
+ Reversal during the year (8,366,967) –
+ Balance at the end of the year 12,048,552 18,986,650
+
+ 25.3 Trade receivables are non–interest bearing and become due after 15 to 30 days of the invoice date.
+
+ 25.4 The aging analysis of these trade debts have been disclosed in note 45.4 to these financial statements.
+
+
+
+
+100
+----
+39.2 Reconciliation between current tax and levy
+ Reconciliation of current tax charged as per tax laws for the year, with current tax recognised in profit or loss
+ accounts as follows:
+
+ 2025 2024
+ Rupees Rupees
+
+ Current tax liability for the year as per applicable laws 606,973,886 514,918,012
+
+ Less:
+
+ Portion of current tax liability as per tax laws,
+ representing income tax under IAS 12 549,965,607 412,605,866
+
+ Portion of current tax computed as per current tax Laws
+ representing levy in terms of requirements of IAS 37/ IFRIC 21 57,008,279 102,312,146
+ – –
+
+40 EARNING PER SHARE – BASIC AND DILUTED
+
+ Profit for the year Rupees 1,236,052,290 717,136,816
+
+ Weighted average number of ordinary shares
+ outstanding during the year Number 2,519,963,139 2,519,963,139
+
+ Earning per share – basic and diluted Rupees 0.49 0.28
+
+41 REMUNERATION OF CHIEF EXECUTIVE, DIRECTORS AND EXECUTIVES
+ The aggregate amount charged in the financial statements for the year for remuneration, including certain
+ benefits, to Chief Executive, directors and executives of the Company is as follows:
+
+ Chief Executive Directors Executives
+
+ 2025 2024 2025 2024 2025 2024
+
+ Rupees
+
+
+ Managerial remuneration 33,620,521 30,797,424 – – 253,003,997 186,737,902
+ Meeting fee – – 2,185,000 18,475,000 – –
+ Provident fund 3,362,052 3,079,740 – – 25,288,814 18,673,790
+ House rent 15,129,234 13,858,836 – – 227,633,959 168,064,112
+ Utilities 3,362,044 3,079,740 – – 25,411,812 18,673,790
+ Relocation allowance – – – – 1,257,500 4,150,643
+ * Bonus 15,315,300 25,668,000 – – 137,983,505 92,784,297
+ Car Allowances – – – – 78,190,000 89,689,129
+ Reimbursement of expenses 3,998,395 3,600,000 – – 56,815,924 3,493,231
+ 74,787,546 80,083,740 2,185,000 18,475,000 805,585,511 582,266,894
+ Number of persons 1 1 9 9 112 70
+
+ * These represent provision for bonus expense which is subject to annual performance appraisal.
+
+41.1 The Company also provides Chief Executive and some of its executives with company maintained cars in
+ accordance with the Company’s policy.
+
+
+
+ 109
+----
+NOTES TO THE UNCONSOLIDATED
+ FINANCIAL STATEMENTS
+ For the year ended December 31, 2025
+
+ Factory employees Total employees
+ 2025 2024 2025 2024
+ (Number of persons) (Number of persons)
+
+ 42 NUMBER OF EMPLOYEES
+ Total number of employees at year end 295 266 494 443
+
+ Average number of employees during
+ the year 284 262 470 437
+
+ Capacity Production
+ 2025 2024 2025 2024
+
+
+ 43 CAPACITY AND PRODUCTION
+ Liquid products – liters 221,312,000 221,312,000 69,124,666 67,224,579
+ Non – Liquid products – Kg 12,780,380 7,156,800 4,230,109 2,828,401
+
+ The actual production is according to market demand.
+
+ 44 RELATED PARTY TRANSACTIONS
+ Related parties comprise of Parent Company, subsidiaries and associates of the Ultimate Parent Company,
+ directors, entities under common directorship, post‑employment benefit plans, and key management
+ personnel. Relevant balances are disclosed in the relevant notes in these financial statements and the
+ remuneration of the Chief Executive Officer and directors is disclosed separately in Note 41. The Company
+ maintains transactions and balances with related parties in the normal course of business on mutually
+ agreed terms and conditions. Significant transactions with related parties are as follows:
+
+ Name of Nature of
+ related party Relationship transactions 2025 2024
+ Rupees Rupees
+
+ Fauji Fertilizer Parent Company Professional fee charged by
+ Company Limited (Shareholding and common related party – 22,000
+ directorship) Expense of IT facilities charged
+ by related party 6,254,404 21,736,869
+ SAP Rise fee charged by
+ related party 40,781,451 –
+ Expense charged to related
+ party for special purpose audit – 5,231,380
+ Purchase of fertilizer – 105,376,039
+ Sale of goods to related party 29,529,340 –
+
+ Fauji Foundation Ultimate Parent Company Management shared services
+ (Shareholding and common charged by related party 5,999,633 3,914,917
+ directorship) Director training fee charged
+ by related party – 403,125
+ Advance leadership program
+ expense charge by related
+ party – 5,880,000
+ Consultancy expense for
+ acquisition transactions
+ charge by related party – 7,369,941
+ Miscellaneous expense
+ charged to related party
+
+
+
+110
+----
+Name of Nature of
+ related party Relationship transactions 2025 2024
+ Rupees Rupees
+ by the Company 4,738,623 1,002,007
+ Miscellaneous expense
+ charged by related party 545,664 –
+ Lease liability expense against
+ right–of–use of asset 17,606,400 14,784,000
+ Flood relief activity charged
+ to related party 30,044,032 –
+ Interest income charged to
+ related party 17,947,348 –
+ Legal and professional fee
+ charged by related party 2,167,905 –
+ Sale of goods to related party 11,360,210 –
+
+ Sona Welfare Foundation Associated Undertaking Sale of goods to related party 236,205,367 –
+ (Common directorship)
+
+ Fauji Fresh n Freeze Associated Undertaking Sale of goods to related party 17,552,900 18,648,000
+ Limited (Common directorship) Management shared services
+ and shared office cost
+ charged to related party 167,047,439 7,220,246
+
+ Fauji Meat Limited Associated Undertaking Management shared services
+ (Common directorship) charged to related party 4,240,166 –
+ 
+ FonGrow (Private) Limited Associated Undertaking Management shared services
+ (Common directorship) and shared office cost charged
+ to related party 16,169,047 –
+ 
+ Fauji Cement Company Associated Undertaking Sale of goods to related party 1,360,175 –
+ Limited (Common directorship)
+
+ Foundation Gas Associated Undertaking Purchase of LPG 16,242,850 21,085,625
+ (Common directorship)
+
+ Fauji Infraavest Foods Wholly owned Subsidiary Raw materials transferred to
+ Limited (100% Ownership) related party – 2,670,501
+ Lease payment to related
+ party – 19,200,000
+ Purchase of dies machine
+ for related party – 10,655,490
+ Tolling expense charged by
+ related party 9,089,544 6,559,365
+ Interest income charged to
+ related party 13,216,178 3,657,638
+ Payments made on behalf of
+ related party 59,772,628 58,699,028
+ Expense of IT facilities charged
+ by related party 733,197 –
+
+ FFC Energy Limited Associated Undertaking Fair valuation of intangibles
+ (Common directorship) consultancy fee charged
+ to related party – 2,676,100
+
+
+
+ 111
+----
+Note 2025 2024
+ Rupees Rupees
+
+ Financial assets at amortized cost
+ Security deposits 21 & 27 257,863,227 154,101,089
+ Trade receivables from contracts with customers 25 2,135,471,313 1,804,918,876
+ Due from employees 26 9,857,394 7,869,938
+ Other receivables 27 594,535,370 388,293,060
+ Accrued interest 28 167,366,957 326,698,743
+ Cash and bank balances 30 1,868,611,975 304,038,639
+ Term Deposit Receipts (TDRs) 30 2,450,000,000 2,700,000,000
+ 7,483,706,236 5,685,920,345
+
+ Geographically there is no concentration of credit risk. The maximum exposure to credit risk for trade debts
+ at the reporting date are with dealers within the country.
+
+ Counter parties without external credit ratings
+ Trade receivables from contracts with customers
+ These mainly include customers which are counter parties to trade debts. As explained in note 3.11,
+ the Company applies the IFRS 9 simplified approach to measure expected credit losses which uses a
+ lifetime expected loss allowance for all trade debts. Trade debts are written off when there is no reasonable
+ expectation of recovery. An impairment analysis is performed at each reporting date using a provision
+ matrix to measure expected credit losses. The Company does not hold collateral as security. The aging of
+ trade debts excluding related party balances at the reporting date is as follows:
+
+ Gross Loss Expected credit
+ carrying amount allowance loss rate (%)
+ Rupees
+
+ December 31, 2025
+ Not past due 1,354,273,194 2,131,902 0.16%
+ 0–30 days 604,722,110 2,225,245 0.37%
+ 31–60 Days 62,120,917 501,468 0.81%
+ 61–90 Days 74,085,400 2,774,062 3.74%
+ Above 90 Days 40,269,692 4,415,875 10.97%
+
+ December 31, 2024
+ Not past due 553,195,683 1,473,041 0.27%
+ 0–30 days 608,404,076 1,226,018 0.20%
+ 31–60 Days 428,813,700 1,210,071 0.28%
+ 61–90 Days 151,035,058 874,507 0.58%
+ Above 90 Days 63,470,359 14,203,013 22.38%
+
+ The aging of trade debts of related party balances at the reporting date is as follows:
+
+ 2025 2024
+ Rupees Rupees
+
+ 0–30 days 12,420,272 –
+ 31–60 Days – 1,890,000
+ 61–90 Days 551,277 –
+ Above 90 Days – –
+ 12,971,549 1,890,000
+
+
+
+ 115
+----
+CONSOLIDATED STATEMENT OF
+ FINANCIAL POSITION
+ As at December 31, 2025
+
+ Note 2025 2024
+ Rupees Rupees
+
+ EQUITY AND LIABILITIES
+
+ Share capital and reserves
+
+ Authorized share capital 5 28,000,000,000 28,000,000,000
+
+ Issued, subscribed and paid up share capital 5 25,199,631,390 25,199,631,390
+ Capital Reserves
+ Share premium 6 1,801,082,303 1,801,082,303
+ Acquisition Reserve 1.1 (2,847,930,692) (2,847,930,692)
+ Share deposit money 7 – –
+ Surplus on revaluation of property, plant and
+ equipment – net of tax 8 2,123,068,119 2,247,212,282
+ Revenue Reserve
+ Accumulated loss (15,618,757,452) (16,885,139,792)
+ 10,657,093,668 9,514,855,491
+ Non–current liabilities
+ Lease liabilities 9 327,795,734 224,554,358
+ Deferred taxation – net 10 27,007,000 31,998,000
+ Provision for dismantling 11 539,000 473,000
+ Employee retirement benefits 12 99,039,968 79,391,513
+ 454,381,702 336,416,871
+ Current liabilities
+ Current portion of long term liabilities 13 97,328,433 52,078,725
+ Short term borrowings – secured 14 – –
+ Trade and other payables 15 3,119,130,847 2,536,254,266
+ Contract liabilities 16 586,180,204 299,249,089
+ Loans payable to Ultimate Parent Company 17 5,908,554,693 5,908,554,693
+ Income tax provision – net 188,991,229 –
+ Unclaimed dividend 965,752 965,752
+ Accrued finance cost 18 – 4,058,746
+ 9,901,151,158 8,801,161,271
+ Contingencies and commitments 19
+ 21,012,626,528 18,652,433,633
+
+ The annexed notes from 1 to 53 form an integral part of these consolidated financial statements.
+
+
+
+
+ Chairman Chief Executive Officer Director Chief Financial Officer
+
+
+
+138
+----
+NOTES TO THE CONSOLIDATED
+ FINANCIAL STATEMENTS
+ For the year ended December 31, 2025
+
+ Factory employees Total employees
+ 2025 2024 2025 2024
+ (Number of persons) (Number of persons)
+
+ 42 NUMBER OF EMPLOYEES
+ Total number of employees at year end 295 266 494 443
+
+ Average number of employees during
+ the year 284 262 470 437
+
+ Capacity Production
+ 2025 2024 2025 2024
+
+
+ 43
+ CAPACITY AND PRODUCTION
+ Liquid products – liters 221,312,000 221,312,000 69,124,666 67,224,579
+ Non – Liquid products – Kg 24,012,380 7,156,800 4,402,811 2,828,401
+ 
+ The actual production is according to market demand.
+
+ 44 RELATED PARTY TRANSACTIONS
+ Related parties comprise of Parent Company, subsidiaries and associates of the Ultimate Parent Company,
+ directors, entities under common directorship, post‑employment benefit plans, and key management
+ personnel. Relevant balances are disclosed in the relevant notes in these consolidated financial statements
+ and the remuneration of the Chief Executive Officer and directors is disclosed separately in Note 41. The
+ Group maintains transactions and balances with related parties in the normal course of business on
+ mutually agreed terms and conditions. Significant transactions with related parties are as follows:
+
+ Name of Nature of
+ related party Relationship transactions 2025 2024
+ Rupees Rupees
+
+ Fauji Fertilizer Parent Company Professional fee charged by
+ Company Limited (Shareholding and common related party – 22,000
+ directorship) Expense of IT facilities charged
+ by related party 6,254,404 21,736,869
+ SAP Rise fee charged by
+ related party 40,781,451 –
+ Expense charged to related
+ party for special purpose audit – 5,231,380
+ Purchase of Fertilizer – 105,376,039
+ Sale of goods to related party 29,529,340 –
+
+ Fauji Foundation Ultimate Parent Company Management shared services
+ (Shareholding and common charged by related party 5,999,633 3,914,917
+ directorship) Director training fee charged
+ by related party – 403,125
+ Advance leadership program
+ expense charge by related
+ party – 5,880,000
+ Consultancy expense for
+ acquisition transactions
+ charge by related party – 7,369,941
+ Miscellaneous expense
+ charged to related party
+
+
+
+196

@@ -1,0 +1,818 @@
+Label: N08-015
+Company: Hinopak Motors Limited
+Report year (YEAR): 2026
+
+financial year ending March 31, 2027 on such terms and conditions and remuneration as may be
+decided.
+
+Pattern of Shareholding
+The pattern of shareholding as at March 31, 2026 and additional information thereabout required
+under the Listed Companies (Code of Corporate Governance) Regulations, 2019 are disclosed on
+page 82 and page 83 respectively.
+
+Holding Company
+Since October 19, 1998, Hino Motors Ltd., Japan, is the Holding Company of Hinopak Motors
+Limited, presently holding 59.67% shares in the Company.
+
+Adequacy of Internal Control
+The Board of the Company is responsible for the establishment and maintenance of the Company’s
+system of internal control in order to identify and manage risks faced by the Company.
+
+The Board is confident that the system of internal control is sound in design and has been
+effectively implemented and monitored.
+
+Dividend
+The Directors of the Company recommended a cash dividend of 109.10% or Rs. 10.91 per share as
+full and final dividend for the year ended March 31, 2026, subject to shareholders’ approval in the
+Annual General Meeting to be held on July 28, 2026.
+
+Subsequent Events
+No material changes or commitments affecting the financial position of the Company have taken
+place between the end of the financial year and the date of this report.
+
+Compliance with the Best Practices of Corporate Governance
+The Board is pleased to state that the management of the Company is compliant with the best
+practices of corporate governance. The Board acknowledges its responsibility in respect of the
+corporate and financial reporting framework and thus states that:
+
+• The financial statements prepared by the management of the Company present fairly its
+ state of affairs, the result of its operations, cash flows and changes in equity.
+• Proper books of account of the Company have been maintained.
+• Appropriate accounting policies have been consistently applied in the preparation of
+ financial statements, except as disclosed, and accounting estimates are based on reasonable
+ and prudent judgment.
+• International Accounting Standards and International Financial Reporting Standards, as
+ applicable in Pakistan, have been followed in the preparation of financial statements.
+• The system of internal control is sound in design and has been effectively implemented and
+ monitored.
+• There are no significant doubts upon the Company’s ability to continue as a going concern.
+
+
+
+
+ 15
+----
+Financial Highlights
+ 2020-21 2021-22 2022-23 2023-24 2024-25 2025-26
+
+
+ Profit or Loss & Other Comprehensive Income
+ (Rs. in Million)
+
+ Revenue from contracts with customers 9,132.18 12,530.89 13,185.97 7,622.71 10,336.50 11,001.47
+ Gross profit 687.37 1,209.55 1,126.61 907.89 1,291.52 2,046.41
+ Operating profit 70.60 666.56 516.55 202.91 601.98 1,085.07
+ Profit / (loss) before levy & income tax (164.53) 564.78 260.69 (36.40) 320.05 749.30
+ Levy & Income tax expense 123.76 147.65 244.66 94.69 158.09 208.05
+ Profit / (loss) after levy & income tax (288.29) 417.13 16.03 (131.10) 161.96 541.25
+ Other comprehensive income / (loss) 13.13 230.92 173.01 272.09 (4.32) 70.49
+ Transfer from surplus on revaluation of fixed assets 55.13 55.87 63.79 73.69 89.31 70.56
+ Dividend - - - - - -
+ Unappropriated profit / (loss) carried forward (935.26) (463.30) (377.96) (414.37) (209.11) 393.48
+
+ Financial Position (Rs. in Million)
+
+ Net Assets
+ Fixed assets 3,565.54 3,810.91 3,925.49 3,946.26 3,748.52 3,197.81
+ Other long term assets 68.49 72.03 91.44 81.09 61.57 119.41
+ Current assets 4,118.17 6,482.88 5,121.70 5,929.47 6,759.01 8,249.37
+ Less : current liabilities 3,112.45 5,230.95 3,749.29 4,430.76 4,828.31 5,317.84
+ Total 4,639.75 5,134.87 5,389.34 5,526.06 5,740.79 6,248.75
+
+ Financed By:
+ Issued, subscribed & paid up capital 248.01 248.01 248.01 248.01 248.01 248.01
+ Reserves / accumulated profit / (loss) (644.26) (172.30) (86.96) (123.37) 81.89 684.48
+ Surplus on revaluation of fixed assets 1,942.33 2,118.42 2,222.13 2,399.54 2,351.92 2,361.07
+ Share premium 2,771.53 2,771.53 2,771.53 2,771.53 2,771.53 2,771.52
+ Long term / deferred tax liabilities 322.15 169.21 234.63 230.36 287.44 183.67
+ Total 4,639.76 5,134.87 5,389.34 5,526.07 5,740.79 6,248.75
+
+ Cash Flow (Rs. in Million)
+
+ Cash flows (used in) / from operating activities 1,643.77 2,848.54 (2,484.84) (2,451.75) 1,702.52 (1,793.59)
+ Cash flows (used in) / from investing activities (148.85) (266.58) (151.62) 2.22 (7.72) (62.84)
+ Cash flows from / (used in) financing activities 2,878.09 (5.97) (5.94) (0.01) - 804.11
+
+ Turnover (Rs. in Million)
+
+ Hino chassis 5,743.17 7,959.01 8,746.69 4,577.93 7,036.96 7,482.84
+ Bus & other bodies 492.47 656.68 713.40 662.34 616.10 319.53
+ Spare parts 1,051.73 589.22 538.98 783.68 738.76 777.03
+ Others 1,844.80 3,325.98 3,186.90 1,598.77 1,944.68 2,422.07
+ Total 9,132.18 12,530.89 13,185.97 7,622.71 10,336.50 11,001.47
+
+ Production (Units)
+
+ Hino chassis 700 979 1020 366 394 485
+ Bus & other bodies 285 383 156 97 80 38
+ Hilux frame 9,108 16574 13989 5244 6984 8988
+
+
+
+
+18 ANNUAL REPORT 2026
+----
+STATEMENT OF FINANCIAL POSITION
+ AS AT MARCH 31, 2026
+ Note 2026 2025
+ Rupees '000
+ ASSETS
+ Non-current assets
+ Property, plant and equipment 4 3,190,641 3,737,734
+ Intangible assets 5 7,165 10,787
+ Long-term investments 6 - -
+ Long-term loans 7 107,026 45,744
+ Long-term deposits 7,536 7,536
+ Employee benefit prepayments 21 4,852 8,288
+ 3,317,220 3,810,089
+ Current assets
+ Inventories 8 5,491,120 4,688,535
+ Trade receivables 9 384,788 224,233
+ Loans and advances 10 55,730 26,697
+ Trade deposits and prepayments 11 46,700 30,985
+ Refunds due from government 12 121,830 250,191
+ Other receivables 13 97,130 114,226
+ Taxation - payments less provision 1,364,727 1,257,073
+ Short-term investment 14 250,000 -
+ Cash and bank balances 15 252,345 167,064
+ 8,064,370 6,759,004
+
+ Non-current assets held for sale 16 185,000 -
+ Total assets 11,566,590 10,569,093
+
+ EQUITY AND LIABILITIES
+ Share capital and reserves
+ Issued, subscribed and paid-up capital 17 248,011 248,011
+ Capital reserve
+ Revaluation surplus on land and buildings 18 2,361,066 2,351,916
+ Share premium 2,771,525 2,771,525
+ Revenue reserve
+ General reserve 19 291,000 291,000
+ Accumulated profit / (loss) 393,480 (209,109)
+ 6,065,082 5,453,343
+ LIABILITIES
+ Non-current liabilities
+ Deferred taxation 20 81,113 154,823
+ Employee benefit obligations 21 102,559 132,619
+ 183,672 287,442
+ Current liabilities
+ Trade and other payables 22 2,444,454 3,891,664
+ Advances from customers 23 326,978 331,945
+ Short-term borrowings - secured 24 2,533,528 591,823
+ Unclaimed dividend 12,876 12,876
+ 5,317,836 4,828,308
+ Total liabilities 5,501,508 5,115,750
+ Contingencies and commitments 25
+
+ Total equity and liabilities 11,566,590 10,569,093
+
+ The annexed notes 1 to 46 form an integral part of these financial statements.
+
+
+
+
+ Chief Financial Officer Director Chief Executive Officer
+
+
+
+32 ANNUAL REPORT 2026
+----
+8.1 Raw materials include stocks held with suppliers amounting to Rs. 30.06 million
+ (2025: Rs. 47.99 million).
+
+ 8.2 Provision for Provision for Provision for Total
+ stores, spares raw materials trading stock -
+ and and spare parts
+ loose tools components
+
+ Rupees '000
+
+ Balance at beginning of the year (620) (12,964) (14,112) (27,696)
+ Reversal during the year - net 292 2,043 9,843 12,178
+ Balance at end of the year (328) (10,921) (4,269) (15,518)
+
+
+ Note 2026 2025
+ Rupees '000
+ 9. TRADE RECEIVABLES
+
+ Considered good - unsecured
+ Related party
+ Indus Motor Company Limited, group company 9.1 & 9.2 278,401 148,240
+ Others 9.3 & 9.4 106,387 75,993
+ 384,788 224,233
+ Considered doubtful
+ Others 9.4 25,825 33,746
+ 410,613 257,979
+ Less: allowance for expected credit losses 9.5 (25,825) (33,746)
+ 384,788 224,233
+
+ 9.1 The balance from related party is not yet due on reporting date.
+ 9.2 The maximum aggregate amount due from the related party at the end of any month
+ during the year was Rs. 353.42 million (2025: Rs. 280.91 million).
+ 9.3 These include amounts receivable from government institutions amounting to Rs. 3.73
+ million (2025: Rs. 5.12 million).
+ 9.4 The ageing of trade debts of parties other than related parties as at the reporting date is
+ as under:
+ 2026 2025
+ Rupees '000
+ Not yet due 103,440 74,414
+ 1 to 30 days 2,951 977
+ 31 to 90 days - 3,040
+ 91 to 180 days 10 -
+ 181 to 365 days - 234
+ Over 365 days 25,811 31,074
+ 132,212 109,739
+ 9.5 Balance at beginning of the year 33,746 40,618
+ Reversal during the year - net (7,921) (6,872)
+ Balance at end of the year 25,825 33,746
+
+
+
+
+52 ANNUAL REPORT 2026
+----
+17.3 As per the shareholders agreement between HML and TTC:
+ - Each party has first right of refusal in case the other party intends to disinvest its
+ shares in the Company.
+ - HML has right to appoint Chairman of the Board of Directors.
+
+ 17.4 Share premium reserve may be utilised in accordance with section 81 of The
+ Companies Act, 2017.
+
+ 18. REVALUATION SURPLUS ON LAND AND BUILDINGS
+
+ The revaluation surplus represents net cumulative increase in the carrying amount as a
+ result of revaluation of property, plant and equipment carried at revalued amount.
+
+
+ 2026 2025
+ Rupees '000
+
+ Revaluation surplus at beginning of the year 2,351,916 2,399,541
+ Surplus arising on revaluation :
+ - Leasehold land 94,160 37,844
+ - Freehold land - -
+ - Building on Leasehold land 6,464 5,421
+ - Building on Freehold land - 309
+ 100,624 43,574
+ Deferred tax liability / (asset) on revaluation surplus 25,715 (1,891)
+ Impairment loss on freehold land and building (46,630) -
+
+ 2,431,625 2,441,224
+ Net amount transferred to retained earnings on
+ account of
+ - Incremental depreciation (81,904) (109,775)
+ - Deferred tax on incremental depreciation 11,345 20,467
+ (70,559) (89,308)
+ 2,361,066 2,351,916
+
+ 19. GENERAL RESERVE
+ General reserve is maintained for fulfilling various business needs including meeting
+ contingencies, offsetting future losses, enhancing the working capital and paying
+ dividends.
+
+
+
+
+56 ANNUAL REPORT 2026
+----
+2026 2025
+ Funded Funded
+ Unfunded Unfunded
+ Gratuity Pension Gratuity Gratuity Pension Gratuity
+ Fund Fund Fund Fund
+ Rupees '000
+ Plan assets comprise of:
+ 21.11
+ Government bonds 215,147 244,798 - 177,738 208,945 -
+ Mutual funds 2,160 - - 86,218 68,497 -
+ Bank deposits 68,043 311,745 - 113,200 312,415 -
+ Cash at bank 6,524 8,088 - 16,673 25,149 -
+ 291,874 564,631 - 393,829 615,006 -
+ - - -
+
+ 21.12 Key actuarial assumptions used:
+
+
+ Expected rate of return on plan assets (%) 11.00 11.00 - 12.25 12.25 -
+
+ Future salary increase (%) 10.50 10.50 12.00 11.25 11.25 12.75
+
+ Discount rate at March 31 (%) 12.50 12.50 12.50 12.25 12.25 12.50
+
+ Retirement age (years) 60 60 60 60 60 60
+
+
+ 21.13 Pre-retirement mortality was assumed to be SLIC (2001-2005) for males and
+ females, as the case may be, rated down one year.
+
+ 21.14 In case of funded plans, the Company ensures that the investment positions are
+ managed within an asset-liability matching (ALM) framework that has been
+ developed to achieve long-term investments that are in line with the obligations under
+ the retirement benefit plan. Within this framework, the Company’s ALM objective is to
+ match assets to the retirement benefit obligations by investing in long-term fixed
+ interest securities with maturities that match the benefit payments as they fall due.
+ The Company actively monitors how the duration and the expected yield of the
+ investments are matching the expected cash outflows arising from the retirement
+ benefit plan obligations. The Company has not changed the processes used to
+ manage its risks from previous periods. The Company does not use derivatives to
+ manage its risk. Investments are well diversified, such that the failure of any single
+ investment would not have a material impact on the overall level of assets. A large
+ portion of assets in 2026 consists of treasury bills, government bonds and term
+ deposits. The Company believes that government securities offer the best returns
+ over the long term with an acceptable level of risk.
+ 21.15 The expected return on plan assets was determined by considering the expected
+ returns available on the assets underlying the current investment policy. Expected
+ yields on fixed interest investments are based on gross redemption yields as at the
+ statement of financial position's date.
+ The actuary conducts separate valuations for calculating contribution rates and the
+ Company contributes to the pension and gratuity funds according to the actuary's
+ advice. Expense of the defined benefit plan is calculated by the actuary.
+
+
+
+
+60 ANNUAL REPORT 2026
+----
+25. CONTINGENCIES AND COMMITMENTS
+
+25.1 Commitments for capital expenditure as at March 31, 2026 amounted to Rs. 3.45 million
+ (2025: Rs. 16.69 million).
+
+25.2 The facilities for opening the letters of credit and guarantees as at March 31, 2026
+ amounted to Rs. 7.04 billion (2025: Rs. 14.07 billion) of which the amount remaining
+ unutilised at the year end was Rs. 5.62 billion (2025: Rs. 11.65 billion).
+25.3 All Original Equipment Manufacturers (OEMs), including the Company, are entitled to
+ avail concessionary rates of customs duty on the import of specified goods under SRO
+ 656(1)/2006. An amendment to this SRO was introduced through SRO 2069(I)/2022,
+ whereby the availability of concessionary benefits was made subject to the fulfilment of
+ the certain export targets prescribed under Engineering Development Board (EDB)
+ Notification No. 8(1)/2021-LED-II dated March 1, 2022.
+ The Company, along with other OEMs, has challenged the amendments relating to the
+ aforesaid export targets introduced in SRO 656(1)/2006 on various grounds by filing a
+ constitutional petition before the High Court of Sindh. The matter is currently pending
+ adjudication.
+ On January 19, 2024, the High Court of Sindh granted interim relief to the Company,
+ directing the EDB to allow imports at concessionary rates. Subsequent to the
+ amendments made to SRO 656(1)/2006, the Company has availed customs duty
+ concessions aggregating Rs. 1.44 billion as of the reporting date.
+ The Company has reassessed the overall exposure resulting from the additional custom
+ duty along with the likelihood of the case being decided in favour of the Company
+ pursuant to the legal advisor’s opinion and developments that have occurred. Accordingly,
+ accrual for additional custom duty of Rs. 788.98 million recognised as of March 31, 2025,
+ has been written back in these financial statements.
+ The management is of the view that the Company has disputed the amendments made
+ to SRO 656 of mandatory export targets based on the grounds that the purpose of SRO
+ 656 was to incentivise local vehicle assembling and products and not to impose any
+ export restrictions. The Company has also submitted its compliance of export conditions
+ with the Engineering Development Board (EDB), which is yet to be acknowledged.
+ Further, companies in the automobile sector are also in negotiations with the
+ Government on this matter in order to ensure that this matter is resolved without
+ disrupting the operations of the automobile companies. Further, the matter is still
+ pending adjudication at the High Court level, and no hearing of the case has occurred
+ after the grant of interim relief on January 19, 2024, as stated above.
+ 2026 2025
+26. REVENUE FROM CONTRACTS WITH CUTOMERS Rupees '000
+ Gross sales 13,666,166 12,818,603
+ Sales tax (2,146,766) (1,954,074)
+ 11,519,400 10,864,529
+ Commission and trade discounts (517,932) (528,026)
+ 11,001,468 10,336,503
+26.1 Sales to Government Institutions amount to Rs. 1.08 billion (2025: Rs. 2.00 billion) which
+ account for 9.82% (2025: 20.03%) of the net sales.
+26.2 Sales to Indus Motor Company Limited, a related party of the Company, amount to
+ Rs. 2.42 billion (2025: Rs. 1.94 billion) which account for 22.02% (2025: 19.58%) of the
+ net sales.
+
+
+ 65
+----
+2026 2025
+ Rupees '000
+27.2 Auditors' remuneration
+
+ Annual audit fee 2,989 2,847
+ Half yearly review 1,261 1,201
+ Reporting for regulatory purposes (including corporate
+ governance, free float, CDC and royalty) 1,165 533
+ Tax services 5,900 2,567
+ Out of pocket expenses 601 568
+ 11,916 7,716
+
+27.3 Included in the total expense an amount of Rs. 315.45 million in respect of Voluntary
+ Severance Scheme in relation to the closure of Body Manufacturing Plant.
+
+
+ Note 2026 2025
+ Rupees '000
+28. OTHER INCOME
+
+ Income from financial assets
+ Return on PLS savings accounts 28.1 8,587 11,781
+ Return on term deposits receipt 8,075 -
+
+ Income from non-financial assets
+ Gain on disposal of property, plant and equipment 36,455 22,156
+
+ Others
+ Scrap sales 71,947 33,833
+ Reimbursement of costs under Cost
+ Compensation Agreement - Note 13.1 85,761 109,858
+ Others 1,179 1,009
+ 212,004 178,637
+
+28.1 Return on PLS savings accounts include Rs. Nil (2025: Rs. 0.07 million) from JS Bank
+ Limited, a related party of the Company.
+
+ Note 2026 2025
+ Rupees '000
+29. OTHER EXPENSES
+ Workers' Profits Participation Fund 40,218 17,190
+ Workers' Welfare Fund 14,832 6,555
+ 55,050 23,745
+
+
+
+
+ 67
+----
+Note 2026 2025
+ Rupees '000
+ 35. CASH AND CASH EQUIVALENTS
+
+ Cash and bank balances 15 252,345 167,064
+ Short-term borrowings - secured 24 (1,729,417) (591,823)
+ (1,477,072) (424,759)
+
+ 36. REMUNERATION OF CHIEF EXECUTIVE OFFICER, DIRECTORS AND
+ EXECUTIVES
+
+ The amounts charged in these financial statements for remuneration of the Chief
+ Executive Officer (CEO), Directors and Executives of the Company are as follows:
+
+ CHIEF EXECUTIVE
+ OFFICER DIRECTOR EXECUTIVES
+ 2026 2025 2026 2025 2026 2025
+
+ Rupees '000
+ Managerial remuneration
+ and allowances 5,246 4,028 5,583 3,619 319,198 219,312
+ Bonus - - - - 23,562 48,673
+ Retirement benefits - - - - 22,675 18,993
+ Rent and utilities - - - - 52,836 42,969
+ Leave passage - 363 - 324 7,527 6,170
+ Club expenses - - - - 2,832 1,878
+ Medical expenses 264 113 307 270 8,079 6,725
+
+
+ 5,510 4,504 5,890 4,213 436,709 344,720
+ Number of persons 2 1 1 1 47 37
+
+
+ 36.1 Following the election of directors at the Extraordinary General Meeting held on
+ November 26, 2025, Mr. Takayuki Kizawa was re-appointed as Chief Executive Officer.
+ Subsequently, Mr. Takayuki Kizawa ceased to hold office as Director and Chief
+ Executive Officer with effect from January 31, 2026, and Mr. Tomohiro Oshita was
+ appointed as Director and Chief Executive Officer with effect from February 1, 2026.
+
+ 36.2 In addition to the above, the Chief Executive Officer, Director and certain Executives of
+ the Company are provided with free use of Company maintained cars and housing
+ facilities in accordance with their terms of employment.
+
+ 36.3 Consultancy fee paid to the Chairman amounts to Rs. 6.24 million
+ (2025: Rs. 5.65 million). The Chairman is also provided with free use of Company
+ maintained car.
+
+
+
+
+70 ANNUAL REPORT 2026
+----
+36.4 In addition to above, fee paid to the Chairman and two independent directors (2025: two)
+ (Pakistan resident only) for attending meetings during the year amounted to Rs. 0.6
+ million (2025: Rs. 0.5 million) and Rs. 2.2 million (2025: Rs. 2 million) respectively.
+
+ 2026 2025
+ Units
+37. PLANT CAPACITY AND PRODUCTION
+
+ Plant capacity (single shift without overtime)
+ - Chassis 6,000 6,000
+
+ - Bodies 1,800 1,800
+
+ Actual production
+ - Chassis 485 394
+
+ - Bodies 38 80
+
+37.1 Chassis and bodies production during the year was as per market demand.
+
+38. REPORTING SEGMENTS
+
+ Operating segments are reported in a manner consistent with the internal reporting
+ provided to the chief operating decision-maker who is responsible for allocating
+ resources and assessing performance of the operating segments. Based on internal
+ management reporting structure for the year, no reportable segments were identified
+ that were of continuing significance for decision making.
+
+39. RELATED PARTY DISCLOSURES
+
+ The related parties comprise the Holding Company, Group Companies, directors of the
+ Company, key management personnel and staff retirement funds. The Company
+ continues to have a policy whereby transactions with related parties are entered into at
+ commercial terms, approved policy and at rate agreed under a contract / arrangement /
+ agreement. The contribution to defined contribution plan (provident fund) are made as
+ per the terms of employment and contribution to the defined benefit plan (gratuity fund
+ and pension fund) are made on the basis of latest actuarial advice. Remuneration of key
+ management personnel are in accordance with their terms of engagements.
+
+ Key management personnel are those persons having authority and responsibility for
+ planning, directing and controlling the activities of the Company. The Company
+ considers its Chief Executive Officer, Chief Financial Officer, Company Secretary, Non-
+ Executive Directors and departmental heads to be its key management personnel.
+ There are no transactions with key management personnel other than their terms of
+ employment / entitlement.
+
+
+
+
+ 71
+----
+39.1 Transactions with related parties
+ Relationship Nature of transaction 2026 2025
+ Rupees '000
+ i. Holding company - Purchase of goods 60,538 28,027
+ - Royalty charge 200,463 193,706
+ - Reimbursement of costs
+ under Cost Compensation
+ Agreement - Note 13.1 85,761 109,858
+ ii. Other related parties - Purchase of goods 5,485,025 4,771,520
+ - Sale of goods 2,932,841 2,010,191
+ - Advance against Sale of goods 18,500 -
+ - Purchase of property,
+ plant and equipment - 13,469
+ - Payments to retirement
+ benefit plans 148,235 91,719
+ iii. Key management - Salaries and other
+ personnel employee benefits 100,539 78,285
+ - Retirement benefits 4,483 4,011
+ 39.2 Outstanding balances with related parties as at year end have been included in the
+ representative notes. These are settled in ordinary course of business.
+ 39.3 Following are the related parties / associated companies with whom the Company had
+ entered into transactions or have arrangement / agreement in place:
+ S.No. Company name / Country of origin Basis of association / Aggregate %
+ key management personnel relationship with the of
+ Company shareholding
+
+ 1 Hino Motors Limited, Japan Japan Parent 59.67%
+ 2 T oyota T susho Corporation, Japan Japan Group Company 29.83%
+ 3 Hino Motors Middle East FZE United Arab Emirates Group Company -
+ 4 Hino Motors Asia Limited T hailand Group Company -
+ 5 Toyota Tsusho Asia Pacific Pte Limited Singapore Group Company -
+ 6 T oyotsu Machinery Corporation Japan Group Company -
+ 7 Indus Motor Company Limited Pakistan Group Company -
+ 8 Hino Motors Investment (China) Co. Ltd. China Group Company -
+ 9 T oyota T susho (Shangai) Co. Ltd. China Group Company -
+ 10 JS Bank Limited Pakistan Common Directorship -
+ 11 Cnergyico PK Limited Pakistan Common Directorship -
+ 12 Pakistan State Oil Company Limited Pakistan Common Directorship -
+ 13 Hinopak Motors Limited Employee Gratuity Fund Pakistan Retirement Benefit Fund -
+ 14 Hinopak Motors Limited Employee Provident Fund Pakistan Retirement Benefit Fund -
+ 15 Hinopak Motors Limited Employee Pension Fund Pakistan Retirement Benefit Fund -
+ 16 Mr. Muhammad Aslam Sanjrani N/A Chairman -
+ 17 Mr. Fahim Aijaz N/A Vice President and CFO -
+ 18 Mr. Muhammad Zahid Hasan N/A Company Secretary and -
+ Sr. General Manager
+ 19 Mr. T omohiro Ohsita N/A President and Chief -
+ Executive Officer
+ 20 Mr. Ryota Hatakeyama N/A Director and Executive -
+ Vice President
+ 21 Mr. Mushtaq Malik N/A Independent Non- 0.00%
+ Executive Director
+ 22 Ms. Nargis Ali Akbar Ghaloo N/A Female Independent Non- 0.00%
+ Executive Director
+ 23 Mr. T akashi Muto N/A Non-Executive Director -
+ 24 Mr. T akuji Umemura N/A Non-Executive Director -
+
+
+
+
+72 ANNUAL REPORT 2026
+----
+2025
+ Interest / Mark-up bearing Non Interest / Mark-up bearing Total
+ Maturity Maturity Sub-total Maturity Maturity Sub-total
+ up to one after one up to one after one
+ year year year year
+ Rupees '000
+
+ FINANCIAL ASSETS
+ At amortised cost
+ Loans to employees - - - 25,947 45,744 71,691 71,691
+ Deposits - - - 9,588 7,536 17,124 17,124
+ Trade receivables - - - 224,233 - 224,233 224,233
+ Other receivables - - - 114,226 - 114,226 114,226
+ Cash and bank balances 108,882 - 108,882 58,182 - 58,182 167,064
+ 2025 108,882 - 108,882 432,176 53,280 485,456 594,338
+ FINANCIAL LIABILITIES
+ At amortised cost
+
+ Trade and other payables - - - 3,396,338 - 3,396,338 3,396,338
+ Unclaimed dividend - - - 12,876 - 12,876 12,876
+ Short term borrowings 591,823 - 591,823 - - - 591,823
+
+ 2025 591,823 - 591,823 3,409,214 - 3,409,214 4,001,037
+
+
+ On statement of financial position gap
+
+ 2025 (482,941) - (482,941) (2,977,038) 53,280 (2,923,758) (3,406,699)
+
+ OFF STATEMENT OF FINANCIAL POSITION FINANCIAL INSTRUMENTS
+ Commitments for capital expenditure 3,455
+ Letters of credit 669,831
+ Letters of guarantee 752,997
+
+ 2026 1,426,283
+ 2025 2,443,145
+
+
+
+ The effective interest / mark-up rates for the monetary financial assets and liabilities,
+ carried at amortized cost are mentioned in respective notes to the financial statements.
+
+
+ (i) Interest / Mark-up rate risk
+
+ Interest / mark-up rate risk is the risk that the value of a financial instrument will
+ fluctuate due to changes in the market interest rates. As at March 31, 2026, the
+ Company's interest bearing financial assets amounted to Rs. 0.49 billion
+ (2025: Rs. 0.11 billion), and had the interest rates varied by 100 basis points with
+ all the other variables held constant, profit before taxation for the year would have
+ been approximately higher / lower by Rs. 4.89 million (2025: Rs. 1.1 million).
+
+ As at March 31, 2026, the Company's interest bearing financial liabilities amounted
+ to Rs. 2.53 billion (2025: Rs. 0.59 billion), and had the interest rates varied by 100
+ basis points with all the other variables held constant, profit before taxation for the
+ year would have been approximately higher / lower by Rs. 25.34 million (2025: Rs.
+ 5.92 million).
+
+
+
+
+74 ANNUAL REPORT 2026
+----
+(iii) Liquidity risk
+
+ Liquidity risk is the risk that the Company will encounter difficulty in meeting
+ obligations associated with financial liabilities that are settled by delivering cash or
+ another financial asset. Liquidity risk arises because of the possibility that the
+ Company could be required to pay its liabilities earlier than expected or there is
+ difficulty in raising funds to meet commitments associated with financial liabilities as
+ they fall due. The Company’s approach to managing liquidity is to ensure, as far as
+ possible, that it will always have sufficient liquidity to meet its liabilities when due,
+ under both normal and stressed conditions, without incurring unacceptable losses or
+ risking damage to the Company's reputation.
+
+ The Company manages liquidity risk by maintaining sufficient cash and bank
+ balances and the availability of financing through banking arrangements.
+ Management monitors rolling forecast of the Company's liquidity reserve which
+ comprises of borrowing facility and cash and cash equivalents on the basis of
+ expected cash flow.
+
+ The following are the contractual maturities of financial liabilities, including interest
+ payments and excluding the impact of netting agreements:
+ 2026
+
+ Carrying Contractual Six months Six to twelve One to
+ amount cash flows or less months five years
+ Rupees in '000
+ Financial liabilities
+ Trade and other payables 1,626,944 (1,626,944) (1,626,944) - -
+ Unclaimed dividend 12,876 (12,876) (12,876) - -
+ Short term borrowings 2,533,528 (2,533,528) (2,533,528) - -
+ 4,173,348 (4,173,348) (4,173,348) - -
+
+ 2025
+
+ Carrying Contractual Six months Six to twelve One to
+ amount cash flows or less months five years
+
+ Rupees in '000
+ Financial liabilities
+ Trade and other payables 3,396,338 (3,396,338) (3,396,338) - -
+ Unclaimed dividend 12,876 (12,876) (12,876) - -
+ Short term borrowings 591,823 (591,823) (591,823) - -
+ 4,001,037 (4,001,037) (4,001,037) - -
+
+
+
+ The contractual cash flows relating to the above financial liabilities have been
+ determined on the basis of mark-up rate effective as at March 31. The rate of mark-up
+ has been disclosed in respective notes to these financial statements.
+
+ Short term borrowings from various banks contains certain loan covenants. A breach
+ of covenant, in future, may require the Company to repay the respective borrowings
+ earlier than as directed in the above table.
+
+
+
+
+ 77
+----
+Pattern of Shareholding
+ AS AT MARCH 31, 2026
+
+
+ NO OF SHAREHOLDERS NO. OF SHAREHOLDINGS TOTAL SHARES
+
+ FROM TO
+
+ 1,460 1 100 42,369
+ 942 101 500 217,803
+ 220 501 1,000 171,029
+ 167 1,001 5,000 356,179
+ 22 5,001 10,000 165,352
+ 21 10,001 100,000 467,401
+ 2 100,001 1,000,000 1,184,387
+ 1 1,000,001 10,000,000 7,398,867
+ 1 10,000,001 15,000,000 14,797,733
+
+ 2,836 24,801,120
+
+
+ Percentage
+ Shareholders' Catagory No. of Shareholders No. of Shares Held
+ of holding
+
+ Foreign Investors 4 22,204,200 90%
+ Directors 2 20 0%
+ Financial Institutions 3 834,873 3%
+ Joint Stock Companies 21 61,028 0%
+ Individuals 2,801 1,632,497 7%
+ Others 5 68,502 0%
+
+ Grand Total 2,836 24,801,120 100%
+
+
+
+
+ 7% 0%
+ 3% 0%
+
+ 0%
+ Foreign Investors
+ Directors
+ Financial Institutions
+ Joint Stock Companies
+ Individuals
+ Others
+
+ 90%
+
+
+
+
+82 ANNUAL REPORT 2026
+----
+Pattern of Shareholding
+AS AT MARCH 31, 2026
+Shareholders' Category No. of Shareholders No. of Shares Held
+
+
+Directors, Chief Executive Officer, and their
+ spouse and minor children
+
+Mr. Mushtaq Malik 1 10
+Ms. Nargis Ali Akbar Ghaloo 1 10
+
+Associated Companies, Undertakings and Related Parties
+
+Hino Motors Ltd. (Hinopak Motors Limited is Toyota Group
+Company and subsidiary of Hino Motors Limited, Japan.
+Toyota Motors Corporation is the ultimate parent of the group.) 1 14,797,733
+
+Toyota Tsusho Corporation, Japan 1 7,398,867
+
+NIT
+
+CDC - Trustee National Investment (Unit) Trust 1 834,387
+
+Banks, Development Financial Institutions, Non Banking
+ Financial Institutions 2 486
+
+General Public (Individuals)
+
+A. Local 2801 1,632,497
+B.Foreign 1 100
+
+Others 27 137,030
+
+ 2,836 24,801,120
+
+
+
+
+ 83

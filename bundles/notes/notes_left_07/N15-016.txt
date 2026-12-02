@@ -1,0 +1,795 @@
+Label: N15-016
+Company: Pak Datacom Limited
+Report year (YEAR): 2025
+
+Pak Datacom Limited Annual Report 2025
+
+
+ Looking ahead, we anticipate further expansion into underserved markets, particularly through satellite-based
+ connectivity solutions, and leveraging public-private partnerships for national-level digital infrastructure projects.
+ The key pillars of our strategic vision for FY 2025-26 and beyond include:
+  Expansion of rural and remote connectivity
+  Integration of cloud and cybersecurity offerings
+  Strengthening of government sector engagement
+  Increased focus on ESG and sustainability
+  Continued implementation of the 5-Year Strategic Master Plan
+ Commitment to Value Creation
+ At the heart of our mission lies a commitment to creating long-term, sustainable value for all stakeholders, from
+ our shareholders and employees to customers and national institutions.
+ By continuously aligning our strategic priorities with market trends and technological evolution, PDL is actively
+ working to enhance competitiveness, ensure organizational agility, and drive inclusive digital development in
+ Pakistan.
+ Acknowledgement
+ I would like to extend my deepest appreciation to the Board of Directors for their foresight and governance and
+ their tireless leadership and execution of strategy.
+ To our employees, their dedication, integrity, and perseverance continue to be the foundation of our success. They
+ are one of the main reasons behind this record-breaking year, Alhamdulillah.
+ Finally, I express my sincere gratitude to our shareholders for your continued confidence and support. We remain
+ committed to maximizing your returns while upholding the values of transparency, responsibility, and excellence.
+
+
+ Together, we look forward to another year of opportunity, innovation, and growth.
+
+
+
+
+ Syed Zomma Mohiuddin
+ Chairman, Pak Datacom Limited
+ Islamabad.
+ September 30, 2025
+
+
+
+
+ 23
+----
+Pak Datacom Limited Annual Report 2025
+
+
+
+ Directors Report
+ Dear Shareholders,
+ The Board of Directors of Pak Datacom Limited (“the Company”) is pleased to present the Annual Report for the
+ fiscal year ending June 30, 2025, along with the accompanying audited financial statements. This report, together
+ with the audited financial statements, underscores our ongoing commitment to executing strategic initiatives and
+ driving the Company's growth and long-term success.
+ Financial Performance:
+ During the year under review, the Company achieved:
+ The company achieved net revenue of Rs. 1,856.6 million, reflecting a 10.13% increase compared to Rs. 1,685.4
+ million for the previous year. This growth is primarily driven by a significant 119.83% expansion in the Solar
+ business. These results highlight the company's successful diversification into new market segments and its ability
+ to capture a larger market share. The 10.13% revenue growth is a clear indication of the company's expanding
+ sales efforts and its ability to secure additional market share, even in a competitive environment.
+ In addition, the company has maintained a stable gross profit margin of 26% within its core business segment
+ despite the challenges the Company has faced constantly rising costs throughout the year. In line with its growth
+ strategy, the company is also making continued investments in infrastructure to support future revenue expansion
+ within this segment.
+ Operational Review:
+ During the year under review, the PDL Class Value Added Services Business Team continued its efforts to expand
+ into new business verticals while delivering advanced and reliable solutions to our esteemed clientele. With the
+ support of our valued partners and suppliers, the Commercial Team successfully executed several strategic
+ initiatives, including:
+  The deployment of a diverse and protected IPLC setup, utilizing multiple subsea cables to ensure redundancy
+ and maximize network uptime.
+  The implementation of a state-of-the-art 10G IELP solution over international terrestrial routes, further
+ enhancing network capacity and resilience.
+ In addition to our core services, PDL has made significant strides in expanding into solar energy and green
+ technology solutions. This strategic move aligns with our commitment to sustainability and provides our clients
+ with eco-friendly, energy-efficient alternatives. Key initiatives include:
+  Expansion into Solar Energy: The Company continued to invest in the solar business, achieving a
+ remarkable 119.83% growth in this segment. This expansion is part of our broader strategy to diversify our
+ service portfolio and meet the increasing demand for sustainable energy solutions.
+  Green Energy Solutions: PDL has also focused on providing green energy solutions to complement its data
+ communication services. These solutions not only help clients reduce their carbon footprint but also contribute
+ to the overall environmental sustainability goals of the Company.
+ PDL's strong network of partners has been pivotal in designing and integrating traditional telecom solutions and
+ green energy alternatives, consistently meeting global standards. In many instances, our solutions exceed the
+ offerings of competitors, reinforcing our position as a trusted provider of innovative, future-ready services.
+ Future Development, Performance and Position of the Company
+ Pakistan's telecom sector is undergoing rapid transformation, influenced by macroeconomic pressures and
+ operational challenges. Despite these hurdles, the industry continues to be a key pillar in the country's digital
+
+
+
+
+ 24
+----
+Pak Datacom Limited Annual Report 2025
+
+
+ Six Years Financial Performance at a Glance:
+
+ (Rs. in Million)
+ Year Ended 30 June
+
+ 2025 2024 2023 2022 2021 2020
+
+
+ Non-Current Assets 305.205 286.522 306.811 298.821 239.35 269.670
+ Share Capital and Reserves 1,492.257 1,376.644 1,285.627 1,072.874 837.31 842.870
+ Revenue 1,856.058 1,685.394 1,362.844 1,239.279 897.21 770.442
+ Operating Profit 110.436 146.577 284.006 77.847 21.49 21.850
+ Profit before taxation 240.651 264.440 399.130 254.556 68.08 47.273
+ Profit after taxation 152.945 192.224 289.862 231.299 15.37 7.413
+ Earnings per Share – Rupees 12.90 16.21 24.44 19.50 1.43 0.69
+ EBITDA Margin 12.58 15.63 29.56 22.04 12.35 11.09
+ Price Earnings Ratio 24.2 4.58 2.81 2.29 48.91 66.67
+ Break Up Value of Shares 125.83 116.08 108.41 90.47 77.66 78.18
+ Return on Fixed Assets (%) 76.18 96.46 138.85 106.29 8.11 3.67
+ Operating Profit Ratio (%) 5.95 8.70 20.84 6.04 2.40 2.84
+ Net Profit Ratio (%) 8.24 11.41 21.27 18.66 1.71 0.96
+ Current Ratio (%) 3.60 3.54 2.67 2.30 2.58 2.36
+ Dividend Payout Ratio (%) 46.51 21.59 36.82 30.77 104.90 144.93
+ Dividend (%) - Cash 60 35 90 60 15 10
+ Bonus Shares 0 0 0 0 10 10
+ Share Price (30 June) 311.7 74.17 68.66 44.60 69.94 46.00
+
+
+ Corporate Governance
+ a) The financial statements, prepared by management, present a true and fair view of the Company’s financial
+ position, results of operations, cash flows, and changes in equity.
+ b) Proper books of account have been maintained by the Company.
+ c) Appropriate accounting policies have been consistently applied in the preparation of the financial statements,
+ with accounting estimates based on reasonable and prudent judgment.
+ d) Accounting and Reporting Standards, as applicable in Pakistan, have been followed in the preparation of the
+ financial statements.
+ e) The system of internal control is sound in design, effectively implemented, and regularly monitored.
+ f) There are no doubts regarding the Company’s ability to continue as a going concern.
+ g) There has been no material departure from the best practices of corporate governance as outlined in the
+ listing regulations.
+ h) Deviations from the previous year’s operating results have been appropriately disclosed in the Directors'
+ Report and in the notes to the financial statements annexed to the annual report.
+ i) The Company does not foresee any corporate restructuring or discontinuation of its operations in the
+ foreseeable future.
+ j) Key operating and financial data for the last six years, in summarized form, is provided above.
+ k) All major government levies, payable in the normal course of business as of June 30, 2025, have been settled
+ subsequent to the year-end.
+ l) The values of investments in employee retirement funds, based on the financial statements for June 30, 2025,
+ are as follows:
+ • Gratuity Fund Rs 262.102 million
+ • Provident Fund Rs 63.402 million
+
+
+
+
+ 27
+----
+Pak Datacom Limited Annual Report 2025
+
+
+ STATEMENT OF FINANCIAL POSITION
+ AS AT JUNE 30, 2025
+
+ Note 2025 2024
+ Rupees
+
+ NON-CURRENT ASSETS
+ Property and equipment 6 200,688,235 199,270,212
+ Intangible assets 7 28,334,425 8,046,851
+ Deferred taxation 8 76,182,642 79,204,939
+ 305,205,302 286,522,002
+ CURRENT ASSETS
+ Stock in trade 9 484,857 8,731,113
+ Trade debts 10 539,652,853 276,050,924
+ Contract assets 11 279,817,422 149,483,613
+ Contract work in progress 12 152,814,392 130,178,306
+ Advances and other receivables 13 79,131,532 73,811,465
+ Trade deposits and short term prepayments 14 40,867,213 79,126,226
+ Taxation-net 15 19,664,084 9,836,493
+ Interest accrued 960,724 2,626,689
+ Short term investments 16 174,471,866 177,475,496
+ Cash and bank balances 17 511,198,571 787,232,411
+ 1,799,063,514 1,694,552,736
+ TOTAL ASSETS 2,104,268,816 1,981,074,738
+
+ EQUITY AND LIABILITIES
+ SHARE CAPITAL AND RESERVES
+ Authorised capital 1,000,000,000 1,000,000,000
+ Issued, subscribed and paid up capital 18 118,592,100 118,592,100
+ Revenue reserves:
+
+ General reserve 19 700,000,000 700,000,000
+ Unappropriated profits 673,665,567 558,052,396
+ 1,492,257,667 1,376,644,496
+ NON-CURRENT LIABILITIES
+
+ Deferred employees' benefits 20 61,017,417 62,169,181
+ Lease liabilities 21 50,683,255 64,168,905
+ 111,700,672 126,338,086
+ CURRENT LIABILITIES
+ Current portion of lease liabilities 21 6,910,773 14,552,760
+ Customers' deposits 22 87,044,258 101,295,843
+ Trade and other payables 23 385,891,620 334,981,749
+ Contract liability 24 6,193,760 13,633,145
+ Unclaimed dividend 13,621,017 11,878,120
+ Unpaid dividend 649,049 1,750,539
+ 500,310,477 478,092,156
+ TOTAL EQUITY AND LIABILITIES 2,104,268,816 1,981,074,738
+
+ CONTINGENCIES AND COMMITMENTS 25
+
+ The annexed notes from 1 to 45 form an integral part of these financial statements.
+
+
+
+
+ Umar Iqbal Khan Ali Saleem Rana Rubina Safir
+ Chief Financial Officer (A) Chief Executive (A) Director
+
+
+ 54
+----
+Pak Datacom Limited Annual Report 2025
+
+
+ NOTES TO AND FORMING PART OF THE FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED JUNE 30, 2025
+ Note 2025 2024
+ Rupees
+ 13.4.3 The movement in the fair value of plan assets is as follows:
+
+ Fair value of plan assets at beginning of the year 278,023,081 209,528,381
+ Contributions 704,158 33,740,223
+ Interest income on plan assets 40,921,025 35,924,387
+ Benefits paid during the year (50,313,191) (10,650,685)
+ Return on plan assets, excluding interest income (7,232,960) 9,480,775
+ Fair value of plan assets at end of the year 262,102,113 278,023,081
+
+ 13.4.4 Expense recognised in statement of profit or loss is as follows:
+
+ Current service cost 17,403,753 18,374,260
+ Net interest cost (8,879,456) (4,415,160)
+ 8,524,297 13,959,100
+
+ 13.4.5 Remeasurement (gain)/loss chargeable in other
+ comprehensive income:
+
+ Remeasurement (gain)/loss on defined benefit obligation
+ due to change in:
+
+ Demographic assumptions - 2,750,766
+ Financial assumptions (1,293,354) (597,391)
+ Experience adjustments (12,079,636) 1,800,812
+ (13,372,990) 3,954,187
+ Remeasurement loss/(gain) on plan assets 7,232,960 (9,480,775)
+ Total remeasurement gain chargeable in other
+ comprehensive income (6,140,030) (5,526,588)
+
+ 13.4.6 Significant actuarial assumptions used were as follows:
+
+ Valuation discount rate per annum 11.75% 14.75%
+ Salary increase rate per annum 11.75% 14.75%
+ Expected return on plan asset 11.75% 14.75%
+ Morality rate SLIC 2001-2005 SLIC 2001-2005
+ Withdrawal rates Age-Based Age-Based
+ Retirement assumption Age 60 years Age 60 Years
+ Weighted average duration of the obligation 7 years 7 years
+
+ 13.4.7 Fair value of plan assets
+
+ Term deposit receipts 150,374,932 120,000,000
+ Mutual fund 97,809,026 101,902,293
+ Bank balance 13,918,155 56,120,788
+ Fair value of assets at end of the year 262,102,113 278,023,081
+
+ 13.4.8 The calculation of the defined benefit obligation is sensitive to assumptions set out above. The following table
+ summarises how the impact on the defined benefit obligation at the end of the reporting period would have
+ increased / (decreased) as a result of a change in respective assumptions:
+
+
+
+
+ 79
+----
+Pak Datacom Limited Annual Report 2025
+
+
+ NOTES TO AND FORMING PART OF THE FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED JUNE 30, 2025
+ 2025 2024
+ Note Rupees
+ 14 TRADE DEPOSITS AND SHORT TERM PREPAYMENTS
+
+ Margin and guarantees with banks 14.1 - 30,190,725
+ Trade deposits-net 14.2 26,491,989 32,194,141
+ Prepayments-net of provision 14.3 14,375,224 16,741,360
+ 40,867,213 79,126,226
+
+
+ 14.1 This represents unconditional bank guarantee equivalent to 10% of the total project value paid to Information,
+ Science & Technology Department originated through Soneri Bank against "IT Industry Academia Bridge Program
+ Under Initiative of Capacity Building" project.
+ 2025 2024
+ Note Rupees
+
+ 14.2 Trade deposits-net
+
+ Trade deposits 132,480,967 136,501,408
+ Less: Impairment loss allowance 14.2.1 (105,988,978) (104,307,267)
+ 26,491,989 32,194,141
+
+ 14.2.1 Movement of loss allowance during the year is as follows:
+
+ Balance at beginning of year 104,307,267 106,940,891
+ Exchange loss / (gain) 1,681,711 (2,633,624)
+ Balance at end of year 105,988,978 104,307,267
+
+ 14.3 Prepayments-net of provision
+
+ Prepayments 105,373,592 106,042,117
+ Less: Provision for doubtful prepayments 14.3.1 (90,998,368) (89,300,757)
+ 14,375,224 16,741,360
+
+ 14.3.1 Movement of provision for doubtful prepayments during
+ the year is as follows:
+
+ Balance at beginning of year 89,300,757 91,959,281
+ Exchange loss / (gain) 1,697,611 (2,658,524)
+ Balance at end of year 90,998,368 89,300,757
+
+
+
+
+ 81
+----
+Pak Datacom Limited Annual Report 2025
+
+
+ NOTES TO AND FORMING PART OF THE FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED JUNE 30, 2025
+ Note 2025 2024
+ Rupees
+ 15 TAXATION - NET
+
+ Balance at beginning of year 9,836,493 (26,138,986)
+ Tax liability paid during the year - 18,672,294
+ Prior year adjustment (7,270,490) 7,597,576
+ 2,566,003 130,884
+ Provision for income tax (79,378,114) (64,808,040)
+ Advance income tax paid during the year 96,476,195 74,513,649
+ Balance at end of year 19,664,084 9,836,493
+
+ 16 SHORT TERM INVESTMENTS
+
+ At amortised cost:
+ Term deposit receipts (TDRs) 16.1 158,000,000 158,000,000
+ Interest accrued 14,984,218 18,137,904
+ 172,984,218 176,137,904
+ At fair value through profit and loss:
+ Mutual fund 16.2 1,487,648 1,337,592
+ 174,471,866 177,475,496
+
+ 16.1 The short term investments include following:
+
+ Investment with maturity period more than 3 months 16.1.1 158,000,000 158,000,000
+
+
+ 16.1.1 These represent local currency TDRs with Soneri Bank carrying mark-up ranging from 8.00% to 18.25% per
+ annum (2024: 18.5% to 21.00% per annum) maturing latest by May 14, 2026. TDRs amounting to Rs. 108 million
+ (2024: Rs. 108 million) are pledged with Soneri Bank against unfunded bank facility.
+
+ 16.2 This represents investment in the 148,278.4782 units @ Rs. 10.0328 of mutual fund with National Bank of
+ Pakistan.
+
+
+
+
+ 82
+----
+Pak Datacom Limited Annual Report 2025
+
+
+ NOTES TO AND FORMING PART OF THE FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED JUNE 30, 2025
+ 22 CUSTOMERS' DEPOSITS
+
+ Customers' deposits comprise of security deposits for services to be provided, and no deposit is utilisable under the
+ relevant agreements. An amount of Rs 82.762 million has been kept in a separate bank account and Rs. 4.282 million is
+ invested in term deposit receipts (TDRs).
+ 2025 2024
+ 23 TRADE AND OTHER PAYABLES Note Rupees
+
+ Trade creditors 266,797,352 234,445,229
+ Advances from employees for vehicle lease - 348,874
+ License fee payable 3,938,745 3,814,703
+ Accrued liabilities 13,003,362 13,204,980
+ Withholding tax payable 8,485,312 11,911,284
+ Payable to employees 30,264,040 18,390,685
+ Employees' retirement and other service benefits :
+
+ Provident fund 23.1 63,402,809 52,865,994
+ 385,891,620 334,981,749
+
+
+ 23.1 The amount of provident fund is deposited in saving account. The Company has not yet opened separate
+ bank account for provident fund according to the section 218 of the Companies act 2017.
+
+ 24 CONTRACT LIABILITY
+
+ This represents amounts received from customers which will be recognised as revenue upon the completion of
+ performance obligation of the company.
+
+ 25 CONTINGENCIES AND COMMITMENTS
+
+ 25.1 Contingencies
+
+ 25.1.1 The Company has letter of guarantee facilities aggregating Rs. 250 million (2024: Rs. 250 million) available
+ from Soneri Bank. The amount availed on these facilities as at June 30, 2025 is Rs. 201.503 million (2024: Rs.
+ 156.464 million).
+
+ 25.1.2 The Company had entered into an agreement with a reseller of satellite bandwidth in Pakistan for provisioning
+ of satellite segment. Management made advance payments of Rs. 101 million (US$ 0.64 million) for
+ operationalisation of satellite segment, however, management is of the view that it was not operational or
+ utilised due to technical issues. For recovery of advance, the matter was referred to the arbitration, which in its
+ award given on May 03, 2012 imposed additional payment of Rs. 101 million (US$ 0.64 million) on the
+ Company. The Company had filed the case in Islamabad High Court against the award. During the financial
+ year 2017, the case was transferred from the Honourable Islamabad High Court to Civil Court Islamabad due
+ to pecuniary jurisdiction. The reseller had also filed a counter claim in the Civil Court, Islamabad for recovery of
+ the Arbitration Award, which was adjourned sine-die since the matter was already sub judice. The Civil Court in
+ its order dated December 12, 2019 asked the parties to define the terms of reference of arbitration and to
+ decide whether the award shall be remitted to the same arbitrator or to any other arbitrator. The reseller
+ obtained stay order from Islamabad High Court against the order of Civil Court dated March 02, 2020. The
+ appeal is still pending in the Islamabad High Court and was fixed for hearing on June 30, 2022. However, due
+ to document discrepancies on the part of reseller, The Court refixed the next hearing date on August 24, 2022
+ which was again adjourned due to document discrepancies. The advance payment of Rs. 101 million (US$ 0.64
+ million) was provided for by the Company during the year ended June 30, 2012. The case is fixed for hearing
+ on September 17, 2025. The Board and the management is of the opinion that the maximum loss even if the
+ case is decided against the Company will not exceed Rs. 201 million (US$ 1.27 million). The management
+ believes that the case is likely to be decided in the favour of the Company.
+
+
+ 85
+----
+Pak Datacom Limited Annual Report 2025
+
+
+ NOTES TO AND FORMING PART OF THE FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED JUNE 30, 2025
+ 2024. No further progress has been made. The management believes that the case is likely to be decided in the
+ favour of the Company.
+
+ 25.1.13 Civil suit for recovery of outstanding dues is pending before civil judge and is fixed for hearing on September
+ 23, 2025. In the suit, it is alleged that PDL has withheld outstanding dues of the petitioner of Rs. 43 million. The
+ management believes that the case is likely to be decided in the favour of the Company.
+
+ 2025 2024
+ Rupees
+ 25.2 Commitments
+
+ The Company has following commitments in respect of:
+ Capital expenditure commitments 61,169,787 25,771,348
+ Outstanding letter of credits 51,325,506 135,429,888
+ 112,495,293 161,201,236
+
+ 26 REVENUE
+
+ Class Value Added Services (CVAS) / Data Communication Services 1,255,872,501 1,284,257,645
+ Specialised projects 607,337,697 581,082,115
+ Solar equipment sales 255,737,564 115,948,103
+ Telecom infrastructure services 1,046,820 1,172,279
+ Gross revenue 2,119,994,582 1,982,460,142
+ Less:
+ Sales tax / Federal excise duty (206,500,027) (233,796,211)
+ Advance tax (57,436,390) (63,269,611)
+ 1,856,058,165 1,685,394,320
+
+ 26.1 Disaggregation of revenue based on timing of revenue:
+
+
+ Services transferred at a point in time 1,278,715,601 1,154,680,430
+ Services transferred over time 577,342,564 530,713,890
+ 1,856,058,165 1,685,394,320
+
+
+
+
+ 88
+----
+Pak Datacom Limited Annual Report 2025
+
+ NOTES TO AND FORMING PART OF THE FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED JUNE 30, 2025
+
+ 36 TRANSACTIONS AND BALANCES WITH RELATED PARTIES
+
+ The Company has related party relationship with its holding Company and associated companies, its directors, key
+ management personnel and employee benefit plan. The Company in the normal course of business carries out
+ transactions with various related parties. There were no transactions with key management personnel other than under
+ the terms of employment. Aggregate transactions with the related parties during the year were as follows:
+ 2025 2024
+ Rupees
+ Telecom Foundation-holding company (%) 55.08% 55.08%
+ Dividend paid during the year 22,862,021 58,788,054
+ Advance paid against solar project - 2,081,862
+ Bank guarantee provided against solar project 635,130 635,130
+ Donations paid during the year 6,000,000 6,000,000
+ Revenue from solar project 5,856,300 -
+ Unbilled against solar project 775,260 -
+
+ Other related parties
+ Staff retirement benefit plan - gratuity fund:
+ Contribution to gratuity fund 704,158 33,740,223
+ Receivable from gratuity fund (9,249,323) (10,929,432)
+ Staff retirement benefit plan - provident fund
+ Provident fund contribution payable 42,475,304 39,173,694
+ Interest on provident fund balance payable 20,927,505 13,692,300
+
+ Directors
+ Dividend paid 1,154,409 15,345
+ Revenue from solar business 8,921,810 3,079,125
+ Unbilled against solar business - 3,079,125
+ Advances against solar business - 480,000
+ Receivable against solar business 6,876,182 -
+
+ Key management personnel:
+
+ Chairman:
+ Meeting fees 440,000 830,000
+ Honorarium - 875,000
+ Others (Vehicle, fuel and maintenance) 816,247 825,366
+
+ Chief Executive Officer:
+ Managerial remuneration and benefits 29,630,325 32,218,200
+ Revenue from solar business 876,960 -
+ Receivable against solar business 394,632 -
+
+ Key management personnel of the Company:
+ Managerial remuneration and benefits 31,538,337 43,021,108
+ Revenue from solar business 1,989,158 1,218,000
+ Receivable against solar business 1,762,446 1,218,000
+ Receivable against loan 921,855 -
+
+ 36.1 Remuneration paid to Chief Executive Officer, directors and key management personnel is disclosed in note 35 to
+ these financial statements.
+
+
+
+
+ 94
+----
+Pak Datacom Limited Annual Report 2025
+
+
+ NOTES TO AND FORMING PART OF THE FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED JUNE 30, 2025
+
+ 37 FINANCIAL INSTRUMENTS AND RISK MANAGEMENT
+
+ 37.1 Financial instruments by category
+
+ The Company's financial assets and liabilities consist of the following:
+
+ 2025 2024
+ Rupees
+
+ Financial assets
+ Maturity up to one year
+ At amortised cost
+ Trade debts 539,652,853 276,050,924
+ Cash and bank balances 511,198,571 787,232,411
+ Contract assets 279,817,422 149,483,613
+ Short term investments 172,984,218 176,137,904
+ Trade deposits 26,491,989 62,384,866
+ Advances and other receivables 40,737,638 32,248,482
+ Interest accrued 960,724 2,626,689
+ 1,571,843,415 1,486,164,889
+ At fair value through profit or loss
+ Short term investments-Mutual funds 1,487,648 1,337,592
+ 1,573,331,063 1,487,502,480
+
+ Financial liabilities
+ Maturity up to one year
+ At amortised cost
+ Trade and other payables 377,406,308 323,070,464
+ Customers deposits 87,044,258 101,295,843
+ Unclaimed dividend 13,621,017 11,878,120
+ Lease liabilities 6,910,773 14,552,760
+ Unpaid dividend 649,049 1,750,539
+ 485,631,405 452,547,726
+ Maturity after one year
+ At amortised cost
+ Lease liabilities 50,683,255 64,168,905
+ 536,314,660 516,716,631
+
+ 37.2 Financial risk management
+
+ The Company has exposure to the following risks from its use of financial instruments:
+
+ - credit risk
+ - liquidity risk
+ - market risk
+
+ The Board of Directors (the Board) has the overall responsibility for the establishment and oversight of the
+ Company’s risk management framework.
+
+
+
+
+ 95
+----
+Pak Datacom Limited Annual Report 2025
+
+ NOTES TO AND FORMING PART OF THE FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED JUNE 30, 2025
+
+ Expected credit loss for short term investments and bank balances
+
+ The credit risk related to balances with banks, in term deposits, savings accounts and current accounts, is managed
+ in accordance with the Company’s policy of placing funds with approved financial institutions and within the limits
+ assigned in accordance with the counter party risk policy. The limits are set to minimize the concentration of risks and
+ therefore mitigate financial loss through potential counter party failure.
+
+ Credit quality of financial assets
+
+ The Company held short term investments in TDRs and mutual funds of Rs. 158 million and Rs. 1.487 million
+ respectively and cash at bank of Rs. 509.780 million as at June 30, 2025 (2024: Rs. 158 million, Rs. 1.337 million
+ and Rs. 786.087 million). The Company has placed funds in financial institutions with high credit ratings. The
+ Company assesses the credit quality of the counter parties as satisfactory.
+
+ The credit rating of counter parties is as follow:
+ Long term Short term Credit rating 2025
+ rating rating agency Rupees
+ Short-term investments
+ Soneri Bank Limited AA- A1+ PACRA 158,000,000
+ National Bank AAA A-1+ JCR-VIS 1,487,648
+ 159,487,648
+ Bank balances
+ Mashreq Bank Baa1 P-2 Moodys 209,753,413
+ Bank Al-Habib limited AAA A1+ PACRA 88,276,752
+ Faysal Bank AA A-1+ JCR-VIS 7,277,582
+ Habib Bank Limited AAA A-1+ JCR-VIS 801,239
+ MCB Bank AAA A1+ PACRA 126,068,745
+ Soneri Bank Limited AA- A1+ PACRA 56,339,752
+ Meezan Bank Limited AAA A-1+ JCR-VIS 17,622,212
+ CDC SBP Raast Account - - PACRA 3,806,234
+ 509,945,929
+
+ 37.4 Liquidity risk
+ Liquidity risk is the risk that the Company will not be able to meet its financial obligations as they fall due. The
+ Company’s approach to manage liquidity is to ensure, as far as possible, that it will always have sufficient liquidity
+ to meet its liabilities when due, under both normal and stressed conditions, without incurring unacceptable losses
+ or risking damage to the Company’s reputation.
+
+ The Company ensures that it has sufficient cash on demand to meet expected cash outflows during its operating
+ cycle, including the servicing of financial obligations; this excludes the potential impact of extreme circumstances
+ that cannot reasonably be predicted, such as natural disasters. The Company monitors rolling forecasts of its
+ liquidity reserves (comprising undrawn borrowing facilities, if any, and cash and cash equivalents) on the basis of
+ expected cash flows. In addition, the Company's liquidity management policy involves projecting cash flows in
+ major currencies and considering the level of liquid assets necessary to meet sufficient cash flow requirements.
+
+ The table below analyses the Company's financial liabilities into relevant maturity groupings based on the
+ remaining period at the reporting date. The amounts disclosed in the table are the contractual undiscounted cash
+ flows:
+
+
+
+
+ 98
+----
+Pak Datacom Limited Annual Report 2025
+
+ PATTERN OF HOLDING OF THE SHARES HELD BY THE
+ SHAREHOLDERS OF PAK DATACOM LIMITED AS AT JUNE 30, 2025
+ FORM 34 (SECTION 236(1) AND 464)
+ NUMBER OF SHAREHOLDING TOTAL
+ SHAREHOLDERS FROM TO SHARES HELD
+
+ 1568 1 100 51,550
+ 619 101 500 166,285
+ 111 501 1000 86,075
+ 111 1001 5000 263,903
+ 33 5001 10000 255,113
+ 4 10001 15000 52,473
+ 5 15001 20000 92,278
+ 2 20001 25000 45,000
+ 3 25001 30000 89,500
+ 1 30001 35000 30,026
+ 1 35001 40000 35,850
+ 3 45001 50000 149,495
+ 1 55001 60000 56,000
+ 3 95001 100000 296,000
+ 1 120001 125000 123,149
+ 1 145001 150000 150,000
+ 1 195001 200000 200,000
+ 1 215001 220000 216,465
+ 1 325001 330000 328,125
+ 1 530001 535000 531,467
+ 1 585001 590000 586,925
+ 1 720001 725000 721,525
+ 1 795001 800000 800,000
+ 1 6530001 6535000 6,532,006
+
+ 2475 11,859,210
+
+
+ PERCENTAGE
+ CATEGORIES OF SHAREHOLDERS SHARES HELD
+ %
+
+ Associated companies, undertakings
+ and related parties 6,532,010 55.080
+ Directors and their spouse(s) and minor children 173,100 1.460
+ Banks Development Financial Institutions,
+ Non-Banking Financial Institutions &
+ Insurance Companies 800,271 6.748
+ Modarabas and Mutual Funds 216,465 1.825
+ General Public Foreign 9,898 0.083
+ Foreign Companies 33,847 0.285
+ General Public Local 3,826,884 32.269
+ Others 266,735 2.249
+ Grand Total 11,859,210 100.000
+
+ 107
+----
+Pak Datacom Limited Annual Report 2025
+
+
+
+ NAME WISE DETAIL OF SHAREHOLDERS
+ AS AT JUNE 30, 2025
+
+
+ Categories of shareholders Shareholders Shares Held Percentage
+
+ Directors, their spouse(s) and minor children
+
+
+
+ MUHAMMAD WAHEED 2 172,500 1.45
+
+
+
+ RUBINA SAFIR 1 550 0.00
+
+
+
+ SHAMIM AHMED SHERAZI 1 50 0.00
+
+
+
+ Associated Companies, undertakings and related parties 3 6,532,010 55.08
+
+
+
+ Banks Development Financial Institutions, Non-Banking Financial Institutions 3 800,271 6.75
+
+
+
+ Modarabas and Mutual Funds 1 216,465 1.83
+
+
+
+ General Public
+
+
+
+ a. Local 2418 3,826,884 32.27
+
+
+
+ b. Foreign 24 9,898 0.08
+
+
+
+ Foreign Companies 4 33,847 0.29
+
+
+
+ Others 18 266,735 2.25
+
+
+
+ Totals 2475 11,859,210 100.00
+
+
+
+ SHAREHOLDERS HOLDING TEN PERCENT OR MORE
+
+ Shareholders More Than 10 % Shares Held Percentage
+
+ M/s. TELECOM FOUNDATION 6,532,006 55.08
+
+
+
+
+ 108

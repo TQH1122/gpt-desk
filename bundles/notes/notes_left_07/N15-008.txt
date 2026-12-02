@@ -1,0 +1,652 @@
+Label: N15-008
+Company: LSE Financial Services Limited.
+Report year (YEAR): 2026
+
+LSE FINANCIAL SERVICES LIMITED
+
+
+
+TABLE OF CONTENTS
+
+
+
+ 1. Vision and Mission Statement
+
+ 2. Company Information
+
+ 3. Chairman Review Report
+
+ 4. Director’s Report
+
+ 5. Pattern of Shareholding
+
+ 6. Statement on Gender Pay Gap
+
+ 7. Statement of Compliance on Code of Corporate Governance
+
+ 8. Auditor’s Report on Code of Corporate Governance
+
+ 9. Auditor’s Report to the Members
+
+ 10. Statement of Financial Position
+
+ 11. Statement of Profit and Loss
+
+ 12. Statement of Cash Flows
+
+ 13. Statement of Comprehensive Income
+
+ 14. Statement of Change in Equity
+
+ 15. Notes to the Financial Statements
+
+ 16. Notice of Annual General Meeting
+
+ 17. Proxy Form
+
+
+
+
+ Annual Report – 2026
+----
+LSE FINANCIAL SERVICES LIMITED
+
+
+
+
+CHAIRMAN’S REVIEW
+
+
+Dear Valued Shareholders,
+
+I am pleased to present the annual review for the year ended June 30, 2026, a period defined by
+significant strategic transformation and robust governance at LSE Financial Services Limited
+(LSEFSL). This year marks a clear pivot toward a new, value-focused future for the Company.
+
+Following the unanimous decision of our shareholders to surrender our Non-Banking Financial
+Company (NBFC) license and re-align our principal line of business, LSEFSL has successfully
+transitioned into a dedicated general investment company. Under this expanded mandate, we are
+poised to deploy capital across equities, fixed income securities, mutual fund units, and real assets,
+unlocking new avenues for long-term shareholder value.
+
+A key highlight of this financial year was the progress made under the Scheme of Compromises,
+Arrangement, and Reconstruction with Digital Custodian Company Limited, as sanctioned by the
+Honorable Lahore High Court. This corporate action reflects our firm commitment to optimizing asset
+structure and maximizing value retrieval for our shareholders.
+
+The Board of Directors provided unwavering guidance throughout this transformative year, ensuring
+strong governance and supporting management excellence. Our governance framework remains
+robust, with all Directors, including Independent Directors, actively contributing to transparent and
+effective decision-making processes. As Chairman, I am committed to fostering a culture of openness
+and constructive collaboration.
+
+On behalf of the Board, I express my sincere gratitude to our valued shareholders for their unwavering
+trust during this evolution. I also extend my appreciation to our management team, employees, and
+stakeholders for their dedication.
+
+As LSEFSL embarks on this new phase, we reaffirm our commitment to maintaining our integral role
+within the capital market and financial sector. We pray for Almighty Allah's blessings in all our future
+endeavors.
+
+Thank you.
+
+
+
+
+Chairman
+
+
+
+October 02, 2026
+
+
+
+
+ Annual Report – 2026 3
+----
+LSE FINANCIAL SERVICES LIMITED
+
+
+
+
+DIRECTORS’ REPORT TO THE SHAREHOLDERS
+
+Dear Shareholders,
+
+The Board of Directors of LSE Financial Services Limited (the “Company”) is pleased to present its
+report, together with the audited financial statements and Auditors’ report thereon, for the year ended
+June 30th, 2026.
+
+Economic Review:
+
+During the fiscal year 2025-26, Pakistan’s economy demonstrated a resilient recovery trajectory
+supported by macroeconomic stabilization measures, with real GDP growth accelerating to 3.7%
+compared to 3.18% in the preceding year. On the fiscal front, disciplined financial management yielded
+a historic primary surplus of 3.2% of GDP and significantly narrowed the overall fiscal deficit to 0.7%
+of GDP during the July-March period. Inflationary pressures were actively managed despite global
+energy market volatility, with the Consumer Price Index (CPI) averaging 6.2% during the first ten
+months (July-April) of the fiscal year, prompting the State Bank of Pakistan (SBP) to maintain a
+prudent monetary stance by anchoring the benchmark policy rate at 11.5% by year-end.
+
+The external account also witnessed critical stability, reflecting a nominal current account surplus of
+USD 0.07 billion for the nine-month period and a notable improvement in total foreign exchange
+reserves to approximately USD 22 billion by June 2026. Encouraged by these stabilizing indicators,
+successful IMF-EFF program reviews, and robust corporate earnings, investor confidence surged
+remarkably, driving the Pakistan Stock Exchange (PSX) KSE-100 index to a record high of over 180,000
+points by June 2026. For the financial sector, these improving macroeconomic fundamentals
+characterized by a stable exchange rate, enhanced domestic resource mobilization, and a reduction
+in government debt servicing costs present a highly conducive environment for sustained credit
+expansion, improved asset quality, and robust balance sheet growth in the forthcoming periods.
+
+Business Review:
+
+1. Reduction of Authorized & Paid-up Capital of the Company:
+ The authorized and paid-up capital of the Company has been updated (Rs. 429 million and Rs. 270
+ million respectively) consequent to the Scheme of Compromises, Arrangement and
+ Reconstruction of LSE Financial Services Limited (and its Members) and Digital Custodian
+ Company Limited (and its Members), as sanctioned/approved by the Honorable Lahore High Court,
+ Lahore vide Order dated October 13, 2025 in CO. No. 75382/2024.
+
+2. Change in the Principal Line of Business:
+ The principal line of business of the Company has been changed from being a NBFC doing financial
+ services related activities as per decision of the shareholders of the Company in the AGM dated
+ November 27, 2024. The new business clause is ‘to invest in shares, bonds, stocks, units of mutual
+ funds or any other securities or its related instruments, or otherwise in all types of real assets
+ and in such manner as may from time to time be determined by the Company and to hold, or sale
+ such real assets, shares, bonds, stocks, units of mutual funds or any other securities or its related
+ instruments, subject to the compliance with applicable laws, but in any event not to act as an
+ Investment Company or Non-banking Finance Company and Brokerage House and shall not invite
+ deposits from the public’.
+
+3. Stock Split (Subdivision of Shares):
+ As per the decision of the shareholders in the EOGM dated June 9, 2025, the sub division of the
+ shares of the Company under Section 85(1) of the Companies Act, 2017 has been carried out and
+ face value of each ordinary share of the Company has been changed from PKR 10/- to PKR 1/-.
+ with no change in the rights and privileges of the shares.
+
+
+ Annual Report – 2026 5
+----
+LSE FINANCIAL SERVICES LIMITED
+
+
+been followed in the preparation of these financial statements and any departure there from, if any,
+has been adequately disclosed. The system of Internal Control, being implemented in your Company
+is sound and has been effectively persisted throughout the year.
+
+Code of Corporate Governance:
+
+The requirements of the Code of Corporate Governance, as introduced by the Securities and Exchange
+Commission of Pakistan (SECP) and set out by the Pakistan Stock Exchange Limited in its Listing
+Rules, have been duly complied with. A statement to this effect is annexed to the report.
+
+The Board of Directors of your Company assures you that:
+
+ 1. The financial statements fairly present its state of affairs, the result of its operations, cash
+ flows, and changes in equity.
+ 2. Proper books of account have been maintained by your Company.
+ 3. Appropriate accounting policies have been consistently applied in the preparation of financial
+ statements, and accounting estimates are based on reasonable and prudent judgment.
+ 4. International Accounting Standards, as applicable in Pakistan, have been followed in the
+ preparation of financial statements, and any departure therefrom has been adequately
+ disclosed.
+ 5. The system of internal control is sound in design and has been effectively persisted
+ throughout the year.
+ 6. Keeping in view the financial position of your Company, there is no doubt upon its ability to
+ continue as a going concern.
+ 7. There has been no material departure from the best practices of corporate governance as
+ detailed in the listing regulations during the year under review.
+
+ESG Reporting:
+
+LSEFSL remained steadfast in its commitment to CSR and Environmental Management during the
+year. Our key focus areas included education, healthcare, and environmental protection. As a
+responsible corporate citizen, LSEFSL strives to make a positive impact on the communities we serve.
+We also remained dedicated to implementing best practices in Corporate Governance (CCG), ensuring
+transparency, accountability, and ethical business conduct. Thro/ugh these initiatives, we aim to
+create long-term value for our stakeholders and contribute to a sustainable future.
+
+Corporate Social Responsibility & Environmental Management and Objectives relating ESG Risks:
+
+The Company remained engaged during the year to undertake and oversee CSR and environmental
+management programs while ensuring its focused activities relating to education, healthcare, and
+protection of the environment. Accordingly, the Board of the Company stands behind these objectives
+while aligning with its commitment to create considerable value for all stakeholders and ensuring it
+qualifies as a responsible corporate citizen.
+
+Anti-Harassment:
+
+The Company maintains a comprehensive mechanism against workplace harassment with a zero-
+tolerance approach. This ensures that all employees, regardless of gender or position, work in a safe
+and respectful environment. Employees are encouraged to confidentially report grievances to the HR
+department for prompt and fair investigation.
+
+Gender Pay-Gap:
+
+The Company is committed to treating all employees with equality and fairness, ensuring no gender
+pay gap exists. Employee compensation is determined strictly on the basis of experience, seniority,
+responsibilities, and performance without any gender-based discrimination.
+
+ 1 Mean Gender Pay Gap 52.19%
+ 2 Median Gender Pay Gap 52.19%
+
+
+ Annual Report – 2026 7
+----
+LSE FINANCIAL SERVICES LIMITED
+
+
+
+
+Related Party Transactions:
+
+The Board of Directors approved all transactions executed with associated companies and related
+parties on an arm’s length basis in the normal course of business.
+
+Pattern of Shareholding:
+
+The pattern of shareholding of the Company as of June 30, 2026, is annexed to this report in
+accordance with the Code of Corporate Governance requirements.
+
+Financial Reporting:
+
+The Board Audit Committee reviewed, discussed, and recommended the draft Annual Financial
+Statements of the Company for Board approval. The Committee held discussions with the CFO, Head
+of Internal Audit (HIA), and External Auditors regarding key accounting policies, estimates, and
+judgments applied in preparing the financial statements.
+
+Acknowledgments:
+
+The Board acknowledges with appreciation the valuable guidance and cooperation received from the
+Securities and Exchange Commission of Pakistan (SECP), Pakistan Stock Exchange (PSX), and other
+regulatory authorities.
+
+Furthermore, we express our sincere gratitude to our shareholders for their continued trust and
+confidence, and commend the management and employees for their hard work and commitment
+toward the Company's progress.
+
+
+ For and on behalf of the Board of Directors of
+
+ LSE FINANCIAL SERVICES LIMITED
+
+
+
+
+ ________________________ ______________________
+ Chief Executive Officer Director
+
+
+ Date: October 02, 2026 Place: Lahore.
+
+
+
+
+ Annual Report – 2026 10
+----
+LSE FINANCIAL SERVICES LIMITED
+
+
+
+
+PATTERN OF SHAREHOLDING AS ON JUNE 30, 2026
+
+
+ Number of Shareholdings Total Number
+ Shareholders From To of Shares Held
+
+
+ 1743 1 - 100 37,192
+ 275 101 - 500 66,234
+ 58 501 - 1000 40,594
+ 66 1001 - 5000 153,666
+ 13 5001 - 10000 99,599
+ 3 10001 - 15000 38,556
+ 4 15001 - 20000 77,000
+ 2 20001 - 25000 43,620
+ 1 25001 - 30000 30,000
+ 3 30001 - 35000 102,316
+ 2 35001 - 40000 75,878
+ 4 45001 - 50000 195,350
+ 2 55001 - 60000 117,251
+ 1 120001 - 125000 120,856
+ 1 125001 - 130000 125,349
+ 1 140001 - 145000 140,035
+ 1 280001 - 285000 284,837
+ 1 420001 - 425000 423,054
+ 1 495001 - 500000 500,000
+ 1 545001 - 550000 545,779
+ 1 610001 - 615000 615,000
+ 1 1170001 - 1175000 1,174,204
+ 1 3145001 - 3150000 3,145,101
+ 1 5560001 - 5565000 5,563,905
+ 1 5615001 - 5620000 5,617,154
+ 1 7665001 - 7670000 7,667,470
+
+
+ 2189 27,000,000
+
+
+
+
+ Annual Report – 2026 17
+----
+LSE FINANCIAL SERVICES LIMITED
+
+
+
+
+Sr. Shares
+ Categories of Shareholders
+No. Held Percentage
+
+ Directors, Chief Executive Officer their Spouse(s)
+ 1
+ and Minor Children, if any. 5,708,860 21.14
+ Associated Companies, Undertakings and Related
+2
+ Parties 13,654,436 50.57
+3 Executives
+ - -
+4 NIT and ICP
+ 96 0.00
+ Banks Development Financial Institutions, Non
+5
+ Banking Financial Institutions 600 0.00
+
+6 Insurance Companies
+ 802 0.00
+7 Modarabas and Mutual Funds
+ 10 0.00
+ Joint Stock Companies
+ 808,432 2.99
+8 Others
+ 3,966 0.01
+9 General Public
+ 6,822,798 25.27
+
+ 27,000,000 100.00
+
+ Shareholders holding 10% Shares or more
+
+
+ LSE Venture Limited
+ 7,667,470 28.40
+ Mr. Aftab Ahmad
+ 5,708,855 21.14
+ Zahid Latif Khan Securities (Pvt) Ltd.
+ 5,563,905 20.61
+ Ms. Aslam Khaliq
+ 3,145,101 11.65
+
+
+
+
+ Annual Report – 2026 18
+----
+LSE FINANCIAL SERVICES LIMITED
+30 REMUNERATION OF CHIEF EXECUTIVE OFFICER, DIRECTORS AND EXECUTIVES
+The aggregate amount charged in these financial statements for the year for remuneration, including benefits to chief
+executive of the Company is as follows:
+Chief Executive Directors
+Officer
+sewwwenwnennnnennenn=----=-- Rupees in Thousands ------------------=---------
+Managerial remuneration - 399 - - 7,800 2,423
+Company’s contribution to the
+provident fund trust - 29 - - 473 215
+Housing and utilities - 220 - - 2,127 1,333
+Board meeting fee - - 1,475 1,900 - -
+: Others - 252 - : 1,766 960
+- 900 1,475 1,900 12,166 4,931
+Number of persons 1 1 6 6 3 3
+30.1 No remuneration was paid to the Chief Executive and Directors of the Company during the year. Meeting fee of
+Rs. 1.475 million (2025: Rs. 1.9 million) was paid to the directors.
+30.2 An executive is define as an employee, other than the chief executive officer and directors, whose basic salary
+exceeds Rs. 1.2 million in a financial year.
+31 NUMBER OF EMPLOYEES 2026 2025
+Total number of employees at the year end 5 1
+Average number of employees during the year 5 2
+| 32 SHARIAH COMPLIANT DISCLOSURES |
+The Company's assets, liabilities, revenue, income, etc. does not fall under Shariah compliant business and its banking :
+arrangements are under the conventional mode. Hence, Shariah compliant disclosures are not applicable. |
+|
+33. PROVIDENT FUND TRUST - RELATED PARTY |
+The LSE Group maintains the employes provident fund trust at group level for all its permanent employees being |
+employed by the group companies. All the necessary formalities as regards to the management of the fund and monthly |
+| contributions to the fund's bank account are being made by all the companies at regular intervals in accordance with |
+| Section 218 of the Companies Act, 2017 and Rules formed thereof.
+| 34 AUTHORIZATION FOR ISSUE |
+These financial statements have been authorized for issue by the Board of Directors of the Company in its meeting held on |
+Odober 02, 2026 |
+|
+| 35 GENERAL 3
+Comparative figures are re-arranged / reclassified, wherever necessary, to facilitate better comparison. However, no |
+material re-arrangement or reclassifications has been made in these financial statements. |
+Isto |
+:
+|
+|
+|
+|
+(| |
+\\ |
+Wy Sofi |
+\) s
+KX) < |
+CHIE eC VE\OFFICER CHIEF IAL OFFICER
+|
+----
+LSE FINANCIAL SERVICES LIMITED
+
+
+
+
+ NOTICE OF ANNUAL GENERAL MEETING (AGM)
+Notice is hereby given that the Company’s Annual General Meeting (AGM) for the year 2026, is
+scheduled to be held and conducted on Wed, October 28, 2026, at 09:40 a.m. at the registered office of
+the Company situated at The Exchange Hub, LSE Plaza, 19-Kashmir Egerton Road, Lahore, to transact
+the following business:
+
+ORDINARY BUSINESS
+
+1. To consider and adopt/confirm the minutes of the Extraordinary General Meeting of the Company
+ held on June 9, 2026.
+
+2. To consider, receive and adopt the Annual Audited Financial Statements of the Company for the
+ year ended June 30, 2026, together with the Directors’ and Auditors’ Reports thereon.
+
+
+
+
+ https://lse.com.pk/assets/downloads/financials/Annual/LSEFSL-
+ Annual-Report-2026.pdf
+
+
+
+
+3. To appoint External Auditors of the Company for the year ending June 30th, 2027, and to fix their
+ remuneration.
+
+SPECIAL BUSINESS
+
+4. To consider, approve, confirm and ratify (as the case may be), the following resolutions as special
+ resolutions, in terms of Section 199 of the Companies Act, 2017, and other applicable laws, for the
+ purposes of authorizing investments/acquisitions/financing/disposal in respect of the Company's
+ associated companies, including the specific disposal of 36% equity stake in DCCL:
+
+ • "RESOLVED THAT in accordance with Section 199 of the Companies Act, 2017, and other
+ applicable laws, the Company be and is hereby authorized, to make investments, acquire,
+ extend financing or dispose of any equity stake in its associated companies in the aggregate
+ amount not exceeding Pak Rupees Six Hundred Million (PKR 600,000,000/-), and as may be
+ determined by the management of the Company, and specified in the Statement of Material
+ Information under Section 134(3) accompanying this Notice.
+
+ • FURTHER RESOLVED THAT in addition to the above, the Company be and is hereby authorized
+ to dispose of any of its existing and future equity investments in capital market infrastructure
+ companies (whether existing, newly subscribed/acquired directly or acquired under a
+ Scheme of Arrangement) through an Offer for Sale (OFS) or PSX’s secondary market, and the
+ management of the Company, be and is hereby fully empowered and authorized to make a
+ decision for the timing, quantity and price of any such disposal of the Company’s investment(s)
+ as deemed fit.
+
+ • FURTHER RESOLVED THAT the Company be and is hereby authorized to sell its entire equity
+ investment in Digital Custodian Company Limited (DCCL) at a price to be negotiated by the
+ management of the Company.”
+
+5. To consider, approve, confirm and ratify (as the case may be), the following resolutions, as special
+ resolutions, with respect to related party transactions/arrangements conducted/to be conducted,
+ in terms of Sections 207 and / or 208 of the Companies Act, 2017 (to the extent applicable), with
+ or without any modification:
+
+
+
+ Annual Report – 2026 58
+----
+LSE FINANCIAL SERVICES LIMITED
+
+
+
+
+ • "RESOLVED THAT the transactions carried out by the Company with its Related Parties, during
+ the year ended June 30, 2026, as disclosed in the relevant note of the Audited Financial
+ Statements of the Company for the said period, be and are hereby ratified and confirmed.
+
+ • FURTHER RESOLVED THAT the Company be and is hereby authorized to enter into any
+ transaction/arrangement with its Related Parties from time to time, including but not limited
+ to the payment, reimbursement of the equity management fee, directors fee, membership
+ subscriptions and other shared/reimbursable expenses and charges, with its associated
+ companies/undertakings and the directors/management of the Company.
+
+ • FURTHER RESOLVED THAT the remuneration, emoluments, benefits and the expenditures
+ made by the Company in respect of the office/position of the Chief Executive Officer, for the
+ year ended June 30, 2026, be and are hereby approved, confirmed and ratified by the
+ members.
+
+ • FURTHER RESOLVED THAT the members hereby fully acknowledge that during the financial
+ year ending June 30, 2027, some or a majority of the Directors may be interested in some or
+ all of the aforesaid transactions/arrangements and that such transactions/arrangements
+ may also fall under Sections 207 and / or 208 of the Companies Act, 2017 (to the extent
+ applicable). Notwithstanding the same, the members hereby grant an advance authorization
+ and approval to the management of the Company to expense out the costs for such
+ transactions/arrangements from time to time subject to the subsequent review and
+ recommendation by the Board of Directors for the approval/ratification/confirmation thereof
+ by the members of the Company.
+
+ • FURTHER RESOLVED THAT the Related Party transactions/arrangements for the period
+ ending June 30, 2027, shall be deemed to have been approved by the members, and shall
+ subsequently be placed before the members in the next Annual General Meeting for
+ approval/ratification/confirmation."
+
+6. To grant approval of the enabling/implementing resolution for the special resolutions passed in
+ the AGM.
+
+This agenda, including the Statement of Material Information under Section 134(3) accompanying this
+Notice with respect to the ordinary and special business proposed to be passed at the AGM, is also
+being placed on the Company's website (http://www.lse.com.pk) for the information of the members.
+
+For and on behalf of LSE Financial Services Limited:
+
+
+
+
+Company Secretary:
+
+Muhammad Sajjad Hyder | Email: sajjad@lse.com.pk | Cell No: +92 321 4693229 |
+
+Dated: October 07, 2026
+
+
+
+
+ Annual Report – 2026 59
+----
+LSE FINANCIAL SERVICES LIMITED
+
+
+
+ unlisted securities,
+ justification thereof
+ (iii) Maximum number of Depends on the market conditions.
+ securities to be acquired
+ (iv) Number of securities and If the subscription is to be made against right shares, then the
+ percentage thereof held investment shall be made to maintain the required shareholding
+ before and after the percentage plus subscription for any unsubscribed portion.
+ proposed investment
+ (v) Current and preceding Not Applicable
+ twelve weeks’ weighted
+ average market price
+ where investment is
+ proposed to be made in
+ listed securities; and
+ (vi) Fair value determined in Break-up value benchmark shall be followed.
+ terms and sub-regulation
+ (1) of regulation 5 for
+ investments in unlisted
+ securities
+
+ (c) In case of Investments in the form of Loan and Advances and guarantees:
+ (i) Category wise number of Financing as short-term loan / advance not exceeding Rs. 600
+ investments million in any one or more associated companies in aggregate.
+ (ii) Average borrowing cost of the No borrowing obtained by LSEFSL
+ investing Company
+ (iii) Rate of interest, markup 6M KIBOR+1%
+ profit, fees or commission etc.
+ to be charged by investing
+ company
+ (iv) Particulars of collateral or No collateral in case subscription through the right shares.
+ security to be obtained in In case of financing, the assignment of receivables of the
+ relation to the proposed borrowing company.
+ investment
+ (v) If the investment carry No conversion option.
+ conversion features:
+ (vi) Repayment schedule and As and when the advance/loan shall be extended, a revised
+ terms and conditions of loans repayment schedule shall be agreed.
+ or advances to be given to the
+ associated company or
+ associated undertaking
+
+Agenda Item No. 5
+
+• In order to promote transparent business practices, the shareholders are to approve transactions
+ with the related parties from time-to-time and on case-to-case basis during a year. Accordingly,
+ these transactions are being placed before the shareholders in the meeting for their formal
+ ratification/confirmation.
+
+• Pursuant to clause 15 of the Listed Companies (Code of Corporate Governance) Regulations, 2019,
+ all related party transactions/arrangements have to be approved by the Board of Directors upon
+
+
+
+ Annual Report – 2026 65
+----
+LSE FINANCIAL SERVICES LIMITED
+
+
+ the recommendations of the Audit Committee on quarterly basis. The nature of relationships with
+ the related parties has been indicated in the relevant notes of the account.
+
+• All transactions with related parties required to be ratified have been disclosed in the notes to
+ the financial statements to the financial statements for the year ended June 30, 2026. The
+ Company is required to carry out the transactions under the authority of the shareholders’
+ resolution/approval. Except for the management of the company, all other directors are interested
+ in the relevant resolutions only to the extent of their office/shareholding and having their common
+ directorships in such related parties.
+
+• Similarly, the Company shall also be conducting transactions with its related parties during the
+ year ending on June 30, 2027. In order to promote transparent business practices, the
+ shareholders are required to authorize the management for expensing out the relevant
+ expenditure under a yearly budget with the authorization Board of Directors to approve
+ transactions with the related parties from time-to-time and on case-to-case basis for the year
+ ending on June 30, 2027. These budgetary transactions shall be deemed to have been approved
+ by the shareholders, with the condition that all such transactions must be placed before the
+ shareholders in the next AGM for their formal approval/ratification/confirmation.
+
+Agenda Item No. 6
+
+• This agenda is proposed to authorize the management to implement all proposed ordinary and
+ special resolutions after their adoption/approval by the shareholders.
+
+
+
+
+ Annual Report – 2026 66

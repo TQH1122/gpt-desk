@@ -1,0 +1,151 @@
+Label: N18-019
+Company: Husein Industries Limited
+Report year (YEAR): 2025
+
+Lease income is recognized on straight line basis and is accrued in accordance with terms of agreement.
+The credit term ordinarily ranges from 7 to 10 days.
+Dividend from investment at fair value through profit or loss are recorded when right to receive the same
+is established.
+Other income is recognized on the occurrence of related transactions.
+3.14 Foreign currency translation
+Transactions in foreign currency are translated into rupees at the rate of exchange prevailing at the date of
+transaction. Exchange gains and losses are included in income currently. All monetary assets and
+liabilities in foreign currencies are translated at the rates of exchange prevailing at reporting date.
+4 DETAILS OF RELATED PARTIES
+Followings are the names of those related parties with whom the Company has made transactions during the
+current financial year.
+Name of related parties % of holding Basis of relationship
+Abdul Aziz Jamal 21.15% Director
+Abdul Rashid Jamal 12.65% Director
+----
+17.1 As at June 30, 2023, the Company carried out revaluation of its free hold land by an independent valuer
+namely M/s. RBS Associates who determined the fair value of freehold land on the basis of market value
+amounting to Rs. 230.763 million resulting in revaluation surplus amounting to Rs. 47.336 million. The
+forced sale value of freehold land amounts to Rs. 184.610 million. As at June 30, 2018, the Company
+carried out revaluation of its free hold land by an independent valuer who determined the fair value of
+freehold land, amounting to Rs. 183.427 million resulting in revaluation surplus amounting to Rs. 25.502
+million. The Company carried out revaluation of its free hold land by an independent valuer namely M/s.
+Akbani and Javed Associates on March 04, 2011, who determined the fair value of free hold land on the
+basis of market value amounting to Rs. 157.925 million resulting in revaluation surplus amounting to Rs.
+152.133 million.
+
+17.2. The company carried out revaluation of its building on leasehold land by an independent valuer namely
+M/s. RBS Associates on July 1, 2022 who determined the fair value of building on leasehold land on the
+basis of market value amounting to Rs. 499.717 million resulting in revaluation surplus amounting to Rs.
+457.593 million. The forced sale value of building on leasehold land amounts to Rs. 399.774 million.
+
+2025 2024
+18 TRADE AND OTHER PAYABLES Note ---- (Rupees) ----
+
+Accrued liabilities 18.1 & 18.2 & 18.3 & 18.4 137,964,183 131,011,703
+Gratuity payable 18.5 21,342,827 19,276,914
+Security deposit against rent 21,518,826 25,257,465
+Workers' Welfare Fund Payable 18.6 3,349,663 1,988,697
+Advance against lease money - 480,617
+
+184,175,499 178,015,396
+
+18.1 Includes Rs. 124.969 (2024: Rs. 124.969) million prudently recorded by the Company against liability of
+Sui Southern Gas Company Limited (SSGC). In year 2012, the Company filed a case in the Honorable
+
+District and Session Court Malir Karachi against SSGC praying that no amount of the liability is payable
+against the initial claim of 17.6 million. The case is pending for adjudication in the Honorable Court till
+the date of these financial statements. In the mean time, SSGC continued to charge minimum gas levy and
+mark-up on outstanding amount including mark-up which aggregated to Rs. 163.023 (2024: Rs. 163.023)
+million as at reporting date. The management is confident, based on opinion of its legal advisor's and the
+fact that mark-up on mark-up is illegal, that the Company is likely to succeed in waiving of the aforesaid
+additional charges. Accordingly, the Company has not recorded liability of Rs. 38.054 (2024: Rs. 38.054)
+million in these financial statements.
+
+18.2 Includes director's (related party) and executive's remuneration payable amounting to Rs. 0.4 (2024: Rs.
+0.40) million and Rs. 0.4 (2024: Rs. 0.2) million respectively.
+
+18.3 Includes Rs. 3.340 (2024: 3.340) million recorded by the company against water bill of year 2016 raised
+by Karachi Water and Sewerage Board (KWSB). Later, KWSB has also billed late payment surcharge
+from 2016 till 2020 amounting in total to Rs. 5.533 million. The provision for late payment surcharge has
+not been recorded by the Company as currently the matter is under negotiation with the authorities and
+the management is confident that the matter will be resolved amicably and these late payment surcharges
+will be waived by the KWSB.
+
+18.4 Includes Rs. 4.825 million recognized by the Company in respect of recovery claims of fair rent, together
+with mark-up at the rate of 12% per annum thereon, filed under Suit No. 529/2005 before the Honourable
+District Court by Jubilee Insurance Company Limited, for the period from May 1998 until the date of
+vacation of the premises at Jubilee Insurance House, Karachi in April 2001. According to the opinion of
+the independent legal advisor the prospects of a favorable decision on principal claim amount is unlikely.
+During the year, the management has entered into negotiations with the plantiff regarding the payments
+of principal claim and waiver of markup. Subsequent to the year end, the out of court settlement is
+finalized and the Company has only paid the principal amount of 4.825 million as final settlement.
+----
+18.5 Represents payable to employees in respect of gratuity scheme reclassified from deferred liabilities
+because the Company had decided to discontinue its gratuity scheme as the total strength of employees,
+by law, do not qualify for entitlement of any retirement benefits. The Company continued to record the
+provision for interest at the rate of 12.5% on outstanding liability.
+
+2025 2024
+Note ---- (Rupees) ----
+Movement in gratuity payable
+Opening 19,276,914 17,377,170
+Paid during the year (343,703) (272,400)
+Interest charged during the year 27 2,409,616 2,172,144
+Closing 21,342,827 19,276,914
+18.6 Workers' Welfare Fund Payable (WWF)
+Opening balance 1,988,697 -
+Markup on unpaid WWF 28 149,152 -
+Provision made during the year 29 1,211,814 1,988,697
+Closing balance 3,349,663 1,988,697
+19 CONTRACT LIABILITIES
+Unsecured
+Advance from allottees 19.1 - 60,270,177
+19.1 Movement details of contract liabilities
+Opening contract liabilities 60,270,177 243,780,625
+Revenue recognised during the year 25 (60,270,177) (183,510,448)
+Closing contract liabilities 19,2 - 60,270,177
+19.2 Represents liabilities against contract with customers / allottees for sale of open plots / sites. Revenue of
+Rs, 60.27 (2024: Rs. 183.51) million recognized during the year is adjusted against advance from
+allottees.
+2025 2024
+20 SHORT TERM BORROWINGS Note ---- (Rupees) - - --
+Unsecured
+- from related parties
+Loan from directors 20.1 & 20.2 256,811,600 260,811,600
+Loan from shareholder 20.3 15,623,890 15,623,890
+272,435,490 276,435,490
+20.1 Movement in loan from directors
+Opening balance 260,811,600 260,811,600
+Paid during the year (4,000,000) -
+Closing balance 256,811,600 260,811,600
+20.2 Represents loans obtained from directors (related parties) of the Company. These loans are repayable on
+demand and carries markup chargeable at the rate of 6 months KIBOR + 1%.
+----
+HUSEIN INDUSTRIES LIMITED
+PATTERN OF SHAREHOLDING
+AS AT JUNE 30, 2025
+522 1 100 13,708
+281 101 500 74,204
+72 501 1,000 53,400
+83 1,001 5,000 186,268
+19 5,001 10,000 131,796
+5 10,001 15,000 56,730
+5 15,001 20,000 92,010
+3 20,001 25,000 66,540
+1 30,001 35,000 33,116
+2 40,001 45,000 87,173
+1 45,001 50,000 50,000
+2 50,001 55,000 101,499
+3 55,001 60,000 172,089
+5 60,001 65,000 309,199
+2 70,001 75,000 142,686
+1 75,001 80,000 75,824
+1 80,001 85,000 81,000
+2 85,001 90,000 171,776
+1 100,001 105,000 102,831
+1 150,001 155,000 154,489
+1 160,001 165,000 161,638
+1 240,001 245,000 243,424
+1 380,001 385,000 381,331
+1 900,001 905,000 901,880
+1 1,000,001 1,005,000 1,004,205
+1 1,340,001 1,345,000 1,343,879
+1 2,185,001 2,190,000 2,185,964
+1 2,245,001 2,250,000 2,247,193
+1020 10,625,852

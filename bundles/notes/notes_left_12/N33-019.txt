@@ -1,0 +1,752 @@
+Label: N33-019
+Company: Burshane LPG (Pakistan) Limited
+Report year (YEAR): 2025
+
+created. Being aggrieved, the Company again preferred an Company always belief that the only way to sustainable
+appeal before ATIR-I, that is currently pending. development is through a strong commitment to HSSE in all
+ areas of our business.
+FUTURE OUTLOOK AND GOING CONCERN
+ASSUMPTION STATEMENT OF COMPLIANCE WITH CODE OF
+ CORPORATE GOVERNANCE
+LPG industry in Pakistan is poised for continued growth,
+anchored by the country’s shift toward alternative energy The Company has fully complied with requirements of the
+sources amid declining domestic natural gas reserves. Listed Companies (Code of Corporate Governance)
+Demand is expected to rise steadily across residential, Regulations, 2019. A Statement of Compliance is provided
+commercial, and transport sectors, with projections under the relevant section of the report.
+indicating a potential market size exceeding 3.5 million Following are the statements on corporate and financial
+metric tons annually within the next three years. Policy shifts reporting framework:
+encouraging cleaner fuel adoption, coupled with
+infrastructure expansion and investment in secure • The financial statements prepared by the management
+distribution channels, may contribute positively to market of the Company present its state of affair fairly, the
+formalization and regulatory compliance. The anticipated result of its operations, cash flows and changes in
+entry of larger players, enhanced quality assurance equity.
+protocols, and adoption of advanced logistics technology are
+ • Proper books of accounts of the Company have been
+likely to improve supply chain reliability and safety
+ maintained.
+outcomes. While pricing volatility and import dependence
+remain areas of concern, government-led initiatives aimed at • Appropriate accounting policies have been
+revising the LPG Distribution Policy and incentivizing consistently applied in preparation of financial
+localized storage and filling infrastructure could pave the statements and accounting estimates are based on
+way for long-term stability. reasonable and prudent judgment.
+ • International Financial Reporting Standards, as
+ applicable in Pakistan, have been followed in
+Based on current industry trends, regulatory momentum, and
+ preparation of financial statements and any departure,
+the company’s operational resilience, the Directors are
+ if any, therefrom has been adequately disclosed and
+confident in the continued viability of the LPG sector and,
+ explained.
+by extension, the company’s ability to remain a going
+concern. Despite external pressures including exchange rate • The system of internal controls is sound in design and
+fluctuations, inflationary impacts, and logistical disruptions, has been effectively implemented and monitored.
+the industry retains strong fundamentals supported by • There are no significant doubts upon the Company’s
+consistent demand, favorable environmental credentials, and ability to continue as a going concern.
+growing public acceptance of LPG as a safe and efficient • There are no material departures from the best
+energy alternative. The company’s strategic positioning, practices of corporate governance, as detailed in the
+compliance-focused business model, and ongoing listing regulations except as disclosed in the Statement
+investment in infrastructure and workforce development of Compliance with the Code of Corporate
+underscore its preparedness to adapt to evolving market Governance.
+conditions. Accordingly, the financial statements have been • No trades in the shares of the Company were carried
+prepared on a going concern basis, reflecting management’s out by the Directors, CEO, CFO & Company
+assessment of sustained operational capacity and long-term Secretary and their spouses and minor children, with
+profitability. the exception of Mr. Amir Aziz, acquired qualifying
+ shares solely to fulfill the eligibility criteria for
+HEALTH, SAFETY, SECURITY AND directorship in accordance with the Articles of
+ENVIRONMENT (HSSE) Association of the Company.
+ • All the directors on the Board, have acquired the
+They ensure that all HSSE policies are properly observed by Directors' Training Program (DTP) certification.
+providing support and resources for actions taken to operate
+safely and to protect health, environment and to exert a RISK AND UNCERTAINITES
+positive influence on the HSSE management of contractors
+as they play a major role in achieving a high level of HSSE During the year, the LPG market witnessed a notable
+performance. This is evident by the fact that the period under contraction driven by multifaceted challenges across global
+review is without any Lost Time Injury (LTI). As a and domestic fronts. International price volatility,
+responsible cooperate citizen, we at Burshane always belief influenced by fluctuations in crude benchmarks and foreign
+that the only way to sustainable development is through a exchange rates, adversely affected import parity and
+strong commitment to HSSE in all areas of our business. In consumer affordability. Supply chain inefficiencies,
+Burshane, HSSE is managed as the most critical business including logistical constraints and inconsistent regulatory
+activity. The Management at Burshane demonstrates strong, enforcement, further impeded market stability. These factors
+visible leadership and committed by allocating sufficient collectively contributed to a subdued operating
+resources to operate and maintain HSSE Management environment, prompting a strategic reassessment of
+System and lead by example in their personal actions and distribution models, cost structures, and long-term
+behaviors. positioning within the energy landscape.
+
+CORPORATE SOCIAL RESPONSIBILITY (CSR) RISK MITIGATION
+
+They ensure that all HSSE policies are properly observed by The Board of Directors, along with the Board’s Audit
+providing support and resources for actions taken to operate Committee, oversees the Company’s operations and
+safely and to protect health, environment and to exert a f
+----
+UNCONSOLIDATED STATEMENT OF FINANCIAL POSITION
+AS AT JUNE 30, 2025
+ Opening
+ balance as at
+ 2025 2024 July 01, 2023
+ Note --------- (Rupees in '000) ---------
+ASSETS (Restated) (Restated)
+ NON-CURRENT ASSETS
+ Property, plant and equipment 8 877,384 816,745 817,215
+ Intangible assets 9 36,184 46,214 56,316
+ Long-
+ a 10 50,000 50,000 50,000
+ Long-term deposits 3,174 3,174 3,174
+ 966,742 916,133 926,705
+ CURRENT ASSETS
+ Stores and spares 11 9,172 6,038 4,321
+ Stock-in-trade 12 18,150 8,197 26,348
+ Trade debts 13 40,508 76,722 101,847
+ Loans and advances 14 34,507 19,746 36,170
+ Deposits, prepayments and other receivables 15 32,025 29,509 43,529
+ Taxation - net 16 165,562 162,412 152,637
+ Cash and bank balances 17 34,965 3,615 20,154
+ 334,889 306,239 385,006
+TOTAL ASSETS 1,301,631 1,222,372 1,311,711
+EQUITY AND LIABILITIES
+ SHARE CAPITAL AND RESERVES
+ Authorized share capital 18 900,000 900,000 900,000
+ Issued, subscribed and paid-up capital 19 224,888 224,888 224,888
+ Capital reserves
+ Revaluation surplus of property 20 178,789 67,577 67,577
+ Other reserves 20 65,651 65,651 65,651
+ Revenue reserve 21 (111,761) (141,283) (67,606)
+ 357,567 216,833 290,510
+ NON-CURRENT LIABILITIES
+ Long-term loan 22 - 68,710 91,729
+ Lease liabilities 23 16,180 23,364 15,889
+ Deferred taxation - net 24 - - 2,660
+ Cylinder and regulator deposits 25 355,583 478,068 479,457
+ 371,763 570,142 589,735
+ CURRENT LIABILITIES
+ Loan from a subsidiary company 26 50,000 50,000 50,000
+ Trade and other payables 27 37,788 64,795 103,715
+ Short-term loan 28 67,333 13,388 -
+ Short-term borrowings 29 154,000 154,000 153,701
+ Unclaimed dividends 30 83,050 83,050 83,050
+ Accrued mark-up 31 70,648 26,953 11,886
+ Current portion of long-term loan 22 97,875 33,165 24,948
+ Current portion of lease liabilities 23 11,607 10,046 4,166
+ 572,301 435,397 431,466
+TOTAL EQUITY AND LIABILITIES 1,301,631 1,222,372 1,311,711
+CONTINGENCIES AND COMMITMENTS 32
+
+The annexed notes from 1 to 57 form an integral part of these financial statements.
+
+
+
+
+DIRECTOR CHIEF EXECUTIVE OFFICER CHIEF FINANCIAL OFFICER
+
+
+
+
+ ANNUAL REPORT 2025 47
+ 59
+----
+2025 2024
+ Note --------- (Rupees in '000) ---------
+8.2 The depreciation charge for the year has
+ been allocated as follows:
+
+ Cost of sales 34 6,680 7,243
+ Administrative expenses 35 12,198 11,196
+ Distribution and marketing expenses 36 33,078 33,774
+ 51,956 52,213
+
+8.3 These are in custody of distributors / customers owing to the nature of business of the
+ Company. The particulars of these assets have not been disclosed due to a large number of
+ customers.
+
+8.4 The Company possess leasehold lands in Karachi of measuring 5.875 acres. However, the
+ legal title is in the name of H.A.K.S Trading (Private) Limited (HTPL), the former Holding
+ Company. The Company is in the process of transferring the legal title in their name.
+
+8.5 The Company’s freehold land and leasehold land was revalued on June 30, 2025 by M/s.
+ ICEM ES (Private) Limited and on June 14, 2022 by M/s. Luckyhiya Associates (Private)
+ Limited, an independent valuer, on the basis of their professional assessment of present market
+ value for similar sized plots in the near vicinity of land. The revaluation has resulted in surplus
+ for freehold and leasehold land amounting to Rs. 111.21 million and Rs. Nil million
+ respectively.
+
+8.6 Had the revaluation not been carried out, the carrying value of freehold land and leasehold
+ land would have been Rs. 5.62 million (2024: Rs. 5.62 million) and Rs. 512.89 million (2024:
+ Rs. 512.89 million), respectively.
+
+8.7 The forced sales value as per the revaluation report as of June 30, 2025 and June 14, 2022 is as
+ follows:
+ 2025 2024
+ Class of asset (Rupees in '000)
+
+ Freehold 16,800 16,800
+ Leasehold land 680,500 569,288
+
+ Particulars of immovable assets of the Company are as follows:
+
+ Particulars Usage of property Covered Area
+ (Square feet)
+ Freehold For future business expansion Chak No. 245, Near Railway
+ Station, Abbaspur, Faisalabad 104,544
+
+
+
+
+ ANNUAL REPORT 2025 47
+ 79
+----
+Particulars Usage of property Covered Area
+ (Square feet)
+ Leasehold For future business expansion Commercial - cum- Residential
+ Land Deh Okewari, Shahrah - e -
+ Faisal Survey # 47/1 107,811
+ Leasehold For future business expansion Commercial - cum- Residential
+ Land Deh Okewari, Shahrah - e -
+ Faisal Survey # 47/2 107,811
+ Leasehold For future business expansion Commercial - cum- Residential
+ Land Deh Okewari, Shahrah - e -
+ Faisal Survey # 74 40,293
+ Building on Plant site Plot No. 70, Sector 7-D,Korangi
+ leasehold Filling Plant-1, Adjacent to
+ Pakistan Refinery Limited,
+ Korangi Creek, Karachi
+ 9,710
+ Leasehold Plant site LPG Storage & Filling Plant,
+ Near Railway Station,
+ Abbaspur, Faisalabad 6,380
+
+9 INTANGIBLE ASSETS
+ Net
+ Cost Accumulated Amortisation Book
+ As at As at As at Charge for As at As at Rate of
+ Additions Disposals Reversal
+ July 01, June 30, July 01, the year (note June 30, June 30, amortisatio
+ --------------------------------------------------------- (Rupees in '000) ------------------------------------------ n
+ Goodwill (note 52) - - - - - - - - - Nil
+ Computer software 4,272 - - 4,272 4,272 - - 4,272 - 20%
+ Rights under
+ Supply contracts (notes 9.2) 50,150 - - 50,150 12,536 10,030 - 22,566 27,584 20%
+ Trademarks (note 9.3) 8,600 - - 8,600 - - - - 8,600 Nil
+ 2025 63,022 - - 63,022 16,808 10,030 - 26,838 36,184
+
+ Net
+ Cost Accumulated Amortisation Book
+ As at As at As at Charge for As at As at Rate of
+ Additions Disposals Reversal
+ July 01, June 30, July 01, the year (note June 30, June 30, amortisatio
+ --------------------------------------------------------- (Rupees in '000) ------------------------------------------ n
+ Goodwill (note 52) - - - - - - - - - Nil
+ Computer software 4,272 - - 4,272 4,200 72 - 4,272 - 20%
+ Rights under
+ Supply contracts (notes 9.2) 50,150 - - 50,150 2,506 10,030 - 12,536 37,614 20%
+ Trademarks (note 9.3) 8,600 - - 8,600 - - - 8,600 Nil
+ 2024 as restated 63,022 - - 63,022 6,706 10,102 - 16,808 46,214
+
+
+
+
+9.1 At June 30, 2025, the cost of fully amortized intangible assets are Rs. 4.27 million (2024: Rs.
+ 4.27 million).
+
+9.2 The Company participated in a tender offer by Oil & Gas Development Company Limited
+ (OGDCL) in respect of purchase of LPG from Kunnar Pasaki Deep - Tando Allahyar Gas
+ Field District Hyderabad. On successful submission of the highest signature bonus bid of Rs.
+ 50.15 million, the Company has been allotted one lot of LPG of five metric tons per day for
+ five years from the Kunnar Pasaki Deep - Tando Allahyar.
+
+
+
+
+80 ANNUAL REPORT 2025
+----
+2025 2024
+ Note --------- (Rupees in '000) ---------
+
+15.2 Other receivables
+
+ OPI Gas (Private) Limited 15.3 3,642 3,642
+ Burshane Petroleum (Private) Limited 15.4 9,000 9,000
+ Others 14.5&14.6 14,244 12,205
+ 26,886 24,847
+ Credit loss allowance (5,105) (5,105)
+ 21,781 19,742
+
+15.3 This represents receivable against reimbursement of expenses incurred for rebranding
+ activities, which has not been acknowledged by the counter party, thus fully provided.
+
+15.4 This represents amount receivable from Burshane Petroleum (Private) Limited (formerly
+ Darian International (Private) Limited), an associate company, amounting to Rs. 9 million
+ (2024: Rs. 9 million), as consideration against use of the Company's name under an
+ arrangement entered in the year 2016.
+
+15.5 This includes receivable against cylinder deposits of Rs. 3.10 million (2024: Rs. 3.72 million).
+
+
+15.6 This includes receivable from Burshane Auto Gas (Private) Limited, a subsidiary, amounting
+ to Rs. 1.07 million (2024: Rs. 0.82 million).
+
+15.6.1 The maximum aggregate amount outstanding at the end of any month are as follows:
+
+ Other related party
+ Burshane LPG (Pakistan) Limited Provident Fund 392 760
+ Subsidiary Company
+ Burshane Autogas (Private) Limited 1,068 821
+ Associated Company
+ Burshane Petroleum (Private) Limited 9,000 9,000
+ 10,460 10,581
+
+15.6.2 The ageing analysis of receivable balances due from a subsidiary, an associate company and
+ other related party are as follows:
+
+ More than 6 months - -
+ More than 12 months 9,000 9,000
+ 9,000 9,000
+
+
+
+
+ ANNUAL REPORT 2025 47
+ 83
+----
+- residential / commercial land bearing No. 74 measuring 37 Ghuntas situated at Deh
+ Okewari, Shahra-e-Faisal, Karachi valuation conducted by Luckyhiya Associates (Pvt).
+ Ltd having market value of Rs. 89.63 million and forced sales value amounting to Rs.
+ 71.71 million dated June 30, 2020;
+ - residential / commercial land bearing No. 47 measuring 2 Acre and 19 Ghuntas situated at
+ Deh Okewari, Shahra-e-Faisal, Karachi valuation conducted by Luckyhiya Associates
+ (Pvt). Ltd having market value of Rs. 239.83 million and forced sales value amounting to
+ Rs. 191.86 million dated June 30, 2020;
+ - personal guarantee of CEO of the Company;
+ - undertaking for routing all sales through Company's account with NBP cash management
+ system;
+ - assignment of long term deposits lying with various refineries (on best efforts);
+ - replacement of 16,834,434 shares of HAKS Trading (Pvt). Ltd (held by NBP) with shares
+ of Burshane LPG (Pakistan) Limited to be completed in three months under the
+ supervision / guidance of NBP legal division as a result of name change of the
+ organization. Further, after the conversion of said shares, shares of Burshane LPG
+ (Pakistan) Limited to be held with NBP.
+
+ There are certain other terms and conditions attached in the aforementioned letter dated June
+ 27, 2024 in respect of restructuring / rehabilitation of loan which the Company have to comply
+ with, some of which are mentioned below:
+
+ - Adjusted Debt to EBITDA not to exceed 4 times.
+ - Debt Service Coverage Ratio not to fall below 1.1.
+ - Sponsors (Guarantor/Director) commitment in the form of undertaking for provision of
+ supporting cash flows for running the operations of the Company.
+ - NBP’s prior approval to be obtained for the payment of unclaimed dividend amount to the
+ sponsoring directors.
+
+ 2025 2024
+ Note --------- (Rupees in '000) ---------
+23 LEASE LIABILITIES
+
+ Balance as at July 01 23.1 33,410 20,055
+ Addition - 19,187
+ Interest expense 6,706 7,046
+ 40,116 46,288
+ Payments made during the year (12,329) (12,878)
+ 27,787 33,410
+ Current portion of lease liabilities (11,607) (10,046)
+ Balance as at June 30 16,180 23,364
+
+23.1 For determining, lease liabilities, the Company discounted lease payments using its
+ incremental borrowing rate 24.66% per annum (2024: 28.48% per annum).
+
+
+
+
+ ANNUAL REPORT 2025 47
+ 87
+----
+2025 2024
+ Note --------- (Rupees in '000) ---------
+27 TRADE AND OTHER PAYABLES
+
+ Creditors 1,179 14,145
+ Accrued liabilities 3,831 2,987
+ Advances from distributors / customers - unsecured - 17,704
+ Workers' Welfare Fund 3,750 3,017
+ Workers' Profit Participation Fund 1,833 -
+ Withholding tax payable 4,534 5,487
+ Sales tax payable 11,888 2,590
+ Others 10,773 18,865
+ 37,788 64,795
+28 SHORT-TERM LOAN
+
+ Related party - unsecured
+ Loan from Burshane Petroleum (Private)
+ Limited 28.1 58,000 -
+ Loan from Director 28.1 9,333 13,388
+ 67,333 13,388
+
+28.1 The loan was obtained from Burshane Petroleum (Private) Limited and Director amounting to
+ Rs. 590.50 million (2024: Rs. 31.50 million) and Rs. 14.80 million (2024: 97.32 million) for
+ purchase of LPG. During the reporting period, loan amounting to Rs. 551.35 million (2024:
+ Rs. 106.91 million) was repaid and Rs. Nil million (2024: 8.51 million) was adjusted against
+ the sale of vehicle during the year. Loan carries rate of return of KIBOR + 2%.
+
+
+
+29 SHORT-TERM BORROWINGS
+
+ The Company has an arrangement for running finance facility under mark-up arrangement
+ from National Bank of Pakistan ( NBP) amounting to Rs. 154 million along with an import LC
+ sight. The rate of mark-up on running finance facility is 3 months KIBOR + 1.75% per annum.
+ The arrangements are secured by way of mortgage on leasehold land and charge on the
+ Company’s present and future current and fixed assets as well as personal guarantee of Chief
+ Executive of the Company.
+
+30 UNCLAIMED DIVIDENDS
+
+ Opening balance 83,050 83,050
+ Dividend paid during the year - -
+ Closing balance 83,050 83,050
+
+30.1 These includes an amount of Rs. 59.08 million payable to the directors of the Company (2024:
+ Rs. 59.08 million). However, NBP’s prior approval to be obtained for the payment of
+ unclaimed dividend amount to the sponsoring directors as disclosed in note 22.
+
+
+
+
+ ANNUAL REPORT 2025 47
+ 89
+----
+2025 2024
+ Note --------- (Rupees in '000) ---------
+31 ACCRUED MARK-UP
+
+ Mark-up accrued on:
+ Short-term loan 31.1 11,334 2,657
+ Long-term loan 15,291 6,319
+ Short-term borrowings 44,023 17,977
+ 70,648 26,953
+31.1 This includes accrued mark-up payable to Director.
+
+32 CONTINGENCIES AND COMMITMENTS
+
+32.1 Contingencies
+
+32.1.1 The Special Sales Tax Reference Application (STRA) has been filed by the Commissioner
+ Inland Revenue, Zone-IV, Large Taxpayers Unit Karachi in the High Court of Sindh at
+ Karachi on December 18, 2019. During the year ended June 30, 2018, tax authorities issued
+ Order dated May 25, 2018 and charged sales tax under section 8B of Sales Tax Act, 1990,
+ raising sales tax demand and imposing penalties aggregating to Rs. 133.11 million and also
+ default surcharge for tax periods from July 2014 to March 2018. Against the said Order, the
+ Company filed appeal before Commissioner (Appeals–I), Karachi who vide Order dated July
+ 03, 2018 vacated the whole principal amount of sales tax of Rs. 65.57 million and reduced the
+ imposition of penalties from Rs. 67.54 million to Rs. 0.50 million only. However, the liability
+ on account of default surcharge was maintained.
+
+ The Order of the Commissioner (Appeal) was challenged before the Hon’ble Appellate
+ Tribunal Inland Revenue, Karachi who vide Order dated August 28, 2019 reduced the
+ substantial amount of default surcharge to Rs. 1.34 million and maintained the amount of
+ penalty Rs. 0.50 million. The Company has paid the reduced amount of default surcharge and
+ penalty without pursuing the matter before the High Court.
+
+32.1.2 On July 31, 2015, the Company received a show cause notice under the Punjab Rented
+ Premises Act, 2009, from the landlords of a leased property comprising approximately 51
+ Kanals and 03 Marlas, situated in Square No. 94, Killa Nos. 1–7, Tehsil Faisalabad, near
+ Abbaspur Railway Station. The Company utilizes this premises for its LPG storage and filling
+ operations.
+
+ Subsequently, the landlords filed an ejectment petition before the learned Rent Tribunal,
+ Faisalabad. The petition was adjudicated in favor of the Company. However, the landlords
+ have challenged the decision through an appeal before the learned Additional District and
+ Sessions Judge, Faisalabad. In parallel, the Company has preferred a Civil Petition before the
+ Honourable Supreme Court of Pakistan.
+
+
+
+
+90 ANNUAL REPORT 2025
+----
+41.1 The numerical reconciliation between average tax rate and the applicable tax rate has not been
+ presented during the year in these unconsolidated financial statements as the total tax liability
+ of the Company during the year is covered under section 113 Minimum Tax of ITO, 2001 as it
+ is a higher of Corporate rate tax and Alternate Corporate Tax.
+
+ 2025 2024
+ Note --------- (Rupees in '000) ---------
+
+42 EARNINGS / (LOSS) PER SHARE - BASIC AND
+
+ Profit / (loss) for the year after taxation 29,522 (73,677)
+
+ --------- (Number in '000) ---------
+ Weighted average number of ordinary
+ shares outstanding 22,489 22,489
+
+ ----------- (Rupees) -----------
+
+ Earnings / (loss) per share - basic and diluted 1.31 (3.28)
+
+43 REMUNERATION OF CHIEF EXECUTIVE, DIRECTORS AND EXECUTIVES
+
+ The aggregate amounts charged in these unconsolidated financial statements for
+ remunerations, including all benefits to Chief Executive, Directors and Executives of the
+ Company were as follows:
+
+ 2025 2024
+ Chief Chief
+ Directors Executives Total Directors Executives Total
+ Executive Executive
+ (Rupees in '000) (Rupees in '000)
+
+ Managerial remuneration - 6,595 13,030 19,625 27,099 10,587 19,337 57,023
+ Meeting fees 50 650 1,300 2,000 50 250 650 950
+ Bonus - 550 1,089 1,639 2,252 882 1,589 4,723
+ Retirement benefits - 149 884 1,033 1,800 - 1,328 3,128
+ Travelling and conveyance - - 28 28 - - 39 39
+ Medical allowance - 292 695 987 - 100 808 908
+ Total 50 8,236 17,026 25,312 31,201 11,819 23,751 66,771
+ Number of persons 1 2 7 10 1 1 9 11
+
+
+
+
+43.1 In addition, the Chief Executive, the Directors and certain Executives were also provided with
+ free use of the Company's maintained cars.
+
+43.2 Fee amounting to Rs. 2.85 million (2024: Rs. 2.15 million) was paid to six (2024: nine) non-
+ executive directors for attending Board meetings during the year.
+
+
+
+
+ ANNUAL REPORT 2025 47
+ 97
+----
+44 RETIREMENT AND OTHER SERVICE BENEFITS
+
+44.1 Provident Fund
+
+ The following information is based upon the latest audited financial statements of the
+ provident fund as at June 30, 2025 and June 30, 2024:
+
+ 2025 2024
+ --------- (Rupees in '000) ---------
+
+ Size of the fund - total assets 3,027 10,053
+ Fair value of investments 2,925 9,899
+ Cost of investments 2,924 9,885
+ Percentage of investments 96.60% 98.33%
+
+ 2025 2024
+ Rupees Rupees
+ % %
+ in '000 in '000
+
+ Bank deposits 2,646 90 6,301 64
+ Mutual funds 279 10 3,598 36
+ 2,925 9,899
+
+
+
+
+98 ANNUAL REPORT 2025
+----
+CONSOLIDATED STATEMENT OF FINANCIAL POSITION
+AS AT JUNE 30, 2025
+ Opening
+ balance as at
+ 2025 2024 July 01, 2023
+ Note --------- (Rupees in '000) ---------
+ASSETS (Restated) (Restated)
+ NON-CURRENT ASSETS
+ Property, plant and equipment 8 877,384 816,745 817,215
+ Intangible assets 9 36,184 46,214 56,316
+ Long-term deposits 3,174 3,174 3,174
+ 916,742 866,133 876,705
+ CURRENT ASSETS
+ Stores and spares 10 9,172 6,038 4,321
+ Stock-in-trade 11 18,150 8,197 26,348
+ Trade debts 12 40,508 76,722 101,847
+ Loans and advances 13 34,507 19,746 36,170
+ Deposits, prepayments and other receivables 14 30,963 28,696 42,933
+ Taxation - net 15 165,709 162,520 152,705
+ Cash and bank balances 16 35,830 4,407 20,853
+ 334,839 306,326 385,177
+TOTAL ASSETS 1,251,581 1,172,459 1,261,882
+EQUITY AND LIABILITIES
+ SHARE CAPITAL AND RESERVES
+ Authorized share capital 17 900,000 900,000 900,000
+ Issued, subscribed and paid-up capital 18 224,888 224,888 224,888
+ Capital reserves
+ Revaluation surplus of property 19 178,789 67,577 67,577
+ Other reserves 19 65,657 65,657 65,657
+ Revenue reserve 20 (111,817) (141,445) (67,633)
+ 357,517 216,677 290,489
+ NON-CURRENT LIABILITIES
+ Long-term loan 21 - 68,710 91,729
+ Lease liabilities 22 16,180 23,364 15,889
+ Deferred taxation - net 23 - - 2,660
+ Cylinder and regulator deposits 24 355,583 478,068 479,457
+ 371,763 570,142 589,735
+ CURRENT LIABILITIES
+ Trade and other payables 25 37,788 65,038 103,907
+ Short-term loan 26 67,333 13,388 -
+ Short-term borrowings 27 154,000 154,000 153,701
+ Unclaimed dividends 28 83,050 83,050 83,050
+ Accrued mark-up 29 70,648 26,953 11,886
+ Current portion of long-term loan 21 97,875 33,165 24,948
+ Current portion of lease liabilities 22 11,607 10,046 4,166
+ 522,301 385,640 381,658
+TOTAL EQUITY AND LIABILITIES 1,251,581 1,172,459 1,261,882
+CONTINGENCIES AND COMMITMENTS 30
+
+The annexed notes from 1 to 55 form an integral part of these financial statements.
+
+
+
+
+DIRECTOR CHIEF EXECUTIVE OFFICER CHIEF FINANCIAL OFFICER
+
+
+
+
+ ANNUAL REPORT 2025 47
+ 119
+----
+2025 2024
+ Note --------- (Rupees in '000) ---------
+
+28 UNCLAIMED DIVIDENDS
+
+ Opening balance 83,050 83,050
+ Dividend paid during the year - -
+ Closing balance 83,050 83,050
+
+28.1 These includes an amount of Rs. 59.08 million payable to the directors of the Holding
+ Company (2024: Rs. 59.08 million). However, NBP’s prior approval to be obtained for the
+ payment of unclaimed dividend amount to the sponsoring directors as disclosed in note 20.
+
+29 ACCRUED MARK-UP
+
+ Mark-up accrued on:
+ Short-term loan 29.1 11,334 2,657
+ Long-term loan 15,291 6,319
+ Short-term borrowings 44,023 17,977
+ 70,648 26,953
+
+29.1 This includes accrued mark-up payable to Director.
+
+30 CONTINGENCIES AND COMMITMENTS
+
+30.1 Contingencies
+
+30.1.1 The Special Sales Tax Reference Application (STRA) has been filed by the Commissioner
+ Inland Revenue, Zone-IV, Large Taxpayers Unit Karachi in the High Court of Sindh at
+ Karachi on December 18, 2019. During the year ended June 30, 2018, tax authorities issued
+ Order dated May 25, 2018 and charged sales tax under section 8B of Sales Tax Act, 1990,
+ raising sales tax demand and imposing penalties aggregating to Rs. 133.11 million and also
+ default surcharge for tax periods from July 2014 to March 2018. Against the said Order, the
+ Holding Company filed appeal before Commissioner (Appeals–I), Karachi who vide Order
+ dated July 03, 2018 vacated the whole principal amount of sales tax of Rs. 65.57 million and
+ reduced the imposition of penalties from Rs. 67.54 million to Rs. 0.50 million only. However,
+ the liability on account of default surcharge was maintained.
+
+ The Order of the Commissioner (Appeal) was challenged before the Hon’ble Appellate
+ Tribunal Inland Revenue, Karachi who vide Order dated August 28, 2019 reduced the
+ substantial amount of default surcharge to Rs. 1.34 million and maintained the amount of
+ penalty Rs. 0.50 million. The Holding Company has paid the reduced amount of default
+ surcharge and penalty without pursuing the matter before the High Court.
+
+
+
+
+ ANNUAL REPORT 2025 47
+ 151
+----
+42 RETIREMENT AND OTHER SERVICE BENEFITS
+
+42.1 Provident Fund
+
+ The following information is based upon the latest un-audited financial statements of the
+ provident fund as at June 30, 2025 and audited financial statements of the provident fund as at
+ June 30, 2024:
+
+ 2025 2024
+ --------- (Rupees in '000) ---------
+
+ Size of the fund - total assets 3,027 10,053
+ Fair value of investments 2,925 9,899
+ Cost of investments 2,924 9,885
+ Percentage of investments 96.60% 98.33%
+
+ 2025 2024
+ Rupees Rupees
+ % %
+ in '000 in '000
+
+ Bank deposits 2,646 90 6,301 64
+ Mutual funds 279 10 3,598 36
+ 2,925 9,899
+
+
+
+
+ ANNUAL REPORT 2025 47
+ 159
+----
+PATTERN OF SHAREHOLDING
+ FOR THE YEAR ENDED JUNE 30, 2025
+
+
+NO. OF SHAREHOLDERS From To SHARES HELD PERCENTAGE
+
+ 635 1 100 10944 0.0487
+ 201 101 500 70489 0.3134
+ 106 501 1000 93858 0.4174
+ 165 1001 5000 454348 2.0203
+ 28 5001 10000 234963 1.0448
+ 8 10001 15000 96555 0.4293
+ 4 15001 20000 74022 0.3291
+ 5 20001 25000 107278 0.4770
+ 3 25001 30000 79903 0.3553
+ 2 30001 35000 68500 0.3046
+ 1 40001 45000 42736 0.1900
+ 1 45001 50000 48702 0.2166
+ 1 60001 65000 62352 0.2773
+ 1 65001 70000 69844 0.3106
+ 2 70001 75000 146500 0.6514
+ 1 80001 85000 82058 0.3649
+ 1 95001 100000 99384 0.4419
+ 1 140001 145000 140248 0.6236
+ 1 285001 290000 288737 1.2839
+ 2 305001 310000 620000 2.7569
+ 1 380001 385000 380569 1.6923
+ 1 1335001 1340000 1336033 5.9409
+ 1 1815001 1820000 1816238 8.0762
+ 1 3540001 3545000 3544787 15.7624
+ 1 3735001 3740000 3738000 16.6215
+ 1 8780001 8785000 8781842 39.0497
+ 1175 22488890 100.0000
+
+
+Categories of Shareholding Number of folio Balance share Percentage
+
+ DIRECTORS 7 12,329,129 54.82%
+
+ NIT & ICP
+ NATIONAL BANK OF PAKISTAN, TRUSTEE DEPARTMENT 1 9,489 0.04%
+ BANKS, DFI & NBFI
+ NATIONAL BANK OF PAKISTAN 3 1,850,599 8.23%
+ MODARABAS & MUTUAL FUNDS
+ CDC - TRUSTEE NATIONAL INVESTMENT (UNIT) TRUST 1 1,336,033 5.94%
+ GENERAL PUBLIC
+ LOCAL 1,120 6,741,927 29.98%
+ FOREIGN 35 73,805 0.33%
+ OTHERS 8 147,908 0.66%
+ Company Total 1,175 22,488,890 100%
+
+ Shareholders holding five percent or more voting rights
+
+ DIRECTORS 7 12,329,129 54.8232%
+ NATIONAL BANK OF PAKISTAN 4 1,860,088 8.2711%
+ CDC - TRUSTEE NATIONAL INVESTMENT (UNIT) TRUST 1 1,336,033 5.9409%
+
+
+
+
+ ANNUAL REPORT 2025 47
+ 173

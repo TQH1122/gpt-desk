@@ -1,0 +1,32 @@
+Label: Q16-006
+
+FILE r.pdf pages=116 ocr=False consolidated_statements=False
+===== PLS page 45 =====
+STATEMENT OF PROFIT OR LOSS
+FOR THE YEAR ENDED 30 JUNE 2026
+   2026   2025
+   Note   (Rupees in thousand)
+Revenue from contract with customer   22   11,017,700   7,057,714
+Cost of sales   23   (9,639,510)   (4,399,559)
+Gross profit   1,378,190   2,658,155
+Administrative expenses   24   (637,179)   (543,637)
+Other expenses   25   (386,588)   (67,445)
+   (1,023,767)   (611,082)
+Other income   26   1,451,161   1,471,099
+Profit from operations   1,805,584   3,518,172
+Finance cost   27   (70,024)   (43,411)
+   1,735,560   3,474,761
+Adjustments to balance payable by CPPA-G   28   -   (3,850,458)
+Share of net profit of associate accounted for using
+ the equity method   13.2.1   1,303,485   -
+Profit / (Loss) before levy and taxation   3,039,045   (375,697)
+Levy   29   (1,072)   (5,576)
+Profit / (Loss) before taxation   3,037,973   (381,273)
+Taxation   30   (555,398)   (365,509)
+Profit / (Loss) after taxation   2,482,575   (746,782)
+Earnings / (Loss) per share - basic and
+diluted (Rupees)   31   7.01   (2.11)
+The annexed notes form an integral part of these financial statements.
+CHIEF EXECUTIVE OFFICER   DIRECTOR   CHIEF FINANCIAL OFFICER
+42   ANNUAL REPORT 2026
+

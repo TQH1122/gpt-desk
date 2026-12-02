@@ -1,0 +1,861 @@
+Label: N19-021
+Company: First Al-Noor Modaraba
+Report year (YEAR): 2025
+
+FIRST AL-NOOR MODARABA
+
+
+STATEMENT OF FINANCIAL POSITION
+AS AT JUNE 30, 2025
+ June 30, June 30,
+ 2025 2024
+ Note
+ -------------- Rupees --------------
+ASSETS
+
+Current assets
+Cash and bank balances 4 133,917,532 92,712,516
+Short term investments 5 42,357,431 38,799,648
+Musawamah facility 6 - -
+Profit receivable 7 464,770 2,261,619
+Stock in trade 8 68,258,142 78,661,336
+Receivable from diminishing musharaka - 751,570
+Loans, advances, prepayments and other receivables 9 5,859,081 5,687,216
+Current portion of diminishing musharaka financing 1,213,687 6,243,797
+Taxation and levies - net 10 - 696,045
+ 252,070,643 225,813,747
+Non-current assets
+Long term deposits 11 3,840,147 3,838,407
+Long term investments - net 12 15,581,257 36,311,359
+Diminishing musharakah financing 13 126,215 1,070,502
+Deferred tax asset 14 1,985,267 1,017,198
+Fixed assets in own use 15 1,260,847 1,065,606
+Intangible assets for own use 16 150,787 -
+ 22,944,520 43,303,072
+Total assets 275,015,163 269,116,819
+
+EQUITY AND LIABILITIES
+
+Certificate holders' equity
+Authorised certificate capital
+40,000,000 (2024: 40,000,000) certificates of Rs. 10 each 17.1 400,000,000 400,000,000
+
+Issued, subscribed, and paid - up certificate capital 17.2 231,000,000 231,000,000
+Capital reserves 18 77,845,276 77,362,662
+Revenue reserves (494,828,316) (51,624,116)
+ 259,016,960 256,738,546
+
+Deficit on revaluation of investments 19 (729,254) (806,226)
+
+Non - current liabilities
+Deferred liability - staff gratuity 20 7,480,736 6,536,176
+
+Current liabilities
+Creditors, accrued and other liabilities 21 2,883,894 1,140,335
+Charity payable 22 - -
+Provision for custom duty & surcharge 23 4,398,842 4,398,842
+Taxation and levies - net 10 904,839 -
+Unclaimed profit distributions 1,109,146 1,109,146
+ 9,246,721 6,648,323
+Total Liabilities 16,727,457 13,184,499
+
+Contingencies and commitments 24 - -
+
+Total equity and liabilities 275,015,163 269,116,819
+
+The annexed notes from 1 to 40 form an integral part of these financial statements.
+
+
+ For Al-Noor Modaraba Management (Private) Limited
+ (Management Company)
+
+ Sd/- Sd/- Sd/- Sd/-
+ Chief Executive Officer Chief Financial Officer Director Director
+
+AN NUAL REPO RT 2 02 5 37
+----
+FIRST AL-NOOR MODARABA
+
+3.20 Taxation
+
+ Current
+
+ The charge for current taxation is based on taxable income at the current rates of taxation after taking into account
+ available tax credit and rebates, if any. Income for the purpose of computing current taxation is determined under
+ the provisions of tax laws. Further, levies are accounted for in accordance with the requirement of IFRIC - 21.
+
+ Deferred
+
+ Deferred tax is accounted for using the balance sheet liability method in respect of all temporary timing differences
+ arising from difference between the carrying amount of the assets and liabilities in the financial statements and
+ corresponding tax bases used in the computation of taxable profit. Deferred tax liabilities are recognised for all taxable
+ temporary differences and deferred tax assets are recognised for all deductible temporary differences to the extent
+ that it is probable that taxable profit will be available against which the deductible temporary differences, unused tax
+ losses and tax credits can be utilized.
+
+ Deferred tax is calculated at the rates that are expected to apply to the period when the differences reverse based
+ on tax rates that have been enacted or substantively enacted by the reporting date. Deferred tax is charged or credited
+ in the statement of statement of profit and loss, except where deferred tax arises on the items credited or charged
+ to equity in which case it is included in equity or when they relate to items recognised in other comprehensive income
+ in which case it is recognised in the other comprehensive income.
+ June 30, June 30,
+ 2025 2024
+ Note -------------- Rupees --------------
+4 CASH AND BANK BALANCES
+
+ With banks in current accounts
+
+ - Islamic Banks / Islamic Window Operations 926,746 874,977
+ - Conventional Banks 692,037 486,224
+ 1,618,783 1,361,201
+ With banks in PLS accounts
+
+ - Islamic Banks / Islamic Window Operations 4.1 57,298,749 16,351,315
+
+ With Banks in term deposit accounts (TDRs)
+
+ - Islamic Banks / Islamic Window Operations 4.2 75,000,000 75,000,000
+
+ 133,917,532 92,712,516
+
+4.1 These saving accounts carry profit at rates ranging from 5.72% to 9.5% (June 30, 2024: 6.99% to 11.01 %) per
+ annum.
+
+4.2 These represents TDRs carrying profit rate of 14.08% (June 30, 2024: 20.5%) and having maturity upto 3 months.
+ June 30, June 30,
+ 2025 2024
+5 SHORT TERM INVESTMENTS Note -------------- Rupees --------------
+
+
+ At fair value through profit or loss
+ Shariah compliant
+ Listed equity securities 5.1 & 40.1 41,729,535 16,400,060
+ Listed Mutual funds 5.2 141,177 20,872,603
+
+ Non Shariah compliant
+ Listed equity securities 5.3 & 40.1 486,720 1,526,985
+
+ 42,357,431 38,799,648
+
+52 ANN UAL R EPO RT 2 02 5
+----
+FIRST AL-NOOR MODARABA
+
+ June 30, June 30, June 30, June 30,
+ 2025 2024 2025 2024
+ --- Number of units --- ------- Rupees -------
+5.2 Shariah compliant Listed Mutual Funds -
+ 'at fair value through profit or loss'
+
+ Listed Mutual Funds
+
+ MCB Alhamra Islamic Income Fund 1,357 200,865 141,177 20,872,603
+
+ June 30, June 30, June 30, June 30,
+ 2025 2024 2025 2024
+ --- Number of units --- ------- Rupees -------
+
+5.3 Non Shahriah Compliant listed equity securities -
+ 'at fair value through profit or loss'
+ Face value of Rs.10 /-each
+
+ Refinery
+ National Refinery Limited NRL 2,000 4,500 486,720 1,194,660
+
+ Miscellaneous
+ Pakistan Aluminium Beverage
+ Cans Limited PABC - 4,500 - 332,325
+ 486,720 1,526,985
+
+ June 30, June 30,
+ 2025 2024
+ Note -------------- Rupees --------------
+5.4 Unrealised loss on remeasurement of investments
+ at fair value through profit or loss
+
+ On shariah compliant investments 3,150,742 517,497
+ On non - shariah compliant investments 1,410,430 30,093
+ 4,561,172 547,590
+
+6 MUSAWAMAH FACILITY - secured
+
+ Musawamah facility - considered doubtful 19,980,000 20,620,000
+ Less: provision against potential losses (19,980,000) (20,620,000)
+ 6.1 & 6.2 - -
+
+
+
+
+ -------------------------- (Rupees) --------------------------
+ Loss 19,980,000 (19,980,000) 20,620,000 (20,620,000)
+
+
+
+
+54 ANN UAL R EPO RT 2 02 5
+----
+FIRST AL-NOOR MODARABA
+
+ June 30, June 30,
+ 2025 2024
+ -------------- Rupees --------------
+
+10 TAXATION AND LEVIES - NET
+
+ Income tax refundable 696,045 3,528,462
+ Provision for income tax for current year (1,060,210) (458,106)
+ Provision for levies for current year (2,673,972) (2,791,940)
+ Advance tax written off - (4,343,312)
+ Income tax adjusted / deducted at source 2,133,298 4,760,941
+ (904,839) 696,045
+
+11 LONG TERM DEPOSITS
+
+ National Commodities Exchange Limited 2,500,000 2,500,000
+ Security Deposit-N.C.E.L.-Office Space 850,000 850,000
+ Guarantee Margin - MCB Bank Limited 440,000 440,000
+ Mobile Phone - Pakistan Mobile Communication 12,489 12,489
+ Security Deposit- CDC Pakistan Limited 37,658 35,918
+ 3,840,147 3,838,407
+
+12 LONG TERM INVESTMENTS - NET
+
+ Investment in Associates - Shariah compliant 12.1 9,406,239 9,835,455
+
+ At fair value through other comprehensive income
+ Shariah compliant
+ Equity securities-listed 12.2 1,175,018 2,719,460
+ Mutual funds-listed 12.3 - 13,756,444
+ 1,175,018 16,475,904
+ At Amortised Cost
+
+ Investment in Sukuk Certificates 12.4 5,000,000 10,000,000
+ 15,581,257 36,311,359
+12.1 Investment in Associates
+
+ Opening Balance 9,835,455 9,402,149
+ Share of other comprehensive (loss) / income of associate (584,523) 21,697
+ Share of profit of associate 155,307 1,408,584
+ (429,216) 1,430,281
+ Dividend income - (996,975)
+ 9,406,239 9,835,455
+
+
+12.1.1 This represents investment in associate, the Al-Noor Sugar Mills Limited which is incorporated in Pakistan and listed
+ on Pakistan Stock Exchange. Its registered office is situated at 96-A, Sindhi Muslim Society, Karachi. The principal
+ activities of the associate is manufacturing sugar, medium density fiber (MDF) board, power generation and its sale.
+
+ The Modaraba owns 0.54% (June 2024: 0.54%) share capital of the Al-Noor Sugar Mills. However, Al-Noor Sugar
+ Mills Limited is associated company of the Modaraba based on the common directorship. The associate is accounted
+ for using equity method in these financial statements.
+
+12.1.2 The financial year end of the Al-Noor Sugar Mills Limited is September 30. This was the reporting date established
+ when that Company was incorporated. For the purposes of applying the equity method of accounting, the unaudited
+ financial statements of Al-Noor Sugar Mills Limited for the year ended June 30, 2025 have been used to reflect the
+ profit /(loss) for the year. As at June 30, 2025, the fair value of the Modaraba’s interest in Al-Noor Sugar Mills is
+ disclosed in 12.1.3 based on the quoted market price available on the Pakistan Stock Exchange, which is a level 1
+ input in terms of IFRS 13.
+
+56 ANN UAL R EPO RT 2 02 5
+----
+FIRST AL-NOOR MODARABA
+
+12.1.3 The summarized unaudited financial information in respect the Al-Noor Sugar Mills Limited is set out below. The
+ summarized financial information represents the amounts shown in the associate’s financial statements for the
+ respective year.
+ Name of Associate Basis of significant influence
+ Al-Noor Sugar Mills Limited Common directorship
+ June 30, June 30,
+ 2025 2024
+ -------------- Rupees --------------
+ Number of shares held (number) 110,775 110,775
+ Ownership interest (%) 0.54% 0.54%
+
+ June 30, June 30,
+ 2025 2024
+ -------------- Rupees --------------
+ Share capital ordinary shares of Rs 10. each 204,737 204,737
+ Total assets 20,700,625 22,769,796
+ Total liabilities 13,638,168 11,810,746
+ Net assets 7,062,457 10,959,050
+ Revenue 11,535,860 18,450,563
+ Profit after taxation 39,975 260,848
+ Other comprehensive (loss) / income (108,033) 4,017,963
+ Cost of investment 1,482,481 1,482,481
+ Market value of shares 8,745,686 9,415,875
+
+12.1.4 The Company's share of contingencies of associated company based on financial information of associated company
+ is Rs. 55.36 million (June 30, 2024: Rs. 55.36 million).
+
+12.1.5 The Company's share of commitments of associated company based on financial information of associated company
+ is Rs. 1.80 million (June 30, 2024: 1.03 million).
+
+ June 30, June 30, June 30, June 30,
+ 2025 2024 2025 2024
+ --- Number of Shares --- ------- Rupees -------
+12.2 Shahriah Compliant listed equity securities
+ - at fair value through other comprehensive
+ income' Face value of Rs.10 /-each
+ Listed equities securities
+
+ COMPANY SYMBOL
+
+ MODARABAS
+ First Habib Modaraba FHAM 5000 10000 123,550 160,092
+ First Imrooz Modaraba FIMM 4537 4160 831,859 719,680
+ OLP Modaraba (Formerly Orix Modaraba) OLPM 11700 11000 219,609 149,820
+ 1,175,018 1,029,592
+ AUTOMOBILE ASSEMBLER
+ Ghandhara Automobiles Limited GAL - 3093 - 540,409
+ Ghandhara Industries Limited GHNI - 4100 - 1,120,899
+ - 1,661,308
+ PHARMACEUTICALS
+ The Searle Company Limited SEARL - 500 - 28,560
+ 1,175,018 2,719,460
+
+
+
+
+AN NUAL REPO RT 2 02 5 57
+----
+FIRST AL-NOOR MODARABA
+
+ June 30, June 30, June 30, June 30,
+ 2025 2024 2025 2024
+ --- Number of Shares --- ------- Rupees -------
+12.3 Listed Mutual Funds - 'at fair value through
+ other comprehensive income'
+
+
+ Listed Mutual Funds
+ Atlas Islamic Money Market Fund - 2,308 - 1,161,366
+ NBP Islamic Daily dividend Fund - 111,016 - 1,110,168
+ NBP Islamic Government Securities Plan-III - - - -
+ HBL Islamic Money Market Fund - 84,037 - 8,502,408
+ MCB Alhamra Islamic Money Market Fund - - - -
+ MCB Alhamra Daily Dividend Fund - - - -
+ MCB Alhamra Cash Management Optimizer - - - -
+ Meezan Rozana Amdani Fund - 59,650 - 2,982,503
+ Meezan Soveregn Fund - - - -
+ - 13,756,445
+
+12.4 Two separate investment made in sukuk certificates of Tier II of AlBaraka Bank Pakistan Limited and Meezan Bank
+ Limited carrying profit of six months of KIBOR to spread of 0.50% to 7.50% (June 30, 2024: KIBOR to spread of
+ 0.35% to 1.25%). These will mature by year 2031.
+ June 30, June 30,
+ 2025 2024
+ -------------- Rupees --------------
+13 DIMINISHING MUSHARAKAH FINANCING
+ - Secured
+
+ Diminishing musharakah financing 1,339,902 7,314,299
+ Less: Provision in respect of diminishing musharakah - -
+ 1,339,902 7,314,299
+ Less: Current portion (1,213,687) (6,243,797)
+ 126,215 1,070,502
+
+13.1 These carry profit rate ranging from 9.22% to 11.00% (2024: 9.22% to 15.40%) per annum and are repayable on
+ monthly basis over a maximum period of four years. The financing is secured by way of personal guarantees of the
+ parties and ownership of vehicles.
+
+14 DEFERRED TAX LIABILITY / (ASSET)
+
+ For the year ended June 30, 2025 Balance at Charge / (income) Charge / (income) Balance at
+ beginning of recognized in recognized in other end of
+ the year profit or loss comprehensive the year
+ income
+ ----------------------- Rupees -----------------------
+ Deferred tax liability arising from:
+ - Investment in associate 1,252,946 23,296 (87,678) 1,188,564
+ - Intangibles - 43,728 - 43,728
+ Deferred tax assets arising from:
+ - Accelerated tax depreciation (328,493) (38,566) - (367,059)
+ - Long term investment (65,370) - 6,241 (59,129)
+ - Short term investment (68,449) (809,170) - (877,619)
+ - Provision for welfare workers (42,841) (22,873) - (65,714)
+ - Provision for gratuity (1,764,991) (83,047) - (1,848,038)
+ (2,270,144) (953,656) 6,241 (3,217,559)
+ Net deferred tax (1,017,198) (886,632) (81,437) (1,985,266)
+
+
+58 ANN UAL R EPO RT 2 02 5
+----
+FIRST AL-NOOR MODARABA
+
+24 CONTINGENCIES AND COMMITMENTS
+
+24.1 Contingencies
+
+ Details of contingencies regarding Provision for Sindh Workers' Welfare Fund, Musawamah facility litigation against
+ Quetta Textile Mills Limited and Provision for Custom Duty and Surcharge are disclosed in notes 21.1, 6.2 and 23.1
+ respectively.
+
+24.2 Commitments
+
+ There are no commitments as at June 30, 2025 (June 30, 2024: Nil).
+
+ June 30, June 30,
+ 2025 2024
+ -------------- Rupees --------------
+25 INCOME FROM TRADING OPERATIONS
+
+ Gross Sales - Shariah compliant
+ Rice Sales 181,662,787 93,768,021
+ Maize Sales - 10,851,897
+ 181,662,787 104,619,918
+ Sales tax - -
+ Net Sales 181,662,787 104,619,918
+ Cost of sales 25.1 (165,845,137) (111,377,442)
+ 15,817,650 (6,757,524)
+
+25.1 Cost of sales
+
+ Opening stock 78,661,336 111,377,444
+ Purchases 155,441,953 78,661,334
+ Less: closing stock (68,258,152) (78,661,336)
+ Cost of sales 165,845,137 111,377,442
+
+26 INCOME ON DIMINISHING MUSHARAKA
+
+ Income on diminishing musharaka 2,196,949 6,981,569
+
+27 INCOME FROM INVESTMENTS
+
+ Shariah Compliant
+ Gain on sale of securities - net 15,420,212 6,525,256
+ Dividend income 27.1 3,008,018 7,609,399
+ Profit on Sukuk Certificates 1,070,896 2,178,970
+ Profit on investment in Islamic certificates and term deposit receipts 6,148,757 16,942,047
+ 25,647,882 33,255,672
+
+27.1 Dividend income
+
+ FVTOCI (shares held at reporting date) 79,275 93,921
+ FVTPL 2,928,743 7,515,478
+ 3,008,018 7,609,399
+
+
+
+
+64 ANN UAL R EPO RT 2 02 5
+----
+FIRST AL-NOOR MODARABA
+
+35.2.1 Credit risk
+
+ Credit risk is the risk of financial loss to the Modaraba if the counterparty to a financial instrument fails to meet its
+ contractual obligations. The risk is generally limited to principal amounts and accrued interest thereon, if any. The
+ Modaraba’s policy is to enter into financial contracts in accordance with the internal risk management policies and
+ the requirements of the Modaraba Rules and Regulations. The carrying amount of respective financial assets
+ represents the maximum credit exposure at the reporting date.
+
+ Bank balances and term deposits receipts
+
+ Credit risk rating of the banks and their respective balances are given below:
+
+ June 30, June 30,
+ Rating
+ Bank 2025 2024
+ Agency Short term Long term -------------- Rupees --------------
+
+ Al-Baraka Bank Limited JCR-VIS A-1 AA- 75,804,747 800,000
+ Askari Bank Limited PACRA A-1+ AA+ 41,634 75,092,707
+ Faysal Bank Limited PACRA A-1+ AA 268,392 321,173
+ HBL Bank Limited JCR-VIS A-1+ AAA 17,471 72,946
+ MCB Islamic Bank Limited PACRA A-1 A+ 97,569 57,868
+ Meezan Bank Limited JCR-VIS A-1+ AAA 55,862,957 10,737,357
+ National Bank of Pakistan PACRA A-1+ AAA 692,037 486,222
+ United Bank Limited JCR-VIS A-1+ AAA 1,042,695 5,060,177
+ NRSP Microfinance Bank JCR-VIS A2 A- 90,029 84,066
+
+35.2.2 Liquidity risk
+
+ Liquidity risk is the risk that the Modaraba will encounter difficulty in meeting its financial obligations as they fall due.
+ Liquidity risk arises because of the possibility that the Modaraba will be required to pay its liabilities earlier than
+ expected or will face difficulty in raising funds to meet commitments associated with financial liabilities as they fall
+ due. The Modaraba’s approach to managing liquidity is to ensure, as far as possible, that it will always have sufficient
+ liquidity to meet its liabilities when due, under both normal and stressed conditions, without incurring unacceptable
+ losses or risking damage to the Modaraba’s reputation. The following are the contractual maturities of financial
+ liabilities:
+ June 30, 2025
+ Carrying Contractual Upto Over 3 months
+ amount cash flows 3 months to on year
+
+ --------------------------- Rupees --------------------------
+ Financial liabilities
+ Creditors, accrued and other liabilities 2,430,171 (2,430,171) (2,430,171) -
+ 2,430,171 (2,430,171) (2,430,171) -
+
+
+
+ June 30, 2024
+ Carrying Contractual Upto Over 3 months
+ amount cash flows 3 months to on year
+
+ --------------------------- Rupees --------------------------
+ Financial liabilities
+ Creditors, accrued and other liabilities 742,095 (742,095) (742,095) -
+ 742,095 (742,095) (742,095) -
+
+
+
+AN NUAL REPO RT 2 02 5 69
+----
+FIRST AL-NOOR MODARABA
+
+ (d) Concentration of credit risk
+
+ Concentration of credit risk exists when changes in economic or industry factors affect groups of counterparties
+ whose aggregate credit exposure is significant in relation to the Modaraba’s total credit exposure. Concentration
+ of credit risk indicate the relative sensitivity of the Modaraba’s performance to developments affecting a
+ particular industry.
+
+ The Modaraba manages credit risks and its concentration through diversification of activities to avoid undue
+ concentration of risk with individuals, groups or specific industry segments. For this purpose, the Modaraba
+ has established exposure limits for geographical and industrial sectors.
+
+ The Modaraba's portfolio of investments is broadly diversified so as to mitigate the significant risk of decline
+ in prices of securities in particular sectors of the market.
+
+ June 30, 2025 June 30, 2024
+ Rupees % Rupees %
+
+ Chemicals 4,390,500 9.13% 1,456,355 2.04%
+ Construction and Materials - 0.00% 285,000 0.40%
+ Oil & Gas Producers 19,802,692 40.66% 6,268,930 8.79%
+ Gas Water & Multi utilities - 0.00% 554,755 0.78%
+ Automobile and Parts 926,628 1.93% 5,947,221 8.34%
+ Textiles - 0.00% 106,275 0.15%
+ Pharmaceuticals 3,590,150 7.47% 5,626,320 7.89%
+ Cable and Electrical goods - 0.00% - 0.00%
+ Food & Personal Care Products 3,693,800 8.10% 651,640 0.91%
+ Banks 5,000,000 10.40% 10,000,000 14.02%
+ Mutual Fund 141,177 0.29% 34,629,047 48.57%
+ Power Generation & Distribution - 0.00% 476,120 0.67%
+ Modarabas 1,175,018 2.44% 1,029,592 1.44%
+ Technology & Communication 5,454,500 11.35% 862,650 1.21%
+ Glass & Creamics - 0.00% 233,100 0.33%
+ Miscellaneous 3,879,720 8.07% 3,176,831 4.46%
+ 48,054,185 100.00% 71,303,836 100.00%
+ Sensitivity analysis
+
+ The table below summarizes Modaraba's equity price risk as of June 30, 2025 and 2024 and shows the effects
+ of a hypothetical 10% increase and a 10% decrease in market prices as at the year end reporting dates. The
+ selected hypothetical change does not reflect what could be considered to be the best or worst case scenarios.
+ Indeed, results could be worse because of the nature of markets and the aforementioned concentrations
+ existing in Modaraba's investment portfolio.
+
+ Fair value Hypothetical Estimated FV Hypothetical Hypothetical
+ price change after increase / increase /
+ hypothetical (decrease) in profit (decrease) in
+ change in prices / (loss) before tax OCI
+
+
+
+ June 30, 2025 Rupees 57,938,638 10% increase 63,732,557 1,440,624 4,353,245
+ 10% decrease 52,144,819 (1,440,624) (4,353,245)
+
+ June 30, 2024 Rupees 75,111,007 10% increase 82,622,108 3,359,190 4,151,911
+ 10% decrease 67,599,906 (3,359,190) (4,151,911)
+
+
+
+
+AN NUAL REPO RT 2 02 5 71
+----
+FIRST AL-NOOR MODARABA
+
+
+36 TRANSACTIONS ENTERED INTO AND BALANCES HELD WITH RELATED PARTIES
+
+ The related parties comprise of Management Company, directors and their close relatives. Details of transactions
+ with related parties, other than those disclosed elsewhere in these condensed interim financial statements, are as
+ follows:
+
+ June 30, June 30,
+ 2025 2024
+ -------------- Rupees --------------
+ Transactions during the year ended
+
+ Management fee - payment during the year ended - -
+ Management fee - charge for the year - -
+
+ Aggregate amount of remuneration charged in these financial
+ statement, including all benefits to officers and employees are as under:
+
+ Salaries and other benefits 20,858,934 7,169,000
+ EOBI 189,131 76,080
+ Group insurance 654,251 154,259
+
+
+
+ Balances outstanding as at the year end
+
+ Management fee payable - -
+
+ Staff Gratuity Scheme 7,480,736 6,536,176
+
+
+
+37 FAIR VALUE HIERARCHY
+
+ Fair value is the price that would be received to sell an asset or paid to transfer a liability in an orderly transaction
+ between market participants at the measurement date. Consequently, differences can arise between carrying values
+ and the fair value estimates.
+
+ The Modaraba measures fair values using the following fair value hierarchy that reflects the significance of the inputs
+ used in making the measurements:
+
+ Level 1 : Fair value measurements using quoted prices (unadjusted) in active markets for identical assets or liabilities.
+
+ Level 2: Fair value measurements using inputs other than quoted prices included within Level 1 that are observable
+ for the asset or liability, either directly (i.e. as prices) or indirectly (i.e. derived from prices).
+
+ Level 3: Fair value measurements using inputs for the asset or liability that are not based on observable market
+ data (i.e. unobservable inputs).
+
+ Following is the fair value hierarchy of the assets carried at fair value:
+
+
+
+
+72 ANN UAL R EPO RT 2 02 5
+----
+FIRST AL-NOOR MODARABA
+
+ June 30, 2025
+
+ Carrying amount Fair value
+ At amortised
+ FVTPL FVTOCI Total Level 1 Level 2 Level 3
+ cost
+
+ -------------------------------------------Rupees-------------------------------------------
+ Financial assets measured
+ at fair value
+ Investments
+ Listed equity securities - 41,729,535 1,175,018 42,904,553 42,904,553 - -
+ Listed Mutual funds - 141,177 - 141,177 - 141,177 -
+ - 41,870,712 1,175,018 43,055,630 42,904,553 141,177 -
+
+ Financial assets at
+ amortised cost
+ Investments
+ Sukuk Certificates 5,000,000 - - 5,000,000 - 5,000,000 -
+ Cash and bank balances 133,917,532 - - 133,917,532 - - -
+ Long term deposits 3,840,147 - - 3,840,147 - - -
+ Receivable form diminishing -
+ musharaka - - - - - - -
+ Profit receivable 464,770 - - 464,770 - - -
+ Diminishing musharakah 126,215 - - 126,215 - - -
+ Other receivables 4,204,855 - - 4,204,855 - - -
+ 147,553,519 - - 147,553,519 - 5,000,000 -
+
+
+
+ June 30, 2024
+
+ Carrying amount Fair value
+ At amortised
+ FVTPL FVTOCI Total Level 1 Level 2 Level 3
+ cost
+
+ -------------------------------------------Rupees-------------------------------------------
+ Financial assets measured
+ at fair value
+
+ Investments
+ Listed equity securities - 16,641,030 2,719,460 19,360,490 19,360,490 - -
+ Listed Mutual funds - 20,872,603 13,756,444 34,629,047 - 34,629,047 -
+ - 37,513,633 16,475,904 53,989,537 19,360,490 34,629,047 -
+
+ Financial assets at
+ amortised cost
+ Investments
+ Sukuk Certificates 10,000,000 - - 10,000,000 - 9,976,472 -
+ Cash and bank balances 92,712,516 - - 92,712,516 - - -
+ Long term deposits 3,838,407 - - 3,838,407 - - -
+ Receivable form diminishing
+ musharaka 751,570 - - 751,570 - - -
+ Profit receivable 2,261,619 - - 2,261,619 - - -
+ Diminishing musharakah 7,314,299 - - 7,314,299 - - -
+ Other receivables 3,847,903 - - 3,847,903 - - -
+ 120,726,314 - - 120,726,314 - 9,976,472 -
+
+
+
+
+AN NUAL REPO RT 2 02 5 73
+----
+FIRST AL-NOOR MODARABA
+
+37.1 Valuation techniques used in determination of fair values within level 2:
+
+ Investment in mutual funds are valued on the basis of the closing net assets at the reporting date announced by the
+ Mutual Funds Association of Pakistan (MUFAP) based on the closing net assets of the mutual funds.
+
+ Investment in sukuk, issued by AlBaraka Bank Limited and Meezan Bank Limited are valued on the basis of the rates
+ announced by the Mutual Funds Association of Pakistan (MUFAP) in accordance with the methodology prescribed
+ by the Securities and Exchange Commission of Pakistan (SECP).
+
+ The Modaraba has not disclosed the fair values for these financial assets, as these are either short term in nature
+ or repriced periodically. Therefore, their carrying amounts are a reasonable approximation of fair value.
+
+38 OPERATING SEGMENTS
+
+ As per IFRS 8 - 'Operating Segments', operating segments are reported in a manner consistent with the internal
+ reporting used by the chief operating decision maker. The chief executive officer of the management company has
+ been identified as the chief operating decision maker, who is responsible for allocating resources and assessing
+ performance of the operating segments.
+
+ The Chief Executive Officer is responsible for Modaraba's entire product portfolio and consider business to have a
+ three operating segments.
+
+ The internal reporting provided to the chief executive officer for the Modaraba's assets, liabilities and performance
+ is prepared on a consistent basis with the measurement and recognition principles of approved accounting standards
+ as applicable in Pakistan.
+
+ The Modaraba's is domiciled in Pakistan. All of the Modaraba's income is from the investments in entities incorporated
+ in Pakistan.
+
+ Details of segment revenues, costs, profit, assets and liabilities are as follows:
+
+ June 30, 2025
+ Trading Financing Investment Total
+ --------------------------------Rupees--------------------------------
+
+ Segment revenue 15,817,650 2,836,949 25,647,882 44,302,481
+
+ Segment results 15,817,650 2,836,949 21,242,017 39,896,616
+
+ Unallocated corporate expenses (37,160,630)
+ Other income 2,631,994
+ Provision for worker's welfare fund (2,781,332)
+ Levies -
+ Taxation (173,578)
+ Profit for the year 2,413,070
+
+ Segment assets and liabilities
+
+ Reportable segment assets 68,258,142 1,542,156 57,974,242 127,774,540
+ Unallocated corporate assets 147,272,700
+ Consolidated total assets 257,015,163
+
+ Reportable segment liabilities - 10,288,846 - 10,288,846
+ Unallocated corporate liabilities 6,438,611
+ Consolidated total liabilities 16,727,457
+
+
+
+
+74 ANN UAL R EPO RT 2 02 5
+----
+FIRST AL-NOOR MODARABA
+
+ June 30, 2024
+ Trading Financing Investment Total
+ --------------------------------Rupees--------------------------------
+
+ Segment revenue (6,757,524) 8,361,569 33,255,672 34,859,717
+
+ Segment results (6,757,524) 8,361,569 34,116,666 35,720,711
+
+ Unallocated corporate expenses (35,786,387)
+ Other income 1,340,312
+ Provision for worker's welfare fund (81,332)
+ Taxation (803,200)
+ Profit for the year 390,104
+
+ Segment assets and liabilities
+
+ Reportable segment assets
+ Unallocated corporate assets 78,661,336 7,444,230 74,598,511 160,704,077
+ Consolidated total assets 108,412,742
+ 269,116,819
+ Reportable segment liabilities
+ Unallocated corporate liabilities - 7,650,728 - 7,650,728
+ Unallocated corporate liabilities 5,533,771
+ Consolidated total liabilities 13,184,499
+
+
+39 DISCLOSURE REQUIREMENTS FOR ALL SHARES ISLAMIC INDEX
+
+ Following information has been disclosed with reference to circular No. 14 of 2016 dated April 21, 2016, issued by
+ the securities and Exchange commission of Pakistan relating to " All Shares Islamic Index
+
+ Description Explanation
+
+ i) Loan and advances Non-interest bearing
+
+ ii) Long term deposits Non-interest bearing
+
+ iii) Segment revenue Non-interest bearing
+
+ iv) Relationship with banks Modaraba maintains profit based banking relationships
+ with Islamic Banks/ Bank Islamic window operations.
+
+ v) Banks balances All profit yielding bank accounts are maintained with
+ Islamic Banks/ Bank Islamic window operations whereas
+ few of the current accounts are also maintained with
+ conventional banking systems (note no. 4).
+
+ vi) Profit on bank deposits This represents profit, only from Islamic banks/ Bank
+ Islamic window operations.
+
+ vii) Breakup of dividend income -classification wise Disclosed in note no. 27.1.
+
+ viii) All sources of their income Disclosed in note No.12.1, 25-27 and 29.
+
+ ix) Gain /loss regardless of realized or unrealized from Disclosed in note no. 5, 19, 25.
+ investments in shares/mutual funds
+
+
+
+AN NUAL REPO RT 2 02 5 75
+----
+FIRST AL-NOOR MODARABA
+
+
+CATEGORIES OF SHAREHOLDING
+AS AT JUNE 30, 2025
+ No. of Certificate No. of Percentage
+S.No. Shareholders Category
+ Holders Certificates
+1 Directors, Chief Executive Officer, and their spouse and minor
+ children (to be confirm by Company) 2 2,061,950 8.93
+2 Associated Companies, Undertakings and related Parties
+ (to be confirm by Company) 3 8,224,755 35.61
+3 NIT and ICP
+4 Banks, Development Financial Institutions, Non Banking
+ Financial Institutions 4 3,938 0.02
+5 Insurance Companies 2 693 0.00
+6 Modarabas and Mutual Funds 1 669,284 2.90
+7 Share holders holding 10% 2 7,651,413 33.12
+8 General Public :
+ a. local 598 11,475,232 49.68
+ b .Foreign
+9 Others 18 664,148 2.88
+ Total 628 23,100,000 100.00
+
+
+
+
+Shareholders holding five (5) percent or more certificates
+
+ No. of Certificate Holding Holding
+ Name
+ Holders %age
+Al-Noor Modaraba Management (Private) Limited 1 4,620,000 20.00%
+
+Zain Trading Corporation (Private) Limited 1 3,031,413 13.12%
+
+Mr. Zohair Zakaria 1 1,990,450 8.62%
+
+Mr. Masood Ahmed 1 1,955,850 8.47%
+
+Mr. Dinaz Cassim 1 1,712,477 7.41%
+
+
+
+
+78 ANN UAL R EPO RT 2 02 5

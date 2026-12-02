@@ -1,0 +1,746 @@
+Label: N17-006
+Company: Saritow Spinning Mills Limited
+Report year (YEAR): 2025
+
+FORM 20
+ THE COMPANIES ACT, 2017
+ (Section 227(2)(f))
+ PATTERN OF SHAREHOLDING
+
+1.1 Name of the Company SARITOW SPINNING MILLS LIMITED
+
+2.1. Pattern of holding of the shares held by the shareholders as at 30-06-2025
+
+ ------Shareholdings------
+2.2 No. of Shareholders From To Total Shares Held
+
+ 269 1 100 7,173
+ 276 101 500 81,694
+ 195 501 1,000 149,606
+ 190 1,001 5,000 483,034
+ 59 5,001 10,000 463,284
+ 16 10,001 15,000 197,054
+ 9 15,001 20,000 162,020
+ 6 20,001 25,000 141,627
+ 2 25,001 30,000 56,215
+ 3 30,001 35,000 93,606
+ 1 45,001 50,000 50,000
+ 2 50,001 55,000 105,000
+ 1 55,001 60,000 60,000
+ 3 60,001 65,000 187,937
+ 1 65,001 70,000 67,000
+ 2 75,001 80,000 158,555
+ 1 110,001 115,000 110,500
+ 1 130,001 135,000 130,136
+ 1 135,001 140,000 140,000
+ 1 145,001 150,000 150,000
+ 1 195,001 200,000 200,000
+ 1 220,001 225,000 223,800
+ 1 1,305,001 1,310,000 1,309,435
+ 1 2,175,001 2,180,000 2,179,462
+ 1 2,295,001 2,300,000 2,300,000
+ 1 2,440,001 2,445,000 2,442,113
+ 1 2,495,001 2,500,000 2,497,500
+ 1 2,500,001 2,505,000 2,502,500
+ 1 5,050,001 5,055,000 5,053,206
+ 1 8,135,001 8,140,000 8,138,150
+
+ 1,049 29,840,607
+----
+SARITOW SPINNING MILLS LIMITED
+ Categories of Shareholding required under Code of Corporate Governance (CCG)
+ As on June 30, 2025
+
+ No. of
+Sr. No. Name Percentage
+ Shares Held
+Associated Companies, Undertakings and Related Parties (Name Wise Detail): - -
+
+Mutual Funds (Name Wise Detail)
+ 1 PRUDENTIAL STOCK FUND LTD (CDC) 5,000 0.0168
+
+Directors and their Spouse and Minor Chidren (Name Wise Detail):
+ 1 MR. M. NASEEM SAIGOL (CDC) 8,138,150 27.2721
+ 2 MR. MUHAMMAD OMER FAROOQ 2,881 0.0097
+ 3 MR. SAMIR IQBAL SAIGOL 1,123 0.0038
+ 4 MR. MUHAMMAD ZEID SAIGOL 2,503,123 8.3883
+ 5 MR. MUHAMMAD MURAD SAIGOL (CDC) 2,497,500 8.3695
+ 6 MRS. SADAF KASHIF 500 0.0017
+ 7 MR. JAMAL NASIM (CDC) 500 0.0017
+ 8 MRS. SEHYR SAIGOL W/O M. NASEEM SAIGOL (CDC) 2,179,462 7.3037
+
+Executives: - -
+
+Public Sector Companies & Corporations: - -
+
+Banks, Development Finance Institutions, Non Banking Finance 169,333 0.5675
+Companies, Insurance Companies, Takaful, Modarabas and Pension Funds:
+
+Shareholders holding five percent or more voting intrest in the listed company (Name Wise Detail)
+
+ 1 MR. M. NASEEM SAIGOL. (CDC) 8,138,150 27.2721
+ 2 MRS. AMBER HAROON SAIGOL (CDC) 5,053,206 16.9340
+ 3 MR. MUHAMMAD ZEID YOUSAF SAIGOL (CDC) 2,503,123 8.3883
+ 4 MR. MUHAMMAD MURAD SAIGOL (CDC) 2,497,500 8.3695
+ 5 MR. LIQUAT ALI (CDC) 2,442,113 8.1839
+ 7 MR. KHAWAJA SAFEE SULTAN (CDC) 2,300,000 7.7076
+ 6 MRS. SEHYR SAIGOL (CDC) 2,179,462 7.3037
+
+All trades in the shares of the listed company, carried out by its Directors, Executives and their
+spouses and minor children shall also be disclosed:
+
+ Sr. No. Name Sale Purchase
+ NIL
+----
+Categories of Shareholders No. of Shareholders Share held Percentage
+
+Directors, Chief Executive Officer, and their spouse
+and minor children 8 15,323,239 51.3503
+Associated Companies, undertakings and related party - - -
+
+NIT and ICP 3 1,349,991 4.5240
+Banks Development Financial Institutions Non Banking
+Financial Institution 8 30,337 0.1017
+Insurance Companies 1 6,614 0.0222
+Modarabas and Mutual Funds 3 7,246 0.0243
+General Public 1,004 12,890,268 43.1971
+Others (to be specified)
+ Pension Funds 1 130,136 0.4361
+ Other Companies 1 4,566 0.0153
+ Joint Stock Companies 14 80,403 0.2694
+ Foreign Companies 6 17,807 0.0597
+ 1,049 29,840,607 100.0000
+----
+SARITOW SPINNING MILLS LIMITED
+STATEMENT OF FINANCIAL POSITION
+AS AT 30 JUNE 2025
+
+ Note 30-Jun-25 30-Jun-24
+ Rupees Rupees
+ [restated]
+EQUITY AND LIABILITIES
+
+EQUITY
+
+Authorized share capital 6 350,000,000 350,000,000
+
+Issued ordinary share capital 7 298,406,070 298,406,070
+Loans from directors and sponsors 8 102,000,000
+Revaluation reserve 9 622,471,778 65,433,957
+Accumulated losses (807,934,937) (209,149499)
+
+TOTAL EQUITY 112,942,911 256,690,528
+
+LIABILITIES
+
+NON-CURRENT LIABILITIES
+
+Loans from directors and sponsors 10 265,884,966
+Long term borrowings 11 12,324,275
+Long term deposits 12 - 6,010,000
+Employees retirement benefits 13 19,273,009 20,529,847
+Deferred grant 14 - 74,172
+
+ 19,273,009 304,823,260
+
+CURRENT LIABILITIES
+
+Trade and other payables 15 285,535,300 276,393,139
+Unclaimed dividend 485,351 485,351
+Short term borrowings 16 817,586,019 469,054,112
+Accrued interest on borrowings 17 - 11,350,217
+Current maturity of non-current liabilities 18 28,182,352
+
+ 1,103,606,670 785,465,171
+
+TOTAL LIABILITIES 1,122,879,679 1,090,288,431
+
+CONTINGENCIES AND COMMITMENTS 19
+
+TOTAL EQUITY AND LIABILITIES 1,235,822,590 1,346,978,959
+
+The annexed notes from I to 54 form an integral part of these finanical statements
+
+
+
+
+ CHIEF EXECUTIVE OFFICER DI TOR CHIEF FINANCIAL OFFICER
+
+
+ izsiii:
+ ( c(a.a d4t19
+----
+SARITOW SPINNING MILLS LIMITED
+NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED 30 JUNE 2025
+
+1 LEGAL STATUS AND OPERATIONS
+
+ Saritow Spinning Mills Limited [the Company] was incorporated under the repealed Companies Ordinance,1984 on 10 March
+ 1987. The Company is a Public Company Limited by Shares and is listed on Pakistan Stock Exchange Limited. The principal
+ activity of the Company is manufacturing and sale of yarn.
+
+
+1.1 Location of business units
+
+ Registered office 10-G, Mushtaq Ahmed Gurmani Road, Gulberg - It, Lahore, Pakistan
+ Manufacturing Unit 51 KM, Multan Road, Phool Nagar, Kasur, Pakistan
+
+2 BASIS OF PREPARATION
+
+2.1 Statement of compliance
+
+ These financial statements have been prepared in accordance with the accounting and reporting standards applicable in Pakistan.
+ The accounting and reporting standards applicable in Pakistan comprise of:
+
+ International Financial Reporting Standards ['IFRS'J issued by the International Accounting Standards Board as notified under
+ the Companies Act, 2017;
+
+ Islamic Financial Accounting Standards ['IFAS'] issued by Institute of Chartered Accountants of Pakistan as notified under the
+ Companies Act, 2017; and
+
+ Provisions of and directives issued under the Companies Act, 2017.
+
+ Where provisions of and directives issued under the Companies Act, 2017 differ from the IFRS and IFAS Standards, the provisions
+ of and directives issued under the Companies Act, 2017 have been followed.
+
+2.2 Appropriateness of the going concern assumption
+
+ The Company has been facing a declining trend in revenue and profitability resulting in substantial losses. During the year ended
+ 30 June 2025, the Company has incurred gross loss of Rs. 575.51 million and loss after income taxes amounting to Rs. 598.21
+ million. As at 30 June 2025, the Company has accumulated losses of Rs. 807.94 million and its current liabilities exceed its current
+ assets by Rs.1,079.66 million as at that date. Depressed yarn prices, increased production cost and underutilization of production
+ capacity contributed to the Company's challenging liquidity situation due to which the Company has mostly relied on the financial
+ support of its directors and sponsors. The Board of Directors of the Company in its meeting held on 28 February 2024 resolved to
+ close the production facility for the time being. These factors indicate existence of material uncertainty that raises doubts about the
+ Company's ability to continue as a going concern and, therefore, that it may be unable to realize its assets and discharge its
+ liabilities in the normal course of business. Nowever, these financial statements have been prepared on going concern basis based
+ on the following:
+
+ (a) The Company has continued financial support of its directors and sponsors in the form of interest free loans. During the
+ reporting period, directors and sponsors have provided financial support amounting to Rs. 816.99 million in the form of interest
+ free loans.
+
+ (b) Despite accumulated losses the Company has positive equity.
+
+ (c) The Company has curtailed its production in order to minimize fixed costs which will reduce the financial burden on the
+ Company providing immediate relief.
+
+ (d) The Company has remained current in its debt servicing.
+
+ The management believes that in view of the afore mentioned, the Company will able to continue as a going concern.
+
+2.3 Basis of measurement
+
+ These financial statements have been prepared on the historical cost basis except for the following items, which are measured on
+ an alternative basis as at the reporting date.
+
+ Items Measurement basis
+ Financial liabilities Amortized cost
+ Employees retirement benefits Present value
+ Land, building, plant and machinery Revalued amounts
+ Financial assets Amortized cost
+
+
+
+
+ RS1?I'R
+----
+SARITOW SPINNING MILLS LIMITED
+NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED 30 JUNE 2025
+
+ Valid till Nature 30-Jun-25 30-Jun-24
+ Tax Year Rupees Rupees
+
+ 2029 Tax losses 410,607,490 410,607,490
+ 2030 Tax losses 349,053,888 349,053,888
+ 2031 Tax losses 100,132,461
+
+ 859,793,839 759,661,378
+
+ 2026 Tax credits 45,001,548 45,001,548
+ 2027 Tax credits 27,785,972 27,785,972
+ 2028 Tax credits 240,364 -
+
+ 73,027,884 72,787,520
+
+ Unused tax losses include depreciation losses amounting to Rs. 117.91 million (30-Jun-24: Rs. 94.18 million) available for
+ utilization against future taxable profits indefinitely.
+
+ (17 Provisions for levies and in come faxes under Income Tax Ordinance, 2001 (see note 34 and 35)
+
+ The Company takes into account the current income tax law and decisions taken by appellate and other relevant legal forums
+ while estimating its provisions for income taxes, levies and tax contingencies under the Income Tax Ordinance, 2001 ['the
+ Ordinance'].
+
+ The provision for levies and current tax under the Ordinance are estimated at Rs. 0.24 million (30-Jun-24: Rs. 27.79 million) and
+ Rs. nil (30-Jun-24: Rs. nil) respectively. The management believes that the provision for levies and current tax made in the
+ financial statements is sufficient to discharge related liabilities under the Ordinance.
+
+
+2.5 Presentation currency
+
+ These financial statements have been presented in Pak Rupees which is the Company's functional currency. The amounts
+ reported in these financial statements have been rounded to the nearest Rupee unless specified otherwise.
+
+2.6 Date of authorization for issue
+
+ These financial statements have been approved by the Board of Directors of the Company and authorized for issue on 29 August
+ 2025.
+
+
+3 NEW AND REVISED STANDARDS, INTERPRETATIONS AND AMENDMENTS EFFECTIVE DURING THE YEAR.
+
+ The following new and revised International Financial Reporting Standards [IFRS] and international Accounting Standards [lAS],
+ interpretations of and amendments to IFRS and lAS are effective in the current period but are either not relevant to the Company or
+ their application does not have any material impact on the financial statements of the Company other than presentation and
+ disclosures, except as stated otherwise.
+
+
+3.1 Classification of Liabilities as Current or Non-Current (Amendments to lAS 1)
+
+ The amendments aim to promote consistency in applying the requirements by helping companies determine whether, in the
+ statement of financial position, debt and other liabilities with an uncertain settlement date should be classified as current (due or
+ potentially due to be settled within one year) or non-current.
+
+
+3.2 Lease Liability in a Sale and Leaseback (Amendments to lFRS 16)
+
+ The amendment clarifies how a seller-lessee subsequently measures sale and leaseback transactions that satisfy the requirements
+ in IFRS 15 to be accounted for as a sale.
+
+3.3 Non-current Liabilities with Covenants (Amendments to lAS 1)
+
+ The amendment clarifies how conditions with which an entity must comply within twelve months after the reporting period affect the
+ classification of a liability.
+
+3.4 Supplier Finance Arrangements (Amendments to lAS 7 and IFRS 7)
+
+ The amendments add disclosure requirements, and 'signposts' within existing disclosure requirements, that ask entities to provide
+ qualitative and quantitative information about supplier finance arrangements.
+----
+SARITOW SPINNING MILLS LIMITED
+NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED 30 JUNE 2025
+
+ Note 30-Jun-25 30-Jun-24
+ Rupees Rupees
+
+11 LONG TERM BORROWINGS
+
+ MCB Bank Limited I Term Facility 11.1 9,471,304
+ MCB Bank Limited I Temporary Economic Refinance Facility 11.2 4,936,413
+ MCB Bank Limited I Temporary Economic Refinance Facility 11.3 25,362,067
+
+ 39,769,784
+ Current maturity presented under current liabilities 18 (27,445,509)
+
+ 12,324,275
+
+ This represents term facility of Rs. 303 million sanctioned by MCB Bank Limited to finance capital expenditure. The facility was
+ secured by charge over operating fixed assets of the Company, subordination of loan from directors and sponsors, and personal
+ guarantees of the Company's directors, The facility carried interest at three months KIBOR plus 2.5% per annum, payable
+ quarterly. The facility has been fully settled during the year.
+
+11.2 This represents temporary economic refinance facility of Rs. 16.262 million sanctioned by MCB Bank Limited to finance capital
+ expenditure. The facility was secured by charge over operating fixed assets of the Company, subordination of loan from directors
+ and sponsors, and personal guarantees of the Company's directors. The facility carried interest at a below-market rate of 3.75%
+ per annum, payable quarterly. The facility has been fully settled during the year.
+
+ The amortized cost of the facility was determined using a discount rate of 11.14% being the prevailing market rate of interest for
+ similar instruments at the date of disbursement. The difference between the amortised cost and face value was recognized as
+ deferred grant (see note 14). The details are as follows:
+
+
+ Note 30-Jun-25 30-Jun-24
+ Rupees Rupees
+
+ Face value of facility 5,081,875
+ Unamortized deferred grant 14.1 (145,462)
+
+ 4,936,413
+
+11.3 This represents temporary economic refinance facility of Rs. 69.407 million sanctioned by MCB Bank Limited to finance capital
+ expenditure. The facility was secured by charge over operating fixed assets of the Company, subordination of loan from directors
+ and sponsors, and personal guarantees of the Company's directors. The facility carried interest at a below-market rate of 3.75%
+ per annum, payable quarterly. The facility has been fully settled during the year.
+
+ The amortized cost of the facility was determined using a discount rate of 11.18% being the prevailing market rate of interest for
+ similar instruments at the date of disbursement. The difference between the amortised cost and face value was recognized as
+ deferred grant (see note 14). The details are as follows:
+ Note 30-Jun-25 30-Jun-24
+ Rupees Rupees
+
+ Face value of facility 26,027,620
+ Unamortized deferred grant 14.1 (665,553)
+
+ 25,362,067
+
+11.4 For mortgages and charges on assets as security for liabilities, refer to note 46 to the financial statements.
+
+12 LONG TERM DEPOSITS
+
+ These represent interest free security deposits from yarn dealers and are repayable on cancellation or withdrawal of dealership.
+ These were being utilized by the Company in accordance with the terms of dealership agreements. These are classified as
+ 'financial liabilities at amortized cost' under IFRS 9 'Financial Instruments' which are required to be carried at amortized cost.
+ However, since the date of repayment cannot be reasonably ascertained, these deposits were carried at cost as their amortized
+ cost was impracticable to determine. Following the cessation of production operations, the Company can no longer fulfill the terms
+ of the dealership agreements, resulting in these deposits becoming repayable on demand. Consequently, these have been
+ reclassified as current liabilities (see note 15).
+
+
+
+
+ i5 r-;
+ 7 IK4
+----
+SARITOW SPINNING MILLS LIMITED
+NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED 30 JUNE 2025
+
+14 DEFERRED GRANT
+
+ The State Bank of Pakistan ('SBP'] through IH&SMEFD circular no. 1 of 2020 dated 17 March 2020, introduced 'Temporary
+ Economic Refinance Facility' ('TERF']. The purpose of this schemes was to provide relief to dampen the effects of COVID - 19 by
+ providing loans at interest rates that are below normal lending rates.
+
+ The Company obtained financing of Rs. 85.669 million under the TERF scheme (see notes 11.2 and 11.3). The benefit of below
+ market interest rates, measured as the difference between the fair value of loan on the date of disbursement and its face value on
+ that date has been recognised as deferred grant.
+
+
+14.1 The amount recognized on the statement of financial position, as at the reporting date, represents the following:
+
+ Note 30-Jun-25 30-Jun-24
+ Rupees Rupees
+
+ MCB Bank Limited I Temporary Economic Refinance Facility 11.2 145,462
+ MCB Bank Limited I Temporary Economic Refinance Facility 11.3 665,553
+
+ 811,015
+ Current maturity presented under current liabilities 18 (736,843)
+
+ 74,172
+
+14.2 The movement during the year is as follows:
+
+ As at beginning of the year 811,015 2,321,085
+ Amortized during the year (811,015) (1,510,070)
+ As at end of the year 811,015
+
+15 TRADE AND OTHER PAYABLES
+
+ Trade creditors 15.1 158,163,944 161,296,871
+ Accrued liabilities 26,187451 42,773,492
+ Advances from customers 90,000000 -
+ Security deposits 12 6010,000 -
+ Deductions against vehicle scheme 15.2 1,099,800 4,638,225
+ Statutory levies payable 15.3 4,074,105 31,619,713
+ Sales tax payable 2,336,275
+ Other payables 15.4 33,728,563
+
+ 285,535,300 276,393,139
+
+15.1 Trade creditors include Rs. 15,023,925 (30-Jun-24: Rs. 15,023,925) due to a related party against rent of power generator.
+
+15.2 These represent deductions from employees' salaries on account of vehicle scheme whereby the Company and employees share
+ a portion of the cost of vehicle. The vehicles are registered in the name of employee or leasing company in case of leased
+ vehicles. The cost of vehicles is borne by the Company initially and is recovered from employees on monthly basis.
+
+
+ Note 30-Jun-25 30-Jun-24
+ Rupees Rupees
+
+15.3 Statutory levies payable
+
+ Workers' Welfare Fund 3,833,741 3,833,741
+ Levies under Income Tax Ordinance, 2001 15.3.3 240,364 27,785,972
+
+ 4,074,105 31,619,713
+
+15.3.3 Levies under Income Tax Ordinance, 2001
+ As at beginning of the year 27,785,972 45,001,547
+ Charged to profit or loss for the year 240,364 27,785,972
+ Paid/adjusted during the year (27,785,972) (45,001,547)
+ As at end of the year 240,364 27,785,972
+----
+SARITOW SPINNING MILLS LIMITED
+NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED 30 JUNE 2025
+
+15.4 These include withholding taxes payable amounting to Rs. nil (30-Jun-24: Rs. 33.728 million).
+
+ Note 30-Jun-25 30-Jun-24
+ Rupees Rupees
+
+16 SHORT TERM BORROWINGS
+
+ Secured
+ Running finances 16.1 19,954,112
+
+ Unsecured
+ Loan from directors and sponsors 16.2 816,984,966 449,100,000
+ Book overdraft 16.3 601053 -
+
+ 817,586,019 449,100,000
+
+ 817,586,019 469,054,112
+
+16.1 These facilities were obtained from various banking companies for working capital requirements and were secured by charge over
+ current assets and operating fixed assets of the Company, pledge of stock, subordination of loan from directors and sponsors, and
+ personal guarantees of the Company's Directors. These finances carried interest at three months KIBOR plus 2.50% per annum,
+ payable quarterly. All facilities have been settled during the year and stand expired on their respected review dates.
+
+
+16.2 This represents temporary loans obtained from directors and sponsors of the Company. These loans are unsecured, interest free
+ and repayable on demand. Movement during the year is as follows:
+
+
+ Note 30-Jun-25 30-Jun-24
+ Rupees Rupees
+
+ As at beginning of the year 449,100,000 -
+ Obtained during the year 449,100,000
+ Transferred from equity 8 102,000,000 -
+ Transferred from non-current liabilities 10 265,884,966
+ As a end of the year 816,984,966 449,100,000
+
+16.3 These represent cheques issued by the Company in excess of balances at bank which have been presented for payments after the
+ reporting period.
+
+16.4 The aggregate un-availed short term borrowing facilities as at the reporting date amounts to nil (30-Jun-24: Rs. 53.046 million).
+
+ 30-Jun-25 30-Jun-24
+ Rupees Rupees
+
+17 ACCRUED INTEREST ON BORROWINGS
+
+ Long term borrowings 2,247,435
+ Short term borrowings 9,102,782
+
+ 11,350,217
+
+18 CURRENT MATURITY OF NON-CURRENT LIABILITIES
+
+ Long term borrowings ii 27,445,509
+ Deferred grant 14 736,843
+
+ 28,182,352
+
+19 CONTINGENCIES AND COMMITMENTS
+
+19.1 Contingencies
+
+19.1.1 Guarantees issue by banking companies on behalf of the Company outstanding as at the reporting date are as follows:
+
+
+
+
+ kSi<Ij
+----
+SARITOW SPINNING MILLS LIMITED
+NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED 30 JUNE 2025
+
+40 TRANSACTIONS AND BALANCES WITH RELATED PARTIES
+
+ The details of the Company's related parties, with whom the Company had transactions during the year or has balances
+ outstanding as at the reporting date, are as follows:
+
+
+ Name of related party Nature and basis of relationship
+
+ Kohinoor Power Company Limited Associate [Significant Influence]
+ Mr. M. Zeid Yousuf Saigol Key Management Personnel [Chief Executive]
+ Mr. M. Naseem Saigol Key Management Personnel [Director]
+ Mr. M. Murad Saigol Key Management Personnel [Director]
+ Mr. Samir lqbal Saigol Key Management Personnel [Director]
+ Mr. Jamal Naseem Key Management Personnel [Director]
+ Mr. M. Azam Saigol Sponsor [Shareholder]
+ Ms. Amber Haroon Saigol Sponsor [Shareholder]
+
+ The Company continues to have a policy whereby all transactions with related parties entered into in the ordinary course of
+ business are carried out on commercial terms and conditions which are equivalent to those prevailing in an arm's length
+ transaction. Detail of transactions with related parties during the reporting period and balances with them as at the reporting date
+ are as follows:
+
+
+ 30-Jun-25 30-Jun-24
+ Rupees Rupees
+
+40.1 Transactions with related parties
+
+ Nature of relationship Nature of transactions
+ Associated companies Power generator rent 6,000,000
+ Key management personnel Short term employee benefits 6,900,000 8,025,000
+ Interest expense on borrowings 27,027,350 32,096,535
+ Interest on borrowings waived 27,027,350 32,096,535
+ Meeting fee 60,000 105,000
+ Sponsors Interest expense on borrowings 30,669,688 36,422,021
+ Interest on borrowings waived 30,669,688 36,422,021
+
+
+
+40.2 Balances with related parties
+
+ Nature of relationship Nature of transactions
+ Associated companies Trade creditors 15,023,925 15,023925
+ Key management personnel Borrowings 525,650,000 525,650000
+ Short term employee benefits payable 575,000 660,000
+ Sponsors Borrowings 291,334,966 291,334,966
+
+41 CONTRACTS WITH CUSTOMERS
+
+41.1 Disaggregation of revenue
+
+ This is no further disaggregation of revenue as the Company operating as single operating segment and all revenue during the year
+ was recognized at a point in time.
+
+41.2 Contract balances
+
+ There are no contract assets as at the reporting date. The information about receivables and contract liabilities arising from
+ contracts with customers is as follows:
+
+ Nature of balance Presented in financial statements as Note 30-Jun-25 30-Jun-24
+ Rupees Rupees
+ Receivables Trade receivables 23 6,392,105
+ Contract liabilities Advances from customers 15 90,000,000
+
+ RS7?Ig
+ cud9
+----
+SARITOW SPINNING MILLS LIMITED
+NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED 30 JUNE 2025
+
+43.1.5 Collateral held
+
+ The Company does not hold any collateral to secure its financial assets.
+
+43.1.6 Changes in Impairment allowance for expected credit losses
+
+ The changes in impairment allowance for expected credit losses are as follows:
+
+ Note 30-Jun-25 30-Jun-24
+ Rupees Rupees
+ As at beginning of the year 2,526,735 3,671,185
+ Impairment loss on trade receivables:
+ recognized during the year 23 793,017
+ reversed during the year 23 (1,144,450)
+ Net amount recognized in profit or loss 793,017 (1,144,450)
+ Written-off during the year (2,526,735)
+ As at end of the year 793,017 2,526,735
+
+43.2 Liquidity risk
+
+ Liquidity risk is the risk that the Company will not be able to meet its financial obligations as they fall due.
+
+43.2.1 Liquidity risk management
+
+ The Company's approach to managing liquidity risk is to ensure, as far as possible, that it will always have sufficient liquidity to
+ meet its liabilities when due, under both normal and stressed conditions, without incurring unacceptable losses or risking damage
+ to the Company's reputation. The Company manages liquidity risk maintaining adequate reserves, banking facilities and reserve
+ borrowing facilities, by continuously monitoring forecast and actual cashflows, and by matching the maturity profiles of financial
+ assets and liabilities. Details of undrawn facilities that the Company has at its disposal to further reduce liquidity risk are referred to
+ in note 16.4. There were no changes in the Company's approach to liquidity risk management during the year.
+
+ Following the cessation of the Company's production operations in the previous year, the Company has primarily depended on its
+ cash reserves. While it has remained current in servicing its debt obligations, as of the reporting date all banking credit facilities
+ have expired and have not been renewed. Payments to creditors have been delayed, as available cash reserves have largely been
+ utilized for debt servicing and operating expenses. Consequently, the Company is currently experiencing a liquidity crunch.
+
+
+43.2.2 Exposure to liquidity risk
+
+ The following is the analysis of contractual maturities of financial liabilities, including estimated interest payments.
+
+ 30-Jun-25
+ Carrying Contractual One year One to More than
+ amount cash flows or less five years five years
+ Rupees Rupees Rupees Rupees Rupees
+
+ Loans from directors and sponsors
+ Long term borrowings
+ Long term deposits - -
+ Trade creditors 158,163,944 158,163,944 158,163,944
+ Accrued liabilities 26,187,451 26,187,451 26,187,451
+ Security deposits 6,010,000 6,010,000 6,010,000
+ Unclaimed dividend 485,351 485,351 485,351
+ Short term borrowings 817,586,019 817,506,019 817,586,019
+ Accrued interest on borrowings - 12,720,257 12,720,257
+
+ 1,008,432,765 1,021,153,022 1,021,153,022
+----
+SARITOW SPINNING MILLS LIMITED
+NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED 30 JUNE 2025
+
+48 SEGMENT REPORTING
+
+ An operating segment is a component of an entity:
+ (a) that engages in business activities from which it may earn revenues and incur expenses (including revenues and expenses
+ relating to transactions with other components of the same entity),
+
+ (b) whose operating results are regularly reviewed by the entity's chief operating decision maker to make decisions about
+ resources to be allocated to the segment and assess its performance, and
+
+ (C) for which discrete financial information is available,
+
+ The Company is a single operating segment. All non-current assets of the Company are situated in Pakistan. All sales of the
+ Company have originated from Pakistan.
+
+48.1 Information about major customers
+
+ Revenue derived from six (30-Jun-24: nil) individual significant external customers, to whom sales in excess of 10% of the
+ Company's total sales were made during the year, amounts to Rs. 13.4 million. (30-Jun-24: Rs. nil).
+
+49 PLANT CAPACITY AND ACTUAL PRODUCTION
+
+ 30-Jun-25 30-Jun-24
+
+ Number of spindles installed No. 51,840 51,840
+ Plant capacity on the basis of utilization converted into 80s count Kgs 3,054,796 3,054,796
+ Actual production converted into 80s count Kgs 898,712
+
+50 NUMBER OF EMPLOYEES
+
+
+ 30-Jun-25 30-Jun-24
+
+ Total number of employees 60 89
+ Average number of employees 61 327
+
+51 RECOVERABLE AMOUNTS AND IMPAIRMENT
+
+ As at the reporting date, recoverable amounts of all assets/cash generating units are equal to or exceed their carrying amounts.
+ unless stated otherwise in these financial statements.
+
+52 EVENTS AFTER THE REPORTING PERIOD
+
+ There are no events after the reporting period that require adjustment or disclosure in these financial statements.
+
+53 CORRECTION OF PRIOR PERIOD ERROR
+
+ Following the adoption of Application Guidance on Accounting for Minimum Taxes and Final Taxes under lAS 12, lAS 37 and
+ IFRIC 21 issued by the Institute of Chartered Accountants of Pakistan vide Circular 07 of 2024 dated 15 May 2024, the Company
+ reassessed previously recognized deferred taxes and necessary adjustments were made to align with the effective rate of current
+ tax under the new accounting policy.
+
+ Due to a calculation error, the amount of adjustment to opening balance of retained earnings/accumulated losses, of the earliest
+ period presented in the financial statements for the year ended 30 June 2024, in respect of deferred taxation included in revaluation
+ reserve, was short by Rs. 17.12 million. The error has been corrected retrospectively by adjusting the opening balance of
+ revaluation reserve and retained earnings/accumulated losses as at 01 July 2023.
+
+ The amount of the correction for each prior period presented in these financial statements for each financial statement line item
+ affected and for the basic earnings per share is as follows:
+
+ Financial statement line item Nature of impact 30-Jun-24 30-Jun-23
+ Rupees Rupees
+
+ Revaluation reserve Debit 17,123,911 17,123,911
+ Retained earnings/accumulated losses Credit 17,123,911 17,123,911
+ Earnings per share No impact
+
+
+ /

@@ -1,0 +1,784 @@
+Label: N05-012
+Company: Kot Addu Power Company Limited
+Report year (YEAR): 2026
+
+PATTERN OF SHAREHOLDING
+ ADDITIONAL INFORMATION
+ As on June 30, 2026
+
+ Shareholders Category No. of Shares Held
+ Associated Companies
+
+ Pakistan Water and Power Development Authority 354,311,133
+ KAPCO Employees Empowerment Trust 48,252,429
+
+ Mutual Funds
+
+ CDC - TRUSTEE FIRST CAPITAL MUTUAL FUND 10,000
+ TRUSTEE CHERAT CEMENT CO.LTD.EMP.PRO.FND 15,000
+ CDC - TRUSTEE AKD INDEX TRACKER FUND 167,389
+ CDC - TRUSTEE AKD OPPORTUNITY FUND 330,000
+ CDC - TRUSTEE NIT STATE ENTERPRISE FUND 526,284
+ CDC - TRUSTEE GOLDEN ARROW STOCK FUND 482,585
+
+ Directors, CEO, their spouses and minor children
+
+ Lt. General (Retd) Muhammad Saeed 1
+ Mr. Muhammad Masood - Acting Chief Executive -
+ Mr. Aqeel Ahmed Nasir 500
+ Mr. Hafiz Muhammad Yousaf 1
+ Mr. Naveed Asghar Chaudhry 1
+ Mr. Saad Iqbal 84,500
+ Mr. Muhammad Arfan 1
+ Ms. Mahwish Humayun Khan 1
+ Mr. Khawaja Khalil Shah 2,000
+
+ Executives 211,711
+
+ Public Sector Companies and Corporations –
+
+
+
+
+42 Annual Report 2026
+----
+CORPORATE HOLDING 10,000
+ SHARES AND ABOVE
+ As on June 30, 2026
+
+
+ MEMBERS NAME NO OF SHARES
+ AVI DINSHAW (PRIVATE) LIMITED 15,000
+ EDDIE COMPANY (PRIVATE) LIMITED 15,000
+ KARACHI LIGHTERAGE COMPANY (PRIVATE) LIMITED 15,000
+ FRAMROZE E. DINSHAW (PRIVATE) LIMITED 15,000
+ TRUSTEE KARACHI PARSI ANJUMAN TRUST FUND 15,000
+ BROADAXIS TECHNOLOGIES (PRIVATE) LIMITED 15,000
+ MULTILINE SECURITIES LIMITED - MF 15,000
+ YOUSUF YAQOOB KOLIA AND COMPANY (PRIVATE) LIMITED 14,000
+ INA SECURITIES (PVT.) LIMITED 12,500
+ AL-FARAN MULTIPURPOSE COOPERATIVE SOCIETY LIMITED 12,300
+ MRA SECURITIES LIMITED - MF 11,509
+ AXIS GLOBAL LIMITED 11,000
+ RAFI SECURITIES (PRIVATE) LIMITED 10,450
+ TRUSTEE- TREET CORPORATION LIMITED G.E. GRATUITY 10,000
+ PAKISTAN MEMON EDUCATIONAL & WELFARE SOC 10,000
+ SIKANDER (PVT) LIMITED 10,000
+ TRUSTEES OF FAROUKH&ROSHEN KARANI TRUST 10,000
+ MERIN (PRIVATE) LIMITED 10,000
+ TRUSTEES OF AL-MUSTAFA TRUST 10,000
+ TRUSTEE-TREET CORPORATION LTD.-GROUP EMP.SUPERANNUATION FUND 10,000
+ EDULJEE DINSHAW HOLDING COMPANY (PVT) LTD 10,000
+ PERIDOT PRODUCTS (PVT) LIMITED 10,000
+ THE TRUSTEES, ZOROASTRIAN CO-OP. HOUSING SOCIETY 10,000
+ CDC - TRUSTEE FIRST CAPITAL MUTUAL FUND 10,000
+ SPINZER EQUITIES (PRIVATE) LIMITED 10,000
+ MUHAMMAD SALIM KASMANI SECURITIES (PRIVATE) LIMITED 10,000
+ CMA SECURITIES (PVT.) LIMITED 10,000
+ 655,845,049
+
+
+
+
+46 Annual Report 2026
+----
+STATEMENT OF
+ FINANCIAL POSITION
+ As at June 30, 2026
+
+ 2026 2025
+ Note (Rupees in thousand)
+
+
+ EQUITY AND LIABILITIES
+ CAPITAL AND RESERVES
+ Authorized capital
+ 3,600,000,000 (2025: 3,600,000,000) ordinary shares of Rs 10 each 36,000,000 36,000,000
+ Issued, subscribed and paid up capital
+ 880,253,228 (2025: 880,253,228) ordinary shares of Rs 10 each 5 8,802,532 8,802,532
+ Capital reserve 6 444,451 444,451
+ Revenue reserve: un-appropriated profit 46,986,930 47,851,102
+ 56,233,913 57,098,085
+ NON-CURRENT LIABILITIES
+ Long term borrowings - secured 7 8,718,840 –
+ Staff retirement benefits - deferred liabilities 8 270,435 289,656
+ 8,989,275 289,656
+ CURRENT LIABILITIES
+ Trade and other payables 9 4,441,413 5,896,023
+ Finances under mark-up arrangements - secured 10 7,912,069 –
+ Current portion of long term borrowings - secured 7 4,585,253 –
+ Provision for taxation - net – 728,456
+ Unclaimed dividend 1,261,185 1,241,158
+ 18,199,920 7,865,637
+ CONTINGENCIES AND COMMITMENTS 11
+
+
+
+ 83,423,108 65,253,378
+
+ The annexed notes 1 to 48 form an integral part of these financial statements.
+
+
+
+
+ Waqar Ahmad Khan Muhammad Masood Naveed Asghar Chaudhry
+ Chief Executive Officer Chief Financial Officer Director
+
+
+60 Annual Report 2026
+----
+STATEMENT OF
+CASH FLOWS
+For the year ended June 30, 2026
+
+ 2026 2025
+ Note (Rupees in thousand)
+
+
+Cash flows from operating activities
+Cash (used in) / generated from operations 38 (2,397,403) 6,330,584
+Finance cost paid (1,506,853) (739,795)
+Levy - final tax paid (114,539) (900,265)
+Income tax paid (1,684,279) (1,783,202)
+Workers’ Profit Participation Fund paid 9.4 (186,425) (121,960)
+Workers’ Welfare Fund paid 9.3 (192,567) (110,784)
+Staff retirement benefits paid (44,785) (65,462)
+Net cash (used in) / generated from operating activities (6,126,851) 2,609,116
+
+Cash flows from investing activities
+Fixed capital expenditure 12 (33,093) (56,752)
+Income on bank deposits received 605,449 177,667
+Interest on T-bills received 182,130 –
+Interest/ profit on long term deposit received 253,815 –
+(Increase)/ decrease in long term deposit (13,823,013) 1,848
+Investment in joint venture 13 (20,913,942) –
+Investment made in mutual funds - net of inter fund transfers 21.2 (12,693,014) (14,658,158)
+Redemption of mutual funds - net of inter fund transfers 21.2 45,349,103 27,853,088
+Proceeds from sale of property, plant and equipment 12.3 782 2,431
+Proceeds from sale of non - current assets held for sale 24 800,000 –
+Net cash (used in) / generated from investing activities (271,783) 13,320,124
+
+Cash flows from financing activities
+Long term borrowings 7 13,148,559 –
+Dividend paid 40 (3,500,986) (7,401,929)
+Net cash generated from / (used in) financing activities 9,647,573 (7,401,929)
+Net increase in cash and cash equivalents 3,248,939 8,527,311
+Cash and cash equivalents at beginning of the year 1,367,410 (7,159,901)
+Cash and cash equivalents at the end of the year 39 4,616,349 1,367,410
+
+The annexed notes 1 to 48 form an integral part of these financial statements.
+
+
+
+
+ Waqar Ahmad Khan Muhammad Masood Naveed Asghar Chaudhry
+ Chief Executive Officer Chief Financial Officer Director
+
+
+KOT ADDU POWER COMPANY LIMITED 65
+----
+9.2 These represent security deposits received against rent and utility charges of shops rented out in colony. None of these
+ deposits is utilizable for other purposes. These have been kept in a separate bank account in accordance with the
+ requirements of section 217 of the Companies Act, 2017.
+
+ 2026 2025
+ (Rupees in thousand)
+
+9.3
+ Movement in Workers’ Welfare Fund is as follows:
+ Opening balance 223,956 110,784
+ Provision made during the year 42,661 223,956
+ 266,617 334,740
+ Payment made during the year (192,567) (110,784)
+ Closing balance 74,050 223,956
+
+9.4
+ Movement in Workers’ Profit Participation Fund is as follows:
+ Opening balance 19,425 (28,040)
+ Provision made during the year 185,126 169,425
+ 204,551 141,385
+ Payment made during the year (186,425) (121,960)
+ Closing balance 18,126 19,425
+
+9.5 The investments by the provident fund in collective investment schemes, listed equity and debts securities have been
+ made in accordance with the conditions specified in section 218 of the Companies Act, 2017 and rules specified
+ thereunder.
+
+9.6 This includes an amount of Rs. 37.44 million (2025: Nil) received, as advance for sale of sludge, from Fauji Cement
+ Company Limited - a related party.
+
+ 2026 2025
+ Note (Rupees in thousand)
+
+10Finances under mark-up arrangements - secured 
+ - Under Conventional finances 10.1 6,106,598 –
+ - Under Islamic finances 10.2 1,805,471 –
+ 10.3 7,912,069 –
+
+10.1 The available limit of finances under mark-up arrangements from conventional banks amounted to Rs. 7,214 million
+ (2025: Rs. 500 million), carrying mark-up rates ranging from 11.05% to 12.34% per annum. The Company also utilized
+ ancillary facilities, including letters of credit and bank guarantees, during the year.
+
+10.2 The available limit of finances under mark-up arrangements from Shariah compliant sources amounted to Rs. 2,000
+ million (2025: Nil). The profit rates under Shariah-compliant arrangements ranged from 11.05% to 12.34% per annum
+ on outstanding balances.
+
+10.3 This includes an amount of Rs. 141.83 million (2025: Nil) of markup / profit accrued on finances under mark-up
+ arrangements.
+
+10.4 Letters of credit and bank guarantees
+ Of the aggregate facility of Rs. 200 million (2025: Rs. 200 million) for opening letters of credit and Rs. 5,113 million
+ (2025: Rs. 2,610 million) for guarantees, the amounts utilized as at June 30, 2026 were Nil (2025: Rs. 6 million) and Rs.
+ 5,013 million (2025: Rs. 2,586 million) respectively.
+
+
+
+KOT ADDU POWER COMPANY LIMITED 89
+----
+NOTES TO THE
+ FINANCIAL STATEMENTS
+ For the year ended June 30, 2026
+
+ directives, the Company has issued a post dated cheque equivalent to the principal amount along with applicable
+ interest as a guarantee, which shall only be encashed subject to the final outcome of the case.
+
+ Further, the Company received an additional invoice from SNGPL amounting to 80 million in respect of RLNG notified
+ sales price actualization for the period July 2022 to March 2024. The Company has filed the Writ Petition in the
+ Honorable High Court against the aforementioned claim.
+
+ Management is of the view that, in case of an adverse decision, the Company would be entitled to recover the same
+ from CPPA-G as part of fuel cost reimbursement, and the Company shall only bear the differential between the amount
+ of this invoice and the reimbursement recoverable from CPPA-G, which is not expected to be material.
+
+ The Management, in consultation with its legal and taxation advisors, believes that the above matters will be decided
+ in favor of the Company and, accordingly, no provision has been recorded in these financial statements.
+
+ 11.2 Commitments
+ (i) Contracts for capital expenditure are Nil (2025: Rs. 2 million).
+ (ii) Stand by letters of credit for long term borrowings are Rs. 2,660 million (2025: Nil).
+ (iii) Contracts for car ijarah are Rs. 11.1 million (2025: Rs. 27 million).
+
+ 2026 2025
+ (Rupees in thousand)
+
+ Not later than one year 8,918 15,121
+ Later than one year and not later than five years 2,216 11,809
+ Later than five years – –
+ 11,134 26,930
+
+ (iv) Based on Power Purchaser’s forecast of electricity generation during the expired PPA term, the Company placed orders
+ with Pakistan State Oil (PSO) for purchase of fuel stock in June 2022 for delivery in July 2022. Out of these orders,
+ approximately 40,000 MT of furnace oil was available with PSO. Subsequent to the placement of these orders, the
+ Company has procured the entire quantity of furnace oil from PSO at prevailing market prices and the related cost has
+ been passed on to the Power Purchaser in line with the applicable agreement. Accordingly, the management of the
+ Company believes that no fuel inventory relating to these orders is currently held with PSO on behalf of the Company.
+
+
+
+
+96 Annual Report 2026
+----
+NOTES TO THE
+ FINANCIAL STATEMENTS
+ For the year ended June 30, 2026
+
+ 2026 2025
+ Note (Rupees in thousand)
+
+ 14
+ Long term deposits
+ Deposit under lien arrangement 14.1 13,621,000 –
+ Profit / interest received during the year 205,913 –
+ Less: current portion (4,754,333) –
+ 9,072,580 –
+ Deposit - other 2,004 5,904
+ 9,074,584 5,904
+
+ 14.1 This represents a 100% cash margin deposit placed under lien with Askari Bank Limited and Dubai Islamic Bank
+ Pakistan Limited at an agreed rate (to be reset annually), as security against the foreign currency loans obtained to
+ finance the acquisition of a stake in Attock Cement Pakistan Limited. During the year, profit / interest was earned on the
+ deposit at an average rate of 10.72% per annum. Included in these is deposit amounting to Rs. 11,126 million (2025: Nil)
+ held with Shariah-compliant financial institution.
+
+ 2026 2025
+ Note (Rupees in thousand)
+
+ 15Deferred taxation
+ The net asset for deferred taxation comprises deductible
+ / (taxable) temporary differences relating to:
+ Taxable temporary difference
+ Unrealized true-up income (64,944) (68,455)
+ Unrealized interest income on late payment to CPPA-G – (653,562)
+ Interest receivable against deposit (9,672) –
+ Long term investment accounted for under equity method (76,683) –
+ Long term borrowings - secured (37,776) –
+ Unrealized exchange gain (12,541) –
+ Accelerated tax depreciation (152,710) (112,199)
+
+ Deductible temporary difference
+ Provision for store obsolescence 648,321 683,366
+ Provision for NRV against fuel stock – 715,240
+ Provision for doubtful debts 228,540 240,894
+ Provision for other staff benefits 20,218 23,783
+ Unrealized exchange loss on trade payables – 12,706
+ Unrealized loss on mutual funds 1,747 26,608
+ Tax loss for the year 15.2 259,868 593,260
+ Minimum tax 15.2 239,530 –
+ 15.1 1,043,898 1,461,641
+
+ 15.1 Movement in deferred taxation
+ Opening balance 1,461,641 (1,100,706)
+ Charged to statement of profit or loss (359,835) 2,562,347
+ Charged to other comprehensive income (57,908) –
+ Closing balance 1,043,898 1,461,641
+
+
+
+
+102 Annual Report 2026
+----
+NOTES TO THE
+ FINANCIAL STATEMENTS
+ For the year ended June 30, 2026
+
+ 2026 2025
+
+ Plan assets are comprised of following:
+ Mutual funds 64% 59%
+ Interest bearing instruments 33% 39%
+ Equity instruments 1% 1%
+ Other 2% 1%
+ 100% 100%
+
+ The present value of defined benefit obligation, the fair value of plan assets and the surplus or deficit of pension fund is
+ as follows:
+ 2026 2025 2024 2023 2022
+ (Rupees in thousand)
+
+ As at June 30
+ Fair value of plan assets 3,549,839 3,197,044 2,795,521 3,708,537 3,767,734
+ Present value of defined
+ benefit obligations (2,915,247) (2,795,142) (2,514,955) (2,696,625) (3,045,774)
+ Surplus / (Deficit) 634,592 401,902 280,566 1,011,912 721,960
+
+ Experience adjustment
+ on obligation - (gain) / loss (32,498) (163,323) 221,325 44,908 204,219
+ Experience adjustment
+ on plan assets - gain / (loss) 220,280 249,770 276,271 (30,303) (270,602)
+
+ 2026 2025
+ (Rupees in thousand)
+
+ Year end sensitivity analysis on present value of defined
+ benefit obligation:
+ Discount rate + 0.50% 2,783,911 2,696,349
+ Discount rate - 0.50% 3,017,250 2,925,119
+ Increase in salary level + 0.50% 2,823,475 2,823,475
+ Increase in salary level - 0.50% 2,789,867 2,789,867
+ Increase in pension + 0.50% 3,008,196 2,916,082
+ Increase in pension - 0.50% 2,791,829 2,704,249
+ Maturity profile of the defined benefit obligation
+ 1. Weighted average duration of the benefit (Years) 7.71 7.07
+ 2. Distribution of timing of benefit payments (time in years)
+ 1 263,832 249,938
+ 2 271,966 262,710
+ 3 313,912 266,505
+ 4 377,897 309,309
+ 5 308,486 368,972
+ 6 to 10 1,727,616 1,673,892
+
+ 16.2 Funding
+ The pension plan is fully funded by the Company. The funding requirements are based on the pension fund’s actuarial
+ measurement framework set out in the funding policies of the plan. The funding is based on a separate actuarial
+ valuation for funding purposes for which the assumptions may differ from the assumptions used in determining defined
+ benefit liability. Employees are not required to contribute to the plan.
+
+
+
+104 Annual Report 2026
+----
+NOTES TO THE
+ FINANCIAL STATEMENTS
+ For the year ended June 30, 2026
+
+ 2026 2025
+ Note (Rupees in thousand)
+
+ 18Stock-in-trade
+ Furnace oil 4,495,066 9,007,539
+ Provision for net realizable value (NRV) against furnace oil 18.1 – (1,833,950)
+ 4,495,066 7,173,589
+ Diesel 710,696 496,540
+ Coal 24,324 39,363
+ 5,230,086 7,709,492
+
+ 18.1 Provision for net realizable value (NRV) against furnace oil
+ Opening balance as at July 1 1,833,950 1,729,000
+ Provision for the year – 400,000
+ Reversal / write off against provision (1,833,950) (295,050)
+ Closing balance as at June 30 18.1.1 – 1,833,950
+
+ 18.1.1 During the year, the furnace oil against which provision for Net Realizable Value (NRV) had been recognized was
+ consumed, and accordingly, the related provision has been written back. As at the reporting date, the carrying value of
+ furnace oil is stated at NRV, which is determined based on the applicable fuel cost reimbursable under the TPPA. As at
+ the reporting date, no further provision is required.
+
+ 2026 2025
+ Note (Rupees in thousand)
+
+ 19Trade debts and other receivables
+ Trade debts 4,603,899 2,499,261
+ Operating lease receivables 19.1 539,810 –
+ 19.2 5,143,709 2,499,261
+ Provision for doubtful debts 19.3 (617,677) (617,677)
+ 4,526,032 1,881,584
+
+ 19.1 Operating lease receivables include amounts due from CPPA-G in respect of operating lease income arising under the
+ Tripartite Power Purchase Agreement (TPPA). These receivables represent consideration for the fixed or in-substance
+ fixed components of the capacity payment, including fixed O&M, insurance and the fixed return on equity component,
+ which are recognized as operating lease income over the lease term in accordance with IFRS 16.
+
+ 19.2 Trade debts and other receivables represent an overdue amount of Rs. 3,514 million (2025: Rs. 2,499 million) receivable
+ from CPPA-G, which is a related party of the Company. Amount disputed by the Power Purchaser is Rs. 3,214 million
+ (2025: Rs. 2,499 million), out of which Rs. 618 million (2025: Rs. 618 million) is considered doubtful and the provision
+ has been recorded accordingly. Out of this disputed amount Rs. 715 million is against the invoices raised under the
+ new TPPA and the management believes that these disputes are timing differences only pending NEPRA indexations.
+ Accordingly, the Company has not recorded provision in respect of this amount, as there are adequate grounds to
+ defend the claim for such invoices.
+
+ The maximum aggregate amount outstanding during the year was Rs. 9,321 million (2025: Rs. 11,484 million). The
+ trade debts and other receivables are Pakistani rupee denominated. These are in the normal course of business and
+ are interest free, however, a late payment surcharge of three month Kibor plus 1 percent per annum is charged in case
+ the amounts are not paid within due dates (30 days from invoice date) as prescribed in the TPPA i.e. default by CPPA-G
+ in timely payment.
+
+ Aging analysis of trade debts is given in note 42.1(b).
+
+
+
+106 Annual Report 2026
+----
+2026 2025
+ Note (Rupees in thousand)
+
+19.3 Provision for doubtful debts
+ Opening balance as at July 1 617,677 617,677
+ Provision for the year – –
+ Trade debts written off – –
+ Closing balance as at June 30 617,677 617,677
+
+20
+ Contract Asset
+ Receivable from CPPA-G 20.1 & 20.2 2,509,441 1,563,320
+ Provision for doubtful contract assets – –
+ 2,509,441 1,563,320
+
+20.1 This represents revenue recognized in respect of fuel cost, start-up cost, energy purchase price and other tariff
+ adjustments relating to electricity supplied to CPPA-G up to the reporting date, based on management’s best estimate
+ in accordance with the terms of the Tripartite Power Purchase Agreement (TPPA) and applicable tariff determinations.
+
+ The amount has been recognized as a contract asset because the Company’s right to consideration for the related
+ revenue is subject to NEPRA’s tariff determination and is therefore dependent on factors other than the mere passage
+ of time. Consequently, the Company’s right to consideration is not unconditional as at the reporting date. The
+ Company expects the amount to be invoiced and recovered upon tariff determination. Upon the Company’s right to
+ consideration becoming unconditional, the contract asset will be reclassified to trade debts and other receivables.
+
+ 2026 2025
+ (Rupees in thousand)
+
+20.2 Contract Asset 
+ Opening balance as at July 1 1,563,320 –
+ Revenue recognized during the year 2,509,441 1,563,320
+ Transferred to trade debts and other receivables (1,563,320) –
+ Closing balance as at June 30 2,509,441 1,563,320
+
+21 Investments at fair value
+ 2026 2025
+ Cost Carrying Value Cost Carrying Value
+ Note (Rupees in thousand)
+
+ Fair value through profit or loss
+ Mutual Funds 21.1 11,082,678 11,121,861 40,618,989 41,071,844
+ 21.2 11,082,678 11,121,861 40,618,989 41,071,844
+
+
+
+
+KOT ADDU POWER COMPANY LIMITED 107
+----
+NOTES TO THE
+ FINANCIAL STATEMENTS
+ For the year ended June 30, 2026
+
+ 21.1 The details of investment in mutual funds are as follows:
+ 2026 2025
+ Investments Number of Units Fair Value Number of Units Fair Value
+ Note (In thousand) (Rupees in thousand) (In thousand) (Rupees in thousand)
+
+ Fixed Rate / Return Funds 309,628 11,121,861 2,115,784 39,970,805
+ Money Market Funds – – 20,445 1,101,039
+ 21.1.1 &
+ 21.1.2 309,628 11,121,861 2,136,229 41,071,844
+
+ 21.1.1 Included in these is investments amounting to Rs. 10,023 million (2025: Rs. 13,453 million) in Shariah-compliant Fixed
+ Rate / Return funds.
+
+ 21.1.2 These investments are made in various mutual funds, as disclosed in note 42.1 (b).
+
+ 21.2 Movement in Investments at fair value
+ Debt Securities Mutual Funds
+ 2026 2025 2026 2025
+ (Rupees in thousand)
+
+ Opening fair value as at 1 July – – 41,071,844 47,425,903
+ Purchases during the year 7,366,970 – 12,693,014 14,658,158
+ Disposal of investments (7,549,100) – (45,349,103) (27,853,088)
+ Fair value gain / (loss) during the year – – 2,706,106 6,775,057
+ Interest received during the year 182,130 – – –
+ Dividend Income reinvested – – – 65,814
+ Closing fair value as at June 30 – – 11,121,861 41,071,844
+
+ 2026 2025
+ Note (Rupees in thousand)
+
+ 22 Loans, advances, deposits, prepayments and
+ other receivables
+ Advances to suppliers - considered good 22.1 1,288,780 108,050
+ Sales tax claims recoverable from Government 3,606,620 3,745,050
+ Current portion of long term deposit 14 4,754,333 –
+ Prepayments 171,043 5,179
+ Profit / interest receivable on deposits and saving accounts 26,141 –
+ Security deposits 22.2 4,735 1,815
+ Other receivables 22.3 18,372 5,423
+ 9,870,024 3,865,517
+
+ 22.1 This includes cash margins deducted by the Bank against guarantee issued in favor of SNGPL for the supply of gas to
+ the Company’s residential colony and K-Electric Limited for the Solar power projects.
+
+ 22.2 All the security deposits are non-interest bearing.
+
+ 22.3 This includes an amount of Rs. 1.78 million (2025: Rs. 1.05 million) receivable from Fauji Cement Company Limited - a
+ related party. The maximum aggregate amount due at the end of any month during the year was Rs. 3.62 million (2025:
+ Rs. 1.05 million).
+
+
+
+
+108 Annual Report 2026
+----
+NOTES TO THE
+ FINANCIAL STATEMENTS
+ For the year ended June 30, 2026
+
+ 2026 2025
+ Note (Rupees in thousand)
+
+ 25Revenue
+ Revenue from contract with customer 25.1 17,262,459 1,563,320
+ Operating lease rentals - capacity purchase price under TPPA 25.2 1,900,039 –
+ 25.3 19,162,498 1,563,320
+
+ 25.1
+ Revenue from contract with customer
+ Energy Purchase Price 19,997,026 1,563,320
+ Sales tax (2,936,482) –
+ Net Energy Purchase Price 17,060,544 1,563,320
+ Cost of Working Capital Component 201,915 –
+ 25.1.1 17,262,459 1,563,320
+
+ 25.1.1 Revenue from contract with customer disaggregated
+ by pattern of revenue recognition is as follows:
+ Revenue recognized at a point in time - Energy
+ Purchase Price 17,060,544 1,563,320
+ Revenue recognized over time - Cost of Working
+ Capital Component 201,915 –
+ 17,262,459 1,563,320
+
+ 25.1.2 Revenue from contract with customer represents the amount recoverable from CPPA-G in respect of reimbursement of
+ Fuel Cost and Cost of Working Capital Components for this generation.
+
+ 25.2 Operating lease rentals - Capacity Purchase Price under TPPA
+ As disclosed in note 12.1, lease income relating to the operating lease is recognized in profit or loss on a systematic
+ basis over the lease term in accordance with IFRS 16. For the purposes of the TPPA, lease income comprises the fixed
+ or in-substance fixed components of the capacity payment that represent consideration for making the contracted
+ capacity available, including fixed O&M, insurance and the fixed return on equity component, as applicable. Variable
+ consideration linked to actual dispatch, fuel charges and other variable operating components is excluded from lease
+ income and is recognized as revenue in the period in which the related generation or dispatch occurs.
+
+ (Rupees in
+ Note thousand)
+
+ 25.2.1
+ Maturity analysis of future lease receipts
+ 2027 2,766,509
+ 2028 2,766,509
+ 2029 553,302
+ 25.2.2 6,086,320
+
+ 25.2.2 These are estimated figures based on management’s judgement considering the expected utilization pattern and
+ indexations.
+
+ 25.3 These figures represent management’s best estimates, determined with reference to the projected indexation factors.
+ The key indexation factors include the fuel cost, heat rate, variable and fixed operation and maintenance (O&M)
+ components, calorific value, and start-up costs.
+
+
+
+
+110 Annual Report 2026
+----
+2026 2025
+ Note (Rupees in thousand)
+
+28
+ Administrative expenses
+ Legal and professional charges 239,952 92,738
+ Motor vehicles running 75,923 66,292
+ Repairs and maintenance 69,233 58,316
+ Colony running cost 56,982 49,945
+ Regulatory fee 53,773 34,912
+ Computer charges 36,366 31,471
+ Education fee 33,413 30,439
+ Travelling 33,079 71,217
+ Printing, stationery and periodicals 19,317 19,841
+ Postage, telephone and telex 14,928 13,900
+ Depreciation on property, plant and equipment 12.2 2,517 –
+ Training expenses 466 622
+ Rent, rates and taxes 7,856 73,021
+ Auditors’ remuneration 28.1 21,723 13,092
+ Advance written off – 23
+ Other expenses 92,859 100,638
+ 758,387 656,467
+
+28.1
+ Auditors’ remuneration
+ The charges for auditors’ remuneration include the following:
+ Statutory audit 7,548 6,672
+ Half yearly review 2,656 2,414
+ Workers’ Profit Participation Fund audit, Employees Provident and
+ Pension Fund audit, special reports and certificates 1,758 2,420
+ Other audit related work 7,337 –
+ Out of pocket expenses 2,424 1,586
+ 21,723 13,092
+
+29
+ Other operating expenses
+ Workers’ Welfare Fund 42,661 223,956
+ Workers’ Profit Participation Fund 185,126 169,425
+ Project cost 29.1 4,632 55,022
+ Exchange loss – 12,539
+ 232,419 460,942
+
+29.1 As explained in note 2.2, the Company is exploring opportunities for diversification of its operations in brownfield/
+ greenfield projects especially in renewable energy sector, this represents costs incurred in respect of these projects.
+
+
+
+
+KOT ADDU POWER COMPANY LIMITED 113
+----
+NOTES TO THE
+ FINANCIAL STATEMENTS
+ For the year ended June 30, 2026
+
+ 2026 2025
+ Note (Rupees in thousand)
+
+ 30Other income
+ Income from financial assets 
+ Income on bank deposits - conventional 605,449 177,667
+ Income on long term deposits - conventional 55,072 –
+ Profit on long term deposits - shariah compliant 224,884 –
+ Income from mutual funds 30.1 2,706,106 6,840,871
+ Interest on T-bills - conventional 182,130 –
+ Exchange gain on loans translation 33,061 –
+ Exchange gain - others 5,636 –
+ Interest on late payment - CPPA-G 30.2 142,707 12,954
+ 3,955,045 7,031,492
+ Income from non-financial assets
+ Unclaimed balances written back 173,776 419
+ Gain on disposal of property, plant and equipment 782 –
+ Gain on disposal of non - current assets held for sale 635,850 2,431
+ Scrap sales 6,555 3,617
+ House rent recovery 4,906 5,154
+ Others 93,980 30,322
+ 915,849 41,943
+ 4,870,894 7,073,435
+
+ 30.1
+ Income from mutual funds
+ Dividend income - 65,814
+ Unrealized loss on fair valuation (5,294) (106,433)
+ Capital gain on redemption 2,711,400 6,881,490
+ 30.1.1 2,706,106 6,840,871
+
+ 30.1.1 Included in this is income from shariah-compliant mutual funds amounting to Rs. 821 million (2025: Rs. 4,713 million).
+
+ 30.2 This represents a late payment surcharge of three month Kibor plus 1 percent per annum charged in case the amounts
+ due by the Power Purchaser are not paid within due dates (30 days from invoice date) as prescribed in the TPPA i.e.
+ default by CPPA-G in timely payment. This income is as per terms of the TPPA and not Shariah-compliant.
+
+ 2026 2025
+ (Rupees in thousand)
+
+ 31Finance cost
+ Interest and mark up including commitment charges on
+ - finances under markup arrangements (Islamic
+ finances) - secured 34,318 3,434
+ - finances under markup arrangements (conventional
+ finances) - secured 119,446 208,248
+ - long term finances (Islamic finances) - secured 140,724 –
+ - long term finances (conventional finances) - secured 47,871 –
+ - car ijarah 19,382 34,011
+ Bank and other charges 5,165 2,671
+ 366,906 248,364
+
+
+
+
+114 Annual Report 2026
+----
+NOTES TO THE
+ FINANCIAL STATEMENTS
+ For the year ended June 30, 2026
+
+ 35.1 Following are the associated undertakings / companies and post retirement benefits plans along with basis of their
+ relationship with the Company with whom the Company had entered into transactions during the current year;
+ Name of related parties Direct shareholding Relationship
+
+ WAPDA 40.25% Associated undertaking
+ KAPCO Employees Empowerment Trust 5.48% Common management
+ Attock Cement Pakistan Limited 46.02% Associated undertaking
+ CPPA-G – Associated undertaking
+ Central Depositary Company – Common directorship
+ Fauji Cement Company Limited – Joint Investor
+ Post retirement benefit plans:
+ – KAPCO Employees provident fund trust – Post employment benefits plan
+
+ 2026 2025
+ Note MWh MWh
+
+ 36Capacity and production
+ Annual generation capacity for blocks included in TPPA
+ [based on 8,760 hours (2025: 8,760 hours)] 36.1 4,380,000 4,336,200
+ Annual generation capacity for blocks not included in TPPA
+ [based on 8,760 hours (2025: 8,760 hours)] 36.2 5,229,864 5,229,864
+ Actual energy delivered from blocks included in TPPA 479,153 52,705
+
+ 36.1 During the year, electricity generation was carried out in accordance with the terms of the renewed Tripartite Power
+ Purchase Agreement (TPPA), with energy uptake and delivery to the Power Purchaser based on the agreed dispatch
+ requirements. The level of energy delivered by the plant depends on the load demanded by Power Purchaser and the
+ plant’s availability.
+
+ 36.2 As disclosed in Note 24, the assets related to GT III and GT IV were classified by the Company as held for sale in the
+ previous year and were disposed of during the current year. Accordingly, the associated generation capacity has been
+ excluded from operational reporting.
+
+ 37 Rates of exchange
+ Liabilities in foreign currencies as on June 30, 2026 have been translated into Rupees at USD 0.3590 (2025: USD
+ 0.3520), EURO 0.3149 (2025: EURO 0.3005) and GBP 0.2713 (2025: GBP 0.2566) equal to Rs. 100.
+
+
+
+
+118 Annual Report 2026

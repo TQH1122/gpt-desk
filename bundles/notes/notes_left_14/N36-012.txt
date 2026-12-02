@@ -1,0 +1,821 @@
+Label: N36-012
+Company: Merit Packaging Limited
+Report year (YEAR): 2025
+
+GRAVURE PRODUCTION
+
+
+
+
+ STORE
+
+
+
+
+46 MERIT PACKAGING LIMITED
+----
+STATEMENT OF FINANCIAL POSITION
+ As at June 30, 2025
+ Note 2025 2024
+ (Rupees)
+ ASSETS
+ NON-CURRENT ASSETS
+ Property, plant and equipment
+ Operating fixed assets 2,349,700,653 6
+ 2,805,924,011
+ Capital work in progress 11,949,395 7
+ 115,560,403
+ 2,361,650,048 2,921,484,414
+ Right-of-use asset 8 125,851,534 140,062,324
+ Intangible assets 9 60,928 152,310
+ Long-term deposits 10 12,249,187 12,249,187
+ 2,499,811,697 3,073,948,235
+ CURRENT ASSETS 
+ Stores and spares 11 97,482,688 114,458,557
+ Stock-in-trade 12 545,652,000 452,569,120
+ Trade debts 13 792,650,635 1,196,428,201
+ Loans and advances 14 39,752,529 28,842,424
+ Advances, trade deposits and short-term prepayments 15 71,608,952 86,904,401
+ Other receivables 16 23,675,667 17,748,043
+ Tax refund due from Government 17 322,094,873 266,477,044
+ Taxation - net 18 127,015,061 69,096,960
+ Cash and bank balances 19 2,657,049 21,309,718
+ 2,022,589,454 2,253,834,468
+ Assets classified as held for sale 20 494,340,500 - 
+ TOTAL ASSETS 5,016,741,651 5,327,782,703
+ EQUITY AND LIABILITIES 
+ SHARE CAPITAL AND RESERVES 
+ Rs. 10/- each 21 2,000,000,000 2,000,000,000
+ Issued, subscribed and paid-up capital 21 1,999,584,270 1,999,584,270
+ Capital reserves
+ Surplus on revaluation of plant and machinery 22 942,873,017 973,961,544
+ Equity portion of loan - associated company 691,148,871 789,949,781
+ Share premium reserve 298,325,000 298,325,000
+ Revenue reserves 
+ General reserves 106,800,000 106,800,000
+ Accumulated losses (1,766,665,825) (1,244,708,033)
+ 2,272,065,333 2,923,912,562
+ NON-CURRENT LIABILITIES 
+ Sub-ordinated loan 23 250,000,000 143,634,453
+ Long-term financing 24 - 46,823,699
+ Lease liability 25 133,616,819 142,388,067
+ 383,616,819 332,846,219
+ CURRENT LIABILITIES 
+ Trade and other payables 27 1,445,040,158 1,295,863,527
+ Mark-up accrued 28 21,951,915 36,397,482
+ Short-term borrowings 29 841,327,248 640,311,702
+ Current portion of long-term financing 24 46,823,699 93,647,402
+ Current portion of lease liability 25 5,787,336 4,674,666
+ Un-claimed dividend 129,143 129,143
+ 2,361,059,499 2,071,023,922
+ TOTAL EQUITY AND LIABILITIES 5,016,741,651 5,327,782,703
+ 
+ CONTINGENCIES AND COMMITMENTS 30 
+ 
+ The annexed notes from 1 to 54 form an integral part of these financial statements.
+
+
+
+
+ Iqbal Ali Lakhani Farrukh Shauket Ansari* Umair Ahmed
+ Director Director Chief Financial Officer
+
+
+ *Signed by the Director on behalf of the Company in the absence of the CEO.
+
+
+90 MERIT PACKAGING LIMITED
+----
+6.1 The cost of fully depreciated assets which are still in use as at June 30, 2025 is Rs. 140.589 million (2024: Rs. 183.685
+ million) having written down value of Rs. Nil (2024: Rs. Nil).
+
+6.2 Plant and machinery includes capital spares amounting to Rs. 289.896 million (2024: Rs. 318.065 million) having
+ written down value of Rs. 136.590 million (2024: Rs. 157.728 million).
+
+6.3 This amount represents revaluation surplus on plant and machinery including related electrical installation pertaining
+ to Gravure division which is classified as held for sale.
+
+6.4 The depreciation charge for the year has been allocated as follows:
+
+ Note 2025 2024
+ (Rupees)
+
+ Cost of sales 32 212,218,999 230,009,719
+ General and administrative expenses 33 6,658,954 4,905,321
+ Selling and distribution expenses 34 324,900 393,011
+ 219,202,853 235,308,051
+ 
+6.5 The Company had revalued its plant and machinery on September 01, 2004, June 25, 2009, June 30, 2012,
+ May 27, 2016, July 2, 2018, June 1, 2021 by an independent valuer M/s. Akbani & Javed Associates and on
+ June 27, 2023 by an independent valuer M/s Joseph Lobo (Private) Limited on the basis of market value.
+
+ The incremental value of the building / improvement on leasehold land and plant and machinery so revalued
+ are being depreciated over the remaining useful lives of these assets at the date of revaluation.
+
+ At the time of latest revaluation, estimated forced sales value of revalued assets was Rs. 3,358.501 million.
+
+ In the absence of current prices in an active market, the fair value of property and machine are determined by
+ taking into account the following factors:
+
+ - Make, model, country of origin etc.;
+ - Operational capacity;
+ - Present physical condition;
+ - Resale prospects; and
+ - Obsolescence.
+ 
+ The valuation is considered to be level 3 in the fair value hierarchy due to the above unobservable inputs used in
+ the valuation. Most significant input in this valuation is the current replacement cost which is adjusted for factors
+ above.
+
+6.6 Had there been no revaluation, the net book value of the specific classes of property, plant and equipment
+ would have been as follows:
+ 2025 2024
+ (Rupees)
+
+ Plant and machinery 1,613,011,061 1,683,100,111
+ 1,613,011,061 1,683,100,111
+
+6.7 The aggregate net book value of operating ﬁxed assets disposed/written off during the year have not exceeded
+ Rs. 5 million, therefore, particulars of such assets have not been disclosed.
+
+7. CAPITAL WORK-IN-PROGRESS Note 2025 2024
+ 
+ (Rupees)
+ This comprises of:
+ Civil works 2,403,395 115,560,403
+ Plant and machinery 9,546,000 - 
+ 7.1 11,949,395 115,560,403
+ 
+7.1 Movement of carrying amount 
+ 
+ As at July 01 115,560,403 138,067,924
+ Additions (at cost) 116,337,313 246,381,120
+ Transfer to operating fixed assets (219,948,321) (268,888,641)
+ As at June 30 11,949,395 115,560,403
+ 
+
+
+
+ ANNUAL REPORT 2025 105
+----
+11.2 It includes an amount of Rs. 32.316 million relates to stores and spares of the Gravure unit, which has been shut
+ down.
+ Note 2025 2024
+12. STOCK-IN-TRADE 
+ (Rupees)
+ 
+ Raw materials 377,645,451 414,297,303
+ Packing materials 34,119,995 20,267,005
+ 411,765,446 434,564,308
+ Provision for slow moving and obsolete stock in trade 12.1 (716,116) (1,219,680)
+ 411,049,330 433,344,628
+ Work-in-process 32 56,285,511 11,663,076
+ Finished goods 12.2 78,317,159 7,561,416
+ 545,652,000 452,569,120
+ 
+12.1 Provision for slow moving and obsolete stock in trade comprises:
+ 
+ Balance at beginning of the year 1,219,680 1,328,632
+ Addition during the year 716,116 1,219,680
+ Reversal made during the year (1,219,680) (1,328,632)
+ (503,564) (108,952)
+ Balance at end of the year 716,116 1,219,680
+ 
+12.2 The net realisable value of the finishsed goods was lower than its cost as at year end which resulted in a write
+ down amounting to Rs. 6.59 million.
+
+13. TRADE DEBTS Note 2025 2024
+ 
+ (Rupees)
+ Unsecured - considered good
+ Due from associated companies 13.1 389,496,716 507,894,787
+ Others 403,153,919 688,533,414
+ 792,650,635 1,196,428,201
+ Considered doubtful 48,680,709 48,680,709
+ Allowance for expected credit losses (48,680,709) (48,680,709)
+ 792,650,635 1,196,428,201
+
+13.1 This comprises amounts receivable from:
+ 
+ Century Paper and Board Mills Limited 41,319,213 25,458,583
+ Colgate-Palmolive (Pakistan) Limited 341,192,186 480,884,929
+ Caraway (Private) Limited - 154,932
+ SIZA Foods (Private) Limited 6,985,317 1,396,343
+ 389,496,716 507,894,787
+
+13.2 The aging analysis of balances due from related parties are as follows:
+ 
+ Not past due 122,391,917 479,097,260
+ Past due 1-30 days 198,688,542 19,929,316
+ Past due 30-90 days 47,439,174 619,485
+ Past due over 90 days 20,977,083 8,248,726
+ 389,496,716 507,894,787
+ 
+13.3 The maximum amount due from related parties at the end of any month during the year was Rs. 609.872 million
+ (2024: Rs. 714.384 million).
+
+14. LOANS AND ADVANCES Note 2025 2024
+ (Rupees)
+ Unsecured, considered good 
+ Advances
+ -to employees 14.1 9,657,663 574,500
+ -to suppliers 14.2 & 14.3 30,094,866 28,267,924
+ -to chief executive officer 4,000,000 - 
+ 43,752,529 28,842,424
+ Provision for doubtful (4,000,000) - 
+ 39,752,529 28,842,424
+ 
+
+
+
+
+ ANNUAL REPORT 2025 107
+----
+23.1 During the year ended June 30, 2024, the sponsors had extended the interest free loan amounting to Rs. 250 million.
+ The loan is obtained to meet the working capital requirements,financing the capital expenditure and for funding
+ business activities. This loan was discounted at current market rate ranging from 22.60% to 22.84% per annum and
+ the difference between the principal amount and the fair value was recorded in equity.
+
+ Effective from October 1, 2024, the waiver of markup on the loan was revoked, and the loan was converted into an
+ interest-bearing facility. As a result, the loan, with a carrying value of Rs. 151.2 million the unwinding effect of Rs. 16.2
+ million on the date of revised agreement, was increased by Rs. 98.8 million, and the corresponding adjustment has
+ been reflected in equity. The interest rate applicable to the restructured loan is based on the three-month KIBOR plus
+ a 0.5% spread, payable on a quarterly basis. The loan tenure remains unchanged at three years.
+
+ This loan shall remain sub-ordinated to the financing facilities extended by the banks to the Company. The loan shall
+ not be repaid until the entire amount of financing facilities and any payments due in respect of financing facilities or
+ any other finance extended / provided by the banks to the Company, have been paid in full by the Company to the
+ banks and the banks have notified to the sponsors of such payments; and / or the banks otherwise give any permission
+ in writing to the Company to make full or part of the payments due under the long term financing to the associated
+ undertakings.
+
+ 24. LONG TERM FINANCING Note 2025 2024
+ (Rupees)
+ Secured 
+ From banking companies 
+ Islamic mode
+ Dubai Islamic Bank Pakistan Limited 46,823,699 140,471,101
+ Less: Current portion shown under current liabilities (46,823,699) (93,647,402)
+ 24.1 - 46,823,699
+ Unsecured 
+ From associated undertakings 
+ As at July 01 - 1,141,605,321
+ Notional markup - 110,993,358
+ Equity component on restructuring of loan during the year - (52,598,679)
+ Paid during the year - (1,200,000,000)
+ As at June 30 - - 
+ - 46,823,699
+ 
+ 24.1 This loan has been obtained from banking companies for the purpose of financing capital expenditure and secured
+ against first pari passu charge on specific property, plant and equipments of the Company. The effective rate of mark-
+ up was 13.08% to 23.03% (2024: 22.18% to 24.39%) payable quarterly.
+ 2025 2024
+ 25 LEASE LIABILITY (Rupees)
+ 
+ Present value of lease payments: 139,404,155 147,062,733
+ -against assets under right-of-use assets 
+ 
+ Less: Current portion shown under current liabilities (5,787,336) (4,674,666)
+ 133,616,819 142,388,067
+ Movement of lease liabilities 
+ As at July 01 147,062,733 - 
+ Additions - 144,415,122
+ Written off (96,599) -
+ Finance cost 31,438,021 2,647,611
+ Payments made during the year (39,000,000) - 
+ As at June 30 139,404,155 147,062,733
+ 
+ 
+ This represents sale and lease back arrangement with a related party. SIZA Services (Private) Limited for factory land
+ and building. The term of lease is for a period of ten years at KIBOR + 1.6%. The purpose of such transaction is to
+ allow the company to maintain continuous operations.
+
+
+
+
+110 MERIT PACKAGING LIMITED
+----
+25.1 Maturity analysis-contractual cash flow
+ 2025
+ (Rupees)
+ Minimum lease Net Present
+ payments Interest value
+ Within one year 36,000,000 30,212,664 5,787,336
+ Over one year to 5 years 144,000,000 103,315,135 40,684,865
+ Over 5 years 141,000,000 48,068,046 92,931,954
+ Total lease liability 321,000,000 181,595,845 139,404,155
+
+ Current portion of lease liability 36,000,000 30,212,664 5,787,336
+ Non current portion of lease liability 285,000,000 151,383,181 133,616,819
+ 321,000,000 181,595,845 139,404,155
+
+
+ 2024
+ (Rupees)
+ Minimum lease Net Present
+ payments Interest value
+ Within one year 36,000,000 31,325,334 4,674,666
+ Over one year to 5 years 144,000,000 111,137,188 32,862,812
+ Over 5 years 180,000,000 70,474,745 109,525,255
+ Total lease liability 360,000,000 212,937,267 147,062,733
+
+ Current portion of lease liability 36,000,000 31,325,334 4,674,666
+ Non current portion of lease liability 324,000,000 181,611,933 142,388,067
+ 360,000,000 212,937,267 147,062,733
+
+26. DEFERRED TAXATION
+
+ The Company has accumulated tax losses and unabsorbed tax depreciation till June 30, 2025 of Rs. 776.704
+ million and Rs. 2,384.418 million respectively. The Company has not recognized the deferred tax asset of Rs.
+ 159.421 million as management expects that the company will remain under minimum tax for forseeable future.
+ Note 2025 2024
+27. TRADE AND OTHER PAYABLES
+ (Rupees)
+ Creditors 27.1 1,361,243,311 1,174,978,456
+ Accrued liabilities 14,741,543 37,630,376
+ Advances from customers 51,197 51,197
+ Provision for compensated absences 2,726,936 - 
+ Minimum tax - levy 66,277,074 83,203,401
+ Others 97 97
+ 1,445,040,158 1,295,863,527
+
+27.1 This includes an amount payable to associated companies amounting to Rs. 862.739 million (2024: Rs. 634.463
+ million).
+
+28. MARK-UP ACCRUED 2025 2024
+ Note
+ (Rupees)
+ Mark-up accrued on:
+ Short-term borrowings 20,907,235 30,990,962
+ Long term financing 1,044,680 5,406,520
+ 21,951,915 36,397,482
+
+29. SHORT-TERM BORROWINGS
+
+ Running finance 29.1 841,327,248 640,311,702
+
+29.1 The Company has short term running finance facilities from various banks under mark-up arrangements in
+ aggregate amount of Rs. 920 million (2024: Rs. 945 million) having mark-up at rates ranging from 12.33% to
+ 24.23% (2024: 22.41% to 24.66%) per annum calculated on a daily utilization basis and payable quarterly. The
+ unutilized balance at the end of the year was Rs. 79 million (2024: Rs. 305 million).
+
+
+
+
+ ANNUAL REPORT 2025 111
+----
+The Company also has a facility for opening letters of credit under mark-up arrangements as at June 30, 2025
+ amounting to Rs. 470 million (June 30, 2024: Rs. 445 million) including sublimit of running finance amounting
+ to Rs. 375 million (June 30, 2024: Rs. 350 million) from various commercial banks. This facility remains unutilized
+ as at reporting date (i.e., June 30, 2025).
+
+ These arrangements are secured by pari passu hypothecation charge on stores and spares, stock-in-trade and
+ trade debts.
+
+ 30. CONTINGENCIES AND COMMITMENTS
+
+ There were no contingencies and commitments as at June 30, 2025 (2024: None).
+
+ 31. REVENUE
+ 2025 2024
+ (Rupees)
+ Gross sales
+ Local sales 6,052,146,908 7,837,924,219
+ Export sales 160,943,220 2,719,408
+ 6,213,090,128 7,840,643,627
+ Less:
+ Sales tax (922,728,287) (1,194,613,810)
+ Sales return (9,429,220) (7,552,449)
+ (932,157,507) (1,202,166,259)
+ 5,280,932,621 6,638,477,368
+ 31.1 Disaggregation of revenue:
+
+ In the following table, revenue is disaggregated by geographical markets:
+ Note 2025 2024
+ (Rupees)
+ Geographical market:
+ -Pakistan 5,119,989,401 6,635,757,960
+ -Kenya 160,943,220 2,719,408
+ 5,280,932,621 6,638,477,368
+
+ 32. COST OF SALES
+
+ Materials consumed 32.1 3,933,624,167 4,757,372,292
+ Packing material consumed 32.2 121,705,545 142,517,831
+ Stores and spares consumed 233,102,611 193,119,175
+ Salaries, wages and other benefits 32.3 341,018,151 276,780,369
+ Outsourced services 15,439,859 11,085,600
+ Power and fuel 289,084,586 299,479,858
+ Depreciation 6.4 & 8 226,333,190 231,186,713
+ Rent, rates and taxes 13,498,574 27,830,653
+ Repairs and maintenance 178,431,186 158,773,181
+ Vehicle running expenses 9,851,046 8,831,644
+ Insurance 20,086,777 22,077,137
+ Printing and stationery 5,315,555 6,009,872
+ Communication charges 2,807,536 3,765,900
+ Travelling and conveyance 3,575,803 5,067,540
+ Fees and subscription 3,211,839 581,624
+ Software license and implementation fee 17,031,325 688,388
+ Other expenses 10,926,316 6,099,981
+ Manufacturing cost 5,425,044,066 6,151,267,758
+ Opening work-in-process 11,663,076 33,173,969
+ Closing work-in-process 12 (56,285,511) (11,663,076)
+ (44,622,435) 21,510,893
+ Cost of goods manufactured 5,380,421,631 6,172,778,651
+ Opening stock of finished goods 7,561,416 15,146,832
+ Closing stock of finished goods 12 (78,317,159) (7,561,416)
+ (70,755,743) 7,585,416
+ 5,309,665,888 6,180,364,067
+
+
+
+
+112 MERIT PACKAGING LIMITED
+----
+Note 2025 2024
+ (Rupees)
+40.1.1 Asset / (liability) recognised in statement of financial position
+
+ Fair value of plan assets 40.1.3 91,621,962 81,342,571
+ Present value of defined benefit obligation 40.1.4 (68,033,330) (63,658,959)
+ Closing net asset 16 23,588,632 17,683,612
+
+40.1.2 Movement of the asset / (liability) recognized in the statement of financial position
+ Note 2025 2024
+ (Rupees)
+
+ Opening net asset / (liability) 17,683,612 26,452,240
+ (Charge) / income for the year 40.1.5 (1,288,607) 216,205
+ Remeasurement gain / (loss) recognized in
+ other comprehensive income 40.1.6 7,193,627 (8,984,833)
+ Closing net asset / (liability) 23,588,632 17,683,612
+
+40.1.3 Movement in the fair value of plan assets
+
+ Balance as at July 01 81,342,571 72,107,509
+ Interest income on plan assets 40.1.5 11,998,029 11,136,462
+ Remeasurement - Actuarial (loss) / gain 40.1.6 (1,718,638) 5,249,474
+ Contribution by the employer - - 
+ Benefits paid 40.1.4 - (7,150,874)
+ Balance as at June 30 40.1.1 91,621,962 81,342,571
+
+40.1.4 Movement in the present value of defined benefit obligation
+
+ Balance as at July 01 (63,658,959) (45,655,269)
+ Current service cost 40.1.5 (3,896,940) (4,082,284)
+ Interest cost 40.1.5 (9,389,696) (6,837,973)
+ Remeasurement - Actuarial gain /(loss) 40.1.6 8,912,265 (14,234,307)
+ Benefits paid 40.1.3 - 7,150,874
+ Balance as at June 30 40.1.1 (68,033,330) (63,658,959)
+
+40.1.5 Expenses / (Income) recognised in statement of profit or loss
+
+
+ Current service cost 40.1.4 3,896,940 4,082,284
+ Interest cost 40.1.4 9,389,696 6,837,973
+ Interest income on plan assets 40.1.3 (11,998,029) (11,136,462)
+ Expense / Income for the year 40.1.2 1,288,607 (216,205)
+
+40.1.6 Remeasurement gains/(losses) recognized in other comprehensive income
+
+ Remeasurement gains / (losses) on defined benefit obligation 40.1.4 8,912,265 (14,234,307)
+ Remeasurement (loss) / gain on plan assets 40.1.3 (1,718,638) 5,249,474
+ 40.1.2 7,193,627 (8,984,833)
+
+40.1.7 Composition of the fair value of plan assets
+
+ 2025 2024
+ Rupees Percentage Rupees Percentage
+ Debt 14,224,682 16% 12,630,331 15%
+ Equity and Mutual fund 69,585,478 76% 35,033,178 43%
+ Cash with banks 1,663,457 2% 22,742,578 28%
+ Others 6,148,345 7% 11,450,308 14%
+ 91,621,962 81,856,395
+
+
+
+
+ ANNUAL REPORT 2025 115
+----
+41.1 Working capital changes 2025 2024
+ (Rupees)
+ (Increase) / decrease in current assets:
+ Stores and spares 16,975,869 (48,295,686)
+ Stock-in-trade (93,082,880) 311,405,429
+ Trade debts 403,777,566 247,123,492
+ Loans and advances (10,910,105) (225,169)
+ Advances, trade deposits and short-term prepayments 15,295,449 (51,088,213)
+ Other receivables 1,266,003 1,317,264
+ Tax refund due from Government (55,617,829) 20,899,045
+ 277,704,073 481,136,162
+ Increase / (decrease) in current liabilities:
+ Trade and other payables 149,176,631 (518,335,435)
+ 426,880,704 (37,199,274)
+
+42. RECONCILIATION OF MOVEMENT OF LIABILITIES TO CASH FLOWS ARISING FROM FINANCING ACTIVITIES
+
+ 2025
+ Liabilities
+ Description Sub ordinated Long Term Lease
+ Loan Financing Liabilities Total
+ (Rupees)
+ Balance as at July 1, 2024 143,634,453 140,471,101 147,062,733 431,168,287
+ Impact of notional mark up 7,564,637 - 31,438,021 39,002,658
+ written off - - (96,599) (96,599)
+ Equity comonent on rescheduling 98,800,910 - - 98,800,910
+ Repayment of long-term financing
+ / Repayment of lease - (93,647,402) (39,000,000) (132,647,402)
+ Balance as at June 30, 2025 250,000,000 46,823,699 139,404,155 436,227,854
+
+
+ 2024
+ Liabilities
+ Description Sub ordinated Long Term Lease
+ Loan Financing Liabilities Total
+ (Rupees)
+ Balance as at July 1, 2023 238,767,487 1,426,975,163 - 1,665,742,650
+ Impact of notional mark up 24,802,976 110,993,358 2,347,611 138,443,945
+ Additions - - 144,145,122 144,145,122
+ Written of - - - -
+ Equity comonent on rescheduling (114,969,654) (52,598,679) - (167,568,333)
+ Repayment of long-term financing - (1,344,898,741) - (1,344,898,741)
+ Balance as at June 30, 2024 148,600,809 140,471,101 147,062,733 436,134,643
+
+
+
+ Note 2025 2024
+43. CASH AND CASH EQUIVALENTS: 
+ (Rupees)
+ 
+ Cash and bank balances 19 2,657,049 21,309,718
+ Short-term borrowings 29 (841,327,248) (640,311,702)
+ (838,670,199) (619,001,984)
+ 
+44. TRANSACTIONS WITH RELATED PARTIES 
+ 
+ The related parties comprise of related group companies, local associated companies, staff retirement funds,
+ directors and key management personnel.
+
+
+
+
+ ANNUAL REPORT 2025 117
+----
+Transactions with related parties and remuneration and benefits to key management personnel under the terms
+ of their employment are as follows:
+
+ 2025 2024
+ Nature of transaction Nature of Relation Basis of Relation
+ (Rupees)
+
+ Sale of goods, services and reimbursement
+ of expenses
+ Colgate Palmolive Pakistan Limited Associated company Common Director 2,192,331,312 2,921,699,481
+ Century Paper & Board Mills Limited Associated company Common Director 133,347,739 166,173,335
+ Caraway (Private) Limited Associated company Common Director 9,516,914 8,173,538
+ SIZA Foods (Pvt) Ltd Associated company Common Director 12,259,822 1,396,341
+ Purchase of goods, services and reimbursement
+ of expenses
+ Century Paper & Board Mills Limited Associated company Common Director 2,620,529,605 2,942,264,199
+ Century Insurance Company Limited Associated company Common Director 55,344,639 26,418,891
+ Princeton Travels (Private) Limited Associated company Common Director 413,289 2,800,332
+ Lakson Business Solutions Limited Associated company Common Director 866,145 3,727,445
+ SIZA Services (Private) Limited Associated company Common Director
+ and 24.20% shares held 45,805,170 3,475,740
+ Cyber Internet Services (Private) Limited Associated company Common Director 5,324,928 2,706,744
+ Sybrid (Private) Limited Associated company Common Director 1,750,098 42,734
+ Rent & other allied charges
+ Hassanali & Gulbano Lakhani Foundation Associated company Trustee 451,794 376,627
+ Insurance claim
+ Century Insurance Company Limited Associated company Common Director - 2,141,006
+ Loan repayment
+ SIZA (Private) Limited Associated company Common Director
+ and 24.90% shares held - 750,000,000
+ SIZA Commodities (Pvt.) Limited Associated company Common Director
+ and 11.24% shares held - 450,000,000
+ Sale of land and building
+ SIZA Services (Private) Limited Associated company Common Director
+ and 24.20% shares held - 1,554,592,000
+ Advances & reimbursements Advances Key Management Personnel - 4,000,000 - 
+ Reimbursement of expenses Key Management Personnel - 181,572 - 
+ Others
+ Remuneration and other benefits Key Management Personnel - 32,419,687 28,894,069
+ Contribution to Staff Retirement Benefit Plans Employees Fund - 12,458,327 7,122,293
+
+
+ 2025 2024
+ 44.1 Year end balances
+ (Rupees)
+ Receivable from associated companies 389,496,716 507,894,787
+ Payable to associated companies 862,738,651 634,463,019
+ Sub-ordinated loan 250,000,000 143,634,453
+
+ 44.2 There are no transactions with key management personnel other than under their terms of employment.
+
+ 45. REMUNERATION OF CHIEF EXECUTIVE AND EXECUTIVES
+
+ The aggregate amounts charged in the financial statements for remunerations, including all benefits to Chief
+ Executive and Executives of the Company were as follows:
+
+ 2025
+ Chief Non -
+ Executive Executives Total Executives
+ Directors
+ (Rupees)
+ Managerial remuneration 11,062,400 12,425,298 23,487,698 - 
+ House rent 4,963,908 1,225,880 6,189,788 - 
+ Bonus 1,907,087 2,136,498 4,043,585 - 
+ Retirement benefits 993,292 904,896 1,898,188 - 
+ Motor vehicle expenses 748,502 3,287,776 4,036,278 - 
+ Medical allowances 1,103,092 1,225,880 2,328,972 - 
+ Directors fee - - - 850,000
+ Total 20,778,281 21,206,228 41,984,509 850,000
+
+ Number of persons 1 6 7 3
+
+
+
+118 MERIT PACKAGING LIMITED
+----
+2024
+ Chief Non -
+ Executive Executives Total Executives
+ Directors
+ (Rupees)
+ Managerial remuneration 9,796,854 10,881,731 20,678,585 - 
+ House rent 4,404,390 4,871,699 9,276,089 - 
+ Bonus 1,702,701 1,864,928 3,567,629 - 
+ Retirement benefits 881,394 717,810 1,599,204 - 
+ Motor vehicle expenses 757,896 2,467,211 3,225,107 - 
+ Medical allowances 978,756 1,082,603 2,061,359 - 
+ Directors fee - - - 775,000
+ Total 18,521,991 21,885,982 40,407,973 775,000
+
+ Number of persons 1 6 7 3
+
+45.1 The current and corresponding year figures include remunerations of Company’s   Executives whose basic salary
+ exceeds twelve hundred thousand rupees in a financial year.
+
+45.2 The company also provides vehicles for use of Chief Executive and certain Executives.
+
+46. CAPACITY AND PRODUCTION 
+ 
+ Printing is a service industry involving the processing of printing material on a mix of different size machines having 1
+ to 9 colour units. The paper and board used is dependent on the customers’ requirements ranging from 215 gsm to
+ 370 gsm of a large variety of products involving several processes during and post printing. Due to many variables and
+ complexities involved, the capacity is not determinable.
+
+47. FINANCIAL INSTRUMENTS BY CATEGORY 
+ 2025 2024
+ Financial assets as per statement of financial position 
+ (Rupees)
+ Amortized cost 
+ Long-term deposits 12,249,187 12,249,187
+ Trade debts 792,650,635 1,196,428,201
+ Short-term deposits 1,458,000 1,458,000
+ Other receivables 23,674,972 17,748,043
+ Cash and bank balances 2,657,049 21,309,718
+ 832,689,843 1,249,193,149
+ Financial liabilities as per statement of financial position 
+ Amortized cost 
+ Subordinated loan 250,000,000 143,634,453
+ Long term financing including current portion 46,823,699 140,471,101
+ Long term lease liability including current portion 139,404,155 147,062,733
+ Trade and other payables 1,445,040,158 1,295,863,527
+ Mark-up accrued 21,951,915 36,397,482
+ Short term borrowings 841,327,248 640,311,702
+ 2,744,547,175 2,403,740,998
+ 
+48. FINANCIAL RISK MANAGEMENT OBJECTIVES AND POLICIES 
+ 
+48.1 Risk management policies 
+ 
+ The Company’s objective in managing risks is the creation and protection of share holders’ value. Risk is inherent in the
+ Company’s activities, but it is managed through a process of ongoing identification, measurement and monitoring,
+ subject to risk limits and other controls. The process of risk management is critical to the Company’s continuing
+ profitability. The Company is exposed to credit risk, liquidity risk and market risk (which includes interest rate risk and
+ other price risk) arising from the financial instruments it holds.
+
+ The Company finances its operations through equity, borrowings and management of working capital with a view to
+ maintaining an appropriate mix between various sources of finance to minimize risk.
+
+48.2 Credit risk 
+ 
+ Credit risk represents the accounting loss that would be recognized at the reporting date if counter parties fail to
+ perform as contracted and arises principally from trade and other receivables. The Company’s policy is to enter
+ into financial contracts with reputable counter parties in accordance with the internal guidelines and regulatory
+ requirements.
+
+
+ ANNUAL REPORT 2025 119
+----
+Incorporation Number K-206/5831
+ CUIN Registration NO. 0007464
+
+ Shareholding
+ No. of Shareholders From To Total Number of Shares held
+ 1 320,001 325,000 Shares 325,000
+ 1 340,001 345,000 Shares 341,950
+ 1 345,001 350,000 Shares 346,448
+ 1 370,001 375,000 Shares 375,000
+ 1 395,001 400,000 Shares 400,000
+ 3 495,001 500,000 Shares 1,500,000
+ 1 500,001 505,000 Shares 501,093
+ 1 515,001 520,000 Shares 520,000
+ 1 520,001 525,000 Shares 521,614
+ 1 585,001 590,000 Shares 587,500
+ 1 660,001 665,000 Shares 664,593
+ 1 1,225,001 1,230,000 Shares 1,229,000
+ 1 1,995,001 2,000,000 Shares 2,000,000
+ 1 3,025,001 3,030,000 Shares 3,029,185
+ 1 4,605,001 4,610,000 Shares 4,609,464
+ 1 22,465,001 22,470,000 Shares 22,466,260
+ 1 42,385,001 42,390,000 Shares 42,386,185
+ 1 48,390,001 48,395,000 Shares 48,391,907
+ 1 49,785,001 49,790,000 Shares 49,789,648
+ 
+ 
+ 2,114 Total 199,958,427
+
+
+
+
+ CATEGORIES OF SHAREHOLDERS
+ Categories of Shareholders Shares Held Percentage
+Directors, Chief Executive Officer, and their spouse and minor children 452,306 0.23
+Associated Companies, undertakings and related parties 163,042,109 81.54
+NIT and ICP 4,609,464 2.30
+Banks, Development Financial Institutions, Non Banking 385 0.00
+Financial Institutions
+Insurance Companies NIL -
+Modarabas and Mutual Funds 500,000 0.25
+Shareholders holding 10 % 163,034,000 81.53
+General Public 
+ a. Local 28,346,149 14.18
+ b. oreign NIL -
+Others 3,008,014 1.50
+
+
+NOTE: Some of the shareholders are reflected in more than one category.
+
+
+
+
+ ANNUAL REPORT 2025 125
+----
+DETAILS OF PATTERN OF SHAREHOLDING
+ For the Year Ended June 30, 2025
+ Number of
+ Shareholders’ category
+ shares held
+ i. ASSOCIATED COMPANIES, UNDERTAKINGS AND RELATED PARTIES
+ 1. SIZA (Private) Limited 49,789,648
+ 2. SIZA Services (Pvt.) Limited 48,391,907
+ 3. SIZA Commodities (Pvt.) Limited 22,466,260
+ 4. Premier Fashions (Pvt.) Limited 42,386,185
+ 5. Sultan Ali Lakhani 597
+ 6. Zulfiqar Ali Lakhani 100
+ 7. Shaista Sultan Ali Lakhani 334
+ 8. Fatima Lakhani 674
+ 9. Babar Ali Lakhani 2,710
+ 10. Bilal Ali Lakhani 580
+ 11. Danish Ali Lakhani 977
+ 12. Natasha Lakhani 2,137
+
+ ii. MODARABAS AND MUTUAL FUNDS
+ 1. CDC – Trustee National Investment (Unit) Trust 4,609,464
+ 2. CDC – Trustee Golden Arrow Stock Fund 500,000
+
+ iii. DIRECTORS, THEIR SPOUSES AND MINOR CHILDREN
+ 1. Iqbal Ali Lakhani Director 126,985
+ 2. Amin Mohammed Lakhani Director 126,142
+ 3. Anushka Lakhani Director 36,341
+ 4. Aftab Ahmad Director 124,000
+ 5. Farrukh Shauket Ansari Director 1,240
+ 6. Ahmed Munaf Director 35,971
+ 7. Sheikh Asim Rafiq Director 500
+ 8. Ronak Iqbal Lakhani W/o. Iqbal Ali Lakhani 443
+ 9. Saira Amin Lakhani W/o. Amin Mohammed Lakhani 684
+
+ iv. EXECUTIVES NIL
+
+ v. PUBLIC SECTOR COMPANIES AND CORPORATIONS NIL
+
+ vi. BANKS, DEVELOPMENT FINANCE INSTITUTIONS,
+ NON-BANKING FINANCE COMPANIES,
+ INSURANCE COMPANIES, TAKAFUL
+ MODARABAS AND PENSION FUNDS: 62,932
+
+ vii. SHAREHOLDERS HOLDING 5% OR MORE
+ [Other than those reported at i(1), i(2), i(3) and i(4)] NIL
+
+ viii. INDIVIDUALS AND OTHER THAN
+ THOSE MENTIONED ABOVE 31,291,616
+ 199,958,427
+
+ Note: Some of the shareholders are reflected in more than one Category.
+
+
+
+
+126 MERIT PACKAGING LIMITED

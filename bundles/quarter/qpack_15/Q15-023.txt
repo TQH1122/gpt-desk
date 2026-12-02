@@ -1,0 +1,41 @@
+Label: Q15-023
+
+FILE r.pdf pages=210 ocr=False consolidated_statements=False
+===== PLS page 150 =====
+Statement of Profit or Loss and
+Other Comprehensive Income
+FOR THE YEAR ENDED JUNE 30, 2026
+   2026   2025
+   Note   ---- Rupees in '000 ----
+Sales   30   34,920,913   35,201,281
+Cost of sales   31   (31,961,742)   (31,240,385)
+Gross profit   2,959,171   3,960,896
+Distribution cost   32   (1,644,983)   (1,494,732)
+Administrative expenses   33   (579,316)   (666,049)
+Other income   34   304,674   89,210
+Other expenses   35   (45,858)   (75,722)
+Profit from operations   993,688   1,813,603
+Finance cost   36   (919,094)   (1,188,311)
+Profit before income tax, final tax and revenue tax   74,594   625,292
+Final tax   37.1   (17,512)   (7,676)
+Revenue tax   37.2   (436,846)   (271,698)
+(Loss) / profit before income tax   (379,764)   345,918
+Income tax
+Current tax - for the year (2025 : including super tax)   (289)   (235,878)
+   - for the prior years   (17,502)   (2,512)
+Deferred tax   37.5   26,868   (16,323)
+   9,077   (254,713)
+(Loss) / profit for the year   (370,687)   91,205
+Other comprehensive income / (loss)
+Item that will not be reclassified to profit or loss
+Re-measurement of staff retirement benefit obligation   6,308   (10,821)
+Impact of deferred tax   (915)   2,110
+Other comprehensive income / (loss) for the year - net of tax   5,393   (8,711)
+Total comprehensive (loss) / income for the year   (365,294)   82,494
+   -------- Rupees --------
+(Loss) / earnings per share - basic and diluted   38   (10.59)   2.60
+The annexed notes 1 to 49 form an integral part of these financial statements.
+   Aamir H. Shirazi   Mansoor Jamil Khan   Muhammad Shoaib
+   Chairman   Chief Executive Officer   Chief Financial Officer
+148 ANNUAL REPORT
+

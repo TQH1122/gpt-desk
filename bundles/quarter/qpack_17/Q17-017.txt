@@ -1,0 +1,34 @@
+Label: Q17-017
+
+FILE r.pdf pages=42 ocr=False consolidated_statements=False
+===== PLS page 18 =====
+Fateh Industries Ltd.
+____________________________________________________________________________________
+Statement of Profit or Loss
+For the year ended June 30, 2026
+   NOTE   30-06-2026   30-06-2025
+   NO.   Rupees   Rupees
+Sales   19   0   171,450
+Less: Cost of Sales   20   0   (440,423)
+Gross (Loss)/Profit   0   (268,973)
+Less: Administration Expenses   21   (5,508,687)   (3,690,338)
+Operating Loss   (5,508,687)   (3,959,311)
+Other Income   22   1,827,870   1,717,857
+Foreign Exchange Gain (Loss)   1,001,161   (2,114,818)
+   (2,679,656)   (4,356,272)
+Financial Expenses - Bank Charges   (1,760)   (1,964)
+Other Charges   23   (17,698,249)   (755,721)
+   (17,700,009)   (757,685)
+Gain on remeasurement to fair value - Investment property   0   118,056,343
+(Loss) / Profit before levy   (20,379,665)   112,942,386
+Levy   24   (411,809)   (75,732)
+(Loss) / Profit before Taxation   (20,791,474)   112,866,654
+Taxation   25   (312,788)   13,201
+Net (Loss) /Profit For the Year   (21,104,262)   112,879,855
+(Loss) Earnings per share   26   (10.55)   56.44
+The annexed notes form an integral part of these financial statements.
+   SAEED ALAM   RAUF ALAM   MUHAMMAD ISMAIL
+   Chief Executive   Director   Chief Financial Officer
+Hyderabad: October 29, 2026
+   18
+

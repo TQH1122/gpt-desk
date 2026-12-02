@@ -1,0 +1,51 @@
+Label: N37-003
+Company: HBL Investment Fund
+Report year (YEAR): 2006
+
+NOTES TO THE FINANCIAL STATEMENTS - JUNE 30, 2006
+
+1. STATUS AND NATURE OF BUSINESS
+
+PICIC Investment Fund (the Fund) is a closed end scheme. The Registered office of the Fund is situated at Karachi, Pakistan. The certificates of the Fund are listed on all Stock Exchanges of Pakistan. Principal business of the Fund is to invest in listed equity securities with an objective to generate capital growth.
+
+The Fund is being managed by PICIC Asset Management Company Limited which is the Investment Adviser. Central Depository Company of Pakistan Limited is the trustee of the Fund.
+2. STATEMENT OF COMPLIANCE
+
+These financial statements have been prepared in accordance with the requirements of the Non-Banking Finance Companies (Establishment and Regulation) Rules, 2003 (The Rules), the Companies Ordinance, 1984 (The Ordinance), directives issued by the Securities and Exchange Commission of Pakistan (SECP) and the approved accounting standards as applicable in Pakistan. Approved Accounting Standards comprise of such International Accounting Standards (IAS) as are notified under the provisions of the Ordinance. Wherever, the requirements of the Rules, the Ordinance, or directives issued by SECP differ with the requirements of these standards, the requirements of the Rules, the Ordinance and the said directives take precedence.
+
+In the current year, the Fund has adopted all of revised standards and the Interpretations issued by the International Accounting Standards Board (The IASB) and the International Financial Reporting Interpretation Committee (IFRIC) of the IASB that are relevant to its operation and effective for accounting period beginning on January 01, 2005. The adaptation of these revised Standards and the Interpretation has resulted in changes to the Fund's accounting policies as discussed in note 3.2 and 3.3.
+
+The financial statements are presented in Pak Rupees, which is the Fund's functional and presentation currency.
+3. SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES
+
+The principal accounting policies adopted in the preparation of these financial statements are set out below:
+3.1. Basis of preparation
+
+The financial statements are prepared under the historical cost convention, except for investments which are stated at fair value.
+3.2. Investments
+
+The Fund classifies its investments as "held for trading".
+
+Upto last year, investments classified as "held for trading" were measured at cost including transaction costs associated with the investments. International Accounting Standard - 39 (IAS 39) "Financial Instruments: Recognition and Measurement" has been revised and made effective on the financial statements beginning on or after January 01, 2005. According to the revision, held for trading investments are initially measured at fair value hence transaction costs are not to be included in carrying amount of the investments but charged as expenses.
+
+The management has, during the year, changed the accounting policy for initial measurement of held for trading investments to bring it in line with the IAS 39, therefore, corresponding information for the prior periods required to be restated. The prior period's financial data was collected in such a way that it does not allow retrospective application of the new accounting policy and it is impracticable to recreate the information.
+
+Therefore, the new accounting policy has been applied from the current year without restating prior period figures. There is no effect on un-appropriated profit upto last year because at each balance sheet date the investments were remeasured and carried at fair value. Subsequent to initial measurement each individual security is remeasured to fair value and the resultant gain or loss is recognized in income statement.
+
+Upto last year, transaction cost on the disposal of investments were charged to capital gain/loss on disposal. The management has, during the year, changed this policy and expenses arising on disposal of investments are charged off as expenses in the income statement. Therefore, in accordance with International Accounting Standard - 8 (IAS - 8) "Accounting Policies, Changes in accounting estimates and Errors" the new policy has been applied retrospectively and corresponding information for the prior periods has been restated. There is no effect on the opening balance of unappropriated profit upto last year.
+
+All regular purchases / sales of investments are recognised on the trade date, i.e., the date that the Fund commits to purchase / sale the asset. Purchases or sales of investment require delivery of securities within three days after the transaction date as required by stock exchange regulations.
+
+Derivative instruments held by the Fund generally comprise of un paid right letters and future contracts in the capital market. Up to last year, these were initially recognized at cost, the revision made in IAS 39 as discussed in note 3.2 to the financial statements, which requires the initial recognition of derivatives at fair value, therefore, the management has, during the year, changed the accounting policy to bring it in line with IAS 39. There is no effect on unappropriated profit up to last year because at each balance sheet date the derivative instrument was measured and carried at fair value. Subsequent to initial measurement each derivative instrument is remeasured to their fair value.
+
+Derivative financial instruments entered into by the Fund do not meet the hedging criteria as defined by IAS-39, consequently hedge accounting is not used by the Fund.
+3.4. Taxation
+
+Charge for current taxation is based on taxable income, if any, at the current rates for taxation after taking into account any available tax credits.
+3.5. Revenue recognition
+
+Capital gains/(losses) arising on sale of investments are included in the income statement in the period in which they arise.
+
+Dividend income is recognised when the right to receive the dividend is established.
+
+Profit on bank deposits is recognized on ac

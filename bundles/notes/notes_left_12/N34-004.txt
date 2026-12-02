@@ -1,0 +1,588 @@
+Label: N34-004
+Company: Sunrays Textile Mills Limited
+Report year (YEAR): 2025
+
+BUSINESS OVERVIEW
+Your company reported a proﬁt a er tax of Rs. 75.772 million, down from Rs. 177.139 million in the same period last
+year. The primary reason for the decrease in proﬁt a er tax to the rise in input cost and ﬁnance costs. During this
+period, the company invested Rs.330.216 million in ﬁxed assets. This is part of the company,s plan to improve the
+quality and reduce the manufacturing cost. These investments were ﬁnanced through retained earnings and long-term
+ﬁnancing.
+FUTURE OUTLOOK
+FY 2026 unfolded amid a challenging global economic climate marked by shi ing monetary policies, geopoli cal
+tensions, and renewed protec onist trade measures. The IMF maintained its global GDP growth forecast at 3.1%,
+supported by easing inﬂa on and moderate demand recovery. However, the reintroduc on of U.S. tariﬀs, par cularly
+on Chinese and South Asian exports, disrupted global trade and supply chains. In Pakistan, while eﬀorts con nued
+to control inﬂa on and meet IMF benchmarks, severe monsoon ﬂoods in mid-2026 hampered agricultural output
+and logis cs, impac ng the co on supply chain. The tex le sector, especially spinning, faced higher input costs due
+to co on shortages, elevated energy tariﬀs, and high borrowing costs. Withdrawal of export incen ves further
+strained industry margins. Despite these headwinds, the Company remained resilient, implemen ng cost control,
+process op miza on, and supply chain eﬃciency measures to sustain opera ons, strengthen proﬁtability, and ensure
+long-term value crea on for stakeholders.
+CORPORATE SOCIAL RESPONSIBILITY
+The Company always commi ed to priori ze its social responsibili es in the best interest of all stakeholders and overall
+business environment. This being a con nuous process, the conserva on of natural resources, reduc on in wastages,
+enhancement of recycling, improvement of energy eﬃciency and enhancement of environmental performance by reducing
+spills and releases were the top priori es while observing the “Corporate Social Responsibility”. Like prior years targets
+were set for reduc on in the natural gas consump on and use of water based on the achievements made in prior years
+The con nued ini a ves includes ;
+ •Waste water treatment
+ •conserva on of natural resources
+ •reduc on in wastages
+ •enhancement of recycling, improvement of energy eﬃciency, and
+ •enhancement of environmental performance by reducing spills and releases
+POST BALANCE SHEET EVENTS
+No material changes and commitments aﬀec ng the ﬁnancial posi on of the company have occurred between the
+end of the ﬁnancial year to which this balance sheet relates and the date of the Director's report.
+
+RELATED PARTY TRANSACTIONS
+In accordance with the requirement of Code of Corporate Governance, the company presented all related party
+transac ons before the audit commi ee and the board for the review and approval. The details of all related Party
+transac ons have been provided in Note 41 of the annexed ﬁnancial statements for the year ended June 30, 2025
+
+CORPORATE GOVERNANCE, FINANCIAL REPORTING AND INTERNAL CONTROL SYSTEM
+The Director conﬁrms compliance with corporate and ﬁnancial repor ng framework as per the Lis ng Regula ons
+of the Stock Exchange as follows:
+ The ﬁnancial statements, prepared by the management of the company present its state of aﬀairs fairly, the
+ result of its opera ons, cash ﬂows and changes in equity.
+ Proper books of accounts of the company have been maintained.
+ Appropriate accoun ng policies have been consistently applied in the prepara on of ﬁnancial statements and
+ any departure there from has been adequately disclosed and explained.
+ The system of internal control is sound in design and has been eﬀec vely implemented and monitored.
+ There has been no devia on from the best prac ce of corporate governance, as men oned in the lis ng
+ regula ons.
+ 10
+----
+SIX YEAR KEY OPERATING AND FINANCIAL DATA
+ FROM 2020 TO 2025
+ (Rupees in 000)
+ 2025 2024 2023 2022 2021 2020
+OPERATING DATA
+Sales 19,257,156 20,148,888 9,654,366 9,757,682 8,640,883 6,476,172
+Cost of Goods Sold 17,754,041 18,544,262 8,829,381 7,156,924 7,059,086 5,565,454
+Gross Proﬁt 1,503,115 1,604,626 824,985 2,600,758 1,581,797 910,718
+Proﬁt Before Taxation 309,546 482,950 415,891 2,062,363 1,239,043 646,430
+Proﬁt After Taxation 76,623 177,194 287,817 1,909,806 1,150,164 560,164
+FINANCIAL DATA
+Paid Up Capital 207,000 207,000 207,000 207,000 207,000 69,000
+Fixed Assets 8,397,974 7,670,516 7,338,745 4,226,358 1,663,452 1,813,371
+Current Assets 11,513,260 7,547,016 4,864,831 5,496,620 4,296,801 3,091,115
+Current Liabilites 7,676,275 4,019,550 1,279,970 858,078 547,933 416,746
+KEY RATIOS
+Gross Margin 7.81% 7.96% 8.55% 26.65% 18.31% 14.06%
+
+Net Proﬁt 0.40% 0.88% 2.98% 19.57% 13.31% 8.65%
+Current Ratio 1.50 1.88 3.80 6.41 7.84 7.41
+Earning Per Share(Rupees) 3.70 8.56 13.90 92.26 55.56 81.18
+
+
+STATISTICS
+Number Of Spindle 32550 34550 33882 34802 34792 33127
+Number of Rooters 5951 5355
+Production in to
+20/S Count(in 000 Kgs) 18826 18408 9980 11430 11882 10531
+
+
+
+
+ 12
+----
+UNCONSOLIDATED STATEMENT OF FINANCIAL POSITION AS AT JUNE 30, 2025
+ 2025 2024
+ASSETS Note -------------- Rupees --------------
+Non-current assets
+Property, plant and equipment 5 8,360,937,311 7,583,547,948
+Long term investment 6 190,850,000 190,850,000
+Long term advances 7 37,036,826 86,968,155
+Long term deposits 6,991,200 6,991,200
+ 8,595,815,337 7,868,357,303
+Current assets
+Stores and spares 8 297,664,297 247,706,284
+Stock in trade 9 4,250,339,067 2,395,400,226
+Trade debts 10 4,441,878,054 3,068,459,274
+Loans and advances 11 78,082,239 102,153,113
+Advance income tax 307,644,358 185,868,153
+Trade deposits and other receivables 12 188,038,002 34,765,901
+Short term investments 13 748,311,298 531,794,041
+Taxes refundable 14 1,122,554,712 896,882,446
+Cash and bank balances 15 78,747,915 83,986,195
+ 11,513,259,942 7,547,015,633
+Total assets 20,109,075,279 15,415,372,936
+EQUITY AND LIABILITIES
+Share capital and reserves
+Issued, subscribed and paid-up capital 16 207,000,000 207,000,000
+Share premium 3,600,000 3,600,000
+Surplus on revaluation of property,
+ plant and equipment 17 2,339,991,652 1,536,985,734
+Reserves 18 6,112,000,000 6,112,000,000
+Unappropriated proﬁt 488,946,068 343,840,993
+ 9,151,537,720 8,203,426,727
+Non-current liabilities
+Long term ﬁnancing 19 2,500,327,267 2,707,707,420
+Deferred taxation 20 637,810,279 369,173,962
+Deferred liabilities 21 143,125,378 115,514,664
+ 3,281,262,924 3,192,396,046
+Current liabilities
+Trade and other payables 22 1,214,663,015 976,285,148
+Accured markup 23 219,598,634 175,788,524
+Short term borrowings 24 5,474,378,533 2,285,390,105
+Current portion of long term ﬁnancing 19 418,053,579 223,944,846
+Unclaimed dividend 22,523,062 22,523,062
+Provision for taxation 25 327,057,812 335,618,478
+ 7,676,274,635 4,019,550,163
+Contingencies and commitments 26
+Total equity and liabilities 20,109,075,279 15,415,372,936
+The annexed notes from 1 to 49 form an integral part of these unconsolidated ﬁnancial statements.
+
+
+
+
+ 19
+----
+11.1 These are interest free loans, secured against gratuity.
+ 2025 2024
+ Note ------------ Rupees ----------
+12. TRADE DEPOSITS AND OTHER RECEIVABLES
+ Bank guarantee margin 161,341,830 21,896,388
+ Cotton claims - considered good 25,069,397 10,033,679
+ Rebate claims 972,863 2,122,182
+ Other 653,912 713,652
+ 188,038,002 34,765,901
+13. OTHER FINANCIAL ASSETS
+ At fair value through proﬁt or loss
+ Investments in units of mutual funds 13.1 240,496 5,752,512
+ Investment in ordinary shares of listed
+ companies 13.2 643,070,802 421,041,529
+ At amortized cost
+ Investment in term ﬁnance certiﬁcate 13.3 100,000,000 100,000,000
+ Term deposit receipts 13.4 5,000,000 5,000,000
+ 748,311,298 531,794,041
+13.1 Investments in units of mutual funds
+ 2025 2024 2025 2024
+ Number of units ------------ Rupees ----------
+ 7 6 Alfalah GHP Money Market Fund 682 594
+ 6 858 HBL Money Market Fund 593 88,561
+ 97 27,994 UBL Cash Fund 9,700 2,803,797
+ 12,423 285,722 NBP Mahana Amadni Fund 124,636 2,859,560
+ 110 - Faisal Cash Fund 11,013 -
+ 314 - UBL Stock Advantage Fund 64,770 -
+ 169 - MCB Cash Management Optimizer 17,332 -
+ 364 - Nafa Stock Fund 11,745 -
+ 1 - Nafa Islamic Energy Fund 25 -
+ 13,490 314,579 240,496 5,752,512
+13.2 Investment in ordinary shares of listed companies
+ 2025 2024 2025 2024
+ Number of shares ------------ Rupees ----------
+ - 32,920 Engro Corporation Limited - 10,952,813
+ 510,500 102,100 Systems Limited 54,694,970 42,708,430
+ 342 - Highnoon Labortaries Limited 337,882 -
+ Pakistan Aluminium Beverages
+ 104,000 104,000 Cans Limited 15,004,080 7,680,400
+ 84,750 84,750 Tariq Glass Industries Limited 21,286,658 9,877,613
+ 476,500 95,300 Lucky Cement Limited 169,271,860 86,411,369
+ Mughal Iron & Steel Industries
+ 21,239 104,004 Limited 1,531,757 9,672,372
+ Mughal Iron & Steel Industries
+ 10,245 - Limited (Class C) 430,290 -
+ 172,140 177,140 Hub Power Company Limited 23,722,613 28,887,991
+ 159,308 19,500 Mari Energies Limited 99,868,592 52,890,630
+ 651,600 626,100 Meezan Bank Limited 216,363,780 149,882,079
+ 116,600 - Bank Al Falah Limited 9,355,984 -
+ 73,875 - Engro Holding Limited 13,486,620 -
+ 261,448 261,448 Interloop Limited 17,715,716 18,518,362
+ - 42,099 International Steels Limited - 3,559,470
+ 2,642,547 1,649,361 643,070,802 421,041,529
+
+ 36
+----
+2025 2024
+ Note ------------ Rupees ----------
+ Brought forward 2,920,269,285 1,871,160,709
+ Related deferred tax liability
+ Opening balance 334,174,975 -
+ Addition during the year 279,520,155 -
+ Related deferred tax liability due to incremental depreciation (33,417,497) -
+ Adjustment due to change in rate - 334,174,975
+ 580,277,633 334,174,975
+ Closing balance 2,339,991,652 1,536,985,734
+18. RESERVES
+ Capital reserve 18.1 2,500,000,000 2,500,000,000
+ General reserve 18.2 3,612,000,000 3,612,000,000
+ 6,112,000,000 6,112,000,000
+18.1 The Board of Director of the Company in its meeting held on Februery 28, 2024, decided to
+ allocate a sum of Rs. 2.5 billion as not available for distribution by way of dividend for purposes
+ of investment and bonus in future years.
+18.2 This represents reserve created out of proﬁts of the Company. This reserves are not usable for
+ proﬁt distribution.
+ 2025 2024
+19. LONG TERM FINANCING Note ------------ Rupees ----------
+ From banking companies - secured
+ Term ﬁnance:
+ Allied Bank Limited 19.1 597,964,596 683,388,110
+ Bank Al Habib Limited 19.2 56,336,100 80,703,300
+ Bank Al Habib Limited 19.3 771,977,188 815,000,000
+ 1,426,277,884 1,579,091,410
+ Demand ﬁnance I (DF):
+ MCB Bank Limited - DF I 19.4 615,687,613 617,216,894
+ MCB Bank Limited - DF II 19.5 256,374,540 -
+ 872,062,153 617,216,894
+ Renewable energy ﬁnance:
+ Askari Bank Limited 19.6 170,000,000 170,000,000
+ Long term ﬁnance facility (LTFF):
+ United Bank Limited 19.7 - 7,386,765
+ Bank Alfalah Limited 19.8 222,656,250 269,531,250
+ MCB Bank Limited 19.9 191,897,624 245,400,170
+ Allied Bank Limited 19.10 48,975,294 58,770,356
+ Allied Bank Limited 19.11 46,730,802 54,519,268
+ 510,259,970 635,607,809
+ Carried forward 2,978,600,006 3,001,916,113
+ Less: Current portion (418,053,579) (223,944,846)
+ Less: Deferred grant 21.2 (60,219,160) (70,263,847)
+ 2,500,327,267 2,707,707,420
+19.1 Allied Bank Limited - TF
+ This ﬁnance has been obtained from Allied Bank to ﬁnance / retire LCs established for import of
+ plant and machinery and allied equipment’s for establishment / requirements of the company l.e.
+ enhancement in existing capacity of spinning set-up. The loan is repayable in 16 equal half yearly
+ installments with 2 years grace period commencing from June 14, 2024 and the date of ﬁnal
+ repayment will be February 12, 2032. This loans carry mark up at the rate of 6 Months KIBOR +
+ 0.75%. The ﬁnance was secured against 1st pari passu charge for over the present and future
+ ﬁxed assets of the Company for Rs.800 Million inclusive of 25% margin.
+
+ 38
+----
+24.4 Finance against trust receipt have been obtained from commercial banks under mark up
+ arrangements amount to Rs. 1,275 Million (2024: Rs. 1,275 million) of which facilities aggregating
+ to Rs. 751 million (2024: Rs. 1,275 million) remained unutilized at the year end. The rate of mark
+ up ranges from 11.78% to 13.12% per annum payable on quarterly basis. These ﬁnances are
+ secured against pledge of raw material, ﬁnished goods and export document and charge on
+ current assets of the company.
+ 2025 2024
+ Note ------------ Rupees ----------
+25. PROVISION FOR TAXATION AND REVENUE TAXES
+ Provision for revenue taxes 218,853,389 254,899,826
+ Provision for taxation 108,204,423 80,718,652
+ 327,057,812 335,618,478
+26. CONTINGENCIES AND COMMITMENTS
+ Contingencies
+ Bank guarantees 26.1 636,481,302 491,481,302
+
+26.1 Bank guarantees
+ In favor of Bank
+ Sui Northern Gas Pipelines Limited MCB Bank Limited 57,061,261 57,061,261
+ Ministry of Textile MCB Bank Limited 599,574 599,574
+ Excise and taxation United Bank Limited 110,560,000 110,560,000
+ Import licence fee Habib Bank Limited 274,552 274,552
+ Excise and taxation MCB Bank Limited 467,985,915 322,985,915
+ 636,481,302 491,481,302
+ Commitments
+ Under letters of credit for:
+ - Stores and spares 12,682,047 25,885,103
+ - Raw material 619,311,246 636,298,878
+ - Plant and machinery 63,149,387 95,330,032
+ 695,142,680 757,514,013
+27. REVENUE FROM CONTRACTS FROM CUSTOMERS
+ Exports
+ Yarn 27.1 3,061,484,717 13,869,693,499
+ Local
+ Yarn 18,900,827,202 7,352,517,028
+ Doubling 31,398,453 15,675,568
+ Waste 299,101,048 329,823,478
+ 19,231,326,703 7,698,016,074
+ Sales tax on local sales (2,946,147,940) (1,305,954,068)
+ Commission (89,507,571) (112,867,049)
+ 19,257,155,909 20,148,888,456
+27.1 It includes indirect export of nil ( 2024: Rs. 7,686.38 million).
+
+
+ 45
+----
+Chief executive Director Executives
+ ----------------- Rupees -----------------
+ 2024
+ Remuneration 30,000,000 10,009,604 30,358,800
+ Housing and utilities 13,384,404 158,335 -
+ Medical reimbursement - 305,036 -
+ Conveyance - cars 1,329,505 209,897 9,415,133
+ Special allowance 20,308,189 3,740,000 5,069,800
+ Leave encashment - - 2,698,560
+ 65,022,098 14,422,872 47,542,293
+ Number of persons 1 1 14
+38.1 In addition, the Chief Executive and certain executives are provided with free transport subject to
+ certain speciﬁed limits for petrol consumption, residential telephone / mobile facilities for both
+ business and personal use and free medical facilities.
+39. FINANCIAL INSTRUMENTS
+39.1 The Company has exposure to the following risks from its use of ﬁnancial instruments:
+ Credit risk
+ Liquidity risk
+ Market risk
+ This note presents information about the Company’s exposure to each of the above risks, the
+ Company’s objectives, policies and processes for measuring and managing risk. Further
+ quantitative disclosures are included throughout these unconsolidated ﬁnancial statement.
+ The Board of Directors has overall responsibility for the establishment and oversight of the
+ Company’s risk management framework. The Board is responsible for developing and monitoring
+ the Company’s risk management policies.
+39.2 Credit risk
+ Credit risk is the risk of ﬁnancial loss to the Company if a customer or counter party to a
+ ﬁnancial instrument fails to meet its contractual obligations and arises principally from deposits,
+ trade debts, loans and advances, other receivables and bank balances. The carrying amount of
+ ﬁnancial assets represents the maximum credit exposure. The maximum exposure to credit risk
+ at the reporting date was 2025 2024
+ ------------ Rupees ----------
+ Trade debts 4,441,878,054 3,068,459,274
+ Long term deposits 6,991,200 6,991,200
+ Trade deposits and other receivables 188,038,002 34,765,901
+ Short term investments 105,240,496 110,752,512
+ Bank balances 78,222,411 83,920,562
+ 4,820,370,163 3,304,889,449
+ The Company’s credit risk exposures are categorized under the following headings:
+ Counterparties
+ The Company conducts transactions with the following major counterparties:
+ Trade debts
+ Public sectors
+ Banks and other ﬁnancial institutions
+ Mutual funds
+ Term ﬁnance certiﬁcates
+ The Company has adopted a policy of only dealing with creditworthy counterparties and
+ obtaining suﬃcient collateral, where appropriate, as a means of mitigating the risk of ﬁnancial
+ loss from defaults. The Company’s exposure is continuously monitored and the aggregate value
+ of transactions concluded is spread amongst approved counterparties. Credit exposure is
+ controlled by counterparty limits that are reviewed and approved by the management annually.
+
+ 49
+----
+39.5 Fair values
+ Fair value is the amount for which an asset could be exchanged, or a liability settled, between
+ knowledgeable willing parties in an arms length transaction other than in a forced or liquidation sale.
+ The carrying values of all ﬁnancial assets and liabilities reﬂected in the unconsolidated ﬁnancial statement
+ approximate their fair values.
+39.5.1Fair value hierarchy
+ Following are three levels in fair value hierarchy that reﬂects the signiﬁcance of the inputs used in
+ measurement of fair values of ﬁnancial instruments and non ﬁnancial assets.
+ Level 1: Quoted prices (unadjusted) in active market for identical assets or liabilities.
+ Level 2: Inputs other than quoted prices included within level 1 that are observable for the asset
+ or liability, either directly (i.e. as prices) or indirectly (i.e. drive from prices).
+ Level 3: Inputs for asset or liability that are not based on observable market data (unobservable
+ The Company does not have any other ﬁnancial instruments to be classiﬁed here other than "Short term
+ investments" as disclosed in note 15, that are classiﬁed in level 1 and level 2 as per hierarchy stated
+ The Company follows the revaluation model for its free hold land, building on free hold land, plant and
+ machinery. The fair value measurement as at June 30, 2025 was performed by MYK Associates (Private)
+ Limited & Joseph Lobo (Private) Limited. MYK Associates (Private) Limited & Joseph Lobo (Private)
+ Limited both are on panel of Pakistan Banks Association as ‘Any Amount’ asset valuator. It is also on the
+ panel of State Bank of Pakistan and possesses appropriate qualiﬁcation and recent experience in the fair
+ value measurements in the relevant locations. The fair value of the assets was determined using the
+ comparable price method after performing detailed enquiries and veriﬁcation from various estate agents,
+ brokers and builders keeping in view the location of the property/project, condition, size, utilization, and
+ other relevant factors. In estimating the fair value of free hold land, building on free hold land and plant and
+ machinery, the highest and best use of these assets is their current use.
+ Since the date of last revaluation, there has been no material change in the market factors that derive fair
+ value of these properties, therefore, management believes that the carrying value of these non ﬁnancial
+ assets approximate its fair market value.
+ Short term investments include quoted equity shares, mutual funds, term ﬁnance certiﬁcate and term
+ deposit receipt. The equity share and funds are valued at each reporting date at their fair value by using the
+ prevailing quoted prices of shares on Pakistan Stock Exchange Limited. Term ﬁnance certiﬁcate and term
+ deposit receipt are valued at amortized cost.
+ June 30, 2025 Level 1 Level 2 Level 3 Total
+ -----------------------------------Rupees--------------------------------------
+
+
+ Short term investments 643,311,298 - - 643,311,298
+ Free hold land - 1,286,725,000 - 1,286,725,000
+ Building on free hold land - 1,513,000,000 - 1,513,000,000
+ Plant and machinery - 4,574,970,000 - 4,574,970,000
+ Electric installations - 735,300,000 - 735,300,000
+ Total 643,311,298 8,109,995,000 - 8,753,306,298
+ June 30, 2024 Level 1 Level 2 Level 3 Total
+ -----------------------------------Rupees--------------------------------------
+
+ Short term investments 426,794,041 - - 426,794,041
+ Free hold land - 983,382,055 - 983,382,055
+ Building on free hold land - 1,643,767,693 - 1,643,767,693
+ Plant and machinery - 4,154,082,882 - 4,154,082,882
+ Total 426,794,041 6,781,232,630 - 7,208,026,671
+
+ There were no transfers between levels of fair value hierarchy during the period.
+
+ 53
+----
+39.6 Financial instruments by category
+ The Company ﬁnances its operations through equity, borrowings and management of working capital with
+ a view to maintain an approximate mix between various sources of ﬁnance to minimize risk.
+ The accounting policies for ﬁnancial instruments have been applied for line items as below:
+ 2025 2024
+ --------- Rupees ---------
+ Assets carried at fair value through proﬁt or loss
+ carrying value of other ﬁnancial assets at fair value through proﬁt or loss 643,311,298 426,794,041
+ 643,311,298 426,794,041
+ Assets categorized at amortized cost
+ Trade debts 4,441,878,054 3,068,459,274
+ Loan and advances 34,979,915 36,168,661
+ Long term deposits 6,991,200 6,991,200
+ Short term investments 105,000,000 105,000,000
+ Trade deposits and other receivables 188,038,002 34,765,901
+ Cash and bank balances 78,747,915 83,986,195
+ 4,855,635,086 3,335,371,231
+ Liabilities carried at amortized cost
+ Trade and other payables 528,948,760 633,250,149
+ Long term ﬁnancing 2,978,600,006 3,001,916,113
+ Short term borrowings 5,474,378,533 2,285,390,105
+ Unclaimed dividend 22,523,062 22,523,062
+ Accrued mark up 219,598,634 175,788,524
+ 9,224,048,995 6,118,867,953
+
+40. CAPITAL MANAGEMENT
+ The Company objectives when managing capital are:
+ to safeguard the Company's ability to continue as a going concern, so that it can continue to
+-
+ provide returns for shareholders and beneﬁts for other stakeholders, and
+ to provide an adequate return to shareholders by pricing products and services commensurately
+-
+ with the level of risk.
+ Capital comprises all components of equity (i.e. share capital, reserves and unappropriated
+ proﬁt). The Company manages its capital structure by monitoring return on net assets and
+ makes adjustments to it in the light of changes in economic conditions. In order to maintain or
+ adjust the capital structure, the company may adjust the amount of dividends paid to shareholders
+ or issue new shares.
+ The debt-to-adjusted capital ratios at June 30, were as follows:
+ Total debt 6,301,781,645 5,000,541,937
+ Cash and cash equivalents 2,072,448,979 202,778,086
+ Net debt 8,374,230,624 5,203,320,023
+ Total equity 9,151,537,720 8,203,426,727
+ Adjusted capital 17,525,768,344 13,406,746,750
+ Debt-to-adjusted capital ratio 47.78% 38.81%
+ 54
+----
+41. TRANSACTIONS WITH RELATED PARTIES
+ The related parties comprise associated undertakings, other related group companies, directors
+ of the Company and key management personnel. The Company in the normal course of business
+ carries out transactions with various related parties. Amounts due from and to related parties
+ are shown under trade debts and trade and other payable (note 10.1, 22.1) and remuneration of
+ Chief Executive, director and excutives (note 38). Indus Home Limited and Indus Dyeing &
+ Manufacturing Co. Limited is associated undertaking based on common directorship. Other
+ signiﬁcant transactions with related parties are as follows:
+ 2025 2024
+ ------------ Rupees ----------
+ Transactions with associated undertakings (due to common directorship)
+ Indus Dyeing & Manufacturing Company Limited
+ Sale of goods and services 5,252,420 5,364,799
+ Purchase of goods and services 867,738,953 792,381,792
+ Indus Home Limited
+ Sale of goods and services 391,213,602 247,639,714
+ Indus Lyallpur Limited
+ Purchase of goods and services 9,000,675 18,529,865
+ All transactions with related parties have been carried out on agreed terms and conditions duly approved by
+ the board of directors.
+
+42. DISCLOSURE REQUIREMENT FOR COMPANIES NOT ENGAGED IN SHARIAH
+ NON-PERMISSBILE BUSINESS ACTIVITIES
+ Following information has been disclosed as required under amended part I clause VII of Fourth
+ Schedule to the Companies Act, 2017 as amended via S.R.O.1278 (I) / 2024 dated August 15, 2024
+ STATEMENT OF FINANCIAL POSITION
+ 2025 2024
+ Liabilities Note ------------ Rupees ----------
+ Short term borrowings as per islamic mode 24 964,413,690 -
+ Interest or mark-up accrued on conventional loans 23 191,139,673 164,046,373
+ Assets
+ Shariah compliant short term investment 13 88,946,523 78,579,564
+ Shariah compliant bank balances 15 21,729,600 15,201,899
+ STATEMENT OF PROFIT OR LOSS
+ Revenue from contracts with customers 27 19,257,155,909 20,148,888,456
+ Proﬁt paid on islamic mode of ﬁnancing 32 67,607,094 65,026,079
+ Dividend Income
+ Shariah compliant 33 - -
+ Shariah non-compliant 33 26,765,122 27,604,610
+
+
+
+ 55
+----
+Exchange gain on export
+ Shariah compliant 33 20,362,012 116,797,598
+ Shariah non-compliant 33 - -
+ Interest income
+ Shariah compliant 33 - -
+ Shariah non-compliant 33 182,040,595 25,105,356
+ Exchange gain on foreign currency Loan
+ Shariah compliant 33 - -
+ Shariah non-compliant 33 - 83,444,903
+ Unrealized gain on remeasurement of short term investments
+ Shariah compliant 33 16,931,383 16,233,562
+ Shariah non-compliant 33 200,310,650 185,094,209
+ Realized Gain on disposal of short term investments
+ Shariah compliant 33 - -
+ Shariah non-compliant 33 612,521 2,170,763
+ Other income - Other
+ Shariah compliant 33 6,731,722 2,125,985
+ Shariah non-compliant 33 10,044,687 6,004,870
+ Relationship with Shariah-compliant ﬁnancial institutions:
+ The Company has relationships with shariah compliant banks in respect of bank balances and
+ availed borrowing facilities as mentioned above.
+ 2025 2024
+43. PLANT CAPACITY AND PRODUCTION
+ Number of spindles installed 34,896 34,896
+ Number of spindles worked 32,550 34,550
+ Number of rooters installed 6,000 6,000
+ Number of rooters worked 5,951 5,355
+ Number of shifts / day 3 3
+ Installed capacity after
+ conversion into 20/s count Kgs 21,022,080 21,079,674
+ Actual production of yarn after
+ conversion into 20/s count Kgs 18,826,329 18,407,920
+ Reasons for shortfall
+ It is diﬃcult to describe precisely the production capacity in spinning unit since it ﬂuctuates
+ widely depending on various factors such as count of yarn spun, spindles speed and twist etc. It
+ also varies according to the pattern of production adopted in a particular year.
+44. RECONCILIATION OF LIABILITIES ARISING FROM FINANCING ACTIVITIES
+ 2024 Cash ﬂow 2025
+ --------------------- Rupees -----------------------
+ Long term ﬁnances 3,001,916,113 (23,316,107) 2,978,600,006
+ Short term borrowings 2,285,390,105 3,188,988,428 5,474,378,533
+ Dividend 22,523,062 - 22,523,062
+ 5,309,829,280 3,165,672,321 8,475,501,601
+
+ 56
+----
+"B 4
+2025 2024
+Note -+---------- Rupees ----------
+Realized Gain on disposal of short term investments:
+Shariah compliant 3 - .
+Shariah non-compliant 33 694,262 2.170,763
+Other income - Other
+Shariah compliant 33 6,731,722 2,125,985
+Shariah non-compliant 33 10,524,687 6,004,870
+Relationship with Shartah-compliant financial institutions:
+The Company hes relationships with shariah compliant banks in respect of bank balances and
+availed borrowing facilities as mentioned above
+43. PLANT CAPACITY AND PRODUCTION
+Number of spindles installed 34,896 34896
+Number of spindles worked 32,550 34,550
+Number of rooters installed 6,000 6,000
+Number of rooters worked 5,951 5,355
+Number of shifts / day 3 3
+installed capacity after
+conversion into 20/s count Kgs 21,022,080 21,079,674
+Actual production of yam after
+conversion into 20/s count Kgs 18,826,329 18,407,920
+Reasons for shortfall
+it is difficult to describe precisely the production capacity in spinning unit since it fluctuates widely
+depending on various factors such as count of yam spun, spindles speed and twist etc. It also
+varies according to the pattern of production adopted in a particular year.
+44. RECONCILIATION OF LIABILITIES ARISING FROM FINANCING ACTIVITIES
+2024 Cash flow 2025
+Rupees Rupees Rupees
+Long term finances 3,001,916,113 (23,316,107) 2,978,600,006
+Short term borrowings 2,285,390,105 3,188,988428 5,474,378,533
+Dividend 22,523,062 - 22,523,062
+——3,309,829,280 _3,165,672,321_8,475,501,607.
+45. SEGMENT REPORTING
+The Group's core business is manufacturing and sale of yarn and lt generates more than 90% of its
+revenue and profit from the production and sale of yarn. Decision making process is centralized at
+head office led by Chief Executive who is continuously involved in day to day operations and
+regularly reviews operating results and assesses its performance and makes necessary decisions
+about resources to be allocated to the segments. Currently it has one yarn manufacturing unit.
+Owing to the similarity in nature of the products and services, nature of the production processes,
+type or class of customers for the products and services, the methods used to distribute the
+products, the nature of the regulatory environment all the yam producing units are aggregated into a
+single operating segment and the Company's performance is evaluated by the management on an
+overall basis, therefor these operational segments by locations are not separately reportable segments
+L ee 4

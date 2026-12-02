@@ -1,0 +1,435 @@
+Label: N15-018
+Company: Pak Qatar General Takaful Limited
+Report year (YEAR): 2025
+
+Contents
+About Pak-Qatar 03
+Pak-Qatar Group 05
+Our Sponsors 06
+Shariah Advisory Board 06
+Mission 07
+Vision & Core Value 08
+Company Profile 09
+CEO’s Message 12
+Board of Directors 13
+Board Committees 14
+Corporate Information 15
+PQGTL Mobile App 17
+Company Rating 18
+Awards & Recognition 19
+Milestones Achieved 21
+Branch Network 23
+Calendar of Major Events 25
+Key Financial Highlights 26
+Code of Business Conduct and Ethical Principles 27
+Corporate Social Responsibility (CSR) 33
+Gender Pay Gap Statement 40
+Products & Services 41
+Chairman’s Review Report 45
+Directors’ Report 49
+Key Financial Data & Ratios 93
+Independent Auditor‘s Review Report 96
+Statement of Compliance with the Code of Corporate Governance for Insurers, 2016 97
+Shariah Review Report 103
+Management Statement of Compliance with the Shariah Principles 104
+Independent Shariah Review Report 105
+Financial Statements 107
+Independent Auditor’s Report 109
+Statement of Financial Position of SHF and PTF 112
+Profit and Loss Account 113
+Statement of Comprehensive Income 114
+Statement of Changes in Shareholders Equity and Participants' Takaful Fund 115
+Cash Flow Statement 116
+Notes to and Forming Part of the Financial Statements 118
+Pattern of Shareholding 160
+Notice of the 20th Annual General Meeting 161
+Ballot Paper For Voting Through Post 169
+Proxy Form 181
+Bank Mandate Form 185
+----
+Pak-Qatar General Takaful Limited Pak-Qatar General Takaful Limited
+
+
+
+ Statement of Financial Position of SHF and PTF
+ As at December 31, 2025
+ Shareholders' Fund Participants' Takaful Fund
+ December 31, December 31, December 31, December 31,
+ Note 2025 2024 2025 2024
+ --------------------------------- Rupees -------------------------------------
+ ASSETS
+ Property and equipment 9 66,653,813 61,220,099 - -
+ Intangible assets 10 9,430,834 10,895,042 - -
+ 76,084,647 72,115,141 - -
+ Investments 11
+ Equity securities 563,558,980 592,646,638 75,068,691 -
+ Debt securities 266,992,000 201,300,000 117,278,824 187,095,000
+ 830,550,980 793,946,638 192,347,515 187,095,000
+ Loans and other receivables 13 14,040,000 17,883,121 1,751,747 7,084,293
+ Takaful / retakaful receivables 14 - - 243,660,090 281,847,782
+ Deferred taxation 12 4,361,562 - - -
+ Deferred wakala fee 30 - - 244,584,476 208,266,246
+ Retakaful recoveries against outstanding claims 24 - - 190,010,869 324,808,973
+ Deferred commission expense 26 62,141,703 52,107,104 - -
+ Taxation - payment less provisions - - 4,239,797 4,239,797
+ Receivable from Participants' Takaful Fund 16 75,705,070 50,215,494 - -
+ Prepayments 15 15,283,511 - 116,283,701 100,200,509
+ Cash and bank 17 283,270,749 184,838,022 71,659,424 103,647,280
+ Total Assets 1,361,438,222 1,171,105,520 1,064,537,619 1,217,189,880
+
+ EQUITY AND LIABILITIES
+ Capital and reserves attributable to
+ company's shareholders
+ Share capital 18 711,071,210 509,226,010 - -
+ Retain earnings 172,570,518 207,172,909 - -
+ Revaluation reserve 1,202,980 13,006,781 - -
+ Total Shareholders Equity 884,844,708 729,405,700 - -
+
+ WAQF/PARTICIPANTS' TAKAFUL FUND (PTF)
+ Participants' Equity
+ Cede money - - 500,000 500,000
+ Accumulated surplus - - 184,503,518 155,678,958
+ Revaluation reserve - - (1,618,809) 187,500
+ Balance of Participants' Takaful Fund - - 183,384,709 156,366,458
+
+
+
+ Liabilities
+ PTF Underwriting Provisions
+ Outstanding claims including IBNR 24 - - 354,166,455 509,807,876
+ Unearned contribution reserves 22 - - 284,485,548 234,480,594
+ Contribution deficiency reserves - - 20,000,000 16,000,000
+ Reserve for unearned retakaful rebate 23 - - 26,169,007 26,167,837
+ - - 684,821,010 786,456,307
+ Deferred taxation 12 - 1,610,771 - -
+ Unearned wakala income 30 244,584,476 208,266,246 - -
+ Takaful / retakaful payables - - 96,545,077 200,432,560
+ Other creditors & accruals 19 187,078,651 173,909,472 24,081,753 23,719,061
+ Lease liabilities 20 19,557,997 33,427,514 - -
+ Taxation - provision less payments 25,372,390 24,485,817 - -
+ Payable to Shareholders' Fund 16 - - 75,705,070 50,215,494
+ Total Liabilities 476,593,514 441,699,820 881,152,910 1,060,823,422
+ Total Equity and Liabilities 1,361,438,222 1,171,105,520 1,064,537,619 1,217,189,880
+
+ Contingencies and Commitments 21
+
+ The annexed notes from 1 to 50 form an integral part of these financial statements.
+
+
+
+
+ ___________ ___________ ___________ _______________________ _______________________
+ Chairman Director Director Chief Executive Officer Chief Financial Officer
+
+111 Annual Report 2025 Annual Report 2025 112
+----
+Pak-Qatar General Takaful Limited Pak-Qatar General Takaful Limited
+
+
+ Financial assets December 31, 2024 8. MATERIAL ACCOUNTING POLICY INFORMATION
+ Financial Assets that will fail the SPPI Financial Assets that will pass the
+ test SPPI test The material accounting policies adopted in the preparation of these financial statements are the same as those applied in the preparation
+ Change in Change in of the financial statements of the Company for the year ended December 31, 2024.
+ unrealized gain or unrealized gain or
+ Fair Value Fair Value 8.1 Property, plant and equipment
+ loss during the loss during the
+ year year
+ 8.1.1 Operating fixed assets
+ -------------------------------------------------------------------------------------------- (Rupees) --------------------------------------------------------------------------------------------
+
+ Equity securities 592,646,638 17,021,910 - - These are stated at cost less accumulated depreciation and impairment, if any. Depreciation is charged using reducing balance method at
+ Debt securities - - 388,395,000 1,485,000 the rates specified in note 9.1 to the financial statements. Depreciation on additions is charged from the date when the asset is available
+ for use and the depreciation ceases on the date of disposal.
+ Loans, advances and other receivables - - 24,967,414 -
+ Takaful / Re-takaful receivables - - 281,847,782 -
+ Residual values, useful lives and depreciation methods are reviewed and adjusted, if appropriate, at each financial year end.
+ Re-takaful recoveries against
+ - - 324,808,973 -
+ outstanding claims
+ An item of operating fixed assets is derecognised upon disposal or when no future economic benefit is expected from its use or disposal.
+ Cash and bank - - 288,485,302 -
+
+ 592,646,638 17,021,910 1,308,504,471 1,485,000 Maintenance and normal repairs are charged to income as and when incurred, whereas major renewals or replacement are capitalised.
+
+ Gain or loss on disposal of the operating fixed assets is recognised in the statement of profit and loss account in the year of disposal.
+7. MATERIAL ACCOUNTING JUDGEMENTS AND ESTIMATES
+ Subsequent cost are included in the asset's carrying amount or recognised as a separate asset, as appropriate, only when it is probable
+ The preparation of financial statements requires management to make judgments, estimates and assumptions that affect the application
+ that the future economic benefits associated with the items will flow to the Company and the cost of the item can be measured reliably.
+ of policies and reported amounts of assets and liabilities, income and expenses. The estimates and associated assumptions are based on
+ historical experience and various other factors that are believed to be reasonable under the circumstances, the result of which form the
+ basis of making judgments about carrying values of assets and liabilities that are not readily apparent from other sources. Actual results 8.1.2 Capital work in progress
+ may differ from these estimates. The estimates and underlying assumptions are reviewed on an ongoing basis. Revision to accounting
+ estimates are recognised in the period in which the estimate is revised if the revision affects only that period, or in period of revision and Capital work in progress is stated at cost less impairment losses, if any and consist of capital expenditure incurred and advances made in
+ future periods if the revision affects both current and future periods. The estimates and judgments that have a significant effect on the course of capital work in progress. Transfers are made to relevant asset category as and when assets are available for intended use.
+ financial statements are in respect of the following:
+ 8.1.3 Right-of-use assets
+ Note
+ At the commencement date of the lease, the right-of-use asset is initially measured at the present value of lease liability. Subsequently,
+ - Useful lives of assets, residual value and method of depreciation / amortisation 8.1.1 right-of-use assets are measured at cost, less accumulated depreciation and any impairment losses, and adjusted for any remeasurement
+ of lease liabilities. Right-of-assets are depreciated on a straight-line basis over the shorter of its estimated useful life and the lease term
+ - Classification of investments 8.3.1
+ as mentioned in note 9.2.
+ - Determination of lease term for lease contracts with renewal and termination options 8.6.2
+ 8.2 Intangible assets
+ - Estimation of incremental borrowing rate 8.6.3
+ These are stated at cost less accumulated amortisation and any provision for impairment loss. Amortisation on intangible assets is charged
+ - Classification of takaful contracts 8.7 applying the reducing balance method except for ERP which is straight line method, at the rates specified in note 10 to the financial
+ statements after taking into account residual value, if any.
+ - Provision for doubtful contribution receivable 8.9
+ Amortisation is calculated from the date when the assets are available for use, whereby the cost of the intangible asset is amortised over
+ - Contribution deficiency reserve 8.10 its estimated useful life over which economic benefits are expected to flow to the Company. The useful life, residual value and
+ amortisation method is reviewed, and adjusted if appropriate, at each financial year.
+ - Provision for outstanding claims including IBNR 8.13
+ 8.3 Investments
+ - Provision for re-takaful recoveries against outstanding claims 8.17
+ It includes investments in equity securities (shares and mutual funds), in debt securities (sukuks) and in term deposits.
+ - Allocation of expenses 8.21
+
+ - Segment reporting 8.22 8.3.1 Classification
+
+ - Impairment of non-financial assets 8.24 Investments with fixed or determinable payments and fixed maturity, where the Company has positive intent and ability to hold to
+ maturity, are classified as held to maturity. Investments which are intended to be held for an indefinite period but may be sold in response
+ - Taxation 8.27 to t
+----
+Pak-Qatar General Takaful Limited Pak-Qatar General Takaful Limited
+
+
+10. INTANGIBLE ASSETS 11.2 Details of investments in Debt securities (Sukuks)
+ ------------------------------------------------------------------------------------- December 31, 2025 -------------------------------------------------------------------------------------
+ December 31, 2025 December 31, 2024
+ Cost Accumulated Amortization Carrying value
+ Name of Investment Profit payment and Maturity Face value 2025 2024 SHF PTF Total SHF PTF Total
+ Particulars As at As at As at As at As at Amortization effective yield Year per unit (Number of units) ------------------------------------ Carrying value in Rupees-----------------------------------
+ Additions/
+ January 01, December 31, January 01, For the year December 31, December 31, rate
+ (disposal)
+ 2025 2025 2025 2025 2025 GoP Ijarah sukuk-23 6 month Kibor plus 1.25% 2028 100,000 750 750 - 77,250,000 77,250,000 - 79,125,000 79,125,000
+ ------------------------------------------------------------------------------------- (Rupees) ------------------------------------------------------------------------------------- %
+ MBL Tier 1 sukuk 3 month Kibor plus 1.75% Perpetual 1,000,000 65 65 55,010,000 10,000,000 65,010,000 55,000,000 10,000,000 65,000,000
+ Computer softwares 76,474,089 3,641,418 80,115,507 65,579,047 5,105,626 70,684,673 9,430,834 10-20 DIB Tier I sukuk 3 month Kibor plus 1.75% Perpetual 5,000 6,000 6,000 30,000,000 - 30,000,000 30,000,000 - 30,000,000
+ BIPL sukuk 3 month Kibor plus 2.75% Perpetual 5,000 6,381 6,381 23,935,000 7,970,000 31,905,000 23,935,000 7,970,000 31,905,000
+ KE sukuk 2020 3 month Kibor plus 1.7% 2027 5,000 4,000 4,000 7,042,000 - 7,042,000 11,302,500 - 11,302,500
+ ------------------------------------------------------------------------------------- December 31, 2024 -------------------------------------------------------------------------------------
+ KE sukuk 23 3 month Kibor plus 1.7% 2029 100,000 350 350 28,560,000 - 28,560,000 35,962,500 - 35,962,500
+ Cost Accumulated Amortization Carrying value
+ Al Baraka sukuk - T2 6 month Kibor plus 1.5% 2031 1,000,000 - 20 - - - 20,100,000 - 20,100,000
+ Particulars As at As at As at As at As at Amortization Alkaram Textile Sukuk 3 month Kibor plus 1.5% 2027 1,000,000 25
+ Additions/ 25 21,875,000 - 21,875,000 25,000,000 - 25,000,000
+ January 01, December 31, January 01, For the year December 31, December 31, rate
+ (disposal) PTCL Sukuk 6 month Kibor plus 0.15% 2025 1,000,000 - 30 - - - - 30,000,000 30,000,000
+ 2024 2024 2024 2024 2024
+ ------------------------------------------------------------------------------------- (Rupees) ------------------------------------------------------------------------------------- % Masood Textile Sukuk 3 month Kibor plus 1.25% 2029 100,000 250 250 - 22,058,824 22,058,824 - 25,000,000 25,000,000
+ Computer softwares 76,474,089 - 76,474,089 60,612,995 4,966,052 65,579,047 10,895,042 10-20 GCIL Sukuk 3 month Kibor plus 1.25% 2030 100,000 - 200 - - - - 20,000,000 20,000,000
+ PAEL Sukuk 6 month Kibor plus 1% 2025 1,000,000 - 15 - - - - 15,000,000 15,000,000
+ GoP Ijarah sukuk-25 Fixed Coupon 2028 5,000 20,000 - 100,570,000 100,570,000
+10.1 Cost and accumulated amortisation in respect of fully amortised intangible assets still in use at the end of the year amounting to Rs. 12.3 million (December 31, 2024: Rs. 11.434 million).
+ 266,992,000 117,278,824 384,270,824 201,300,000 187,095,000 388,395,000
+
+11. INVESTMENTS 11.2.1 GoP Ijarah sukuk amounting to Rs. 75 million face value (December 31, 2024: GoP Ijarah sukuk: Rs. 65 million) are held under lien with the State Bank of Pakistan in compliance with the requirements of Section 29 of
+ the Insurance Ordinance, 2000.
+11.1 Available-for-sale (AFS) Investment in:
+ 11.2.2 The expected rate of return on sukuk certificates ranges from 10.5% to 12% per annum (2024: 11% to 15%) depending on tenure and size of deposits.
+ December 31, 2025 December 31, 2024
+ Revaluation
+ Impairment / Impairment / Revaluation surplus
+ Cost surplus / Carrying value Cost Carrying value Shareholders' Fund
+ provision provision / (deficit)
+ (deficit) December 31, December 31,
+ Note
+ ---------------------------------------------------------------------------- (Rupees) ----------------------------------------------------------------------------
+ ---------------------------------------------------------------------------- (Rupees) ----------------------------------------------------------------------------
+ 2025 2024
+ Unrealized gain on Available-for-sale
+ (AFS) Investment
+ 12. DEFERRED TAXATION ---------------------------------------------------------------------------- (Rupees) --------------------------------
+
+ Shareholders Fund Deductible temporary difference arising in respect of
+ - Equity securities (Mutual fund units) 11.1 562,783,241 - 775,739 563,558,980 575,624,728 - 17,021,910 592,646,638
+ - Debt securities (Sukuk certificates) 11.2 266,073,400 - 918,600 266,992,000 200,002,500 - 1,297,500 201,300,000 Provision for doubtful wakala refund 6,305,768 6,305,768
+ 828,856,641 - 1,694,339 830,550,980 775,627,228 - 18,319,410 793,946,638
+ Right of use assets - net lease liability 1,723,345 2,078,201
+ Participant Takaful Fund
+ - Equity securities (Mutual fund units) 11.1 75,000,000 - 68,691 75,068,691 - - - -
+ - Debt securities (Sukuk certificates) 11.2 118,966,324 - (1,687,500) 117,278,824 186,907,500 - 187,500 187,095,000 Taxable temporary difference arising in respect of
+ 193,966,324 - (1,618,809) 192,347,515 186,907,500 - 187,500 187,095,000
+ Accelerated depreciation (3,176,189) (4,682,109)
+ TOTAL 1,022,822,965 - 75,530 1,022,898,495 962,534,728 - 18,506,910 981,041,638
+ Unrealized gain on AFS investments (491,362) (5,312,631)
+11.1 Details of investments in Equity securities (Mutual funds) 4,361,562 (1,610,771)
+ December 31, 2025 December 31, 2024
+ Face value 2025 2024 SHF PTF Total SHF PTF Total
+ Name of Investment per unit (Number of units) --------------
+----
+Pak-Qatar General Takaful Limited Pak-Qatar General Takaful Limited
+
+
+ Shareholders Fund 21. CONTINGENCIES AND COMMITMENTS
+ December 31 December 31
+ 2025 2024 21.1 The Assistant Commissioner, Sindh Revenue Board (SRB) issued a show cause notice (SCN) in 2022, whereby intending to recover
+ Note ----------------(Rupees)--------------- Sindh Sales Tax (SST) of Rs. 262,407,049 on the entire General Takaful Contribution and input adjustments for the years 2014 and
+20. LEASE LIABILITIES 2015. The company, on the ground that it has already discharged its liability on Sindh related contribution collected, has challenged the
+ SCN before the Sindh High Court, which dismissed the petition. Subsequently, the Company, together with other insurers, has filed an
+ Buildings 20.1 19,557,997 33,427,514 appeal before the Supreme Court of Pakistan; the matter has since been transferred to the Federal Constitutional Court, where it is
+ pending.
+20.1 Buildings
+ 21.2 SRB did not extend the exemption on health insurance which was available till June 30, 2023, hence making it taxable with effect from
+ Opening balance 33,427,514 43,590,791 July 01, 2023 at the full rate of 13%. The company with other 7 health insurance/takaful providers cha'lenged the levy of Sindh Sales Tax
+ Additions during the year - - on Health Insurance / takaful in Hon’ble Sindh High Court (SHC).
+ Unwinding of interest 31 4,137,693 6,270,997
+ Payments (18,007,210) (16,434,274) 21.3 The Assistant Commissioner, Sindh Revenue Board (SRB) issued a (SCN) dated June 30, 2020, for the short payment of Sindh Sales Tax
+ (SST) of Rs. 57,556,406 on takaful premium and rebate from re-takaul operator in FY 2012 and 2013. The company has challenged the
+ Closing balance 20.2 19,557,997 33,427,514
+ SCN being time barred before Sindh High Court (SHC), however SHC has dismissed the case further the company has challenged the
+ SCN before the Higher Appellate Forum where the case is pending adjudication.
+20.2 Tenure analysis
+ 21.4 The Assistant Commissioner (AC) of the Sindh Revenue Board (SRB) issued an Order-in-Original in 2018 charging Sindh Sales Tax
+ Current portion 19,024,638 13,869,518 amounting to Rs. 34,781,597 on Re-takaful services procured from foreign Re-takaful operators for the period from July 2011 to May
+ Non-current portion 533,359 19,557,997 2015. The company filed an appeal with the Commissioner (Appeals), SRB, who upheld the Original Order of AC. Subsequently, the
+ 20.4 19,557,997 33,427,515 Company preferred an appeal before the Appellate Tribunal, SRB, where the contention of the company was accepted and it was
+ allowed to claim input tax adjustment on the foreign Re-Takaful contributions simultaneously declaring output tax in the monthly Sindh
+20.3 The lease liabilities are discounted using incremental borrowing rate ranging from 17.5% to 23.5% (December 31, 2024: 17.5% to Sales Tax returns. The company, on the advice of its legal counsel, also filed a reference application before the Sindh High Court, which
+ 23.5%). remains pending adjudication.
+
+20.4 The future minimum lease payments to which the Company is committed under the lease agreements and the periods in which they 21.5 Commitments under ijarah arrangements and the year in which these payments will become due are:
+ will become due are as follows:
+
+ ---------------------------------------Shareholders Fund----------------------------------- Shareholders Fund
+ December 31, 2025 December 31, 2024 December 31, December 31,
+ 2025 2024
+ Lease Present value
+ Lease payments Present value of ----------------(Rupees)---------------
+ payments of of minimum
+ of right of use minimum lease
+ right of use lease
+ assets payments Not later than one year 2,544,413 7,812,067
+ assets payments
+ Later than one year but not later than five years 1,550,592 4,095,005
+ ---------------------------------------------------Rupees---------------------------------------------------
+ 4,095,005 11,907,072
+ Not later than one year 19,893,975 19,024,638 18,007,210 13,869,518
+ Later than one year but not later than five year 625,625 533,359 20,861,190 19,557,997 The company has vehicle ijarah financing facility of Rs 100 million (2024: 100 million) from Soneri Mustaqeem Islamic Banking. The
+ Total lease liability 20,519,600 19,557,997 38,868,400 33,427,515 facility is valid upto December 2026.
+
+ Financial charges allocable to the future periods (961,603) - (5,440,885) -
+ 19,557,997 19,557,997 33,427,515 33,427,515
+
+ Current portion (19,024,638) (19,024,638) (13,869,518) (13,869,518)
+ Non- current portion 533,359 533,359 19,557,997 19,557,997
+
+
+
+
+137 Annual Report 2025 Annual Report 2025 138
+----
+Pak-Qatar General Takaful Limited Pak-Qatar General Takaful Limited
+
+
+ December 31, 44. Capital Management
+ December 31, 2025
+ 2024
+43. SOLVENCY STATEMENT Shareholders' Participants' The Company's objective when managing capital is to safeguard the Company's ability to continue as a going concern so that it can
+ Aggregate Aggregate
+ Fund Takaful Fund continue to provide returns for shareholders and benefits for other stakeholders; and to maintain a strong capital base to support the
+ ---------------------------------- (Rupees) ----------------------------------- sustained development of its businesses.
+ ASSETS
+ Property and equipment including ROU asset 66,653,813 - 66,653,813 61,220,099 The Company manages its capital structure by monitoring return on net assets and makes adjustments to it in the light of changes in
+ Intagible assets 9,430,834 - 9,430,834 10,895,042 economic conditions. In order to maintain or adjust the capital structure, the Company may adjust the amount of dividend paid to
+ Investments shareholders or issue new shares.
+ - Equity securities (mutual funds) 563,558,980 75,068,691 638,627,671 592,646,638
+ - Debt securities (sukuks) 266,992,000 117,278,824 384,270,824 388,395,000 Currently, Company has a paid-up capital of Rs.711,071,210/- against the minimum required paid-up capital of Rs. 500,000,000/- set by
+ Loans and other receivables 14,040,000 1,751,747 15,791,747 24,967,414 the SECP for the insurance companies / takaful operators for the year ended December 31, 2025.
+ Takaful / retakaful receivables - 243,660,090 243,660,090 281,847,782
+ Deferred taxation 4,361,562 - 4,361,562 - 45. SUBSEQUENT EVENTS - NON ADJUSTING
+ Deferred wakala fee - 244,584,476 244,584,476 208,266,246
+ Retakaful recoveries against outstanding claims - 190,010,869 190,010,869 324,808,973 45.1 As at December 31, 2025, the Company was in the process of its initial public offering (IPO) and proposed listing on the Pakistan Stock
+ Deferred commission expense 62,141,703 - 62,141,703 52,107,104 Exchange (PSX).Subsequent to the year end, the IPO was successfully completed, resulting in an increase in the Company’s paid-up
+ Taxation - payment less provisions - 4,239,797 4,239,797 4,239,797 capital to Rs. 1,011,071,210, and the Company was listed on the Pakistan Stock Exchange (PSX) on February 10, 2026.
+ Receivable from Participants' Takaful Fund 75,705,070 - 75,705,070 50,215,494
+ Prepayments 15,283,511 116,283,701 131,567,212 100,200,509 45.2 Subsequent to year end, the Board of Directors in its meeting have recommended ten percent cash dividend. These financial statements
+ Cash, stamp and Bank deposits 283,270,749 71,659,424 354,930,173 288,485,302 do not include its effect, which will be accounted for subsequent to year end.
+ Total Assets (A) 1,361,438,222 1,064,537,619 2,425,975,841 2,388,295,400
+ 45.3 After the reporting date, geopolitical tensions in the Middle East intensified markedly due to the outbreak of war. In response to
+ heightened uncertainty, the Pakistan Stock Exchange (PSX) experienced increased volatility, with declines noted across various sectors
+ In-admissible assets as per following clauses of
+ section 32(2) of the Insurance Ordinance, 2000: and listed securities. The Company maintains investments in mutual funds that are subject to market fluctuations. Initial evaluations
+ advance to employee 2,127,490 - 2,127,490 3,550,544 suggest that the fair value of some of these investments may have decreased subsequent to the reporting date. Management is actively
+ contribution due since more than three months - 78,880,702 78,880,702 86,369,649 monitoring the situation and conducting a comprehensive review of the potential financial impact. As these events arose after the
+ investments - - - 165,179,683 reporting date and were not indicative of conditions existing at that time, they are considered non-adjusting events in accordance with
+ IAS 10 – Events after the reporting period.
+ deferred tax 4,361,562 - 4,361,562 -
+ property and equipment and intangible asset 62,469,219 - 62,469,219 45,853,837
+ Total of In-admissible Assets (B) 68,958,271 78,880,702 147,838,973 300,953,713 46. DISCLOSURE FOR SHARIAH COMPLIANT COMPANIES LISTED IN ISLAMIC INDEX
+
+
+ Total Admissible Assets (C=A-B) 1,292,479,951 985,656,917 2,278,136,868 2,087,341,687 As per the requirements of the fourth schedule to the Act, Shariah compliant companies and companies listed on the Islamic index shall
+ disclose the following:
+ LIABILITIES
+ Underwriting Provisions December 31, December 31,
+ - Outstanding Claims including IBNR - 354,166,455 354,166,455 509,807,876 2025 2024
+ - Unearned Contribution reserves - 284,485,548 284,485,548 234,480,594 ---------------(Rupees)---------------
+ - Contribution deficiency reserves - 20,000,000 20,000,000 16,000,000
+ Loans/advances obtained as per Islamic mode - -
+ - Unearned Retakaful rebate - 26,169,007 26,169,007 26,167,837
+ Deferred taxation - - - 1,610,771 Shariah compliant bank deposits/bank balances 352,443,917 286,254,401
+ Takaful / retakaful Payable - 96,545,077 96,545,077 200,432,560 Profit earned from shariah compliant bank deposits/bank balances; 17,848,702 37,997,430
+ Other Creditor and Accruals 187,078,651 24,081,753 211,160,404 197,628,533 Revenue earned from a shariah compliant business segment 1,414,999,148 1,174,491,761
+ Lease liability against RoU assets 19,557,997 - 19,557,997 33,427,514 Gain/loss or dividend earned from shariah compliant investments; 44,346,230 69,538,216
+ Taxation - payment less provisions 25,372,390 - 25,372,390 24,485,817 Gain on sale of investments 83,972,099 69,990,285
+ Payable to Shareholders' Fund - 75,705,070 75,705,070 50,215,494 Exchange gain earned; 166,970 (57,140)
+ Unearned wakala income 244,584,476 - 244,584,476 208,266,246 Shariah complaint gain on disposal of assets - 4,560,600
+ Total Liabilities (D) 476,593,514 881,152,910 1,357,746,424 1,502,523,242
+
+ Total Net Admissible Assets (E= C-D) 815,886,437 104,504,007 920,390,444 584,818,4
+----
+Pak-Qatar General Takaful Limited Pak-Qatar General Takaful Limited
+
+
+49. GENERAL
+ Pattern of Shareholding
+ Figures have been rounded off to the nearest Rupee, unless otherwise stated.
+ For the Year Ended December 31, 2025
+50. DATE OF AUTHORISATION FOR ISSUE
+
+ These financial statements were authorized for issue on April 08, 2026 by the Board of Directors of the Company. Number of Shareholdings Total shares
+ Shareholders held
+ 4 shareholding from 1 to 100 shares 4
+ 0 shareholding from 101 to 500 shares 0
+ 0 shareholding from 501 to 1000 shares 0
+
+ ___________ ___________ ___________ _______________________ _______________________ 8 shareholding from 1001 to 5000 shares 32,270
+ Chairman Director Director Chief Executive Officer Chief Financial Officer
+ 11 shareholding from 5001 to 10000 shares 79,137
+
+ 20 shareholding from 10001 to 100000 shares 990,046
+ 16 shareholding from 100001 to 1000000 shares 7,281,255
+ 8 shareholding from 1000001 to 10000000 shares 38,980,626
+ 1 shareholding from 10000001 to 100000000 shares 23,743,783
+
+ 68 Total 71,107,121
+
+
+ Categories of shareholders Shares held Percentage
+ Directors, Chief Executive Officer, and their spouse 20,065,327 28.22%
+ and minor children.
+ Associated Companies, undertakings and related 39,697,087 55.83%
+ parties.
+ NIT and ICP 0 0.00%
+
+ Banks Development Financial Institutions, Non - 8,844,569 12.44%
+ Banking Financial Institutions.
+ Insurance Companies 7,108,735 10.00%
+
+ Modarabas and Mutual Funds 0 0.00%
+
+ Shareholders holding 10% 42,151,819 59.28%
+
+ General Public
+ a. Local 5,751,861 8.09%
+ b. Foreign 1,294,800 1.82%
+ Others 0 0.00%
+
+
+
+
+159 Annual Report 2025 Annual Report 2025 160

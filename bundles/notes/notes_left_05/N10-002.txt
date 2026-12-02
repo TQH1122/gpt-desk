@@ -1,0 +1,852 @@
+Label: N10-002
+Company: Nimir Resins Limited
+Report year (YEAR): 2026
+
+Statement Of Financial Position
+ AS AT JUNE 30, 2026
+
+
+
+
+ 2026 2025
+ Note Rupees Rupees
+
+ASSETS
+Non Current Assets
+Property, plant and equipment 5 1,499,585,030 1,180,732,246
+Right-of-use assets 6 81,877,610 33,641,731
+Long term deposits 7 55,367,721 54,270,523
+ 1,636,830,361 1,268,644,500
+Current Assets
+Stores and spares 28,973,549 29,456,548
+Stock in trade 8 2,799,726,855 2,441,885,716
+Trade debts 9 2,785,850,528 2,294,693,558
+Loans and advances 10 127,917,651 94,835,207
+Prepayments and other receivables 11 3,354,156 5,196,394
+Tax refunds due from the Government 12 658,284,013 488,609,733
+Cash and bank balances 13 203,724,511 152,344,594
+ 6,607,831,263 5,507,021,750
+Total Assets 8,244,661,624 6,775,666,250
+EQUITY AND LIABILITIES
+Share Capital and Reserves
+Authorized share capital
+150,000,000 (2025: 150,000,000)
+ Ordinary shares of Rs. 10 each 1,500,000,000 1,500,000,000
+Issued, subscribed and paid up share capital 14 1,413,210,640 1,413,210,640
+Sponsors' interest free loans - unsecured 15 6,886,251 6,886,251
+Reserves 16 1,862,938,581 1,359,213,667
+Surplus on revaluation of property, plant and equipment - net 17 903,036,056 628,437,941
+ 4,186,071,528 3,407,748,499
+Non Current Liabilities
+Long term financing 18 -
+Loan from related parties and others 19 21,568,799 21,568,799
+Lease liabilities 20 67,685,089 28,945,669
+Post employment benefit obligations 21 82,942,889 70,015,746
+Deferred tax liability 22 48,593,971 11,923,181
+ 220,790,748 132,453,395
+Current Liabilities
+Trade and other payables 23 958,453,439 905,261,346
+Unclaimed dividends 1,253,051 1,266,004
+Accrued mark up 63,979,970 39,964,101
+Short term borrowings 24 2,418,229,514 2,060,467,841
+Current portion of long term financing 18 - 5,000,000
+Current portion of lease liabilities 20 14,965,636 11,838,108
+Provision for taxation 25 380,917,738 211,666,956
+ 3,837,799,348 3,235,464,356
+Contingencies and Commitments 26 - -
+Total Equity and Liabilities 8,244,661,624 6,775,666,250
+
+The annexed notes from 1 to 49 form an integral part of these financial statements.
+
+
+
+
+ Chief Executive Officer Director Chief Financial Officer
+
+ Annual Report 32
+----
+Notes To And Forming Part Of The Financial Statements
+ For The Year Ended June 30, 2026
+
+
+
+
+ Office
+ Buildings on Plant and Equipment, Laboratory Vehicles and
+ Description Freehold Land IT Equipment Total
+ Freehold Land Machinery Furniture and Equipment Carriers
+ Fixtures
+ Rupees Rupees Rupees Rupees Rupees Rupees Rupees Rupees
+ Cost / Revalued Amount
+
+ Balance as at July 01, 2024 655,800,000 263,563,652 909,928,056 13,956,243 29,364,837 30,307,669 25,202,987 1,928,123,444
+
+ Additions during the year - 13,605,341 37,253,584 - 2,910,506 - - 53,769,431
+
+ Disposals during the year - - (7,517,866) - (371,249) - - (7,889,115)
+
+ Balance as at June 30, 2025 655,800,000 277,168,993 939,663,774 13,956,243 31,904,094 30,307,669 25,202,987 1,974,003,760
+
+ A ccumulated Depreciatio n
+
+ Balance as at July 01, 2025 - 42,661,769 596,674,228 10,420,963 24,390,318 25,114,116 18,593,332 717,854,726
+
+ Charge for the year - 26,832,140 48,423,114 1,566,812 3,713,523 931,604 1,692,493 83,159,686
+
+ Adjustments on disposal - - (7,352,974) - (371,264) - - (7,724,238)
+
+ Balance as at June 30, 2025 - 69,493,909 637,744,368 11,987,775 27,732,577 26,045,720 20,285,825 793,290,174
+
+ Carrying amount as at June 30, 2026 655,800,000 207,675,084 301,919,406 1,968,468 4,171,517 4,261,949 4,917,162 1,180,713,586
+
+ Depreciation Rates - 4% to 10% 7% to 33% 20% to 50% 20% to 50% 13% to 50% 20%
+
+ 5.2 Particulars of immovable property (i.e. land and building) in the name of the Company are as follows:
+
+ Location / Address Usage of immovable property Total Area (Sq. ft.) Covered Area (Sq. ft.)
+ 14.5 Km, Lahore Sheikhupura Road, Lahore Production and warehouse 476,165 127,044
+
+
+
+
+Annual Report
+48
+----
+Notes To And Forming Part Of The Financial Statements
+ For The Year Ended June 30, 2026
+
+
+
+
+ Note 8
+ Stock in Trade
+ 2026 2025
+ Note Rupees Rupees
+
+ Raw and packing materials 1,905,423,117 1,748,216,374
+ Raw materials in transit 175,284,226 67,146,874
+ Finished goods 738,577,030 638,822,195
+ 2,819,284,373 2,454,185,443
+ Less: Provision for obsolescence of stock 8.1 (19,557,518) (12,299,727)
+ 2,799,726,855 2,441,885,716
+
+ 8.1 Provision for obsolescence of stock
+
+ Opening balance 12,299,727 48,023,188
+ Add: Provision for the year 31 7,257,791 19,425,000
+ 19,557,518 67,448,188
+ Less: Obsolete stocks written off - (55,148,461)
+ Closing balance 19,557,518 12,299,727
+
+ 8.2 As mentioned in Note 24, short term borrowings of the Company are secured by way of hypothecation charge on
+ present and future current assets of the Company (including stock in trade)
+
+ 8.3 Net realizable value loss of Rs. Nil from finished goods has been recorded during the year (2025: Rs. 5,617,282).
+
+ Note 9
+ Trade Debts
+ 2026 2025
+ Note Rupees Rupees
+ Lo cal - U nsecured
+
+ Considered good 2,785,850,528 2,294,693,558
+ Considered doubtful 110,922,231 36,723,429
+ 2,896,772,759 2,331,416,987
+ Less: expected credit loss allowance 9.1 (110,922,231) (36,723,429)
+ 2,785,850,528 2,294,693,558
+
+ 9.1 Loss allowance
+
+ Opening balance 36,723,429 105,671,204
+ Add: Loss allowance for the year 31 74,198,802 46,447,009
+ 110,922,231 152,118,213
+ Less: Bad debts written off - (115,394,784)
+ Closing balance 110,922,231 36,723,429
+
+ 9.2 Trade debts include an amount of Rs. 300,296,595 due from related parties (2025: Rs. 186,509,184) as at June 30,
+ 2026. Trade receivables are non-interest bearing and become due within 30 - 120 days of the invoice date,
+ depending on the client portfolio.
+
+
+
+
+51 Nimir Resins Limited
+----
+Notes To And Forming Part Of The Financial Statements
+ For The Year Ended June 30, 2026
+
+
+
+ 9.3 Aging of outstanding balance of related party as at June 30, 2026, is as under:
+
+ 2026 2025
+ Nimir Rudolf Nimir Rudolf
+ Nimir Nimir
+ Industrial Pakistan Industrial Pakistan
+ Chemcoats Total Chemcoats Total
+ Chemical (Private) Chemical (Private)
+ Limited Limited
+ Limited Limited Limited Limited
+ Rupees Rupees Rupees Rupees Rupees Rupees Rupees Rupees
+
+ Not overdue 54,015,826 246,089 246,023,315 300,285,230 6,041,075 638,787 141,560,108 148,239,970
+ Past due less than 30 days - - - - 100,626 148,143 36,774,430 37,023,199
+ Past due less than 60 days - 11,365 - 11,365 834,236 - - 834,236
+ Past due less than 90 days - - - - - 217,161 - 217,161
+ Past due less than 180 days - - - - - - - -
+ Past due over 180 days - - - - 965 193,853 - 194,818
+ Total 54,015,826 257,454 246,023,315 300,296,595 6,976,902 1,197,944 178,334,538 186,509,384
+
+ Maximum outstanding
+ balance 149,066,726 2,509,207 380,814,236 532,390,169 62,464,481 2,387,235 305,054,757 369,906,473
+Note 10
+Loans and Advances
+ 2026 2025
+ Note Rupees Rupees
+ Advances to (Unsecured - Considered good):
+ - Suppliers and contractors 121,247,270 91,682,399
+ - Employees against expenses 10.1 659,452 501,209
+ Short term loans to employees (Unsecured - Considered good) 10.2 6,010,929 2,651,599
+ 127,917,651 94,835,207
+ 10.1 Advances to employees do not include any amount given to directors or executives of the Company.
+ 10.2 This represents interest-free loans given to employees as per the Company's policy. These loans are recoverable from
+ salary in monthly installments.
+
+Note 11
+Prepayments and Other Receivables
+ 2026 2025
+ Rupees Rupees
+ Prepayments 2,554,156 4,396,394
+ Margin against letters of guarantees 800,000 800,000
+ 3,354,156 5,196,394
+Note 12
+Tax Refunds due from the Government
+ 2026 2025
+ Rupees Rupees
+ Tax deducted at source and advance tax 547,846,008 426,761,494
+ Sales tax refundable - net 110,438,005 61,848,239
+ 658,284,013 488,609,733
+Note 13
+Cash and Bank Balances
+ 2026 2025
+ Note Rupees Rupees
+ Cash in hand 11,076 403,536
+ Cash at bank:
+ - in current accounts 202,732,109 151,930,805
+ - in saving accounts 13.1 23,134 3,318
+ - special account related to dividend payable 958,192 6,935
+ 203,724,511 152,344,594
+ 13.1 This represents amounts in saving accounts yielding profit @ 2.61% (2025: 7.96%) per annum, approximately.
+
+ 13.2 The above figures of cash and bank balances reconcile to the amount of cash and cash equivalents shown in the
+ statement of cash flows.
+
+ 13.3 This includes bank balances amounting to Rs. 122.873 million (2025: 97.118 million) in Shariah-compliant banks.
+
+ Annual Report 52
+----
+Notes To And Forming Part Of The Financial Statements
+ For The Year Ended June 30, 2026
+
+
+
+
+Note 17
+Surplus on Revaluation of Property, Plant and Equipment - Net
+ 2026 2025
+ Rupees Rupees
+
+ Freehold land
+ Opening balance 540,315,709 664,584,203
+ Add: Surplus on revaluation arisen during the year 218,600,000 -
+ Less: Revaluation surplus transferred on account of disposal of assets - (124,268,494)
+ 758,915,709 540,315,709
+ Buildings on freehold land
+ Opening balance 88,122,232 128,677,227
+ Add: Surplus on revaluation arisen during the year 98,677,256 -
+ Less: Related deferred taxation (36,510,585) -
+ Less: Incremental depreciation (6,168,556) (6,632,856)
+ Less: Revaluation surplus transferred on account of disposal of assets - (33,922,139)
+ 144,120,347 88,122,232
+ 903,036,056 628,437,941
+
+ 17.1 Latest revaluation was carried out on June 30, 2026 by an independent valuer that resulted in additional revalua-
+ tion surplus of Rs. 317.277 million. The following basis were used for revaluation:
+
+ Freehold land Market based valuation approach
+
+ Buildings Market based valuation approach
+
+ 17.2 The surplus on revaluation of property, plant and equipment is not available for distribution to shareholders in
+ accordance with section 241 of the Companies Act, 2017.
+
+ 17.3 Incremental depreciation charged on revalued property, plant and equipment has been transferred to retained
+ earnings to record realization of surplus to the extent of incremental depreciation. Incremental depreciation
+ represents the difference between actual depreciation based on revalued carrying amount of the asset and
+ equivalent depreciation based on the original carrying amount of the asset.
+
+Note 18
+Long Term Financing 2026 2025
+ Note Rupees Rupees
+
+ Long term financing 18.1 - 5,000,000
+ Less: current portion of loans - (5,000,000)
+ - -
+
+ 18.1 This represented a facility of Rs. 50 million from Bank Alfalah Limited, obtained for the solar project of up to 578.76
+ KW to be installed at the Company's factory premises under SBP's Financing Scheme for Renewable Energy. This
+ loan was repayable in 20 equal quarterly installments, in arrears, at SBP rate plus 2% p.a., payable quarterly. The
+ entire loan has been repaid during the year.
+Note 19
+Loan from Related Parties and Others
+ 2026 2025
+ Note Rupees Rupees
+
+ Loan from related parties - interest free 19.1 & 19.2 14,512,000 20,146,246
+ Loan from others - interest free 19.2 7,056,799 1,422,553
+ 21,568,799 21,568,799
+
+ 19.1 Breakup of loan from related parties is as follow:
+ Related Parties
+
+ Nimir Industrial Chemicals Limited 14,512,000 14,512,000
+ Terranova (Private) Limited 19.4 - 2,845,573
+ Mr. Imran Afzal 19.4 - 1,185,186
+ Mr. Umar Iqbal 19.4 - 906,319
+ Mr. Aamir Jamil 19.4 - 697,168
+ 14,512,000 20,146,246
+
+ Annual Report 54
+----
+Notes To And Forming Part Of The Financial Statements
+ For The Year Ended June 30, 2026
+
+
+
+
+ 19.2 Loan from others
+ 2026 2025
+ Rupees Rupees
+
+ Mr. Muhammad Saeed uz Zaman 1,138,273 1,138,273
+ Ms. Nusrat Jamil 284,280 284,280
+ Terranova (Private) Limited 2,845,573 -
+ Mr. Imran Afzal 1,185,186 -
+ Mr. Umar Iqbal 906,319 -
+ Mr. Aamir Jamil 697,168 -
+ 7,056,799 1,422,553
+ 19.3 These loans were provided to finance the Company's operations. These loans are unsecured and interest free.
+ These parties have agreed not to demand repayment of these loans for a period of next twelve months. These
+ loans have not been discounted to present value using the effective interest rate method as the effect of
+ discounting is considered to be immaterial.
+ 19.4 These parties ceased to exist as related party during the reporting year.
+
+ Note 20
+ Lease Liabilities
+ 2026 2025
+ Rupees Rupees
+
+ Opening balance 40,783,777 46,978,118
+ Add: Additions during the year 71,148,980 3,576,211
+ Add: Interest expense during the year 6,713,123 6,622,536
+ Less: Payments made (35,995,155) (16,393,088)
+ Gross liability 82,650,725 40,783,777
+ Less: Current portion (14,965,636) (11,838,108)
+ Closing balance 67,685,089 28,945,669
+
+ Total lease term 5 years 5 years
+ Remaining lease term 1-5 years 1-5 years
+
+ 20.1 Summary of amounts relating to leases charged in different line items of the financial statements is as follows:
+
+ Included in Note
+
+ Carrying amount of ROU assets Statement of financial position 6 81,877,610 33,641,731
+ Depreciation charge Cost of sales 28 4,709,920 1,802,414
+ Depreciation charge Distribution cost 29 9,737,128 6,932,966
+ Depreciation charge Administrative expenses 30 6,867,673 6,224,203
+ Finance cost Finance cost 32 6,713,123 6,622,536
+ Security deposit Long term deposits 7 14,982,798 13,985,600
+ Payments made Statement of cash flows 35,995,155 16,393,088
+
+ 20.2 Maturity analysis of contractually undiscounted cash flows
+
+ Within one year 22,651,236 17,156,555
+ Later than one year but not later than five years 79,805,108 33,338,194
+ Later than five years - -
+ 102,456,344 50,494,749
+
+ 20.3 Nature of leasing activities
+
+ 20.3.1 The Company acquired vehicles from The Bank of Punjab and MCB Bank Limited under finance lease arrange-
+ ments, for a period of 60 months. Present value of minimum lease payments has been discounted using quarterly
+ / annual KIBOR-based rates, with a spread of 1% (revised quarterly / annually). Rentals are paid in equal monthly
+ installments. Taxes, repairs and insurance costs are borne by the Company. In case of earlier termination, the
+ Company will be required to pay the entire principal portion of the rentals for unexpired period of lease agree-
+ ment. These vehicles are registered exclusively in the name of the respective banks.
+
+ 20.3.2 There are no variable lease payments in the lease contracts. There are no leases with residual value guarantees
+ or leases not yet commenced to which the Company is committed.
+
+
+55 Nimir Resins Limited
+----
+Notes To And Forming Part Of The Financial Statements
+ For The Year Ended June 30, 2026
+
+
+
+
+ Note 23
+ Trade and Other Payables
+ 2026 2025
+ Note Rupees Rupees
+
+ Local creditors - Unsecured 23.1 324,158,966 345,701,794
+ Foreign creditors - Secured 23.2 385,959,199 453,468,527
+ Accrued liabilities 92,136,277 57,365,723
+ Contract liabilities 23.3 80,360,700 20,346,511
+ Workers' (profit) participation fund 23.4 54,606,742 21,403,563
+ Workers' welfare fund 23.5 21,231,555 6,975,228
+ 958,453,439 905,261,346
+
+ 23.1 This includes Rs. 91,540,522 (2025: Rs. 76,170,472) payable to related parties on account of purchase of raw materials.
+
+ 23.2 These are secured against letter of credit issued by several banks on behalf of the Company for import of raw materials.
+
+ 23.3 Reconciliation of contract liabilities
+
+ Opening balance 20,346,511 8,817,565
+ Add: Invoices raised 422,220,196 393,538,309
+ Less: Revenue recognized during the year (362,206,007) (382,009,363)
+ Closing Balance 80,360,700 20,346,511
+
+ 23.4 Workers' (profit) participation fund
+
+ Opening balance 21,403,563 23,422,929
+ Add: Provision for the year 54,606,949 21,403,770
+ Less: Payments made during the year (21,403,770) (23,423,136)
+ Closing balance 54,606,742 21,403,563
+
+ 23.5 Workers' welfare fund
+
+ Opening balance 6,975,228 10,073,597
+ Add: Provision for the year 23,217,072 6,859,741
+ Less: Payments made during the year (8,960,745) (9,958,110)
+ Closing balance 21,231,555 6,975,228
+
+ Note 24
+ Short Term Borrowings
+ 2026 2025
+ Note Rupees Rupees
+ Banking companies - Secured 24.1
+
+ Running finance 640,304,427 747,220,827
+ Finance against trust receipts 24.2 1,777,925,087 1,313,247,014
+ 2,418,229,514 2,060,467,841
+
+ 24.1 Terms and conditions of borrowings
+ P urpo se
+ The Company has obtained various funded and unfunded financial facilities from different banks for a total sanc-
+ tioned limit of Rs. 8,414 million (2025: Rs. 6,575 million) including running finance facilities amounting to Rs. 1,605
+ million (2025: Rs. 1,225 million) to meet the working capital requirements, retirement of local and foreign LCs,
+ discounting local bills / receivables and loan against trust receipts etc. Unutilized amount of funded and unfunded
+ facilities are Rs. 5,273 million (2025: Rs. 4,514 million). These facilities shall expire on various dates latest by February
+ 28, 2027.
+ Markup
+ Mark-up on short term borrowings is charged using 1 to 6 Months KIBOR+ spread of up to 1.25% (2025: 1 to 6 Months
+ KIBOR + spread of up to 1.25%) per annum. Mark up is payable on monthly / quarterly basis in arrears or at the time
+ of adjustment of liability whichever is earlier. Furthermore, some limits carry commission against foreign and local
+ LCs at 0.05% to 0.25% (2025: 0.05% to 0.10%) per quarter.
+
+
+59 Nimir Resins Limited
+----
+Notes To And Forming Part Of The Financial Statements
+ For The Year Ended June 30, 2026
+
+
+
+
+ These facilities are secured by way of joint pari passu charge and ranking hypothecation charge over
+ present and future current assets of the Company, lien over title of imported goods and personal guarantee
+ of main sponsors of the Company.
+
+ 24.2 This includes short term financing amounting to Rs. 1,057 million (2025: Rs. 656 million) obtained as per
+ Islamic mode of financing.
+
+
+
+Note 25 2026 2025
+Provision for Taxation Rupees Rupees
+
+ Opening balance 211,666,956 269,787,805
+ Add: Charge for the year 276,883,120 115,772,004
+ Add: Super tax 104,034,618 7,714,609
+ Add / (less): Prior year adjustment 64,194,548 (1,067,200)
+ 656,779,242 392,207,218
+ Less: Payment / adjustments against advance tax (275,861,504) (180,540,262)
+ 380,917,738 211,666,956
+
+ 25.1 The provision for current year tax represents corporate tax @ 29% (2025: 29% ) and super tax @ of 10% (2025:
+ 3%) as per the Income Tax Ordinance, 2001. Tax liability is measured at an effective rate of 39% .
+
+Note 26
+Contingencies and Commitments
+ 2026 2025
+ Rupees Rupees
+
+ 26.1 Contingencies
+
+ There are no material contingencies outstanding as at the reporting date (2025: Nil).
+
+ 26.2 Commitments
+
+ Letters of credit outstanding 655,631,184 611,689,161
+ Commitments against capital work in progress 12,314,280 4,687,000
+ 667,945,464 616,376,161
+
+ 26.3 Guarantees
+ The Company is liable for bank guarantees arranged from the Bank of Punjab that have been
+ issued in favour of the following:
+
+ Sui Northern Gas Pipelines Limited 44,525,000 44,525,000
+ Pakistan State Oil Company Limited 6,000,000 6,000,000
+ Parco Gunvor Limited 8,000,000 8,000,000
+ 58,525,000 58,525,000
+
+
+
+
+ Annual Report 60
+----
+Notes To And Forming Part Of The Financial Statements
+ For The Year Ended June 30, 2026
+
+
+
+ 2026 2025
+ Rupees Rupees
+ Operating profit before working capital changes 1,509,507,140 785,377,815
+ Decrease / (increase) in current assets
+ - Stores and spares 482,999 2,338,408
+ - Stock in trade (365,098,930) 11,831,366
+ - Trade debts (565,355,772) (412,000,317)
+ - Loans and advances (33,082,444) (36,729,617)
+ - Prepayments and other receivables 1,842,238 (2,033,094)
+ - Sales tax refundable - Net (48,589,766) (54,112,203)
+
+ Increase in current liabilities
+ - Trade and other payables 18,338,616 250,235,837
+ (991,463,059) (240,469,620)
+ Cash Generated from Operations 518,044,081 544,908,195
+
+ Note 38
+ Liabilities arising from Financing Activities
+ As at June 30, Non-cash Cash Flows As at June 30,
+ Note
+ 2025 changes (Net) 2026
+ Rupees Rupees Rupees Rupees
+
+ Long term financing 18 5,000,000 - (5,000,000) -
+ Lease liabilities 20 40,783,777 77,862,103 (35,995,155) 82,650,725
+ Sponsors' interest free loans - unsecured 15 6,886,251 - - 6,886,251
+ Loan from related parties - unsecured 19 21,568,799 - - 21,568,799
+ Dividend 1,266,004 - (12,953) 1,253,051
+ Short term borrowings 24 2,060,467,841 - 357,761,673 2,418,229,514
+ 2,135,972,672 77,862,103 316,753,565 2,530,588,340
+
+ As at June 30, Non-cash Cash Flows As at June 30,
+ Note
+ 2024 changes (Net) 2025
+ Rupees Rupees Rupees Rupees
+
+ Long term financing 18 15,000,000 - (10,000,000) 5,000,000
+ Lease liabilities 20 46,978,118 10,198,747 (16,393,088) 40,783,777
+ Sponsors' interest free loans - unsecured 15 6,886,251 - - 6,886,251
+ Loan from related parties - unsecured 19 21,568,799 - - 21,568,799
+ Dividend 292,819 141,321,064 (140,347,879) 1,266,004
+ Short term borrowings 24 1,887,700,631 - 172,767,210 2,060,467,841
+ Total liabilities from financing activities 1,978,426,618 151,519,811 6,026,243 2,135,972,672
+ Note 39
+ The aggregate amounts charged in the financial statements for the period as remuneration and benefits paid to the chief
+ executive officer, directors and executives of the Company are as follows:
+
+ Chief Executive Officer Executive Director Non-Executive Directors Executives Total
+ 2026 2025 2026 2025 2026 2025 2026 2025 2026 2025
+
+ Rupees in Thousand
+
+ Managerial remuneration 7,355 7,355 6,194 6,194 - - 78,139 58,092 91,688 71,641
+ Housing and other allowances 3,310 3,310 2,787 2,787 - - 35,162 26,141 41,259 32,237
+ Utilities 735 735 619 619 - - 7,814 5,809 9,168 7,163
+
+ Bonus - - - - - - - 5,452 - 5,452
+ Retirement benefits - - - - - - 5,858 4,763 5,858 4,763
+ Meeting fee - - - - 5,585 4,200 - - - -
+ 11,400 11,400 9,600 9,600 5,585 4,200 126,973 100,257 147,973 121,256
+
+ Number of persons 1 1 3 1 5 6 26 21 30 23
+
+
+ 39.1 An executive is defined as an employee, other than the chief executive officer and directors, whose basic salary exceeds
+ Rs. 1.2 million in a financial year.
+ 39.2 Only one out of three Executive Directors received remuneration and other benefits during the year.
+ 39.3 Meeting fee amounting to Rs. 5.585 million (2025: 4.2 million) has been paid to Non-Executive / Independent Directors of
+ the Company.
+
+65 Nimir Resins Limited
+----
+Notes To And Forming Part Of The Financial Statements
+ For The Year Ended June 30, 2026
+
+
+
+
+Note 44
+Shariah Screening Disclosure
+ 2026 2025
+ Note Rupees Rupees
+ Balance as at reporting date
+ Loans and advances as per islamic mode 24.2 1,056,557,517 656,000,386
+ Shariah compliant bank deposits/ bank balances/ overdrawn 13.3 122,873,057 97,118,511
+ Interest or markup accrued on any conventional loan or advances 27,964,472 39,964,101
+ Long term and short term Shariah compliant investments - -
+
+ Transactions during the period
+ Profit earned from Shariah compliant bank deposits/ bank balances 33 19,816 114,027
+ Revenue earned from a Shariah compliant business segment 27 12,238,306,888 9,258,813,518
+ Gain / loss or dividend earned from Shariah compliant investments - -
+ Exchange (loss) / gain earned from actual currency 33 12,606,029 (3,792,544)
+ Shariah compliant exchange gain earned - -
+ Mark up paid on Islamic mode of financing 32 58,911,538 56,896,000
+ Shariah compliant miscellaneous income - -
+ Relationship with Shariah compliant banks - -
+ Interest paid on any conventional loan or advance 32 222,883,017 255,773,345
+
+ For total finance cost including on conventional loans, refer to note 32.
+ The Company maintains bank accounts with Meezan Bank Limited, Al Baraka Bank (Pakistan) Limited and Bank Islami Limited.
+Note 45
+Plant Capacity and Production
+ 2026 2025
+ Metric Ton Metric Ton
+
+ Total capacity 49,010 46,560
+
+ Actual production 39,454 27,383
+
+ 45.1 Production of goods relates to the sales orders received from the customers and the Company produces goods to
+ meet those orders.
+
+Note 46
+Number of Employees 2026 2025
+ Number Number
+ Number of employees as at June 30,
+ - Permanent 115 120
+ - Contractual 14 7
+ Average number of employees during the year
+ - Permanent 117 123
+ - Contractual 14 7
+Note 47
+Subsequent Events
+ The Board of Directors of the Company has proposed a final cash dividend of Rs. 1.50 per share (2025: Nil) for the
+ year ended June 30, 2026 at their meeting held on September 10, 2026 for the approval of members at the Annual
+ General Meeting to be held on October 13, 2026. These financial statements do not include the effect of these
+ appropriations which will be accounted for in the period in which they are approved.
+
+Note 48
+Authorization of Financial Statements
+
+ These financial statements were approved and authorized by the Board of Directors of the Company for issuance on
+ September 10, 2026.
+Note 49
+General
+ Corresponding figures are rearranged / reclassified for better presentation and comparison. No material re-arrangement / reclassifica-
+ tion has been made in these financial statements.
+
+
+
+
+ Chief Executive Officer Director Chief Financial Officer
+ Annual Report 72
+----
+Pattern Of Shareholding
+ (Section 227(2)(f))THE COMPANIES ACT, 2017
+ FORM 20
+
+
+
+ 1.1 Name of the Company NIMIR RESINS LIMITED
+
+ 2.1. Pattern of holding of the shares held by the shareholders as at 30-06-2026
+
+ ------Shareholdings------
+
+ 2.2 No. of Shareholders From To Total Shares Held
+
+ 1,442 1 100 44,194
+ 1,635 101 500 395,824
+ 375 501 1,000 284,843
+ 553 1,001 5,000 1,357,614
+ 152 5,001 10,000 1,110,218
+ 54 10,001 15,000 688,807
+ 22 15,001 20,000 397,796
+ 30 20,001 25,000 709,336
+ 16 25,001 30,000 428,241
+ 7 30,001 35,000 227,015
+ 6 35,001 40,000 231,694
+ 8 40,001 45,000 343,213
+ 11 45,001 50,000 538,913
+ 5 50,001 55,000 261,116
+ 5 55,001 60,000 290,557
+ 3 60,001 65,000 189,940
+ 1 65,001 70,000 70,000
+ 3 70,001 75,000 215,832
+ 3 75,001 80,000 234,567
+ 4 85,001 90,000 355,286
+ 9 95,001 100,000 896,677
+ 7 100,001 105,000 709,522
+ 1 105,001 110,000 110,000
+ 1 115,001 120,000 117,637
+ 1 120,001 125,000 124,896
+ 1 125,001 130,000 130,000
+ 1 135,001 140,000 139,000
+ 3 145,001 150,000 449,000
+ 2 155,001 160,000 314,924
+ 1 165,001 170,000 166,626
+ 1 170,001 175,000 171,100
+ 1 175,001 180,000 177,000
+ 1 195,001 200,000 200,000
+ 1 215,001 220,000 218,016
+ 1 250,001 255,000 254,719
+ 3 255,001 260,000 774,595
+ 1 275,001 280,000 275,643
+ 1 295,001 300,000 297,779
+ 1 300,001 305,000 300,100
+ 1 390,001 395,000 394,000
+ 1 395,001 400,000 400,000
+ 1 415,001 420,000 420,000
+ 1 445,001 450,000 446,500
+ 1 495,001 500,000 500,000
+ 1 995,001 1,000,000 1,000,000
+ 1 1,085,001 1,090,000 1,086,500
+ 1 1,700,001 1,705,000 1,704,156
+ 1 2,505,001 2,510,000 2,509,794
+ 1 3,285,001 3,290,000 3,290,000
+ 1 3,580,001 3,585,000 3,582,335
+ 1 3,595,001 3,600,000 3,595,112
+ 1 4,185,001 4,190,000 4,185,137
+ 1 4,650,001 4,655,000 4,650,900
+ 1 4,915,001 4,920,000 4,917,500
+ 1 5,315,001 5,320,000 5,316,256
+ 1 7,745,001 7,750,000 7,747,182
+ 1 9,105,001 9,110,000 9,105,478
+ 1 15,605,001 15,610,000 15,609,849
+ 1 56,655,001 56,660,000 56,658,125
+ 4,393 141,321,064
+
+
+73 Nimir Resins Limited
+----
+Pattern Of Shareholding
+ (Section 227(2)(f))THE COMPANIES ACT, 2017
+
+
+
+
+2.3 Categories of Shareholders Shares Held Percentage
+
+2.3.1 Directors, Chief Executive Oﬃcer and 43,536,812 39.3676%
+ their spouse and minor childern
+2.3.2 Associated Companies, Undertakings 0 0.0000%
+ and related parties.
+2.3.3 NIT and ICP 1,500 0.0014%
+2.3.4 Banks Development, Financial Institutions, 377,300 0.3412%
+ Non Banking Financial Institutions.
+2.3.5 Insurance Companies 0 0.0000%
+2.3.6 Modarabas and Mutual Funds 3,207,782 2.9006%
+2.3.7 Shareholders holding 10% or more 47,711,406 43.1424%
+2.3.8 General Public
+ 1. Local 57,963,715 52.4129%
+ 2. Foreign 0 0.0000%
+
+2.3.9 Others (to be speciﬁed)
+ 1- Joint Stock Companies 4,236,392 3.8307%
+ 2- Leasing Companies 11,012 0.0100%
+ 3- Government Holding 0 0.0000%
+ 4- Investment Companies 11,012 0.0100%
+ 5- Pension Funds 519,254 0.4695%
+ 6- Foreign Companies 30,600 0.0277%
+ 7- Others 682,169 0.6168%
+
+
+
+
+ Annual Report 74
+----
+Categories of Shareholding
+ Required Under Code of Corporate Governance (CCG)
+ As on June 30, 2026
+
+
+
+Sr. No. Name No. of Shares Held Percentage
+
+Associated Companies, Undertakings and Related Parties :
+
+
+ 1 MR. MANSOOR HAIDER JAWAID (CDC) 3,290,000 2.3280
+ 2 RUDOLF PAKISTAN (PVT.) LIMITED (CDC) 59,167,919 41.8677
+
+Mutual Funds :
+ 1 PRODENTIAL STOCKS FUND LTD. 29 0.0000
+ 2 PRUDENTIAL STOCK FUND LTD. (CDC) 3,757 0.0027
+ 3 CDC - TRUSTEE MEEZAN ISLAMIC FUND (CDC) 4,650,900 3.2910
+
+Directors and their Spouse and Minor Children :
+ 1 MR. ZAFAR MAHMOOD (CEO) (CDC) 15,609,849 11.0457
+ 2 MR. KHALID MUMTAZ QAZI (CDC) 9,105,478 6.4431
+ 3 MRS. MAHNOOR MANSOOR JAWAID (CDC) 1,000 0.0007
+ 4 MR. MUHAMMAD YAHYA KHAN (CDC) 65,141 0.0461
+ 5 MR. SHAHZEB KHALID (CDC) 1,000 0.0007
+ 6 MR. MUHAMMAD ALI (CDC) 500 0.0004
+ 7 MST. NAZIA QURESHI (CDC) 500 0.0004
+ 8 MR. KHALID SIDDIQ TRIMZEY (CDC) 25,500 0.0180
+ 9 MRS. NAUREEN KHALID W/O KHALID SIDDIQ TRIMZEY (CDC) 100,500 0.0711
+
+
+Executives: 17,252,918 12.2083
+
+Public Sector Companies & Corporations: - 0.0000
+
+Banks, Development Finance Institutions, Non Banking Finance
+Companies, Insurance Companies, Takaful, Modarabas and Pension Funds: 38,711 0.0274
+
+
+Shareholders holding five percent or more voting intrest in the listed company :
+
+Sr. No. Name No. of Shares Held Percentage
+
+
+ 1 RUDOLF PAKISTAN (PVT.) LIMITED (CDC) 59,167,919 41.8677
+ 2 MR. ZAFAR MAHMOOD (CEO) (CDC) 15,609,849 11.0457
+ 3 MR. KHALID MUMTAZ QAZI (CDC) 9,105,478 6.4431
+ 4 MR. IMRAN AFZAL (CDC) 7,747,182 5.4820
+
+
+All trades in the shares of the listed company, carried out by its Directors, Executives and
+their spouse and minor children shall also be disclosed:
+
+
+ S. No. Name Sale Purchase
+
+ 1 MR. KHALID SIDDIQ TRIMZEY (CDC) - 25,000
+
+ 2 MR. MUHAMMAD-INAM-UR-RAHIM (CDC) - 4,343
+
+ 3 MR. MUHAMMAD YAHYA KHAN (CDC) 3,150,000 -
+
+
+
+
+ Annual Report 76

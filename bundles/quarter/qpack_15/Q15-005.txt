@@ -1,0 +1,34 @@
+Label: Q15-005
+
+FILE r.pdf pages=24 ocr=False consolidated_statements=False
+===== PLS page 15 =====
+UNCONSOLIDATED CONDENSED INTERIM STATEMENT OF
+PROFIT OR LOSS
+for the period ended 30 June 2026 (Un-Audited)
+   Nine months ended   Quarter Ended
+   Jun 30, 2026   Jun 30, 2025   Jun 30, 2026   Jun 30, 2025
+   Rupees   Rupees   Rupees   Rupees
+Turnover   11,468,322,719   13,043,397,197   5,785,813,007   5,059,404,026
+Less: sales tax / federal excise duty   (2,118,367,364)   (2,308,481,314)   (1,031,840,155)   (925,772,553)
+Turnover - net   9,349,955,355   10,734,915,883   4,753,972,852   4,133,631,473
+Cost of sales   (8,170,279,514)   (9,263,455,432)   (4,497,940,957)   (3,379,500,746)
+Gross profit   1,179,675,841   1,471,460,451   256,031,895   754,130,727
+Distribution costs   (138,018,579)   (155,903,310)   (52,080,957)   (30,263,008)
+Administrative expenses   (368,518,608)   (307,383,118)   (124,380,137)   (109,002,032)
+Other operating expense   (294,461,135)   (102,783,515)   (28,761,752)   (45,901,895)
+Other operating income   472,120,013   1,007,194,363   368,143,659   272,161,867
+   (328,878,309)   441,124,420   162,920,813   86,994,932
+Operating profit   850,797,532   1,912,584,871   418,952,708   841,125,659
+Share of profit from associates – net   223,528,000   119,799,810   23,263,141   103,962,667
+Finance costs   (272,479,142)   (386,996,562)   (121,717,488)   (142,114,445)
+Profit before taxation and levies   801,846,390   1,645,388,119   320,498,361   802,973,881
+Final taxes   (75,882,900)   (88,492,100)   15,880,820   (50,897,417)
+Minimum tax   (116,874,442)   -   (59,424,661)   45,366,397
+Profit before income tax   609,089,048   1,556,896,019   276,954,520   797,442,861
+Taxation   (92,596,884)   (307,248,873)   8,603,287   (293,221,058)
+Net profit for the period   516,492,164   1,249,647,146   285,557,807   504,221,803
+Earnings per share - Basic and diluted   6.89   16.68   3.81   6.73
+The annexed notes form an integral part of these unconsolidated condensed interim financial statements
+   CHIEF EXECUTIVE OFFICER   Chief Financial Officer   DIRECTOR
+Quarterly Report June 2026   13
+

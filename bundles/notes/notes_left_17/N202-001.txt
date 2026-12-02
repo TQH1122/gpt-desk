@@ -1,0 +1,962 @@
+Label: N202-001
+Company: NAGC
+Report year (YEAR): 2018
+
+NAGINA COTTON MILLS LTD.
+ NAGINA
+
+ NAGINA GROUP
+
+ CONTENTS
+
+
+Company Information 2
+
+Notice of Annual General Meeting 3
+
+Vision and Mission Statement 7
+
+Chairman Review Report 11
+
+Directors’ Report to the Members 13
+
+Statement of Compliance with listed Companies 23
+(Code of Corporate Governance) Regulations, 2017
+
+Shareholders’ Information 26
+
+Pattern of Shareholding 30
+
+Key Financial Information 32
+
+Independent Auditors’ Review Report to the Members on the Statement of 33
+Compliance Contained in Listed Companies (Code of Corporate Governance)
+Regulations, 2017
+
+Independent Auditors’ Report to the Members 34
+
+Statement of Financial Position 38
+
+Statement of Profit or Loss and Other Comprehensive income 40
+
+Statement of Cash Flows 41
+
+Statement of Changes in Equity 42
+
+Notes to the Financial Statements 43
+
+Form of Proxy 81
+----
+ANNUAL REPORT 2018
+ NAGINA
+
+ PATTERN OF SHAREHOLDING NAGINA GROUP
+
+ AS AT JUNE 30, 2018
+ CUIN (INCORPORATION NUMBER) 0002500
+
+ No. of Shareholding Total
+ Shareholders From To Shares Held
+
+
+ 414 1 100 12,981
+ 276 101 500 79,901
+ 64 501 1,000 50,831
+ 118 1,001 5,000 285,700
+ 33 5,001 10,000 229,431
+ 10 10,001 15,000 127,302
+ 6 15,001 20,000 104,498
+ 3 20,001 25,000 62,700
+ 1 25,001 30,000 28,913
+ 2 30,001 35,000 64,868
+ - 35,001 45,000 -
+ 2 45,001 50,000 97,000
+ - 50,001 115,000 -
+ 1 115,001 120,000 118,736
+ - 120,001 140,000 -
+ 1 140,001 145,000 144,951
+ - 145,001 315,000 -
+ 1 315,001 320,000 318,658
+ - 320,001 695,000 -
+ 2 695,001 700,000 1,400,000
+ - 700,001 1,015,000 -
+ 3 1,015,001 1,020,000 3,051,542
+ - 1,020,001 1,395,000 -
+ 1 1,395,001 1,400,000 1,400,000
+ 1 1,400,001 1,405,000 1,400,500
+ - 1,405,001 3,225,000 -
+ 2 3,225,001 3,230,000 6,454,419
+ - 3,230,001 3,265,000 -
+ 1 3,265,001 3,270,000 3,267,069
+
+ 942 Total:- 18,700,000
+
+
+
+
+ 30
+----
+NAGINA COTTON MILLS LTD.
+ NAGINA
+
+ PATTERN OF SHAREHOLDING NAGINA GROUP
+
+ AS AT JUNE 30, 2018
+ CUIN (INCORPORATION NUMBER) 0002500
+ Sr # Categories of Shareholders Shares Held Percentage
+
+ 1) Directors, Chief Executive Officer, and their
+ Spouse and Minor Children
+ i) MR. SHAHZADA ELLAHI SHAIKH 3,227,350 17.26
+ ii) MR. SHAUKAT ELLAHI SHAIKH 3,267,069 17.47
+ iii) MR. SHAFQAT ELLAHI SHAIKH 3,227,069 17.26
+ iv) MRS. HUMERA SHAHZADA ELLAHI SHAIKH 4,248 0.02
+ v) MRS. MONA SHAUKAT SHAIKH 4,248 0.02
+ vi) MRS. SHAISTA SHAFQAT SHAIKH 4,248 0.02
+ vii) MR. RAZA ELLAHI SHAIKH 1,400,500 7.49
+ viii) MR. HAROON SHAHZADA ELLAHI SHAIKH 700,000 3.75
+ ix) MR. TAJAMMAL HUSAIN BOKHAREE 502 0.00
+ x) MR. JAVAID BASHIR SHEIKH 500 0.00
+ xi) MR. TARIQ ZAFAR BAJWA 501 0.00
+ xii) MR. MUNAWAR IQBAL 2 0.00
+ 11,836,237 63.29
+
+ 2) Associated Companies, Undertakings and
+ Related Parties
+
+ i) HAROON OMER ( PVT ) LTD. 1,017,147 5.44
+ ii) MONELL (PVT) LTD. 1,017,147 5.44
+ iii) ICARO (PVT) LTD. 1,017,248 5.44
+ iv) ELLAHI INTERNATIONAL ( PVT ) LTD. 9,000 0.05
+ 3,060,542 16.37
+
+ 3) NIT and ICP 1,430 0.01
+
+ 4) Banks, Development Finance Institutions, Non
+ Banking Finance Institutions
+
+ i) ESCORTS INVESTMENT BANK LIMITED 30 0.00
+ ii) NATIONAL DEVE. FINANCE CORP. 5,560 0.03
+ 5,590 0.03
+
+ 5) Insurance Companies 318,658 1.70
+
+ 6) Modarabas and Mutual Funds Nil Nil
+
+ 7) Shareholders Holding 10% or more
+
+ i) MR. SHAUKAT ELLAHI SHAIKH 3,267,069 17.47
+ ii) MR. SHAHZADA ELLAHI SHAIKH 3,227,350 17.26
+ iii) MR. SHAFQAT ELLAHI SHAIKH 3,227,069 17.26
+ 9,721,488 51.99
+ 8) General Public
+ i) a. Local 3,426,727 18.32
+ ii) b. Foreign 678 0.00
+ 3,427,405 18.33
+
+ 9) Others (Joint Stock Companies) 50,138 0.27
+
+
+ 31
+----
+ANNUAL REPORT 2018
+ NAGINA
+
+ NAGINA GROUP
+
+
+
+STATEMENT OF FINANCIAL POSITION
+AS AT JUNE 30, 2018
+ 2018 2017
+ Note Rupees Rupees
+EQUITY AND LIABILITIES
+SHARE CAPITAL AND RESERVES
+Authorised share capital
+50,000,000 (2017: 50,000,000) ordinary shares of Rs. 10/- each 500,000,000 500,000,000
+
+Share capital 5 187,000,000 187,000,000
+Capital reserves 6 256,295,112 238,059,984
+Revenue reserve 1,423,578,516 1,331,148,740
+Total equity 1,866,873,628 1,756,208,724
+
+LIABILITIES
+NON CURRENT LIABILITIES
+
+Long term finances 7 662,535,029 792,275,827
+Deferred liabilities 8 100,092,922 84,752,937
+ 762,627,951 877,028,764
+CURRENT LIABILITIES
+
+Trade and other payables 9 763,784,280 585,973,804
+Unclaimed dividend 6,488,295 6,220,865
+Accrued interest/mark-up 10 25,083,754 8,241,442
+Short-term borrowings 11 1,361,933,897 310,457,231
+Current portion of long-term finances 7 144,944,679 113,063,284
+ 2,302,234,905 1,023,956,626
+
+TOTAL LIABILITIES 3,064,862,856 1,900,985,390
+
+CONTINGENCIES AND COMMITMENTS 12
+
+TOTAL EQUITY AND LIABILITIES 4,931,736,484 3,657,194,114
+
+
+
+
+ Shahzada Ellahi Shaikh Tariq Zafar Bajwa
+ September 27, 2018 Chairman Chief Financial Officer
+
+
+ 38
+----
+ANNUAL REPORT 2018
+ NAGINA
+
+ NAGINA GROUP
+
+
+3.20 Dividend and other appropriations
+
+
+ Dividend distribution to the Company’s shareholders is recognised as a liability in the financial statements in the period in
+ which the dividends are approved by the shareholders of the Company.
+
+
+3.21 Earnings per share
+
+ The Company presents basic and diluted earnings per share (EPS) data for its ordinary shares. Basic EPS is calculated
+ by dividing the profit or loss attributable to ordinary shareholders of the Company by the weighted average number of
+ ordinary shares outstanding during the year. Diluted EPS is determined by adjusting the profit or loss attributable to
+ ordinary shareholders and the weighted average number of ordinary shares outstanding for the effects of all dilutive
+ potential ordinary shares.
+
+
+3.22 Segment Reporting
+
+ Segment information is presented on the same basis as that used for internal reporting purposes by the Chief Operating
+ Decision Maker (CODM). The Company considers Chief Executive as its CODM who is responsible for allocating
+ resources and assessing performance of the operating segments. On the basis of its internal reporting structure, the
+ Company considers itself to be a single reportable segment; however, certain information about the Company’s products,
+ as required by the approved accounting standards, is presented in note 40 to these financial statements.
+
+
+4. ACCOUNTING ESTIMATES AND JUDGEMENTS
+
+
+ The preparation of financial statements in conformity with approved accounting standards requires the use of certain
+ critical accounting estimates. It also requires the management to exercise its judgment in the process of applying the
+ Company's accounting policies. Estimates and judgments are continually evaluated and are based on historical
+ experience, including expectations of future events that are believed to be reasonable under the circumstances. The
+ areas where various assumptions and estimates are significant to the Company's financial statements or where judgment
+ was exercised in application of accounting policies are as follows:
+
+ i. Assumptions and estimates used in the recognition of current and deferred taxation (note 3.19)
+
+ ii. Assumptions and estimates used in accounting for defined benefit plan (note 3.8)
+
+ iii. Assumptions and estimates used in calculating the provision for impairment of trade debts (note 3.11)
+
+ iv. Assumptions and estimates used in determining the residual values and useful lives of property, plant
+ and equipment (note 3.4)
+
+ v. Assumptions and estimates used in writing down items of stock in trade to their net realisable value (note 3.10)
+
+
+5. SHARE CAPITAL
+
+ 2018 2017 2018 2017
+ Number of shares Rupees Rupees
+ Issued, subscribed and paid-up capital
+
+ Ordinary shares of Rs.10/- each fully paid
+ 3,133,000 3,133,000 In cash 31,330,000 31,330,000
+
+
+ 15,567,000 15,567,000 As bonus shares 155,670,000 155,670,000
+
+
+ 18,700,000 18,700,000 187,000,000 187,000,000
+
+
+
+
+ 50
+----
+NAGINA COTTON MILLS LTD.
+ NAGINA
+
+ NAGINA GROUP
+
+
+ 2018 2017
+ Note Rupees Rupees
+10. ACCRUED INTEREST / MARK-UP
+
+ Long-term finances
+ - From banking companies 5,619,221 5,708,899
+ Short-term borrowings 19,464,533 2,532,543
+ 25,083,754 8,241,442
+
+11. SHORT-TERM BORROWINGS
+ - Banking companies - secured
+
+ Running finance 11.2 & 11.3 761,933,897 46,148,876
+ Term finance 11.1 & 11.4 600,000,000 -
+ Foreign currency finance 11.1 & 11.2 - 264,308,355
+ 1,361,933,897 310,457,231
+
+
+11.1 Reconciliation of liabilities arising from short term financing activities
+
+ The table below details changes in the Company's liabilities arising from the financing activities, including both cash and non-
+ cash changes. Liabilities arising from financing activities are those for which cash flows were, or future cash flows will be,
+ classified in the Company's statement of cash flows as cash flows from financing activities.
+
+ Cash flows Non-cash flows
+
+ July 1, 2017 Obtained Repaid Foreign exchange June 30, 2018
+ gain
+
+
+ Term finance - 1,300,000,000 (700,000,000) - 600,000,000
+ Foreign currency finance 264,308,355 - (263,899,428) (408,927) -
+
+ 264,308,355 1,300,000,000 (963,899,428) (408,927) 600,000,000
+
+
+11.2 The Company can avail foreign currency, cash and running finance facilities from various banks aggregating to Rs. 2,880
+ million (2017 : Rs. 2,760 million). These borrowings are secured against hypothecation of stocks and book debts / receivables
+ of the Company and pari passu charge on present and future current assets, demand promissory notes and lien on export
+ orders / contracts. Cash and running finance facilities are subject to variable mark-up ranging from 1 to 3 month KIBOR plus
+ 0.2% to 0.75% (2017 : from 1 to 3 month KIBOR plus 0.2% to 0.75%) per annum payable on quarterly basis whereas interest
+ rates on foreign currency loans balances at reporting date were Nil (2017: 0.9% to 2%) per annum.
+
+
+11.3 The aggregate unavailed short-term borrowing facilities available amounted to Rs. 1,518 million (2017 : Rs. 2,450 million).
+
+
+11.4 The Company has availed term finance facility from various banks which carries mark-up ranging from 6.2% to 7.02% (2017:
+ Nil).
+
+ 2018 2017
+ Note Rupees Rupees
+12. CONTINGENCIES AND COMMITMENTS
+
+12.1 Contingencies
+
+ Bank guarantees issued on behalf of the Company 12.1.1 14,602,000 14,602,000
+ Bills discounted - 269,136,348
+ Bank guarantee in favor of Excise and Taxation department 9.4 34,296,448 29,296,448
+
+12.1.1 It represents guarantee issued in favor of Hyderabad Electric Supply Cooperation (HESCO)
+
+
+
+ 59
+----
+ANNUAL REPORT 2018
+ NAGINA
+
+
+ 2018 2017
+ Note Rupees Rupees
+12.2 Commitments
+ Machinery - 17,605,000
+ Civil work 12,223,324 1,666,922
+ Raw material - 3,477,197
+ Stores and spares - 8,915,988
+ Commitments for rentals of assets under operating
+ lease agreements as at June 30:
+ Not later than one year 2,019,803 1,930,087
+13. PROPERTY, PLANT AND EQUIPMENT
+ Operating fixed assets 13.1 1,424,759,699 1,528,622,577
+ Capital work in progress 13.2 10,724,200 19,546,479
+ Capital advances 13.3 1,022,000 2,664,325
+ 1,436,505,899 1,550,833,381
+13.1 Operating fixed assets
+ 2018
+ Accumulated Accumulated Written down
+ Cost at Cost at Depreciation Rate of
+ Particulars Additions / depreciation at depreciation at value at
+ July 01, June 30, for the Depreciati
+ (Deletions) July 01, June 30, June 30,
+ 2017 2018 year on
+ 2017 2018 2018
+ %
+ --------------------------------------------------------------------------------------- (Rupees) --------------------------------------------------------------------------------
+ Owned
+
+ Land - freehold 7,400,318 - 7,400,318 - - - 7,400,318 -
+ Land - leasehold 2,474,682 - 2,474,682 - - - 2,474,682 -
+
+ Commercial building on
+ free hold land 16,699,610 - 16,699,610 10,266,566 321,652 10,588,218 6,111,392 5
+
+ Mills buildings on lease hold land 199,390,207 2,039,662 201,429,869 117,460,650 8,273,940 125,734,590 75,695,279 10
+
+ Other buildings on leasehold land 30,996,460 - 30,996,460 15,666,762 766,119 16,432,881 14,563,579 5
+
+ Machinery and equipment 2,411,343,655 42,577,662 2,392,149,991 1,095,602,273 132,921,247 1,175,647,285 1,216,502,706 10
+ (61,771,326) (52,876,235)
+ Electric installations
+ and equipment 111,350,783 2,535,661 113,886,444 60,969,469 5,226,455 66,195,924 47,690,520 10
+
+
+ Gas installations 3,671,136 - 3,671,136 2,795,430 87,571 2,883,001 788,135 10
+
+ Office equipment 20,004,311 1,028,550 21,032,861 11,385,210 928,524 12,313,734 8,719,127 10
+
+ Furniture and fixtures 25,656,576 852,534 26,509,110 14,422,331 1,157,686 15,580,017 10,929,093 10
+
+ Vehicles 64,776,775 16,338,950 70,304,223 36,573,245 6,839,003 36,419,355 33,884,868 20
+ (10,811,502) (6,992,893)
+ 2,893,764,513 65,373,019 2,886,554,704 1,365,141,936 156,522,197 1,461,795,005 1,424,759,699
+ (72,582,828) (59,869,128)
+
+
+ 2017
+ Accumulated Accumulated Written down
+ Cost at Cost at Depreciation Rate of
+ Particulars Additions / depreciation at depreciation at value at
+ July 01, June 30, for the Depreciati
+ (Deletions) July 01, June 30, June 30,
+ 2016 2017 year on
+ 2016 2017 2017
+ %
+
+ Owned --------------------------------------------------------------------------------------- (Rupees) --------------------------------------------------------------------------------
+
+ Land - freehold 7,400,318 - 7,400,318 - - - 7,400,318 -
+ Land - leasehold 2,474,682 - 2,474,682 - - - 2,474,682 -
+
+ Commercial building on
+ free hold land 16,699,610 - 16,699,610 9,927,985 338,581 10,266,566 6,433,044 5
+
+ Mills buildings on lease hold land 168,348,241 31,041,966 199,390,207 110,361,744 7,098,906 117,460,650 81,929,557 10
+
+ Other buildings on leasehold land 25,105,632 5,890,828 30,996,460 14,917,468 749,294 15,666,762 15,329,698 5
+
+ Machinery and equipment 2,184,717,498 227,425,495 2,411,343,655 968,460,830 127,867,416 1,095,602,273 1,315,741,382 10
+ (799,338) (725,973)
+ Electric installations
+ and equipment 111,480,910 2,719,873 111,350,783 56,711,903 5,531,497 60,969,469 50,381,314 10
+ (2,850,000) (1,273,931)
+
+ Gas installations 3,671,136 - 3,671,136 2,698,129 97,301 2,795,430 875,706 10
+
+ Office equipment 18,934,157 1,070,154 20,004,311 10,469,258 915,952 11,385,210 8,619,101 10
+
+ Furniture and fixtures 24,316,751 1,339,825 25,656,576 13,269,066 1,153,265 14,422,331 11,234,245 20
+
+ Vehicles 65,570,925 4,215,600 64,776,775 32,873,781 6,791,133 36,573,245 28,203,530
+ (5,009,750) (3,091,669)
+ 2,628,719,860 273,703,741 2,893,764,513 1,219,690,164 150,543,345 1,365,141,936 1,528,622,577
+ (8,659,088) (5,091,573)
+
+
+
+ 60
+----
+ANNUAL REPORT 2018
+ NAGINA
+
+ NAGINA GROUP
+
+
+18.3 Trade debts consist of a large number of customers, spread across geographical areas. Ongoing credit evaluation is
+ performed on the financial condition of credit customers, to assess whether or not provision is required.
+
+18.4 Trade debts include debtors with a carrying amount of Rs. 36.162 million (2017: Rs. 71.265 million) which are past due at the
+ reporting date against which the Company has not made a provision as there is no significant change in credit quality and the
+ amount is considered recoverable. The Company does not hold any collateral against these balances.
+
+ 2018 2017
+ Note Rupees Rupees
+ 18.4.1 Aging of past due but not impaired
+
+ 46-90 days 305,221 26,710,256
+ 91-180 days 8,467,428 42,553,835
+ 181 days and above 27,389,872 2,001,348
+
+ 36,162,521 71,265,439
+19. LOANS AND ADVANCES
+ Considered good
+
+ Advances
+
+ Employees 166,049 151,928
+ Income tax 19.1 143,118,456 156,148,359
+ Suppliers 11,371,589 7,328,590
+ Expenses 118,181 1,114,825
+ Letters of credit 393,045 498,655
+
+ 155,167,320 165,242,357
+
+19.1 Movement of advance tax is as under:
+
+ Opening balance 156,148,359 133,356,764
+ Paid during the year 19.1.1 52,324,602 55,249,096
+ Provision for tax 31 (65,354,505) (32,457,501)
+ 143,118,456 156,148,359
+
+ 19.1.1 It includes reversal of WWF amounting Rs. 279,583 pertaining to prior year.
+
+
+20. PREPAYMENTS
+
+ Prepaid insurance 1,367,101 1,716,774
+ Others 2,366,479 3,405,619
+ 3,733,580 5,122,393
+
+21. OTHER RECEIVABLES
+
+ Export rebate 63,365,835 51,736,251
+ Income tax refundable 892,665 892,665
+ Other receivables 3,229,506 3,173,381
+ 67,488,006 55,802,297
+22. OTHER FINANCIAL ASSETS
+
+ Available for sale investments
+
+ Investment in listed equity securities 22.1 421,062,881 507,055,203
+ Investment in mutual funds 22.2 25,807,124 27,644,085
+
+ 446,870,005 534,699,288
+
+
+
+ 64
+----
+ANNUAL REPORT 2018
+ NAGINA
+
+ NAGINA GROUP
+
+
+ 2018 2017 2018 2017
+ Number of shares Name of investee Note Rupees Rupees
+
+ - 2,500 Crescent Steel & Allied Products Limited - 596,425
+ - 2,500 Pak Suzuki Motor Company Limited - 1,950,900
+ - 1,600 National Refinery Limited - 1,161,584
+
+ 421,062,881 507,055,203
+
+22.1.1 This includes investments at fair value of Rs. 106.61 million (2017: Rs. 133.01 million) held in Separately Managed Account
+ (SMA) maintained with and managed by NAFA.
+ 2018 2017
+ Note Rupees Rupees
+22.2 Investment in mutual funds - at fair value
+
+ NAFA Stock Fund Nil (2017:864,538 units) - 14,017,445
+ NAFA Islamic Energy Fund 1,040,543 units (2017: 1,040,543 units) 13,184,825 13,626,640
+ NAFA Money Market 1,213,099 units (managed through SMA) 12,622,299 -
+
+ 25,807,124 27,644,085
+
+22.3 Reconciliation between fair value and cost of investments classified as ‘available
+ for sale’
+
+ Fair value of investments
+ - in listed equity securities 22.1 421,062,881 507,055,203
+ - in mutual funds 22.2 25,807,124 27,644,085
+ 446,870,005 534,699,288
+ Less: unrealized (gain) / loss on remeasurement of investments as at June 30 (2,330,695) 15,904,433
+ Add: Impairment on investment classified as available for sale 23,337,162 -
+ 21,006,467 15,904,433
+ Cost of investments 467,876,472 550,603,721
+
+
+23. CASH AND BANK BALANCES
+
+ Term deposit receipts 23.1 200,113,425 -
+ Cash with banks
+ In current accounts 321,973,340 21,838,195
+ In deposit accounts 81 81
+ Cash in hand 2,348 32,348
+ 522,089,194 21,870,624
+
+
+23.1 It carries return at 6.9% p.a. and will be matured on July 4, 2018.
+
+
+ Local Export Total
+ 2018 2017
+ Note --------------------------------------------- (Rupees) -------------------------------------------
+24. SALES - net
+
+ Yarn 24.1 & 24.2 2,620,044,373 2,988,577,372 5,608,621,745 5,050,634,539
+ Waste 123,028,712 14,816,763 137,845,475 91,963,018
+ Raw material 81,400,684 - 81,400,684 47,105,593
+ 2,824,473,769 3,003,394,135 5,827,867,904 5,189,703,150
+ Export rebate 50,746,871 52,400,114
+ Less : Sales tax (60,524) (69,914)
+ 5,878,554,251 5,242,033,350
+
+
+
+ 66
+----
+NAGINA COTTON MILLS LTD.
+ NAGINA
+
+ NAGINA GROUP
+
+
+24.1 Export sales is net of exchange gain of Rs.47.14 million (2017 : exchange loss of Rs. 1.93 million)
+24.2 Export sales include indirect export of Rs. 435.29 million (2017 : Rs. Nil) to a related party (note 35).
+ 2018 2017
+ Note Rupees Rupees
+25. COST OF GOODS SOLD
+ Opening stock - finished goods and waste 54,282,407 50,793,087
+ Cost of goods manufactured 25.1 5,306,938,210 4,850,940,371
+ Purchase of finished goods - 1,448,238
+
+ 5,361,220,617 4,903,181,696
+ Closing stock - finished goods and waste 17 (68,490,128) (54,282,407)
+ Cost of sales of raw material 71,677,182 39,839,611
+ 5,364,407,671 4,888,738,900
+25.1 Cost of goods manufactured
+
+ Raw material consumed 25.1.1 4,029,664,528 3,638,221,753
+ Packing material consumed 83,924,283 78,891,985
+ Stores and spares consumed 114,106,978 106,063,726
+ Salaries, wages and benefits 25.1.2 394,744,913 376,867,745
+ Fuel 497,322,473 471,889,477
+ Rent, rates and taxes 549,711 532,912
+ Insurance 9,963,139 9,561,570
+ Repairs and maintenance 35,526,661 13,726,692
+ Depreciation 13.1.2 147,853,740 141,955,458
+ Other manufacturing overheads 9,217,045 6,568,588
+
+ 5,322,873,471 4,844,279,906
+ Work in process
+ Opening stock 45,082,213 51,742,678
+ Closing stock 17 (61,017,474) (45,082,213)
+ (15,935,261) 6,660,465
+
+ 5,306,938,210 4,850,940,371
+
+ 25.1.1 Raw material consumed
+
+ Opening stock 616,597,003 621,474,464
+ Purchases 4,517,075,974 3,633,344,292
+ 5,133,672,977 4,254,818,756
+ Closing stock 17 (1,104,008,449) (616,597,003)
+ 4,029,664,528 3,638,221,753
+
+ 25.1.2 It includes Rs. 19.66 million (2017 : Rs. 17.69 million) in respect of staff retirement benefits.
+ 2018 2017
+ Rupees Rupees
+26. DISTRIBUTION COST
+ Freight 41,034,852 42,965,837
+ Commission:
+ -Local 11,845,420 7,932,163
+ -Export 20,631,669 23,988,393
+ Stamp duty 328,850 1,769,638
+ Travelling 3,736,693 4,568,344
+ Export development surcharge 6,336,632 8,038,281
+ Quality claims 407,258 292,324
+ Handling and other charges 7,723,977 9,329,738
+ Insurance 1,023,800 1,542,368
+ Distribution expense 651,200 929,600
+ Other 2,547,558 3,161,505
+
+ 96,267,909 104,518,191
+
+
+ 67
+----
+NAGINA COTTON MILLS LTD.
+ NAGINA
+
+ NAGINA GROUP
+
+
+29.1 This includes dividend of Rs. 9,510 (2017: Rs. 2,171,637) received and reinvested in NAFA mutual funds.
+
+
+ 2018 2017
+ Note Rupees Rupees
+ Income from non-financial assets
+
+ Scrap sales 1,371,801 1,015,770
+ Loss on disposal of property, plant and equipment 13.1.3 (1,181,701) (69,589)
+ Rental income from investment property 21,887,114 19,215,062
+ Reversal of workers' welfare fund 35,115,685 -
+ 57,192,899 20,161,243
+
+
+ 82,742,832 44,705,511
+
+
+30. FINANCE COST
+
+ Mark-up / interest on:
+
+ Long term finances 35,583,565 37,673,222
+ Short term borrowings 71,142,824 19,721,282
+ Workers' Profit Participation Fund 9.2.1 605,713 -
+ Bank charges and commission 9,930,331 7,008,260
+ 117,262,433 64,402,764
+
+
+
+31. PROVISION FOR TAXATION
+
+ Current tax 65,354,505 32,457,501
+ -
+
+
+31.1 The total income of the Company for the current year attracts minimum tax under Section 113 of the Income Tax Ordinance,
+ 2001 and its export sales fall under final tax regime.
+
+31.2 The Company computes tax based on the generally accepted interpretations of the tax laws to ensure that the sufficient
+ provision for the purpose of taxation is available which can be analysed as follows:
+
+
+ Tax year As per As per tax Excess
+ accounts assessment
+
+ 2017 32,457,501 32,457,501 -
+
+ 2016 28,523,187 24,713,501 3,809,686
+
+ 2015 14,342,767 13,394,491 948,276
+
+
+
+31.3 Relationship between tax expense and accounting profit
+
+ Accounting profit - before tax 223,557,001 110,885,717
+ Tax @ 30% (2017: 31%) 67,067,100 34,374,572
+
+ Effect of:
+
+ - Items that are deductible in determining taxable profits (3,271,411) 7,646,100
+ - Items subject to final tax regime 1,242,681 17,263,620
+ - Items subject to reduced rates 4,549,673 (4,342,825)
+ - Others - 33,806
+ 2,520,943 20,600,701
+ Tax credit (4,233,538) (22,517,772)
+
+ Tax charge for the year 65,354,505 32,457,501
+
+
+ 69
+----
+ANNUAL REPORT 2018
+ NAGINA
+
+ NAGINA GROUP
+
+
+35. TRANSACTIONS WITH RELATED PARTIES
+ The related parties comprise of associated undertakings, directors of the Company and key management personnel. The
+ Company carries out transactions with various related parties as per agreed terms. There is no balance outstanding with or
+ from associated undertakings. Remuneration of directors and key management personnel are disclosed in note 34 and
+ amount due in respect of staff retirement benefits is disclosed in note 8. Other significant transactions with related parties are
+ as follows:
+ 2018 2017
+ Nature of relation Nature of Transactions Rupees Rupees
+
+ Associated companies Purchase of goods 129,815 7,964,138
+ Sale of goods 437,702,730 28,819,890
+ Rental income 1,995,950 1,844,750
+ Purchase of fixed assets - 2,901,481
+ Dividend paid 9,181,626 3,060,542
+ Key management personnel Payment of dividend to directors and their
+ close family members 41,808,711 13,936,237
+
+35.1 Following are the related parties with whom the Company has entered into transactions or have arrangements / agreements in
+ place.
+ Name of related party Nature of relationship Aggregate % holding in the
+ Company
+ Ellcot Spinning Mills Limited Common directorship -
+ Prosperity Weaving Mills Limited Common directorship -
+ Ellahi International (Private) Limited Common directorship 0.05%
+ Haroon Omer (Private) Limited Common directorship 5.44%
+ Monell (Private) Limited Common directorship 5.44%
+ ICARO (Private) Limited Common directorship 5.44%
+ Mr. Shaukat Ellahi Shaikh Key management personnel 17.47%
+ Mr. Shafqat Ellahi Shaikh Key management personnel 17.26%
+ Mr. Shahzada Ellahi Shaikh Key management personnel 17.26%
+ Mr. Javaid Bashir Sheikh Key management personnel 0.003%
+ Mr. Tariq Zafar Bajwa Key management personnel 0.003%
+ Mr. Tajammal Husain Bokharee Key management personnel 0.003%
+ Mr. Raza Ellahi Shaikh Key management personnel 7.49%
+ Mr. Munawar Iqbal Key management personnel 0.00001%
+ Mrs. Humera Shahzada Close family member Key management 0.02%
+ Mrs. Mona Shaukat Close family member Key management 0.02%
+ Mrs. Shaista Shafqat Close family member Key management 0.02%
+ Mr. Amin Ellahi Shaikh Close family member Key management 7.49%
+ Mr. Haroon Shahzada Ellahi Shaikh Close family member Key management 3.74%
+ Mr. Omer Ellahi Shaikh Close family member Key management 3.74%
+
+36. PLANT CAPACITY AND ACTUAL PRODUCTION
+ It is difficult to describe precisely the production capacity and the resultant production converted into base count in the textile
+ industry since it fluctuates widely depending on various factors such as count of yarn spun, raw material used, spindle speed
+ and twist. It would also vary according to the pattern of production adopted in a particular year.
+
+ 2018 2017
+
+ Number of spindles installed No. 53,748 53,748
+ Total number of spindles worked No. 53,748 53,748
+ Number of shifts per day No. 3 3
+ Actual number of shifts in a year No. 1,093 1,091
+
+
+ Plant capacity on the basis of utilization converted in to 20s' count Kgs 19,088,655 19,351,613
+
+
+ Actual production converted into 20s' count Kgs 17,520,486 16,617,912
+
+
+ 72
+----
+ANNUAL REPORT 2018
+ NAGINA
+
+ NAGINA GROUP
+
+
+ Financial
+ liabilities
+ measured at
+ amortized Total June 30,
+ cost 2018
+ ----------------- Rupees ----------------
+ Financial liabilities as per Statement of financial position
+
+ Long-term finances 807,479,708 807,479,708
+ Short-term borrowings 1,361,933,897 1,361,933,897
+ Trade and other payables 687,073,461 687,073,461
+ Unclaimed dividend 6,488,295 6,488,295
+ Accrued interest / mark-up 25,083,754 25,083,754
+
+
+ 2,888,059,115 2,888,059,115
+
+
+ Total June 30,
+ Loans and receivables Available for sale
+ 2017
+ ------------------------ Rupees ------------------------
+ Financial assets as per Statement of financial position
+ Long term deposits 1,069,258 - 1,069,258
+ Trade debts 454,983,103 - 454,983,103
+ Loans and advances 151,928 - 151,928
+ Other receivables 3,173,381 - 3,173,381
+ Other financial assets - 534,699,288 534,699,288
+ Bank balances 21,838,276 - 21,838,276
+
+
+ 481,215,946 534,699,288 1,015,915,234
+
+
+
+ Financial liabilities
+ measured at
+ amortized
+ cost
+ Total June 30,
+ 2017
+ ----------------- Rupees ----------------
+ Financial liabilities as per Statement of financial position
+
+ Long-term finances 905,339,111 905,339,111
+ Short-term borrowings 310,457,231 310,457,231
+ Trade and other payables 500,240,200 500,240,200
+ Unclaimed dividend 6,220,865 6,220,865
+ Accrued interest / mark-up 8,241,442 8,241,442
+
+
+ 1,730,498,849 1,730,498,849
+
+
+38. CAPITAL RISK MANAGEMENT
+
+ The objective of the Company when managing capital is to safeguard the Company’s ability to continue as a going concern so
+ that it can continue to provide returns for shareholders and benefit for other stakeholders and to maintain a strong capital
+ base to support the sustained development of its businesses.
+
+ The Company is not subject to any externally imposed capital requirements.
+
+ The Company manages its capital to ensure that it will be able to continue as a going concern while maximising the return to
+ stakeholders through the optimisation of the debt and equity balance.
+
+
+
+ 76
+----
+NAGINA COTTON MILLS LTD.
+ NAGINA
+
+ NAGINA GROUP
+
+
+ The capital structure of the Company consists of share capital and reserves as well as debts of the Company. The Company
+ manages its capital structure by monitoring return on net assets and makes adjustments to it in the light of changes in
+ economic conditions. In order to maintain or adjust the capital structure, the Company may adjust the amount of dividend paid
+ to the shareholders or issue new shares. The Company's overall strategy remains unchanged since June 30, 2017.
+
+39. FAIR VALUE OF FINANCIAL INSTRUMENTS
+
+
+ Fair value is the price that would be received to sell an asset or paid to transfer a liability in an orderly transaction between
+ market participants at the measurement date.
+
+
+ The carrying value of all the financial instruments reported in the financial statements approximates their fair value as the
+ items are short term in nature.
+
+ The table below analyses financial instrument carried at fair value, by valuation method. The different levels have been
+ defined as follows:
+
+
+ Level 1 - Quoted prices (unadjusted) in active markets for identical assets or liabilities.
+
+ Level 2 - Inputs other than quoted prices included within level 1 that are observable for the asset or the liability, either
+ directly (that is, as prices) or indirectly (that is, derived from prices).
+ Level 3 - Inputs for the asset or liability that are not based on observable market data (that is, unobservable inputs).
+
+ The following table presents the Company's financial assets which are carried at fair value:
+
+
+
+ June 30, 2018
+ Level 1 Level 2 Level 3 Total
+ ---------------------------------Rs---------------------------------
+ Financial assets
+ - At fair value
+ - Available for sale 446,870,005 - - 446,870,005
+ investment
+ 446,870,005 - - 446,870,005
+
+
+
+ June 30, 2017
+ Level 1 Level 2 Level 3 Total
+ ---------------------------------Rs---------------------------------
+ Financial assets
+ - At fair value
+ - Available for sale 534,699,288 - - 534,699,288
+ investment
+ 534,699,288 - - 534,699,288
+
+
+ At the reporting date, the Company holds above financial assets where the Company has used Level 1 inputs for the
+ measurement of fair values and there is no transfer between levels.
+
+40. OPERATING SEGMENTS
+
+ Chief Executive considers the business as a single operating segment as the Company's assets allocation decisions are
+ based on a single, integrated business strategy, and the Company's performance is evaluated on an overall basis. Sales of
+ the Company related to export customers is 51.09 percent (2017: 61.95 percent) . As at year end, all non-current assets of the
+ Company are located within Pakistan.
+
+
+
+
+ 77

@@ -1,0 +1,886 @@
+Label: N13-012
+Company: Shabbir Tiles & Ceramics Limited
+Report year (YEAR): 2026
+
+PAGE 24 ANNUAL REPORT 2026 I SHABBIR TILES AND CERAMICS LIMITED
+
+
+
+
+ ORGANIZATIONAL CHART
+
+ CEO
+
+
+
+
+ Chief Financial Officer Head of Legal &
+ Company Secretary
+
+
+
+
+ Director Sales Director Supply Chain
+
+
+
+
+ Head of
+ Head of Production Marketing & Creative
+
+
+
+
+ Head of Building Materials Head of Maintenance
+
+
+
+
+ Head of QA & Head of QC & Lab
+ Customer Services
+
+
+
+
+ Head of HR Head of Internal
+ Audit & Compliance
+
+
+
+
+ Head of Admin & Security Head of HSE
+
+
+
+
+ Head of IT
+----
+PAGE 41 ANNUAL REPORT 2026 I SHABBIR TILES AND CERAMICS LIMITED
+
+
+
+
+ OUR PERFORMANCE AND INITIATIVES ON SUSTAINABILITY
+
+
+ EMISSION CONTROLS MEASURE
+ We recognize the variety of activities both upstream and downstream of our operations, we
+ follow multiple approaches to determine the amount of GHG emissions generated
+ throughout our value chain.
+
+
+
+
+ BATTERY ENERGY STORAGE SYSTEM (BESS)
+ The company has recently made a significant investment to implement BESS solutions at both
+ of its plants. The 6MW system will ensure maximum utilization of already installed solar
+ capacity as well as help provide uninterrupted power supply during gas or external power
+ outages.
+
+
+
+
+ WATER CONSERVATION
+ We recognize the importance of water in sustaining our environment and are committed
+ to managing our water usage responsibly & efficiently for which we have installed a water
+ filtration plant to reuse the processed water in our production.
+
+
+
+
+ RENEWABLE ENERGY SOURCING
+ With rising energy prices and demand, we are working to reduce the negative impacts of our
+ emissions by investing in renewable energy. We are committed to shifting a greater
+ proportion of our electricity demand from renewable sources throughout STCL operational
+ areas of Pakistan. In pursuance of this goal, we have achieved an aggregated installed
+ capacity of 4.2 MW of solar power.
+
+
+
+
+OUR SUSTAINABILITY VISION
+The goals we have set to achieve by 2030 are built on three key pillars:
+
+• Expanding our product handprint: Increasing the positive impacts that our products have on the world.
+
+• Reducing our environmental footprint: Limiting the negative impact our operations have on the environment.
+
+• Increasing our social handprint: Ensuring that people are safe and live with health, happiness, and human dignity.
+
+We believe that focusing our efforts through the lens of these three pillars and guiding our operations & policies, we will
+achieve our vision of being a net-positive force for Pakistan.
+
+Our sustainability goals show our commitment to developing effective strategies and prioritizing key areas of work that
+will support multiple goals. Accountability for progress on these critical priorities rests with the top executives, ensuring
+our Board’s broad engagement across the Company in our sustainability work.
+----
+PAGE 67 ANNUAL REPORT 2026 I SHABBIR TILES AND CERAMICS LIMITED
+
+
+
+
+DIRECTORS’ REPORT:
+The Directors of Shabbir Tiles & Ceramics Limited ("the Company") are pleased to present their report together with the
+audited financial statements of the Company for the year ended June 30, 2026.
+
+
+
+BUSINESS ENVIRONMENT:
+The fiscal year 2026 remained challenging for the ceramic tiles industry despite gradual improvement in Pakistan's
+macroeconomic environment. While inflationary pressures eased and economic indicators showed signs of stabilization,
+overall construction and housing activity continued to remain subdued, adversely affecting demand across the building
+materials sector.
+
+In addition, geopolitical developments in the region continued to drive volatility in energy prices and supply chain disruptions
+throughout the year, resulting in sustained escalation of fuel and freight costs. These factors persisted throughout the fourth
+quarter and continued to weigh on the overall profitability of the industry for the full year.
+
+Despite these challenges, the Company remained committed to maintaining its market share through product diversification,
+cost optimization, and focused brand-building initiatives.
+
+
+
+FINANCIAL PERFORMANCE
+The financial performance of the Company for the year under review is summarized below:
+
+ Particulars 2026 2025
+ Rs. in ‘000’
+ Turnover 11,898,887 13,846,058
+ Gross Profit 1,876,403 2,748,102
+ Operating Loss (649,239) (37,090)
+ Loss Before Taxation (968,898) (242,379)
+ Loss After Taxation (802,104) (192,131)
+ Loss Per Share (Rs.) (3.35) (0.80)
+
+
+
+During the year, Company’s performance remained constrained, as sales volumes were below expectation amid subdued
+demand conditions. The Company recorded net turnover of Rs. 11.9 billion compared to Rs. 13.8 billion in the preceding year,
+reflecting a decline of approximately 14%. Margins continued to remain under pressure, primarily due to elevated energy, raw
+material, and logistics costs. The Company continued to undertake measures aimed at improving operational efficiency and
+cost control, including:
+
+• Aligning production levels with prevailing demand
+• Optimizing product mix towards relatively better-margin segments
+• Rationalizing fixed and variable costs
+• Improving energy efficiency and resource utilization
+
+ Notwithstanding these efforts, the overall impact remained limited due to continued demand weakness and oversupply
+ situation in tile manufacturing industry.
+
+
+
+6MW BATTERY ENERGY STORAGE SYSTEM (BESS)
+A significant achievement during the year was the investment in 6MW Battery Energy Storage System (BESS) project. This
+initiative will enable the Company to maximize utilization of its solar power infrastructure by storing excess energy for use
+during peak demand periods. The project is expected to improve energy efficiency, reduce power costs, enhance operational
+reliability, and further strengthen the Company's commitment towards sustainability.
+----
+PAGE 101 ANNUAL REPORT 2026 I SHABBIR TILES AND CERAMICS LIMITED
+
+
+
+
+STATEMENT OF FINANCIAL POSITION
+AS AT JUNE 30, 2026
+ Note 2026 2025
+ASSETS --------(Rupees in ‘000)--------
+
+Non-current assets
+Property, plant and equipment 7 2,939,207 2,492,881
+Intangible assets 8 11,945 -
+Right-of-use assets 9 369,765 377,181
+Investment properties 10 1,878 2,418
+Long-term security deposits 11 52,422 48,710
+Deferred tax asset - net 12 208,687 306,881
+Total non-current assets 3,583,904 3,228,071
+
+Current assets
+Stores and spare parts 13 984,528 925,126
+Stock-in-trade 14 3,344,327 2,918,816
+Trade debts 15 625,135 367,435
+Loans and advances 16 271,054 179,099
+Prepayments and other receivables 17 41,642 51,495
+Taxation - net 294,206 30,708
+Short-term investments 18 56,000 56,000
+Cash and bank balances 19 257,334 185,350
+Total current assets 5,874,226 4,714,029
+
+TOTAL ASSETS 9,458,130 7,942,100
+
+EQUITY AND LIABILITIES
+
+Share capital and reserves
+
+Authorised capital
+240,000,000 (2025: 240,000,000) ordinary shares of Rs.5/- each 1,200,000 1,200,000
+Share capital
+ Issued, subscribed and paid-up capital 20 1,196,600 1,196,600
+
+Capital reserve
+ Share premium 449,215 449,215
+
+Revenue reserves
+ (Accumulated losses) / Unappropriated profit (277,144) 524,960
+ General reserve 478,000 478,000
+Total equity and reserves 1,846,671 2,648,775
+
+Non-current liabilities
+Long-term financing 21 929,475 324,842
+Deferred income 22 34,357 40,624
+Lease liabilities 23 289,301 303,905
+Gas Infrastructure Development Cess payable 24 - -
+Long term portion of Sindh Infrastructure Development Cess 25.7 98,401 -
+Total non-current liabilities 1,351,534 669,371
+
+Current liabilities
+Trade and other payables 25 2,494,094 2,952,426
+Short-term financing 26 2,358,438 169,378
+Current maturity of long-term financing 21 145,757 127,158
+Current maturity of deferred income 22 6,267 6,267
+Current maturity of lease liabilities 23 142,597 142,926
+Current maturity of Gas Infrastructure Development Cess payable 24 638,162 830,408
+Sales tax payable 28 468,020 388,821
+Unclaimed dividend 27 4,139 4,146
+Unpaid dividend 27 2,451 2,424
+Total current liabilities 6,259,925 4,623,954
+Total equity and liabilities 9,458,130 7,942,100
+
+CONTINGENCIES AND COMMITMENTS 29
+
+The annexed notes from 1 to 50 form an integral part of these financial statements.
+
+
+
+
+ __________________________ __________________________ __________________________
+ Umair Ali Bhatti Syed Abul Fazal Rizvi Farhana Mowjee Khan
+ Chief Financial Officer Chief Executive Officer Director
+----
+PAGE 105 ANNUAL REPORT 2026 I SHABBIR TILES AND CERAMICS LIMITED
+
+
+
+
+ STATEMENT OF CASH FLOWS
+ FOR THE YEAR ENDED JUNE 30, 2026
+
+
+ Note 2026 2025
+ --------(Rupees in ‘000)--------
+ CASH FLOWS FROM OPERATING ACTIVITIES
+ Loss before taxation (968,898) (245,966)
+
+ Adjustments for non-cash and other items:
+ Levy - 3,587
+ Depreciation on
+ - operating fixed assets 7.1 555,753 602,676
+ - right-of-use assets 9.3 158,000 155,428
+ - investment properties 10 540 891
+ Finance costs 35 286,155 154,528
+ Dividend income on mutual funds 34 - (13,054)
+ Allowance for expected credit losses 15.3 8,283 10,938
+ Allowance for slow moving stores and spare parts 13.1 (6,345) 45,430
+ Allowance for slow moving stock-in-trade 14.2 60,025 58,062
+ Reversal of Gas Infrastructure Development Cess provision 24 (192,246) -
+ Gain on lease termination 34 (3,140) -
+ Gain on discounting of Sindh Infrastructure Development Cess 34 (135,448) -
+ Amortisation of deferred income 34 (6,267) (4,840)
+ Gain on disposal of operating fixed assets 34 (19,273) (4,092)
+ 706,037 1,009,554
+ Operating (loss) / profit before working capital changes (262,861) 763,588
+
+ Increase in assets
+ Stores and spare parts (53,057) (148,912)
+ Stock-in-trade (485,536) (28,594)
+ Trade debts (265,983) 45,308
+ Loans and advances (91,955) (74,431)
+ Long-term security deposits (3,712) (1,207)
+ Prepayments and other receivables 9,853 (29,922)
+ (890,390) (237,758)
+ (Decrease) / increase in liabilities
+ Trade and other payables (289,653) 394,421
+ Long term portion of Sindh Infrastructure Development Cess 98,401 -
+ Sales tax payable 79,199 (10,659)
+ (112,053) 383,762
+ Cash (used in) / generated from operations (1,265,304) 909,592
+ Income tax received / (paid) 1,489 (352,283)
+ Levies paid - (3,587)
+ Payment of Sindh Infrastructure Development Cess (35,882) -
+ Finance costs paid (183,157) (73,141)
+ Cash (used in) / generated from operating activities (1,482,854) 480,581
+
+ CASH FLOWS FROM INVESTING ACTIVITIES
+ Capital expenditure on property, plant and equipment (1,027,096) (223,381)
+ Proceeds from disposal of operating fixed assets 44,290 12,064
+ Capital expenditure on intangible assets (11,945) -
+ Short-term investments made during the year - (1,784,025)
+ Short-term investments redeemed during the year - 1,923,803
+ Dividend on mutual funds received - 13,054
+ Net cash used in investing activities (994,751) (58,485)
+
+ CASH FLOWS FROM FINANCING ACTIVITIES
+ Long-term financing obtained / (repaid) during the year 21.4 707,337 -
+ Repayment of long-term financing (100,493) (137,108)
+ Short-term financing obtained during the year 2,167,052 -
+ Repayment of lease liabilities (224,327) (206,495)
+ Dividend paid 42 20 (179,519)
+ Net cash generated from / (used in) financing activities 2,549,589 (523,122)
+ Net increase / (decrease) in cash and cash equivalents 71,984 (101,026)
+ Cash and cash equivalents at the beginning of the year 185,350 286,376
+ Cash and cash equivalents at the end of the year 39 257,334 185,350
+
+
+ The annexed notes from 1 to 50 form an integral part of these financial statements.
+
+
+
+
+ __________________________ __________________________ __________________________
+ Umair Ali Bhatti Syed Abul Fazal Rizvi Farhana Mowjee Khan
+ Chief Financial Officer Chief Executive Officer Director
+----
+PAGE 118 ANNUAL REPORT 2026 I SHABBIR TILES AND CERAMICS LIMITED
+
+
+
+
+10.2 Particulars of immovable investment properties:
+
+
+ Particulars Location Total area / covered area
+
+
+ Freehold land 15th Milestone, National Highway, Landhi, Karachi. 332 sq. yards
+
+ Building on freehold land 15th Milestone, National Highway, Landhi, Karachi. 2,989 sq. ft.
+
+ Showroom Shop No. 11, Mezzanine Floor, Pace N Pace Mall, 260 sq. ft.
+ Bosan Road, Multan.
+
+ Apartments Flat No. 17 & 20, Fifth Floor, Bismillah Heights, Tando 770 sq. ft. & 860 sq. ft.
+ Wali Muhammad, Ward A, Hyderabad.
+
+
+ Note 2026 2025
+11. LONG-TERM SECURITY DEPOSITS ---- (Rupees in ‘000) ----
+
+ Rent 11.1 48,371 44,659
+ Utilities 2,943 2,943
+ Others 1,108 1,108
+ 11.2 52,422 48,710
+
+11.1 It includes security deposits of Rs. 1.27 million (June 2025: Rs. 1.27 million) and Rs. 0.71 million (June 2025: Rs.
+ 0.71 million) paid to Habib Metro Pakistan (Pvt) Limited and Thal Limited, respectively, related parties, against rent.
+
+11.2 This represents refundable deposits paid to landlords, utilities and other service providers.
+
+ Note 2026 2025
+12. DEFERRED TAX ASSET - net ---- (Rupees in ‘000) ----
+
+ Deferred tax asset on deductible temporary differences:
+ - provisions 199,309 181,340
+ - lease liabilities and right of use assets 18,019 20,197
+ 217,328 201,537
+
+ Deferred tax liabilities on taxable temporary differences:
+ - accelerated tax depreciation (8,641) (48,889)
+ -unrealised gain on investments - -
+ (8,641) (48,889)
+
+ - Minimum Tax u/s 113 - 154,233
+ 208,687 306,881
+
+ As at June 30, 2026, the Company has an aggregate deferred tax asset arising on business losses and minimum
+ tax amounting to Rs. 227.714 million and Rs. 303.822 million, respectively. No deferred tax asset has been
+ recognized in respect of these amounts.
+
+13 STORES AND SPARE PARTS
+
+ Stores 172,204 312,269
+ Spare parts
+Spare parts
+ - in hand
+ in hand 1,021,878 712,729
+Store&SpareInTransit
+ - in transit 14,696 130,723
+ 1,036,574 843,452
+ 1,208,778 1,155,721
+ Provision for slow moving stores and spare parts 13.1 (224,250) (230,595)
+ 984,528 925,126
+
+13.1 Movement of provision for slow moving stores and spare parts:
+
+ Balance at beginning of the year 230,595 185,165
+ Charge for the year 31.1 (6,345) 45,430
+Provision
+ Balance
+ for slow
+ atmoving
+ end of the
+ stores
+ yearand spare parts 224,250 230,595
+----
+PAGE 125 ANNUAL REPORT 2026 I SHABBIR TILES AND CERAMICS LIMITED
+
+
+
+
+ 29. CONTINGENCIES AND COMMITMENTS
+
+ 29.1 Contingencies
+
+ The taxation authorities passed amended assessment order for the tax year 2020 on June 19, 2026 wherein
+ disallowances were made in respect of various matters. Consequently, tax demand of Rs. 145.414 million was
+ raised. The Company has filed appeal against the aforesaid order before the Commissioner Inland Revenue
+ (Appeals-II), Karachi, which is pending adjudication and has also obtained stay order against the recovery of the
+ demand. The Company has accordingly reversed the provision in respect of the matters that have been decided in
+ its favour. Based on the management’s assessment and tax advisor’s opinion, the Company is confident that
+ ultimate outcome will be in favour of the Company and accordingly, no provision is required to be recorded in these
+ financial statements in respect of this matter.
+
+ 29.2 Commitments
+
+ (i) Commitments in respect of outstanding letters of credit against raw materials and spares amounting to Rs.
+ 423.17 million (2025: Rs. 780.77 million), issued by commercial banks.
+
+ (ii) Commitment in respect of bank guarantees issued by a commercial bank in favour of:
+
+ Note 2026 2025
+ ---- (Rupees in ‘000) ----
+
+ Sui Southern Gas Company Limited 923,195 923,195
+ Nazir of Sindh High Court 382,044 481,766
+ Pakistan State Oil Company Limited 70,000 -
+ Excise and Taxation Department 2,669 208,281
+ K-Electric 16,516 16,516
+ PARCO Pearl (Private) Limited - 50,000
+ Lucky Cement 20,000 20,000
+ 1,414,424 1,699,758
+
+ 30. TURNOVER - NET
+
+ Local Turnover
+ Rev ManManufacturing 15,476,581 17,819,787
+ Rev Trad
+ Trading 228,647 86,715
+ 15,705,228 17,906,502
+ Less: Sales Tax
+ Manufacturing (2,400,394) (2,705,932)
+ Trading (35,116) (13,228)
+ (2,435,510) (2,719,160)
+ Less: Trade discount
+ Dis Man Manufacturing (1,183,437) (1,037,043)
+ Dis Trad Trading (8,538) -
+ (1,191,975) (1,037,043)
+ Less: Sales Return
+ Ret man Manufacturing (177,011) (304,063)
+ Ret Trad Trading (1,845) (178)
+ (178,856) (304,241)
+ Net Local Turnover
+ Rev Man Manufacturing 11,715,739 13,772,749
+ Rev Trad Trading 183,148 73,309
+ 30.1 11,898,887 13,846,058
+
+ 30.1 Revenue recognised from an amount included in advance from customers at beginning of the year amounted to Rs.
+ 112.37 million (2025: Rs. 230.71 million).
+
+ Note 2026 2025
+ ---- (Rupees in ‘000) ----
+ 31. COST OF SALES
+
+ Manufacturing 31.1 9,858,804 11,037,614
+ Trading 31.2 163,680 60,342
+ 10,022,484 11,097,956
+----
+PAGE 127 ANNUAL REPORT 2026 I SHABBIR TILES AND CERAMICS LIMITED
+
+
+
+
+ 32.1 This includes charge of Rs. 10.97 million (2025: Rs. 11.17 million) in respect of staff retirement benefits.
+
+ Note 2026 2025
+ 33. ADMINISTRATIVE EXPENSES ---- (Rupees in ‘000) ----
+
+ Salaries, wages and other benefits 33.1 447,230 412,161
+ Travelling and conveyance 10,031 10,445
+ Printing and stationery 60,838 30,018
+ Legal and professional charges 18,639 6,867
+ Depreciation on operating fixed assets 7.3 19,870 13,883
+ Vehicle running expenses 24,076 18,575
+ Communication 4,503 3,993
+ Repair and maintenance 12,760 8,774
+ Auditors’ remuneration 33.2 11,942 5,252
+ Subscriptions 346 685
+ Insurance 2,811 3,521
+ Others 6,480 4,416
+ 619,526 518,590
+
+ 33.1 This includes charge of Rs. 11.85 million (2025: Rs. 11.58 million) in respect of staff retirement benefits.
+
+ Note 2026 2025
+ ---- (Rupees in ‘000) ----
+ 33.2 Auditors’ remuneration
+
+ Services rendered as auditors
+ Audit fee 2,925 2,250
+ Half-yearly review 813 625
+ Out-of-pocket expenses 358 575
+ Sales Tax 554 276
+ 4,650 3,726
+ Services rendered in other capacity
+ Taxation services 5,035 648
+ Other certifications 2,257 878
+ 11,942 5,252
+
+ 34. OTHER INCOME
+
+ Income from financial assets
+ Profit on bank deposits / saving accounts 2,796 21,182
+ Interest income on TDRs 4,158 21,379
+ Dividend income on mutual fund units - 13,054
+ Amortisation of deferred income 6,267 4,840
+ Income from Market Treasury Bills - 22,395
+ 13,221 82,850
+ Income from non-financial assets
+ Rental income from investment property 3,704 957
+ Gain on disposal of operating fixed assets 19,273 4,092
+ Gain on lease termination 3,140 -
+ Income from scrap sales 75,212 23,287
+ Gain on discounting of Sindh Infrastructure Development Cess 25.7 135,448 -
+ Others 8,746 3,777
+ 245,523 32,113
+ 258,744 114,963
+
+ 35. FINANCE COSTS
+
+ Mark-up on long-term financing 64,958 62,980
+ Mark-up on short-term financing 156,595 27,235
+ Unwinding of finance cost of lease liabilities 23.1 61,951 63,857
+ Unwinding of finance cost of GIDC 24 - 456
+ Unwinding of finance cost of Sindh Infrastructure Cess 2,651 -
+ 286,155 154,528
+ Bank charges and commission 23,704 24,464
+ 309,859 178,992
+----
+PAGE 131 ANNUAL REPORT 2026 I SHABBIR TILES AND CERAMICS LIMITED
+
+
+
+
+ Quality of financial assets
+
+ Concentration of credit risk exists when changes in economic or industry factors affect the group of counterparties
+ whose aggregate credit exposure is significant in relation to the Company’s total credit exposure.
+
+ The Company’s portfolio of financial assets is broadly diversified and transactions are entered into with diverse credit
+ worthy counterparties, thereby mitigating any significant concentration of credit risk.
+
+ The credit quality of financial assets that are neither past nor impaired can be assessed by reference to external
+ credit ratings or to historical information about counterparty default rates as follows:
+
+ Set out below is the information about the credit risk on the Company's trade debts:
+
+ Not Past due but not impaired 2026 2025
+ overdue 1 to 30 days 31 to 60 days 61 to 90 days over 90 days Total Total
+ -------------------------------------------------- (Rupees in '000) ----------------------------------------------------
+ Due from related parties - - 27 - 1,065 1,092 799
+ Other parties 255,760 168,419 104,013 23,007 272,308 823,507 557,817
+ Total 255,760 168,419 104,040 23,007 273,373 824,599 558,616
+ Expected credit loss 1,616 3,521 3,509 1,228 189,534 199,408 191,181
+ Expected credit loss effective rate 1% 2% 3% 5% 69% 24% 34%
+
+
+
+
+41.2.1 The credit quality of balances with banks can be assessed with reference to external credit rating as follows:
+
+ Rating 2026 2025 2026 2025
+ Name of bank Ratings
+ agency Amount of bank balances % of total balances
+
+ Allied Bank Limited PACRA A-1+ / AAA 36,874 3,593 14.39% 1.96%
+ Askari Bank Limited PACRA A-1+ / AAA 25,761 17,462 10.05% 9.53%
+ Bank Alfalah Limited PACRA A-1+ / AAA 56,921 34,813 22.22% 19.01%
+ Bank-Al-Habib Limited PACRA A-1+ / AAA 23,564 20,987 9.20% 11.46%
+ Bank of Punjab PACRA A-1+ / AAA 25,416 391 9.92% 0.21%
+ Faysal Bank Limited PACRA A-1+ / AA - - 0.00% 0.00%
+ Habib Bank Limited PACRA A-1+ / AAA - 38,396 0.00% 20.96%
+ Habib Metropolitan Bank Limited PACRA A-1+ / AAA 11,037 18,819 4.31% 10.28%
+ MCB Bank Limited PACRA A-1+ / AAA 22,340 23,669 8.72% 12.92%
+ JS Bank Limited PACRA A1+ / AA 171 2,171 0.07% 1.19%
+ Meezan Bank Limited VIS A-1+ / AA 22,622 - 8.83% 0.00%
+ United Bank Limited VIS A-1+ / AAA 14,039 21,839 5.48% 11.92%
+ Dubai Islamic Bank Limited VIS A-1+ / AA 17,473 1,007 6.82% 0.55%
+ 256,218 183,147 100.00% 100.00%
+
+
+
+41.3 Liquidity risk
+
+ Liquidity risk is the risk that an enterprise will encounter difficulty in raising funds to meet commitments associated
+ with the financial instruments. The Company applies the prudent risk management policies by maintaining sufficient
+ cash and bank balances, liquid investments and by keeping committed credit lines.
+
+ The financial liabilities of the Company are analysed into the relevant maturity buckets based on their contractual
+ maturity dates in the table below:
+
+ June 30, 2026
+ More than three More than one
+ Upto three More than five
+ Total months and year and upto
+ months years
+ upto one year five years
+ -------------------------------------------------- (Rupees in '000) -------------------------------------------------
+ Financial liabilities
+ Lease liabilities 525,645 26,756 164,220 334,669 -
+ Long-term financing 1,075,232 43,675 76,315 949,071 6,171
+ Short-term financing 2,330,646 1,130,646 1,200,000 - -
+ Trade and other payables 2,273,302 2,273,302 - - -
+ Unclaimed dividend 4,139 4,139 - - -
+ Unpaid dividend 2,451 2,451 - - -
+ 6,211,415 3,480,969 1,440,535 1,283,740 6,171
+----
+PAGE 134 ANNUAL REPORT 2026 I SHABBIR TILES AND CERAMICS LIMITED
+
+
+
+
+43. TRANSACTIONS WITH RELATED PARTIES
+
+43.1 Related parties of the Company comprise of associated companies, staff retirement benefits, directors and key
+ management personnel. All the transactions with related parties are entered into at agreed terms as approved by
+ the Board of Directors of the Company. Balances outstanding with related parties have been disclosed in the
+ respective notes to these financial statements. Details of transactions with related parties during the year, other than
+ those which have been disclosed elsewhere in these financial statements, are as follows:
+
+ 2026 2025
+ Associated companies / other related parties ---- (Rupees in ‘000) ----
+
+ Sales 2,536 13,347
+ Purchases of goods, material and services 316,976 296,419
+ Purchase of vehicles 47,580 28,021
+ Insurance premium - 46,952
+ Insurance - 9,216
+ Lease rentals 25,328 23,238
+
+ Key management personnel
+ Remuneration and other benefits of
+ Chief Financial Officer and Company Secretary 37,827 34,588
+
+ Staff retirement benefits
+ Contribution to provident fund 49,057 43,691
+
+43.2 Following are the details of related parties and associated companies with whom the Company had entered into
+ transactions or has arrangement / agreement in place.
+
+ Aggregate % of
+ Company Name Basis of relationship shareholding in Nature of Transaction
+ the Company
+
+
+ Purchases of goods, material and
+ Thal Limited Common Directorship 1.3
+ services, Rent paid and sales
+ Indus Motor Company Limited Common Directorship N/A Purchase of vehicles
+ Habib Metro Pakistan (Private) Limited Common Directorship N/A Rent paid
+ Shabbir Tiles & Ceramics Limited - Employees' Provident Fund Staff retirement benefits N/A Contribution to provident fund
+ Agriauto Stamping Company Private Limited Common Directorship N/A Sale of goods
+
+
+
+44. REMUNERATION OF CHIEF EXECUTIVE OFFICER, DIRECTORS AND EXECUTIVES
+
+44.1 The aggregate amounts charged in the financial statements for the year are as follows:
+
+ 2026 2025
+ Chief Chief
+ Executive Directors Executives Executive Directors Executives
+ Officer Officer
+ -------------------------------------------------- (Rupees in ‘000) ----------------------------------
+
+ Managerial remuneration 32,861 - 236,679 27,754 - 191,560
+ Housing and utilities 21,202 - 181,733 19,876 - 186,815
+ Leave fare assistance, leave
+ encashment and bonus 35,022 - 36,224 16,190 - 26,802
+ Reimbursement of medical expenses 3,286 - 22,066 2,775 - 17,863
+ Retirement benefits 1,576 - 16,774 2,589 - 50,028
+ Meeting fee - 3,210 - - 1,600 -
+ 93,947 3,210 493,476 69,184 1,600 473,068
+
+ Number of persons 1 4 83 1 4 71
+
+
+44.2 In addition, the Chief Executive Officer and certain executives are provided with free use of the Company
+ maintained cars.
+----
+PAGE 135 ANNUAL REPORT 2026 I SHABBIR TILES AND CERAMICS LIMITED
+
+
+
+
+45. FAIR VALUE OF FINANCIAL INSTRUMENTS
+
+ Fair value is the price that would be received to sell an asset or paid to transfer a liability in an orderly transaction
+ between market participants at the measurement date. Consequently, differences can arise between carrying values
+ and the fair value estimates.
+
+ Underlying the definition of fair value is the assumption that the Company is a going concern without any intention or
+ requirement to curtail materially the scale of its operations or to undertake a transaction on adverse terms.
+
+ The estimated fair value of financial assets and liabilities is considered not to be significantly different from carrying
+ values as the items are either short-term in nature or are periodically repriced other than those mentioned in note
+ 44.1.
+
+45.1 Fair value hierarchy
+
+ The different levels of fair valuation methods have been defined as follows:
+
+ Level 1 fair value measurements are those derived from quoted prices (unadjusted) in active markets for
+ identical assets or liabilities.
+
+ Level 2 fair value measurements are those derived from inputs other than quoted prices included within Level 1
+ that are observable for the asset or liability, either directly (i.e. as prices) or indirectly (i.e. derived from
+ prices).
+
+ Level-3 fair value measurements are those derived from valuation techniques that include inputs for the asset
+ or liability that are not based on observable market data (unobservable inputs).
+
+ 2026 Note Level 1 Level 2 Level 3 Total
+ --------------------------------- ( Rupees in '000 ) ---------------------------
+ Assets
+ - Investments carried at fair value
+ through profit or loss 18 - - - -
+
+
+
+ 2025 Level 1 Level 2 Level 3 Total
+ --------------------------------- ( Rupees in '000 ) ---------------------------
+ Assets
+ - Investments carried at fair value
+ through profit or loss 18 - - - -
+
+ There were no transfers amongst levels during the year.
+
+ The market prices of mutual fund units have been obtained from Mutual Fund Association of Pakistan respectively.
+
+ The market value of TDRs is approximately equal to its carrying amount.
+
+46. PLANT CAPACITY AND ACTUAL PRODUCTION 2026 2025
+ --- (million sq. meters) ---
+
+ Annual capacity 14.40 14.40
+
+ Actual Production 6.85 7.74
+
+
+47. NUMBER OF EMPLOYEES 2026 2025
+
+ Total number of employees as at year end 569 681
+
+ Average number of employees during the year 625 692
+
+48. OPERATING SEGMENTS
+
+ These financial statements have been prepared on the basis of a single reportable segment.
+
+ All sales of the Company comprise of sale of wall tiles, floor tiles and other building material products.
+----
+PAGE 137 ANNUAL REPORT 2026 I SHABBIR TILES AND CERAMICS LIMITED
+
+
+
+
+SHABBIR TILES & CERAMICS LIMITED
+PATTERN OF SHAREHOLDING
+As at June 30, 2026
+
+Categories of Shareholders Shareholders Shares Held Percentage
+
+Directors, Chief Executive Officer and their spouse(s) and minor children
+IMRAN ALI HABIB 2 347,476 0.15
+SYED ABUL FAZAL RIZVI 1 5,000 0.00
+FARHANA MOWJEE KHAN 1 1,000 0.00
+ABDUL HAI MAHMOOD BHAIMIA 1 663,594 0.28
+RUKHSANA BIBI 1 781,774 0.33
+MUHAMMAD SALMAN BURNEY 1 1,000 0.00
+ASAD SAID JAFAR 1 1,000 0.00
+ZEHRA HASSAN 1 350 0.00
+
+Associated Companies, undertakings and related parties 1 3,121,549 1.30
+
+NIT and ICP 1 1,470 0.00
+
+Banks Development Financial Institutions, Non-Banking Financial Institutions 1 2,085 0.00
+
+Insurance Companies 1 210 0.00
+
+
+
+Modarabas and Mutual Funds 7 14,323,643 5.99
+
+
+
+General Public
+ a. Local 4026 68,394,151 28.58
+ b. Foreign 57 1,371,260 0.57
+
+Foreign Companies 21 131,167,292 54.81
+
+Others 40 19,137,621 8.00
+
+
+
+ Totals 4164 239,320,475 100.00
+
+
+
+Share holders holding 10% or more Shares Held Percentage
+
+ROBERT FINANCE CORPORATION AG 72,102,223 30.13
+----
+PAGE 138 ANNUAL REPORT 2026 I SHABBIR TILES AND CERAMICS LIMITED
+
+
+
+
+ PATTERN OF SHAREHOLDING
+ As at June 30, 2026
+ # Of Shareholders Shareholdings'Slab Total Shares Held
+
+ 1139 1 TO 100 31,771
+ 830 101 TO 500 238,223
+ 472 501 TO 1000 385,483
+ 870 1001 TO 5000 2,305,942
+ 276 5001 TO 10000 2,152,438
+ 117 10001 TO 15000 1,504,702
+ 75 15001 TO 20000 1,376,916
+ 52 20001 TO 25000 1,236,208
+ 26 25001 TO 30000 746,631
+ 25 30001 TO 35000 825,638
+ 16 35001 TO 40000 617,107
+ 11 40001 TO 45000 478,041
+ 26 45001 TO 50000 1,284,219
+ 17 50001 TO 55000 891,952
+ 11 55001 TO 60000 645,047
+ 8 60001 TO 65000 506,630
+ 5 65001 TO 70000 345,912
+ 5 70001 TO 75000 372,000
+ 8 75001 TO 80000 616,376
+ 5 80001 TO 85000 413,648
+ 2 85001 TO 90000 174,262
+ 7 90001 TO 95000 645,765
+ 20 95001 TO 100000 1,991,722
+ 6 100001 TO 105000 620,167
+ 3 105001 TO 110000 328,396
+ 1 115001 TO 120000 117,273
+ 5 120001 TO 125000 625,000
+ 1 125001 TO 130000 126,000
+ 6 135001 TO 140000 821,568
+ 4 145001 TO 150000 599,999
+ 3 150001 TO 155000 457,404
+ 3 155001 TO 160000 473,000
+ 2 160001 TO 165000 321,628
+ 1 165001 TO 170000 170,000
+ 8 170001 TO 175000 1,385,690

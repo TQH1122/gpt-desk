@@ -1,0 +1,30 @@
+Label: Q16-011
+
+FILE r.pdf pages=77 ocr=False consolidated_statements=False
+===== PLS page 42 =====
+   GHAZI FABRICS INTERNATIONAL LIMITED
+   STATEMENT OF PROFIT OR LOSS
+   FOR THE YEAR ENDED JUNE 30, 2026
+   2026   2025
+   Note   Rupees
+Sales - net   21   1,069,640   594,031,456
+Cost of goods sold   22   (226,140,931)   (883,087,656)
+Gross loss   (225,071,291)   (289,056,200)
+Selling and distribution cost   23   (1,295,548)   (9,943,162)
+Administrative and general expenses   24   (66,100,130)   (70,317,627)
+Other operating charges   25   (246,449,584)   (6,654,502)
+   (313,845,262)   (86,915,291)
+Other operating income   26   20,731,213   5,514,097
+Operating loss   (518,185,340)   (370,457,394)
+Finance cost   27   (1,151,929)   (4,428,197)
+Loss before taxation and levy   (519,337,268)   (374,885,591)
+Levy   28   -   (287,821)
+Loss before taxation   (519,337,268)   (375,173,412)
+Taxation   28   (85,598,155)   (1,671,150)
+Loss after taxation   (604,935,423)   (376,844,562)
+Loss per share - basic and diluted   29   (18.54)   (11.55)
+The annexed notes from 1 to 41 form an integral part of these financial statements.
+   CHIEF EXECUTIVE   CHIEF FINANCIAL OFFICER   DIRECTOR
+   41
+   Annual Report 2026
+

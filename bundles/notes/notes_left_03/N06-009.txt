@@ -1,0 +1,377 @@
+Label: N06-009
+Company: EFU Life Assurance Limited
+Report year (YEAR): 2025
+
+V. GOVERNANCE VI. ANALYSIS OF THE FINANCIAL INFORMATION IX. FUTURE OUTLOOK XII. FINANCIAL AND OTHER REPORTS
+204 Committees 266 Graphical presentation of financials 300 Forward-looking statement 326 Independent Auditors's Review report on the
+205 Board Composition 271 Key Financial Data 304 Status of the projects in progress and disclosed statement of compliance with the CCG
+205 Number of companies where directors serve 272 Financial ratios in the forward looking statement 327 Statement of Compliance with CCG
+205 Role of the Chairman and the CEO 274 Vertical and horizontal analysis 305 Disclosures about the company’s future plans for 333 Profile of Shariah Advisor
+206 Statement of how the board operates 277 Dupont Analysis AI adoption 334 Shariah Advisory Report
+207 Chairman’s Review Report (English and Urdu) 278 Cash Flow Statement 305 Disclosure about company’s future R&D initiatives 336 Independent Auditors's Assurance Report on
+212 Directors Review report (English and Urdu) 279 Segmental analysis 307 Sources of information and assumptions used Shariah Compliance
+242 Board statement of its commitment to establish 280 Share price sensitivity analysis for projections 338 Statement of Compliance with the Shariah
+ high level of ethics & compliance 281 Statement of value added and its distribution Principles
+242 Annual evaluation of performance (Revenue Application) X. STAKEHOLDERS RELATIONSHIP AND 339 Independent Auditor's Review Report
+242 Disclosure of board’s performance evaluation by 282 Resources Capital and changes in financial ENGAGEMENT
+ an external consultant position/Donations 310 Stakeholder’s engagement process, policies and XIII. FINANCIAL STATEMENTS
+243 Formal orientation courses for directors 283 Free cash flow to the company procedures 346 Statement of Financial Position
+243 Directors’ Training Program (DTP) 283 CEO presentation video on company’s business 311 Steps taken to encourage the minority 347 Profit and loss account
+243 Description of external oversight of various performance shareholders to attend the general meetings 348 Statement of comprehensive income
+ functions 284 Disclosure of market share of the company and 311 Investors' Relations section 349 Cash Flow Statement
+244 Disclosure about related party transactions share price sensitivity analysis 311 Decision taken at the last AGM 350 Statement of changes in equity
+244 Disclosure of Board’s Policy on significant matters 311 Steps to understand the views of stakeholders 351 Notes to and forming part of the financial
+255 Business continuity plan VII. BUSINESS MODEL through corporate briefing sessions (CBS) statements
+255 Compliance with Best Practices of Corporate 288 Business Model 311 Disclosure of brief summary of CBS conducted 415 Statement of Directors
+ Governance 289 Material changes in business model during the year during the year 415 Statement by the Appointed Actuary
+255 Details about Board meetings and attendance 312 Investors' complaints received and resolved Window Takaful Operation - Financial Statements
+256 Pattern of Shareholding VIII. DISCLOSURES ON IT GOVERNANCE AND during the year 418 Statement of Financial Position
+259 TORs, composition and meeting attendance of CYBERSECURITY 312 Corporate benefits to shareholders 419 Profit and loss account
+ board committee 292 Evaluation and enforcement of legal and 312 Disclosure of whistle blowing mechanism 420 Statement of comprehensive income
+260 Financial Calendar regulatory implications of cyber risks 313 Notice of Annual General Meeting (AGM) 421 Statement of changes in equity
+261 Audit Committee report 292 IT governance and cybersecurity programs, 422 Cash Flow Statement
+262 Presence of Audit Committee chairman at AGM policies and procedure XI. STRIVING FOR EXCELLENCE IN CORPORATE 423 Notes to and forming part of the financial
+263 Disclosure of Enterprise Resource Planning (ERP) 293 Cybersecurity fitting entity's function REPORTING statements
+ software 294 Committee of IT governance and cybersecurity 322 Statement on full compliance of financial
+263 Disclosure about Government of Pakistan matters accounting and reporting standards XIV. OTHER INFORMATION
+ policies 294 Company’s controls and procedures about an 322 BCR criteria checklist 444 Glossary
+263 Information on company’s contribution to the “early warning system” 447 Bancassurance - Offices
+ national exchequer 295 Policy related to independent comprehensive 448 Corporate Sales - Offices
+ security assessment 449 Telesales & mHealth Office
+ 295 Resilient contingency and disaster recovery plan 450 Individual Life - Offices
+ 295 Advancement in digital transformation 459 Takaful Offices (KPK)
+ 296 Employees education and training on cybersecurity 460 Window Takaful Offices
+ 462 Form of Proxy
+ 466 Bank Mandate Form
+
+
+
+
+ EFU LIFE ASSURANCE LTD.
+ Annual Report 2025 05
+----
+The legislative and regulatory Disclosure of beneficial
+environment in which the ownership and chart of
+company operates group shareholding
+ Categories of Shareholders Shares Held Percentage
+
+ Parent Company 47,878,071 45.60%
+The Company is incorporated in Pakistan and is duly compliance obligations for companies incorporated Associated Companies, undertakings and related parties 38,988,597 37.13%
+registered with the Securities and Exchange Commission in Pakistan.
+ • Pakistan Stock Exchange (PSX) Regulations -
+ Directors, Chief Executive Officer and their spouse(s) and minor children 7,152,544 6.81%
+of Pakistan (SECP). It is also listed on the Pakistan Stock
+Exchange (PSX). As a publicly listed entity operating in Establishes listing requirements, disclosure obligations, NIT and ICP 1,802 0.00%
+the insurance sector, the Company is subject to a and governance standards for publicly listed Banks, Development Finance Institutions, Non-Banking Finance Companies 128,469 0.12%
+comprehensive regulatory framework that governs its companies to ensure transparency and investor
+ Insurance Companies 42,100 0.04%
+operations, financial reporting, corporate governance, protection.
+and compliance requirements. • Other Applicable Laws and Regulations - Includes General Public- Local 6,204,987 5.91%
+ various sector-specific, tax, labor, and corporate laws General Public- Foreign 361,335 0.34%
+The key laws and regulations applicable to the Company enforced by relevant regulatory authorities in Pakistan.
+ Foreign Companies 3,323,340 3.17%
+include, but are not limited to:
+ The Company remains fully committed to complying Others 918,755 0.88%
+• Insurance Ordinance, 2000- Governs the licensing, with all applicable laws and regulatory requirements, TOTAL 105,000,000 100.00%
+ regulation, and supervision of insurance companies ensuring transparency, good governance, and adherence
+ operating in Pakistan, ensuring financial stability and to best industry practices.
+ policyholder protection.
+• Companies Act, 2017 - Regulates corporate affairs,
+ financial disclosures, governance structures, and A General Review
+ of Performance of
+Ownership, operating structure and Ownership Structure the Company
+relationship with group companies 37.13% In 2025, EFU Life showed resilience in a stabilizing
+ economic environment. The company recorded growth
+ across Life, Health, Digital and Inclusive Insurance segments,
+ 45.60% reflecting its focus on evolving customer needs and financial
+EFU General Insurance Company (EFUG) is the
+holding company of EFU Life Assurance Limited The presence of these inclusion. Further the company saw an improvement in its
+ overall persistency demonstrated by an increase in renewal
+(EFUL), incorporated in Pakistan and duly registered
+with the Securities and Exchange Commission of
+ common directors ensures premiums. The Takaful segment maintained its growth
+ momentum, further strengthening the Company’s
+Pakistan. It is also listed on the Pakistan Stock
+Exchange. EFUG holds a majority stake of 45.60%
+ strategic alignment, diversified business portfolio.
+ 6.81%
+in EFUL, establishing a significant influence over its
+strategic direction and operations.
+ effective corporate 0.88% 5.91% The Company accelerated its digital transformation
+
+ governance, and synergy 3.17% agenda, most notably through the launch of the Thrive
+ digital platform, enabling customers to explore, purchase,
+Both companies share common directorship, with the
+following individuals serving on the boards of EFUL and between the two entities, Parent Company
+ Associated Companies,
+ and manage their policies through a seamless interface. EFU
+ Life further expanded its affordable and inclusive insurance
+EFUG:
+ facilitating coordinated undertakings and related parties
+ Directors, Chief Executive officer and
+ offerings by leveraging digital financial infrastructure and
+ strategic partnerships, extending coverage to over 10 million
+• Taher G. Sachak
+• Asad Nasir decision-making and their spouse(s) and minor children
+ General Public- Local
+ additional lives. In response to evolving customer needs, EFU
+ Life broadened its health and wellness offerings, reinforcing
+• Hasanali Abdullah
+• Saifuddin N. Zoomkawala business growth. Foreign Companies
+ Others
+ its focus on long-term protection and customer-centric
+ innovation. These initiatives supported business growth
+ while strengthening the Company’s value proposition and
+ long-term sustainability.
+
+ A detailed review of company performance can be
+ found in the Director’s Report.
+
+ EFU LIFE ASSURANCE LTD.
+ Annual Report 2025 45
+----
+FUND PERFORMANCE Rupees ‘000
+ 1-Year 5-Year 10-Year The amount available for appropriation is
+ Conventional Unit Linked Funds Amount brought forward from previous year (1,037)
+ Managed Growth Fund 22.24% 16.93% 10.98% Profit after tax for the year 2,987,370
+ Aitemad Growth Fund 13.72% 13.96% 9.25% Capital Contribution- Window Family Takaful (621,577)
+ Guaranteed Growth Fund 10.37% 12.76% 9.66% Retained Earnings on Account of Ledger D – Solvency Margin (357,744)
+ Aggressive Fund 29.92% 17.10% - Amount available for appropriation 2,007,012
+ Income Growth Fund 11.83% - -
+ Interim Dividend for 2024 @ 45% (2023: 45%) (472,500)
+ Takaful Unit Linked Funds Final cash dividend for 2024 @ 105 % (2023: 105%) (1,102,500)
+ Takaful Growth Fund 14.88% 14.35% 9.62% Transfer to General Reserve (430,000)
+ Takaful Aggressive Fund 17.62% 13.16% - (2,005,000) (2,005,000)
+ Takaful Conservative Fund 7.61% 11.94% - Unappropriated profit Carried forward 2,012
+ Profit after tax for the year 2,442,123
+The Company maintains a strong balance sheet, with Earnings Per Share
+total assets of Rs. 298 billion (2024: Rs. 259 billion). Earnings per share for the year were Rs. 23.26 (2024: Capital Contribution - Window Family Takaful (540,811)
+The composition of assets is as follows: Rs. 28.79). Retained Earnings on Account of Ledger D – Solvency Margin (430,835)
+ Available for appropriation 1,472,489
+ 2% Market Share
+ 62% 1% The Directors recommend that this amount to be appropriated in the following manner
+ 3%
+ Based on the industry financial statements available as Interim Dividend for 2025 @ 45% (2024: 45%) (472,500)
+ of 30 September 2025, the Company has a market Proposed Final Dividend (1,102,500)
+ share of 32% in the private life insurance sector based
+ on gross premium and contribution income. Proposed Transfer from General Reserve 105,000
+ 28% (1,470,000) (1,470,000)
+ 4%
+ Capital Management and Liquidity 2,489
+ The Company maintains adequate capital to support
+ Current assets Fixed assets
+ its existing operations. The Company has paid-up
+ Goverments securities Cash and bank deposite
+ capital of Rs. 1.05 billion.
+ Fixed income securities Shares and mutual funds
+ The Company's liquidity position continues to remain
+Profitability and Earnings Per Share adequately strong with cash and cash equivalents at the
+ end of 2025 of Rs. 9.24 billion (2024: Rs.6.02 billion).
+Total Net Income for the year stood at Rs. 103.29
+billion (after including investment income and net Appropriation and Dividend
+gains on financial assets). The Net Insurance Benefits
+and Total Expenses amounted to Rs. 99.16 billion, Your Directors have pleasure in recommending a
+resulting in a profit before tax of Rs. 3.99 billion dividend of Rs. 10.50 (105%) per share to the
+(2024: Rs. 4.96 billion). This was primarily driven by Shareholders of the Company whose names appear in
+the lower interest rate environment during 2025, the Share Register of the Company at the close of
+business strain due to high premium growth and our business on 18 March 2026. This cash dividend is in
+focused investments to support new initiatives, addition to interim cash dividends of Rs. 4.50 per
+long-term growth, and market expansion. The share (45 %) declared during the year.
+Company made an after-tax profit of Rs. 2.44 billion
+(2024: Rs. 2.99 billion).
+
+
+
+ EFU LIFE ASSURANCE LTD.
+ Annual Report 2025 215
+----
+Enterprise Technology and Business Outcomes Artificial Intelligence and Future These indicators provide a balanced view of excellence in financial performance, governance,
+During the year, the Company advanced its enterprise Capability Development performance across revenue generation, underwriting sustainability, innovation, and customer engagement.
+technology framework through targeted discipline, cost management, and capital sustainability. Key recognitions during the year include:
+enhancements to policy administration systems, Artificial intelligence use cases are being developed as
+payment infrastructure, customer portals, and a strategic capability to enhance underwriting In preparation for IFRS 17 implementation, the Financial Performance and Governance
+automation capabilities. precision, strengthen fraud detection, automate claims Company is developing additional performance • The most prestigious corporate sector recognition
+ workflows, and improve customer servicing efficiency. monitoring frameworks to align internal management
+ was being ranked amongst the ‘Top 25 Companies’
+System convergence and platform consolidation AI-enabled analytics are expected to support improved reporting with the new accounting standard. These
+ at the Pakistan Stock Exchange (PSX) Awards 2024,
+enabled multi-product sales and servicing through risk assessment and data-driven decision-making, enhancements are designed to improve transparency,
+ strengthen earnings analysis, and provide clearer securing 9th position overall and remaining the only
+unified interfaces, reducing operational complexity while intelligent automation aims to streamline Life Insurance Company on the list, reflecting
+ operational processes and reduce turnaround times. insight into underlying business performance once the
+and improving data consistency. Automation excellence in financial performance, governance,
+ Customer-facing AI tools are being assessed to standard becomes effective.
+initiatives, including verification controls and digital transparency and shareholder value creation.
+onboarding capabilities, reduced manual intervention, enhance accessibility and personalization. The
+ The Company will continue to refine its performance
+improved turnaround times, and strengthened Company is committed to the responsible adoption of • Recognized in the Life Insurance category at the
+ AI, supported by governance frameworks designed to measurement approach to ensure alignment with
+financial controls. Collectively, these initiatives 40th Corporate Excellence Awards by the
+ ensure data privacy, ethical use, transparency, and regulatory developments, evolving business models,
+improved service accessibility, strengthened data Management Association of Pakistan (MAP),
+ regulatory compliance. Implementation will follow a and long-term value creation objectives.
+integrity, enhanced decision-making capabilities, and marking the Company’s 16th recognition for
+reinforced the Company’s ability to scale operations phased and controlled approach aligned with existing leadership and operational excellence.
+efficiently while maintaining governance discipline. risk management and technology oversight structures. Insurer Financial Strength &
+ Management Quality Rating • Ranked among the Top Three in the ‘Best Corporate
+Governance, Information Security, and Critical Performance Measures Report’ (Insurance Category) at the BCR Awards
+Operational Resilience The Company continues to maintain a strong financial 2024 for its Annual Report titled Patterns of Life,
+Oversight of technology and cybersecurity remains The Company evaluates its performance through a profile, reflected in its Insurer Financial Strength (IFS) reflecting over a decade of consistent excellence in
+embedded within the Company’s enterprise risk structured set of key performance indicators designed transparency, governance and accountability.
+ rating of AA++ (Outlook: Stable) and Management
+management framework. to assess growth, profitability, risk, and operational
+ Quality Rating (MQR) of AM1 (p) assigned by VIS
+ efficiency. These measures support disciplined resource Innovation and Market Leadership
+ Credit Rating Company Limited.
+The Company maintained ISO/IEC 27001:2022 allocation, strategic decision-making, and ongoing • Recognized at the Insurance Asia Awards 2025 as
+certification for Information Security Management oversight by management and the Board. Best Domestic Life Insurer – Pakistan (for the third
+ The reaffirmation of the AA++ rating reflects the
+and ISO 9001:2015 certification for quality Company’s robust capitalization, sound underwriting time) and Best Marketing Initiative (Pakistan). The
+management processes. Cybersecurity controls were Key performance indicators monitored during the Company proudly represented Pakistan as the only
+ year include: discipline, and sustained earnings profile, supporting a
+strengthened through independent assessments, insurer to be recognized at the Insurance Asia
+ high capacity to meet policyholder and contractual
+vulnerability testing, and continuous monitoring Awards 2025.
+ Growth and Market Expansion obligations. The Stable outlook indicates confidence in
+aligned with SECP Cybersecurity Guidelines and the
+ • Premium growth across individual life, group, the Company’s financial resilience amid evolving
+NIST Cybersecurity Framework. • Awarded the Top Partnership Distribution Award at
+ health, and takaful segments economic conditions.
+ the ITC Asia Awards, recognizing the Company’s
+Operational resilience was reinforced through a • Number of lives insured Digital & Inclusive Insurance Partnership Model
+ • New business growth and distribution mix The AM1 (p) rating, the highest Management Quality aimed at expanding access to insurance for
+comprehensive Business Continuity and Disaster
+ Rating awarded by VIS, underscores the strength of the underserved communities.
+Recovery framework, including geographic
+ Risk and Portfolio Quality Compa
+----
+Terms of Reference (TORs), Composition and
+ Meeting Attendance of the Board
+ Committees
+Information as required under the Code of Corporate Governance The Terms of Reference (TORs) for all Board compliance with statutory and regulatory requirements
+ Committees have been duly formulated in accordance and governance best practices, reviews mechanisms
+Categories of Shareholders Shareholders Shares Held Percentage with the requirements of the Code of Corporate for confidential reporting of concerns, oversees
+ Governance and have been formally approved by the investigations into fraud or misconduct, recommends
+ Directors, Chief Executive Officer and their spouse(s) and minor children Board. These committees, including the Audit the appointment, removal and remuneration of
+ RAFIQUE R. BHIMJEE 2 4,585,374 4.37 Committee, the Ethics, Human Resource & external auditors, and undertakes any additional
+ Remuneration Committee, and the Investment responsibilities assigned by the Board from time to
+ DAANISH BHIMJEE 2 551 0.00
+ Committee, operate within their defined scope to time.
+ RUKHSANA SHAH 1 500 0.00 ensure effective governance and oversight. The
+ TAHER GULAMHUSEIN SACHAK 1 190,688 0.18 Company ensures that all committees function in TOR of Ethics, Human Resource
+ NAILA BHIMJEE 1 1,296,147 1.23
+ accordance with their approved TORs and discharge and Remuneration Committee
+ their responsibilities with diligence, transparency, and
+ SYED SAAD SALMAN 1 500 0.00 accountability. The Ethics, Human Resource and Remuneration
+ RUHAIL MOHAMMAD 1 500 0.00 Committee, comprising four members and chaired by
+ The composition of each committee is structured to an independent director, oversees the Company’s
+ LULUA SAIFUDDIN ZOOMKAWALA 1 181,626 0.17
+ include directors possessing relevant expertise and human resource management and remuneration
+ SAIFUDDIN-N. ZOOMKAWALA 1 424,617 0.40 experience to ensure informed decision-making and framework as delegated by the Board of Directors. It is
+ HASANALI ABDULLAH 1 455,083 0.43 adherence to best governance practices. The responsible for recommending HR policies, reviewing
+ composition of the Board Committees and the and approving the Chief Executive Officer’s
+ ASAD NASIR 1 500 0.00
+ meeting attendance of the Board meetings are duly recommendations regarding key management
+ AHSEN AHMED 1 500 0.00 disclosed in the Directors’ Report. positions and succession planning, proposing
+ MUHAMMAD ALI AHMED 1 15,958 0.02 remuneration strategies and employee benefit policies,
+ Associated Companies, undertakings and related parties 28 86,866,668 82.73 Summary of TORs of the and preparing annual remuneration reports and related
+ disclosures prior to the Annual General Meeting. The
+ NIT and ICP 2 1,802 0.00 Board Committees Committee also ensures compliance with the
+ 1 128,469 0.12 Corporate Governance Regulations in relation to
+ Banks, Development Finance Institutions, Non-Banking Finance TOR of Audit Committee sustainability and diversity, equity, and inclusion (DEI)
+ Companies requirements, and considers any additional matters
+ Insurance Companies 2 42,100 0.04 The Board Audit Committee, comprising six members
+ assigned by the Board.
+ including two independent directors (one serving as
+ Modarabas and Mutual Funds - - - Chairman) and four non-executive directors, is
+ General Public responsible for overseeing the effectiveness of the TOR of Investment Committee
+ 1,084 6,204,987 5.91 Company’s internal control systems, internal audit
+ a. Local The Investment Committee (IC), comprising eight
+ function, and compliance with applicable laws and
+ b. Foreign 4 361,335 0.34 regulations in line with the Code of Corporate members and mandated by the Board of Directors, is
+ Foreign Companies 5 3,323,340 3.17 Governance. The Committee reviews quarterly, responsible for implementing the approved Investment
+ half-yearly, and annual financial statements prior to Policy along with all related guidelines and procedures,
+ OTHERS 21 918,755 0.88 ensuring compliance with applicable regulatory
+ Board approval, evaluates significant accounting
+ Totals 1,162 105,000,000 100.00 judgments and audit adjustments, and reviews related requirements, and reviewing the policy at least
+ party transactions for recommendation to the Board. It annually before presenting it to the Board for further
+ facilitates coordination between internal and external review. The IC meets at least once every quarter to
+Shareholders holding 10% or more Shares Held Percentage auditors, reviews audit plans, management letters, evaluate investment strategy and other relevant
+ and audit observations, and ensures that the internal matters, and considers any additional issues or
+ EFU GENERAL INSURANCE LIMITED 47,878,071 45.60 responsibilities as may be assigned by the Board from
+ audit function is adequately resourced and
+ JAHANGIR SIDDIQUI & CO. LTD. 20,291,458 19.33 independent. The Committee also monitors time to time.
+
+
+
+
+ EFU LIFE ASSURANCE LTD.
+ Annual Report 2025 259
+----
+Notice of Meeting
+Investors’ (Policy holders) complaints received and resolved during the year. Notice is hereby given that the 34th Annual General RESOLVED THAT, the Authorized Share Capital of
+ Meeting of the Shareholders of EFU Life Assurance EFU Life Assurance Limited (the "Company") be and
+ Ltd. will be held at Auditorium, The Institute of is hereby increased from Rs. 1,500,000,000 divided
+ Total No of Complaints Received Total No of Complaints Closed No of Complaints Pending Chartered Accountant of Pakistan (ICAP House), into 150,000,000 shares of Rs. 10 each to Rs.
+ (Jan to Dec 2025) as of 31.12.2025 as of 31.12.2025 Mauve Area, Service Road South, G10/4, Islamabad 3,000,000,000 (Rupees Three Billion Only) divided
+ on Monday, March 30th, 2026 at 10:00 a.m. as well into 300,000,000 (Three Hundred Million) Ordinary
+ as through online video conferencing to transact the Shares of Rs. 10 each ranking pari passu in every
+ 437 417 20 following business: respect with the existing ordinary shares of the
+ Company.
+ A. ORDINARY BUSINESS
+ RESOLVED FURTHER THAT, in consequent of the said
+Details about corporate benefits to shareholders like value appreciation, dividend etc. 1. receive, consider and approve the Audited increase in Authorized Share Capital of the Company,
+ Financial Statements for the year ended the existing Clause V of the Memorandum of
+The Company is committed to delivering long-term value to its shareholders through consistent dividend payouts, December 31st, 2025 together with the Association of the Company be and is hereby replaced
+business expansion, and strategic growth initiatives. As part of this commitment, the Company ensures quarterly Chairman’s review, Directors’ and Auditors’ in its entirety as follows:
+dividend payments, reflecting its strong financial performance and dedication to rewarding investors. reports thereon.
+In addition to dividends, the Company actively pursues business expansion opportunities to enhance 2. consider and if thought fit to approve the Clause V Of The Memorandum Of
+shareholder value. A recent milestone in this regard was the acquisition of EFU Health, a strategic move aimed
+at strengthening the Company's market presence in the insurance sector. This acquisition aligns with the
+ payment of Final Cash Dividend at the rate of Association
+ Rs. 10.50 per share i.e. 105% as
+Company's vision of growth and diversification, ensuring sustainable returns for shareholders. recommended by the Board of Directors and
+ The Authorized capital of the Company is Rs.
+ also approve the Interim cash dividend of Rs.
+Looking ahead, the Company is exploring overseas expansion opportunities, further reinforcing its commitment 3,000,000,000/- (Rupees Three Billion Only) divided
+ 4.50 per share i.e. 45% already paid to
+to business growth, financial stability, and increased shareholder wealth. By continuously expanding its into 300,000,000 (Three Hundred Million) Ordinary
+ shareholders for the year ended December
+footprint and enhancing operational capabilities, the Company remains focused on creating long-term value, Shares of Rs. 10/- each with power to increase the
+ 31st, 2025.
+strong financial returns, and sustainable growth for its shareholders. capital or any portion thereof and to consolidate,
+ reorganize or alter the share capital of the Company;
+Disclosure of Whistle blowing Mechanism 3. appoint Auditors of the Company for a term
+ and to divide and/or sub-divide whole or any part of
+ its share capital into several classes as may be
+ ending at the conclusion of the next Annual
+The Company has established a Whistle Blowing Mechanism to provide employees and other stakeholders with determined by or in accordance with the regulations
+ General Meeting and fix their remuneration.
+a formal channel to report concerns relating to unethical behavior, fraud, corruption, regulatory violations, or of the Company or subject to the provisions of the
+ The Audit Committee and the Board of
+breaches of the Company’s policies and Code of Conduct. The mechanism enables complaints to be submitted Companies Act, 2017.
+ Directors have recommended the name of
+through designated reporting channels, including senior management and specified email addresses, ensuring KPMG Taseer Hadi & Co., Chartered
+that concerns are received and handled in a fair, confidential, and transparent manner. Accountants, for re-appointment as auditors
+ till the next Annual General Meeting.
+All complaints received under this mechanism are reviewed and investigated by a designated investigation
+committee comprising senior management representatives, with oversight from the Chief Executive Officer.
+The committee is responsible for examining the reported concerns, conducting necessary investigations, and B. SPECIAL BUSINESS
+recommending appropriate corrective or disciplinary actions where necessary.
+ 4. To consider and if thought fit approve an
+The Company ensures that adequate safeguards are in place to protect whistleblowers who report concerns in increase in the authorized share capital of the
+good faith. The identity of the complainant is kept confidential, and the policy strictly prohibits any form of Company from Rs. 1,500,000,000 to Rs.
+retaliation, discrimination, or victimization against individuals raising concerns. This mechanism promotes a 3,000,000,000 (Rupees Three Billion Only) by
+culture of integrity, accountability, and transparency across the organization and strengthens the Company’s creation of 150,000,000 Ordinary Shares of
+governance framework. Rs. 10 each and for this purpose pass the
+ following special resolution, with or without
+The complete Whistle Blower Policy is provided in Section 5 under “Disclosure of Board’s Policies on any amendments and to approve the
+Significant Matters”. consequent amendments in the Memorandum
+ and Articles of Association of the Company,
+ subject to requisite approvals, if any:
+
+
+
+
+ EFU LIFE ASSURANCE LTD.
+ Annual Report 2025 313

@@ -1,0 +1,701 @@
+Label: N33-017
+Company: Bhanero Textile Mills Limited
+Report year (YEAR): 2025
+
+• 24/07 online access of CDS Accounts for reviewing portfolio information.
+ • Easy access of periodic Account statements of CDS Accounts.
+
+ Statement of Material Facts Under Section 134 (3) of The Companies Act, 2017
+
+ Items pertaining to 5(A)(i) of the notice for ratification and approval of the related party transactions
+ during the year ended June 30, 2025.
+
+ The related party transactions (RPT) were carried out at arm’s length during the normal course of
+ business activity during the year ended June 30, 2025 with its associated undertaking and related
+ parties in accordance with its corporate policy, applicable laws and regulations in compliance with the
+ provisions of IAS 24. All the RPT reviewed and approved by the board of directors were duly placed
+ before head of internal audit for approval, followed by the approval of audit committee
+
+ However, since common directorship exists between the related parties (by virtue of being the
+ shareholder or common directorship), these transactions are being placed for the approval by
+ shareholders in the Annual General Meeting. All transactions with related parties to be ratified have
+ been disclosed in the financial statements for the year ended June 30, 2025.
+
+ The transactions entered with the related parties include, but are not limited to, sale & purchase of
+ goods, dividends paid and received, investments and divestment made (in accordance with the
+ approval of shareholders and board where applicable). The nature of relationship with these related
+ parties has also been stated in the financial statements for the year ended June 30, 2025.
+
+ TRANSACTIONS WITH RELATED PARTIES
+ The associated undertaking and related parties comprise associated companies, directors and key management personnel. Names, basis of relationship and
+ transaction with associated undertakings and related parties, other than remuneration and benefits to key management personnel under the term of their employment
+ as disclosed in note 42 are as follow:
+
+ Name Basis of relationship Percentage of shareholding
+ Faisal Spinning Mills Limited Common directorship N/A
+ Blessed Textiles Limited Common directorship N/A
+ Bhanero Energy Limited Common directorship N/A
+ Admiral (Private) Limited Directorship of close family relative 16.46%
+ Yasmin Begum Directorship of close family relative 1.00%
+ Khurram Salim Director 2.06%
+ Farrukh Salim Directorship of close family relative 2.02%
+ Yousuf Salim Directorship of close family relative 1.67%
+ Saqib Salim Directorship of close family relative 1.71%
+ Amna Khurram Directorship of close family relative 2.44%
+ Muhammad Umer Directorship of close family relative 0.02%
+ Yahyaa Farrukh Directorship of close family relative 2.44%
+ Saba Yousaf Director 2.72%
+ Saba Saqib Directorship of close family relative 2.76%
+ Samia Bilal Directorship of close family relative 11.06%
+ June 30, 2025 June 30, 2024
+ Nature of relationship Nature of transactions Rupees Rupees
+ Associated undertaking Sales of fabric 241,003,082 326,094,037
+ Sales of Cotton 64,586,798 328,630
+ Sales of yarn 753,478,968 997,750,134
+ Purchase of yarn 547,587,905 376,688,250
+ Purchase of cotton 14,900,199 35,530,084
+ Purchase of fabric 138,106,391 110,506,106
+ Purchase of store, spares & machinery - 12,882,768
+ Services received 618,000 618,000
+ Sale of machinery - 708,000
+ Electricity purchased 10,387,053 77,832,508
+ Loan received from directors and sponsors 2,500,000 31,000,000
+
+
+
+
+Annual Report 2025 Bhanero Textile Mills Ltd 9
+----
+The BVS of share is PKR 3,604.83 (Year 2024: PKR 3,572.26) during the current year ending June 30, 2025.
+
+
+ EPS & BV
+
+
+
+
+ 3,700.97
+ 3,604.83
+
+
+
+
+ BV EPS
+
+
+ 3572.26
+
+
+
+
+ 3,166.82
+
+
+
+
+ 2,254.35
+
+
+
+
+ 1,639.71
+ 919.38
+
+
+
+
+ 616.90
+ 520.06
+
+
+
+
+ 109.80
+ 37.56
+
+
+
+
+ -43.36
+
+
+
+
+ 2025 2024 2023 2022 2021 2020
+
+
+
+Working Capital Management
+
+The Company has instituted a vigilant monitoring framework for its assets and liabilities, ensuring optimal
+liquidity management to effectively meet short-term operating expenses and debt obligations.
+
+The repayments amounting to PKR 668.245 million and PKR 1,409.377 million on account of long-term
+loans and debt servicing have been made during the year ended June 30, 2025. The company’s short-term
+liquidity remains stable despite a marginal decline in the current ratio, which stands at 1.50 for the year
+ended 2025 (Year 2024: 1.54). This indicates the Company’s continued ability to comfortably meet its short-
+term obligations through its current assets.
+
+Capital Structure
+
+The company utilizes a balanced mix of debt and equity financing to support its operational requirements
+and strategic investments. This approach contributes to a stable capital structure, effectively managing the
+company’s risk profile and promoting long-term financial sustainability.
+
+The shareholder equity at PKR 10,961.450 million during the current fiscal year ending June 30, 2025
+(2024: PKR 10,863.114 million) reflecting the company’s financial firmness and commitment to long-term
+stability.
+
+The Company’s gearing ratio decreased from 1.23 to 1.13 during the corresponding year ending June 30,
+2025, indicating lower financial leverage. This level is considered reasonable and reflects low risk for a
+financially stable company.
+
+
+
+
+Annual Report 2025 Bhanero Textile Mills Ltd 17
+----
+Bhanero Textile Mills Limited
+
+Statement of Financial Position
+As at June 30, 2025
+
+ Note June 30, 2025 June 30, 2024 Note June 30, 2025 June 30, 2024
+EQUITY AND LIABILITIES Rupees Rupees ASSETS Rupees Rupees
+SHARE CAPITAL AND RESERVES NON CURRENT ASSETS
+
+Authorized capital Property, plant and equipment 19 8,857,084,233 9,051,463,926
+6,000,000 (2024: 6,000,000) ordinary shares
+of Rs.10 each 60,000,000 60,000,000
+ Long term deposits 20 65,237,929 65,237,929
+ 8,922,322,162 9,116,701,855
+Issued, subscribed and paid up capital 5 30,409,640 30,409,640
+Reserves 6 9,108,598,461 9,108,598,461
+Loan from directors and sponsors 7 183,118,200 180,618,200
+Unappropriated profit 1,640,029,176 1,543,487,381
+ 10,962,155,477 10,863,113,682
+
+NON CURRENT LIABILITIES
+Long term financing - secured 8 2,988,011,357 3,300,067,962 CURRENT ASSETS
+Staff retirement benefits 9 413,323,013 342,151,723 Stores, spares and loose tools 21 284,877,976 308,372,617
+Deferred taxation 10 - - Stock in trade 22 12,016,094,917 11,747,332,888
+Deferred government grant 11 558,708,185 731,949,939 Trade debts 23 3,635,024,902 3,594,593,076
+ 3,960,042,555 4,374,169,624 Loans and advances 24 79,291,143 76,922,215
+CURRENT LIABILITIES Trade deposits and prepayments 25 901,656,182 306,470,627
+Trade and other payables 12 3,117,714,669 2,462,664,394 Other receivables 26 67,621,057 32,820,322
+Unclaimed dividend 13 1,831,650 1,831,650 Advance income tax 27 450,212,786 287,118,358
+Accrued markup / interest 14 82,354,892 331,423,890 Sales tax refundable 28 396,074,692 458,236,921
+Short term borrowings - secured 15 7,908,084,420 7,770,606,030 Bank balances 29 171,836,812 736,372,277
+Current portion of long term financing 16 892,828,966 861,131,886 18,002,690,467 17,548,239,301
+Provision for taxation 17 - -
+ 12,002,814,597 11,427,657,850
+
+CONTINGENCIES AND COMMITMENTS 18
+
+
+TOTAL EQUITY AND LIABILITIES 26,925,012,629 26,664,941,156 TOTAL ASSETS 26,925,012,629 26,664,941,156
+
+The annexed notes from 1 to 53 form an integral part of these financial statements.
+
+
+
+
+CHIEF EXECUTIVE DIRECTOR CHIEF FINANCIAL OFFICER
+
+Annual Report 2025 Bhanero Textile Mills Ltd 43
+----
+Bhanero Textile Mills Limited
+ Notes to the Financial Statements
+ For The Year Ended June 30, 2025
+ 9.5 Historical information 2024 2023 2022 2021
+ Rupees Rupees Rupees Rupees
+ Present value of defined benefits obligation 342,151,723 263,229,037 208,934,489 181,861,570
+ Experience adjustments on plan liabilities 32,602,984 23,168,777 1,051,556 8,712,867
+ 9.6 Sensitivity analysis of actuarial assumptions
+ The calculation of defined benefit obligation is sensitive to assumptions given above. The below information summarizes how the defined benefit obligation at the end
+ of the reporting period would have increased / (decreased) as a result of change in respective assumptions by 100 basis point.
+ Increase in Decrease in
+ assumption assumption
+
+ Discount rate (13,101,392) 13,734,705
+ Expected rate of increase in future salary 13,734,705 (13,334,504)
+
+ 9.7The expected gratuity expense comprising of service cost and net interest for the year ending 30th June 2026 works out to PKR 136,992,469.
+ 9.8The average duration of defined benefit obligation is 5 years.
+ June 30, 2025 June 30, 2024
+ 10 DEFERRED TAXATION Note Rupees Rupees
+ Deferred tax liability on taxable temporary differences 10.1 - -
+ Deferred tax asset on deductible temporary differences 10.1 - -
+ - -
+ 10.1 Deferred taxation
+ Deferred tax liability / (assets) arising in respect of:
+ 2025
+
+ Recognized in other
+ As at Recognized in As at
+ comprehensive
+ July 01 2024 profit or loss June 30, 2025
+ income
+
+ Taxable temporary differences
+ Accelerated tax depreciation on owned assets - - - -
+ - - - -
+ Deductible temporary differences
+ Provision for employee benefit - - - -
+ Provision for doubtful debts and advances - - - -
+ Unused tax losses and tax credits - - - -
+ - - - -
+ - - - -
+
+ 2024
+
+ Recognized in other
+ As at Recognized in profit As at
+ comprehensive
+ July 01 2023 or loss June 30, 2024
+ income
+ Taxable temporary differences
+ Accelerated tax depreciation on owned assets - - - -
+ - - - -
+ Deductible temporary differences
+ Provision for employee benefit - - - -
+ Provision for doubtful debts and advances - - - -
+ - - - -
+ - - - -
+
+ 10.1.2 Deferred tax on temporary differences is not recognized for the year as effective tax rate is zero as per guidance issued by ICAP.
+ 11 DEFERRED GOVERNMENT GRANT Note June 30, 2025 June 30, 2024
+ Rupees Rupees
+ Deferred Government grant 11.1 558,708,185 731,949,939
+ 558,708,185 731,949,939
+ 11.1 Deferred Revenue - Government Grant
+ Balance at beginning of year 924,836,706 1,139,216,841
+ Amortization during the year (192,886,770) (214,380,135)
+ 731,949,936 924,836,706
+ Less: current portion (173,241,751) (192,886,767)
+ Balance at the end of the year 558,708,185 731,949,939
+ 11.1.1 The Company had availed long term financing from Faysal Bank Limited and National Bank of Pakistan under "SBP Temporary Economic Refinance Facility" for additions
+ of new plant & machinery. The facility carries mark-up at State Bank of Pakistan (SBP) rate 1% plus bank’s spread ranging from 0.60% per annum to 1.25% per annum
+ starting from the date of disbursement and are payable in arrears on quarterly basis. The loans have been measured at its fair value in accordance with IFRS 9 (Financial
+ Instruments) using market rates at SBP approval dates of each tranche. The difference between fair value of loan and loan proceeds has been recognized as deferred
+ grant as per requirements of IAS 20 (Accounting for Government Grants and Disclosure of Government Assistance) and as per selected opinion issued in November
+ 2020 by the Institute of Chartered Accountants of Pakistan.
+
+ 12 TRADE AND OTHER PAYABLES
+ Creditors 1,452,560,522 1,036,170,472
+ Contract liabilities 12.1 10,326,010 26,069,747
+ Road Infrastructure cess payable 12.2 854,841,507 558,694,482
+ Gas Infrastructure cess payable 12.3 60,396,490 60,396,490
+ Accrued liabilities 652,019,483 497,824,606
+ Workers' Profit Participation Fund 12.4 23,042,222 10,269,699
+ Sales tax payable - 21,870,369
+ Workers Welfare Fund 12.5 - 204,732,052
+ Others 64,528,435 46,636,477
+ 3,117,714,669 2,462,664,394
+ 12.1 Advance received from customer is recognised as revenue when the performance obligation in accordance with the policy is satisfied. Revenue for an amount of Rs.
+ 24,673,629 (2024: Rs. 26,035,191) has been recognised in current year in respect of advances from customers at the beginning of period.
+
+
+
+
+Annual Report 2025 Bhanero Textile Mills Ltd 57
+----
+Bhanero Textile Mills Limited
+ Notes to the Financial Statements
+ For The Year Ended June 30, 2025
+ June 30, 2025 June 30, 2024
+ 12.2 Movement in net liability recognized in the statement of financial position Note Rupees Rupees
+
+ Balance at beginning of the year 558,694,482 384,156,295
+ Accrued for the year 296,147,025 174,538,187
+ Balance at the end of the year 854,841,507 558,694,482
+
+ Sindh Infrastructure Cess was levied by Excise and Taxation Officer ['ETO'] Government of Sindh on movement of imported goods entering the Sindh Province from
+ outside Pakistan and Punjab Infrastructure Tax levied by ETO Government of Punjab on movement of imported goods entering the Punjab Province from outside
+ Pakistan. The Company has filed petition in Lahore High Court against levy by ETO Government of Punjab. The Company has also filed petitions in Supreme Court of
+ Pakistan and obtained stay on the recovery of levy ETO Government of Sindh. During the pendency of final judgement on this, the Honorable Courts granted stay have
+ directed the petitioners to arrange bank guarantees in favour of ETOs.
+
+ 12.3 Movement in liability recognized in the statement of financial position
+
+ Balance at beginning of the year 60,396,490 60,396,490
+ Paid during the year - -
+ Balance at the end of the year 60,396,490 60,396,490
+
+ The Company vide petition 1234/2020 filed before the High Court of Sindh challenged the recovery of GIDC installments. The High Court of Sindh vide its order dated 22
+ November 2020 has suspended the recovery of GIDC installments. Further, the Company vide petition 1848/2021 dated 30 August 2021 filed before the High Court of
+ Sindh challenged the levy of GIDC on the ground of the Government's failure to comply with the Supreme Court's judgment dated 13 August 2020 in relation to
+ commencement of work on specified projects. No further date of hearing is fixed.
+
+ 12.4 Workers' profit participation fund
+ Opening balance 10,269,699 87,892,111
+ Interest on funds utilized in the Company's business 12.4.1 139,093 9,287,291
+ 10,408,792 97,179,402
+ Paid to the fund (10,408,792) (97,179,402)
+ - -
+ Allocation for the year 35 23,042,222 10,269,699
+ 23,042,222 10,269,699
+
+ 12.4.1 Interest on workers' profit participation fund has been provided @22% (2024: 262.5%) per annum.
+ 12.5 Workers Welfare Fund
+
+ Opening balance 204,732,052 214,401,527
+ Payments / reversals during the year (204,732,052) (29,665,351)
+ - 184,736,176
+ Allocation for the year 35 - 19,995,876
+ - 204,732,052
+
+ 12.5.1 After the decision of the Honorable High Court of Sindh, the provisions of the Workers’ Welfare Fund Ordinance, 1971 have been applied to the Company as it qualifies
+ as a trans-provincial entity. Accordingly, the previously recognized liabilities have been settled, and any excess amounts have been reversed to ensure alignment with
+ the Workers’ Welfare Fund Ordinance, 1971 in line with the decision of the Council of Common Interests (CCI) regarding trans-provincial companies.
+
+
+ 13 UNCLAIMED DIVIDEND
+ Unclaimed dividend 1,831,650 1,831,650
+ 14 ACCRUED MARKUP / INTEREST
+ Mark-up accrued on secured:
+ - long term financing 38,818,222 104,172,816
+ - short term borrowings 43,536,670 227,251,074
+ 82,354,892 331,423,890
+ Note June 30, 2025 June 30, 2024
+ 15 SHORT TERM BORROWINGS - SECURED Rupees Rupees
+ From banking companies
+ Running finance/Running Musharika 15.1 503,084,420 1,149,100,000
+ Term loans - Money Market 15.2 7,405,000,000 4,500,000,000
+ Import finances 15.3 - 2,121,506,030
+ 7,908,084,420 7,770,606,030
+
+ 15.1 The aggregate approved short term borrowing facilities amounting to PKR 16.83 billion (2024: PKR 14.76 billion). Out of total facilities, facilities of Rs. 8.95 billion (2024:
+ Rs. 6.99 billion) are unavailed at the reporting date.
+ 15.2 These facilities are subject to mark-up ranging from 1 to 3 month KIBOR minus 2.17% to KIBOR plus 2% (2024: 1 to 3 month KIBOR + spreads between 0.1% to 2%) per
+ annum payable quarterly. These are secured against hypothecation charge on current assets of the Company.
+ 15.3 The Company had obtained facilities for short-term finance under FE-25 Import finance. The rates of mark-up on these facilities ranged from 4.20% to 7.09% (224:
+ 5.75% to 6.75%) per annum.
+
+ 16 CURRENT PORTION OF LONG TERM FINANCING
+ Long-term financing 8 719,587,215 668,245,119
+ Deferred government grant 11.1 173,241,751 192,886,767
+ 892,828,966 861,131,886
+ 17 PROVISION FOR TAXATION
+ Provision for taxation - -
+ Income tax refundable / adjustable - -
+ - -
+
+ 18 CONTINGENCIES AND COMMITMENTS
+ Contingencies
+ 18.1 Various banking companies have issued guarantees on behalf of the Company and discounted receivables of the Company as detailed below:
+ Bills discounted 2,903,624,332 3,566,149,426
+ Bank guarantees 1,469,447,817 1,011,295,407
+ 18.2 The Company has issued post dated cheques amounting to PKR 3,169,305,780 (2024: PKR 3,172,225,780) in favour of Collector of Customs in lieu of custom levies
+ against various statutory notifications. The post dated cheques furnished by the company are likely to be released after the fulfilment of term of related SROs.
+
+
+
+
+Annual Report 2025 Bhanero Textile Mills Ltd 58
+----
+Bhanero Textile Mills Limited
+ Notes to the Financial Statements
+ For The Year Ended June 30, 2025
+ June 30, 2025 June 30, 2024
+ 31 COST OF SALES Rupees Rupees
+ Raw material consumed 31.1 24,432,683,352 24,530,887,883
+ Packing material consumed 259,767,888 273,560,588
+ Stores, spares and loose tools 445,828,359 453,521,300
+ Salaries, wages and benefits 31.2 1,743,754,486 1,447,076,212
+ Fees and subscription 3,754,385 2,913,369
+ Fuel, power and water 3,484,032,368 3,438,684,079
+ Insurance 99,148,300 94,197,104
+ Vehicle running and maintenance 22,054,730 24,801,800
+ Rent, rate and taxes 1,290,625 878,794
+ Repairs and maintenance 17,423,420 28,242,169
+ Communication 1,470,406 1,341,836
+ Traveling and conveyance 6,855,313 7,795,036
+ Depreciation 19.3 846,973,828 855,683,278
+ Others 4,515,856 5,836,525
+ 31,369,553,316 31,165,419,973
+ Work in process
+ Opening stock 347,196,263 395,155,349
+ Closing stock (396,857,224) (347,196,263)
+ (49,660,961) 47,959,086
+ Cost of goods manufactured 31,319,892,355 31,213,379,059
+
+ Cost of raw material sold 31.3 52,082,495 19,657,242
+
+ Finished stocks
+ Opening stock 3,622,574,859 2,358,007,314
+ Finished goods purchases 18,055,237 54,964,055
+ Closing stock (4,693,198,530) (3,622,574,859)
+ (1,052,568,434) (1,209,603,490)
+ 30,319,406,416 30,023,432,811
+ 31.1 Raw material consumed
+ Opening stock 7,777,561,766 9,545,065,294
+ Purchases - net 23,650,396,811 22,828,462,792
+ 31,427,958,577 32,373,528,086
+ Cost of raw material sold (69,236,062) (65,078,437)
+ Closing stock (6,926,039,163) (7,777,561,766)
+ 24,432,683,352 24,530,887,883
+
+ 31.2 Salaries, wages and benefits includes employees retirement benefits amounting to PKR 105,994,857 (June 30, 2024: PKR 96,195,164).
+
+
+ June 30, 2025 June 30, 2024
+ 31.3 Cost of raw material sold Note Rupees Rupees
+ Cost of purchases 52,082,495 19,613,336
+ Salaries, wages and other benefits - 23,625
+ Loading and unloading - 5,093
+ Insurance - 15,188
+ - 43,906
+ 52,082,495 19,657,242
+ 32 OTHER INCOME
+ Income from financial assets
+ Interest income 102,422,994 105,917,113
+ Exchange gain on foreign currency accounts 784,291 -
+ Liabilities written back 83,334,869 -
+ Gain on sale of mutual fund units - 8,938
+ Reversal of provision for ECL 4,788,262 16,914,405
+ 191,330,416 122,840,456
+ Income from other than financial assets
+ Gain on disposal of property, plant and equipment 19.5 2,268,208 5,473,099
+ 193,598,624 128,313,555
+ 33 DISTRIBUTION COST
+ Export
+ Freight on export sales 310,215,427 348,363,178
+ Commission on export sales 136,412,960 153,199,559
+ Export development surcharge 37,399,315 40,905,815
+ Sales Promotion Expenses 2,779,523 -
+ Others 16,823,389 10,079,231
+ 503,630,614 552,547,783
+ Local
+ Salaries and wages 2,153,539 2,032,199
+ Freight on local sales 44,422,573 40,657,473
+ Commission on local sales 141,235,858 161,199,928
+ Others 392,730 686,982
+ 188,204,700 204,576,582
+ 691,835,314 757,124,365
+
+
+
+
+Annual Report 2025 Bhanero Textile Mills Ltd 65
+----
+Bhanero Textile Mills Limited
+Notes to the Financial Statements
+For The Year Ended June 30, 2025
+ 44 FINANCIAL INSTRUMENTS AND RELATED DISCLOSURES
+ Fair value of financial instruments
+ Fair value is the amount for which an asset could be exchanged, or a liability settled between knowledgeable willing parties in an arms length transaction. As at June 30,
+ 2025 the net fair value of all financial instruments has been based on the valuation methodology outlined below:-
+ Long-term deposits
+ Long term deposits does not carry any rate of return. The fair value of it has been taken at book value as it is not considered materially different and readily exchangeable.
+ Non-current liabilities
+ For all non-current liabilities the fair values have been taken at book values as these are not considered materially different based on the current market rates of return
+ and reprising profiles of similar non-current liabilities.
+ Other financial instruments
+ The fair values of all other financial instruments are considered to approximate their book values as they are short term in nature.
+ The analysis of yield / mark-up rate risk is as under:
+ 2025
+ Interest / Markup bearing Non Interest / Markup bearing
+ Maturity Maturity Maturity Maturity Effective
+ Upto After Subtotal Upto After Subtotal Total Interest
+ One year One year One year One year Rate
+ Rupees Rupees Rupees Rupees Rupees Rupees Rupees %
+ Financial assets
+ Trade debts - - - 3,635,024,902 - 3,635,024,902 3,635,024,902
+ Loans and advances - - - 8,083,235 - 8,083,235 8,083,235
+ Trade deposits 896,944,861 - 896,944,861 - - - 896,944,861 9.9 to 19
+ Other receivables - - - 67,621,057 - 67,621,057 67,621,057
+ Cash and bank balances - - - 171,836,812 - 171,836,812 171,836,812
+ Long term deposits - - - - 65,237,929 65,237,929 65,237,929
+ 896,944,861 - 896,944,861 3,882,566,006 65,237,929 3,947,803,935 4,844,748,796
+ Financial liabilities
+ 0.75 to 6 and
+ Long-term financing 719,587,215 2,988,011,357 3,707,598,572 - - - 3,707,598,572 KIBOR + 0.4 to 1.5
+ Trade Creditors - - - 1,452,560,522 - 1,452,560,522 1,452,560,522
+ Accrued liabilities - - - 652,019,483 - 652,019,483 652,019,483
+ Unclaimed dividend - - - 1,831,650 - 1,831,650 1,831,650
+ Other payables 23,042,222 - 23,042,222 64,528,435 - 64,528,435 87,570,657
+ Accrued mark-up / interest - - - 82,354,892 - 82,354,892 82,354,892
+ 5.75 to 6.75 and
+ KIBOR - 2.17% to
+ Short-term borrowings 7,908,084,420 - 7,908,084,420 - - 7,908,084,420 KIBOR + 2%
+ 8,650,713,857 2,988,011,357 11,638,725,214 2,253,294,982 - 2,253,294,982 13,892,020,196
+ On Statement of financial
+ statement Gap (7,753,768,996) (2,988,011,357) (10,741,780,353) 1,629,271,024 65,237,929 1,694,508,953 (9,047,271,400)
+ Contingencies and commitments
+ Post dated cheques 3,169,305,780
+ Bill discounted 2,903,624,332
+ Bank guarantees 1,469,447,817
+ Letters of credit 1,705,489,514
+ 2024
+ Interest / Markup bearing Non Interest / Markup bearing
+ Maturity Maturity Maturity Maturity Effective
+ Upto After Subtotal Upto After Subtotal Total Interest
+ One year One year One year One year Rate
+ Rupees Rupees Rupees Rupees Rupees Rupees Rupees %
+ Financial assets
+ Trade debts - - - 3,594,593,076 - 3,594,593,076 3,594,593,076
+ Loans and advances - - - 12,902,799 - 12,902,799 12,902,799
+ Trade deposits 296,419,095 - 296,419,095 - - - 296,419,095 18 to 20.25
+ Other receivables - - - 32,820,322 - 32,820,322 32,820,322
+ Cash and bank balances 200,000,000 - 200,000,000 536,372,277 - 536,372,277 736,372,277
+ Long-term deposits - - - - 65,237,929 65,237,929 65,237,929
+ 496,419,095 - 496,419,095 4,176,688,474 65,237,929 4,241,926,403 4,738,345,498
+ Financial liabilities
+ 0.75 to 6 and
+ Long-term financing 668,245,119 3,300,067,962 3,968,313,081 - - - 3,968,313,081 KIBOR + 0.4 to 1.25
+ Trade Creditors - - - 1,036,170,472 - 1,036,170,472 1,036,170,472
+ Accrued liabilities - - - 497,824,606 - 497,824,606 497,824,606
+ Unclaimed dividend - - - 1,831,650 - 1,831,650 1,831,650
+ Other payables 10,269,699 - 10,269,699 46,636,477 - 46,636,477 56,906,176
+ Accrued mark-up / interest - - - 331,423,890 - 331,423,890 331,423,890
+ 5.75 to 6.75 and
+ Short-term borrowings 7,770,606,030 - 7,770,606,030 - - - 7,770,606,030 KIBOR + 0.1 to 2
+ 8,449,120,848 3,300,067,962 11,749,188,810 1,913,887,095 - 1,913,887,095 13,663,075,905
+ On Statement of financial
+ statement Gap (7,952,701,753) (3,300,067,962) (11,252,769,715) 2,262,801,379 65,237,929 2,328,039,308 (8,924,730,407)
+ Contingencies and commitments
+ Post dated cheques 3,172,225,780
+ Bill discounted 3,566,149,426
+ Bank guarantees 1,011,295,407
+ Letters of credit 1,140,617,880
+
+
+
+
+ Annual Report 2025 Bhanero Textile Mills Ltd 71
+----
+Bhanero Textile Mills Limited
+ Notes to the Financial Statements
+ For The Year Ended June 30, 2025
+ 49 PLANT CAPACITY AND ACTUAL PRODUCTION
+ Spinning & Weaving
+ Number of spindles installed 99,696 99,696
+ Number of looms installed 162 162
+ Installed capacity of yarn converted in 20/1 (kgs.) 36,059,042 36,059,042
+ Actual production of yarn (Kgs.) 27,214,319 26,188,158
+ Installed capacity of fabric based on 50 picks- meters 35,351,345 35,351,345
+ Actual production of fabric- meters 24,200,352 22,709,366
+ It is difficult to precisely describe production capacity and the resultant production converted into base count in the textile industry since it fluctuates widely depending on
+ various factors such as count of yarn spun, raw materials used, spindles speed and twist etc. It would also vary accordingly to pattern of production adopted in a particular year.
+
+ 50 NUMBER OF EMPLOYEES
+ As at the reporting date 1,625 1,609
+ Average for the year 1,629 1,618
+ 51 DATE OF AUTHORIZATION FOR ISSUE
+ These financial statements have been approved by the Board of Directors of the Company and authorized for issue on September 30, 2025.
+ 52 CORRESPONDING FIGURES
+ Corresponding figures have been re-arranged where necessary to facilitate comparison.
+ 53 GENERAL
+ The figures have been rounded off to the nearest Rupee.
+
+
+
+
+ CHIEF EXECUTIVE DIRECTOR CHIEF FINANCIAL OFFICER
+
+
+
+
+Annual Report 2025 Bhanero Textile Mills Ltd 77
+----
+Bhanero Textile Mills Limited
+Historical Data for the Year Ended June 30, 2025
+ Year-Wise Operating Data
+ 2025 2024 2023 2022 2021 2020
+
+Spinning Unit
+
+Spindle installed 99,696 99,696 99,696 80,112 80,112 80,112
+Spindles worked 99,696 99,696 99,696 80,112 80,112 80,112
+Installed capacity after conversion into 20/s count - Kg 36,059,042 36,059,042 22,185,705 14,810,385 14,810,385 14,810,385
+Actual production - Kg 27,214,319 26,188,158 13,426,536 13,001,202 12,223,351 10,727,209
+
+
+Weaving Unit
+
+Air jet looms installed 162 162 162 162 162 162
+Air jet looms worked 162 162 162 162 162 162
+Installed capacity after conversion into 50 picks - Meter 35,351,345 35,351,345 34,016,175 34,016,175 26,566,890 26,566,890
+Actual production - Meter 24,200,352 22,709,366 22,335,314 24,019,600 21,117,435 17,372,400
+
+
+ Year-Wise Financial Data
+ 2025 2024 2023 2022 2021 2020
+ Rupees in Thousands
+
+Profit and loss account
+ Turnover (Net) 32,907,547 33,057,245 18,545,108 17,252,509 12,158,113 8,923,611
+ Gross profit 2,588,140 3,033,812 2,990,228 4,074,380 2,731,698 823,552
+ Operating profit 1,272,230 1,677,967 2,289,771 3,321,097 2,243,984 637,077
+ Financial expenses 1,160,308 1,866,240 745,266 137,883 83,005 181,440
+ Profit/(Loss) before tax 111,922 (188,273) 1,544,505 3,183,214 2,160,979 455,636
+ Profit/(Loss) after tax 114,229 (131,761) 1,581,480 2,758,155 1,850,706 329,399
+ Cash dividend - - 106,434 214,500 214,500 150,000
+
+Balance Sheet
+ Share Capital 30,410 30,410 30,000 30,000 30,000 30,000
+ Reserves 9,108,598 9,108,598 9,109,008 8,000,000 6,300,000 4,800,000
+ Shareholder equity 10,962,155 10,863,114 11,102,912 9,500,474 6,763,064 4,919,120
+ Long term loans 2,988,011 3,300,068 3,602,309 2,816,944 1,077,029 1,090,593
+ Short term loan 7,908,084 7,770,606 7,321,871 - - 1,570,614
+ Current liabilities 12,002,815 11,427,658 10,318,683 2,308,655 1,082,598 2,256,905
+ Current portion of long term loans 892,829 861,132 664,200 336,848 212,470 21,515
+ Fixed assets 8,457,907 8,755,049 8,855,092 4,607,486 2,911,960 3,004,663
+ Current assets 18,002,690 17,548,239 17,009,355 8,726,406 6,372,300 57,333,761
+
+
+
+
+ Annual Report 2025 Bhanero Textile Mills Ltd 78
+----
+DETAIL OF PATTERN OF SHAREHOLDING
+AS AT JUNE 30, 2025
+INFORMATION REQUIRED UNDER THE CODE OF CORPORATE GOVERNANCE
+ NUMBER OF
+SR # CATEGORIES OF SHAREHOLDERS PERCENTAGE
+ SHARES HELD
+
+ 1 ASSOCIATED COMPANIES UNDERTAKINGS AND RELATED PARTIES
+
+ ADMIRAL (PVT) LTD 16.46 500,600
+ MR. MOHAMMAD SHAKEEL 0.73 22,227
+ MR. ADIL SHAKEEL 4.92 149,487
+ MR. FARRUKH SALEEM 2.02 61,431
+ MR. SAQIB SALEEM 1.71 52,020
+ MR. MUHAMMAD QASIM 8.65 263,181
+ MR. FAISAL SHAKEEL 4.94 150,237
+ MR. ABDULLAH BILAL 2.03 61,758
+ MR. YAHYAA FURRUKH 2.44 74,182
+ MR. MOHAMMAD UMAR 0.02 520
+ MRS. NAZLI BEGUM 4.21 127,960
+ MRS. SABA SAQIB 2.76 83,891
+ MRS. SUMBUL QASIM 0.23 6,868
+ MRS. MARIUM ADIL 0.04 1,208
+ DIRECTORS, CHIEF EXECUTIVE AND THEIR SPOUSE AND MINOR
+ 2
+ CHILDREN
+
+ MR. MUHAMMAD SALEEM 0.73 22,048
+ MR. MUHAMMAD SHAHEEN 1.46 44,475
+ MR. HAMZA SHAKEEL 4.94 150,147
+ MR. KHURRAM SALEEM 2.06 62,666
+ MR. YOUSUF SALEEM 1.67 50,674
+ MR. BILAL SHARIF 2.49 75,689
+ MR. MUHAMMAD AMIN 3.18 96,808
+ MR. MUSTAFA TANVIR 0.02 500
+ MR. ASIF ELAHI 0.02 500
+ MR. TAUQEER AHMED SHEIKH 0.02 500
+ MRS. YASMIN BEGUM 1.00 30,410
+ MRS. SEEMA BEGUM 0.51 15,542
+ MRS. AMNA KHURRAM 2.44 74,247
+ MRS. SAMIA BILAL 11.06 336,228
+ MRS. FATIMA AMIN 5.70 173,245
+ MRS. SABA YOUSUF 2.72 82,700
+ MASTER AZAAN BILAL 2.00 60,746
+ MASTER ALI BILAL 2.00 60,745
+
+
+
+
+ Annual Report 2025 Bhanero Textile Mills Ltd 81

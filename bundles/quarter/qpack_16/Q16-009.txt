@@ -1,0 +1,43 @@
+Label: Q16-009
+
+FILE r.pdf pages=270 ocr=False consolidated_statements=False
+===== PLS page 179 =====
+Company Overview   Governance   Strategy, Risk and Opportunity   Performance Analysis   Financial Statements   Other Information
+STATEMENT OF PROFIT OR LOSS AND
+OTHER COMPREHENSIVE INCOME
+FOR THE YEAR ENDED JUNE 30, 2026
+   Note   2026   2025
+   Rupees in ‘000
+Revenue from contracts with customers   24   54,235,224   33,751,703
+Cost of sales   25   (48,302,539)   (32,084,444)
+Gross profit   5,932,685   1,667,259
+Selling and distribution cost   26   (1,653,625)   (480,862)
+Administrative expenses   27   (635,183)   (582,535)
+Operating profit   3,643,877   603,862
+Other expenses   28   (221,049)   (75,714)
+Other income   29   60,147   538,014
+Finance costs   30   (1,727,312)   (2,732,465)
+Profit / (loss) before levies and income tax   1,755,663   (1,666,303)
+Levies - minimum tax   31   (134,011)   (53,859)
+Profit / (loss) before income tax   1,621,652   (1,720,162)
+Income tax (charge) / credit   32   (640,503)   368,308
+Profit / (loss) for the year   981,149   (1,351,854)
+Other comprehensive income:
+Items that will not be reclassified to profit or loss
+Remeasurements of employee benefit obligations
+ net of deferred tax   639   (20,109)
+Surplus on revaluation of property, plant and equipment   316,411   -
+Related deferred tax for the year   (15,322)   -
+Adjustment related to opening deferred tax
+ balance on buildings   10,251   -
+   311,340   -
+Other comprehensive income / (loss) for the year   311,979   (20,109)
+Total comprehensive income / (loss) for the year   1,293,128   (1,371,963)
+   Rupees
+Earnings / (loss) per share
+ - Basic   33.1   0.99   (1.55)
+ - Diluted   33.2   0.97   (1.55)
+The annexed notes 1 to 47 form an integral part of these financial statements.
+   Chief Executive   Director   Chief Financial Officer
+   178
+

@@ -1,0 +1,747 @@
+Label: N10-025
+Company: iTANZ Technologies Limited
+Report year (YEAR): 2026
+
+Dear Stakeholders,
+FY2026 was characterised by signiﬁcant growth in
+operating activity together with a fundamental change in
+the Company's capital structure and balance sheet
+following the Scheme of Arrangement and acquisition of Our focus remains on
+iTANZ Inﬁnity Pty Ltd. The year's reported results
+therefore need to be considered by distinguishing building ﬁnancial strength
+underlying operating performance from the material
+accounting effects arising from these transactions. to support sustainable
+Financial Performance growth and long-term
+Gross revenue from contracts with customers increased
+to Rs. 765.8 million from Rs. 446.9 million, representing value for our shareholders.
+growth of 71.36%. Gross Proﬁt increased by 64.04% to
+Rs. 490.0 million, while Operating Proﬁt rose by 71.17%
+to Rs. 481.5 million. Liquidity ratios also moderated, with the Current Ratio
+Cost of Sales increased faster than revenue during the declining to 0.58 times from 2.63 times. A signiﬁcant
+year as delivery costs expanded alongside the larger factor was the contractual set-off of receivables from
+scale of operations. Gross Proﬁt Margin consequently iTANZ Inﬁnity against the long-term payable, which
+moderated, although the Company continued to retain a reduced current assets. As the Company carries no
+strong proportion of revenue at the gross proﬁt level. inventory, the Quick Ratio remained aligned with the
+Administrative expenses grew considerably slower than Current Ratio.
+revenue, while the reversal of expected credit losses Financing inﬂows supported the Company's cash
+further supported operating proﬁtability. requirements during the year, including Rs. 314.9 million
+Proﬁt After Tax increased to Rs. 1,747.1 million from Rs. received as share deposit money. Cash and cash
+344.8 million. The principal factor behind the exceptional equivalents closed FY2026 at Rs. 21.7 million compared
+increase in reported earnings was Rs. 1,353.4 million of with Rs. 27.0 million at the beginning of the year.
+notional income recognized from the present-value
+ Capital Structure and Financial Discipline
+treatment and discounting of the interest-free long-term
+payable and gain on bargain purchase arising from the Despite the expansion in the balance sheet, the
+acquisition of iTANZ Inﬁnity. This accounting income Company maintained a low-leverage ﬁnancial proﬁle.
+does not represent operating cash generation, and Short-term borrowings reduced materially during the
+operating proﬁt therefore remains an important measure year, while the enlarged equity base strengthened the
+when assessing the underlying performance of the overall capital structure. Interest cover remained strong,
+business. demonstrating the Company's capacity to service its
+ ﬁnancing costs from operating earnings.
+Balance Sheet Transformation
+ Going forward, ﬁnancial management will remain
+Total assets expanded substantially during FY2026, focused on operating cash conversion, liquidity,
+principally following recognition of the Company's disciplined working-capital management and
+investment in iTANZ Inﬁnity. The long-term investment maintaining suﬃcient ﬁnancial ﬂexibility to support
+stood at Rs. 4,430.3 million at year-end, comprising an integration, technology investment and international
+acquisition cost of Rs. 4,192 million together with growth.
+approximately Rs. 238 million of post-acquisition
+adjustments relating to the Company's share of post- Acknowledgement
+acquisition proﬁt and exchange-rate movements. I appreciate the guidance of the Board and the efforts of
+The acquisition also resulted in recognition of a long- our ﬁnance and operational teams during a year
+term payable of Rs. 1,723.6 million. Gross deferred involving signiﬁcant corporate, accounting and
+consideration of Rs. 4,192 million was reduced through organisational change. We remain committed to
+the contractual set-off of Rs. 1,332 million of trade transparent ﬁnancial reporting, disciplined capital
+receivables and subsequently adjusted for Rs. 1,105.4 management and ensuring that the Company's stronger
+million of unamortized notional interest arising from the strategic platform is supported by an equally resilient
+present-value measurement of the interest-free deferred ﬁnancial foundation.
+consideration.
+Share Capital and Reserves increased substantially to
+Rs. 2,651.7 million from Rs. 626.7 million, materially
+strengthening the Company's equity base.
+Liquidity and Cash Flow Muhammad Amin Shakir
+ Chief Financial Oﬃcer
+Reported proﬁtability did not translate fully into
+operating cash generation during FY2026 because of the Lahore
+substantial non-cash accounting effects and adverse August 11, 2026
+working-capital movements reﬂected in the cash-ﬂow
+statement. Operating cash ﬂow therefore remained
+negative during the year.
+
+ DIRECTORS’ REPORT 152
+----
+OPERATING ENVIRONMENT AND BUSINESS REVIEW
+
+
+Company Overview
+Reviewing Progress and Performance
+
+Rs. in millions 2026 2025
+
+Net Revenue 758.200 441.521
+Direct cost (268.244) (142.831)
+Gross proﬁt 489.957 298.690
+Operating expenses (52.905) (67.898)
+Other income 44.442 50.497
+Finance cost (18.937) (9.067)
+Share of proﬁt of subsidiary 0.204 -
+Notional income 1,353.433 -
+Proﬁt before levies and income taxes 1,816.193 272.221
+Levies and income taxes (69.091) 72.615
+Proﬁt after levies and income taxes 1,747.102 344.836
+Basic Earnings per share [Rupees] 15.88 16.71
+Diluted Earnings per share [Rupees] 15.88 2.91
+
+During the year ended June 30, 2026, iTANZ Technologies Limited ("iTANZ" or "the Company") achieved a landmark
+ﬁnancial performance, with net revenue increasing to Rs. 758,200,205 from Rs. 441,520,529 in the preceding year,
+representing growth of 71.72 percent. This strong top-line growth was underpinned by rising global demand for
+outsourced information technology and business process services, accelerated digital transformation spending by
+clients and the Company's continued expansion into international export markets. Gross revenue increased
+correspondingly to Rs. 765,782,273 from Rs. 446,929,695, an increase of 71.36 percent. The increase reﬂected broad-
+based growth across the Company's principal revenue streams, including outsourcing, software development and
+licensing service lines, reﬂecting growth across the Company's activities.
+Proﬁt after tax for the year increased substantially to Rs. 1,747,102,130, compared with Rs. 344,836,478 in the previous
+year. This signiﬁcant increase was largely driven by two one-off, non-cash items arising in connection with the acquisition
+of the 51 percent equity interest in iTANZ Inﬁnity Pty Ltd. The ﬁrst arose from the measurement of the deferred
+consideration payable for the acquisition at amortised cost, as required under IFRS 9, which resulted in the recognition of
+notional income of Rs. 1,105.417 million. The second arose from the excess of the fair value of the shares subscribed in
+iTANZ Inﬁnity over the consideration payable, resulting in a gain on bargain purchase of Rs. 248.016 million. Together,
+these two non-recurring items contributed Rs. 1,353.433 million to proﬁt for the year and materially affected reported
+proﬁtability for FY2026.
+While these items materially increased reported proﬁt, they were one-off and non-cash in nature. Excluding their effect,
+the Company's proﬁt for the year continued to reﬂect strong underlying growth in revenue across outsourcing, software
+development and licensing service lines. The Company's operating performance was therefore supported by the same
+broad-based revenue expansion that drove the increase in both net and gross revenue during the year overall.
+Earnings per share for FY2026 were recorded at Rs. 15.88, compared with Rs. 16.71 in the prior year. The reduction in
+earnings per share, notwithstanding the substantial increase in absolute proﬁt, was attributable to the issuance of new
+shares during the year. The new shares increased the weighted average number of ordinary shares outstanding and, as a
+result, diluted the amount of earnings attributable to each share. Accordingly, the EPS movement reﬂects the enlarged
+weighted average number of shares despite the higher absolute proﬁt recorded during the year.
+Against the backdrop of a rapidly digitising global business environment, the Company further strengthened its position
+across outsourcing and technology services. This was supported by deepening international client relationships, rising
+demand for cost-effective offshore delivery and continued investment in technical talent and delivery infrastructure.
+These factors complemented the Company's expansion into international export markets and supported the strong
+growth recorded across its service lines during the year.
+The additional equity raised through the new share issuance is expected to support the Company's growth plans and
+capacity expansion in the periods ahead. Taken together, FY2026 reﬂected strong growth in revenue, a substantial
+increase in reported proﬁt inﬂuenced by the two acquisition-related non-cash items, and continued expansion of the
+Company's outsourcing, software development and licensing activities.
+
+
+
+
+157 iTANZ TECHNOLOGIES LIMITED | ANNUAL REPORT 2026
+----
+PERFORMANCE REVIEW
+
+
+Analysis of Proﬁt or Loss
+Translating Business Growth into Financial Outcomes
+
+ Gross Revenue
+ Proﬁtability
+ 2026: Rs. 765.8 mn | 2025: Rs. 446.9 mn 2,000.0 250.00%
+ In 2026, the Company recorded gross revenue of Rs. 765.8 million, 1,800.0
+ representing growth of 71.36% over Rs. 446.9 million in the preceding 1,600.0 200.00%
+ year. The increase was primarily driven by growth in export-linked IT
+ 1,400.0
+
+
+
+
+ Rs. in millions
+ and software services together with wider client acquisition across
+ 1,200.0 150.00%
+ the Software Development, BPO and IT Services segments, enabling
+ the Company to serve a broader international client base. This 1,000.0
+ reﬂects the larger scale of business activity achieved during FY2026. 800.0
+ 100.00%
+
+ 600.0
+ Cost of Sales 400.0 50.00%
+
+ 200.0
+ 2026: Rs. 268.2 mn | 2025: Rs. 142.8 mn - 0.00%
+ 2025 2026
+ Cost of Sales increased by 87.8% during the year, exceeding revenue
+ growth of 71.3% and resulting in some margin pressure during rapid Net Revenue Gross Proﬁt Net proﬁt
+ scale-up. The increase reﬂects higher delivery costs required to Gross Proﬁt Margin Net Proﬁt Margin
+ service the growing export business, including expansion of service
+ delivery teams and subcontracted resources ahead of full revenue
+ realization on newer contracts. Exchange-rate movements on
+ imported inputs and overseas-linked delivery costs also contributed
+ Income Utilization
+ to the increase. Management will continue to focus on cost eﬃciency
+ as the larger revenue base matures.
+
+
+ Operating Expenses
+
+ 2026: Rs. 52.9 mn | 2025: Rs. 67.9 mn
+ Total Operating Expenses decreased by 22.1% during the year despite
+ revenue growth of 71.3%, reﬂecting a signiﬁcant improvement in
+ 2,167
+ operating leverage as the Company scaled its business. The decline million
+ in growth in absolute costs, even as the Company expanded following
+ the merger, reﬂects integration synergies and rationalization of
+ overheads. The growth in administrative and overhead spending
+ reduced while operations expanded, demonstrating strong cost
+ discipline and a leaner corporate cost base. This contrasts with the
+ cost growth typically expected for a business of this scale.
+
+ Finance Cost
+ Provision for statutory levies
+
+
+
+
+ 2026: Rs. 18.9 mn | 2025: Rs. 9.1 mn
+ Proﬁt after income taxes
+ Administrative expenses
+
+
+
+
+ Finance Costs increased by 108.9% during the year. Newly recognized
+ lease liabilities contributed to the increase in ﬁnancing charges.
+ Despite the rise, ﬁnance cost remained modest relative to the
+ Cost of sales
+ Finance cost
+
+
+
+
+ Company's substantially enlarged equity base and low gearing
+ position while interest cover strengthened further during the year.
+ This underscores the Company's ability to service its ﬁnancing
+ obligations.
+ 69 mn 19 mn 64 mn 268 mn 1,747 mn
+
+ Notional Interest Income
+
+ 2026: Rs. 1,353.43 mn | 2025: Nil Return on Capital Employed
+ Notional interest income of Rs. 1,353.43 million was recognized 3,000.0 66.00%
+ during FY2026 in connection with the present-value treatment of the
+ interest-free deferred consideration payable and gain on bargain 64.00%
+ purchase arising from the acquisition of iTANZ Inﬁnity. The 2,500.0
+ accounting treatment reﬂects the discounting of the long-term 62.00%
+ payable under the Share Subscription Agreement and the related 2,000.0
+ Rs. in millions
+
+
+
+
+ recognition of notional income arising from that measurement. 60.00%
+
+ 1,500.0 58.00%
+ Levies and Income Taxes
+ 56.00%
+ 1,000.0
+ 2026: Rs. 69.1 mn | 2025: Rs. (72.6) mn credit
+ 54.00%
+ The Company recorded a net charge for levies and income taxes of 500.0
+ Rs. 69.1 million in 2026, compared with a net credit of Rs. 72.6 million 52.00%
+ in the preceding year. The prior-year credit was largely driven by
+ recognition of a Rs. 76.62 million deferred tax asset, which was not - 50.00%
+ repeated in the current year. The current-year charge reﬂects the 2026 2025
+ substantial increase in proﬁtability. Debt Equity Return on Capital Employed
+
+
+
+163 iTANZ TECHNOLOGIES LIMITED | ANNUAL REPORT 2026
+----
+SHAREHOLDING INFORMATION
+
+
+Pattern of Shareholding
+ Form 20
+ Pattern of Shareholding
+ [Pursuant to Section 227(2) of the Companies Act, 2017
+ read with Regulation 30 of the Companies Regulations, 2014]
+ PART - I
+
+1.1 Name of the Company iTANZ TECHNOLOGIES LIMITED
+
+
+ PART - II
+2.1 Pattern of holding of the shares held by the shareholders as at 30-06-2026
+
+
+
+2.2 Number of Shareholding Total
+ shareholders From To shares held
+
+ 730 1 100 41,237
+ 5,783 101 500 2,671,809
+ 518 501 1,000 463,819
+ 734 1,001 5,000 1,937,279
+ 194 5,001 10,000 1,507,861
+ 88 10,001 15,000 1,133,484
+ 59 15,001 20,000 1,105,938
+ 31 20,001 25,000 739,107
+ 33 25,001 30,000 933,391
+ 16 30,001 35,000 539,093
+ 16 35,001 40,000 611,730
+ 8 40,001 45,000 335,317
+ 22 45,001 50,000 1,082,145
+ 4 50,001 55,000 216,813
+ 6 55,001 60,000 352,573
+ 5 60,001 65,000 318,013
+ 5 65,001 70,000 345,747
+ 6 70,001 75,000 443,913
+ 4 75,001 80,000 315,275
+ 1 80,001 85,000 84,980
+ 3 85,001 90,000 262,910
+ 2 90,001 95,000 188,000
+ 7 95,001 100,000 700,000
+ 2 100,001 105,000 206,000
+ 2 105,001 110,000 220,000
+ 2 110,001 115,000 227,000
+ 1 115,001 120,000 119,800
+ 3 120,001 125,000 366,560
+ 2 125,001 130,000 257,895
+ 3 140,001 145,000 429,900
+ 1 145,001 150,000 150,000
+ 2 155,001 160,000 318,083
+ 1 160,001 165,000 163,299
+ 2 165,001 170,000 336,100
+ 1 180,001 185,000 184,000
+ 1 185,001 190,000 187,100
+ 3 195,001 200,000 597,000
+ 1 200,001 205,000 200,500
+ 1 220,001 225,000 225,000
+ 2 230,001 235,000 466,500
+ 1 235,001 240,000 239,330
+ 2 245,001 250,000 496,330
+ 1 270,001 275,000 275,000
+ 1 290,001 295,000 291,975
+ 1 375,001 380,000 380,000
+ 1 380,001 385,000 384,800
+
+
+187 iTANZ TECHNOLOGIES LIMITED | ANNUAL REPORT 2026
+----
+Number of Shareholding Total
+ shareholders From To shares held
+
+ 1 390,001 395,000 391,083
+ 1 395,001 400,000 395,544
+ 1 495,001 500,000 500,000
+ 1 510,001 515,000 513,741
+ 1 635,001 640,000 635,500
+ 1 800,001 805,000 802,285
+ 1 855,001 860,000 859,132
+ 1 995,001 1,000,000 1,000,000
+ 1 1,045,001 1,050,000 1,050,000
+ 1 1,125,001 1,130,000 1,126,442
+ 1 1,180,001 1,185,000 1,183,132
+ 1 1,290,001 1,295,000 1,291,336
+ 1 1,500,001 1,505,000 1,500,599
+ 1 1,595,001 1,600,000 1,600,000
+ 1 1,855,001 1,860,000 1,856,194
+ 1 2,025,001 2,030,000 2,026,309
+ 1 6,465,001 6,470,000 6,469,290
+ 1 13,435,001 13,440,000 13,439,716
+ 1 48,125,001 48,130,000 48,128,591
+ 8,331 107,821,500
+
+
+2.3 Categories of Shareholders Shares held Percentage
+
+ Directors, Chief Executive Oﬃcer, and their spouse and minor children 54,601,381 50.6405
+ Syed Ahmed Bilal 48,129,091 44.6380
+ Syed Asim Zafar 6,469,790 6.0000
+ Amir Raza Khan 500 0.0005
+ Hibatullah Khan 500 0.0005
+ Muhammad Amin Shakir 500 0.0005
+ Amer Khan 500 0.0005
+ Muhammad Yousuf 500 0.0005
+ 54,601,381 50.6405
+ Associated Companies, undertakings and related parties - 0.0000
+ NIT and ICP 637,000 0.5908
+ Banks, Development Financial Institutions, Non Banking Financial Institutions - 0.0000
+ Insurance Companies 500 0.0005
+ Modarabas and Mutual Funds - 0.0000
+ General Public
+ a. Local 48,093,745 44.6050
+ b. Foreign - 0.0000
+ Others (to be speciﬁed)
+ Joint Stock Companies 4,476,924 4.1522
+ NCC - Pre Settlement Delivery Account 11,950 0.0110
+ 107,821,500 100.0000
+
+2.4 Shareholders holding 5% or more Shares held Percentage
+
+ Syed Ahmed Bilal 48,129,091 44.6380
+ Muhammad Ismail Ajmal 15,039,716 13.9487
+ Syed Asim Zaffar 6,469,790 6.0000
+
+
+
+
+ DIRECTORS’ REPORT 188
+----
+Statement of Financial Position
+ As at June 30, 2026
+
+ RUPEES RUPEES
+ Note 30-Jun-26 30-Jun-25
+
+
+ EQUITY AND LIABILITIES
+
+ EQUITY
+
+ Authorized share capital 6 1,200,000,000 1,200,000,000
+
+
+
+ Issued ordinary share capital 7 1,078,215,000 98,600,000
+ Shares to be issued under scheme of arrangement 8 - 76,324,000
+ Discount on issue of ordinary shares 9 (1,001,391,000) (98,100,000)
+ Reserve on merger 10 (116,045,831) (116,045,831)
+ Foreign currency translation reserve 11 (7,446,167) -
+ Share deposit money 312,104,558 -
+ Retained earnings 2,386,193,036 665,862,684
+
+ TOTAL EQUITY 2,651,629,596 626,640,853
+
+
+ LIABILITIES
+
+ NON-CURRENT LIABILITIES
+
+ Long term payables 12 1,723,616,219 -
+ Lease liabilities 13 32,471,040 -
+ Employees retirement beneﬁts 14 11,932,032 4,411,746
+
+ 1,768,019,291 4,411,746
+
+ CURRENT LIABILITIES
+
+ Trade and other payables 15 277,832,071 195,283,006
+ Short term borrowings 16 44,550,501 97,950,501
+ Accrued interest 10,996,178 4,452,803
+ Income tax payable 17 - 4,423,205
+ Current maturity of lease liabilities 13 5,597,681 -
+
+ 338,976,431 302,109,515
+
+ CONTINGENCIES AND COMMITMENTS 18
+
+ TOTAL EQUITY AND LIABILITIES 4,758,625,318 933,162,114
+
+ The annexed notes from 1 to 58 form an integral part of these ﬁnancial statements
+
+
+
+
+ CHIEF EXECUTIVE OFFICER DIRECTOR CHIEF FINANCIAL OFFICER
+
+283 iTANZ TECHNOLOGIES LIMITED | ANNUAL REPORT 2026
+----
+30-Jun-26 30-Jun-25
+ Change Deﬁned Change Deﬁned
+ in actuarial beneﬁt in actuarial beneﬁt
+ assumption obligation assumption obligation
+ RUPEES RUPEES
+
+
+ Discount rate + 1% 11,528,874 + 1% 4,172,761
+ - 1% 12,463,938 - 1% 4,722,169
+
+
+ Expected rate of increase in salary + 1% 12,471,845 + 1% 4,727,362
+ - 1% 11,511,319 - 1% 4,162,794
+
+(c) Provisions for levies and income taxes under Income Tax Ordinance, 2001 (see note 35 and 36)
+
+ The Company takes into account the current income tax law and decisions taken by appellate and other relevant legal forums
+ while estimating its provisions for income taxes, levies and tax contingencies under the Income Tax Ordinance, 2001 ['the
+ Ordinance'].
+
+ The provision for levies and current tax under the Ordinance are estimated at Rs. 16.008 million (30-Jun-25: Rs. 4.015 million)
+ and Rs. Nil (30-Jun-25: Rs. nil) respectively. The management believes that the provision for current tax and levies made in the
+ ﬁnancial statements is suﬃcient to discharge related liabilities under the Ordinance.
+
+ (Provision)/credit for deferred tax of Rs. 54.57 million (30-Jun-25: Rs. 76.63 million) has been estimated after taking into
+ account historical and future turnover and proﬁt trends and their taxability under the current tax law.
+
+2.5 Presentation currency
+
+ These ﬁnancial statements have been prepared in Pak Rupees which is the Company's functional currency. The amounts
+ reported in these ﬁnancial statements have been rounded to the nearest Rupees unless speciﬁed otherwise.
+
+2.6 Date of authorization for issue
+
+ These ﬁnancial statements have been approved by the Board of Directors of the Company and authorized for issue on July 28,
+ 2026.
+
+3 NEW AND REVISED STANDARDS, INTERPRETATIONS AND AMENDMENTS EFFECTIVE DURING THE YEAR.
+
+ The following new and revised International Financial Reporting Standards [IFRS] and International Accounting Standards
+ [IAS], interpretations of and amendments to IFRS and IAS are effective in the current period but are either not relevant to the
+ Company or their application does not have any material impact on the ﬁnancial statements of the Company other than
+ presentation and disclosures, except as stated otherwise.
+
+3.1 Lack of Exchangeability
+
+ The amendments require an entity to assess, at each reporting date, whether a currency is exchangeable into another
+ currency and, where it is not, to estimate the spot exchange rate using an observable rate or another estimation technique,
+ along with related disclosure requirements about the nature and ﬁnancial effects of any lack of exchangeability. The
+ Company transacts and holds balances in foreign currencies, including with its foreign subsidiary and related parties as
+ disclosed in notes 22 and 42. The application of these amendments does not have any material impact on the ﬁnancial
+ statements of the Company, as the Pakistani Rupee and the currencies in which the Company transacts remain exchangeable
+ as at the reporting date.
+
+3.2 Standards, amendments and interpretations to existing standards that are effective in the current year
+
+ Certain standards, amendments and interpretations to International Financial Reporting Standards (‘IFRS’) are effective for
+ accounting periods beginning on January 1, 2025, but are considered not to be relevant or to have any signiﬁcant effect on the
+ Company’s operations (although they may affect the accounting for future transactions and events) and are, therefore, not
+ detailed in these unconsolidated ﬁnancial statements.
+
+
+
+
+ UNCONSOLIDATED FINANCIAL STATEMENTS 292
+----
+18 CONTINGENCIES AND COMMITMENTS
+
+18.1 Contingencies
+
+18.1.1 Guarantees issued by banking companies on behalf of the Company outstanding as at the reporting date are as follows:
+
+ RUPEES RUPEES
+ 30-Jun-26 30-Jun-25
+
+
+ Bank guarantees 33,361,950 8,450,277
+
+
+18.2 Commitments
+
+18.2.1 Commitments under ijarah contracts
+
+ The amount of ujrah payments for ijarah ﬁnancing and the period in which these payments will become due are as follows:
+
+ RUPEES RUPEES
+ 30-Jun-26 30-Jun-25
+
+
+ Not later than one year 1,919,487 2,493,721
+ Later than one year and not later than ﬁve years 503,286 1,576,243
+ Later than ﬁve years - -
+
+ 2,422,773 4,069,964
+
+18.2.2 Commitments under incubation license
+
+ The Company has entered into an arrangement with International Center of Chemical and Biological Sciences ['ICCBS']
+ whereby ICCBS has provided the Company oﬃce space against Incubation licence fee. Incubation license fee is payable
+ monthly in advance. Commitments for payments in future periods under the incubation fee license agreement are as follows:
+
+ RUPEES RUPEES
+ 30-Jun-26 30-Jun-25
+
+ Not later than one year 586,500 957,000
+ Later than one year and not later than ﬁve years - -
+
+ 586,500 957,000
+
+
+
+
+ UNCONSOLIDATED FINANCIAL STATEMENTS 306
+----
+(c) Fair value sensitivity analysis for ﬁxed rate instruments
+
+ The Company does not account for its ﬁxed rate instruments at fair value.
+
+ 45.3.3 Price risk
+
+ Other price risk represents the risk that the fair value or future cash ﬂows of ﬁnancial instrument will ﬂuctuate because of
+ changes in market prices, other than those arising from interest rate risk or currency risk, whether those changes are caused
+ by factors speciﬁc to the individual ﬁnancial instrument or its issuer, or factors affecting all similar ﬁnancial instruments. The
+ Company is not exposed to any price risk as at the reporting date.
+
+ 46 CAPITAL MANAGEMENT
+
+ The Company's objective when managing capital is to safeguard the Company's ability to continue as going concern while
+ providing returns for shareholders and beneﬁts for other stakeholders and to maintain an optimal capital structure through
+ debt and equity balance. The Company manages its capital structure and makes adjustments to it in light of changes in
+ economic conditions. In order to maintain or adjust the capital structure, the Company may adjust the amount of dividends
+ paid to shareholders or issue of new shares. Consistent with others in industry, the Company monitors capital on the basis of
+ gearing ratio which is debt divided by total capital employed. Debt comprises short term loan from directors, sponsors, related
+ parties, other individuals and lease liabilities. Total capital employed includes total equity plus debt. The gearing ratios as at
+ the reporting date are as follows:
+
+ 30-Jun-26 30-Jun-25
+
+ ------------Rupees-----------
+
+ Total debt 82,619,222 97,950,501
+ ------------Rupees-----------
+ Total equity 2,651,629,596 626,640,853
+
+ ------------Rupees-----------
+ Total capital employed 2,734,248,818 724,591,354
+
+ %age
+ Gearing ratio 3.02 13.52
+
+
+ The Company is not subject to externally imposed capital requirements. There were no changes in the Company's approach to
+ capital management during the year.
+
+ 47 FAIR VALUE MEASUREMENTS
+
+ None of the assets and liabilities are measured at fair value.
+
+ RUPEES RUPEES
+ 30-Jun-26 30-Jun-25
+
+
+ 48 MORTGAGES AND CHARGES
+
+ Hypothecation of ﬁxed assets - -
+ Hypothecation of current assets 149,912,000 125,000,000
+
+ 49 REMUNERATION OF CHIEF EXECUTIVE, DIRECTORS AND EXECUTIVES
+
+ The aggregate amount charged to proﬁt or loss in respect of chief executive, directors and executives on account of
+ managerial remuneration, allowances and perquisites, post employment beneﬁts and the number of such directors and
+ executives is as follows:
+
+
+
+
+327 iTANZ TECHNOLOGIES LIMITED | ANNUAL REPORT 2026
+----
+51 EMPLOYEES PROVIDENT FUND TRUST
+ The Company previously operated a contributory provident fund scheme for its eligible employees, under which contributions
+ were made by both the employees and the Company, each at 8% of basic salary and cost of living allowance, where applicable,
+ every month. During the current year, the Company discontinued the provident fund scheme and replaced it with an
+ employees' gratuity scheme. In the previous year, an application for recognition of the fund under the Income Tax Ordinance,
+ 2001 was submitted to the Commissioner Inland Revenue, which remains pending as at the reporting date. Pending such
+ recognition and the operationalisation of the trust, accumulated contributions are retained by the Company and recorded as a
+ payable towards employees (see Note 15.3).
+ 52 ANNUAL SOFTWARE DEVELOPMENT CAPACITY
+ As detailed in note 1, the Company's principal activity has been amended. Resultantly, the Company is now engaged in
+ software development, subscription and support, licensing and business process outsourcing services. Unlike a
+ manufacturing entity, the Company does not operate any plant or production facility, and accordingly, installed capacity and
+ actual production, as conventionally disclosed under the Fourth Schedule to the Companies Act, 2017, are not applicable to
+ the Company's operations. As an appropriate alternative operational measure of service delivery capacity, the Company
+ discloses the total and average number of employees engaged during the year.
+
+ RUPEES RUPEES
+ 30-Jun-26 30-Jun-25
+
+ 53 SHARIAH DISCLOSURES UNDER CLAUSE VII OF PART I OF SCHEDULE IV
+ OF THE COMPANIES ACT, 2017.
+ STATEMENT OF FINANCIAL POSITION
+ Assets
+ Long term investments - Shariah 4,430,335,736 -
+
+ Short term investments - Shariah - -
+
+ Bank balances - Non - Shariah 21,284,750 25,001,439
+ Bank balances - Shariah 349,645 1,978,778
+ 21,634,395 26,980,217
+
+ Liabilities
+ Long term borrowings - -
+
+ Short term borrowings as per Islamic mode 34,550,501 40,950,501
+ Lease ﬁnancing as per Islamic mode - -
+
+ Mark-up accrued on conventional loan - Non Shariah 10,996,178 4,452,803
+
+ STATEMENT OF PROFIT OR LOSS
+ Revenue earned from Shariah business segment 758,200,205 441,520,529
+ Late payments or liquidation damages - -
+
+ Gains and dividends from Shariah compliant investments - -
+
+ Share of proﬁt of subsidiary - Shariah compliant 203,927 -
+ Proﬁts earned from Shariah compliant bank deposits, bank balances - -
+
+ Exchange gain earned from conventional currency and loan -
+
+ Exchange gain earned from shariah loan - -
+
+ Proﬁt paid on islamic mode of ﬁnancing 2,290,106 2,564,807
+ Mark-up on Islamic mode of ﬁnancing - -
+ Interest on conventional loans 17,380,314 8,997,983
+
+ Sources of detailed break-up of other income
+
+ Income from bank deposit/ balances and TDR's
+ Non - Shariah 2,161,714 -
+ Shariah compliant - -
+
+ Gain on re-measurement of Investment
+ Non - Shariah - -
+ Shariah compliant - -
+
+329 iTANZ TECHNOLOGIES LIMITED | ANNUAL REPORT 2026
+----
+RUPEES RUPEES
+ Note 30-Jun-26 30-Jun-25
+
+
+
+EQUITY AND LIABILITIES
+
+
+Authorized share capital 17 1,200,000,000 1,200,000,000
+
+
+Equity attributable to owners
+
+Issued ordinary share capital 18 1,078,215,000 98,600,000
+Shares to be issued under scheme of arrangements - 76,324,000
+Discount on issue of ordinary shares (1,001,391,000) (98,100,000)
+Reserve on merger (116,045,831) (116,045,831)
+Foreign currency translation reserve 19 (11,783,923) -
+Share deposit money 312,104,558 -
+Consolidated retained earnings 1,222,015,537 665,862,684
+
+ 1,483,114,341 626,640,853
+
+
+Non-controlling interests 4,255,856,858 -
+
+ 5,738,971,199 626,640,853
+
+
+NON-CURRENT LIABILITIES
+
+Lease liabilities 20 56,618,514 -
+Employee retirement beneﬁts 21 29,681,922 4,411,746
+
+ 86,300,436 4,411,746
+
+
+CURRENT LIABILITIES
+
+Trade and other payables 22 567,502,165 195,283,006
+Accrued interest 181,886,042 4,452,803
+Short-term borrowings 23 113,376,774 97,950,501
+Income tax payable - 4,423,205
+Current maturity of lease liabilities 20 10,593,354 -
+Current maturity of long-term borrowings 24 386,963,336 -
+
+ 1,260,321,671 302,109,515
+CONTINGENCIES AND COMMITMENTS 25
+
+TOTAL EQUITY AND LIABILITIES 7,085,593,306 933,162,114
+
+The annexed notes from 1 to 50 form an integral part of these consolidated ﬁnancial statements
+
+
+
+
+CHIEF EXECUTIVE OFFICER DIRECTOR CHIEF FINANCIAL OFFICER
+
+ CONSOLIDATED FINANCIAL STATEMENTS 342

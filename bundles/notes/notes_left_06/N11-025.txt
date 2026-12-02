@@ -1,0 +1,670 @@
+Label: N11-025
+Company: Bhanero Textile Mills Limited
+Report year (YEAR): 2026
+
+TRANSACTIONS WITH RELATED PARTIES
+ The associated undertaking and related parties comprise associated companies, directors and key management personnel. Names, basis of relationship and
+ transaction with associated undertakings and related parties, other than remuneration and benefits to key management personnel under the term of their
+ employment as disclosed in note 42 are as follow:
+
+ Name Basis of relationship Percentage of shareholding
+ Faisal Spinning Mills Limited Common directorship N/A
+ Blessed Textiles Limited Common directorship N/A
+ Bhanero Energy Limited Common directorship N/A
+ Admiral (Private) Limited Directors' close family member N/A
+ Yasmin Begum Directors' close family member 1.00%
+ Khurram Salim Director 2.06%
+ Farrukh Salim Directors' close family member 2.02%
+ Yousuf Salim Directors' close family member 1.67%
+ Saqib Salim Directors' close family member 1.71%
+ Amna Khurram Directors' close family member 2.44%
+ Muhammad Umer Directors' close family member 0.02%
+ Yahyaa Farrukh Directors' close family member 2.44%
+ Saba Yousaf Director 2.72%
+ Saba Saqib Directors' close family member 2.76%
+ Samia Bilal Directors' close family member 11.06%
+ June 30, 2026 June 30, 2025
+ Nature of relationship Nature of transactions Rupees Rupees
+ Associated undertaking Sales of fabric 529,511,497 241,003,082
+ Sales of Cotton 22,484,084 64,586,798
+ Sales of yarn 1,081,523,011 753,478,968
+ Purchase of yarn 431,980,426 547,587,905
+ Purchase of cotton 23,203,508 14,900,199
+ Purchase of fabric 59,999,366 138,106,391
+ Services received 618,000 618,000
+ Electricity purchased 1,613,088 10,387,053
+ Loan received from directors and sponsors - 2,500,000
+
+
+
+
+ Items pertaining to 5(A)(ii) of the notice for board authorization to approve related party transactions
+ that will be conducted during the period July 1, 2026 to June 30, 2027.
+
+ The Company shall be entering into transactions with its related parties during the year ending June
+ 30, 2027 on an arm’s length basis as per the approved policy with respect to ‘transactions with related
+ parties’ in the normal course of business activity. Since, there has been common directorship in the
+ related party transactions, the Board seeks member’s consent to approve such transactions with the
+ related parties from time-to-time on case to case basis for the fiscal year ending June 30, 2027 and
+ such transactions shall be deemed to be approved by the shareholders. The nature and scope of such
+ related party transactions is explained above and these transactions shall be placed before the
+ shareholders in the next AGM for their formal approval/ratification.
+
+
+
+
+Annual Report 2026 Bhanero Textile Mills Ltd 10
+----
+The basic and diluted EPS is PKR 230.28 during the current year ending June 30, 2026 as compared to
+corresponding year 2025 where basic and diluted EPS was PKR 37.56.
+
+The BVS of share is PKR 3,837.90 (Year 2025: PKR 3,604.83) during the current year ending June 30, 2026.
+
+
+ EPS & BV
+ BV EPS
+ 3,837.90
+
+
+
+
+ 3,700.97
+ 3,604.83
+
+
+
+
+ 3572.26
+
+
+
+
+ 3,166.82
+
+
+
+
+ 2,254.35
+ 919.38
+
+
+
+
+ 616.90
+ 520.06
+ 230.28
+
+
+
+
+ -43.36
+ 37.56
+
+
+
+
+ 2026 2025 2024 2023 2022 2021
+
+
+
+Working Capital Management
+
+The company has implemented a vigilant monitoring framework for an effective working capital
+management to efficiently utilize its short-term resources, maintain liquidity and generate sustainable
+returns, thereby enhancing shareholder value.
+
+The repayments amounting to PKR 719.587 million and PKR 939.525 million on account of long-term loans
+and debt servicing respectively have been made during the year ended June 30, 2026. The Company's
+short-term liquidity position improved during the year, with the current ratio increasing to 1.88 as in June
+2026 compared to 1.50 in June 2025. This improvement reflects the Company's strengthened working
+capital position and its continued ability to comfortably meet short-term obligations through its current
+assets.
+
+Capital Structure
+
+The Company adopts a balanced approach to debt and equity financing, ensuring adequate funding for
+operations and future growth opportunities. This strategy promotes financial stability, prudent risk
+management and sustainable value creation for shareholders.
+
+The shareholder equity at PKR 11,670.920 million during the current fiscal year ending June 30, 2026
+(2025: PKR 10,962.155 million) reflecting the company’s financial firmness and commitment to long-term
+stability.
+
+
+
+
+Annual Report 2026 Bhanero Textile Mills Ltd 18
+----
+Bhanero Textile Mills Limited
+
+Statement of Financial Position
+As at June 30, 2026
+
+ June 30, 2026 June 30, 2025 June 30, 2026 June 30, 2025
+EQUITY AND LIABILITIES Note Rupees Rupees ASSETS Note Rupees Rupees
+SHARE CAPITAL AND RESERVES NON CURRENT ASSETS
+
+Authorized capital Property, plant and equipment 19 8,671,549,537 8,857,084,233
+6,000,000 (2025: 6,000,000) ordinary shares
+of Rs.10 each 60,000,000 60,000,000
+ Long term deposits 20 51,436,392 65,237,929
+Issued, subscribed and paid up capital 5 30,409,640 30,409,640 8,722,985,929 8,922,322,162
+Reserves 6 9,108,598,461 9,108,598,461
+Loan from directors and sponsors 7 183,118,200 183,118,200
+Unappropriated profit 2,348,793,594 1,640,029,176
+ 11,670,919,895 10,962,155,477
+
+NON CURRENT LIABILITIES
+Long term financing - secured 8 3,001,008,680 2,988,011,357 CURRENT ASSETS
+Long term payables 9 363,043,266 - Stores, spares and loose tools 21 307,115,633 284,877,976
+Staff retirement benefits 10 441,726,819 413,323,013 Stock in trade 22 8,083,926,796 12,016,094,917
+Deferred taxation 11 46,776,238 - Trade debts 23 3,804,384,930 3,635,024,902
+Deferred government grant 12 407,068,247 558,708,185 Loans and advances 24 34,945,848 79,291,143
+ 4,259,623,250 3,960,042,555 Trade deposits and prepayments 25 27,671,092 901,656,182
+CURRENT LIABILITIES Other receivables 26 215,050,150 67,621,057
+Trade and other payables 13 2,517,246,340 3,117,714,669 Short term investment 27 389,501,100 -
+Unclaimed dividend 14 1,831,650 1,831,650 Advance income tax 28 783,961,315 450,212,786
+Accrued markup / interest 15 123,763,711 82,354,892 Sales tax refundable 29 807,887,723 396,074,692
+Short term borrowings - secured 16 4,377,044,433 7,908,084,420 Bank balances 30 907,540,440 171,836,812
+Current portion of long term financing 17 1,134,541,677 892,828,966 15,361,985,027 18,002,690,467
+ 8,154,427,811 12,002,814,597
+
+CONTINGENCIES AND COMMITMENTS 18
+
+
+TOTAL EQUITY AND LIABILITIES 24,084,970,956 26,925,012,629 TOTAL ASSETS 24,084,970,956 26,925,012,629
+
+The annexed notes from 1 to 54 form an integral part of these financial statements.
+
+
+
+
+CHIEF EXECUTIVE DIRECTOR CHIEF FINANCIAL OFFICER
+ Annual Report 2026 Bhanero Textile Mills Ltd 39
+----
+Bhanero Textile Mills Limited
+ Notes to the Financial Statements
+ For The Year Ended June 30, 2026
+
+
+ 11.1 Deferred taxation
+ Deferred tax liability / (assets) arising in respect of:
+ 2026
+
+ Recognized in other
+ As at Recognized in As at
+ comprehensive
+ July 01 2025 profit or loss June 30, 2026
+ income
+ Rupees
+ Taxable temporary differences
+ Accelerated tax depreciation on owned assets - 57,524,368 - 57,524,368
+ Long term payable - 5,648,758 - 5,648,758
+ - 63,173,126 - 63,173,126
+ Deductible temporary differences
+ Provision for employee benefit - (7,892,952) 151,533 (7,741,419)
+ Provision for doubtful debts and advances - (1,173,955) - (1,173,955)
+ Unused tax losses and others - (7,481,514) - (7,481,514)
+ - (16,548,421) 151,533 (16,396,888)
+ - 46,624,705 151,533 46,776,238
+
+ 2025
+
+ Recognized in other
+ As at Recognized in As at
+ comprehensive
+ July 01 2024 profit or loss June 30, 2025
+ income
+ Rupees
+ Taxable temporary differences
+ Accelerated tax depreciation on owned assets - - - -
+ - - - -
+ Deductible temporary differences
+ Provision for employee benefit - - - -
+ Provision for doubtful debts and advances - - - -
+ - - - -
+ - - - -
+ 12 DEFERRED GOVERNMENT GRANT June 30, 2026 June 30, 2025
+ Note Rupees Rupees
+ Deferred Government grant 12.1 407,068,247 558,708,185
+ 407,068,247 558,708,185
+ June 30, 2026 June 30, 2025
+ 12.1 Deferred Revenue - Government Grant Note Rupees Rupees
+ Balance at beginning of year 731,949,936 924,836,706
+ Amortization during the year (173,674,508) (192,886,770)
+ 558,275,428 731,949,936
+ Less: current portion (151,207,181) (173,241,751)
+ Balance at the end of the year 407,068,247 558,708,185
+ 12.1.1 The Company had availed long term financing from Faysal Bank Limited and National Bank of Pakistan under "SBP Temporary Economic Refinance Facility"
+ for additions of new plant & machinery. The facility carries mark-up at State Bank of Pakistan (SBP) rate 1% plus bank’s spread ranging from 0.60% per
+ annum to 1.25% per annum starting from the date of disbursement and are payable in arrears on quarterly basis. The loans have been measured at its fair
+ value in accordance with IFRS 9 (Financial Instruments) using market rates at SBP approval dates of each tranche. The difference between fair value of
+ loan and loan proceeds has been recognized as deferred grant as per requirements of IAS 20 (Accounting for Government Grants and Disclosure of
+ Government Assistance) and as per selected opinion issued in November 2020 by the Institute of Chartered Accountants of Pakistan.
+
+ 13 TRADE AND OTHER PAYABLES
+ Creditors 1,550,449,324 1,452,560,522
+ Contract liabilities 13.1 12,684,797 10,326,010
+ Road Infrastructure cess payable 13.2 9,320,057 854,841,507
+ Gas Infrastructure cess payable 13.3 60,396,490 60,396,490
+ Accrued liabilities 705,227,591 652,019,483
+ Workers' Profit Participation Fund 13.4 62,489,535 23,042,222
+ Workers Welfare Fund 13.5 7,502,683 -
+ Others 109,175,863 64,528,435
+ 2,517,246,340 3,117,714,669
+
+ 13.1 Advance received from customer is recognised as revenue when the performance obligation in accordance with the policy is satisfied. Revenue for an
+ amount of Rs. 7.63 million (2025: Rs. 24.67 million) has been recognised in current year in respect of advances from customers at the beginning of period.
+
+
+
+
+Annual Report 2026 Bhanero Textile Mills Ltd 55
+----
+Bhanero Textile Mills Limited
+ Notes to the Financial Statements
+ For The Year Ended June 30, 2026
+ 17 CURRENT PORTION OF LONG TERM FINANCING
+ From financial institutions
+ Long-term financing 8 836,471,112 719,587,215
+ Deferred government grant 12.1 151,207,181 173,241,751
+ others
+ Infrastructure Cess - ETO 9.1 146,863,384 -
+ 1,134,541,677 892,828,966
+ 18 CONTINGENCIES AND COMMITMENTS
+ Contingencies
+ 18.1 Various banking companies have issued guarantees on behalf of the Company and discounted receivables of the Company as detailed below:
+ Bills discounted 3,460,338,955 2,903,624,332
+ Bank guarantees 581,353,162 1,469,447,817
+ 18.2 The Company has issued post dated cheques amounting to Rs. 3,921.55 million (2025: Rs. 3,169.31 million) in favour of Collector of Customs in lieu of
+ custom levies and SSG levies against various statutory notifications. The post dated cheques furnished by the company are likely to be released after the
+ fulfilment of term of related SROs.
+
+ 18.3 The Government has levied Super Tax on high earning persons, which was levied by the Government for the tax year 2022 in addition to corporate tax
+ rate of 29%. The Company together with other parties challenged it for tax year 2022 in the Sindh High Court who decided the matter in favour of the
+ petitioners ultra vires to the Constitution of Pakistan.
+
+ The FBR challenged the said decision before the Supreme Court of Pakistan who, vide interim order dated February 2023, directed that the taxpayers shall
+ pay super tax to Nazir on the direction of Sindh high court. The Company, complying with the directions, provided security of 100% super tax to the Nazir
+ of High Court. 40% of which was encashed and deposited with the FBR. During the year 2026, the Federal Constitutional Court decided the matter in
+ favour of FBR and against the Company. Accordingly, the Company has recognized the provision for super tax in its financial statements. However, the
+ Company has filed a review petition against the said decision, which is currently pending adjudication.
+
+ 18.4 The Company, along with other textile mills, is a respondent in C.P.L.A. No. 1017/2025 filed in the Supreme Court of Pakistan by the Federation of
+ Pakistan against the judgment dated 3 February 2025, whereby the increase in natural gas tariffs for industrial consumers notified by OGRA through
+ S.R.O. No. (1)/2016 was declared invalid.
+ As the matter is pending adjudication before the Federal Constitutional Court Pakistan, the ultimate outcome cannot presently be determined. However,
+ based on the opinion of the Company’s legal advisor, management believes that the case is likely to be decided in favour of the Company. Accordingly, no
+ provision has been made in these financial statements.
+
+ 18.5 The Company, along with other petitioners, has challenged before the Lahore High Court the retrospective determination and recovery of RLNG/gas tariff
+ arrears for the respective periods under W.P. No. 1073 of 2026 (April 2015 to June 2022) and W.P. No. 21088 of 2026 (July 2022 to March 2024). The
+ Company contends that the retrospective recovery is not supported by law. On January 12, 2026 and April 09, 2026, respectively, the Court suspended
+ the impugned notifications and directed SNGPL to issue revised bills excluding the disputed amounts, against post-dated cheques provided by the
+ Company. The matters remain pending before the Court.
+
+ 18.6 The Company is contesting a demand for customs duty and taxes of Rs. 22.965 million, together with a penalty of Rs. 0.500 million, raised by the Customs
+ authorities under Order-in-Original Nos. 486 to 510 of 2020–2021 dated November 11, 2020, in respect of alleged short payment of duties and taxes on
+ imported cotton consignments. The Company has filed Appeal No. K-1881/2020 before the Customs Appellate Tribunal, Karachi, and Constitutional
+ Petition No. D-6393 of 2020 before the High Court of Sindh. Through an interim order dated December 14, 2020, the High Court restrained the authorities
+ from taking coercive measures against the Company. The matter remains pending adjudication.
+
+ Commitments
+ 18.7 Letter of credit (for store, raw material and fixed assets) 4,095,444,804 1,705,489,514
+ Commitments for capital expenditure - 49,500,499
+ 18.8 The Company has entered into Ijarah arrangements for vehicles with Meezan Bank Limited. These arrangements have been made for the period of five
+ years. Such arrangements carry Bench Mark Rate of 0.5% per annum over the 3 Month KIBOR. The rate would be fixed for the first three months on the
+ last working day before the first disbursement date and subsequently on each last working day immediately preceding the beginning of next three
+ months. Lease rentals shall be revised in accordance with the change in KIBOR to appropriately reflect the Bench Mark. Future Ijarah payments due under
+ these arrangements at the period end are as follows:
+
+ Not later than one year 60,519,536 99,787,632
+ Later than one year & not later than five years 90,254,638 166,011,895
+ Later than five years - -
+ 150,774,174 265,799,527
+ 19 PROPERTY, PLANT AND EQUIPMENT
+ Operating fixed assets 19.1 8,671,549,537 8,457,907,078
+ Capital work in progress 19.6 - 399,177,155
+ 8,671,549,537 8,857,084,233
+
+
+
+
+Annual Report 2026 Bhanero Textile Mills Ltd 57
+----
+Bhanero Textile Mills Limited
+ Notes to the Financial Statements
+ For The Year Ended June 30, 2026
+ 42 CHANGES FROM FINANCING CASH FLOWS
+ June 30, 2026
+ Long term Short term Unclaimed
+ finances borrowings Dividend
+ Rupees Rupees Rupees
+ As at beginning of the year 3,707,598,572 7,908,084,420 1,831,650
+ Long term finances obtained 675,793,893 - -
+ Repayment of long term finances (719,587,181) - -
+ Loan accretion 173,674,508 - -
+ Net increase in short term borrowings - (3,531,039,987) -
+ Dividend declared - - -
+ Dividend paid - - -
+ As at end of the year 3,837,479,792 4,377,044,433 1,831,650
+ June 30, 2025
+ Long term Short term Unclaimed
+ finances borrowings Dividend
+ Rupees Rupees Rupees
+ As at beginning of the year 3,968,313,081 7,770,606,030 1,831,650
+ Long term finances obtained 214,644,000 - -
+ Repayment of long term finances (668,245,279) - -
+ Loan accretion 192,886,770 - -
+ Net decrease in short term borrowings - 137,478,390 -
+ Dividend declared - - -
+ Dividend paid - - -
+ As at end of the year 3,707,598,572 7,908,084,420 1,831,650
+ 43 REMUNERATION OF CHIEF EXECUTIVE, DIRECTOR AND EXECUTIVES
+ Chief Executive Director Executives Chief Executive Director Executives
+ 2026 2026 2026 2025 2025 2025
+ Rupees Rupees
+ Rupees Rupees Rupees Rupees Rupees
+ Remuneration 9,600,000 12,000,000 98,005,968 9,600,000 12,000,000 80,295,000
+ Perquisites - - 15,738,910 - - 14,990,722
+ Post employment benefits - - 12,371,169 - - 10,944,337
+ 9,600,000 12,000,000 126,116,047 9,600,000 12,000,000 106,230,059
+ Number of persons 1 1 34 1 1 27
+
+ 43.1 In addition the Chief Executive, directors and executives are provided with free use of Company maintained cars and telephone for business use.
+ 43.2 No remuneration to non executive directors has been paid.
+
+
+
+
+Annual Report 2026 Bhanero Textile Mills Ltd 67
+----
+Bhanero Textile Mills Limited
+ Notes to the Financial Statements
+ For The Year Ended June 30, 2026
+ 45 FINANCIAL INSTRUMENTS AND RELATED DISCLOSURES
+ Fair value of financial instruments
+ Fair value is the amount for which an asset could be exchanged, or a liability settled between knowledgeable willing parties in an arms length transaction. As at June 30,
+ 2026 the net fair value of all financial instruments has been based on the valuation methodology outlined below;
+ Long-term deposits
+ Long term deposits does not carry any rate of return. The fair value of it has been taken at book value as it is not considered materially different and readily exchangeable.
+
+
+ Non-current liabilities
+ For all non-current liabilities the fair values have been taken at book values as these are not considered materially different based on the current market rates of return and
+ reprising profiles of similar non-current liabilities.
+ Other financial instruments
+ The fair values of all other financial instruments are considered to approximate their book values as they are short term in nature.
+ The analysis of yield / mark-up rate risk is as under:
+ 2026
+ Interest / Markup bearing Non Interest / Markup bearing
+ Maturity Maturity Maturity Maturity Effective
+ Upto After Subtotal Upto After Subtotal Total Interest
+ One year One year One year One year Rate
+ Rupees Rupees Rupees Rupees Rupees Rupees Rupees %
+ Financial assets
+ Trade debts - - - 3,804,384,930 - 3,804,384,930 3,804,384,930
+ Loans and advances - - - 10,953,703 - 10,953,703 10,953,703
+ Trade deposits & prepayments 8,850,207 - 8,850,207 18,820,885 - 18,820,885 27,671,092 8.75 to 10
+ Short term investments 375,000,000 - 375,000,000 14,501,100 - 14,501,100 389,501,100 KIBOR + 2
+ Other receivables - - - 215,050,150 - 215,050,150 215,050,150
+ Bank balances - - - 907,540,440 - 907,540,440 907,540,440
+ Long term deposits - - - - 51,436,392 51,436,392 51,436,392
+ 383,850,207 - 383,850,207 4,971,251,208 51,436,392 5,022,687,600 5,406,537,807
+ Financial liabilities
+ 0.75 to 6 and
+ Long-term financing 836,471,112 3,001,008,680 3,837,479,792 - - - 3,837,479,792 KIBOR + 0.4 to 1.5
+ Trade Creditors - - - 1,550,449,324 - 1,550,449,324 1,550,449,324
+ Accrued liabilities - - - 705,227,591 - 705,227,591 705,227,591
+ Unclaimed dividend - - - 1,831,650 - 1,831,650 1,831,650
+ Other payables 62,489,535 - 62,489,535 109,175,863 - 109,175,863 171,665,398
+ Accrued mark-up / interest - - - 123,763,711 - 123,763,711 123,763,711
+ 3.50 to 4.75 and
+ KIBOR + 0.05 to
+ Short-term borrowings 4,377,044,433 - 4,377,044,433 - - - 4,377,044,433 KIBOR + 1
+ 5,276,005,080 3,001,008,680 8,277,013,760 2,490,448,139 - 2,490,448,139 10,767,461,899
+ On Statement of financial
+ statement Gap (4,892,154,873) (3,001,008,680) (7,893,163,553) 2,480,803,069 51,436,392 2,532,239,461 (5,360,924,092)
+ Contingencies and commitments
+ Post dated cheques 3,921,549,775
+ Bill discounted 3,460,338,955
+ Bank guarantees 581,353,162
+ Letters of credit 4,095,444,804
+ 2025
+ Interest / Markup bearing Non Interest / Markup bearing
+ Maturity Maturity Maturity Maturity Effective
+ Upto After Subtotal Upto After Subtotal Total Interest
+ One year One year One year One year Rate
+ Rupees Rupees Rupees Rupees Rupees Rupees Rupees %
+ Financial assets
+ Trade debts - - - 3,635,024,902 - 3,635,024,902 3,635,024,902
+ Loans and advances - - - 8,083,235 - 8,083,235 8,083,235
+ Trade deposits & prepayments 896,944,861 - 896,944,861 - - - 896,944,861 9.9 to 19
+ Other receivables - - - 67,621,057 - 67,621,057 67,621,057
+ Bank balances - - - 171,836,812 - 171,836,812 171,836,812
+ Long-term deposits - - - - 65,237,929 65,237,929 65,237,929
+ 896,944,861 - 896,944,861 3,882,566,006 65,237,929 3,947,803,935 4,844,748,796
+ Financial liabilities
+ 0.75 to 6 and
+ Long-term financing 719,587,215 2,988,011,357 3,707,598,572 - - - 3,707,598,572 KIBOR + 0.4 to 1.5
+ Trade Creditors - - - 1,452,560,522 - 1,452,560,522 1,452,560,522
+ Accrued liabilities - - - 652,019,483 - 652,019,483 652,019,483
+ Unclaimed dividend - - - 1,831,650 - 1,831,650 1,831,650
+ Other payables 23,042,222 - 23,042,222 64,528,435 - 64,528,435 87,570,657
+ Accrued mark-up / interest - - - 82,354,892 - 82,354,892 82,354,892
+ 5.75 to 6.75 and
+ KIBOR - 2.17 to
+ Short-term borrowings 7,908,084,420 - 7,908,084,420 - - - 7,908,084,420 KIBOR + 2
+ 8,650,713,857 2,988,011,357 11,638,725,214 2,253,294,982 - 2,253,294,982 13,892,020,196
+ On Statement of financial
+ statement Gap (7,753,768,996) (2,988,011,357) (10,741,780,353) 1,629,271,024 65,237,929 1,694,508,953 (9,047,271,400)
+ Contingencies and commitments
+ Post dated cheques 3,169,305,780
+ Bill discounted 2,903,624,332
+ Bank guarantees 1,469,447,817
+ Letters of credit 1,705,489,514
+
+
+
+
+Annual Report 2026 Bhanero Textile Mills Ltd 71
+----
+Bhanero Textile Mills Limited
+ Notes to the Financial Statements
+ For The Year Ended June 30, 2026
+
+
+ 48 Capital Management
+ The Company's policy is to maintain a strong capital base so as to maintain investor, creditor and market confidence and to sustain future development of the
+ business. The Board of Directors monitors the return on capital and level of dividends to ordinary shareholders. The Company seeks to keep a balance between the
+ higher return that might be possible with higher level of borrowings and the advantages and security afforded by a sound capital position. The Company monitors
+ capital using the gearing ratio which is debt divided by total capital employed. Debt comprises long term finances including current maturity. Total capital employed
+ includes total equity as shown in the statement of financial position plus debt. The Company's strategy is to maintain an optimal capital structure in order to
+ minimize cost of capital. Gearing ratio of the Company as at the reporting date is as follows:
+
+ Total debt 4,395,755,220 3,880,840,323
+ Total equity 11,670,919,895 10,962,155,477
+ 16,066,675,115 14,842,995,800
+
+ Gearing 27.36% 26.15%
+ There were no changes in the Company's approach to capital management during the year. The Company is not subject to externally imposed capital requirements,
+ except those, related to maintenance of debt covenants, commonly imposed by the providers of debt finance.
+ 49 Fair Value Measurements
+ 49.1 Financial Instruments
+ The Company has short-term investments measured at fair value as at the reporting date. The fair value of these investments is determined based on quoted
+ market prices. Other than these, the management considers that the carrying amounts of all other financial instruments approximate their fair values.
+ 49.2 Assets and liabilities other than financial instruments.
+ None of the assets and liabilities other than certain financial instruments are measured at fair value.
+
+ 50 PLANT CAPACITY AND ACTUAL PRODUCTION June 30, 2026 June 30, 2025
+ Spinning & Weaving
+ Number of spindles installed 99,696 99,696
+ Number of looms installed 162 162
+ Installed capacity of yarn converted in 20/1 (kgs.) 36,059,042 36,059,042
+ Actual production of yarn (Kgs.) 27,569,468 27,214,319
+ Installed capacity of fabric based on 50 picks- meters 35,351,345 35,351,345
+ Actual production of fabric- meters 23,281,695 24,200,352
+
+ It is difficult to precisely describe production capacity and the resultant production converted into base count in the textile industry since it fluctuates widely
+ depending on various factors such as count of yarn spun, raw materials used, spindles speed and twist etc. It would also vary accordingly to pattern of production
+ adopted in a particular year.
+
+ 51 NUMBER OF EMPLOYEES
+ As at the reporting date 1,660 1,625
+
+ Average for the year 1,655 1,629
+ 52 DATE OF AUTHORIZATION FOR ISSUE
+ These financial statements have been approved by the Board of Directors of the Company and authorized for issue on September 29, 2026.
+ 53 CORRESPONDING FIGURES
+ Corresponding figures have been re-arranged where necessary to facilitate comparison.
+ 54 GENERAL
+ The figures have been rounded off to the nearest Rupee.
+
+
+
+
+ CHIEF EXECUTIVE DIRECTOR CHIEF FINANCIAL OFFICER
+
+
+
+
+Annual Report 2026 Bhanero Textile Mills Ltd 77
+----
+Bhanero Textile Mills Limited
+Historical Data for the Year Ended June 30, 2026
+ Year-Wise Operating Data
+ 2026 2025 2024 2023 2022 2021
+
+Spinning Unit
+
+Spindle installed 99,696 99,696 99,696 99,696 80,112 80,112
+Spindles worked 99,696 99,696 99,696 99,696 80,112 80,112
+Installed capacity after conversion into 20/s count - Kg 36,059,042 36,059,042 36,059,042 22,185,705 14,810,385 14,810,385
+Actual production - Kg 27,569,468 27,214,319 26,188,158 13,426,536 13,001,202 12,223,351
+
+
+Weaving Unit
+
+Air jet looms installed 162 162 162 162 162 162
+Air jet looms worked 162 162 162 162 162 162
+Installed capacity after conversion into 50 picks - Meter 35,351,345 35,351,345 35,351,345 34,016,175 34,016,175 26,566,890
+Actual production - Meter 23,281,695 24,200,352 22,709,366 22,335,314 24,019,600 21,117,435
+
+
+ Year-Wise Financial Data
+ 2026 2025 2024 2023 2022 2021
+ Rupees in Thousands
+
+Profit and loss account
+ Turnover (Net) 33,721,522 32,907,547 33,057,245 18,545,108 17,252,509 12,158,113
+ Gross profit 2,972,355 2,588,140 3,033,812 2,990,228 4,074,380 2,731,698
+ Operating profit 1,742,891 1,272,230 1,677,967 2,289,771 3,321,097 2,243,984
+ Financial expenses 980,934 1,160,308 1,866,240 745,266 137,883 83,005
+ Profit/(Loss) before tax 761,958 111,922 (188,273) 1,544,505 3,183,214 2,160,979
+ Profit/(Loss) after tax 700,269 114,229 (131,761) 1,581,480 2,758,155 1,850,706
+ Cash dividend - - - 106,434 214,500 214,500
+
+Balance Sheet
+ Share Capital 30,410 30,410 30,410 30,000 30,000 30,000
+ Reserves 9,108,598 9,108,598 9,108,598 9,109,008 8,000,000 6,300,000
+ Shareholder equity 11,670,920 10,962,155 10,863,114 11,102,912 9,500,474 6,763,064
+ Long term loans 3,001,009 2,988,011 3,300,068 3,602,309 2,816,944 1,077,029
+ Short term loan 4,377,044 7,908,084 7,770,606 7,321,871 - -
+ Current liabilities 8,154,428 12,002,815 11,427,658 10,318,683 2,308,655 1,082,598
+ Current portion of long term loans 1,134,542 892,829 861,132 664,200 336,848 212,470
+ Operating Fixed assets 8,671,550 8,457,907 8,755,049 8,855,092 4,607,486 2,911,960
+ Current assets 15,361,985 18,002,690 17,548,239 17,009,355 8,726,406 6,372,300
+
+
+
+
+ Annual Report 2026 Bhanero Textile Mills Ltd 115
+----
+DETAIL OF PATTERN OF SHAREHOLDING
+AS AT JUNE 30, 2026
+INFORMATION REQUIRED UNDER THE CODE OF CORPORATE GOVERNANCE
+ NUMBER OF
+SR # CATEGORIES OF SHAREHOLDERS PERCENTAGE
+ SHARES HELD
+ 1 ASSOCIATED COMPANIES UNDERTAKINGS AND RELATED PARTIES
+ ADMIRAL (PVT) LTD 16.46 500,600
+ MR. MOHAMMAD SHAKEEL 0.73 22,227
+ MR. ADIL SHAKEEL 4.92 149,487
+ MR. ALI BILAL 2.00 60,745
+ MR. FARRUKH SALEEM 2.02 61,431
+ MR. SAQIB SALEEM 1.71 52,020
+ MR. MUHAMMAD QASIM 8.65 263,181
+ MR. FAISAL SHAKEEL 4.94 150,237
+ MR. ABDULLAH BILAL 2.03 61,758
+ MR. YAHYAA FURRUKH 2.44 74,182
+ MR. MOHAMMAD UMAR 0.02 520
+ MRS. NAZLI BEGUM 4.21 127,960
+ MRS. SABA SAQIB 2.76 83,891
+ MRS. SUMBUL QASIM 0.23 6,868
+ MRS. MARIUM ADIL 0.04 1,208
+ DIRECTORS, CHIEF EXECUTIVE AND THEIR SPOUSE AND MINOR
+ 2
+ CHILDREN
+ MR. MUHAMMAD SALEEM 0.73 22,048
+ MR. MUHAMMAD SHAHEEN 1.46 44,475
+ MR. HAMZA SHAKEEL 4.94 150,147
+ MR. KHURRAM SALEEM 2.06 62,666
+ MR. YOUSUF SALEEM 1.67 50,674
+ MR. BILAL SHARIF 2.49 75,689
+ MR. MUHAMMAD AMIN 3.18 96,808
+ MR. MUSTAFA TANVIR 0.02 500
+ MR. ASIF ELAHI 0.02 500
+ MR. TAUQEER AHMED SHEIKH 0.02 500
+ MRS. YASMIN BEGUM 1.00 30,410
+ MRS. SEEMA BEGUM 0.51 15,542
+ MRS. AMNA KHURRAM 2.44 74,247
+ MRS. SAMIA BILAL 11.06 336,228
+ MRS. FATIMA AMIN 5.70 173,245
+ MRS. SABA YOUSUF 2.72 82,700
+ MASTER AZAAN BILAL 2.00 60,746
+
+ BANKS DEVELOPMENT FINANCIAL INSTITUTIONS, NON BANKING
+ 3 0.000 -
+ FINANCIAL INSTITUTIONS AND INSURANCE COMPANIES
+
+
+
+
+ Annual Report 2026 Bhanero Textile Mills Ltd 118
+----
+BHANERO TEXTILE MILLS LIMITED
+PATTERN OF SHAREHOLDING
+AS AT JUNE 30, 2026
+
+ NUMBERS OF SHARE HOLDING
+ TOTAL SHARES HELD Percentage
+ SHAREHOLDERS FROM TO
+
+ 429 1 100 8,811 0.29
+ 45 101 500 13,653 0.45
+ 20 501 1000 16,740 0.55
+ 28 1001 5000 62,472 2.05
+ 3 5001 10000 22,962 0.76
+ 2 15001 20000 33,868 1.11
+ 2 20001 25000 43,984 1.45
+ 1 25001 30000 29,872 0.98
+ 1 40001 45000 42,780 1.41
+ 3 50001 55000 153,164 5.04
+ 3 55001 60000 176,142 5.79
+ 2 60001 65000 121,100 3.98
+ 3 70001 75000 220,400 7.25
+ 2 80001 85000 165,600 5.45
+ 1 90001 95000 94,622 3.11
+ 1 125001 130000 125,579 4.13
+ 3 145001 150000 442,904 14.56
+ 1 170001 175000 170,400 5.60
+ 1 260001 265000 261,028 8.58
+ 1 330001 335000 334,283 10.99
+ 1 500001 505000 500,600 16.46
+ 553 3,040,964 100.00
+ * Note: The slabs representing nil holding have been omitted.
+
+
+
+
+ Annual Report 2026 Bhanero Textile Mills Ltd 120

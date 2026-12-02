@@ -1,0 +1,852 @@
+Label: N05-011
+Company: Stylers International Limited
+Report year (YEAR): 2026
+
+GOVERNANCE 11
+
+
+
+
+CHAIRMAN’S
+MESSAGE
+
+ Alhamdulillah, the Company delivered satisfactory
+
+ operational and ﬁnancial performance, supported by prudent
+
+ cost management, operational efﬁciencies, customer-focused
+
+ strategies, and an expanded export footprint. The ramp-up of
+
+ the Sunshine Manufacturing Facility increased operational
+
+ capacity by 5,000 pieces per day, representing approximately
+
+ 14% growth and bringing the facility to around 75% of its
+
+ Phase-I planned capacity.
+
+
+
+ The higher depreciation and ﬁxed manufacturing costs
+It is my privilege to present the Chairman’s Review of Stylers
+ associated with the expansion affected margins during the
+International Limited (“SIL” or the “Company”) for the
+ initial ramp-up phase. Management expects the incremental
+ﬁnancial year ended June 30, 2026.
+ cost burden to be progressively absorbed through higher
+
+ capacity utilization, improved operating leverage, and a
+SIL strengthened its position as a leading textile exporter
+ favorable customer and product mix.
+through operational excellence and a sustained focus on
+
+
+ SUSTAINABILITY &
+long-term value creation. During the year, the Company
+
+progressed its investment in the expansion of the Sunshine
+
+Manufacturing Facility, enhancing production capacity to RESPONSIBLE
+support future customer demand. The Company also
+
+obtained its Shariah-compliant certiﬁcate from the Securities
+ MANUFACTURING
+and Exchange Commission of Pakistan (“SECP”), reafﬁrming
+ Sustainability and responsible business practices remain
+its commitment to conducting business in accordance with
+ integral to SIL’s core values and long-term strategy. The
+Shariah principles as an important element of its core values.
+ Company continued initiatives covering energy efﬁciency,
+
+
+ OPERATIONAL renewable energy, water conservation, groundwater
+
+
+ PERFORMANCE &
+ recharge, resource optimization, and waste reduction. ESG
+
+ considerations continue to be integrated into the Company’s
+
+ STRATEGIC operations and decision-making. Sustainability-related
+
+ GROWTH disclosures have also been incorporated in the Annual Report
+
+ in accordance with the applicable requirements of IFRS
+
+ Sustainability Disclosure Standards, IFRS S1 and IFRS S2.
+----
+GOVERNANCE 18
+
+
+
+GROWTH AND function, appointed by the Board, reviews the control
+
+
+EXPANSION
+ environment regularly. The Audit Committee reviews
+
+ internal-control reports quarterly in accordance with its
+
+ terms of reference.
+During the Year, a key milestone was the successful ramp-up
+
+of the Sunshine Manufacturing Facility, which increased
+ PATTERN OF
+ SHAREHOLDING
+production capacity by 5,000 pieces per day, approximately
+
+14%, and brought the facility to around 75% of its Phase-I
+
+planned capacity. This expansion strengthens the Company’s
+ A statement showing the pattern of shareholding as at June
+ability to meet customer demand while supporting
+ 30, 2026, prepared in accordance with applicable reporting
+sustainable growth and improved operating efﬁciency.
+ requirements, forms part of the Annual Report.
+
+During the year, the Company further strengthened its
+
+renewable energy initiatives by adding 564 kW of solar DIRECTORS’
+generation capacity, contributing to improved energy REMUNERATION
+efﬁciency and reduced reliance on conventional energy
+
+sources.
+ The Board has approved a formal Directors’ Remuneration
+
+ Policy. Key features are:
+
+STATEMENT OF
+COMPLIANCE WITH Non-executive directors (including independent
+
+
+THE CODE OF directors) will not receive any ﬁxed or performance-related
+
+
+
+CORPORATE
+ remuneration other than meeting fees for attendance at
+
+ Board and Committee meetings and are entitled to expense
+
+GOVERNANCE (CCG) reimbursement to attend Board and Committee meetings.
+
+
+The Company strictly adheres to the principles of Corporate The Remuneration Policy will be reviewed periodically
+Governance mandated by SECP and has implemented all the by the Board.
+prescribed stipulations. The same have been summarized in
+
+the statement of compliance with the CCG Regulations, 2019 Remuneration of executive directors is duly approved by
+duly reviewed by the auditors and annexed with this Annual the Board.
+Report.
+
+
+ADEQUACY OF
+ Refer to Note 47 of the ﬁnancial statements for details of Chief
+
+ Executive Ofﬁcer and Directors’ remuneration.
+INTERNAL FINANCIAL
+CONTROLS EVENTS AFTER
+The Company maintains sound internal ﬁnancial control REPORTING PERIOD
+systems to safeguard assets, prevent and detect fraud,
+
+support reliable ﬁnancial reporting, and ensure compliance No material changes or commitments affecting the
+
+with applicable laws and regulations. The Internal Audit Company's ﬁnancial position have occurred between the end
+
+ of the ﬁnancial year and the date of this report, other than the
+
+ dividend announced by the Board.
+----
+S U STA I N A B I LI T Y 53
+
+
+
+
+ENVIRONMENT
+ e Scope 2 Biogenic
+ Total GHG Scope 1
+ Emissions Emissions
+ Emissions Emissions (Market Based)
+
+ 14,906 2,281 1,296 11,328
+ tCO2e tCO2 tCO2e tCO2e
+
+
+
+ GHG EMISSIONS
+ BIOGENIC This Pie Chart shows that biogenic emissions represent the largest
+ 76% share of the reported GHG proﬁle, reﬂecting the Company's use of
+ 11,328.63 biomass-based energy.
+
+ Scope 1 represents direct operational emissions, while Scope 2
+ SCOPE 1 reﬂects market-based purchased-energy emissions.
+ 14,906 15%
+ tCO2e 2,281.04
+ The reduction focus remains on lowering fossil-energy-related
+ SCOPE 2 emissions.
+ 9%
+ 1,296.05
+
+
+
+
+DRIVING LOWER EMISSIONS
+THROUGH PRACTICAL ACTION
+KEY REDUCTION MEASURES TAKEN
+
+
+
+
+ RENEWABLE ENERGY PROCESS
+ ENERGY EFFICIENCY OPTIMIZATION
+ • Full-year operation of a steam • Heat recovery from air • Redesign the air compressor
+ boiler on Biomass compressor room to reduce air pressure
+ below 5.8 bar
+ • Installation of a 1.964 MW Solar • Automation of electrical
+ Power project appliances • Reduction in steam intensity by
+ 17% via increased hanger
+ • Heat recovery from Flash utilization for natural drying of
+ Steam garments
+----
+F I N A N C I A L S TAT E M E N T S 73
+
+
+
+
+STYLERS INTERNATIONAL LIMITED
+STATEMENT OF FINANCIAL POSITION
+AS AT JUNE 30, 2026
+ 2026 2025
+ Note (Rupees in thousand)
+ASSETS
+ NON CURRENT ASSETS
+ Property, plant and equipment
+ Operating fixed assets 7 11,332,922 10,478,138
+ Capital work in progress 8 163,443 677,972
+ 11,496,365 11,156,110
+ Investment properties 9 521,538 509,655
+ Intangible assets 10 7,147 4,304
+ Long term advance 11 137,667 99,071
+ Long term deposits 14 45,885 65,885
+ 12,208,602 11,835,025
+ CURRENT ASSETS
+ Stores, spare parts and loose tools 15 48,914 36,896
+ Stock-in-trade 16 2,682,464 2,118,850
+ Current portion of long term investment 12 1,662,439 1,345,301
+ Trade debts 17 1,445,661 2,052,244
+ Advances, deposits and prepayments 18 204,902 117,490
+ Other receivables 19 2,897 12,420
+ Due from the Government 20 1,156,762 1,150,904
+ Cash and bank balances 21 1,695,453 1,429,136
+ 8,899,492 8,263,241
+TOTAL ASSETS 21,108,094 20,098,266
+EQUITY AND LIABILITIES
+ SHARE CAPITAL AND RESERVES
+ Authorized share capital 22.1 6,400,000 6,400,000
+
+ Issued, subscribed and paid up capital 22.2 4,888,278 4,888,278
+ Directors' loans 23 362,426 360,000
+ Reserves
+ Capital reserves - Surplus on revaluation 24 1,353,104 1,349,480
+ Capital reserves - Fair value reserve 12 (29,307) 1,427
+ Revenue reserves - Unappropriated profit 5,564,448 5,303,750
+ Share premium 25 1,793,602 1,793,602
+ Merger reserve 16,536 16,536
+ 13,949,087 13,713,073
+ NON CURRENT LIABILITIES
+ Diminishing musharakah 26 1,000,000 980,822
+ Leave encashment 27 40,107 36,879
+ Net defined benefit liability 28 211,910 80,905
+ Deferred taxation 29 332,995 351,351
+ 1,585,012 1,449,957
+ CURRENT LIABILITIES
+ Trade and other payables 30 5,433,469 4,851,013
+ Current portion of non-current liabilities 26 - 19,178
+ Unclaimed dividend 372 213
+ Provision for taxation and levy - net 32 140,154 64,832
+ 5,573,995 4,935,236
+TOTAL EQUITY AND LIABILITIES 21,108,094 20,098,266
+CONTINGENCIES AND COMMITMENTS 33
+
+The annexed notes from 1 to 59 form an integral part of these financial statements.
+
+
+ __________________ ____________ ________________________
+ CHIEF EXECUTIVE DIRECTOR CHIEF FINANCIAL OFFICER
+----
+2026 2025
+ Note (Rupees in thousand)
+7 PROPERTY, PLANT AND EQUIPMENT
+
+ Operating fixed assets 7.1 11,332,922 10,478,138
+
+7.1 Operating fixed assets
+
+ The following is the statement of property, plant and equipment:
+
+
+ Buildings on Electric Tools and Office Furniture and
+ Freehold land Plant & Machinery IT Equipment Vehicles Total
+ Description freehold land Installations Equipment Equipment Fittings
+ -------------------------------------------------------------------------------------------------------- (Rupees in thousands) --------------------------------------------------------------------------------------------------------
+
+ Net carrying value basis
+ Year ended June 30, 2026
+ Opening net book value (NBV) 2,554,328 4,907,393 2,173,345 479,847 184,194 32,249 54,648 30,215 61,919 10,478,138
+ Additions (at cost) - 743,295 523,158 69,044 66,943 8,301 27,447 62,637 1,500,825
+ F I N A N C I A L S TAT E M E N T S
+
+
+
+
+ Disposals (NBV) - - (2,007) (334) (54) (15) - (36) - (2,446)
+ Depreciation charge - (159,633) (336,164) (59,993) (25,053) (3,554) (8,137) (32,560) (18,501) (643,595)
+ Closing net book value 2,554,328 5,491,055 2,358,332 488,564 226,030 36,981 73,958 60,256 43,418 11,332,922
+ Gross carrying value basis
+ Year ended June 30, 2026
+
+ Cost/revalued amount 2,554,328 5,856,058 3,777,146 626,877 303,810 43,629 94,767 148,306 102,449 13,507,370
+ Accumulated depreciation - (365,003) (1,418,814) (138,313) (77,780) (6,648) (20,809) (88,050) (59,031) (2,174,448)
+ Net book value 2,554,328 5,491,055 2,358,332 488,564 226,030 36,981 73,958 60,256 43,418 11,332,922
+ Net carrying value basis
+ Year ended June 30, 2025
+ Opening net book value (NBV) 2,357,957 3,431,340 909,941 238,389 59,960 756 25,537 28,475 63,165 7,115,520
+ Additions (at cost) 196,371 1,598,948 1,528,357 287,086 139,718 33,385 34,052 20,944 15,813 3,854,674
+ Disposals (NBV) - - (478) - - - - (1,726) - (2,204)
+ Depreciation charge - (122,895) (264,475) (45,628) (15,484) (1,892) (4,941) (17,478) (17,059) (489,852)
+ Closing net book value 2,554,328 4,907,393 2,173,345 479,847 184,194 32,249 54,648 30,215 61,919 10,478,138
+
+ Gross carrying value basis
+ Year ended June 30, 2025
+ Cost/revalued amount 2,554,328 5,112,763 3,285,700 561,355 237,890 35,882 67,320 86,407 102,449 12,044,094
+ Accumulated depreciation - (205,370) (1,112,355) (81,508) (53,696) (3,633) (12,672) (56,192) (40,530) (1,565,956)
+ Net book value 2,554,328 4,907,393 2,173,345 479,847 184,194 32,249 54,648 30,215 61,919 10,478,138
+
+ Depreciation rate % per annum - 3 10 10 10 10 10 33.33 20
+
+7.2 This includes transfer from capital work-in-progress amounting to Rs. 1,340.463 million (2025: Rs. 3,199.683 million).
+
+7.3 Property, plant and equipment includes fully-depreciated assets having cost of Rs. 284.891 million (2025: Rs. 168.335 million) that are still in use as at the reporting date.
+
+7.4 Freehold land and buildings on freehold land include the Styler Plus (Private) Limited unit, obtained under a diminishing musharakah arrangement with directors, amounting to Rs. 434 million. Styler Plus (Private)
+ Limited is not a related party but is an extended family member. The Company has also paid advance tax amounting to Rs. 9.10 million in prior year on behalf of the party which is shown as other receivable.
+ 97
+----
+F I N A N C I A L S TAT E M E N T S 105
+
+
+
+
+ 2026 2025
+ Note (Rupees in thousand)
+16.2 Provision for slow moving and obsolete stock :
+
+ Opening balance 4,749 1,664
+ Provision made during the year 3,363 3,085
+ 8,112 4,749
+
+16.3 Work in process include fabric amounting to Rs. 86.327 million (2025: Nil) held with third
+ parties.
+
+17 TRADE DEBTS
+
+ Secured
+ Others 1,438,317 1,900,476
+ 1,438,317 1,900,476
+ Unsecured
+ Considered good:
+ Related parties 17.3 - 67,955
+ Others 7,344 83,813
+ 7,344 151,768
+ Allowance for expected credit losses (ECL) 17.6 - -
+ 1,445,661 2,052,244
+
+17.1 Foreign jurisdictions of trade debts
+
+ Europe - secured 1,438,317 1,900,476
+ Europe - unsecured - 73,278
+ 1,438,317 1,973,754
+
+17.2 Types of counterparties
+
+ Export
+ Corporate 1,438,317 1,973,754
+
+ Local
+ Corporate 7,344 78,490
+ 1,445,661 2,052,244
+
+17.3 Trade debts include the following amounts
+ due from the following related parties:
+
+ U.S. Apparel and Textiles (Private)
+ Limited - associated company - 55,879
+ Lama Retail Limited - related party - 12,076
+ - 67,955
+17.4 The maximum aggregate amount receivable from related parties at the end of any month
+ during the year was as follows:
+----
+F I N A N C I A L S TAT E M E N T S 106
+
+
+
+
+ 2026 2025
+ Note (Rupees in thousand)
+
+ U.S. Apparel and Textiles (Private) 95,050 55,879
+ Limited - associated company
+ Lama Retail Limited - related party 15,847 25,582
+17.5 The aging of receivable from related parties at
+ the reporting date is as follows:
+ Past due but not impaired - 67,955
+ Aging:
+ 1-30 days - 55,927
+ 31-60 days - -
+ 61-90 days - -
+ Above 90 days - 12,028
+ - 67,955
+17.6 As the Company’s substantial debtors are secured and subsequent recoveries have
+ been realized, the impact of ECL during the year is considered immaterial; therefore, no
+ provision has been recorded.
+18 ADVANCES, DEPOSITS AND PREPAYMENTS
+ Advances - (unsecured - considered good)
+ To employees against salary 18.1 4,592 4,847
+ To employees against expenses 18.1 1,829 6,756
+ Advances to supplier
+ Considered good 196,987 103,793
+ Considered doubtful 18.2 38,836 3,518
+ 235,823 107,311
+ Less: Provision for doubtful advances to supplier (38,836) (3,518)
+ 203,408 115,396
+ Prepayments 1,494 1,421
+ Current portion of long term loan 13 - 673
+ 204,902 117,490
+
+18.1 These advances are provided for general purposes in accordance with the terms of their
+ employment, which is not past due. These advances are unsecured, interest free and
+ payable on demand. This includes advances provided to employees to meet business
+ expenses and are settled as and when the expenses are incurred. These advances do
+ not carry any interest or mark-up.
+18.2 Provision for doubtful advances to suppliers
+
+ Opening balance 3,518 1,680
+ Provision charged during the year 35,318 3,518
+ Written off during the year against provision - (1,680)
+ Closing balance 38,836 3,518
+----
+F I N A N C I A L S TAT E M E N T S 109
+
+
+
+
+22.3 There is no shareholder agreement for voting rights, board selection, rights of first refusal
+ and block voting.
+
+22.3.1 Naimat Saleem Trust, U.S. Apparel and Textiles (Private) Limited, U.S. Denim Mills
+ (Private) Limited, Automotive Plastic (Private) Limited, SJ Holding (Private) Limited, and
+ A.J. Holding (Private) Limited hold 29.25% (2025: 18.42%), Nil (2025: 7.01%), Nil (2025:
+ 3.82%), 0.35% (2025: 0.52%), 0.07% (2025: 0.010%), and 0.00006% (2025: 0.00006%),
+ respectively, of the ordinary shares of the Company.
+
+22.4 During the last year the Company has received an amount of Rs. 2,329.005 million on
+ account of consideration money against the allotment of 53,540,353 right shares each of
+ Rs. 10 /- par value at a price of Rs. 43.5 (at a premium as approved by Board of Directors
+ in the meeting held on April 30, 2024).
+
+22.5 Movement in number of shares 2026 2025
+ Number of shares
+
+ Opening 488,827,773 435,287,420
+ Right shares issued during the year 22.6 - 53,540,353
+ Closing 488,827,773 488,827,773
+
+22.6 This represents the issuance of 53,540,353 right shares by the company at Rs. 10 per
+ share with a premium of Rs. 33.5 per share amounting to Rs. 2,329.005 million. The
+ proceeds were utilized for the repayment of loans obtained from associates and directors,
+ and for incurring capital expenditure towards the completion of the expansion project.
+ 2026 2025
+ Note (Rupees in thousand)
+23 DIRECTORS' LOANS
+
+ Unsecured
+ Mian Muhammad Ahsan - Director 23.1 181,213 200,000
+ Mr. Javed Arshad Bhatti - Director 23.1 181,213 160,000
+ 362,426 360,000
+
+23.1 This represents unsecured interest free long term loans from directors of the Company to
+ meet the working capital and long term requirements. These are payable on discretion of
+ the Company and will be paid as and when convenient to the Company. This has been
+ disclosed / classified in accordance with TR -32 "Directors' Loan" clause 3.3 "Contractual
+ Directors' loan" that is interest free and repayable at the discretion of the Company,
+ issued by the Institute of Chartered Accountants of Pakistan.
+
+24 CAPITAL RESERVES - SURPLUS ON REVALUATION
+
+ Surplus arising on revaluation 1,422,510 1,455,803
+ Related deferred tax liability (69,406) (106,323)
+ 1,353,104 1,349,480
+----
+F I N A N C I A L S TAT E M E N T S 111
+
+
+
+
+24.3 The revaluation surplus on property plant and equipment is a capital reserve, and is not
+ available for distribution to the shareholders in accordance with the section 241 of the
+ Companies Act, 2017.
+
+25 SHARE PREMIUM
+
+ This represents the reserve created on account of consideration money received against
+ the allotment of 53,540,353 right shares each of Rs. 10 /- par value at a price of Rs. 43.5
+ at a premium as approved by Board of Directors in the meeting held on April 30, 2024.
+ The reserve can be utilised by the Company for the purpose specified in section 81(2) of
+ the Companies Act, 2017.
+ 2026 2025
+ Note (Rupees in thousand)
+26 DIMINISHING MUSHARAKAH
+
+ Un-secured
+ Musharakah participants
+ Related parties
+ Ms. Ayesha Haroon 100,000 100,000
+ SJ Holdings (Private) Limited 100,000 100,000
+ Mr. Muhammad Siddique Bhatti 100,000 100,000
+ Mian Salman Ahsan 26.1 - 260,000
+ Directors
+ Mr. Muhammad Saqib 100,000 100,000
+ Mr. Javed Arshad Bhatti 100,000 100,000
+ Mian Muhammad Ahsan 26.1 500,000 240,000
+ 1,000,000 1,000,000
+ Less: Current portion shown under current liabilities - (19,178)
+ 1,000,000 980,822
+
+26.1 During the year, the members of the Company in extraordinary general meeting held on
+ May 20, 2026 approved the transfer of all rights and obligations of Mr. Mian Salman
+ Ahsan under the existing diminishing musharakah arrangements to Mr. Mian Muhammad
+ Ahsan with effect from May 1, 2026, through a novation agreement. No changes were
+ made to the commercial terms of the musharakah arrangements.
+
+26.2 Movement of diminishing musharakah is as follows:
+
+ Opening balance 26.3 1,000,000 600,000
+ Musharakah obtained during the year 26.4 - 400,000
+ Current portion shown under current liabilities - (19,178)
+ Closing balance 1,000,000 980,822
+----
+F I N A N C I A L S TAT E M E N T S 112
+
+
+
+
+26.3 This represents unsecured diminishing musharakah financing obtained from musharakah
+ participants (related parties). The Company has entered into musharakah based on
+ Shirkat-ul-milk for purchasing an agreed share of fixed assets (land, building, plant and
+ machinery and vehicles) with the musharakah participants (Participants). Total tenure of
+ financing is 6 years (including two years grace period). The facility will be redeemed in 48
+ monthly installments commencing from May 01, 2026 and ending on April 01, 2030. For
+ the utilization of the Participants' Musharakah share, the Company pays monthly profit at
+ the rate of 13.3% per annum on outstanding musharakah contribution base amount.
+ During the year, there was change in terms of agreement through extraordinary general
+ meeting held on May 20, 2026 that grace period was extended from 2 years to 3.67
+ years with the facility to be redeemed in 28 monthly installments commencing from
+ January 01, 2028 and ending on April 01, 2030 and reducing the rental rate from 13.30%
+ per annum to 9.50% per annum with effect from May 1, 2026.
+
+
+26.4 This represents unsecured diminishing musharakah financing obtained from musharakah
+ participants (related parties). The Company has entered into musharakah based on
+ Shirkat-ul-milk for purchasing Styler Plus land and building with the musharakah
+ participants (Participants). Total tenure of financing is 6 years (including two years grace
+ period). The facility will be redeemed in 48 monthly installments commencing from
+ January 01, 2027 and ending on December 01, 2030. For the utilization of the
+ Participants' Musharakah share, the Company pays monthly profit at the rate of 13.3%
+ per annum on outstanding musharakah contribution base amount. During the year, there
+ was change in terms of agreement through extraordinary general meeting held on May
+ 20, 2026 that grace period was extended from 2 years to 3 years with the facility to be
+ redeemed in 36 monthly installments commencing from January 01, 2028 and ending on
+ December 01, 2030 and reducing the rental rate from 13.30% per annum to 9.50% per
+ annum with effect from May 1, 2026.
+
+27 LEAVE ENCASHMENT
+
+ The risks and actuarial method remain consistent with those disclosed in Note 28.
+ Details of the fund as per the actuarial valuation are as follows:
+ 2026 2025
+ Note (Rupees in thousand)
+
+ Provision for leave encashment 40,107 36,879
+
+27.1 Movement of provision for leave encashment
+
+ Opening balance 36,879 20,365
+ Benefits payable at the beginning of the year 415 415
+ Provision for the year 13,687 25,601
+ Payments made during the year (10,459) (9,087)
+ Benefits due but not paid (415) (415)
+ Closing balance 40,107 36,879
+----
+F I N A N C I A L S TAT E M E N T S 116
+
+
+
+
+ 2026 2025
+ Note (Rupees in thousand)
+28.6 Fair value of plan assets
+
+ Mutual funds and TDRs 590,690 413,480
+ Investment in equity 44,427 -
+ Bank balance 83,429 100,694
+ Income receivable - 964
+ Advance income tax 902 -
+ 719,448 515,138
+
+28.7 Amounts recognized in the statement of profit or loss
+
+ Current service cost 256,369 236,931
+ Interest cost 61,605 50,666
+ Interest income on plan assets (71,510) (66,381)
+ Net expense charged in the statement of
+ profit or loss 246,464 221,216
+
+28.7.1 Charge for the year has been allocated as follows:
+
+ Cost of sales 35 229,877 206,339
+ Distribution cost 36 7,813 7,004
+ Administrative expenses 37 8,774 7,873
+ 246,464 221,216
+
+28.8 Remeasurements charged to statement of comprehensive income
+
+ Experience adjustments 163,173 43,555
+ Actuarial gains from changes in financial assumptions - -
+ Return on plan assets 15,789 16,741
+ Total remeasurements charged to
+ statement of comprehensive income 178,962 60,296
+
+28.9 Principal actuarial assumptions used % per % per annum
+ annum
+ Discount rate used for interest cost 12.50 12.50
+ Discount rate used for year end obligation 12.25 12.50
+ Future salary increase
+ Management 11.25 11.00
+ Non-Management 9.25 11.00
+
+28.10 Sensitivity analysis for actuarial assumptions:
+
+ The sensitivity of the defined benefit obligation to changes in the weighted principal
+ assumption at the reporting date:
+----
+F I N A N C I A L S TAT E M E N T S 119
+
+
+
+
+ 2026 2025
+ Note (Rupees in thousand)
+30 TRADE AND OTHER PAYABLES
+
+ Creditors 30.1 2,557,023 2,358,837
+ Accrued liabilities 30.2 799,437 732,350
+ 30.7, 30.8
+ Contract liabilities - unsecured & 30.1 1,755,181 1,345,256
+ Securities from contractors - interest free
+ and repayable on completion of 30.13 3,700 4,897
+ Sales tax withheld 23,823 18,106
+ Income tax deducted at source 26,840 111,790
+ Fair value of forward exchange contracts 30.14 21,830 11,368
+ Workers' Profit Participation Fund 30.15 76,020 108,635
+ Workers' Welfare Fund 30.16 35,435 40,366
+ Infrastructure cess payable 30.17 47,000 34,247
+ Retention money payable 87,180 85,161
+ 5,433,469 4,851,013
+
+30.1 These include amounts due to following related parties:
+
+ U.S. Denim Mills (Private) Limited 30.3 246,916 373,961
+ U.S. Apparel And Textiles (Private) Limited 30.4 - 12,608
+ U.S. Dying & Finishing Mills (Private) Limited 30.5 283,244 181,048
+ 530,160 567,617
+
+30.2 These include amount due to following related
+ party against expenses:
+
+ U.S. Apparel and Textiles (Private) Limited - 342
+
+30.3 The maximum amount due to U.S. Denim Mills (Private) Limited at the end of any month
+ during the year was Rs. 445.285 million (2025: Rs. 719.334 million).
+
+30.4 The maximum amount due to U.S. Apparel And Textiles (Private) Limited at the end of
+ any month during the year was Rs. 22.576 million (2025: Rs. 12.608 million).
+
+30.5 The maximum amount due to U.S. Dying & Finishing Mills (Private) Limited at the end of
+ any month during the year was Rs. 283.244 million (2025: Rs. 243.072 million).
+
+30.6 The aging of payable from related parties at
+ the reporting date is as follows:
+
+ Past due but not impaired 530,160 567,617
+----
+F I N A N C I A L S TAT E M E N T S 120
+
+
+
+
+ 2026 2025
+ Note (Rupees in thousand)
+ Aging:
+ 1-30 days 527,793 22,245
+ 31-60 days 2,229 370,853
+ 61-90 days 138 174,519
+ Above 90 days - -
+ 530,160 567,617
+
+30.7 This includes an advance obtained from U.S. Apparel And Textiles (Private) Limited, a
+ related party, amounting to Rs. 48.789 million (2025: Nil) againt processing services.
+
+30.8 This includes an amount of Rs. 1,703.716 million (2025: Rs. 1,342.961 million) as an
+ advance from A.J Holding (Private) Limited, a related party, as approved by the members
+ on October 28, 2024, against the transfer of title of long-term investment as disclosed in
+ note 13 to these financial statements. This advance includes an amount of Rs. 52.552
+ million directly paid by A.J Holding (Private) Limited on behalf of the Company.
+
+30.9 Contract liabilities - unsecured
+
+ Opening 1,345,256 21,197
+ Advance received during the year against revenue 51,465 1,420
+ Advance received during the year against investment 308,203 -
+ Funds transferred by A.J. Holdings (Private)
+ Limited directly on behalf of the Company 52,552 -
+ Transfer from short-term borrowings 31 - 1,342,961
+ Revenue recognized during the year (2,295) (20,322)
+ Closing 1,755,181 1,345,256
+
+30.10 These include amounts due to following related parties:
+
+ LAMA Retail Limited 30.11 - 1,420
+
+30.11 The maximum amount due from LAMA Retail Limited at the end of any month during
+ the year was Rs. 1.420 million (2025: Rs. 1.420 million).
+
+30.12 The aging of payable from related parties at
+ the reporting date is as follows:
+
+ Past due but not impaired - 1,420
+ Aging:
+ 1-30 days - 1,420
+ 31-60 days - -
+ 61-90 days - -
+ Above 90 days - -
+ - 1,420
+----
+F I N A N C I A L S TAT E M E N T S 130
+
+
+
+
+ 2026 2025
+ Note (Rupees in thousand)
+37.2 Auditor's remuneration
+
+ Audit fee 2,200 2,000
+ Half year review 1,100 1,000
+ Special audit and CCG 193 175
+ Other certifications 330 300
+ Reimbursable expenses 525 525
+ 4,348 4,000
+
+38 OTHER EXPENSES
+
+ Workers’ profit participation fund 30.15 51,390 84,004
+ Workers’ welfare fund 30.16 20,271 39,396
+ Net exchange loss 23,226 22,816
+ Provision against doubtful advances to suppliers 18.2 35,318 -
+ Write-off against doubtful sales tax refundable 20.1.1 28,000 -
+ Charity and donations 38.1 113,758 70,558
+ 271,963 216,774
+
+38.1 Donations
+
+ The Company has paid donations to donees as mentioned below exceeding Rs. 0.50
+ million.
+ Related parties
+ Naimat Saleem Trust - associated undertaking 112,884 70,558
+ There is no interest of any director or his spouse in the donees' fund except for Naimat
+38.1.1 Saleem Trust and The Indus Hospital Trust where four directors (Javed Arshad Bhatti,
+ Mian Muhammad Ahsan, Muhammad Umer and Muhammad Saqib) of the Company are
+ the trustees.
+
+39 OTHER INCOME
+
+ Income from financial assets
+ Profit on deposits with banks 93,366 84,314
+ Profit on term deposit receipt - 3,016
+ Gain on foreign exchange forward contracts 111,020 117,421
+ 204,386 204,751
+ Income from non-financial assets
+ Gain on remeasurement of investment
+ properties at fair value 9.1 11,883 64,861
+ Reversal of provision charged against slow
+ moving and obsolete stores and spares 589 1,710
+ Gain on disposal of operating fixed assets 7.12 1,349 2,743
+ Insurance claim received 7,534 -
+ 21,355 69,314
+ 225,741 274,065
+----
+F I N A N C I A L S TAT E M E N T S 139
+
+
+
+
+46 RECONCILIATION OF MOVEMENT OF LIABILITIES AND EQUITY TO CASH FLOWS
+ ARISING FROM FINANCING ACTIVITIES
+
+ Liabilities and equity
+ Share capital
+ Unclaimed Diminishing issued and Director's
+ dividend musharakah share premium loan
+
+ Note (Rupees in thousands)
+
+ Balance as at June 30, 2025 213 1,000,000 4,888,278 360,000
+ Repayment to directors 23.1 - - - (360,000)
+ Loan obtained from directors 23.1 - - - 362,426
+ Dividend on ordinary shares 733,241 - - -
+ Payment of dividend (733,082) - - -
+ Balance as at June 30, 2026 372 1,000,000 4,888,278 362,426
+
+47 REMUNERATION OF CHIEF EXECUTIVE, DIRECTORS AND EXECUTIVES
+
+ The aggregate amount charged in the financial statements for the year for remuneration,
+ including all benefits, to the Chief Executive, Directors and Executives of the Company are
+ as follows:
+ Directors Chief Executives Executives
+ 2026 2025 2026 2025 2026 2025
+ --------------------------------------------------- Rupees in thousands -------------------------------------
+
+ Managerial remuneration 7,560 - 45,477 40,364 645,123 563,717
+ Medical and others 1,956 - 11,161 10,097 257,490 219,072
+ Meeting fees 3,125 2,900 - - - -
+ Bonus - - 6,086 5,206 117,898 111,084
+ Contributuion to gratuity fund - - 4,379 3,442 82,203 56,421
+ 12,641 2,900 67,103 59,109 1,102,714 950,294
+ Number of persons 4 2 1 1 237 199
+
+47.1 Chief Executive Officer and certain executives of the Company are provided with Company
+ maintained cars and telephones for business use and certain executives are also provided
+ with housing facility along with utilities.
+
+47.2 During the year ended June 30, 2026, aggregate amount charged in these financial
+ statements for meeting fee to two directors is Rs. 3.13 million (2025: Rs. 2.90 million).
+
+48 PLANT CAPACITY AND ACTUAL PRODUCTION
+
+ Production capacity Actual production
+ 2026 2025 2026 2025
+ ----------------------------------------------- No. of pieces -----------------------------------------
+ Garments
+ No. of garments based on
+ 296 days (2025: 296 days) 10,522,000 8,955,500 11,288,732 10,534,843

@@ -1,0 +1,35 @@
+Label: Q15-011
+
+FILE r.pdf pages=74 ocr=False consolidated_statements=True
+===== PLC page 47 =====
+Condensed Interim Consolidated
+Statement of Profit or Loss (Un Audited)
+For The Six Months Period Ended June 30, 2026
+   Six Months Period Ended   Three Months Period Ended
+   30 June   30 June
+   2026   2025   2026   2025
+   ----------(Rupees) ---------   ----------(Rupees) ---------
+   Note
+Revenue from contracts with customers- net   18   13,983,451,969   13,185,078,595   6,463,406,061   6,159,180,393
+Cost of revenue   19   (5,918,394,947)   (5,924,382,344)   (2,776,889,245)   (2,582,099,641)
+Gross profit   8,065,057,022   7,260,696,251   3,686,516,816   3,577,080,752
+Distribution, selling and
+promotional expenses   (4,038,936,686)   (3,623,706,897)   (2,070,053,280)   (1,749,079,182)
+Administrative and general expenses   (816,540,423)   (811,308,443)   (449,887,018)   (463,705,367)
+Other operating expenses   (290,946,938)   (190,446,041)   (128,615,370)   (70,176,676)
+   (5,146,424,047)   (4,625,461,381)   (2,648,555,668)   (2,282,961,225)
+Profit from operations   2,918,632,975   2,635,234,870   1,037,961,148   1,294,119,527
+Other income   20   161,104,139   229,111,245   73,289,246   131,277,328
+Finance costs   (53,142,712)   (59,263,186)   (33,324,405)   (31,505,942)
+Profit before income tax
+and levy   3,026,594,402   2,805,082,929   1,077,925,989   1,393,890,913
+Levy   -   -   -   4,838,674
+Profit before income tax   3,026,594,402   2,805,082,929   1,077,925,989   1,398,729,587
+Taxation   21   (1,243,421,449)   (1,069,693,795)   (342,837,470)   (617,904,610)
+Profit after tax for the period   1,783,172,953   1,735,389,134   735,088,519   780,824,977
+Earnings per share - basic and diluted   22   33.66   32.75   13.87   14.74
+The annexed notes from 1 to 33 form an integral part of these consolidated financial statements.
+   Dr. Adeel Abbas Haideri   Taufiq Ahmed Khan   Ashfaq Alidina
+   Chief Executive Officer   Director   Chief Financial Officer
+   Half Year Report 2026   46
+

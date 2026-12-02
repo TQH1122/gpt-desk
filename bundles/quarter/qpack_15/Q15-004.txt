@@ -1,0 +1,36 @@
+Label: Q15-004
+
+FILE r.pdf pages=21 ocr=False consolidated_statements=False
+===== PLS page 7 =====
+   Condensed Interim Statement of
+   Profit or Loss (Unaudited)
+   For The Period Ended June 30, 2026
+   Period ended   Quarter ended
+   June 30,   June 30,   June 30,   June 30,
+   Note   2026   2025   2026   2025
+   Turnover - net   8,775,683   9,579,281   3,488,729   3,948,892
+   Cost of sales   (7,690,047)   (8,204,519)   (3,185,762)   (3,347,487)
+   Gross profit   1,085,636   1,374,762   302,967   601,405
+   Distribution cost   (257,706)   (274,167)   (49,120)   (49,587)
+   Administrative expenses   (275,825)   (248,371)   (96,413)   (87,243)
+   Other operating expenses   (5,527)   (1,869)   (3,668)   (120)
+   (539,058)   (524,407)   (149,201)   (136,950)
+   Other income   32,703   51,394   1,570   16,133
+   Operating profit   579,281   901,749   155,336   480,488
+   Finance cost   (851,858)   (918,926)   (321,306)   (309,629)
+   (272,577)   (17,177)   (165,970)   (170,959)
+   Share of profit from   223,586   119,568   23,264   103,963
+   associates - net
+   (Loss) / Profit before levies   (48,991)   102,391   (142,706)   274,922
+   & taxation
+   Levies   (122,639)   (130,966)   (46,215)   (49,122)
+   (Loss) / Profit before taxation   (171,630)   (28,575)   (188,921)   225,800
+   Taxation   (16,729)   -   2,088   -
+   (Loss) / Profit after taxation   (188,359)   (28,575)   (186,833)   225,800
+   (Loss) / Earning per share -
+   basic & diluted (Rupees) 12   (2.83)   (0.43)   (2.81)   3.39
+   The annexed notes form an integral part of these condensed interim financial statements.
+   Aslam Faruque   Abdul Shakoor Shaikh   Abdul Muqeet
+   Chief Executive   Director   Chief Financial Officer
+06   Mirpurkhas Sugar Mills Limited
+

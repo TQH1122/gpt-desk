@@ -1,0 +1,638 @@
+Label: N31-018
+Company: Beco Steel Limited
+Report year (YEAR): 2025
+
+applicable laws and regulations. The company actively encourages shareholder participation in
+meetings, respects the rights of all stakeholders, and adheres to sound corporate governance
+principles. The company also complies with the Code of Corporate Governance (CCG) as set
+forth by the Securities and Exchange Commission of Pakistan (SECP).
+Corporate and Financial Reporting Framework
+The Board confirms that:
+e The financial statements fairly present the state of affairs, results of operations, cash
+
+flows, and changes in equity.
+¢ Proper books of accounts are maintained.
+e International Financial Reporting Standards (IFRS) have been followed, with any
+
+deviations adequately disclosed.
+¢ The internal control system is designed and implemented effectively.
+¢ There are no significant doubts regarding the company’s ability to
+
+continue as a going concern.
+Corporate Social Responsibility
+Beco Steel Limited is committed to fulfilling its corporate social responsibilities towards the local
+community in areas such as health, education, and environmental protection. The company
+continues to comply with applicable health and safety regulations while supporting local
+communities and contributing positively to society.
+Acknowledgement
+We extend our gratitude to our customers, suppliers, and bankers for their continued support and
+cooperation. We also express our appreciation to our dedicated team of executives, staff, and
+workers for their hard work during the year. We look forward to their continued efforts in achieving
+even better results in the coming year.
+Beco Steel Limited (Annual Report 2025) -4
+----
+BECO STEEL LIMITED
+STATEMENT OF FINANCIAL POSITION
+AS AT JUNE 30, 2025
+ 2025 2024 2023
+ Note (Restated) (Restated)
+ -------- Rupees --------
+
+EQUITY AND LIABILITIES
+
+SHARE CAPITAL AND RESERVES
+AUTHORIZED SHARE CAPITAL
+150,000,000 (2024: 150,000,000) ordinary shares
+of Rs. 10 each 1,500,000,000 1,500,000,000 1,500,000,000
+Issued, subscribed and paid up capital 9 1,249,625,100 1,249,625,100 1,249,625,100
+Capital reserves
+ Share premium 10 1,999,250,200 1,999,250,200 1,999,250,200
+Revenue reserves
+ Accumulated loss (305,299,792) (416,784,564) (325,956,731)
+
+Loan from sponsors/directors 11 282,184,420 254,672,420 254,672,420
+
+Total Share Capital and Reserves 3,225,759,928 3,086,763,156 3,177,590,989
+
+NON-CURRENT LIABILITIES
+Deferred taxation 12 129,341,927 117,531,631 23,131,835
+Lease liabilities 17 4,879,705 6,373,058 -
+Total Non Current Liabilities 134,221,632 123,904,689 23,131,835
+
+CURRENT LIABILITIES
+Trade and other payables 13 4,290,980,559 3,960,771,737 2,648,439,498
+Unclaimed dividend 4,911,563 4,911,563 4,911,563
+Short term borrowings 15 6,900,000 - -
+Current portion of lease liabilities 17 2,959,157 2,739,960 -
+Total Current Liabilities 4,305,751,279 3,968,423,260 2,653,351,061
+
+
+CONTINGENCIES AND COMMITMENTS 14
+
+TOTAL LIABILITIES 4,439,972,911 4,092,327,949 2,676,482,896
+
+
+
+TOTAL EQUITY AND LIBILITIES 7,665,732,839 7,179,091,105 5,854,073,885
+
+The annexed notes from 1 to 48 form an integral part of these financial statements.
+
+
+
+
+ CHIEF EXECUTIVE CHIEF FINANCIAL
+ DIRECTOR
+ OFFICER OFFICER
+----
+BECO STEEL LIMITED
+NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2025
+ 4.4 Other than the aforesaid standards, interpretations and amendments, International Accounting
+ Standards Board (IASB) has also issued the following standards and interpretation, which have not
+ been notified locally by the Securities and Exchange Commission of Pakistan (SECP) as at 30 June
+ 2025;
+
+ IFRS 1 First-time Adoption of International Financial Reporting Standards
+ IFRIC 12 Service Concession Arrangement
+ IFRS 18 Presentation and Disclosures in Financial Statements
+ IFRS 19 Subsidiaries without Public Accountability: Disclosures
+
+ 5 GOING CONCERN
+ The Company reported a net profit of Rs. 111.484 million during the year, reducing accumulated
+ losses to Rs. 305.299 million (2024: Rs. 416.784 million). However, current liabilities exceed current
+ assets by Rs. 284.240 million, resulting in negative equity of Rs. 3,225 million (2024: Rs. 3,086 million),
+ indicating material uncertainty regarding the going concern assumption. Despite this, the 140%
+ increase in sales and reduced operating expenses reflect improved performance and operational
+ efficiency. Accordingly, management believes that the preparation of financial statements on a going
+ concern basis is appropriate.
+
+ 6 CRITICAL ACCOUNTING ESTIMATES AND JUDGEMENTS
+
+ The preparation of these financial statements in conformity with accounting and reporting standards
+ as applicable in Pakistan, requires the use of certain accounting estimates. It also requires the
+ management to exercise its judgement in the process of applying the accounting policies. Estimates
+ and judgements are regularly evaluated and are based on historical experience and various other
+ factors that are believed to be reasonable under the circumstances. Actual results may differ from
+ these estimates. Revisions to accounting estimates are recognized in the period in which the estimate
+ is revised, if the revision affects only that period, or in the period of revision and future periods, if the
+ revision affects both current and future periods. The areas involving a high degree of judgement or
+ complexity, or areas where assumptions and estimates are significant to the financial statements, are
+ documented in the following accounting policies and notes, and relate primarily to:
+
+ I) Useful lives, residual values, depreciation method, fair value and impairment of property,
+ plant and equipment.
+ ii) Provision for impairment of inventories.
+ iii) Provision for current income tax and recognition of deferred tax asset.
+ iv) Revenue from contracts with customers.
+ v) Financial instruments – fair value and allowances for expected credit losses.
+ vi) Estimation of provisions.
+ vii) Estimation of contingencies.
+ viii) Segment reporting.
+
+ 7 MATERIAL ACCOUNTING POLICY INFORMATION
+ The material accounting policies applied in the preparation of these annual financial statements are
+ set out below. These policies have been consistently applied to all the years presented, unless
+ otherwise stated:
+----
+BECO STEEL LIMITED
+NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2025
+ 7.1 Foreign Currency
+ Transactions and balances
+
+ Foreign currency transactions are translated into the functional currency using the exchange rates
+ prevailing at the dates of the transactions. Foreign exchange gains and losses resulting from the
+ settlement of such transactions and from the translation at year-end exchange rates of monetary
+ assets and liabilities denominated in foreign currencies are recognized in profit or loss.
+
+ Foreign exchange gains and losses that relate to borrowings and cash and cash equivalents are
+ presented in profit or loss within 'finance income or costs'. All other foreign exchange gains and
+ losses are presented in profit or loss within 'other (losses)/gains– net'.
+ The exchange rates of the major currencies that impact the operations are:
+ Exchange rates used for conversions in Pakistani Rupees (PKR)
+ Average rate for the year ended
+ Currency June 30,2025
+ Closing rate Average rate
+ AED to PKR 77.26 76.05
+
+ 7.2 Property Plant Equipment
+ Initial measurement
+ An item of property, plant and equipment that qualifies for recognition as an asset is initially
+ measured at its cost.
+ The cost of an item of property, plant and equipment includes:
+ • its purchase price, including import duties and non-refundable purchase taxes, after deducting
+ trade discounts and rebates.
+ • any costs directly attributable to bringing the asset to the location and condition necessary for it to
+ be capable of operating in the manner intended by management.
+ • the initial estimate of the costs of dismantling and removing the item and restoring the site on
+ which it is located, the obligation for which an entity incurs either when the item is acquired or as a
+ consequence of having used the item during a particular period for purposes other than to produce
+ inventories during that period.
+ Subsequent measurement-Cost model
+ After initial recognition, property, plant and equipment is measured at cost less any accumulated
+ depreciation and any accumulated impairment losses.
+ Subsequent expenditure
+ - Subsequent expenditure incurred on items of property, plant and equipment is only capitalized to the
+ extent that such expenditure enhances the value or previous capacity of those assets. Repairs and
+ maintenance not deemed to enhance the economic benefit or service potential of items of property,
+ plant and equipment are expensed as incurred.
+ Where the entity replaces parts of an asset, it derecognizes the part of the asset being replaced and
+ capitalizes the new component.
+ - The depreciation is charged to profit or loss on the reducing balance method so as to write off the cost
+ of an asset over its estimated useful life at the given rates and is recognized in profit or loss unless it is
+ included in the carrying amount of another asset. The depreciation on addition of property, plant and
+ equipment is charged from the date when asset is acquired or capitalized till the date when asset is
+ disposed off.
+----
+BECO STEEL LIMITED
+NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2025
+ 7.15 Provisions
+ A provision is recognized in the statement of financial position when the Company has a legal or
+ constructive obligation as a result of a past event, and it is probable that an outflow of economic
+ benefits will be required to settle the obligation and a reliable estimate can be made of the amount of
+ obligation. Provisions are measured at the present value of management’s best estimate of the
+ expenditure required to settle the present obligation at the end of the reporting period. The discount
+ rate used to determine the present value is a pre–tax rate that reflects current market assessments of
+ the time value of money and the risks specific to the liability. The increase in the provision due to the
+ passage of time is recognized as interest expense. As the actual outflows can differ from estimates
+ made for provisions due to changes in laws, regulations, public expectations, technology, prices and
+ conditions, and can take place many years in the future, the carrying amounts of provisions are
+ reviewed at each reporting date and adjusted to take account of such changes. Any adjustments to the
+ amount of previously recognized provision is recognized in profit or loss unless the provision was
+ originally recognized as part of cost of an asset.
+
+
+ 7.16 Contingencies and commitments
+7.16.1 Commitments
+ - Commitments are disclosed in note 14 to the financial statements
+7.16.2 Contingencies
+ (a) Contingent assets
+ -
+ Contingent assets are disclosed when the Company has a possible asset that arises from
+ past events and whose existence will only be confirmed by the occurrence or non-
+ occurrence of one or more uncertain future events not wholly within the control of the
+ Company. Contingent assets are not recognized until their realization becomes certain.
+
+ (b) Contingent liabilities
+ - Contingent liability is disclosed when:
+ (i) there is a possible obligation that arises from past events and whose existence will be
+ confirmed only by the occurrence or non-occurrence of one or more uncertain future
+ events not wholly within the control of the Company; or
+ (ii) there is a present obligation that arises from past events but it is not probable that an
+ outflow of resources embodying economic benefits will be required to settle the
+ obligation or the amount of the obligation cannot be measure with sufficient
+ reliability.
+ - In the event that the outflow of resources associated with a contingent liability is assessed
+ as probable, and if the size of the outflow can be reliably estimated, a provision is
+ recognized in the financial statements.
+ 7.17 Share Capital
+ Ordinary shares are classified as equity instruments and recognized at their face value. Transaction
+ costs of an equity transaction are accounted for as a deduction from equity to the extent they are
+ incremental costs directly attributable to the equity transaction that otherwise would have been
+ avoided
+----
+BECO STEEL LIMITED
+NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2025
+ 2025 2024
+ Note
+ --------- Rupees ---------
+13.4 Provision against litigation
+
+ There is an ongoing case pending against Beco Steel Limited concerning a tax demand raised by
+ Federal Board of Revenue (FBR). The demand under sections 161/205 of the Income Tax Ordinance
+ and Section 48 of the Sales Tax Act, 1990, amounts to PKR 224,174,403/-. The notice received outlines
+ potential recovery actions. (2024:Rs. 224,174,403). Based on the factual position and legal assessment,
+ management believes that the Company may be required to settle the aforementioned amount.
+
+13.5 Advance from customers
+ These are unsecured and represented advance payments received from customers against which
+ goods are to be supplied.
+
+ 14 CONTINGENCIES AND COMMITMENTS
+14.1 Contingencies
+ - Corporate guarantees and indemnity bonds issued as at reporting date amount to Rs. 13,762,909.
+ Claims subject to legal proceedings:
+ The details of claims by and / or against the Company which are currently subject to the legal
+ proceedings are detailed below:
+
+ - Show Cause in Respect of Misuse of Section 8B
+ Tax Period-August 2024 to November-2024. Rs. 76,695,053/-
+ Proceedings under Section 8B of the Sales Tax Act, 1990, were initiated for the aforementioned tax
+ periods through Show Cause Notice No. 636, dated March 7, 2025. On behalf of the Company, all
+ requisite information and supporting documents were duly submitted in response to the notice,
+ accompanied by a comprehensive written reply. As of the reporting date, no order has been issued in
+ this matter, and accordingly, no reliable estimate of any potential liability can be made. Nevertheless,
+ based on the factual position and legal arguments presented, management remains confident of a
+ favorable outcome.
+ - Notice Under Section 2(37) of the Sales Tax Act 1990 in Respect of Evasion of Section 11(E)
+ Tax Period: 2023 Rs. 184,293,130/-
+ Proceedings under Section 2(37) of the Sales Tax Act, 1990, were initiated for the aforementioned tax
+ periods through Notice No. C.No. CTO/UNIT-01/809, dated June 27, 2025. On behalf of the Company,
+ all requisite information and supporting documents were duly submitted in response to the notice,
+ along with a comprehensive written reply. As of the reporting date, no order has been issued in this
+ matter, and accordingly, no reliable estimate of any potential liability can be made. However, based on
+ the factual position and legal arguments presented, management remains confident of a favorable
+ outcome.
+----
+BECO STEEL LIMITED
+NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2025
+ 2025 2024
+ Note
+ --------- Rupees ---------
+ - Proceedings initiated under section 111(1) of the Income Tax Ordinance, 2001.
+ Tax Year: 2024
+
+ Proceedings under Section 111(1) of the Income Tax Ordinance, 2001, were initiated for the
+ aforementioned tax periods through Notice No. 230000542, dated February 18, 2025. On behalf of the
+ Company, all requisite information and supporting documentation were duly furnished in response to
+ the notice, accompanied by a detailed and comprehensive written reply. As of the reporting date, no
+ order has been issued in this matter, and therefore, it is not possible to make a reliable estimation of
+ any potential liability at this stage. Nevertheless, based on the factual position and legal grounds
+ presented, management remains confident of a favorable outcome.
+
+ - Proceedings initiated under section 122(9) of the Income Tax Ordinance, 2001.
+ Tax Year: 2024
+
+ Proceedings under Section 122(9) of the Income Tax Ordinance, 2001, were initiated for the
+ aforementioned tax periods through Notice No. 230000470, dated February 18, 2025. On behalf of the
+ Company, all requisite information and supporting documentation were duly provided in response to
+ the notice, accompanied by a detailed and comprehensive written reply. As of the reporting date, no
+ order has been issued in this matter, and therefore, no reliable estimate of any potential liability can be
+ determined at this stage. Nevertheless, based on the factual position and legal arguments presented,
+ management remains confident of a favorable outcome.
+
+ 14.2 Commitments
+ - Commitments for import of steel products against letter of credit facility as at reporting date are
+ amounting to Rs. 32,118,055 million (2024:Rs. Nil).
+
+ 15 SHORT TERM BORROWING
+ Short-term borrowings include an amount of Rs. 4,900,000 obtained during the year. The loan is
+ unsecured, interest-free, and repayable on demand.
+ 17 RIGHT-OF-USE ASSET AND LEASE LIABILITY
+ 17.1 Right-of-use-assets
+ Opening balance 7,956,766 -
+ Add: Addition during the year - 9,945,958
+ Less: Disposal during the year - -
+ Less: Depreciation charge during the year 17.1.1 (1,989,192) (1,989,192)
+ Closing balance 5,967,574 7,956,766
+
+17.1.1 The depreciation charge on right-of-use assets for the year has been allocated as follows:
+ Selling and distribution expenses 26 1,876,325 1,876,325
+ Administrative expenses 27 112,867 112,867
+ 1,989,192 1,989,192
+----
+BECO STEEL LIMITED
+NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2025
+ 38.2 Liquidity risk
+
+ Liquidity risk is the risk that the Company will encounter difficulty in meeting obligations associated
+ with financial liabilities that are settled by delivering cash or another financial asset. Liquidity risk
+ arises because of the possibility that the Company could be required to pay its liabilities earlier than
+ expected or there is difficulty in raising funds to meet commitments associated with financial liabilities
+ as they fall due. The Company’s approach to managing liquidity is to ensure, as far as possible, that it
+ will always have sufficient liquidity to meet its liabilities when due, under both normal and stressed
+ conditions, without incurring unacceptable losses or risking damage to the Company’s reputation.
+
+ The Company ensures that it has sufficient cash to meet expected working capital requirements by
+ having credit lines available. The following are the contractual maturities of financial liabilities,
+ including interest payments and excluding the impact of netting agreements:
+ Gross carrying value
+ 2025
+ Carrying amount Not later than 1 Later than 1 year
+ year
+ Rupees
+ Trade and other payables 3,907,755,285 3,907,755,285 -
+ Short term borrowings 6,900,000 6,900,000 -
+ Unclaimed dividend 4,911,563 4,911,563 -
+ 3,919,566,848 3,919,566,848 -
+
+
+
+ Gross carrying value
+ 2024
+ Carrying amount Not later than 1 Later than 1 year
+ year
+ Rupees
+ Trade and other payables 3,672,530,717 3,672,530,717 -
+ Unclaimed dividend 4,911,563 4,911,563 -
+ 3,677,442,280 3,677,442,280 -
+
+38.3 Market Risk
+ Market risk is the risk that changes in market prices, such as foreign exchange rates, interest rates and
+ equity prices will affect the Company’s income or the value of its holdings of financial instruments. The
+ objective of market risk management is to manage and control market risk exposures within acceptable
+ parameters, while optimizing the return on risk.
+38.3.1 Interest rate risk
+
+ The interest rate risk is the risk that the fair value or the future cash flows of a financial instrument will
+ fluctuate because of changes in market interest rates. Majority of the interest rate exposure arises from
+ long–term financing, short–term borrowings, long–term investment in debt instruments, loan to
+ subsidiary company, saving accounts and term deposit receipts. At the reporting date the interest rate
+ risk profile of the Company’s interest bearing financial instruments is as follows:
+----
+BECO STEEL LIMITED
+NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2025
+ (a) Fixed rate financial instruments
+ Fair value sensitivity analysis for fixed rate instruments
+ The Company does not account for any fixed rate financial assets and liabilities at fair value through
+ profit and loss. Therefore a change in interest rates at the reporting date would not affect profit and loss
+ account.
+ (b) Variable rate financial instruments
+ 2025 2024
+ Rupees Rupees
+ Financial assets 1,651,036 1,651,036
+
+38.3.2 Price risk management
+ The Company is not exposed to any price risk as there are no financial instruments at the reporting
+ date that are sensitive to price fluctuations.
+
+38.3.3 Capital risk management
+ The Company's objectives when managing capital are to safeguard the Company's ability to continue
+ as a going concern in order to provide returns for shareholders and benefits for other stakeholders and
+ to maintain an optimal capital structure to reduce the cost of capital. In order to maintain or adjust the
+ capital structure, the Company may adjust the amount of dividends to be paid to shareholders, issue
+ new shares or sell assets to reduce debt. Consistent with others in the industry and the requirements of
+ the lenders, the Company monitors the capital structure on the basis of gearing ratio. This ratio is
+ calculated as borrowings divided by total capital employed. Borrowings represent long term financing,
+ lease for related parties and short term borrowings obtained by the Company. Total capital employed
+
+38.3.4 Sensitivity analysis:
+ At reporting date, if the PKR had strengthened or depleted by 1% against the foreign currencies with
+ all other variables held constant, post-tax profit / (loss) for the year would have been lower / (higher)
+ by the amount shown below, mainly as a result of net foreign exchange gain on translation of foreign
+ creditor.
+ 2025 2024
+ Rupees
+ Contract liabilities 241,620 241,620
+ 241,620 241,620
+
+ 39 RECOGNIZED FAIR VALUE MEASUREMENTS - FINANCIAL INSTRUMENTS
+ Fair value is the price that would be received to sell an asset or paid to transfer a liability in an orderly
+ transaction between market participants at the measurement date. In estimating fair value of an asset
+ or liability, the Company takes into account the characteristics of the asset or liability if market
+ participants would take those characteristics into account when pricing the asset or liability at the
+ measurement date.
+
+ In addition, for financial reporting purposes, fair value measurements are categorized into level 1, 2 or
+ 3 based on the degree to which the inputs to the fair value measurements are observable and the
+ significance of the inputs to the fair value measurements in its entirety, which are described as follows
+----
+BECO STEEL LIMITED
+NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2025
+ 42 RELATED PARTY DISCLOSURE
+
+ The Company (“the reporting entity”) in the normal course of business carries out arm’s length
+ transactions with various related parties (“the entities”). Related parties comprise of group company
+ (subsidiary) and entities regarded as related / associated due to common directorship or common
+ management, major shareholders, key management personnel and their close family members (“the
+ relatives”). Major shareholders are those persons having control of or significant influence over the
+ reporting entity. Key management personnel are those persons having authority and responsibility for
+ planning, directing and controlling the activities of the reporting entity, directly or indirectly including
+ Directors (whether executive or otherwise) of the reporting entity.
+
+
+ Following are the related parties / associated companies / undertakings with whom the Company had
+ entered into transactions or had agreements and / or arrangements in place during the financial year,
+ along with the basis of relationship describing common directorship and percentage of shareholding of
+ the Company:
+
+
+ --------- Rupees ---------
+ Opening Balances - 7,700,403
+ Ali Associated Purchases during the year - 650,000
+ Enterprises Company Payments during the year - (8,350,403)
+ Closing Balance - -
+
+ Maximum balance at any time during the year. - 7,950,403
+
+ --------- Rupees ---------
+ Ali Opening Balances 927,904,181 179,244,695
+ Enterprises Sale during the year 926,334,701 187,589,489
+ Associated
+ Re-rolling Receipt during the year (1,832,238,882) (366,834,184)
+ Company
+ Mills Closing Balance 22,000,000 -
+ Limited Sale of goods by the Company - -
+
+
+ Maximum balance at any time during the year. 926,334,701 339,317,092
+
+
+ --------- Rupees ---------
+ Opening Balances - 170,000,000
+ Chaudhary
+ Associated Purchases during the year - 16,412,000
+ Steel Mills
+ Company Payments during the year - (186,412,000)
+ Limited
+ Closing Balance - -
+
+ Maximum balance in the month of July 2025 (June: 2024) - 151,500,000
+----
+BECO STEEL LIMITED
+NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2025
+ --------- Rupees ---------
+ Opening Balances - 254,672,420
+ Chaudhry
+ Received during the year - -
+ Muhammad Shareholder
+ Payments during the year - -
+ Shafique
+ Closing Balance - 254,572,420
+
+
+
+ Maximum balance at any time during the year. - 254,672,420
+
+ --------- Rupees ---------
+ Opening Balances - -
+ Shareholder/ Loan received during the year 27,512,000 -
+ Ali Shafique
+ Director Loan paid during the year - -
+ Closing Balance 27,512,000 -
+
+ Maximum balance at any time during the year. 27,512,000 -
+
+
+
+ --------- Rupees ---------
+ Opening Balances 306,106,696 586,521,696
+ Beco Steel
+ Associated Purchases during the year 3,900,000 101,350,000
+ Re-Rolling
+ Company Payments during the year (310,006,696) (381,765,000)
+ Mills
+ Closing Balance - 306,106,696
+
+
+
+ Maximum balance at any time during the year. 308,556,696 608,671,696
+
+ --------- Rupees ---------
+ Beco Steel Opening Balances 66,022,852 -
+ Ferrous and Associated Purchases during the year 892,471,829 1,374,190,397
+ non-Ferrous Company Payments during the year (585,184,400) (1,308,167,545)
+ Metal Closing Balance 373,310,281 66,022,852
+
+
+
+ Maximum balance at any time during the year. 373,310,281 97,482,118
+
+ --------- Rupees ---------
+ Ali Opening Balances - 50,159,048
+ Enterprises Associated Purchases during the year - 928,114,181
+ Re-rolling Company Payments during the year - (50,369,408)
+ Mills Closing Balance - 927,903,821
+
+ Maximum balance at any time during the year. - 716,686,718
+
+42.1 There were no outstanding balances with related parties as at the year end except for those which have
+ been disclosed separately in relevant notes. Details of salaries and benefits to key management
+ personnel have been disclosed in note 44.
+----
+BECO STEEL LIMITED
+NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2025
+ 43 SHARIAH DISCLOSURE
+ 2025 2024
+ Statement of financial position:
+ Financing / loans / advances obtained
+ as per Islamic mode - -
+ Interest or mark–up accrued on any
+ conventional loan or advance - -
+ Long–term and short–term shariah
+ compliant Investments - -
+ Shariah compliant bank deposits /
+ bank balances / TDRs - -
+
+
+
+ Statement of profit or loss:
+ Revenue earned from a shariah compliant
+ business segment 24 7,451,485,486 3,098,016,876
+ Profit earned from shariah compliant
+ bank deposits / balances / TDRs - -
+ Exchange gain earned 29 - 1,264,061
+ Profit earned from shariah
+ compliant investments - -
+ Profit / interest earned on any
+ conventional loan or advance paid on
+ any conventional loan or advance 29 386,870 918,559
+ Mark up / profit paid on Islamic mode of
+ financing - -
+ Interest paid on any conventional loan or advance - -
+
+
+43.1 Disclosures other than above are not applicable on the company.
+43.2 Source and detailed breakup of other income is provided in note 29.
+
+ 44 REMUNERATION OF CHIEF EXECUTIVE, DIRECTORS AND EXECUTIVES
+
+ The aggregate amount charged in the financial statements for the year for remuneration, including
+ certain benefits, to the full time working directors and executives of the Company is as follows
+
+ 2025
+ Chief Executive Directors Executives
+ Rupees
+
+ Managerial remuneration 5,200,000 1,322,000 38,657,856
+ Bonus / allowances - - -
+ 5,200,000 1,322,000 38,657,856
+
+ Number of persons 1 2 30
+ 2024
+----
+BECO STEEL LIMITED
+NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2025
+ Chief Executive Directors Executives
+ Rupees
+
+ Managerial remuneration 1,200,000 600,000 600,000
+ Bonus / allowances - - -
+ 1,200,000 600,000 600,000
+
+ Number of persons 1 1 1
+
+44.1 Executives mean employees other than the Chief Executive Officer and Directors, whose basic salary
+ exceeds Rs. 1,200,000/– in a financial year.
+44.2 NUMBER OF EMPLOYEES
+ Number
+ Number of employees as at June 30th 48 46
+ Average number of employees during the year 43 40
+
+ 45 PLANT CAPACITY AND ACTUAL PRODUCTION
+ 2025 2024
+ Actual production
+ Melting (Metric Tons) 20,529 16,377
+ Re-rolling (Metric Tons) 46,023 16,377
+ Plant Capacity
+ Melting (Metric Tons) 86,240 86,240
+ Re-rolling (Metric Tons) 187,200 187,200
+
+45.1 Short–fall in actual production of ferrous segment is due to market demand, whereas, short–fall in
+ actual processing of non–ferrous recycling plant is due to working capital constraints. Short–fall in
+ actual melting production of non–ferrous segment is due to shifting of motor breaking process from
+ manual to automation
+
+ 46 RECLASSIFICATION OF ITEMS IN FINANCIAL STATEMENTS / PRESENTATION CHANGES
+ Presentation of the following corresponding figures of items in the financial statements have been
+ reclassified for better presentation.
+ 2024
+ Reclassified from component Reclassified to component Rupees
+ Director Remuneration Salaries and wages (including all benefits) 2,400,000
+
+ Cash and bank balances Advances, deposits, prepayments and other
+ receivables
+ LC margin LC margin 2,648,000
+
+
+ Trade And Other Payables Trade And Other Payables
+ Contract liabilities Advance from customers 13,976,263

@@ -1,0 +1,45 @@
+Label: N215-005
+Company: LSEFSL
+Report year (YEAR): 2016
+
+ao
+Banks Rating Rating 2016 2015
+_ a agency
+5 Short term Long term (Rupees in thousand)
+FaysalBankLimited + Alt ~~ ~AA ~~ ~PACRA 1,991 756
+MCB Bank Limited Ai+ AAA PACRA 31,565 75,530
+Bank Al Falah Limited A1+ AA PACRA 718 20,499
+Bank Al Habib Limited Alt AAt+ PACRA 19,312 102,294
+os Allied Bank Limited Ai+ AAt+ PACRA 0 40,847
+Bank Islami Pakistan Limited Al At PACRA - 272
+Askari Commercial Bank Limited A-1+ AA+ PACRA - 10,536
+United Bank Limited A-1+ AAA JCR-VIS 5 5
+Habib Bank Limited A-1+ AAA JCR-VIS 4,577 1,195
+National Bank of Pakistan Limited A-1+ AAA JCR-VIS 703 164
+or Summit Bank Limited A-1 A JCR-VIS 28,080 17,029
+Pak Brunei Investment Company A-1+ AA+ PACRA - 32,421
+86,751 301,548
+ee
+Due to the Company's long standing business relationships with these counterparties and after giving due
+; consideration to their strong financial standing, management does net expect non-performance by these
+2 counterparties on their obligations to the Company. Accordingly, the credit risk is minimal.
+(c) Liquidity Risk
+Liquidity risk is the risk that an entity will encounter difficulty in meeting obligations associated with financial liabilities.
+es The Company's approach to managing liquidity is to ensure as far as possible to always have sufficient liquidity to
+meet its liabilities when due. The Company is not materially exposed to liquidity risk as substantially all obligations /
+commitments of the Company are short term in nature and are restricted to the extent of available liquidity.
+The following are the coniractuai maturities of financial liabilities as at June 30, 2016 including the discontinued
+operations:
+Carrying Less than More than More than
+amount one year one year but five years
+less than five
+years _
+(Rupees in thousand)
+Deferred liabilities - - - °
+Os Long term deposits 221,995 - 8,490 213,505
+Long term finances 200,000 - 71,429 128,571
+Trade and other payables 122,811 122,811 - - 1
+= MIE $44,806 +(122811 ~~ 79,919 342,076
+7
+—%
+SS —- ee m ee = ——

@@ -1,0 +1,446 @@
+Label: N32-009
+Company: Agha Steel Ind.Ltd
+Report year (YEAR): 2025
+
+About
+Theme
+The company faced unforeseen
+challenges, including a significant
+setback caused by a fire that
+impacted its production capacity
+and led to financial losses. Despite
+this adversity, ASIL have
+demonstrated the strength and
+resilience to navigate through the
+crisis, underscoring our
+commitment to long-term
+sustainability.
+----
+PATTERN OF SHAREHOLDING PATTERN OF SHAREHOLDING
+ as at June 30, 2025 as at June 30, 2025
+ Categories of Shareholders Shareholders Shares Held Shareholders No of Shareholders Share holding Total Shares Held
+ Directors, Chief Executive Officer and their spouse(s) and minor children
+ MUHAMMED SHAHID 1 500 0.00 754 1 to 100 22,270
+ HUSSAIN IQBAL AGHA 1 151,952,057 25.12 567 101 to 500 190,640
+ SHAZIA IQBAL AGHA 1 18,856,625 3.12 1144 501 to 1000 794,616
+ *RAZA IQBAL AGHA 1 124,351,502 20.56 2133 1001 to 5000 5,124,693
+ ASIF AHMED 1 500 0.00 627 5001 to 10000 4,934,922
+ MUHAMMAD ASIF 1 56,194 0.01 270 10001 to 15000 3,389,455
+ 197 15001 to 20000 3,598,366
+ Associated Companies, undertakings and related parties - - - 128 20001 to 25000 2,968,391
+ 95 25001 to 30000 2,692,690
+ NIT and ICP - - -
+ 72 30001 to 35000 2,387,392
+ Banks Development Financial Institutions, Non-Banking Financial Institutions 2 10,182,079 1.68 56 35001 to 40000 2,140,584
+ 46 40001 to 45000 1,964,055
+ Insurance Companies 1 141,750 0.02 63 45001 to 50000 3,113,434
+ 39 50001 to 55000 2,059,285
+ 21 55001 to 60000 1,214,921
+ Modarabas and Mutual Funds 7 26,975,950 4.46 18 60001 to 65000 1,127,010
+ 23 65001 to 70000 1,570,769
+ 7 70001 to 75000 515,680
+ General Public
+ 13 75001 to 80000 1,027,099
+ a. Local 6,296 254,633,933 42.10
+ 10 80001 to 85000 830,293
+ b. Foreign 169 2,616,552 0.43
+ Foreign Companies 1 490,350 0.08 12 85001 to 90000 1,056,151
+ Others 39 14,621,066 2.42 8 90001 to 95000 735,335
+ 31 95001 to 100000 3,100,000
+ Totals 6,521 604,879,058 100.00 8 100001 to 105000 820,116
+ 11 105001 to 110000 1,200,770
+ 5 110001 to 115000 560,787
+ Share holders holding 10% or more Shares Held Shareholders 11 115001 to 120000 1,296,969
+ 3 120001 to 125000 371,250
+ 3 125001 to 130000 382,450
+ HUSSAIN IQBAL AGHA 151,952,057 25.12 4 130001 to 135000 531,250
+ RAZA IQBAL AGHA 124,351,502 20.56 7 135001 to 140000 973,484
+ 2 140001 to 145000 286,750
+ 3 145001 to 150000 449,124
+ *During the period, one of the securities was called without adherence to the due legal process. The pledged shares were subsequently sold 2 150001 to 155000 304,821
+ without following the prescribed legal procedure. Consequently, the shares of one of the shareholders were disposed of, leading to the initiation 2 155001 to 160000 313,366
+ of legal proceedings before the High Court challenging the validity of such transfer on grounds of mala fide action. 3 160001 to 165000 491,750
+ 1 165001 to 170000 170,000
+ However, the free float statement provided by the CDC does not reflect the cancellation or reversal of the title of these shares. 2 170001 to 175000 349,997
+ 2 175001 to 180000 360,000
+ 1 180001 to 185000 183,000
+ 2 185001 to 190000 374,554
+ 2 190001 to 195000 390,000
+ 11 195001 to 200000 2,200,000
+ 4 200001 to 205000 810,113
+ 1 205001 to 210000 207,000
+ 3 210001 to 215000 639,226
+
+
+
+
+100 ANNUAL REPORT 2024 AGHA STEEL INDUSTRIES LTD. 100
+----
+STATEMENT OF FINANCIAL POSITION STATEMENT OF PROFIT OR LOSS AND
+AS AT JUNE 30, 2025 
+ OTHER COMPREHENSIVE INCOME
+ AS AT JUNE 30, 2025
+
+ 2025 2024 2025 2024
+ASSETS Note - - - - Rupees in ‘000’- - - - Note - - - - Rupees in ‘000’- - - -
+ Non-Current Assets Turnover - net 29 10,674,618 13,691,815
+ Property, plant and equipment 6 45,255,437 45,575,831
+ Intangible asset 7 29,830 36,110 Cost of sales 30 (12,652,104) (14,320,123)
+ Long term deposits and receivable 8 21,919 387,360 Gross loss (1,977,486) (628,308)
+ 45,307,186 45,999,301
+ Current Assets
+ Administrative expenses 31 (528,724) (329,110)
+ Stores, spare parts and loose tools 2,079,185 2,869,749
+ Stock-in-trade 9 2,936,853 3,545,206
+ Trade and other receivables 10 2,886,634 4,024,456
+ Selling and distribution costs 32 (351,034) (280,063)
+ Loans and advances 11 1,970,377 2,752,355
+ Deposits 12 17,524 33,063 Finance costs 33 (4,196,677) (4,582,384)
+ Tax refunds due from Government 13 461,431 524,053 (5,076,435) (5,191,557)
+ Cash and bank balances 14 48,462 239,134 Operating loss (7,053,921) (5,819,865)
+ 10,400,466 13,988,016
+ Total Assets 55,707,652 59,987,317 Other expenses 34 (1,055,594) (2,428,857)
+
+EQUITY AND LIABILITIES Other income 35 247,960 655,043
+ Loss before levy and taxation (7,861,555) (7,593,679)
+ Share Capital And Reserves
+ Authorized capital 15 10,250,000 10,250,000 Levy 36 (137,465) (201,232)
+ Loss before taxation (7,999,020) (7,794,911)
+ Share Capital
+ Issued, subscribed and paid up capital 15 6,048,791 6,048,791 Taxation - net 37 787,602 2,706,346
+ Capital Reserve Loss after taxation (7,211,418) (5,088,565)
+ Share premium 16 2,126,687 2,126,687
+ Surplus on revaluation of fixed assets - net 17 15,980,622 16,656,355 Other comprehensive income for the year
+ 18,107,309 18,783,042
+ Revenue Reserve
+ Items that will not be reclassified subsequently
+ Accumulated (loss) / profit (3,229,278) 3,306,407
+ Total Shareholders' Equity 20,926,822
+ to profit or loss
+ 28,138,240
+ Non-Current Liabilities Surplus on revaluation of fixed assets - 22,331,742
+ Long term borrowings 18 - - Deferred tax - (5,675,388)
+ Advance against preference shares 19 750,000 750,000 - 16,656,354
+ Loans from directors 20 415,020 - Total comprehensive (loss) / income for the year (7,211,418) 11,567,789
+ Lease liabilities 21 31,202 72,668
+ Deferred tax liability 22 2,915,144 4,010,148 2025 2024
+ 4,111,366 4,832,816 - - - - Rupees in '000'- - - -
+ Current Liabilities
+ Trade and other payables 23 264,796 645,548 Loss per share - basic and diluted 38 (11.92) (8.41)
+ Accrued markup - on demand 24 7,073,336 3,193,826
+ Short term borrowings - on demand 25 15,378,483 15,226,851 The annexed notes from 1 to 49 form an integral part of these financial statements.
+ Long term borrowings - on demand 26 7,940,282 7,922,670
+ Current portion of lease liabilities 27 12,567 27,366
+ 30,669,464 27,016,261
+ Contingencies and Commitments 28
+ Total Equity And Liabilities 55,707,652 59,987,317
+
+The annexed notes from 1 to 49 form an integral part of these financial statements.
+
+
+
+
+100 ANNUAL REPORT 2025 AGHA STEEL INDUSTRIES LTD. 100
+----
+STATEMENT OF CHANGES IN EQUITY STATEMENT OF CASH FLOWS
+FOR THE YEAR ENDED JUNE 30, 2025 FOR THE YEAR ENDED JUNE 30, 2025 
+ 
+
+ Reserves 2025 2024
+ Capital Revenue
+ A. CASH FLOWS FROM OPERATING ACTIVITIES Note - - - - Rupees in ‘000’- - - -
+ Issued, sub-
+ Total share-
+ Particulars scribed and
+ Share premium
+ Surplus on
+ revaluation of
+ Accumulated
+ Total reserves
+ holders’ equity Loss before levy and taxation (7,861,555) (7,593,679)
+ paid up capital
+ fixed assets
+ (loss) / profit Adjustments for:
+ Depreciation 6.6 1,424,534 429,292
+ - - - - - - - - - - - - - - - - - - - - - - - Rupees in '000' - - - - - - - - - - - - - - - - - - - - - - -
+ Amortization 7.1.1 6,280 6,280
+ Impairment loss on trade receivables - net 10.1 1,055,594 796,055
+ Balance as at June 30, 2023 6,048,791 2,126,687 - 8,394,972 10,521,659 16,570,450 Provision for write-down to NRV 34 - 959,001
+Total comprehensive income for the year
+ Finance cost 33 4,187,466 4,566,244
+Loss after taxation - - - (5,088,565) (5,088,565) (5,088,565) Finance lease markup 33 9,211 16,140
+ Gain on disposal of fixed assets - net 35 (17,015) (2,802)
+ Other comprehensive income - net - - 16,656,355 - 16,656,355 16,656,355 Cash used in operations before working capital changes (1,195,485) (823,469)
+ - - 16,656,355 (5,088,565) 11,567,790 11,567,790
+
+Balance as at June 30, 2024 6,048,791 2,126,687 16,656,355 3,306,407 22,089,449 28,138,240 Changes in working capital
+ Decrease / (Increase) in current assets
+Total comprehensive loss for the year Stores, spare parts and loose tools 364,548 (508,852)
+Loss after taxation - - - (7,211,418) (7,211,418) (7,211,418)
+ Stock-in-trade 9 608,353 5,935,656
+Other comprehensive income - - - - - - Trade and other receivables 10 (77,066) 128,284
+ - - - (7,211,418) (7,211,418) (7,211,418) Loans and advances 11 781,978 (937,009)
+Transferred from surplus on revaluation
+of fixed assets on account of incremental
+ Deposits 12 15,539 (15,431)
+depreciation - net of deferred tax - - (675,733) 675,733 - - 1,693,352 4,602,648
+ Increase in current liabilities
+Balance as at June 30, 2025 6,048,791 2,126,687 15,980,622 (3,229,278) 14,878,031 20,926,822
+ Trade and other payables (319,154) (79,464)
+ Net cash generated from operations 178,713 3,699,715
+*Share premium is held for utilization for purposes as stated in Section 81 of the Companies Act, 2017. Taxes paid - net 13.1 (382,245) (207,074)
+** Accumulated profit can be utilized for meeting contingencies and distribution of profits by way of dividends Workers welfare fund paid 23.1 (3,000) -
+***Surplus on revaluation of fixed assets is a capital reserve, and is not available for distribution to the share holders in accordance with section 241 of the
+Companies Act, 2017. Workers profit participation fund paid 23.2 (58,598) (104,374)
+ Financial charges paid (317,167) (2,196,262)
+The annexed notes from 1 to 49 form an integral part of these financial statements. Net cash (used) in / generated from operations (582,297) 1,192,005
+ B. CASH FLOWS FROM INVESTING ACTIVITIES
+ Long term deposits and receivable recovered - net 8 524,735 62,103
+ Additions in capital work in progress - net 6.8.2 (112,433) (2,531,876)
+ Proceeds from disposal of property, plant and equipment 23,757 5,449
+ Additions in property, plant and equipment 6.1 (572,433) (540,572)
+ Damage of property, plant and equipment 6.2 - 673,801
+ Net cash used in investing activities (136,374) (2,331,095)
+ C. CASH FLOWS FROM FINANCING ACTIVITIES
+ Receipts/ (repayments) of long-term borrowings - net 18 17,612 (413,939)
+ Loans from Directors 20 415,020 -
+ Advance received against shares 19 - 250,000
+ Lease rentals paid 21 (56,265) (43,124)
+ Receipts of short-term borrowings - net 25 151,632 1,497,992
+ Net cash generated from financing activities 527,999 1,290,929
+ Net (decrease) / increase in cash and cash equivalents (A+B+C) (190,672) 151,839
+ Cash and cash equivalents at the beginning of the year 239,134 87,295
+ Cash and cash equivalents at the end of the year 48,462 239,134
+ The annexed notes from 1 to 49 form an integral part of these financial statements.
+
+
+
+
+100 ANNUAL REPORT 2025 AGHA STEEL INDUSTRIES LTD. 100
+----
+NOTES TO THE FINANCIAL STATEMENTS NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2025 FOR THE YEAR ENDED JUNE 30, 2025 
+ 
+
+
+1 LEGAL STATUS AND NATURE OF BUSINESS halted production, further exacerbating the already declining revenue. Additionally, the insurance claim
+ settlement was lower than the original amount requested. 
+ 1.1 Agha Steel Industries Limited (the Company) was incorporated in Pakistan on November 19, 
+ 2013, as a private limited company under the repealed Companies Ordinance, 1984, now the The above facts and circumstances along with the risk and uncertainties, represents a material un-
+ Companies Act, 2017 (the Act). On April 07, 2015, the Company was converted into public limited certainty which may cast significant doubt upon the Company’s ability to continue as a going concern.
+ company. During the financial year 2019, the Company has listed its privately placed Sukuk The Company may not be able to realize its assets and discharge its liabilities in the normal course of
+ certificates. The company is listed on Pakistan Stock Exchange on November 02, 2020. The business. However, the management has reasonable expectations that the Company will have adequate
+ Company is principally engaged in manufacturing and sale of steel bars, wire rods and billets, and resources to continue its business for the foreseeable future. 
+ its registered office and production plants are situated at plot no. N.W.I.Z. /1/ P-133, (SP-6 & 6A), 
+ D-2, Port Qasim Authority, Karachi. Accordingly, the management has taken the following steps to improve the financial conditions and sus-
+ tainability of the future operations of the Company:
+ 1.2 The company has been listed on Pakistan Stock Exchange (PSX) on November 02, 2020 by
+ offering 120,000,000 ordinary shares of Rs. 10 each to the general public at the strike price of Rs. - The Company is actively negotiating with its lenders to restructure both its long-term and short-
+ 32 per share including premium of Rs.22 per share which resulted in IPO proceeds of Rs. 3,840 term loans, excluding the TERF and IFRE facilities. The proposed restructuring plan spans over ten
+ million. years, including a three-year grace period and the management expects that the Master Restructur-
+ ing Agreement (MRA) will be finalized by June 30, 2026.
+ 1.3 During the current year, the Company received a notice of Public Announcement of intention from 
+ potential Acquirer i.e., Fauji Foundation, wherein the potential acquirer has expressed its intention - As of the reporting date, the Company has insurance claim receivable of Rs. 340.334 million on ac-
+ to acquire Shares and Control of the Company. Number of Shares related to intended acquisition count of damaged assets due to fire incident duly accepted by the insurance company. Its recovery
+ was to be determined. Directors agreed to evaluate the non-binding offer, subject to compliance is dependant subject to finalization of MRA with the banking companies. These funds will be utilized
+ with requirements under applicable laws and regulations. However, on November 12, 2024, the for completion of Mi. Da. Rolling Mill. 
+ potential acquirer has withdrawn their offer. 
+ - The management believes that the overall business volumes for the year ended June 30, 2026 will
+ 1.4 The geographical location and addresses of business units are as under: observe growth in the next year and expects to generate sufficient additional cashflows from oper-
+ ating activities to finance the remaining expenditure required for completion of Mi. Da. Rolling Mill.
+ Location Address 
+ Head Office and Factory Plot no. N.W.I.Z./1/P-133, (SP-6 & 6A) D-2 and E-1, Port Qasim - Subsequent to the fire incident, the Company has fully restored its production activities with the
+ Authority, Karachi. injection of Rs. 415.020 million from the sponsoring directors. 
+ 
+ Corporate Office Plot no. G-19, Office # 801, 803 & 804, 8th Floor, Emerald Tower, - The Company is making every effort for recovery of outstanding trade receivables, however, the
+ II Talwar, Block # 5, Clifton, Karachi. management is confident that, in case of non recovery of these long outstanding balances, the
+ Company will continue its operating activities for the foreseeable future without any disruption.
+2 GOING CONCERN ASSUMPTION 
+ 
+ - The successful installation of Mi. Da Rolling Mill will increase the market share and the production
+ During the year, the company incurred gross loss of Rs. 1,977.49 (2024: 628.31) million, loss before
+ yield of the Company. The enhanced revenue will enable the Company to meet its financial debt
+ levy and taxes amounting to Rs. 7,861.56 (2024: 7,593.68) million, loss after taxation amounting to Rs.
+ obligation as per the MRA. 
+ 7,211.42 (2024: 5,088.57 resulting in negative operating cashflows amounting to Rs. 582.3 million. Fur-
+ 
+ ther, the company’s current liabilities exceed its current assets by Rs. -20,269. million. Additionally, all the
+ - The management has prepared ten-year financial projections of the Company based on the cur-
+ banking liabilities are payable on demand at year end comprising of short term borrowing amounting Rs.
+ rent information available to estimate the future business cashflows. These financial projections are
+ 15,378.48 million, long term borrowing amounting to Rs. 7,940.28 million and accrued markup amount-
+ based on various financial and business assumptions such as expected business volumes, restruc-
+ ing to Rs. 7,073.34 million due to breach of covenants. Additionally, market prices of steel declined during
+ tured repayments of bank loan, foreign exchange and interest rates, and inflation factor. Such finan-
+ the year, while cost significantly increased. 
+ cial projections envisages that the Company would be able to generate sufficient cashflows through
+ 
+ its operations and will meet its financial obligations particularly the amounts due to its lenders in
+ The company has also breached certain financial covenant
+----
+NOTES TO THE FINANCIAL STATEMENTS NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2025 FOR THE YEAR ENDED JUNE 30, 2025 
+ 
+
+ 6.7 Particulars of immovable property in the name of the Company are as follows: 2025 2024
+ 7 INTANGIBLE ASSET Note - - - - Rupees in '000'- - - -
+ Total Area Covered
+ Location
+ (Acres) Area (Acres) Computer software - net book value 7.1 29,830 36,110
+
+ Lease hold land and building thereon 7.1 Computer software - net book value
+ Plot No. N.W.I.Z. /1/ P-133,SP-6 D-2, Port Qasim
+ Authority, Karachi. 10 4.25* Gross carrying amount - cost 62,800 62,800
+ Less: Accumulated amortization 7.1.1 (32,970) (26,690)
+ Lease hold land Net book value 29,830 36,110
+ Plot No. N.W.I.Z. /1/ P-133, SP-6 E-1 Port Qasim
+ Authority, Karachi. 17 - 7.1.1 Accumulated amortization
+
+ Corporate Office Opening balance 26,690 20,410
+ Plot no. G-19, Office # 801, 803 & 804, 8th Floor, Amortization during the year 31 6,280 6,280
+ Emerald Tower, II Talwar, Block # 5, Clifton, Karachi. 0.34 0.34 32,970 26,690
+
+ * Represents multi storey buildings. Amortization rates 10% 10%
+ 
+ 2025 2024 8 LONG TERM DEPOSITS AND RECEIVABLE
+ 6.8 Capital work in progress Note - - - - Rupees in '000'- - - -
+ Security Deposits
+ Machinery in transit 6.8.1 13,767,022 13,654,589 Against lease liabilities 25,505 53,595
+ Less: Current portion shown under current assets 12 (12,567) (28,006)
+ 6.8.1 Machinery in transit 12,938 25,589
+ Against utilities 8,981 8,981
+ Opening 13,654,589 11,122,713 21,919 34,570
+ Additions during the year 6.8.2 112,433 1,851,677 Receivable - considered good
+ Borrowing costs 6.8.3 - 680,199 - Unsecured
+ 6.8.2 13,767,022 13,654,589 Due from associated undertaking (related party) 8.1 159,294 383,764
+ Less: Current portion shown under current assets 10 (159,294) (30,974)
+ 6.8.2 Represents expenditure incurred for acquisition and installation of Mi. Da. Rolling Mill under - 352,790
+ balancing modernization and replacement to enhance production capacity of Deform Steel Rebars 21,919 387,360
+ by 400,000 metric tonnes. The management expects that these will be available for commercial
+ production in the coming financial year. 8.1 Represents receivable from Agha Steel Industries - an associated undertaking on account of
+ deferred tax liability recorded in the books of the Company upon acquisition of net assets of
+ 6.8.3 As the Company defaulted on the repayment terms of its long-term financing arrangements. the associated undertaking by the Company as related tax benefits were already availed by the
+ Consequently, such loans have become repayable on demand. In view of this change in status, associated undertaking. As per addendum to the business transfer agreement, the associated
+ the Company has ceased capitalisation of borrowing costs previously attributed to qualifying undertaking will pay the amount to the extent of payment of tax to be made in subsequent years
+ assets, and all subsequent borrowing costs are being charged to the statement of profit or loss as by the Company on yearly basis against the aforementioned deferred tax liability. During the year,
+ finance cost. it has been agreed between the parties that the outstanding balance as at year end will be settled
+ in the next twelve months, accordingly, it is classified under the current assets. The maximum
+ aggregate amount outstanding at any month end during the year was Rs. 383.764 million (2024:
+ Rs. 419.144 million). It carries mark-up at 3 months KIBOR + 1% per annum (2024: 3 months
+ KIBOR + 1%).
+
+
+
+
+100 ANNUAL REPORT 2025 AGHA STEEL INDUSTRIES LTD. 100
+----
+NOTES TO THE FINANCIAL STATEMENTS NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2025 FOR THE YEAR ENDED JUNE 30, 2025 
+ 
+
+
+ Further, in accordance with the State Bank of Pakistan’s prudential regulations and related present and future fixed assets with 25% margin, lien over selected accounts and debt payment
+ guidelines on restructuring/rescheduling of loans, the lending banks have adjusted the principal account and personal guarantees of all sponsors. It carries mark-up at 3 months KIBOR plus 1.35
+ and markup profiles by applying “cost of funds” (generally lower than the contractual markup percent per annum. The Company has incurred transaction cost of Rs. 21.47 million to issue said
+ rate) during the period of default. However, due to the impracticability of reliably determining the certificates. 
+ applicable cost of funds, the Company continues to record both principal and markup based on 
+ the original contractual terms. As a result, the aggregate exposure (principal plus markup) to 18.7 Represents Islamic financing facility up to Rs. 124.743 million for renewable energy (IFRE) for
+ banking companies recognized in these financial statements exceeds the aggregate balances purchase of Solar Panel of 2.25 MW from an Islamic Bank. The loan is secured against registered
+ confirmed or demanded by the respective banks. The difference will be adjusted once a Master Joint Pari Passu Charge of Rs. 224 million over fixed assets (Land, Building, Plant and Machinery)
+ Restructuring Agreement is finalized with the banking companies. 
+ at Plot # NWIZ/1/P133 (SP-6) D-2, PQA, Karachi and personal guarantee of sponsoring directors
+ 
+ 18.2 Represents term finance facility (TF) up to Rs. 150 million from commercial bank to finance and chairperson. The loan carries profit at IFRE base rate + 2% per annum with floor and cap of
+ capital expansion project including civil works / retire machinery LCs. The loan is secured by first/ 3% and 35%. 
+ joint pari passu hypothecation charge over present and future fixed assets (land, building, plant
+ and machinery) amounting to Rs. 667 million inclusive of 25% margin and personal gurantees of 18.8 In 2024 the Company has obtained a shariah compliant privately placed rated sukuk certificates
+ Rs. 1,200 million covering the overall exposure from sponsor directors. The facility carries mark- aggregating to Rs. 3,400 million having face value of Rs. 10,000/- each for a period of 4 years
+ up at average 3 months KIBOR + 0.75% per annum.
+ (inclusive of 1.5 years grace period) for the purpose of settlement of existing long term debt
+ 
+ 18.3 Represents term finance facility (NIDF) up to Rs. 455 million from commercial bank for enhancement (Sukuk I) and partial working capital financing. These carry profit at average 3 months KIBOR
+ of production capacity. The loan is secured by joint pari passu hypothecation charge over plant and plus 80 basis points per annum and is secured against first pari passu hypothecation charge over
+ machinery amounting to Rs. 410 million including 25% margin and equitable mortgage amounting all present and future fixed assets and immovable property amounting to Rs. 6,667 million.The
+ to Rs. 410 million over land and building and personal guarantees of sponsoring directors and Company has incurred transaction cost of Rs. 35.085 million to issue said certificates.
+ chairperson along with personal net worth statements.The loan carries mark-up at 3 months
+ KIBOR + 1% per annum. 
+ 2025 2024
+ 18.4 Represents the loan obtained under SBP temporary economic refinance facility (TERF) up to 19 ADVANCE AGAINST PREFERENCE SHARES Note - - - - Rupees in '000'- - - -
+ Rs. 500 million from a commercial bank for import of machinery. The loan is secured by joint pari
+ Opening 750,000 500,000
+ passu charge over fixed assets (including land, building and palnt and machinery) of the Company
+ Received during the year - 250,000
+ amounting to Rs. 667.67 million with 25% margin and personal guarantees of executive directors Closing 19.1 750,000 750,000
+ with personal net worth statements. The loan carries mark-up at SBP LTFF rate (1%) + 4% per
+ annum.The concessionary benefit relating to the TERF loan has not been recognized in these 19.1 Represents advance of Rs. 750 million received from sponsoring directors and minority
+ financial statements as the loan is currently payable on demand due to breach of covenants. shareholders against proposed issuance of unlisted redeemable cumulative non-convertible
+ non-voting preference shares of Rs. 10 each, carrying preferential dividend at the rate of 6
+ 18.5 In 2023, the company has obtained a syndicated term finance facility (STFF) up to Rs. 2,500 months KIBOR plus 50 basis points per annum, as approved by the members in the annual
+ million (inclusive of green shoe option of up to Rs. 500 million) for a period of six years (inclusive general meeting held on October 16, 2023. The amount remains outstanding as at June 30, 2025
+ of 2 years grace period) from banking companies for the purpose of funding suppliers credit pending completion of legal formalities and regulatory approvals of SECP.
+ which was temporarily repaid through bridge financing and partial financing of CAPEX. The loan
+ is secured against mortgage charge (1st pari passu equitable mortgage Charge) on land with 2025 2024
+ 25% margin and 1st pari passu hypothecation charge over all present & future non-current assets 20 LOANS FROM DIRECTORS Note - - - - Rupees in '000'- - - -
+ (excluding Land & Building) with 25% margin, lien and set off rights over accounts opened and
+ - Related parties
+ personal guarantees of the sponsor directors. It carries mark-up at average 3 months KIBOR plus 415,020 -
+ Loans from directors 20.1
+ 1.5 percent per annum. The Company has incurred transaction cost of Rs. 53 million to obtain the
+ STFF. 20.1 Represents unsecured loan obtained from the directors of the Company amounting to Rs. 415.02
+ million to finance rehabilitation of 
+----
+NOTES TO THE FINANCIAL STATEMENTS NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2025 FOR THE YEAR ENDED JUNE 30, 2025 
+ 
+
+43 OPERATING SEGMENTS 45 TRANSACTIONS WITH RELATED PARTIES 
+ 
+ These financial statements have been prepared on the basis of a single reportable segment and the The related parties comprise associated undertakings, directors and key management personnel of the
+ principal classes of products are deformed bars and billets. Company. The Company in the normal course of business carries out transactions with various related
+ parties. Amounts due to / from related parties are shown under respective notes to these financial state-
+ (i) Total sales of the company is made to the customers within the country. ments. Remuneration of directors being the key management personnel are disclosed in note 40 to these
+ (ii) All non-current assets of the Company as at June 30, 2025 are located in Pakistan. financial statements. Other transactions with related parties during the year are as follows:
+ (iii) The company’s principal classes of products accounted for the following percentage of sales:
+ 2025 2024
+ 2025 2024 2025 2024 - - - - Rupees in '000'- - - -
+ - - - - Rupees in ‘000’- - - - - - - - - percentage - - - - -
+ Associated Undertaking
+ Deformed bars 10,635,283 13,404,811 99.6% 98% Denim International
+ Billets 39,335 273,836 0.4% 2% Sales during the year 99,552 -
+ Iron ore - 13,168 0% 0% Receipts during the year 99,552 -
+ 10,674,618 13,691,815 100% 100%
+ Nitro Chemical And Gases (Private) Limited
+44 SHARIAH COMPLIANCE ACTIVITES AND BALANCES Sales during the year 223,003 144,317
+ Receipts during the year 223,003 144,317
+ As per the requirements of the fourth schedule to the Companies Act, 2017, Companies engaged in the
+ Shariah permissible business activities as their core business activities shall disclose the following: Agha Steel Industries
+ Markup income received during the year 93,369 -
+ 2025 2024 Markup income accrued during the year 40,040 -
+ - - - - Rupees in '000'- - - - Long term receivables recovered 224,470 35,380
+
+ Statement of Financial Position - Liability Side Agha Steel Industries Staff Provident Fund
+ Long term borrowings obtained as per Islamic mode 3,515,387 3,490,387 Employer contributions recognized by the Company 15,581 17,106
+ Short term borrowings obtained as per Islamic mode 2,080,698 2,071,489 Employee contributions recognized by the Company 15,581 17,106
+ Total contributions made to the Trust by the Company 31,162 34,213
+ Statement of Financial Position - Asset Side
+ Shariah compliant bank balances 7,373 346 Key management personnel
+ Shariah compliant bank deposit 7,512 7,510 Directors
+ Loan received from directors 415,020 -
+ Statement of profit or loss Markup accrued during the period 51,997 -
+ Profit earned from shariah compliant bank deposits 2 1,838
+ Revenue earned from Shariah compliant business segment 10,674,618 13,691,815 Agha Welfare Trust
+ Profit paid on Islamic mode of financings 50,245 236,239 Donations made during the year 74,610 38,920
+ Interest paid on conventional bank 148,183 2,080,483
+ 46 UTILIZATION OF PROCEEDS FROM INITIAL PUBLIC OFFERING 
+ Breakup of Other income 
+ - Shariah Compliant In the financial year ended June 30, 2021, the Company issued its shares to general public through IPO
+ Profit from air separation unit - (ASU) 34,721 172,034 to finance the project of expansion of its capacity by installing Mi. Da. Mill Rolling Plant from IPO pro-
+ Gain on disposal of fixed assets - net 17,015 2,802 ceeds as disclosed in note 1.2 to these financial statements.
+
+ - Non Shariah Compliant
+ Mark-up on receivable from associated undertaking 40,040 93,369
+ Insurance compensation - 385,000
+
+
+
+100 ANNUAL REPORT 2025 AGHA STEEL INDUSTRIES LTD. 100

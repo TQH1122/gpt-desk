@@ -1,0 +1,691 @@
+Label: N146-008
+Company: AHL
+Report year (YEAR): 2022
+
+ANNEXURE III
+ Pattern of Shareholding (Symbol : AHCL)
+
+ Categories of Shareholders as at 30th June 2022
+
+ Categories of Shareholders Shareholders Shares Held Percentage
+
+ Directors and their spouse(s) and minor children 13 329,280,461 80.63
+ Associated Companies, undertakings and related parties 5 15,589,134 3.82
+ NIT & ICP 1 724,292 0.18
+ Banks Development Financial Institutions, Non Banking
+ Financial Financial Institutions. 3 307,606 0.08
+ Insurance Companies 3 3,575,889 0.88
+ Modarabas and Mutual Funds - - -
+ General Public - Local 3,082 32,442,420 7.94
+ General Public - Foreign 4 2,029 0.00
+ Others 65 26,453,169 6.48
+ Total 3,176 408,375,000 100.00
+
+
+
+
+38 Arif Habib Corporation Limited
+----
+PATTERN OF SHAREHOLDING
+(SYMBOL : AHCL)
+Categories of Shareholders as at 30th June 2022
+
+
+
+Categories of Shareholders Shareholders Shares Held Percentage
+
+Directors and their spouse(s) and minor children
+Muhammad Arif Habib 2 328,920,967 80.54
+Sirajuddin Cassim 1 229,893 0.06
+Asadullah Khawaja / Lubna Khawaja 3 81,006 0.02
+Muhammad Kashif 1 35,290 0.01
+Nasim Beg / Zari Beg 2 2,078 0.00
+Abdus Samad 1 1,006 0.00
+Muhammad Ejaz 1 121 0.00
+Zeba Bakhtiar 1 100 0.00
+Lubna Khawaja 1 10,000 0.00
+
+Associated Companies, undertakings and related parties
+Sharmin Shahid 1 8,673,000 2.12
+Nida Ahsan 1 6,786,074 1.66
+Tasnim Beg 1 105,000 0.03
+Abdul Rahim Khawaja 1 25,000 0.01
+Muhammad Shahzad 1 60 0.00
+
+NIT & ICP 1 724,292 0.18
+
+Banks Development Financial Institutions, Non Banking
+ Financial Financial Institutions. 3 307,606 0.08
+
+Insurance Companies 3 3,575,889 0.88
+
+Modarabas and Mutual Funds - - -
+
+General Public
+ a. Local 3,082 32,442,420 7.94
+ b. Foreign 4 2,029 0.00
+
+Others 65 26,453,169 6.48
+Total 3,176 408,375,000 100.00
+
+Shareholders holding 10% or more Shares Held Percentage
+
+Muhammad Arif Habib 328,920,967 80.54
+
+
+
+
+ Annual Report 2022 39
+----
+PATTERN OF SHAREHOLDING
+ (SYMBOL : AHCL)
+ As of June 30, 2022
+
+ No. of Shareholders Share holdings' Slab Total Shares Held
+
+ 728 1 to 100 18,265
+
+ 685 101 to 500 207,467
+
+ 454 501 to 1,000 358,209
+
+ 814 1,001 to 5,000 1,942,079
+
+ 187 5,001 to 10,000 1,383,790
+
+ 85 10,001 to 15,000 1,054,393
+
+ 196 15,001 to 500,000 14,114,388
+
+ 22 500,001 to 6,000,000 38,585,712
+
+ 2 600,0001 to 8,000,000 13,116,730
+
+ 1 800,0001 to 10,000,000 8,673,000
+
+ 1 10,000,001 to 100,000,000 76,750,967
+
+ 1 100,000,001 to 252,170,000 252,170,000
+
+ 3,176 408,375,000
+
+
+
+
+40 Arif Habib Corporation Limited
+----
+STATEMENT OF UNCONSOLIDATED FINANCIAL POSITION
+As at 30th June 2022
+
+
+
+ Note 2022 2021
+ (Rupees)
+EQUITY AND LIABILITIES
+
+SHARE CAPITAL AND RESERVES
+
+Authorised share capital 10,000,000,000 10,000,000,000
+
+Share capital
+Issued, subscribed and paid up share capital 14 4,083,750,000 4,083,750,000
+
+Revenue reserves
+General reserve 4,000,000,000 4,000,000,000
+Unappropriated profit 15,793,296,784 13,260,702,933
+
+Fair value reserve 15 (43,327,588) 20,085,153
+
+TOTAL EQUITY 23,833,719,196 21,364,538,086
+
+LIABILITIES
+
+NON-CURRENT LIABILITIES
+
+Deferred taxation - net 16 132,728,896 240,963,798
+Lease liability against right of use assets 17 - 17,941,122
+ 132,728,896 258,904,920
+
+CURRENT LIABILITIES
+
+Other payables 18 51,376,407 5,761,262
+Short term borrowings 19 1,990,793,918 1,102,687,110
+Current portion of lease liability 17 5,762,209 14,782,306
+Taxation - net 20 30,232,789 - 
+Unclaimed dividend 19,206,426 17,338,597
+ 2,097,371,749 1,140,569,275
+TOTAL LIABILITIES 2,230,100,645 1,399,474,195
+
+Contingencies and commitments 21
+
+
+
+
+TOTAL EQUITY AND LIABILITIES 26,063,819,841 22,764,012,281
+
+
+
+The annexed notes from 1 to 40 form an integral part of these unconsolidated financial statements.
+
+
+
+
+ Annual Report 2022 93
+----
+NOTES TO THE UNCONSOLIDATED FINANCIAL STATEMENTS
+For the year ended 30th June 2022
+
+
+6.3 Associates - designated at fair value through other comprehensive income
+ Note Cost Appreciation / Carring amount
+ (diminution) on 2022 2021
+ remeasurement
+ of investments
+ -------------------------------------------------------- (Rupees) --------------------------------------------------------
+
+ Unquoted Entities
+ Pakarab Fertilizers Limited (PFL)
+ 135,000,000 (2021: 135,000,000)
+ fully paid ordinary shares
+ of Rs. 10 each 6.3.1 1,324,332,073 25,667,927 1,350,000,000 1,350,000,000
+
+ National Resources (Private)
+ Limited (NRPL) 9,999,350
+ (2021: 9,999,350)
+ fully paid ordinary shares
+ of Rs. 10 each 12.1 - - - 99,993,500
+ 1,324,332,073 25,667,927 1,350,000,000 1,449,993,500
+
+6.3.1 Investment in PFL represents 30% (2021: 30%) of PFL’s paid up share capital as at June 30, 2022. PFL was incorporated
+ in Pakistan. PFL is engaged in the fertilizers trading business.
+
+ On the basis of current operations of PFL, for details regarding assumptions used in valuation of PFL refer to note
+ 35.2.1, the management believes that continuation of business as trading entity is not the optimum utilization of PFL’s
+ resources and PFL may not be able to discharge its obligation in a timely manner without the Sponsor’s supports. The
+ Sponsors’ of PFL are deliberating over various strategies to maximize return of its shareholder and to operate PFL on
+ a sustainable basis. Based on the discussions amongst the Sponsors’, the management is confident that it will recover
+ value of investment.
+
+6.4 Other equity securities - designated at fair value through other comprehensive income
+
+ Note Cost Appreciation / Carring amount
+ (diminution) on 2022 2021
+ remeasurement
+ of investments
+ -------------------------------------------------------- (Rupees) --------------------------------------------------------
+ Un-Quoted Entities
+ Silk Islamic Development REIT (SIDR)
+ 60,000,000 (2021: Nil) Units of Rs. 10 each 6.4.1 600,000,000 - 600,000,000 - 
+
+ Sun Biz (Private) Limited (SBL)
+ 10,000 (2021: 10,000) fully paid
+ ordinary shares of Rs. 100 each 6.4.2 - - - - 
+ 
+ Al-Khabeer Financial Services
+ 5,000 (2021: 5000) fully paid
+ ordinary shares of Rs. 200 each 6.4.2 - - - - 
+ 
+ 600,000,000 - 600,000,000 -
+
+6.4.1 This represents 60 million units held in a privately placed closed-end shariah compliant apartment development REIT
+ scheme which constitutes 20% of the total 300 million units issued (the Investment). This REIT Scheme is managed by
+ Arif Habib Dolmen REIT Management Company Limited - a related party. The proportionate fair value of the Investment
+ approximates the investment made by the Company in the REIT Units as at June 30, 2022. For details regarding
+ assumptions used in valuation of SIDR refer to note 35.2.1.
+
+6.4.2 These investments were reassessed by the management on initial application of IFRS-9 and based on the available
+ information and it was concluded that the fair value does not differ materially from carrying amount as at June 30, 2022.
+
+6.5 Fair value of long term investments pledged with banking companies against various facilities of the Company amounts
+ to Rs. 6,354.01 million (2021: Rs. 3,581.86 million).
+
+110 Arif Habib Corporation Limited
+----
+NOTES TO THE UNCONSOLIDATED FINANCIAL STATEMENTS
+For the year ended 30th June 2022
+
+
+ 2022 2021
+11.1 Guarantee commission receivable
+ (Rupees)
+ Aisha Steel Mills Limited 325,614 1,051,623
+ Sachal Energy Development (Private) Limited 2,547,645 2,414,655
+ Power Cement Limited 211,920 376,575
+ Arif Habib Limited 904,262 464,883
+ 3,989,441 4,307,736
+
+11.1.1 The maximum amount due in respect of guarantee commission receivable as at the end of any month during the year
+ was Rs. 3.99 million (2021: Rs. 5.16 million).
+
+12. SHORT TERM INVESTMENTS Note 2022 2021
+ (Rupees)
+ Details of the investments are as follows:
+
+ Equity securities at fair value through profit or loss
+ Investment in ordinary shares of related parties 2,639,628,987 3,286,748,289
+ Investment in preference shares of related parties 605,168,208 854,461,693
+ Investment in ordinary shares of other companies 2,202,540,080 1,097,158,330
+ 5,447,337,275 5,238,368,312
+
+ Equity securities at fair value through other comprehensive income
+ Investment in ordinary shares of related parties 12.1 30,997,985 - 
+ 5,478,335,260 5,238,368,312
+
+12.1 This represent investment in National Resources (Private) Limited (NRPL), the Company has 9.99 million (2021: 9.99
+ million) fully paid ordinary shares of Rs. 10 each, representing 9.57% (2021: 9.57%) of NRPL’s paid up share capital as
+ at June 30, 2022. NRPL is in its pre-feasibility stage and has not yet commenced its operations and has yet to apply for a
+ mining license. NRPL intends to carry on the business of exploring, operating and working on mines, quarries and other
+ related activities. The investment is under a joint venture agreement dated 20 November 2020 between sponsors (Y.B
+ Pakistan Limited, Arif Habib Equity (Private) Limited, Liberty Mills Limited, Reliance Commodities (Private) Limited and
+ Mari Petroleum Company Limited). The Company has one director on the Board of the company and has the capacity to
+ nominate one such director.
+
+ During the year, the Company has entered into an agreement with other NRPL’s sponsors where by entire shareholding
+ will be sold to them at a total consideration of Rs. 30.998 million (Rs. 3.10 per share) under the Share Purchase Agrement.
+ Therefore, investment in NRPL has been classified from long term investment to short term investment. Upon occurance
+ of sale, AHCL will cease to be a party under the Joint Venture Agreement dated November 20, 2020.
+
+ Shares will be transferred to the other NPRL’s sponsors once all the regulatory requirements are fullfilled by NRPL.
+
+12.2 Reconciliation of gain on remeasurement of equity securities at 2022 2021
+ fair value through profit and loss (Rupees)
+
+ Cost of investment
+ 4,733,030,351 3,691,198,002
+ Unrealised gain / (loss) - net
+ Balance as at July 1 1,547,170,310 (696,068,791)
+ Unrealised (loss) / gain for the year - net (832,863,386) 2,243,239,101
+ 714,306,924 1,547,170,310
+
+ Balance as at June 30 5,447,337,275 5,238,368,312
+
+12.3 Fair value of short term investments pledged with commercial banks against various financing facilities availed by the
+ Company amounts to Rs. 1,103 million (2021: Rs. 1,498 million).
+
+
+
+ Annual Report 2022 113
+----
+NOTES TO THE UNCONSOLIDATED FINANCIAL STATEMENTS
+For the year ended 30th June 2022
+
+
+
+ Risk management framework 
+
+ The risk management system devised by the Board comprises of a wide range of finely tuned organizational and
+ procedural components and is capable of identifying events and developments impairing the going-concern status of the
+ Company. The risk management system is designed to promote a balanced approach to risks at all organizational levels,
+ identify and analyse the opportunities and risks at an early stage, their measurement and the use of suitable instruments
+ to manage and monitor risks.
+
+34.1 Credit risk
+
+ Credit risk is the risk that a counterparty to a financial instrument will fail to discharge an obligation or commitment that it
+ has entered into with the Company, resulting in a financial loss to the Company.
+
+ Credit risk management 
+
+ It is the Company’s policy to enter into financial contracts with reputable, diverse and creditworthy counterparties and,
+ wherever possible or deemed necessary, obtain collaterals in accordance with internal risk management policies and
+ investment guidelines designed for credit risk management. Management closely monitors the creditworthiness of the
+ Company’s counterparties.
+
+ In order to mitigate credit risk, the Company measures loss allowances at an amount equal to lifetime Expected Credit
+ Losses (ECLs), except for debt securities, loan to related parties, bank balances and other financial assets measured at
+ amortised costs for which credit risk has not increased significantly since initial recognition.
+
+ Exposure to credit risk 
+
+ The Company’s maximum credit exposure (without taking into account collateral and other credit enhancement) at the
+ reporting date is represented by the carrying amount of financial assets as follows:
+ 2022 2021
+ (Rupees)
+ Long term deposits 239,590 139,590
+ Loan to related parties (short term and long term) 971,742,451 168,904,133
+ Guarantee commission receivable 3,989,441 4,307,736
+ Mark-up receivable 56,655,241 15,759,219
+ Other receivable 4,847,988 11,661,316
+ Bank balances 40,946,625 296,045,841
+ 1,078,421,336 496,817,835
+
+ The Company does not take into consideration the value of collateral while testing financial assets for impairment. The
+ Company considers the credit worthiness of counterparties as part of its risk management.
+
+ None of the financial assets are past due.
+
+ Long term deposits
+
+ This include deposit placed with Central Depository Company of Pakistan Limited (CDC) for the purpose of effecting
+ transactions and settlement of listed securities. It is expected that deposits with CDC will be clearly identified as being
+ assets of the Company, hence management believes that it is not materially exposed to credit risk against it. Apart from
+ the above other deposits are with counterparties for provision of continued supply of services. Management does not
+ expect to have any credit risk against such deposits, as it is refundable upon termination of agreement / services from
+ counterparties. Further, this include deposit to Pakistan State Oil Company Limited (PSO) against fuel card. It is expected
+ that deposits with PSO will be adjusted / refunded if needed, hence management does not expect to have any credit risk
+ against such deposits, as it is refundable upon termination of agreement / services from counterparties.
+
+
+
+
+122 Arif Habib Corporation Limited
+----
+NOTES TO THE UNCONSOLIDATED FINANCIAL STATEMENTS
+For the year ended 30th June 2022
+
+
+
+35.2.2 The following table shows a reconciliation from the opening balances to the closing balances for Level 3 fair values.
+ Unquoted equity
+ securities - at fair
+ value through other
+ comprehensive
+ income
+ Rupees
+ Balance at July 1, 2020 1,350,000,000
+ Investment made during the year 99,993,500
+ Gain recognised on remeasurement of investment - 
+ Balance at June 30, 2021 1,449,993,500
+
+ Balance at July 1, 2021 1,449,993,500
+ Loss recognised on remeasurement of investment (68,995,515)
+ Balance at June 30, 2022 1,380,997,985
+
+35.2.3 Investment in subsidiaries - at cost
+
+ Investment in a subsidiary company namely Arif Habib Limited is quoted on the Pakistan Stock Exchange and fair value
+ of investment, based on the available market price, is Rs. 1,828 million (2021: Rs. 3,345.87 million). The said subsidiary
+ is carried at cost and fair value is determined for disclosure purposes. However, the fair value of the investment in the
+ other subsidiary company, being an unlisted company has not been disclosed due to non-availability (and as such not
+ disclosed above).
+
+36. CAPITAL MANAGEMENT
+
+ The Board’s policy is to maintain a strong capital base so as to maintain investor, creditor and market confidence, sustain
+ future development of the business, safeguard the Company’s ability to continue as a going concern in order to provide
+ returns for shareholders and benefit for other stakeholders and to maintain an optimal capital structure to reduce the cost
+ of capital. The Board of Directors monitors the return on capital, which the Company defines as net profit after taxation
+ divided by total shareholders’ equity. The Board of Directors also monitors the level of dividend to ordinary shareholders.
+ There were no changes in Company’s approach to capital management during the year and the Company is not subject
+ to externally imposed capital requirements.
+
+37. TRANSACTIONS AND BALANCES WITH RELATED PARTIES
+
+ Related parties comprise of group companies (including subsidiaries and associates companies), directors and their
+ close family members, major shareholders of the Company, companies where directors also hold directorship, key
+ management personnel and staff provident fund. Transactions with related parties are carried out at contractual / agreed
+ terms. Remuneration and benefits to executives of the Company are in accordance with the terms of the employment
+ while contribution to the provident fund is in accordance with staff service rules. Remuneration of Chief Executive Officer,
+ Directors and Executives is disclosed in note 30 to the unconsolidated financial statements.
+
+ Key management personnel are those persons having authority and responsibility for planning, directing and controlling
+ the activities of the Company. The Company considers its Chief Executive Officer, Chief Financial Officer, Company
+ Secretary, Non-Executive Directors and departmental heads to be its key management personnel. There are no
+ transactions with key management personnel other than their terms of employment / entitlement.
+
+
+
+
+ Annual Report 2022 133
+----
+STATEMENT OF CONSOLIDATED FINANCIAL POSITION
+As at 30th June 2022
+
+
+
+ Note 2022 2021
+ (Rupees)
+EQUITY AND LIABILITIES
+
+SHARE CAPITAL AND RESERVES
+Authorised share capital 21 10,000,000,000 10,000,000,000
+
+Share capital
+Issued, subscribed and paid-up share capital 21 4,083,750,000 4,083,750,000
+
+Capital reserve
+Surplus on revaluation 22 15,432,500 15,432,500
+
+Fair value reserve - 19,404,859
+
+Revenue reserves
+General reserve 23 4,019,567,665 4,019,567,665
+Unappropriated profit 23,920,777,173 21,867,169,830
+Equity attributable to owners of the Parent Company 32,039,527,338 30,005,324,854
+Non-controlling interest 24 3,570,144,157 2,885,565,940
+TOTAL EQUITY 35,609,671,495 32,890,890,794
+
+NON-CURRENT LIABILITIES
+Long term loans - secured 25 7,914,826,418 7,437,261,481
+Land lease liability 26 11,094,657 10,710,114
+Lease liability against right-of-use assets 27 3,683,389 21,466,537
+Loan under State Bank of Pakistan scheme 28 - 9,654,142
+Staff retirement benefits 29 33,327,829 23,064,751
+Deferred taxation - net 30 2,369,239,920 1,808,391,130 
+ 10,332,172,213 9,310,548,155
+CURRENT LIABILITIES
+Trade and other payables 31 1,267,311,521 1,983,092,284
+Accrued mark-up 204,691,207 79,028,184
+Sales tax payable 134,898,204 167,558,320
+Short term borrowings 32 4,422,763,535 3,437,053,359
+Current portion of long term loans - secured 25 2,060,000,000 1,583,000,000
+Current portion of lease liability against right-of-use assets 27 21,656,279 41,479,177
+Current portion of loan under State Bank of Pakistan scheme 28 9,654,142 15,369,743
+Current portion of land lease liability 26 1,360,000 1,360,000
+Payable against purchase of investment - net 21,078,278 53,758,623
+Taxation - net 127,134,106 171,691,021
+Unclaimed dividend 38,371,131 32,258,610 
+ 8,308,918,403 7,565,649,321
+
+Liabilities directly associated with assets classified as held for sale 20 619,347 -
+
+TOTAL LIABILITIES 18,641,709,963 16,876,197,476
+
+Contingencies and commitments 33
+
+TOTAL EQUITY AND LIABILITIES 54,251,381,458 49,767,088,270
+
+The annexed notes from 1 to 54 form an integral part of these consolidated financial statements.
+
+
+
+
+ Annual Report 2022 143
+----
+NOTES TO THE CONSOLIDATED FINANCIAL STATEMENTS
+For the year ended 30th June 2022
+
+
+9.1.2 During the year, AHL sold its 47 residential plots located at Block A, Naya Nazimabad, Deh Manghopir, Gadap Town,
+ Karachi to its related party, M/s. Javedan Corporation Limited for an aggregate sale consideration of Rs. 1,410 million.
+
+9.1.3 The valuation of the investment properties was carried out by an independent external property valuer having appropriate
+ recognised qualification and relevant experience according to which the aggregate fair value and forced sale value of the
+ properties as at 30 June 2022 were Rs. 1,592.39 million (2021: Rs.1,968.8 million) and Rs. 1,241.88 million (2021: Rs.
+ 1,673.48 million), respectively.
+
+9.1.4 Net change in unrealized gain during the year Note 2022 2021
+ (Rupees)
+ Increase in fair value of open plots / offices held at year end 646,212,860 290,384,768
+ Less: Decrease in unrealized gain upon sale 9.1.4.1 (575,000,000) - 
+
+ 71,212,860 290,384,768
+
+9.1.4.1 This represent the unrealized gain previously recognized (i.e. as at June 30, 2021) in relation to 47 residential plots sold
+ during the year to M/s. Javedan Corporation Limited, a related party (refer also note 9.1.2 to these consolidated financial
+ statements).
+
+9.2. Residential flats under construction - at cost
+
+ This represents the aggregate of the initial down payment and subsequent periodic payments made to M/s. Javedan
+ Corporation Limited, a related party, in respect of the purchase of 20 residential flats in Global Residency real estate
+ project situated at Naya Nazimabad, Deh Manghopir, Gadap Town, Karachi. Total agreed purchase consideration of
+ these flats amounts to Rs. 377 million which is to be settled in 55 unequal installments of varying frequency.
+
+ Since, the flats are presently under construction, their fair value cannot be reliably measured. As a result, AHL has elected
+ to measure such investment at cost.
+
+ For financial commitment relating to the above referred periodic payments yet to be made to M/s. Javedan Corporation
+ Limited, please refer note 33.2.2 to these consolidated financial statements.
+
+10. EQUITY ACCOUNTED INVESTEES Note 2022 2021
+ (Rupees)
+ Fatima Fertilizer Company
+ Limited (FFCL) 10.1 & 10.4.1 15,143,342,092 13,999,653,270
+ MCB - Arif Habib Savings and
+ Investments Limited (MCB-AH) 10.2 & 10.4.2 431,638,412 482,381,693
+ National Resources (Private)
+ Limited (NRPL) 20.1 & 10.4.3 - 99,221,751
+ Pakarab Fertilizers Limited (PFL) 10.3 - - 
+ 15,574,980,504 14,581,256,714
+
+10.1 Investment in FFCL represents 15.19% (2021: 15.19%) of FFCL’s paid up share capital as at 30 June 2022. These
+ includes 120,300,000 shares (2021: 113,300,000 shares) having market value of Rs. 4,547.34 million (2021: Rs. 3,257.38
+ million), which has been pledged with the commercial banks as a security against the Parent Company’s borrowings.
+ Market value per share as at 30 June 2022 is Rs. 37.80 (2021: Rs. 28.75).
+
+10.2 Investment in MCB-AH represents 30.09% (2021: 30.09%) of MCB-AH’s paid up share capital as at 30 June 2022,
+ having historical cost of Rs. 81.95 million (2021: Rs. 81.95 million). Market value per share as at 30 June 2022 was Rs.
+ 21.80 (2021: Rs. 36.75). Pursuant to Rule 5(6)(e) of Non-Banking Finance Companies (Establishment and Regulation)
+ Rules, 2003, the Parent Company, being a promoter of MCB-AH, has placed shares in an account marked as ‘Freeze’
+ with the Central Depository Company of Pakistan Limited.
+
+10.3 Investment in PFL (unquoted) represents 135 million (2021: 135 million) fully paid ordinary shares of Rs. 10 each,
+ representing 30% (2021: 30%) of PFL’s paid up share capital as at June 30, 2022, having cost of Rs. 1,324.33 million
+ (2021: Rs. 1,324.33 million). The Group has not recognised loss amounting to Rs. 1,113,6 million (2021: Rs. 1823.22
+ million) in relation to it interest in PFL, because the Group has no obligation in respect of this loss.
+
+
+168 Arif Habib Corporation Limited
+----
+NOTES TO THE CONSOLIDATED FINANCIAL STATEMENTS
+For the year ended 30th June 2022
+
+
+
+32.1 Short term running finance facilities are available to Parent Company and AHL, from various commercial banks, under
+ mark-up arrangements, amounting to Rs. 9,200 million (2021: Rs. 8,700 million). These facilities have various maturity
+ dates up to 30 September 2024 and need to be renewed after that.
+
+ These running finance facilities carry mark-up ranging from 1 month KIBOR + 0.5% to 1% and 3 months KIBOR +
+ 0.5% to 1.75% (2021: 1 month KIBOR + 0.75% to 1%, 3 months KIBOR + 0.55% to 1.75%) calculated on a daily
+ product basis, and is payable quarterly. The aggregate amount of these facilities which have not been availed at the
+ reporting date amounts to Rs. 5,577 million (2021: Rs. 6,228 million).
+
+32.1.1 Total value of securities belonging to customers pledged with financial institutions for the year ended 30 June 2022
+ amounts to Rs. 4.68 million (2021 : Rs. 4.08 million).
+
+32.2 This represents short term Running Musharka (RM) facility of Rs. 1,000 million (2021: 1,000 million short term Running
+ Finance (RF) obtained from Faysal Bank Limited (FBL) by SEDPL, against following securities and is repayable as per
+ the terms of RM over a period of one year. These are secured against the following:
+
+ - Ranking charge over all present and future current and fixed assets of SEDPL.
+
+ - personal guarantee of director Mr. Arif Habib.
+
+
+ This RM facility is further divided into two limits as below:
+
+ - Rs. 990 million at target profit rate of 3M KIBOR plus 2.00% (2021: Rs. 975 million at interest rate of 3M KIBOR
+ plus 2.25% as per RF) payable on a quarterly basis.
+
+ - Rs. 10 million at fixed markup rate of 3% (2021: Rs. 25 million at fixed markup of 3%) payable on quarterly basis
+ as disclosed in note 28.1.
+
+32.3 The fair value of shares of associated companies, shares held for trading and other securities / assets pledged as
+ collateral against short term borrowings amounts to Rs. 14,070 million (2021: Rs. 10,722 million).
+
+33. CONTINGENCIES AND COMMITMENTS
+
+33.1 Contingencies
+
+ Parent Company
+
+33.1.1 During the year ended June 30, 2012, the Securities and Exchange Commission of Pakistan (SECP) issued an order
+ under Section 22 of the Securities and Exchange Ordinance, 1969 (“the Ordinance”) regarding non-compliance of
+ orders passed by it under Section 18A of the Ordinance for depositing confiscated subscription money amounting to
+ Rs. 3.14 million relating to fictitious applications received by the Parent Company for subscription of shares of Summit
+ Bank Limited which were offered to general public by the Parent Company in 2007. On November 2, 2012, Appellate
+ bench of the SECP dismissed the appeal filed by the Parent Company against the order. The Parent Company has
+ filed a constitutional petition challenging the orders passed by the SECP before Honourable High Court of Sindh
+ which has granted ad interim stay. The petition is being contested and management is confident that the petition will
+ be decided in the Parent Company’s favour.
+
+33.1.2 The Parent Company is contesting along with other defendants four suits filed by M/s. Shafi Chemicals Industries
+ Limited (the Plaintiffs) in the year 2002-2003 for damages jointly against Mr. Saleem Chamdia, Mr. Arif Habib, Mr.
+ Aqeel Karim Dedhi, Mr. A. Ghaffar Usman Moosani, Mr. Shahid Ghaffar, the Pakistan Stock Exchange Limited (PSX),
+ the Securities and Exchange Commission of Pakistan (SECP), the Central Depository Company of Pakistan Limited
+ (CDC), Saleem Chamdia Securities (Private) Limited, Arif Habib Corporation Limited, Moosani Securities Limited and
+ Aqeel Karim Dedhi Securities Limited. The suits are for recovery of damages against the decision of the PSX in respect
+ of Risk Management System of its Clearing House during the year 2000. The Chief Executive Officer of the Parent
+ Company was the Chairman of the Board of Directors of PSX during the year 2000. The Parent Company has been
+ made party to the suits by the plaintiffs. Individual liability of respective parties and undertakings is not quantifiable.
+
+ Annual Report 2022 187
+----
+NOTES TO THE CONSOLIDATED FINANCIAL STATEMENTS
+For the year ended 30th June 2022
+
+
+
+49. TRANSACTIONS AND BALANCES WITH RELATED PARTIES
+
+ Related parties comprises of the Group companies, directors and their close family members, major shareholders of the
+ Group, key management personnel and staff provident fund. Transactions with related parties are carried out at rates
+ agreed under the agreement / contract.
+
+ Key management personnel are those persons having authority and responsibility for planning, directing and controlling
+ the activities of the entity, directly or indirectly, including any director (whether executive or otherwise) of that entity. The
+ Group considers its Chief Executive Officer, Chief Financial Officer, Company Secretary, Non-executive Director and
+ Departmental Heads to be its key management personnel. Remuneration and benefits to executives of the Group are in
+ accordance with the terms of the employment while contribution to the provident fund is in accordance with staff service
+ rules. Remuneration of chief executive, directors and executives (key management personnel) are disclosed in note 45 to
+ these consolidated financial statements.
+
+ Transactions with related parties during the year other than those disclosed elsewhere in these consolidated financial
+ statements are given below:
+
+ Name of the related party Transactions during the year 2022 2021
+ (Rupees)
+ Associates
+
+ Fatima Fertilizer Company Limited Dividend received 1,116,500,721 1,435,500,927
+
+ MCB - Arif Habib Savings and
+ Investments Limited Dividend received 102,904,793 97,488,752
+
+ Pakarab Fertilizers Limited Loan extended 813,153,536 - 
+ Markup on loan 28,365,691 - 
+
+ Associated companies by virtue of common 
+ directorship and other related parties
+
+ Aisha Steel Mills Limited Loan extended 1,725,000,000 1,630,000,000
+ Loan repaid 1,753,433,492 1,630,000,000
+ Markup on loan 23,102,714 33,356,858
+ Guarantee commission 2,028,465 4,453,511
+ Dividend income 58,143,232 - 
+
+ Power Cement Limited Loan extended 1,000,000,000 462,000,000
+ Loan repaid 1,000,000,000 462,000,000
+ Markup on loan 3,406,987 922,124
+ Guarantee commission 1,037,120 2,037,768
+
+ Safe Mix Concrete Limited Loan extended 173,600,000 - 
+ Loan repaid 155,481,726 - 
+ Markup on loan 1,818,274 -
+
+ Javedan Corporation Limited Mark-up income on loan 12,915,710 1,393,518
+ Mark-up paid on loan 20,157,189 - 
+ Loan extended 380,000,000 450,000,000
+ Loan recovered 380,000,000 450,000,000
+ Loan obtained 1,780,000,000 - 
+ Loan repaid 980,000,000 - 
+ Purchase of Plots - 152,500,000
+ Brokerage commission on sale
+ of securities 322,500 322,500
+ Advance against booking of flats 64,942,880 - 
+ Sale of investment property 1,410,000,000 - 
+ Development charges paid 22,375,601 - 
+ Trade receivable at year end 80,000 - 
+212 Arif Habib Corporation Limited

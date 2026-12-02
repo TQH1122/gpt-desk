@@ -1,0 +1,749 @@
+Label: N06-012
+Company: AKD Securities Limited
+Report year (YEAR): 2026
+
+Money Market
+• One of the top brokers in the market.
+• Actively advice diverse clients such as banks,
+ corporates, insurance companies, mutual funds,
+ DFIs, NBFCs etc.
+• Active across multiple products such as sukuks,
+ T-Bills, commercial papers, promisery notes,
+ overnight, term funding etc.
+
+
+
+
+ AKD SECURITIES LIMITED 14
+----
+Financial Performance
+
+The financial performance of your Company for the year ended June 30, 2026, as compared to last year is as
+follows
+
+
+ Particulars 30 June 2026 30 June 2025
+
+ Rs. Rs.
+ Operating revenue 3,021,317,337 1,953,704,329
+ Operating profit 7,479,180,134 4,203,638,490
+ Profit before income and final tax 7,457,131,792 4,136,284,044
+ Profit after tax 5,770,022,192 3,156,335,624
+ Earnings per share 10.34 5.66
+
+
+
+The Company delivered a strong and resilient Future Outlook
+financial performance during 2026, achieving
+substantial growth across its core business segments. Real GDP is expected to improve and remain broad
+Operating revenue increased by 55% compared with based in FY27, as the stabilization gains of last 4
+the preceding year, reflecting sustained business years continued to support economic recovery and
+momentum and the Company’s ability to capitalize on strengthen prospects for sustainable growth.
+opportunities across the capital markets. Moreover, reforms aimed at enhancing agricultural
+ productivity, revitalizing industrial activity, promoting
+The Brokerage Division remained the principal driver exports, and expanding the digital landscape are
+of the Company’s performance. Total brokerage expected to support the attainment of 5.7% growth in
+revenue increased to PKR 2,898 million, compared the medium term. Inflation is projected to remain
+with PKR 1,921 million in FY2025, representing an within the SBP’s target range of 5–7%, supported by
+impressive 51% year-on-year growth. Equity easing global commodity prices post positive
+Brokerage continued to be the largest contributor to settlement of Middle East crisis. This, along with
+brokerage revenue, while the Money Market and exports diversification and pick up in Food sector
+Commodity Brokerage businesses also recorded exports, is expected to help contain the trade deficit.
+significant growth during the year, contributing to the The government’s push to scale up domestic
+overall expansion of the Company’s revenue base. production, coupled with growth in IT exports and the
+ deployment of skilled labor to GCC, would further
+The Financial Advisory Division also delivered strengthen the external account position.
+exceptional growth during the year. Revenue from the Consequently, the current account deficit is expected
+division increased by Rs. 113 million, representing a to remain at a sustainable level of 0% to 1% of GDP
+remarkable 278% increase compared with the over the medium term, supporting stable economic
+corresponding period of the previous year. growth.
+
+On the expense side, administrative and operating Pak Rupee is expected to remain strong, supported
+costs increased by 27%, mainly reflecting inflationary by robust workers’ remittance inflows, lower interest
+pressures and higher variable costs associated with payments, improving foreign exchange buffers, and
+the growth in business volume. renewed access to international markets following
+ credit rating upgrades. Moreover, upcoming schemes
+The Company’s improved financial performance was to encourage remittances are expected to outweigh
+also reflected in its earnings per share. EPS increased the impact of reduced subsidies for remittances amid
+to Rs. 10.34 from Rs. 5.66 in FY2025, representing an structural improvements in the FX market and
+increase of 83% year-on-year. This significant strengthened governance. The recent uptick in oil and
+improvement demonstrates the Company’s strong other commodity prices along with lower RLNG
+earnings growth and enhanced value generation for inflows will also help offset any rise in petroleum
+its shareholders. imports, thereby keeping persistent external
+ pressures at bay.
+Overall, 2026 marked a year of significant growth and
+improved profitability for the Company, supported by
+strong brokerage performance, notable expansion in
+Financial Advisory activities, and continued growth
+across its diversified business segments.
+
+
+
+
+ 45 ANNUAL REPORT 2026
+----
+Statement of Financial Position
+As at June 30, 2026
+
+
+ June-26 June-25
+ Note ------------------(Rupees)------------------
+ASSETS
+Non-current assets
+Property and equipment 7 1,578,496,430 1,516,972,729
+Investment property 8 368,615,075 390,298,315
+Intangible assets 9 3,158,686,652 3,153,208,125
+Long-term investments 10 1,215,047,494 1,012,121,168
+Long-term loans and advances 11 325,577,148 78,122,000
+Long-term deposits and prepayments 12 41,397,233 39,628,041
+ 6,687,820,032 6,190,350,378
+Current assets
+Short-term investments 14 8,760,690,081 5,432,003,716
+Trade debts 15 356,020,274 470,825,760
+Deposits, prepayments and other receivables 16 7,392,354,006 5,506,787,350
+Loans and advances 17 1,971,256,605 877,398,313
+Cash and bank balances 18 3,037,344,200 1,567,400,554
+ 21,517,665,166 13,854,415,694
+TOTAL ASSETS 28,205,485,198 20,044,766,072
+
+EQUITY AND LIABILITIES
+Share capital and reserves
+
+Authorized Capital
+700,000,000 Ordinary shares of Rs. 10 each 7,000,000,000 7,000,000,000
+
+Issued, subscribed and paid-up capital 19 5,578,341,710 5,578,341,710
+Share premium 2,302,905,878 2,302,905,878
+Fair value reserve 100,005,979 451,852,141
+General reserve 18,752,260 18,752,260
+Accumulated profit 8,854,333,398 3,642,145,376
+ 16,854,339,224 11,993,997,365
+Non-current liabilities
+Deferred taxation - net 13 891,395,100 230,955,137
+Lease liability 20 67,867,814 16,617,388
+ 959,262,914 247,572,525
+Current liabilities
+Trade and other payables 21 10,130,013,033 6,937,681,224
+Short term financing-secured 22 - 445,997,918
+Current portion of lease liability 20 27,187,848 10,316,779
+Unclaimed dividend 6,086,318 7,242,666
+Taxation - net 228,595,861 380,063,680
+Accrued mark-up 23 - 21,893,915
+ 10,391,883,060 7,803,196,182
+TOTAL EQUITY AND LIABILITIES 28,205,485,198 20,044,766,072
+
+Contingencies and Commitments 24
+
+The annexed notes 1 to 46 form an integral part of these financial statements.
+
+
+
+
+Chief Executive Officer Director Chief Financial Officer
+
+
+ 79 ANNUAL REPORT 2026
+----
+Notes to the Unconsolidated Financial Statements
+For the year ended june 30, 2026 
+
+
+ June-26 June-25
+ Note ---------------- (Rupees) ----------------
+
+ Addition/Transfer during the year
+ Additions (at Cost) - -
+ Transfers (Cost) - 76,275,552
+ Transfers (Accumulated Depreciation) - (3,813,778)
+ Depreciation charge for the year 29.2 (21,683,240) (21,683,240)
+
+ Carrying amount as at 30 June, 2026. 368,615,075 390,298,315
+
+ Analysis of net book value
+
+ As at June 30, 2026
+ Cost 433,664,795 433,664,795
+ Accumulated depreciation (65,049,720) (43,366,480)
+ Net book value 368,615,075 390,298,315
+ Depreciation rate (% per annum) 5 5
+
+8.1 The Investment property comprises 17 offices of 17,133.26 square feet on the 2nd, 4th & 5th Floor, Continental
+ Trade Centre Block 8, Clifton, Karachi, Pakistan, the fair value of which has been determined based on the valuation
+ carried out by an independent professional valuer as of June 30, 2026 which amounting to Rs.433.664 million (2025:
+ Rs.433.664 million ) and has a forced sale value amounting to Rs 349.59 million (2025: Rs 349.59 million ) 
+ 
+8.2 The said property is rented out by Mr. Aqeel Karim Dhedhi related party. The company has made an agreement
+ with Mr. Aqeel Karim Dhedhi to receive the rent of the said property (refer note 31) from Mr. Aqeel Karim Dhedhi till
+ the said property is transferred to the company’s name after its clearance from financial institution with which it was
+ mortgaged against the financing used by the company.
+
+9 INTANGIBLE ASSETS
+
+ June-26
+ Membership TREC -PSX
+ Computer Booths at License and
+ and booth of (Note 9.1 & Goodwill Total
+ software PSX trademark
+ PMEX 9.2)
+ ------------------------------------------------------------------ (Rupees) -------------------------------------------------------------------
+ As at July 01, 2025
+ Cost 33,742,872 8,250,000 950,200 1,223,050 2,500,000 3,137,826,767 3,184,492,889
+ Accumulated amortization (30,761,484) - - (523,280) - - (31,284,764)
+ Net book value at the beginning of the year 2,981,388 8,250,000 950,200 699,770 2,500,000 3,137,826,767 3,153,208,125
+
+ Deletion / Surrender
+ - Cost - - - - - - -
+ - Accumulated amortization - - - - - - -
+ - - - - - - -
+
+ Addition during the year 7,150,000 - - - - - 7,150,000
+ Amortization for the year (1,671,473) - - - - - (1,671,473)
+ Net book value at the end of the year 8,459,915 8,250,000 950,200 699,770 2,500,000 3,137,826,767 3,158,686,652
+
+ Analysis of Net Book Value
+ Cost 40,892,872 8,250,000 950,200 1,223,050 2,500,000 3,137,826,767 3,191,642,889
+ Accumulated amortization (32,432,957) - - (523,280) - - (32,956,237)
+ Net Book Value as at 30 June 2026 8,459,915 8,250,000 950,200 699,770 2,500,000 3,137,826,767 3,158,686,652
+
+ Amortization rate (% per annum) 33.33 - - 33.33 - -
+
+
+
+
+ AKD SECURITIES LIMITED 94
+----
+Notes to the Unconsolidated Financial Statements
+For the year ended june 30, 2026 
+ As a result of the reassessment, the recoverable amount of the investment increased and the Company recognized
+ a reversal of impairment loss amounting to Rs. 187.5 million in profit or loss during the year.
+
+10.3 Investment ‘at fair value through Other Comprehensive Income
+
+ June-26 June-25 Note June-26 June-25
+ Carrying Carrying
+ Number of shares Name of the Investee Company Cost Cost
+ value value
+ Quoted shares
+ 1,602,953 1,602,953 Pakistan Stock Exchange Limited 10.3.1, & 10.3.4 1,438,000 86,142,694 1,438,000 44,834,595
+
+
+ Unquoted shares
+ 3,370 3,370 Al Jomaih Power Limited 10.3.2 & 10.3.4 184,196,957 258,690,102 184,196,957 624,281,900
+ New Horizon Exploration and Production Limited
+ (Related Party) 10.3.3
+ 14,760,000 14,760,000 - Class 'A' ordinary shares 31,628,571 - 31,628,571 -
+ Less: impairment (31,628,571) - (31,628,571) -
+ - - - -
+ 185,634,957 344,832,796 185,634,957 669,116,495
+
+
+10.3.1 Fair value of the investment as the year end was Rs. 53.74 per share (2025: 27.97 per share) as per quoted market
+ price. 
+ 
+10.3.2 The Company’s investment in unquoted shares of Al Jomaih Power Limited (AJPL) incorporated in Cayman Island
+ are valued at its fair value based on the net assets value of the investee Company as at December 31, 2023. The
+ company holds 1.55% of total issued certificates of AJPL. To date company has received a return of Rs 72 million in
+ forms of dividends and the total cost of investment is Rs 184.19 million (2025: 184.19 million). 
+ 
+10.3.3 In year 2015, the management recorded impairment of its investment in New Horizon Exploration and Production
+ Limited (NHEPL) in accordance with IAS-36 which was again tested for impairment as required by IFRS 9 adopted
+ by the company on January 01, 2019. The recoverable amount of investment was estimated using “Value in use”
+ approach. In considering the impairment, various business assumptions for estimating cash flows were used, which
+ includes but are not limited to, historical performance of the investment, development and production activity in
+ NHEPL’s working interests, recoverability of future cash flows from the investment etc. Based on such analysis,
+ the Company fully impaired it’s investment in NHEPL and an impairment loss of Rs. 31.63 million was recognized
+ up to year 2016. During the current year, the Company reversed the impairment previously recognized against
+ its investment in SVPL, as funds were received from M/s. Noor Developers (Private) Limited in SVPL against the
+ advance paid for property. Accordingly, management reassessed the recoverable value of the investment and
+ recognized a reversal of impairment to the extent considered recoverable.
+
+10.3.4 Reconciliation of unrealized gain / (loss) on investment ‘at fair value through Other Comprehensive
+ Income 
+
+ June-26 June-25
+ Note ---------------- (Rupees) ----------------
+ Pakistan Stock Exchange Limited
+ Opening 43,396,595 19,095,828
+ Unrealized gain during year 10.3.1 41,308,099 24,300,767
+ Closing 84,704,694 43,396,595
+
+ Al Jomaih Power Limited
+ Opening 440,084,943 428,153,683
+ Unrealized (loss) / gain during year 10.3.2 (365,591,798) 11,931,260
+ Closing 74,493,145 440,084,943
+
+ Total unrealized (loss) / gain during year (324,283,699) 36,232,027
+
+
+
+
+ 97 ANNUAL REPORT 2026
+----
+Notes to the Unconsolidated Financial Statements
+For the year ended june 30, 2026 
+
+
+ June-26 June-25
+ Note ---------------- (Rupees) ----------------
+21 TRADE AND OTHER PAYABLES
+
+ Trade creditors 21.1 9,321,557,660 6,187,605,828
+ Payable to National Clearing Company of Pakistan Limited - 63,980,830
+ Accrued liabilities 344,183,239 398,421,672
+ Withholding tax 10,054,370 36,646,462
+ Provision for Workers' Welfare Fund - Sindh 285,022,190 133,346,331
+ Payable to Staff Provident Fund 9,668,444 12,068,000
+ Unclaimed deposits by clients 112,671,745 31,529,720
+ Others 21.2 46,855,385 74,082,381
+ 10,130,013,033 6,937,681,223
+
+21.1 This includes Rs. 22,394,651 (2025: 6,277,452) payable to related parties. 
+
+21.2 Including Rs. 8,565,993 (2025: 7,370,432) payable to related parties. 
+
+21.3 Capital Gain Tax Payable to NCCPL related to Clients amounting to Rs. 275,102 (2025: Rs.22,221,726) is also
+ included.
+
+ June-26 June-25
+ Note ---------------- (Rupees) ----------------
+
+22 SHORT TERM FINANCING- SECURED
+
+ Loan from Financial Institution 22.1 - 445,997,918
+ - 445,997,918
+
+22.1 This represents a short-term Shares Murabaha Facility obtained from Dubai Islamic Bank Pakistan Limited,
+ amounting to Rs. 450 million. The facility was structured on a run-down basis under a markup arrangement at the
+ rate of 6-month KIBOR plus 1% for a tenor of 180 days. The loan was secured through the pledge of shares and
+ personal guarantees provided by the sponsor.During the year, the entire loan was fully repaid.
+
+ June-26 June-25
+ ---------------- (Rupees) ----------------
+
+23 ACCRUED MARK-UP:
+
+ Accrued mark-up - 21,893,915
+
+
+24 CONTINGENCIES AND COMMITMENTS 
+ 
+24.1 Contingencies: 
+ 
+24.1.1 The income tax authorities substitute Section 5A of Income Tax Ordinance 2001 through Finance Act 2017 which
+ requires company to be subjected to additional tax of 7.5% of the accounting profit before tax if it fails to distribute at
+ least 40% of profit after tax within six months of the end of tax year through cash or bonus. However, the company
+ has filed an appeal before the Honorable High Court of Sindh at Karachi dated September 29, 2017. The Honorable
+ High Court of Sindh has granted Stay orders in favor of the company. During the year 2021 the Honorable High Court
+ of Sindh at Karachi dated April 30, 2021 decided the appeal in favour of the company. The case is currently pending
+ before the Supreme Court of Pakistan and is awaiting fixation. 
+ 
+
+
+
+
+ 105 ANNUAL REPORT 2026
+----
+Notes to the Unconsolidated Financial Statements
+For the year ended june 30, 2026 
+
+24.1.10 The Company has filed Appeal No. 1087/2025 dated June 3, 2025, before the Commissioner (Appeals), Sindh
+ Revenue Board, Karachi, challenging Order-in-Original No. 2778 of 2022, which raised a tax demand of Rs. 12.51
+ million. In compliance with procedural requirements, Rs. 1.5 million has been deposited, and a stay of the impugned
+ demand has been granted by the appellate authority. Based on legal counsel’s opinion, management believes
+ the Company has a strong case on both legal and factual grounds, and balance of convenience also favors the
+ Company. Accordingly, no provision has been recorded in the financial statements as of the reporting date.
+
+ June-26 June-25
+ Note ---------------- (Rupees) ----------------
+24.2 Commitments:
+
+ Air Karachi (Pvt) Ltd. 11.3 150,000,000 200,000,000
+ During the year, the Company has provided corporate guarantee
+ issued in favo of UBL Bank Limited on behalf of its parent
+ company AKD Group Holding (Private) Limited. 2,350,000,000 -
+
+25 OPERATING REVENUE
+
+ Brokerage 3,333,090,161 2,208,789,365
+ Subscription research income 755,832 2,504,171
+ Financial advisory fee 129,691,250 34,316,443
+ Underwriting commission 10,977,694 1,150,000
+ Less: sales tax on services (453,197,600) (293,055,650)
+ 3,021,317,337 1,953,704,329
+26 GAIN ON SALE OF SHORT TERM INVESTMENTS
+ ‘AT FAIR VALUE THROUGH PROFIT AND LOSS’ - NET
+
+ Quoted equity securities 921,076,265 544,415,860
+ Debt securities 1,777,978 4,194,008
+ 922,854,243 548,609,868
+27 NET UNREALISED GAIN ON RE-MEASUREMENT
+ OF INVESTMENTS
+
+ Long Term Investments 10.4.1 68,600,934 86,224,673
+ Short Term Investments 14.1 4,027,374,170 1,859,960,530
+ 4,095,975,104 1,946,185,203
+28 MARK-UP / PROFIT ON BANK DEPOSITS
+ AND OTHER INCOME
+
+ Profit on bank deposits & Exposure 369,393,346 596,012,924
+ Profit on Sukkuk 29,693,931 -
+ Mark up on loan to related parties 98,733,602 157,230,061
+ Profit on PPTFCs 1,828,536 -
+ Custody charges 25,075,486 32,500,036
+ Others 289,584 269,722
+ 525,014,485 786,012,743
+
+
+
+
+ 107 ANNUAL REPORT 2026
+----
+Directors’ Review to the Members
+on the Consolidated Financial Statements
+
+The Board of Directors presents the report on consolidated financial statements of AKD Securities Limited and its
+wholly owned subsidiary, AKD Ventures (Private) Limited, for the year ending June 30, 2026.
+
+The consolidated financial results of the group for the year ended June 30, 2026, under review, are summarized
+as follows:
+
+
+ 2026 2025
+
+ --------------- (Rupees) ---------------
+ Operating revenue 3,021,317,337 1,953,704,329
+ Operating profit 7,483,179,527 4,203,499,846
+ Profit before income and final tax 7,447,494,904 4,136,145,401
+ Profit after tax 5,771,270,803 3,156,196,981
+ --------------- (Rupees) ---------------
+
+ Earnings per share 10.35 5.66
+
+
+Summary of changes in equity
+
+The financial performance for FY26 demonstrated significant improvement. Profit after tax increased to PKR
+5,771 million from PKR 3,156 million in FY25, a growth of 82%. This resulted in a corresponding increase in
+Earnings per Share to PKR 10.35, against PKR 5.66 reported in the previous financial year.
+
+Pattern of Shareholding
+
+The pattern of shareholding as of June 30, 2026, along with disclosure required under the code of Corporate
+Governance is annexed to the report.
+
+On behalf of the Board of Directors
+
+
+
+
+ Chief Executive Officer Director
+
+
+
+
+ Karachi: September 30, 2026
+
+
+
+
+ 127 ANNUAL REPORT 2026
+----
+Consolidated Statement of Financial Position
+As at June 30, 2026
+
+
+ June-26 June-25
+ Note ------------------ (Rupees) ------------------
+ASSETS
+Non-current assets
+Property and equipment 7 1,578,496,430 1,516,972,729
+Investment property 8 368,615,075 390,298,315
+Intangible assets 9 3,158,686,652 3,153,208,125
+Long-term investments 10 1,027,547,494 1,012,121,168
+Long-term loans and advances 11 325,577,148 78,122,000
+Long-term deposits and prepayments 12 41,397,233 39,628,041
+ 6,500,320,032 6,190,350,378
+Current assets
+Short-term investments 14 8,947,690,081 5,432,003,716
+Trade debts 15 356,020,274 470,825,760
+Deposits, prepayments and other receivables 16 7,392,693,245 5,506,788,581
+Loans and advances 17 1,971,256,605 877,398,313
+Cash and bank balances 18 3,041,072,068 1,567,571,441
+ 21,708,732,272 13,854,587,811
+TOTAL ASSETS 28,209,052,304 20,044,938,189
+
+EQUITY AND LIABILITIES
+Share capital and reserves
+
+Authorized Capital
+700,000,000 Ordinary shares of Rs. 10 each 7,000,000,000 7,000,000,000
+
+Issued, subscribed and paid-up capital 19 5,578,341,710 5,578,341,710
+Share premium 2,302,905,878 2,302,905,878
+Fair value reserve 56,635,098 408,481,260
+General reserve 18,752,260 18,752,260
+Accumulated profit 8,898,652,583 3,685,215,951
+ 16,855,287,529 11,993,697,059
+Non-current liabilities
+Deferred taxation - net 13 891,395,100 230,955,137
+Lease liability 20 67,867,813 16,617,388
+ 959,262,913 247,572,525
+Current liabilities
+Trade and other payables 21 10,130,885,317 6,938,390,868
+Short term financing-secured 22 - 445,997,918
+Current portion of lease liability 20 27,187,848 10,316,779
+Unclaimed dividend 6,086,320 7,242,666
+Taxation - net 230,342,377 379,826,459
+Accrued mark-up 23 - 21,893,915
+ 10,394,501,862 7,803,668,605
+TOTAL EQUITY AND LIABILITIES 28,209,052,304 20,044,938,189
+ 24
+Contingencies and Commitments
+
+The annexed notes 1 to 46 form an integral part of these financial statements.
+
+
+
+
+Chief Executive Officer Director Chief Financial Officer
+
+
+ 135 ANNUAL REPORT 2026
+----
+Notes to the Consolidated Financial Statements
+For the Year Ended June 30, 2026 
+
+ In calculating the present value of lease payments, the group uses the incremental borrowing rate at the lease
+ commencement date if the interest rate implicit in the lease is not readily determinable. After the commencement
+ date, the amount of lease liabilities is increased to reflect the accretion of interest and reduced for the lease payments
+ made. In addition, the carrying amount of lease liabilities is remeasured if there is a modification, a change in the
+ lease term, a change in the in-substance fixed lease payments or a change in the assessment to purchase the
+ underlying asset. 
+ 
+5.22 Short term leases and leases of low-value assets
+ 
+ The group applies the short-term lease recognition exemption to its short-term leases of property and equipment
+ (i.e., those leases that have a lease term of 12 months or less from the commencement date and do not contain a
+ purchase option). It also applies the lease of low-value assets recognition exemption to leases that are considered
+ of low value. Lease payments on short term leases and leases of low-value assets are recognized as expense on a
+ straight-line basis over the lease term. 
+ 
+5.23 Fiduciary Assets 
+ 
+ Assets held in trust or in a fiduciary capacity by the group are not treated as assets of the group and accordingly are
+ not included in these financial statements. 
+ 
+5.24 Related Party Transactions 
+ 
+ Related party transactions are carried out on an arm’s length basis and exceptions are backed by the approval
+ of board of directors. Pricing of these transactions are determined on the basis of comparable uncontrolled price
+ methods, which sets the price by reference to the comparable goods and services sold in an economical comparable
+ market to the buyer unrelated to the seller. 
+ 
+5.25 Investment in subsidiary 
+ 
+ Investments in subsidiary are stated at cost less accumulated impairment losses, if any. 
+ 
+6 ACCOUNTING ESTIMATES AND JUDGEMENTS 
+ 
+ The preparation of financial statements requires management to make judgments, estimates and assumptions that
+ effect the application of policies and reported amounts of assets and liabilities, income and expenses. The estimates
+ and associated assumptions are based on historical experience and various other factors that are believed to be
+ reasonable under the circumstances, the result of which form the basis of making judgments about carrying values
+ of assets and liabilities. The estimates and underlying assumptions are reviewed on an ongoing basis.
+
+ The estimates, judgments and assumptions that have significant effect on the financial statements are as follows:
+
+ Notes
+ Useful lives of property & equipment and methods of depreciation and impairment 5.2 & 7
+ Useful lives of goodwill and other intangibles and methods of amortization and impairment 5.3 & 9
+ Classification of investments 5.5, 10 & 14
+ Provision for doubtful debts 5.15, 5.16 & 15
+ Deferred taxation and taxation 5.10, 13 & 32
+
+ June-26 June-25
+7 PROPERTY AND EQUIPMENT Note -------------------(Rupees)-----------------
+
+ Property and equipment 7.1 542,717,911 574,799,711
+ Right to use assets 7.2 115,778,519 22,173,018
+ Advance against Purchase of Premises 7.3 920,000,000 920,000,000
+ 1,578,496,430 1,516,972,729
+
+
+
+ 147 ANNUAL REPORT 2026
+----
+Notes to the Consolidated Financial Statements
+For the Year Ended June 30, 2026 
+
+
+ Later than one
+ Not later than More than
+ year not later
+ one year five years
+ than five years
+
+ As at 30 June 2026
+ Principal 27,187,849 67,867,814 -
+ Finance charges allocated to future years 11,219,994 14,843,864 -
+ 38,407,843 82,711,678 -
+
+ As at June 30, 2025
+ Principal 10,316,779 16,617,388 -
+ Finance charges allocated to future years 4,485,555 4,503,802 -
+ 14,802,335 21,121,190 -
+
+ “This represents present value of multiple lease commitments entered into with financial institutions and
+ individuals for vehicles and office premises having a lease term ranging between 3 to 5 years. When
+ measuring lease liability for office premises , the Group discounted lease payments using an estimated
+ incremental borrowing rate of 13.05% - 24.66%. However, monthly lease rentals of vehicles included
+ finance charge ranging from 10.98 % - 12.43 % per annum which is used as discounting factor for vehicles.
+ Taxes, repairs and insurance costs are to be borne by the Group. In case of early termination of lease of vehicles,
+ the Group shall pay entire amount of rentals for unexpired period of respective lease agreements.
+
+ June-26 June-25
+21 TRADE AND OTHER PAYABLES Note ---------------- (Rupees) ----------------
+
+ Trade creditors 22.1 9,321,557,660 6,187,605,828
+ Payable to National Clearing Company of Pakistan Limited - 63,980,830
+ Accrued liabilities 345,055,523 399,131,316
+ Withholding tax 10,054,370 36,646,462
+ Provision for Workers' Welfare Fund - Sindh 285,022,190 133,346,331
+ Payable to Staff Provident Fund 9,668,444 12,068,000
+ Unclaimed deposits by clients 112,671,745 31,529,720
+ Others 22.2 46,855,385 74,082,381
+ 10,130,885,317 6,938,390,868
+
+21.1 This includes Rs. 22,394,651 (2025: 6,277,452) payable to related parties. 
+
+21.2 Including Rs. 8,565,993 (2025: 7,370,432) payable to related parties. 
+
+21.3
+ Capital Gain Tax Payable to NCCPL related to Clients amounting to Rs. 275,102 (2025: Rs.22,221,726) is also
+ included.
+ 
+ June-26 June-25
+ Note ---------------- (Rupees) ----------------
+22 SHORT TERM FINANCING- SECURED
+ Loan from Financial Institution 23.1 - 445,997,918
+ - 445,997,918
+
+ This represents a short-term Shares Murabaha Facility obtained from Dubai Islamic Bank Pakistan Limited,
+22.1
+ amounting to Rs. 450 million. The facility was structured on a run-down basis under a markup arrangement at the
+ rate of 6-month KIBOR plus 1% for a tenor of 180 days. The loan was secured through the pledge of shares and
+ personal guarantees provided by the sponsor.During the year, the entire loan was fully repaid.
+ 
+
+
+
+
+ 159 ANNUAL REPORT 2026
+----
+Notes to the Consolidated Financial Statements
+For the Year Ended June 30, 2026 
+
+
+ June-26 June-25
+ --------------(Rupees )-------------
+
+ Managerial remuneration 27,771,720 20,313,720
+
+ All Research Analyst reports to Head of Research who in turn reports to the Chief Executive Officer of the Group.
+
+35 RELATED PARTY TRANSACTIONS 
+
+ Related parties comprise of Parent company, major shareholders, associated companies with or without common
+ directors, other companies with common directors, retirement benefit fund, directors, key management personnel
+ and their close family members. Contribution to defined contribution plan (provident fund) are made as per the terms
+ of employment. Remuneration of key management personnel are in accordance with their terms of engagements.
+ Transactions with other related parties are entered into at rates negotiated with them (agreed terms).
+
+ Details of transactions and balances at year end with related parties, other than those which have been disclosed
+ elsewhere in these financial statements, are as follows:
+
+ June-26 June-25
+ Relationship with the Company Nature of transactions / balances --------------(Rupees )-------------
+
+ Holding Company Opening balance 815,450,405 892,986,327
+ (AKD Group Holding (Pvt.) Limited) Mark up accrued on loan during the year 92,193,947 150,845,112
+ Mark up received on loan during the year (104,649,371) (136,699,976)
+ Rent paid (2,949,600) (2,949,600)
+ Disbursement during the year 66,864,342,631 627,474,233
+ Receipts during the year (66,205,936,887) (716,205,691)
+ Balance receivable at year end 1,458,451,124 815,450,405
+
+
+ Other Related Parties Opening balance 46,871,780 35,792,418
+ Mark up accrued on loan during the year 6,539,655 6,384,949
+ Mark up received on loan during the year (300,000) (6,678,507)
+ Rent paid (360,000) (360,000)
+ Brokerage earned 14,983,495 9,623,740
+ Company contribution to provident fund - (16,180,306)
+ Disbursement / adjustments during the year 7,450,393,026 3,155,689,680
+ Receipts / adjustment during the year (7,027,676,852) (3,137,400,193)
+ Balance receivable at year end 490,451,103 46,871,780
+
+
+ Key Personnel Brokerage earned 10,909,035 5,486,024
+ Managerial and commission 59,562,331 41,069,500
+ Meeting fee 727,000 912,000
+ Company contribution to provident fund 2,167,212 1,643,355
+ Balance receivable at year end - 200
+ Balance payable at year end (6,755,118) (3,059,897)
+
+
+
+ Particulars relating to remuneration of Chief Executive Officer, Directors and Executives who are key management
+ personnel are disclosed in note 34. 
+
+
+
+
+ AKD SECURITIES LIMITED 166
+----
+Pattern of Shareholding
+As on 30 June 2026
+
+ CATEGORIES OF SHAREHOLDER SHAREHOLDERS SHARES PERCENTAGE
+
+ Mr. Muhammad Farid Alam, FCA 01 1,295 0.0002
+ Ms. Hina Junaid 01 3,885 0.0007
+ Mr. Tariq Ghumra 01 1,295 0.0002
+ Mr. Muhammad Noorul Hasan 01 500 0.0001
+ Dr. Hassan Daud Butt 01 1,000 0.0002
+ Ms. Ayesha Aqeel Dhedhi 01 500 0.0001
+ Ms. Afsheen Aqeel 01 500 0.0001
+
+ Associated companies,
+ undertakings and related parties 01 534,806,196 95.8719
+
+ Executives - - -
+
+ Public Sector Companies and - - -
+ Corporations
+
+ Banks, Development Finance
+ Institutions, Non-Banking Finance
+ Companies, Insurance Companies, 04 593,495 0.1064
+ Takaful, Modarabas and Pension
+ Funds
+
+
+ Others 5,389 22,425,505 4.0201
+
+ Total 5,401 557,834,171 100.0000
+
+
+Shareholders holding 5% or more (Substantial Shareholders)
+
+
+ Name SHARES HELD PERCENTAGE
+
+
+ AKD Group Holdings (Private) Limited 534,806,196 95.8719%
+
+
+
+
+ AKD SECURITIES LIMITED 182

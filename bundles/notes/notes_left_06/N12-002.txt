@@ -1,0 +1,949 @@
+Label: N12-002
+Company: Burshane LPG (Pakistan) Limited
+Report year (YEAR): 2026
+
+2 2
+
+2 2 1 4
+
+2 2 4 4
+
+ 4 4
+
+ 4 4
+
+ 4 4
+
+ 4 4
+2,841,468
+ 1 1
+ 298,244
+ 4 4
+ 187,027
+ 4 4
+ 179,703
+ 7.99
+
+
+
+
+ 2026 30
+
+
+
+
+ (Dividends)
+
+ 4 4
+ 20% 10% 4 4
+
+ 4 4
+
+ 2 2
+
+
+ (Related Party Transactions)
+ Arm‘s Length
+
+
+
+
+ ANNUAL REPORT 2026 32
+----
+UNCONSOLIDATED
+
+STATEMENT OF
+FINANCIAL POSITION
+AS AT JUNE 30, 2026 2026 2025
+ Note --------- (Rupees in '000) ---------
+ASSETS
+ NON-CURRENT ASSETS
+ Property, plant and equipment 8 831,337 877,384
+ Intangible assets 9 26,153 36,184
+ Long-term investment 10 50,000 50,000
+ Long-term deposits 3,174 3,174
+ 910,664 966,742
+ CURRENT ASSETS
+ Stores and spares 11 6,164 9,172
+ Stock-in-trade 12 18,523 18,150
+ Trade debts 13 102,071 40,508
+ Loans and advances 14 19,422 34,507
+ Deposits, prepayments and other receivables 15 27,033 32,025
+ Taxation - net 16 164,401 165,562
+ Cash and bank balances 17 117,722 34,965
+ 455,336 334,889
+TOTAL ASSETS 1,366,000 1,301,631
+
+EQUITY AND LIABILITIES
+ SHARE CAPITAL AND RESERVES
+ Authorized share capital 18 900,000 900,000
+ Issued, subscribed and paid-up capital 19 224,888 224,888
+ Capital reserves
+ Revaluation surplus of property 20 178,789 178,789
+ Other reserves 20 65,651 65,651
+ Revenue reserve 21 67,942 (111,761)
+ 537,270 357,567
+ NON-CURRENT LIABILITIES
+ Long-term loan 22 - -
+ Lease liabilities 23 2,343 16,180
+ Deferred taxation - net 24 - -
+ Cylinder and regulator deposits 25 306,142 355,583
+ 308,485 371,763
+ CURRENT LIABILITIES
+ Loan from a subsidiary company 26 50,000 50,000
+ Trade and other payables 27 57,674 37,788
+ Short-term loan 28 - 67,333
+ Short-term borrowings 29 154,000 154,000
+ Unclaimed dividends 30 83,050 83,050
+ Accrued mark-up 31 83,199 70,648
+ Current portion of long-term loan 22 74,702 97,875
+ Current portion of lease liabilities 23 17,620 11,607
+ 520,245 572,301
+TOTAL EQUITY AND LIABILITIES 1,366,000 1,301,631
+CONTINGENCIES AND COMMITMENTS 32
+
+The annexed notes from 1 to 56 form an integral part of these financial statements.
+
+
+
+
+ DIRECTOR CHIEF EXECUTIVE OFFICER CHIEF FINANCIAL OFFICER
+
+ 71 BURSHANE LPG (PAKISTAN) LIMITED
+----
+2026 2025
+ Note --------- (Rupees in '000) ---------
+8.2 The depreciation charge for the year has been
+ allocated as follows:
+
+ Cost of sales 34 5,745 6,680
+ Administrative expenses 35 11,285 12,198
+ Distribution and marketing expenses 36 30,201 33,078
+ 47,231 51,956
+
+
+8.3 These are in custody of distributors / customers owing to the nature of business of the Company. The
+ particulars of these assets have not been disclosed due to a large number of customers.
+
+8.4 The Company possess leasehold lands in Karachi of measuring 5.875 acres. However, the legal title
+ is in the name of H.A.K.S Trading (Private) Limited (HTPL), the former Holding Company. The
+ Company is in the process of transferring the legal title in their name.
+
+8.5 The Company’s freehold land and leasehold land was revalued on June 30, 2025 by M/s. ICEM ES
+ (Private) Limited and on June 14, 2022 by M/s. Luckyhiya Associates (Private) Limited, an
+ independent valuer, on the basis of their professional assessment of present market value for similar
+ sized plots in the near vicinity of land. The revaluation has resulted in surplus for freehold and
+ leasehold land amounting to Rs. 111.21 million and Rs. Nil million respectively.
+
+8.6 Had the revaluation not been carried out, the carrying value of freehold land and leasehold land would
+ have been Rs. 5.62 million (2025: Rs. 5.62 million) and Rs. 512.89 million (2025: Rs. 512.89 million),
+ respectively.
+
+
+8.7 The forced sales value as per the revaluation report as of June 30, 2025 and June 14, 2022 is as
+ follows:
+
+ Class of asset
+
+ Freehold 16,800 16,800
+ Leasehold land 680,500 680,500
+
+ Particulars of immovable assets of the Company are as follows:
+
+ Particulars Usage of property Covered Area
+ (Square feet)
+
+ Freehold For future business expansion Chak No. 245, Near Railway
+ Station, Abbaspur, Faisalabad 104,544
+
+ Leasehold For future business expansion Commercial - cum- Residential
+ Land Deh Okewari, Shahrah -
+ e - Faisal Survey # 47/1 107,811
+ Leasehold For future business expansion Commercial - cum- Residential
+ Land Deh Okewari, Shahrah -
+ e - Faisal Survey # 47/2 107,811
+
+
+ 89 BURSHANE LPG (PAKISTAN) LIMITED
+----
+Particulars Usage of property Covered Area
+ (Square feet)
+
+ Leasehold For future business expansion Commercial - cum- Residential
+ Land Deh Okewari, Shahrah -
+ e - Faisal Survey # 74 40,293
+
+ Building on Plant site Plot No. 70, Sector 7-D, Korangi
+ leasehold Filling Plant-1, Adjacent to
+ Pakistan Refinery Limited,
+ Korangi Creek, Karachi 9,710
+ Leasehold Plant site LPG Storage & Filling Plant,
+ Near Railway Station,
+ Abbaspur, Faisalabad 6,380
+
+9 INTANGIBLE ASSETS
+
+ Net Book
+ Cost Accumulated Amortisation Value
+ As at As at As at Charge for the As at As at Rate of
+ July 01, Additions Disposals June 30, July 01, year (note 8.5) Reversal June 30, June 30, amortisation
+ 2025 2026 2026 2026 2026
+ --------------------------------------------------------- (Rupees in '000) ----------------------------------------------
+Goodwill - - - - - - - - - Nil
+Computer software 4,272 - (4,272) - 4,272 - (4,272) - - 20%
+Rights under
+ Supply contracts (note 9.2) 50,150 - - 50,150 22,566 10,030 - 32,597 17,553 20%
+ Trademarks (note 9.3) 8,600 - - 8,600 - - - - 8,600 Nil
+2026 63,022 - (4,272) 58,750 26,838 10,030 (4,272) 32,597 26,153
+
+ Net Book
+ Cost Accumulated Amortisation Value
+ As at As at As at Charge for the As at As at
+ Rate of
+ July 01, Additions Disposals June 30, July 01, year (note 8.5) Reversal June 30, June 30,
+ 2024 2025 2024 2025 2025 amortisation
+ --------------------------------------------------------- (Rupees in '000) ----------------------------------------------
+Goodwill (note 52) - - - - - - - - - Nil
+Computer software 4,272 - - 4,272 4,272 - - 4,272 - 20%
+Rights under
+ Supply contracts (note 9.2) 50,150 - - 50,150 12,536 10,030 - 22,566 27,584 20%
+ Trademarks (note 9.3) 8,600 - - 8,600 - - - - 8,600 Nil
+2025 63,022 - - 63,022 16,808 10,030 - 26,838 36,184
+
+
+
+
+9.1 At June 30, 2026, the cost of fully amortized intangible assets are Rs. Nil million (2025: Rs. 4.27
+ million),
+
+9.2 The Company participated in a tender offer by Oil & Gas Development Company Limited (OGDCL) in
+ respect of purchase of LPG from Kunnar Pasaki Deep - Tando Allahyar Gas Field District Hyderabad.
+ On successful submission of the highest signature bonus bid of Rs. 50.15 million, the Company has
+ been allotted one lot of LPG of five metric tons per day for five years from the Kunnar Pasaki Deep -
+ Tando Allahyar.
+
+9.3 This represents consideration paid to OPI Gas (Private) Limited in 2011 for acquisition of rights and
+ title to "Burshane" trademarks. These trademarks are considered to have an indefinite useful life, and
+ therefore have not been amortized. Further, no impairment has been identified in this regard.
+
+
+
+
+ ANNUAL REPORT 2026 90
+----
+15.4 This represents amount received from Burshane Petroleum (Private) Limited (formerly Darian
+ International (Private) Limited), an associate company, amounting to Rs. 9 million has been in the
+ current year (2025: Rs. 9 million), as consideration against use of the Company's name under an
+ arrangement entered in the year 2016.
+
+15.5 This includes amount receivable against hospitality services provided to Pakistan State Oil Company
+ Limited.
+
+15.6 This includes receivable against cylinder deposits of Rs. 3.11 million (2025: 3.10 million).
+
+15.7 This includes receivable from Burshane Auto Gas (Private) Limited, a subsidiary, amounting to Rs.
+ 1.35 million (2025: Rs. 1.07 million).
+
+15.7.1 The maximum aggregate amount outstanding at the end of any month are as follows:
+
+
+ 2026 2025
+ Note --------- (Rupees in '000) ---------
+
+
+ Other related party
+ Burshane LPG (Pakistan) Limited Provident Fund 503 392
+ Subsidiary Company
+ Burshane Autogas (Private) Limited 1,348 1,068
+ Associated Company
+ Burshane Petroleum (Private) Limited 9,000 9,000
+ 10,851 10,460
+
+
+15.7.2 The ageing analysis of receivable balances due from a subsidiary, an associate company and other
+ related party are as follows:
+
+ More than 6 months - -
+ More than 12 months - 9,000
+ - 9,000
+
+
+16 TAXATION - NET
+
+ Advance tax 6,162 7,713
+ Provision for taxation (7,324) (4,563)
+ (1,162) 3,150
+ Income tax refundable 165,562 162,412
+ 164,401 165,562
+
+
+17 CASH AND BANK BALANCES
+
+ Cash in hand 255 200
+ Cash at banks
+ Saving accounts 17.1 12,039 4,679
+ Current accounts 105,428 30,086
+ 117,467 34,765
+ 117,722 34,965
+
+ 93 BURSHANE LPG (PAKISTAN) LIMITED
+----
+26 LOAN FROM A SUBSIDIARY COMPANY
+
+26.1 This represents loan received from Burshane Autogas (Private) Limited, having a period of 12 months
+ and could be extended for a period as voluntary agreed. This loan is interest free, and received to
+ meet the working capital requirement of the company .These loans are unsecured and are considered
+ good.
+ Clause no. 4 is being amended and affective as follows:
+ It is mutually agreed that the entire amount of loan will be repaid within the next 12 months or any
+ extended period, if so mutually agreed.
+
+ 2026 2025
+ Note --------- (Rupees in '000) ---------
+
+
+27 TRADE AND OTHER PAYABLES
+
+ Creditors 264 1,179
+ Accrued liabilities 7,809 3,831
+ Workers' Welfare Fund 7,772 3,750
+ Workers' Profit Participation Fund 10,055 1,833
+ Withholding tax payable 3,826 4,534
+ Sales tax payable 15,747 11,888
+ Others 12,201 10,773
+ 57,674 37,788
+
+28 SHORT-TERM LOAN
+
+
+ Related party - unsecured
+ Loan from Burshane Petroleum (Private) Limited
+ 28.1 - 58,000
+ Loan from Director 28.1 - 9,333
+ - 67,333
+
+
+28.1 The loan was obtained from Burshane Petroleum (Private) Limited and Director amounting to Rs.
+ 571.55 million (2025: Rs. 590.50 million) and Rs. Nil million (2025: 14.80 million) for purchase of LPG.
+ During the reporting period, loan amounting to Rs. 638.88 million (2025: Rs. 551.35 million) is repaid.
+
+29 SHORT-TERM BORROWINGS
+
+ The Company has an arrangement for running finance facility under mark-up arrangement from
+ National Bank of Pakistan (NBP) amounting to Rs. 154 million along with an import LC sight. The rate
+ of mark-up on running finance facility is 3 months KIBOR + 1.75% per annum. The arrangements are
+ secured by way of mortgage on leasehold land and charge on the Company’s present and future
+ current and fixed assets as well as personal guarantee of Chief Executive of the Company.
+
+
+
+
+ ANNUAL REPORT 2026 98
+----
+2026 2025
+ Note --------- (Rupees in '000) ---------
+
+30 UNCLAIMED DIVIDENDS
+
+ Opening balance 83,050 83,050
+ Dividend paid during the year - -
+ Closing balance 83,050 83,050
+
+
+30.1 These includes an amount of Rs. 59.08 million payable to the directors of the Company (2025: Rs.
+ 59.08 million). However, NBP’s prior approval to be obtained for the payment of unclaimed dividend
+ amount to the sponsoring directors as disclosed in note 22.
+
+31 ACCRUED MARK-UP
+
+ Mark-up accrued on:
+ Short-term loan - 11,334
+ Short-term borrowings 63,866 44,023
+ Long-term loan 19,333 15,291
+ 83,199 70,648
+
+32 CONTINGENCIES AND COMMITMENTS
+
+32.1 Contingencies
+
+32.1.1 The Special Sales Tax Reference Application (STRA) has been filed by the Commissioner Inland
+ Revenue, Zone-IV, Large Taxpayers Unit Karachi in the High Court of Sindh at Karachi on December
+ 18, 2019. During the year ended June 30, 2018, tax authorities issued Order dated May 25, 2018 and
+ charged sales tax under section 8B of Sales Tax Act, 1990, raising sales tax demand and imposing
+ penalties aggregating to Rs. 133.11 million and also default surcharge for tax periods from July 2014
+ to March 2018. Against the said Order, the Company filed appeal before Commissioner (Appeals–I),
+ Karachi who vide Order dated July 03, 2018 vacated the whole principal amount of sales tax of Rs.
+ 65.57 million and reduced the imposition of penalties from Rs. 67.54 million to Rs. 0.50 million only.
+ However, the liability on account of default surcharge was maintained.
+
+ The Order of the Commissioner (Appeal) was challenged before the Hon’ble Appellate Tribunal Inland
+ Revenue, Karachi who vide Order dated August 28, 2019 reduced the substantial amount of default
+ surcharge to Rs. 1.34 million and maintained the amount of penalty Rs. 0.50 million. The Company
+ has paid the reduced amount of default surcharge and penalty without pursuing the matter before the
+ High Court.
+
+32.1.2 On July 31, 2015, the Company received a show cause notice under the Punjab Rented Premises Act,
+ 2009, from the landlords of a leased property comprising approximately 51 Kanals and 03 Marlas,
+ situated in Square No. 94, Killa Nos. 1–7, Tehsil Faisalabad, near Abbaspur Railway Station. The
+ Company utilizes this premises for its LPG storage and filling operations.
+
+
+ Subsequently, the landlords filed an ejectment petition before the learned Rent Tribunal, Faisalabad.
+ The petition was adjudicated in favor of the Company. However, the landlords have challenged the
+ decision through an appeal before the learned Additional District and Sessions Judge, Faisalabad.
+
+
+ 99 BURSHANE LPG (PAKISTAN) LIMITED
+----
+32.1.10 A suit was filed by the Korangi Kreek Cantonment against the company for recovery of Composition
+ fee of approximately Rs 24.280 m in 2016 in respect of unauthorized construction at our Karachi LPG
+ filling Plant. We are pleading that the Korangi Cantonment Board never existed in 1965 when the
+ construction of our Karachi LPG filling Plant was constructed adjust ant to Pakistan Refinery Limited,
+ (PRL) on land owned and leased by PRL. The suit is being contested and is pending adjudication.
+
+
+ 2026 2025
+ Note --------- (Rupees in '000) ---------
+32.2 Commitments
+
+ Post-dated cheques 7,945 15,013
+
+33 SALES - NET
+
+ Gross sales
+ Liquefied petroleum gas (LPG) 3,368,770 1,981,687
+ Low pressure regulators (LPR) 129 79
+ 33.1 3,368,899 1,981,766
+ Sales return (15,440) (19,213)
+ Sales tax (511,465) (302,002)
+ Advance tax (526) (1,973)
+ 2,841,468 1,658,578
+
+33.1 Revenue recognized from amounts included in advance from customers at the beginning of the year
+ amounted to Rs. 23.72 million (2025: Rs. 4.31 million).
+
+34 COST OF SALES
+
+ Salaries, wages and other employees benefits 34.3 35,590 32,195
+ Cost of low pressure regulators sold 78 29
+ Stores and spares consumed 34.2 7,699 910
+ Repairs and maintenance 5,644 5,377
+ Travelling, conveyance and vehicle maintenance 6,799 3,745
+ Depreciation 8.2 5,745 6,680
+ Amortization 9.4 10,030 10,030
+ Rent, rates and utilities 21,403 24,022
+ Communication charges 556 1,010
+ Printing and stationery 360 234
+ Legal and professional charges 4,385 3,780
+ Insurance 6,668 5,225
+ Signature bonus 1,240 1,240
+ Security 4,999 4,155
+ Sundry expenses 1,260 542
+ Manufacturing cost 112,456 99,174
+ Opening stock 17,495 7,733
+ Purchases 34.1 2,431,219 1,507,907
+ Closing stock 12 (17,946) (17,495)
+ 2,430,768 1,498,145
+ 2,543,224 1,597,319
+
+
+
+ ANNUAL REPORT 2026 102
+----
+41.2 The numerical reconciliation between average tax rate and the applicable tax rate has not been
+ presented during the year in these unconsolidated financial statements as the total tax liability of the
+ Company during the year is covered under section 113 Minimum Tax of ITO, 2001 as it is a higher of
+ Corporate rate tax and Alternate Corporate Tax.
+
+
+ 2026 2025
+ --------- (Rupees in '000) ---------
+
+42 EARNINGS PER SHARE - BASIC AND DILUTED
+
+ Profit for the year after taxation 179,703 29,522
+
+ --------- (Number in '000) ---------
+ Weighted average number of ordinary shares
+ outstanding 22,489 22,489
+
+ --------- (Rupees in '000) ---------
+
+ Earnings per share - basic and diluted 7.99 1.31
+
+
+43 REMUNERATION OF CHIEF EXECUTIVE, DIRECTORS AND EXECUTIVES
+
+
+ The aggregate amounts charged in these unconsolidated financial statements for remunerations,
+ including all benefits to Chief Executive, Directors and Executives of the Company were as follows:
+
+
+
+ 2026 2025
+ Chief Chief
+ Directors Executives Total Directors Executives Total
+ Executive Executive
+ (Rupees in '000) (Rupees in '000)
+
+ Managerial remuneration 3,452 6,596 13,787 23,835 - 6,595 13,030 19,625
+ Meeting fees 250 500 700 1,450 50 650 1,300 2,000
+ Bonus / Ex-Gratia 500 550 1,178 2,228 - 550 1,089 1,639
+ Retirement benefits 302 173 1,113 1,588 - 149 884 1,033
+ Travelling and conveyance - - 145 145 - - 28 28
+ Medical allowance - 380 776 1,156 - 292 695 987
+ Total 4,504 8,199 17,699 30,402 50 8,236 17,026 25,312
+ Number of persons 1 2 9 12 1 2 7 10
+
+
+
+
+43.1 In addition, the Chief Executive, the Directors and certain Executives were also provided with free use
+ of the Company's maintained cars.
+
+43.2 Fee amounting to Rs. 2.15 million (2025: Rs. 2.85 million) was paid to seven (2025: six) non-executive
+ directors for attending Board meetings during the year.
+
+
+
+
+ ANNUAL REPORT 2026 106
+----
+44 RETIREMENT AND OTHER SERVICE BENEFITS
+
+44.1 Provident Fund
+
+ The following information is based upon the latest audited financial statements of the provident fund
+ as at June 30, 2026 and June 30, 2025:
+
+ 2026 2025
+ --------- (Rupees in '000) ---------
+
+ Size of the fund - total assets 2,997 3,027
+ Fair value of investments 2,894 2,925
+ Cost of investments 2,893 2,924
+ Percentage of investments 96.53% 96.60%
+
+
+
+
+ Bank deposits 2,597 2,646
+ Mutual funds 297 279
+ 2,894 2,925
+
+ Percentage%
+
+ Bank deposits 90 90
+ Mutual funds 10 10
+ 100 100
+
+
+
+
+107 BURSHANE LPG (PAKISTAN) LIMITED
+----
+Investments out of the staff provident fund have been made in accordance with the provisions of Section 218 of the Companies Act, 2017 and
+ the rules formulated for this purpose.
+
+ 45 TRANSACTIONS WITH RELATED PARTIES
+
+ 45.1 The related parties include the former holding company, subsidiary company, staff retirement beneﬁt / contribution plans, associated
+ companies, other related parties, Directors and other Key Management Personnel. All major transactions with related parties are entered into
+ at agreed terms duly approved by the Board of Directors of the Company.
+
+
+ 45.2 Details of transactions during the year and balances at the reporting date with related parties, other than those which have been disclosed
+ elsewhere in these unconsolidated ﬁnancial statements, are as follows:
+
+ Transactions with related parties
+ 2026 2025
+ Nature of relationship Nature of transactions --------- (Rupees in '000) ---------
+
+ Subsidiary Company
+ Burshane Auto Gas (Private) Limited Expense paid on behalf of subsidiary company 279 247
+
+
+ Staff retirement beneﬁt / contribution plans
+ Burshane LPG (Pakistan) Limited Provident Fund Contribution paid 4,990 4,666
+
+ Associated Companies
+ Burshane Petroleum (Private) Limited Short term loan - received * 571,550 590,500
+ [Formerly Darian International (Private) Limited] Short term loan - paid * 629,550 532,500
+ Interest expense on short term loan 12,672 11,303
+ Interest paid on short term loan * 19,419 4,556
+ Received against use of name "Burshane" 9,000 -
+
+ Director Short term loan - received * - 9,800
+ Short term loan - paid * 9,333 13,854
+ Interest expense on short term loan - 3,329
+ Interest paid on short term loan * - 1,328
+
+
+
+
+ANNUAL REPORT 2026
+108
+----
+2026 2025
+
+
+
+
+109
+ Nature of relationship Nature of transactions --------- (Rupees in '000) ---------
+
+ Key management personnel Loan disbursed 705 445
+ Amount received against loan 705 1,522
+ Managerial remuneration 23,835 19,625
+ Bonus / Ex-Gratia 2,228 1,639
+ Retirement beneﬁts 1,588 1,033
+ Travelling and conveyance 145 28
+ Medical reimbursements 1,156 987
+
+
+
+
+ *
+ During the year, the Company obtained a loan amounting to Rs. 571.55 million (2025: Rs. 590.50 million) on proﬁt sharing basis from
+ Burshane Petroleum (Private) Limited, an associate company, for purchase of LPG and other terms. The loan amounting to Rs. 658.303
+ million (2025: Rs. 551.35 million) was repaid.
+
+
+
+ Balances with related parties
+ Dividend payable 59,082 59,082
+ Director Short-term loan - 9,333
+
+
+
+
+BURSHANE LPG (PAKISTAN) LIMITED
+ Markup payable - 4,577
+
+ Subsidiary Investment held in subsidiary 50,000 50,000
+ Burshane Auto Gas (Private) Limited Loan payable to subsidiary 50,000 50,000
+ Receivable against expenses 1,347 1,068
+
+ Associated Companies
+ Burshane Petroleum (Private) Limited Receivable against use of name "Burshane" - 9,000
+ (Formerly Darian International (Private) Limited) Loan payable - 58,000
+ Markup payable - 6,757
+
+
+ Key management personnel Short-term loan - -
+ Key management personnel
+----
+51 CORRESPONDING FIGURES
+
+ The fourth schedule to the Companies Act, 2017 has introduced certain presentation and
+ classification requirements for the elements of financial statements. The preparation and
+ presentation of these financial statements for the year ended June 30, 2026 is in accordance with
+ requirements in Companies Act, 2017.Accordingly, the corresponding figures have been rearranged ,
+ wherever considered necessary, to comply with the requirements of Companies Act, 2017. Following
+ major reclassifications have been made during the year:
+
+
+
+ Description Reclassified from Reclassified to 2025
+ Balance (Rupees)
+
+
+ Distribution and marketing
+ Cost allocation Cost of sales 8,176,453
+ expenses
+
+ Cost allocation Administrative expenses Cost of sales 13,133,347
+
+
+52 SEGMENT INFORMATION
+
+ These unconsolidated financial statements have been prepared on the basis of single reportable
+ segment i.e. Marketing and distribution of Liquefied petroleum gas (LPG). The entity-wide disclosures
+ required by IFRS 8 'Operating Segments' are given below:
+
+ a) Revenue from sale of LPG represents 100% (2025: 100%) of the total revenue of the Company.
+
+ b) 100% (2025: 100%) gross sales of the Company were made to customers based in Pakistan.
+
+ c) As at reporting date and June 30, 2026 all non-current assets of the Company were located in
+ Pakistan.
+
+ d) Following are the customers from whom 10% or more of the Company's revenue has been
+ generated during the year:
+
+ 2026 2025
+ --------- (Rupees in '000) ---------
+
+ - KN Energy (Private) Limited 312,858 -
+ - Indus Gas (Private) Limited - 185,875
+ - Fine Daily (Private) Limited - 168,954
+ - Perfect Aerosol Industries (Private) Limited - 165,100
+
+
+ 2026 2025
+ Note (Quantity in metric ton)
+53 CAPACITY
+
+ Installed annual filling capacity 37,500 37,500
+ Actual utilization 53.1 12,919 8,264
+
+
+
+
+117 BURSHANE LPG (PAKISTAN) LIMITED
+----
+CONSOLIDATED
+
+STATEMENT OF
+FINANCIAL POSITION
+AS AT JUNE 30, 2026
+ 2026 2025
+ Note ------------ (Rupees in '000) -----------
+ASSETS
+ NON-CURRENT ASSETS
+ Property, plant and equipment 7 831,337 877,384
+ Intangible assets 8 26,153 36,184
+ Long-term deposits 3,174 3,174
+ 860,664 916,742
+ CURRENT ASSETS
+ Stores and spares 9 6,164 9,172
+ Stock-in-trade 10 18,523 18,150
+ Trade debts 11 102,071 40,508
+ Loans and advances 12 19,422 34,507
+ Deposits, prepayments and other receivables 13 25,686 30,963
+ Taxation - net 14 164,577 165,709
+ Cash and bank balances 15 118,633 35,830
+ 455,076 334,839
+TOTAL ASSETS 1,315,740 1,251,581
+EQUITY AND LIABILITIES
+ SHARE CAPITAL AND RESERVES
+ Authorized share capital 16 900,000 900,000
+ Issued, subscribed and paid-up capital 17 224,888 224,888
+ Capital reserves
+ Revaluation surplus of property 18 178,789 178,789
+ Other reserves 18 65,651 65,651
+ Revenue reserve 19 67,626 (111,881)
+ 536,954 357,447
+ NON-CURRENT LIABILITIES
+ Long-term loan 20 - -
+ Lease liabilities 21 2,343 16,180
+ Deferred taxation - net 22 - -
+ Cylinder and regulator deposits 23 306,142 355,583
+ 308,485 371,763
+ CURRENT LIABILITIES
+ Trade and other payables 24 57,730 37,858
+ Short-term loan 25 - 67,333
+ Short-term borrowings 26 154,000 154,000
+ Unclaimed dividends 27 83,050 83,050
+ Accrued mark-up 28 83,199 70,648
+ Current portion of long-term loan 20 74,702 97,875
+ Current portion of lease liabilities 21 17,620 11,607
+ 470,301 522,371
+TOTAL EQUITY AND LIABILITIES 1,315,740 1,251,581
+CONTINGENCIES AND COMMITMENTS 29
+The annexed notes from 1 to 53 form an integral part of these financial statements.
+
+
+
+
+ DIRECTOR CHIEF EXECUTIVE OFFICER CHIEF FINANCIAL OFFICER
+
+127 BURSHANE LPG (PAKISTAN) LIMITED
+----
+2026 2025
+ Note --------- (Rupees in '000) ---------
+
+7.2 The depreciation charge for the year has been
+ allocated as follows:
+
+ Cost of sales 31 5,745 6,680
+ Administrative expenses 32 11,285 12,198
+ Distribution and marketing expenses 33 30,201 33,078
+ 47,231 51,956
+
+
+7.3 These are in custody of distributors / customers owing to the nature of business of the Holding
+ Company. The particulars of these assets have not been disclosed due to a large number of
+ customers.
+
+7.4 The Holding Company possess leasehold lands in Karachi of measuring 5.875 acres. However,
+ the legal title is in the name of H.A.K.S Trading (Private) Limited (HTPL), the former Holding
+ Company. The Holding Company is in the process of transferring the legal title in their name.
+
+7.5 The Holding Company’s freehold land and leasehold land was revalued on June 30, 2025 by M/s.
+ ICEMES (Private) Limited and on June 14, 2022 by M/s. Luckyhiya Associates (Private) Limited,
+ an independent valuer, on the basis of their professional assessment of present market value for
+ similar sized plots in the near vicinity of land. The revaluation has resulted in surplus for freehold
+ and leasehold land amounting to Rs. 111.21 million and Rs. Nil million respectively.
+
+7.6 Had the revaluation not been carried out, the carrying value of freehold land and leasehold land
+ would have been Rs. 5.62 million (2025: Rs. 5.62 million) and Rs. 512.89 million (2025: Rs. 512.89
+ million), respectively.
+
+
+7.7 The forced sales value as per the revaluation report as of June 30, 2025 and June 14, 2022 is as
+ follows:
+ 2026 2025
+ (Rupees in '000)
+
+ Class of asset
+
+ Freehold land 16,800 16,800
+ Leasehold land 680,500 680,500
+
+ Particulars of immovable assets of the Holding Company are as follows:
+
+ Particulars Usage of property Covered Area
+ (Square feet)
+ Freehold land For future business Chak No. 245, Near Railway
+ expansion Station, Abbaspur, Faisalabad 104,544
+
+
+
+
+ ANNUAL REPORT 2026 146
+----
+29.1.10 A suit was filed by the Korangi Creek Cantonment against the company for recovery of
+ Composition fee of approximately Rs 24.280 M in 2016 in respect of unauthorized construction at
+ our Karachi LPG filling Plant. We are pleading that the Korangi Cantonment Board never existed in
+ 1965 when the construction of our Karachi LPG filling Plant was constructed adjust ant to
+ Pakistan Refinery Limited, (PRL) on land owned and leased by PRL. The suit is being contested
+ and is pending adjudication.
+
+
+ 2026 2025
+ Note --------- (Rupees in '000) ---------
+
+29.2 Commitments
+
+ Post-dated cheques 7,945 15,013
+
+
+30 SALES - NET
+
+ Gross sales
+ Liquefied petroleum gas (LPG) 3,368,770 1,981,687
+ Low pressure regulators (LPR) 129 79
+ 30.1 3,368,899 1,981,766
+ Sales return (15,440) (19,213)
+ Sales tax (511,465) (302,002)
+ Advance tax (526) (1,973)
+ 2,841,468 1,658,578
+
+
+30.1 Revenue recognized from amounts included in advance from customers at the beginning of the
+ year amounted to Rs. 23.72 million (2025: Rs. 4.31 million).
+
+
+
+
+159 BURSHANE LPG (PAKISTAN) LIMITED
+----
+49 SEGMENT INFORMATION
+
+ These consolidated financial statements have been prepared on the basis of single reportable
+ segment i.e. Marketing and distribution of Liquefied petroleum gas (LPG). The entity-wide
+ disclosures required by IFRS 8 'Operating Segments' are given below:
+
+ a) Revenue from sale of LPG represents 100% (2025: 100%) of the total revenue of the Company.
+
+ b) 100% (2025: 100%) gross sales of the Company were made to customers based in Pakistan.
+
+
+ c) As at reporting date and June 30, 2026 all non-current assets of the Company were located in
+ Pakistan.
+
+ d) Following are the customers from whom 10% or more of the Company's revenue has been
+ generated during the year:
+
+ 2026 2025
+ --------- (Rupees in '000) ---------
+
+
+ - KN Energy (Private) Limited 312,858 -
+ - Indus Gas (Private) Limited - 185,875
+ - Fine Daily (Private) Limited - 168,954
+ - Perfect Aerosol Industries (Private) Limited - 165,100
+
+ 2026 2025
+ Note (Quantity in metric ton)
+
+50 CAPACITY
+
+ Installed annual filling capacity 37,500 37,500
+ Actual utilization 50.1 12,919 8,264
+
+
+50.1 This include storage and filling capacity of hospitality locations utilization. The variations are due to
+ change in market demand.
+
+ 2026 2025
+ No. of employees
+51 NUMBER OF EMPLOYEES
+
+ As at the reporting date 68 73
+ Average number of employees during the year 67 72
+
+
+
+
+ ANNUAL REPORT 2026 176
+----
+PATTERN OF SHAREHOLDING
+FOR THE YEAR ENDED JUNE 30, 2026
+NO. OF SHAREHOLDERS From To SHARES HELD PERCENTAGE
+
+ 635 1 100 10,944 0.0487
+ 201 101 500 70,489 0.3134
+ 106 501 1000 93,858 0.4174
+ 165 1001 5000 454,348 2.0203
+ 28 5001 10000 234,963 1.0448
+ 8 10001 15000 96,555 0.4293
+ 4 15001 20000 74,022 0.3291
+ 5 20001 25000 107,278 0.4770
+ 3 25001 30000 79,903 0.3553
+ 2 30001 35000 68,500 0.3046
+ 1 40001 45000 42,736 0.1900
+ 1 45001 50000 48,702 0.2166
+ 1 60001 65000 62,352 0.2773
+ 1 65001 70000 69,844 0.3106
+ 2 70001 75000 146,500 0.6514
+ 1 80001 85000 82,058 0.3649
+ 1 95001 100000 99,384 0.4419
+ 1 140001 145000 140,248 0.6236
+ 1 285001 290000 288,737 1.2839
+ 2 305001 310000 620,000 2.7569
+ 1 380001 385000 380,569 1.6923
+ 1 1335001 1340000 1,336,033 5.9409
+ 1 1815001 1820000 1,816,238 8.0762
+ 1 3540001 3545000 3,544,787 15.7624
+ 1 3735001 3740000 3,738,000 16.6215
+ 1 8780001 8785000 8,781,842 39.0497
+ 1175 Company Total 22,488,890 100.0000
+
+Categories of Shareholding Number of Folio Balance share Percentage
+
+DIRECTORS 7 12,329,129 54.82%
+
+NIT & ICP
+NATIONAL BANK OF PAKISTAN, TRUSTEE DEPARTMENT 1 9,489 0.04%
+BANKS, DFI & NBFI
+NATIONAL BANK OF PAKISTAN 3 1,850,599 8.23%
+MODARABAS & MUTUAL FUNDS
+CDC - TRUSTEE NATIONAL INVESTMENT (UNIT) TRUST 1 1,336,033 5.94%
+GENERAL PUBLIC
+LOCAL 1,120 6,741,927 29.98%
+FOREIGN 35 73,805 0.33%
+OTHERS 8 147,908 0.66%
+Company Total 1,175 22,488,890 100.00%
+
+Shareholders holding five percent or more voting rights
+
+DIRECTORS 7 12,329,129 54.82%
+NATIONAL BANK OF PAKISTAN 3 1,850,599 8.23%
+CDC - TRUSTEE NATIONAL INVESTMENT (UNIT) TRUST 1 1,336,033 5.94%
+
+
+
+
+179 BURSHANE LPG (PAKISTAN) LIMITED

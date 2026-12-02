@@ -1,0 +1,741 @@
+Label: N14-021
+Company: Habib Insurance Company Limited
+Report year (YEAR): 2025
+
+Habib Insurance Company Limited
+ Statement of Financial Position
+ as at December 31, 2025
+ 2025 2024
+ Note (Rupees in ' 000)
+Assets
+Property and equipment 5 105,228 99,414
+Intangible assets 6 10,460 13,358
+Investments
+ Equity securities 7 2,660,531 2,009,403
+ Debt securities 8 686,143 526,085
+Loans, deposits and other receivables 9 98,983 85,406
+Insurance/ reinsurance receivables 10 1,565,466 1,528,029
+Reinsurance recoveries against outstanding claims 23 1, 211,344 580,330
+Salvage recoveries accrued 185,379 110,252
+Deferred commission expense 25 236,264 212,519
+Taxation - provision less payment 86, 706 43,950
+Prepayments 13 541,515 705,083
+Cash and bank 14 42,138 250,601
+ 7,430,157 6,164,430
+Total Assets of Window Takaful Operations - Operator’s Fund 15 339,399 320,283
+Total Assets 7,769,556 6,484,713
+
+Equities and Liabilities
+Capital and reserves attributable
+to Company's equity holders
+Ordinary share capital 16 619,374 619,374
+Reserves 17 1,587,084 1,150,819
+Unappropriated profits 161,538 285,227
+Total Equity 2,367,996 2,055,420
+
+Liabilities
+Underwriting provisions
+ Outstanding claims including IBNR 23 1,883,852 1,044,318
+ Unearned premium reserves 22 1,563,020 1,517,647
+ Premium deficiency reserves 1,944 7,769
+ Unearned reinsurance commission 25 151,683 191,175
+Retirement benefit obligations 11 104,774 82,704
+Deferred taxation 12 445,644 296,886
+Lease liability against right of use assets 18 14,355 25,762
+Premium received in advance 154,286 101,647
+Insurance/ reinsurance payables 19 409,697 563,811
+Other creditors and accruals 20 461,490 403,935
+ 5,190,745 4,235,654
+Total Liabilities of Window Takaful Operations - Operator’s Fund 15 210,815 193,639
+Total Liabilities 5,401,560 4,429,293
+Total Equity and Liabilities 7,769,556 6,484,713
+
+Contingencies and commitments 21
+
+The annexed notes from 1 to 44 form an integral part of these financial statements.
+
+
+
+
+MANSOOR G. HABIB AUN MOHAMMAD A. HABIB SHABBIR GULAMALI MURTAZA HUSSAIN MUHAMMAD ASIF
+ Chairman Director Director Chief Executive Chief Financial Officer
+
+ 19
+----
+Habib Insurance Company Limited
+7. INVESTMENT IN EQUITY SECURITIES
+ 2025 2024
+ Cost Impairment / Revaluation Carrying Cost Impairment Revaluation Carrying
+ Note Provision surplus Value Provision surplus Value
+ (Note 7.1) (Note 7.1)
+ (Rupees in ‘000)
+ Available-for-sale
+ Related parties - Listed ordinary shares
+ Bank AL Habib Limited 7.4 42,050 –00 144,590 186,640 42,050 –00 89,380 131,430
+ Habib Metropolitan Bank Limited 7.4 326,471 –00 337,152 663,623 148,786 –00 199,214 348,000
+ Indus Motor Company Limited 7.4 17,453 –00 30,659 48,112 17,453 –00 33,689 51,142
+ 385,974 –00 512,401 898,375 208,289 –00 322,283 530,572
+ Others
+ Listed ordinary shares 7.1 727,120 (4,004) 974,377 1,697,493 719,546 (3,345 ) 715,736 1,431,937
+ Listed preference shares 7.3 19,331 –00 3,063 22,394 19,331 –00 1,756 21,087
+ Mutual funds 805 –00 4,611 5,416 763 –00 3,885 4,648
+ 747,256 (4,004) 982,051 1,725,303 739,640 (3,345 ) 721,377 1,457,672
+
+ Modaraba certificates - listed 7.2
+ Orix Modaraba 1,319 –00 1,128 2,447 1,319 –00 446 1,765
+ First Habib Modaraba 13,695 –00 20,711 34,406 13,695 –00 5,699 19,394
+ 15,014 –00 21,839 36,853 15,014 –00 6,145 21,159
+
+ 1,148,244 (4,004) 1,516,291 2,660,531 962,943 (3,345 ) 1,049,805 2,009,403
+
+
+7.1 Impairment in investment securities 2025 2024
+ Cost Impairment Carrying Cost Impairment Carrying
+ Value Value
+ (Rupees in ‘000)
+ Engro Polymers & Chemicals Limited 8,359 (3,470 ) 4,889 8,359 (2,799 ) 5,560
+ Avanceon Limited 441 (31 ) 410 –00 –00 –00
+ International Industries Limited 1,527 (503 ) 1,024 1,527 (546 ) 981
+
+ 10,327 (4,004 ) 6,323 9,886 (3,345 ) 6,541
+
+
+
+ 38
+----
+Habib Insurance Company Limited
+7.2 Modaraba certificates Number of
+ Company Name Chief Executive Officer Nominal value certificates
+ Orix Modaraba Mr. Raheel Qamar Ahmed Rs.10 108,750
+ First Habib Modaraba Mr. Muhammad Shoaib Ibrahim Rs.5 1,007,500
+7.3 Preference shares Number of
+ Company Name Chief Executive Officer Nominal value shares
+ Engro Polymers & Chemical Ltd -
+ Preference Shares Mr. Jahangir Paracha Rs.10 1,866,114
+ Preference shares of Engro Polymer & Chemicals Limited were issued on December 18, 2020 and are perpetual. The dividends are
+ cumulative in nature and will be calculated at 6 Months KIBOR + 3.50% on the issue date and then repriced at the end of June 30 and
+ December 31, each year. The company has the option to purchase the entire portfolio from investor through 30 days notice after the expiry
+ of 12 months from issue Date. The conversion Option can be exercised by the investor after the expiry of 80 months from the issue date
+ into 1:1 (One preference shares equals to one ordinary share).
+
+7.4 The company has not accounted for investment in related parties as associates, under IAS 28 " Investments in Associates and Joint Ventures"
+ as the management has concluded that the Company does not have significant influence in these companies
+
+ Note 2025 2024
+ (Rupees in ' 000)
+8. INVESTMENT IN DEBT SECURITIES
+ Government Securities - Available for sale 8.1 436,143 276,085
+ Term Finance Certificates - Unsecured (Available For Sale) 8.2 250,000 250,000
+ 686,143 526,085
+
+8.1 PIBs have face value of Rs. 420 million (market value of Rs. 436.143 million) [December 31, 2024: Rs. 270 million
+ (market value of Rs. 276.08 million)]. These carry mark-up ranging from 11.81% to 13.75% (December 31, 2024:
+ 13.1% to 13.75%) per annum and will mature on July 04, 2026 and November 10, 2033. The 10 years PIB having
+ face value Rs. 70.0 million has been deposited with the State Bank of Pakistan (SBP) as statutory deposit in
+ accordance with the requirements of Section 29 of the Insurance Ordinance, 2000 and circular No. 15 of 2008
+ dated July 07, 2008 issued by the SECP. These investments can be replaced with alternate eligible securities.
+
+8.2 Term Finance Certificates - Unsecured (available for sale)
+ 2025 2024
+ Name of Company Name of Chief Executive Term/ Profit No. of Cost Carrying value
+ Payment Certificates (Rupees in '000)
+
+
+ Bank Alfalah Limited Mr. Atif Bajwa Perpetual and 6
+ Monthly Non-
+ cumulative
+ KIBOR + 2% 20,000 100,000 100,000 100,000
+
+ Bank AL Habib Limited Mr. Mansoor Ali Khan Perpetual and 6
+ Monthly
+ KIBOR + 1.65% 30,000 150,000 150,000 150,000
+
+
+
+
+ 39
+----
+Habib Insurance Company Limited
+ 2025 2024
+ Note (Rupees in ' 000)
+
+12.1 Reconciliation of deferred tax
+ Opening balance 296,886 142,074
+ Directly recognised in other comprehensive income due to
+ actuarial gain on staff retirement benefit (4,823) (901)
+ Directly recognised in other comprehensive income due to
+ unrealised gain on available-for-sale investments 152,790 149,800
+ - Window Takaful Operations –00 –00
+ Directly recognized in the Statement of Comprehensive
+ Income (profit or loss) 791 5,913
+ Closing balance 445,644 296,886
+
+13. PREPAYMENTS
+ Prepaid reinsurance premium ceded 529,048 676,990
+ Prepaid insurance on leased vehicles –00 53
+ Prepaid employees group/health insurance 5,225 11,659
+ Others 13.1 7,242 16,381
+ 541,515 705,083
+
+13.1 This includes the prepaid discount effect of Rs. 4.026 million (2024: Rs. 7.558 million) relating to staff
+ loans.
+
+14. CASH AND BANK
+ Cash and cash equivalent
+ - Cash in hand 227 59
+ - Policy stamps 275 108
+ 502 167
+
+ Cash at bank
+ - Current accounts 23,491 15,029
+ - Saving accounts 14.1 18,145 235,405
+ 41,636 250,434
+ 42,138 250,601
+
+14.1 These balances are held with a related party amounting Rs.814,016 (2024: Rs. and carries mark-up rates
+ ranging between 10.0% and 9.25% (2024: 10.0% to 20.80%) per annum.
+
+14.2 Cash and cash equivalents
+ Cash and bank 42,138 250,601
+ Overdrawn (57,996) –00
+ (15,858) 250,601
+
+
+
+
+ 43
+----
+Habib Insurance Company Limited
+20.1 This includes provision for staff compensated absences amounting to Rs. 15,708 million (2024: Rs. 13,546
+ million) The liability is determined through an actuarial valuation carried out under the projected unit credit (PUC)
+ actuarial cost method (by an actuary). An amount reversal of of Rs 2,892 million (2024: of Rs. 5.331 million) has
+ been charged to profit and loss account in the current year based on the actuarial advice.
+
+20.2 This includes outstanding claims in respect of which cheques aggregating to Rs. 13,461 million (2024: Rs. 2,714
+ million) have been issued by the Company for claim settlement but the same have not been encashed by the
+ claimants.
+
+ The following is the ageing as required by SECP Circular No. 11 of 2014 dated May 19, 2014
+
+ Age-wise break-up
+
+ Claims not 1 to 6 7 to 12 13 to 24 25 to 36 Beyond 36
+ encashed months months months months months Total
+ (Rupees in ' 000)
+
+ 2025 10,076 18 422 599 2,346 13,461
+
+ 2024 159 475 361 844 875 2,714
+
+
+21 CONTINGENCIES AND COMMITMENTS
+
+21.1 Contingencies
+
+ There are no contingencies as at December 31, 2025 except as those reflected in note 31.2 (December 31,
+ 2024: Nil).
+
+21.2 Commitments
+
+ There are no commitments as at December 31, 2025 (December 31, 2024: Nil).
+
+ 2025 2024
+ (Rupees in ' 000)
+22. NET INSURANCE PREMIUM
+
+ Written gross premium 3,321,687 3,369,526
+ Add: Unearned premium reserve opening 1,517,647 1,390,472
+ Less: Unearned premium reserve closing (1,563,020) (1,517,647)
+ Premium earned 3,276,314 3,242,351
+
+ Less: Reinsurance premium ceded 1,431,414 1,772,305
+ Add: Prepaid reinsurance premium opening 676,990 654,680
+ Less: Prepaid reinsurance premium closing (529,048) (676,990)
+ Reinsurance expense 1,579,356 1,749,995
+ Net insurance premium 1,696,958 1,492,356
+
+
+
+
+ 46
+----
+Habib Insurance Company Limited
+ 2025 2024
+ Note (Rupees in ' 000)
+
+26. MANAGEMENT EXPENSES
+ Employee benefit cost 26.1 526,929 539,096
+ Traveling expenses 29,541 66,722
+ Advertisement and sales promotion 3,113 2,175
+ Printing and stationary 14,760 6,016
+ Depreciation 5 29,946 30,732
+ Amortisation 6 2,898 1,139
+ Rent, rates and taxes 11,048 8,463
+ Legal and professional charges 41,193 16,334
+ Electricity, gas and water 15,979 20,395
+ Entertainment 12,558 14,202
+ Office repairs and maintenance 19,593 12,523
+ Bank charges 1,071 616
+ Postages, telegrams and telephone 14,655 14,061
+ Annual supervision fee of SECP 4,782 4,219
+ Miscellaneous 35,807 37,970
+ 763,873 774,663
+
+26.1 Employee benefit cost
+ Salaries, allowances and other benefits 499,289 532,991
+ Charge for post employment benefits
+ - Provident 9,222 11,217
+ - Gratuity 18,418 23,649
+ 526,929 567,857
+
+27. INVESTMENT INCOME
+
+ Income from equity securities - available-for-sale
+ - Dividend income 184,541 192,693
+
+ Income from debt securities - available-for-sale
+ - Pakistan Investment Bonds 66,182 15,674
+ - Treasury Bills –00 –00
+ - Term Finance Certificates 34,953 55,656
+ 101,135 71,330
+
+ Net realised gain on investments - available-for-sale
+ - Equity securities 113,764 198,154
+ - Mutual funds units –00 –00
+ 113,764 198,154
+ Net realised loss on investments available-for-sale
+ - Debt securities 2,839 –00
+ Total investment income 402,279 462,177
+
+ Less: (Impairment)/ reversal in value of investments - available-for-sale
+ - Equity securities (626 ) (2,582)
+ Less: Investment related expenses (370 ) (545)
+ 401,283 459,050
+
+ 48
+----
+Habib Insurance Company Limited
+ 2025 2024
+ (Rupees in ' 000)
+32. EARNINGS PER SHARE - BASIC AND DILUTED
+
+ Profit after tax for the year 118,033 236,852
+
+ (Number of Shares)
+
+
+ Weighted average number of ordinary shares of Rs.5 each 123,874,755 123,874,755
+
+ (Rupees)
+
+ Earnings per share 0.95 1.91
+
+32.1 No figure for diluted earnings per share has been presented as the Company has not issued any instrument which
+ would have an impact on earnings per share when exercised.
+
+33. COMPENSATION OF CHIEF EXECUTIVE OFFICER, DIRECTORS AND EXECUTIVES / KEY MANAGEMENT
+ PERSONNEL
+ The aggregate amount charged to in the financial statements, including all benefits, to the Chief Executive Officer,
+ Directors and Executives of the Company are as follows:
+
+ Chief Executive Officer* Directors Executives Total
+ Note 2025 2024 2025 2024 2025 2024 2025 2024
+ (Rupees in ‘000)
+
+ Fee –00 –00 –00 580 –00 –00 –00 580
+ Managerial remuneration 33.1 24,000 20,568 32,400 28,586 117,453 111,167 173,853 160,321
+ Bonus 5,167 2,917 6,827 4,033 21,982 12,884 33,976 19,834
+ Retirement benefits 966 878 1,408 1,311 4,661 4,837 7,035 7,026
+ Utility –00 –00 –00 –00 –00 –00 –00 –00
+ Medical 75 75 –00 75 1,500 1,800 1,575 1,950
+ Others 3,831 3,822 –00 457 38,685 35,365 42,516 39,644
+ 34,039 28,260 40,635 35,042 184,281 166,053 258,955 229,355
+ Number of persons 1 1 1 8 22 26 24 35
+
+33.1 Managerial remuneration includes basic salary, house rent allowance and utility allowance.
+ The Chief Executive Officer, Executive director and other executives of the Company are entitled to medical
+ reimbursement up to a prescribed limit as per Company's policy. They are also entitled to avail benefits under
+ the unfunded approved gratuity scheme operated by the Company.
+ In addition the Executive Director is provided with free use of Company maintained car in accordance with his
+ entitlement.
+33.2 Chief Executive Officer and the Directors of the Company are considered as the Key Management Personnel
+ of the Company.
+34 TRANSACTIONS WITH RELATED PARTIES
+ Related parties of the Company comprise of associated companies, companies with common directors, major
+ shareholders, staff retirement funds, directors and key management personnel.
+ The balances with the related parties and transactions with them, other than those which have been specifically
+ disclosed elsewhere in the financial statements, are as follows:
+
+
+ 52
+----
+Habib Insurance Company Limited
+Transactions and balances with related parties
+ 2025 2024
+ (Rupees in ' 000)
+Transactions during the year with associated companies
+
+ Premium written 401,180 507,298
+ Claims paid 364,706 243,415
+ Dividend received 83,996 118,780
+ Dividend paid 4,360 7,015
+ Interest received on bank accounts 6,530 92,784
+ Bank charges 909 583
+ Fees paid 430 580
+ Interest expense 2,207 3,345
+ Donations 3,200 3,200
+ Premium ceded to reinsurer 347,260 405,042
+ Commission income 93,076 116,508
+ Reinsurance recoveries received 267,825 267,416
+ Commission expense 7,627 6,462
+ Brokerage expense paid 257 4,214
+ Commission expense paid 4,901 11,684
+
+Balances with associated companies
+ Premium due but unpaid 37,880 144,347
+ Claims outstanding 182,332 88,654
+ Bank balances 22,600 238,864
+ Investment held 898,375 530,572
+ Reinsurance (Receivable)/ payable 132,656 (47,126)
+
+Transactions during the year with other related
+ parties including key management personnel
+ Brokerage expenses paid 257 197
+ Contribution to the provident fund 9,222 11,217
+ Principal repayment of loans by key management personnel (secured) –00 5,421
+ Interest income received 6,503 2,066
+ Remuneration of key management personnel –00 166,053
+Balances with other related parties including
+ key management personnel
+ Premium due but unpaid 105 45
+
+
+
+
+ 53
+----
+Habib Insurance Company Limited
+ A number of proportional and non-proportional reinsurance arrangements are in place to protect the net
+ account. Apart from the adequate event limit which is a multiple of the treaty capacity or the primary recovery
+ from the proportional treaty, any loss over and above the said limit would be recovered from the non-proportional
+ treaty which is very much in line with the risk management philosophy of the Company.
+
+ The Company minimizes its exposure to significant losses by obtaining reinsurance from a number of reinsurers,
+ who are dispersed over several geographical regions.
+
+ The concentration of risk by type of contracts based on single risk with maximum exposure is summarised below
+
+ Gross sum insured Reinsurance Net
+ 2025 2024 2025 2024 2025 2024
+ (Rupees in ' 000)
+
+ Fire and property 26,841,803 20,287,622 26,829,803 20,275,622 12,000 12,000
+ Marine and transport 2,131,390 2,739,550 2,123,890 2,732,050 7,500 7,500
+ Motor 130,000 130,000 125,000 125,000 5,000 5,000
+ Group hospitalisation 905 740 –00 –00 905 740
+ Other classes 2,035,676 1,971,666 2,023,676 1,959,666 12,000 12,000
+ 31,139,774 25,129,578 31,102,369 25,092,338 37,405 37,240
+
+38 FINANCIAL RISK MANAGEMENT
+ The Board of Directors of the Company has overall responsibility for the establishment and oversight of the
+ Company's risk management framework. The Company has exposure to the following risks from its use of
+ financial instruments:
+ - Credit risk
+ - Liquidity risk
+ - Market risk
+ Risk management framework
+ The Company’s risk management policies are established to identify and analyse the risks faced by the
+ Company, to set appropriate risk limits and controls, and to monitor risks and adherence to limits. Risk
+ management policies and systems are reviewed regularly to reflect changes in market conditions and the
+ Company’s activities.
+38.1 Credit risk
+ Credit risk is the risk that arises with the possibility that one party to a financial instrument will fail to discharge
+ its obligation and cause the other party to incur a financial loss. The Company attempts to control credit risk
+ by monitoring credit exposures by undertaking transactions with a large number of counterparties in various
+ industries and by continually assessing the credit worthiness of counterparties.
+38.1.1 Management of credit risk
+ The Company's policy is to enter into financial contracts in accordance with the guidelines set by the Board
+ of Directors. Credit risk is managed and controlled by the management of the Company in the following manner:
+ - Credit rating and / or credit worthiness of the counter party is taken into account along with the financial
+ background so as to minimize the risk of default. Collaterals are obtained wherever appropriate / relevant.
+ - The risk of counterparty exposure due to failed agreements causing a loss to the Company is mitigated by
+ a periodic review of the credit ratings, financial statements, credit worthiness, etc. on a regular basis and
+ makes provision against those balances considered doubtful of recovery.
+ - Loans given to employees are deductible from the salary of the employees.
+ - Cash is held with reputable banks only.
+
+
+ 61
+----
+Habib Insurance Company Limited
+38.1.6 Concentration of credit risk
+ Concentration of credit risk arises when a number of counterparties have a similar type of business activities. As a result,
+ any change in economic, political or other conditions would effect their ability to meet contractual obligations in similar
+ manner. The company manages concentration of credit risk through diversification of activities among individuals, groups
+ and industry segments.
+ Sector-wise analysis of premium due but unpaid at the reporting date was:
+ December 31, 2025 December 31, 2024
+ (Rupees in ‘000) % (Rupees in ‘000) %
+ Automobiles 58,484 11.2 81,010 11.9
+ Banks, modaraba and leasing 18,567 3.6 83,654 12.3
+ Textile and composite 88,483 16.9 58,805 8.6
+ Sugar 23,841 4.6 11,582 1.7
+ Chemicals and allied industries 5,134 1.0 5,086 0.7
+ Glass, ceramics and tiles 23,572 4.5 27,087 3.98
+ Cable, engineering and steel 6,888 1.3 6,169 0.9
+ Food and confectionary 67,490 12.9 85,326 12.5
+ Pharmaceuticals 8,047 1.5 18,288 2.7
+ Others 221,945 42.5 303,233 44.6
+ 522,451 100 680,240 100
+
+38.1.7 Settlement risk
+ The company’s activities may give rise to risk at the time of settlement of transactions. Settlement risk is the
+ risk of loss due to the failure of an entity to honour its obligations to deliver cash, securities or other assets as
+ contractually agreed on sale.
+ This risk is addressed more or less in accordance with the parameters set out in the credit risk management
+ above.
+38.1.8 Liquidity risk
+ Liquidity risk is the risk that the Company will encounter difficulty in meeting its financial obligations as they
+ fall due. Liquidity risk arises because of the possibility that the Company could be required to pay its liabilities
+ earlier than expected or may face difficulty in raising funds to meet commitments associated with financial
+ liabilities as they fall due.
+ The table below provides the maturity analysis of the Company's liabilities as at financial statement date. All
+ liabilities are presented on a contractual cash flow basis except for the provision of outstanding claims (including
+ IBNR), which are presented with their expected cash flows;
+ 2025
+ Carrying amount Up to one year Greater than one year
+ (Rupees in ‘000)
+
+ Financial Liabilities
+ Outstanding claims including IBNR 1,883,852 1,883,852 –00
+ Lease liability 14,355 8,393 5,962
+ Insurance / reinsurance payable 409,697 409,697 –00
+ Other creditors and accruals 399,697 399,697 –00
+ Financial Liabilities - OPF 57,091 57,091 –00
+ 2,764,692 2,758,730 5,962
+
+
+
+
+ 64
+----
+Habib Insurance Company Limited
+ December 31, 2025
+ Available Loans & Other Financial Total Fair value measurement using
+ for sale receivable financial liabilities
+ assets Level 1 Level 2 Level 3
+ (Rupees in ‘000)
+Financial assets measured at fair value
+Investments
+Ijara Sukuk
+Corporate sukuk
+ Equity securities - quoted 2,618,262 –00 –00 –00 2,618,262 2,618,262 –00 –00
+ Mutual fund units 5,416 –00 –00 –00 5,416 –00 5,416 –00
+ Modaraba certificates 36,853 –00 –00 –00 36,853 16,494 –00 –00
+ Debt securities 686,143 –00 –00 –00 686,143 –00 686,143 –00
+
+
+Financial assets not measured at fair value
+Loans, deposits and other receivables –00 67,258 –00 –00 67,258 –00 –00 –00
+Insurance / reinsurance receivable –00 1,565,466 –00 –00 1,565,466 –00 –00 –00
+Reinsurance recoveries against
+ outstanding claims –00 1,211,344 –00 –00 1,211,344 –00 –00 –00
+Salvage recoveries accrued –00 185,379 –00 –00 185,379 –00 –00 –00
+Cash and bank balances –00 –00 42,138 –00 42,138 –00 –00 –00
+Total financail assets of Window Takaful
+ Operations - Operator’s Fund –00 –00 298,927 –00 298,927 –00 –00 –00
+
+ 3,346,674 3,029,447 341,065 –00 6,717,186 2,634,756 691,559 –00
+
+
+Financial liabilities not measured at fair value
+Outstanding claims including IBNR –00 –00 –00 (1,883,852) (1,883,852) –00 –00 –00
+Lease liability against right-of-use asset –00 –00 –00 (14,355) (14,355) –00 –00 –00
+Insurance / reinsurance payables –00 –00 –00 (409,697) (409,697) –00 –00 –00
+Other creditors and accruals –00 –00 –00 (399,697) (399,697) –00 –00 –00
+Total financial liabilities of Window Takaful
+ Operations - Operator’s Fund –00 –00 –00 (57,091) (57,091 ) –00 –00 –00
+ –00 –00 –00 (2,764,692) (2,764,692) –00 –00 –00
+
+
+
+
+ 67
+----
+Habib Insurance Company Limited
+ December 31, 2024
+ Available Loans & Other Financial Total Fair value measurement using
+ for sale receivable financial liabilities
+ assets Level 1 Level 2 Level 3
+ (Rupees in ‘000)
+Financial assets measured at fair value
+Investments
+Ijara Sukuk
+Corporate sukuk
+ Equity securities - quoted 970,726 –00 –00 –00 970,726 970,726 –00 –00
+ Mutual fund units 2,116 –00 –00 –00 2,116 –00 2,116 –00
+ Modaraba certificates 21,159 –00 –00 –00 21,159 16,494 –00 –00
+ Debt securities 526,085 –00 –00 –00 526,085 –00 526,085 –00
+
+Financial assets not measured at fair value
+Loans, deposits and other receivables –00 62,544 –00 –00 62,544 –00 –00 –00
+Insurance / reinsurance receivable –00 1,528,029 –00 –00 1,528,029 –00 –00 –00
+Reinsurance recoveries against
+ outstanding claims –00 580,330 –00 –00 580,330 –00 –00 –00
+Salvage recoveries accrued –00 110,252 –00 –00 110,252 –00 –00 –00
+Cash and bank balances –00 –00 250,601 –00 250,601 –00 –00 –00
+Total financail assets of Window Takaful
+ Operations - Operator’s Fund –00 –00 281,879 –00 281,879 –00 –00 –00
+ 1,520,086 2,281,155 532,480 –00 4,333,721 987,220 528,201 –00
+
+Financial liabilities not measured at fair value
+Outstanding claims including IBNR –00 –00 –00 (1,044,318) (1,044,318) –00 –00 –00
+Lease liability against right-of-use asset –00 –00 –00 (25,762) (25,762) –00 –00 –00
+Insurance / reinsurance payables –00 –00 –00 (563,811) (563,811) –00 –00 –00
+Other creditors and accruals –00 –00 –00 (327,062) (327,062) –00 –00 –00
+Total financial liabilities of Window Takaful
+ Operations - Operator’s Fund –00 –00 –00 (57,091) (57,091 ) –00 –00 –00
+ –00 –00 –00 (2,018,044) (2,018,044) –00 –00 –00
+
+ The fair value of the investments have been determined in the manner explained in note number 3.12.2.2.
+ The carrying values of remaining financial assets and liabilities reflected in these financial statements approximate
+ to their fair value.
+38.3 Market risk
+ Market risk is the risk that changes in market prices, such as interest rates, equity prices, foreign exchange rates
+ and credit spreads (not relating to changes in the obligor’s/issuer’s credit standing) will effect the company’s
+ income or the value of its holdings of financial instruments. The objective of market risk management is to manage
+ and control market risk exposures within acceptable parameters, while optimising the return on risk.
+ All transactions are carried in Pak Rupees therefore, the Company is not exposed to currency risk. However the
+ Company is exposed to interest rate risk and other price risk.
+38.3.1 Interest rate risk
+ Interest rate risk is the risk that the fair value or future cash flows of a financial instrument will fluctuate because
+ of changes in market interest rates. Interest rate exposure arises from balances held in profit and loss sharing
+ accounts with reputable banks, staff loans and government securities. The Company limits interest rate risk by
+ monitoring changes in interest rates. Other risk management procedures are the same as those mentioned in
+ the credit risk management.
+38.3.1.1 Sensitivity analysis
+ At the financial statement date the interest rate profile of the Company’s interest-bearing financial instrument
+ are as follows:
+
+ 68
+----
+Habib Insurance Company Limited
+ Statement of Financial Position
+ as at December 31, 2025
+ Operator’s Takaful Fund Participant’s Takaful Fund
+ December 31, December 31, December 31, December 31,
+ 2025 2024 2025 2024
+ Note (Rupees in ' 000)
+Assets
+Investment
+ Sukuk Bonds 5 159,045 –00 –00 –00
+Loans and other receivables 6 6,630 1,5370 2,369 130
+Takaful/ retakaful receivables 7 –00 –00 253,785 236,605
+Retakaful recoveries against outstanding claims00 –00 –00 163,190 37,627
+Salvage recoveries accrued –00 –00 9,765 8,155
+Deferred Wakala expense 20 –00 –00 104,771 85,472
+Deferred commission expense 21 40,472 38,404 –00 –00
+Receivable from PTF 22 69,743 55,550 –00 –00
+Taxation - payments less provision –00 –00 6,680 9,901
+Prepayments 8 608 354 122,510 116,860
+Cash and bank balances 9 62,901 224,438 257,303 424,859
+Total Assets 339,399 320,283 920,373 919,609
+FUNDS AND LIABILITIES
+Operator‘s Takaful Fund (OPF)
+Statutory Fund 1.2 50,000 50,000 –00 –00
+Reserves 1,564 –00 –00 –00
+Accumulated surplus 77,020 76,644 –00 –00
+Total Operator’s Fund 128,584 126,644 –00 –00
+Participants’ Takaful Fund (PTF)
+Ceded money 1.2 –00 –00 500 500
+Accumulated surplus –00 –00 40,719 108,411
+Balance of Participants’ Takaful Fund –00 –00 41,219 108,911
+Liabilities
+PTF Underwriting provisions
+Outstanding claims including IBNR 15 –00 –00 328,617 163,142
+Unearned contribution reserve 13 –00 –00 303,667 284,908
+Reserve for unearned retakaful rebate 14 –00 –00 29,612 28,364
+Balance of Participant’s Takaful Fund –00 –00 661,896 476,414
+
+
+Unearned Wakala Fee 20 104,771 85,472 –00 –00
+Contribution received in advance –00 –00 11,493 17,360
+Takaful/ retakaful payable 12 –00 –00 117,352 245,690
+Other creditors and accrual 10 62,922 60,430 18,670 15,684
+Payable to OPF 22 –00 –00 69,743 55,550
+Taxation - payments less provision 31,983 28,415 –00 –00
+Retirement benefit obligation 11 11,139 19,322 –00 –00
+ 210,815 193,639 217,258 334,284
+Total Liabilities 210,815 193,639 879,154 810,698
+
+Total Fund and liabilities 339,399 320,283 920,373 919,609
+Contingencies and commitments 27
+
+The annexed notes from 1 to 37 form an integral part of these financial statements.
+
+
+
+
+MANSOOR G. HABIB AUN MOHAMMAD A. HABIB SHABBIR GULAMALI MURTAZA HUSSAIN MUHAMMAD ASIF
+ Chairman Director Director Chief Executive Chief Financial Officer
+
+ 82
+----
+Habib Insurance Company Limited
+ December 31, December 31,
+ 2025 2024
+ (Rupees in ' 000)
+24.1 Auditor’s remuneration
+ Audit fee 1,272 1,156
+ Review of condensed interim financial statements 488 349
+ Other certifications 725 95
+ Out-of-pocket expenses 375 265
+ 2,860 1,865
+25. CLAIM DEVELOPMENT - PTF
+ The following table shows the development of claims over a period of time on gross basis. For each class of
+ business the uncertainty about the amount and timings of claims payment is usually resolved within a year:
+
+ Accident year 2021 2022 2023 2024 2025
+ (Rupees in '000)
+ Estimate of ultimate claims costs:
+
+
+ At end of accident year 198,490 223,366 263,192 306,500 614,997
+
+ One year later 152,362 199,175 235,856 247,850 –00
+
+ Two year later 158,820 199,157 233,369 –00 –00
+
+ Three year later 159,555 200,153 –00 –00 –00
+
+ Four year later 3,177 –00 –00 –00 –00
+
+ Estimate of cumulative claims 3,177 200,153 233,369 247,850 614,997
+
+ Cumulative payment made to date (533) (200,301) (225,893) (232,944) (311,258)
+
+ Liability for outstanding claims 2,644 (148) 7,476 14,906 303,739
+
+ December 31, December 31,
+ 2025 2024
+ (Rupees in ' 000)
+26. TAXATION
+
+ For the year
+ Current 301 12,143
+
+26.1 Relationship between tax epense and accounting profit
+
+ Profit before taxation 1,038 41,873
+
+ Tax at enacted rate of 29% (2024: 29%) 301 12,143
+
+26.2 Deferred tax asset of Rs. Nil million (2024: Rs. 4.97 million) on losses has not been recognized under prudence.
+27. CONTINGENCIES AND COMMITMENTS
+ There are no contingencies and commitments outstanding as at December 31, 2025 (December 31, 2024: Nil).
+28. TRANSACTIONS WITH RELATED PARTIES
+ Related parties comprise of directors, major share holders, key management personnel, associated companies,
+ entities with common directors and employee retirement benefit funds. The transactions with related parties are
+ carried out at commercial terms and conditions. The transactions and balances with related parties are as follows:
+
+ 104

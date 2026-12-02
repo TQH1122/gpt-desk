@@ -1,0 +1,745 @@
+Label: N18-006
+Company: Fateh Industries Limited
+Report year (YEAR): 2026
+
+Fateh Industries Ltd.
+____________________________________________________________________________________
+ Contents
+ Notice of Annual General Meeting 3
+
+ Company Profile 4
+
+ Chairman's Review Report 5
+
+ Directors' Report to the Members - English 6-7
+
+ Directors' Report to the Members - Urdu 8-9
+
+ Statement of Compliance - Code of Corporate Governance 10-11
+
+ Review Report to the Members 12
+
+ Independent Auditors' Report to the Members 13-16
+
+ Statement of Financial Position 17
+
+ Statement of Profit or Loss 18
+
+ Statement of Comprehensive Income 19
+
+ Statement of Cash Flows 20
+
+ Statement of Changes in Equity 21
+
+ Notes to the Financial Statements 22-36
+
+ Pattern of Shareholdings 37
+
+ Details of Pattern of Shareholdings 38
+
+ SECP Jama Punji 39
+
+ Proxy Form 40
+
+ Replacement of physical shares with book entry form 41
+
+
+
+
+ 2
+----
+Fateh Industries Ltd.
+____________________________________________________________________________________
+  The System on internal control is sound in design;
+  There are no significant doubts upon the company’s ability to continue as a going concern;
+  There has been no material departure from the best practices of corporate governance, as detailed
+ in the listing regulations;
+Operating and financial data for the last six years is as under; Rs.(000)
+ Description 2020 2021 2022 2023 2024 2025 2026
+Sales 27,400 13,563 14,184 16,495 13,659 171 0
+Gross Profit 1,982 1,382 696 542 512 (269) 0
+Administration Expenses 5,902 4,660 1,358 1,243 1,269 3,690 5,509
+Profit/(Loss) before Taxation 177,835 (4,019) (3,913) (5,440) (1,223) 112,942 (20,380)
+Profit/(Loss) after Taxation 175,710 (4,223) (4,090) (5,646) (1,923) 112,880 (21,104)
+Authorized Capital 100,000 100,000 100,000 100,000 100,000 100,000 100,000
+Paid up Capital 20,000 20,000 20,000 20,000 20,000 20,000 20,000
+Shareholder's equity (75,246) (79,262) (83,378) (89,171) (90,720) 244,139 223,543
+Fixed Assets 15,061 13,839 12,754 11,790 10,931 240,240 237,752
+Total Assets 57,082 53,520 60,603 70,588 67,101 410,664 388,491
+No trading of shares have been carried out by the Chief Executive, Directors, Chief Financial Officer,
+Company Secretary, their spouses and minor children;
+During the year five (05) meetings of the Board of Directors were held. The attendance of each Director is
+as follows:
+ S.NO. NAME OF DIRECTOR MEETING ATTENDED
+ 1. Mr. Rauf Alam 05
+ 2. Mr. Aftab Alam 05
+ 3. Mr. Saeed Alam 05
+ 4. Mr. Faraz Alam 05
+ 5. Mr. Ashhar Alam 04
+ 6. Mr. Jamal Alam 03
+ 7. Mrs. Seema Rauf 01
+
+Pattern of Shareholding required under section 227 of the Companies Act-2017 is annexed; and
+Outstanding taxes and levies are given in the relevant notes to the audited financial statements.
+Auditors’ Observation:
+The company has sent the letters for balance confirmation and subsequently reminders to its trade
+creditors hence no reply has been received from their end. In respect of revaluation of property owned by
+the Company in the investment category were bought for the Company’s officers’ residential use
+rather than for any financial gain. This year also accounts of the Company are prepared on going concern
+basis as the Management of the Company is committed to continue its financial support whenever needed.
+Auditors:
+The present Auditors M/s. Clarkson Hyde Saud Ansari, Chartered Accountants will retire at the conclusion of
+the Annual General Meeting. The retiring auditors M/s Clarkson Hyde Saud Ansari, Chartered Accountants
+offered themselves for reappointment. The Audit Committee and Board of Directors have recommended
+their reappointment as External Auditors of the Company for the year ending June 30, 2027.
+
+
+
+
+Place: Hyderabad SAEED ALAM RAUF ALAM
+Date: October 29, 2026 Chief Executive Director
+
+ 7
+----
+Fateh Industries Ltd.
+____________________________________________________________________________________
+Statement of Financial Position as at June 30, 2026
+
+
+ NOTE 30-06-2026 30-06-2025
+ NO. Rupees Rupees
+NON CURRENT ASSETS
+Property, Plant and Equipment 4 237,751,854 240,240,302
+Investment Property 5 120,000,000 120,000,000
+Investments 6 1,481,566 938,037
+ 359,233,420 361,178,339
+CURRENT ASSETS
+Stores, Spare and Loose Tools 7 0 0
+Inventories 8 1,000,000 18,157,249
+Trade Receivables 9 23,452,717 26,734,717
+Advances, Deposits and Prepayments 10 1,896,219 1,422,219
+Income Tax Refundable 2,750,475 2,849,221
+Other Receivables 11 0 0
+Cash and Bank Balances 12 157,689 322,034
+ 29,257,100 49,485,440
+
+ 388,490,520 410,663,779
+SHARE CAPITAL AND RESERVES
+ Share Capital 13 20,000,000 20,000,000
+Capital Reserve
+Revaluation Surplus 14 218,525,162 219,858,906
+Fair Value Reserve - Investment 1,463,999 920,470
+ 219,989,161 220,779,376
+Revenue Reserve
+Accumulated Loss (16,446,442) 3,359,348
+ 223,542,719 244,138,724
+
+NON-CURRENT LIABILITIES
+Security Deposits from Tenant 1,530,000 1,530,000
+Deferred
+DeferredTaxation
+ Taxation 15 10,639,498 10,291,438
+ 12,169,498 11,821,438
+CURRENT LIABILITIES
+Trade and Other Payables 16 121,950,987 121,855,878
+Loan from Directors 17 30,827,315 32,847,739
+ 152,778,302 154,703,617
+CONTINGENCIES AND COMMITMENTS 18
+ 388,490,520 410,663,779
+
+The annexed notes form an integral part of these financial statements
+
+
+
+ SAEED ALAM RAUF ALAM MUHAMMAD ISMAIL
+ Chief Executive Director Chief Financial Officer
+Hyderabad: October 29, 2026
+
+
+
+ 17
+----
+Fateh Industries Ltd.
+____________________________________________________________________________________
+4. PROPERTY, PLANT AND EQUIPMENT
+ for the year ended June 30, 2026
+ COST / REVALUATION DEPRECIATION
+ W.D.V
+ PARTICULARS As At As At Rate As At For the As At As At
+ Addition/
+
+ 01-07-25 (Deletion) 30-06-2026 (%) 01-07-25 Year 30-06-26 30-06-26
+ Rupees Rupees Rupees Rupees Rupees Rupees
+
+ Land - free hold 215,600,000 - 215,600,000 - - - - 215,600,000
+
+ Factory Building - (on free hold) 43,734,586 - 43,734,586 10 30,177,806 1,355,678 31,533,484 12,201,102
+ Plant & Machinery 112,279,447 - 112,279,447 10 103,900,302 837,915 104,738,217 7,541,230
+ Pressing & Other Machine 2,195,686 - 2,195,686 10 1,396,954 79,873 1,476,827 718,859
+ Air Conditioning Plant 2,237,634 - 2,237,634 10 2,092,626 14,501 2,107,127 130,507
+ Tools & Equipments 15,360,153 - 15,360,153 10 14,223,550 113,660 14,337,210 1,022,943
+ Furniture & Fixture 3,885,509 - 3,885,509 10 3,747,009 13,850 3,760,859 124,650
+ Office Equipment & Computers 1,616,825 - 1,616,825 10 1,554,551 6,227 1,560,778 56,047
+ Electric Fittings 5,028,629 - 5,028,629 10 4,853,159 17,547 4,870,706 157,923
+ Vehicles 3,830,250 - 3,830,250 20 3,586,066 48,837 3,634,903 195,347
+ Arms 143,550 - 143,550 10 139,947 360 140,307 3,243
+
+ 405,912,269 - 405,912,269 165,671,967 2,488,448 168,160,415 237,751,854
+
+ Rrevaluation of property, plant, and equipment was carried out for the first time on 30.06.2025 by an independent valuer, M/s SIPRA & Company (Pvt) Ltd., Suit # 1906, 19th Floor, Saima Trade Tower -
+ B, I.I. Chundrigar Road, Karachi. The revaluation of Freehold land, Building & civil works, Plant & machinery, Pressing & other machines and Tools & Equipments resulted in Revaluation Surplus of Rs.
+ 230.3 million.
+ Forced sale value as per revaluation report dated June 30, 2025 of freehold land, building & civil works, plant & machinery, pressing & other machines and tools & equipment is Rs. 215.7 million.
+
+
+ Had there been no revaluation, the values of specific classes of freehold land, building & civil works, plant & machinery and pressing & other machines as at June 30, 2025 would have been as follows:
+
+
+ COST ACCUMULATED WRITTEN DOWN VALUE
+ DEPRECIATION
+ Land - Freehold 3,585,601 - 3,585,601
+ Factory Building 30,908,554 30,250,880 657,674
+ Plant and Machinery 107,376,913 104,247,963 3,128,950
+ Pressing & Other machine 2,043,528 1,461,611 581,917
+ Tools & Equipments 14,952,529 14,296,448 656,081
+ 158,867,125 150,256,901 8,610,224
+ for the year ended June 30, 2025
+ COST / REVALUATION DEPRECIATION
+ W.D.V
+ PARTICULARS
+ As At Addition/ As At Rate As At For the As At As At
+ 01-07-24 (Deletion) 30-06-2025 (%) 01-07-24 Year 30-06-25 30-06-2025
+ Rupees Rupees Rupees Rupees Rupees Rupees
+
+ Land - free hold 3,585,601 212,014,399 215,600,000 - - - - 215,600,000
+
+ Factory Building - (on free hold) 30,908,554 12,826,032 43,734,586 10 29,977,852 199,954 30,177,806 13,556,780
+ Plant & Machinery 107,376,913 4,902,534 112,279,447 10 103,468,618 431,684 103,900,302 8,379,145
+ Pressing & Other Machine 2,043,528 152,158 2,195,686 10 1,323,704 73,250 1,396,954 798,732
+ Air Conditioning Plant 2,237,634 - 2,237,634 10 2,076,514 16,112 2,092,626 145,008
+ Tools & Equipments 14,952,529 407,624 15,360,153 10 14,138,778 84,772 14,223,550 1,136,603
+ Furniture & Fixture 3,885,509 - 3,885,509 10 3,731,620 15,389 3,747,009 138,500
+ Office Equipment & Computers 1,616,825 - 1,616,825 10 1,547,632 6,919 1,554,551 62,274
+ Electric Fittings 5,028,629 - 5,028,629 10 4,833,662 19,497 4,853,159 175,470
+ Vehicles 3,830,250 - 3,830,250 20 3,525,019 61,046 3,586,066 244,184
+ Arms 143,550 - 143,550 10 139,546 400 139,947 3,603
+
+ 175,609,522 230,302,747 405,912,269 164,762,944 909,023 165,671,967 240,240,302
+
+ Piece of land measuring 5 acres and two houses grouped under other building were to be transferred in settlement of loan from others as disclosed in Note No. 13.2. In view of
+ the violation by the petitioners as stated in the aforesaid Note No. 13.2, the management is of the opinion that settlement agreement is no more valid and has been revoked.
+
+
+ Particulars of immovable property (i.e. land and building) in the name of the Company are as follows:
+
+ Location Usage Area
+ Plot Survey Nos. 19, 18, 20, 291, 294, and 442, Deh Nareja, Tapo Laidu, Taluka 10.22 Acres
+ Head Office /Production facility
+ Hyderabad, Sindh.
+
+ Allocation of Depreciation: 2026 2025
+ Rupees Rupees
+ Cost of Sales - 284,726
+ Administrative Expenses 2,448,448 624,297
+ 2,448,448 909,023
+
+
+
+
+ 28
+----
+Fateh Industries Ltd.
+____________________________________________________________________________________
+ 30-06-2026 30-06-2025
+ Rupees Rupees
+5. INVESTMENTS PROPERTY
+ Opening balance 120,000,000 1,943,657
+ Gain on remeasurement to fair value 0 118,056,343
+ 120,000,000 120,000,000
+ Location
+ Plot 9, 10, Unit No. 8, Latifabad, Autobhan, Hyderabad, Sindh. 2 Bungalow 1200 sq yards
+ 600 sq yards each
+ Rrevaluation of properties was carried out for the first time on 30.06.2025 by an independent valuer, M/s SIPRA & Company
+ (Pvt) Ltd., Suit # 1906, 19th Floor, Saima Trade Tower - B, I.I. Chundrigar Road, Karachi. The revaluation resulted in fair value
+ surplus of Rs. 118.05 million, which was credited to profit or loss as required by IAS-40.
+
+6. INVESTMENTS
+ At Fair Value through Other Comprehensive Income
+
+ Shares in Bata Pakistan Limited 161,411 239,918
+ Shares in Service Industries Limited 1,320,155 698,119
+ 1,481,566 938,037
+ The above are fully paid ordinary shares of Rs.10 each for Bata Pakistan Limited and Rs. 1 each for Service Industries Limited. The reason for
+ using at fair value through FVTOCI is to keep the related gains and losses separate from other profit and loss items, as they being unrealised
+ gains and losses, thus to avoid tax complications.
+
+7. STORES, SPARES AND LOOSE TOOLS
+ Stores 465,584 465,584
+ Spares and Loose Tools 7,692,546 7,692,546
+ 8,158,130 8,158,130
+ Less: Provision for Obsolescence (8,158,130) (8,158,130)
+ 0 0
+8. INVENTORIES
+ Raw and Packing Material 26,037,075 26,037,075
+ Less: Provision for Obsolescence (25,037,075) (7,879,826)
+ 1,000,000 18,157,249
+9. TRADE RECEIVABLES
+ Foreign Debtors 8.2 318,183 318,183
+ Domestic Debtors
+ Related Party 23,452,717 26,734,717
+ Others 896,862 896,862
+ 24,349,579 27,631,579
+ 24,667,762 27,949,762
+ Less: Provisions for Expected Credit Losses 8.3 (1,215,045) (1,215,045)
+ 23,452,717 26,734,717
+
+ 9.1 This represents Company's unconditional right to receive consideration for the supply of goods under contract with
+ customers.
+ 9.2 This is due from a defaulting customer, namely Baccani E Vannucchi SPA, Italy. The customer is not related to the
+ Company. Amount due is EUR 2,454.58.
+ 9.3 The aging of trade receivables is as under:
+
+ upto 1 year and above 23,452,717 26,734,717
+ upto 5 year and above 1,215,045 1,215,045
+ 24,667,762 27,949,762
+ 9.4 Provision for Expected Credit Losses
+ Opening Balance 1,215,045 1,215,045
+ Less: Provided during the year 0 0
+ 1,215,045 1,215,045
+
+
+
+
+ 29
+----
+Fateh Industries Ltd.
+____________________________________________________________________________________
+ 30-06-2026 30-06-2025
+ Rupees Rupees
+10. ADVANCES, DEPOSITS AND PREPAYMENTS
+ Sales Tax 172,619 172,619
+ Rent Receivable 1,723,600 1,249,600
+ Other Advances 123,062 123,062
+ 2,019,281 1,545,281
+ Less: Provision for Expected Credit Losses (123,062) (123,062)
+ 1,896,219 1,422,219
+11. OTHER RECEIVABLES
+ Export Rebate Receivable 3,555,524 3,555,524
+ Less: Provision for Expected Credit Losses 11.1 (3,555,524) (3,555,524)
+ 0 0
+ 11.1 Provision for Expected Credit Losses
+ Opening Balance 3,555,524 3,555,524
+ Add/(Less): Movement during the year 0 0
+ 3,555,524 3,555,524
+12. CASH AND BANK BALANCES
+ Cash in hand 48,070 3,045
+ Cash at Bank - Current Accounts 109,619 318,989
+ 157,689 322,034
+13. SHARE CAPITAL
+ Authorized
+ 10,000,000 ( 2024: 10,000,000 ) Shares of Rs. 10 each 100,000,000 100,000,000
+
+ Issued, Subscribed and Paid up
+ 2,000,000 ( 2024 : 2,000,000 ) Ordinary shares of Rs. 10 each
+ issued as fully paid in cash 20,000,000 20,000,000
+ Capital Management
+
+ The main objective of the company, when managing capital is to maintain optimal capital structure to ensure ample availability of finance for
+ its existing operations, to safeguard the company's ability to continue as a going concern and to provide returns for the shareholders.
+14. REVALUATION SURPLUS
+ This represents revaluation surplus relating to freehold land, building on free hold land, plant & machinery, pressing & other machines and
+ tools & equipments of the company (Refer Note No.4). The revaluation was carried on June 30, 2025 by Sipra & Company (Private) Limited,
+ valuation consultants.The movement in the revaluation surplus during the year is as follows:
+
+ Revaluation Surplus as at July, 1 219,858,906 -
+ Surplus on Revaluation during the year net off Tax - 220,026,548
+ Transferred to Unappropriated Profit
+ due to incremental depreciation net off tax (1,298,472) (139,202)
+ Deferred Tax on incremental depreciation on bulding (35,272) (28,440)
+ 218,525,162 219,858,906
+15. DEFERRED TAXATION
+ The liability for deferred tax comprises temporary difference relating to:
+ Revaluation of Property, Plant and Equipment 15.1 9,796,348 10,291,438
+ Accelerated depreciation 843,150 -
+ 10,639,498 10,291,438
+16. TRADE AND OTHER PAYABLES
+ Trade Creditors 3,411,654 3,411,654
+ Accrued Expenses 1,887,810 791,540
+ Advances from Customers 16.1 24,543,707 25,544,868
+ Due to Associated Undertakings 4,603,831 4,603,831
+ Workers' Welfare Fund 153,629 153,629
+ Other Payable 4,662,249 4,662,249
+ Payable to Others - Unsecured 16.2 82,688,107 82,688,107
+ 121,950,987 121,855,878
+
+
+
+
+ 30
+----
+Fateh Industries Ltd.
+____________________________________________________________________________________
+ 30-06-2026 30-06-2025
+ Rupees Rupees
+ 16.1 This represents Company's obligation to transfer goods under contract with customers, for which the Company has received
+ consideration. This amount includes Rs. 23,287,580/- (2025 : Rs. 24,288,741/-) received from foreign customers.
+
+ 16.2 Consequent to the settlement agreement with petitioners who had filed petition for liquidation of the company under Section 305 of
+ the Companies Ordinance,, 1984 in the Honorable High Court of Sindh which stands dismissed as withdrawn, the Company agreed to
+ transfer two houses measuring 600 square yards each and agriculture land measuring 5 acres against their borrowings to the
+ Company amounting to Rs.82.69 million.
+ Since the Petitioners have fraudulently and illegally without prior approval and knowledge of the Company, have got the said properties
+ transferred in their names, which is the violation of the above said agreement. The management has therefore taken immediate action
+ and transferred back the properties in the Company's name. In view of the said violation by the petitioners, the management is of the
+ opinion that this agreement is no more valid and has been revoked.
+
+
+17. LOAN FROM DIRECTORS 30,827,315 32,847,739
+ This loan has been obtained from directors and their family members to meet routine expenditure and payment of liabilities
+ including loans from banks. The loan is unsecured, interest free and repayable on demand.
+
+18. CONTINGENCIES AND COMMITMENTS.
+ Family members of the ex members/directors of the Company, namely Farheen Alamgir and Snobar Arif have filed suit against
+ the Company on December 30, 2019, in the High Court of Sindh, Karachi, seeking set-aside of the Compromise Order dated
+ 04.10.2019, whereby the Company has managed to receive stuck up trade receivables as mentioned in Note No.1 along with
+ sea freight compensation, amounting to USD 1,150,000 and claiming 33% share in the said amount. The management of
+ Company is vigorously pursuing the case and confident that the outcome of the case will be in favour of the Company.
+ Therefore no liability has been provided against this claim.
+
+ Pakistan Stock Exchange Limited (PSX) has demanded Rs. 3,090,383/- including Annual Listing Fee of Rs. 2,746,546/,- SECP
+ Supervisory Fee of Rs. 239,172/- and Sales Tax Rs. 104,665/- for the years from 2014-15 to 2025-26. Company has over this
+ period charged an amount of Rs.650,000/- agianst this demand including Rs. 50,000/- per annum for eleven years and Rs.
+ 5,000/- per annum for nine years towards Annual Listing Fee and SECP Supervisory Fee respectively. The management is of
+ the opinion that the fee charged by the PSX is unjustified and has brought to the knowledge of PSX about the same, hence no
+ provision of Rs. 2,440,383/- is made in the financial statements.
+
+
+19. SALES
+ Local Sales - Shoes 0 202,311
+ Less: Discount 0 0
+ Less: Sales Tax 0 (30,861)
+ 0 171,450
+ The above represents sale of goods to Arino, a related party. Sales have been made on an arm's length basis.
+
+
+20. COST OF SALES
+ Raw and Packing Material Consumed
+ Opening Stock 26,037,075 25,768,978
+ Purchases 0 384,097
+ Closing Stock (26,037,075) (26,037,075)
+ 0 116,000
+ Production Expenses
+ Salaries wages and benefits 0 39,697
+ Depreciation 0 284,726
+ 0 324,423
+ 0 440,423
+21. ADMINISTRATIVE EXPENSES
+ Rent, rates and taxes 29,414 167,160
+ Fee and Subscription 640,036 958,690
+ Utilities 2,350,789 1,940,191
+ Depreciation 2,488,448 624,297
+ 5,508,687 3,690,338
+
+
+
+
+ 31
+----
+Fateh Industries Ltd.
+____________________________________________________________________________________
+ 30-06-2026 30-06-2025
+ Rupees Rupees
+22. OTHER INCOME
+ Rental Income 1,704,000 1,224,000
+ Rebate received 114,000 464,597
+ Dividend Income 9,870 29,260
+ 1,827,870 1,717,857
+23. OTHER CHARGES
+ Auditors' remuneration
+ Annual Audit Fee 400,000 400,000
+ Half Yearly Review 85,000 85,000
+ Out of pocket expense 56,000 56,000
+ 541,000 541,000
+ Advance written off 0 214,721
+ Provision for Inventories Obsolescence 17,157,249 0
+ 17,698,249 755,721
+24. LEVY
+ Current charge for the year 411,809 75,732
+ 411,809 75,732
+ This represents minimum income tax on sales under section 113 of the Income Tax Ordinance, 2001, which has been treated
+ as levy as stated in Note No. 3.7.
+25. TAXATION
+ Current Tax charge for the year 0 0
+ Deferred Tax 312,788 (13,201)
+ 312,788 (13,201)
+
+ 25.1 Tax Reconciliation
+
+ (Loss)/Profit Before Taxation (20,791,474) 112,866,654
+
+
+ Tax Effect of Seprate Block of Income 411,809 0
+ Reversal of taxable temporary difference 312,788 (13,201)
+ 724,597 (13,201)
+ 25.2 Deductible Temporary Differences, Unused Tax Loss and Tax credit for which no deferred Tax
+ asset recognized.
+ 2026 Expiry 2025 Expiry
+ Rupees Date Rupees Date
+ Deductible Temporary Differences
+
+ Provision for Inventory Obsolescence 25,037,075 No expiry 7,879,826 No expiry
+ Provision for Expected Credit Losses 4,893,631 No expiry 4,893,631 No expiry
+ Provision for Stores and Spares Obsolescence 8,158,130 No expiry 8,158,130 No expiry
+
+ 38,088,836 20,931,587
+ Unused Tax Losses
+ Trading Loss - 2021 1,481,178 30.06.2027 1,481,178 30.06.2027
+ Trading Loss - 2025 3,750,827 30.06.2031 3,750,827 30.06.2031
+ Trading Loss - 2026 21,019,603 30.06.2032 - 30.06.2032
+ Unabsorbed Depreciation 54,594,793 No expiry 54,181,438 No expiry
+ 80,846,401 59,413,443
+
+26. EARNING/(LOSS) PER SHARE
+ Net (Loss)/ Profit for the year (21,104,262) 112,879,855
+ Number of shares outstanding during the year 2,000,000 2,000,000
+ Basic (Loss) / Earning per share (10.55) 56.44
+ There is no dilutive effect on the basis loss per share of the Company.
+
+27. REMUNERATION OF CHIEF EXECUTIVE, DIRECTORS AND OTHER EXECUTIVES
+ Remuneration and meeting fees have been foregone by the directors and the chief executive and no remuneration
+ and perquisites were paid to the directors, chief executive and other executives.
+
+
+
+
+ 32
+----
+Fateh Industries Ltd.
+____________________________________________________________________________________
+ 30-06-2026 30-06-2025
+ Rupees Rupees
+28. FINANCIAL INSTRUMENTS BY CATEGORY
+ FVTOCI - Equity
+ Amortized Cost Total
+ Instruments
+ As at June 30, 2026 -------------Rupees-----------
+ Financial Assets
+ Investment - 1,481,566 1,481,566
+ Trade Receivables 24,667,762 - 24,667,762
+ Advances 2,019,281 - 2,019,281
+ Other Receivables 3,555,524 - 3,555,524
+ Cash and Bank 157,689 - 157,689
+ 30,400,256 1,481,566 31,881,822
+ Financial Liabilities
+ Security Deposit from Tenant 1,530,000 - 1,530,000
+ Trade and Other Payables 121,950,987 - 121,950,987
+ Loan from Directors 30,827,315 - 30,827,315
+ 154,308,302 - 154,308,302
+ As at June 30, 2025
+ Financial Assets
+ Investment - 938,037 938,037
+ Trade Receivables 27,949,762 - 27,949,762
+ Advances 1,545,281 - 1,545,281
+ Other Receivables 3,555,524 - 3,555,524
+ Cash and Bank 322,034 - 322,034
+ 33,372,601 938,037 34,310,638
+ Financial Liabilities
+ Security Deposit from Tenant 1,530,000 - 1,530,000
+ Trade and Other Payables 121,855,878 - 121,855,878
+ Loan from Directors 32,847,739 - 32,847,739
+ 156,233,617 - 156,233,617
+29. FAIR VALUE OF FINANCIAL ASSETS AND LIABILITIES
+ Fair value is an amount for which an asset could be exchanged, or a liability settled, between knowledgeable and willing parties
+ in an arm's length transaction. Consequently, differences may arise between the carrying values and the fair value estimates.
+ Underlying the definition of fair value is the presumption that the company is a going concern without any intention or
+ requirement to curtail materially the scale of its operations or to undertake a transaction on adverse terms.
+
+ 29.1 Fair Value Hierarchy
+ Judgements and estimates are made in determining the fair values of the financial instruments that are recognized and measured at
+ fair value in the financial statements. To provide an indication about the reliability of the inputs used in determining fair value, the
+ financial instruments are classified into the following three levels:
+ Level-1 fair value measurements are those inputs derived from unadjusted quoted prices in active markets for
+ identical assets and liabilities.
+
+ Level-2 fair value measurements are those inputs determined using valuation techniques which maximise the use
+ observable market data and rely as little as possible on on entity-specific estimates. If all significant inputs
+ required to determine fair value of an instrument are observable, the instrument is included in Level 2.
+ Examples are:
+ * Adjusted quoted active market prices
+ * Quoted price for a similar asset in an active market
+ * There are no significant unobservable inputs
+ Level-3 fair value measurements are those inputs derived from valuation techniques that include inputs which are not
+ based on observable market data. Examples are:
+ * Discounted cash flows
+ * Depreciated replacement cost
+ Financial assets and liabilities are not measured at fair value because the carrying value of all financial assets and liabilities
+ approximate their fair value, except term investments which have been measured at fair value.
+ Valuation Approach used to determine Fair Value - Short Term In vestments
+ In case of investment in shares unadjusted quoted stock exchange prices as at the closing date have been used ( Level 1 inputs ).
+
+
+
+
+ 33
+----
+Fateh Industries Ltd.
+____________________________________________________________________________________
+ 30-06-2026 30-06-2025
+ Rupees Rupees
+ 30.2.2 Foreign Currency Risk
+ Foreign currency risk is the risk that the value of a financial asset or a liability will fluctuate due to a change in foreign
+ exchange rate. It arises mainly where receivables and payables exist due to transactions entered into foreign currencies.
+ The company's revenue streams include amounts in foreign currencies, hence it can experience adverse or beneficial
+ effects arising from foreign exchange rate movements.
+
+ The following shows sensitivity of financial liabilities and expenses to a reasonable possible change in the foreign
+ exchange rate:
+ Profit and (Loss)
+ 1% Increase 1% Decrease
+ Rupees Rupees
+ As at June 30, 2026 232,876 232,876
+ Cash Flow Sensitivity - Foreign Advances
+ As at June 30, 2025 242,887 242,887
+ Cash Flow Sensitivity - Foreign Advances
+ 30.3 Liquidity Risk
+ Liquidity risk is the risk that an enterprise will encounter difficulty in raising funds to meet commitments associated with financial
+ instruments. The company believes that it is not exposed to any significant level of liquidity risk, as support is available from the
+ directors and associated undertakings.
+ Following are the contractual maturities of financial liabilities:
+
+ Remaining Contractual Maturities
+ Payable on Payable within a Payable after one
+ Demand year year Total
+ -------------- Rupees ---------------
+ Non-Derivative Financial Liabilities as at June 30, 2026
+
+ Security Deposit from Tenant - - 1,530,000 1,530,000
+ Trade and Other Payables 82,841,736 39,109,251 - 121,950,987
+ Loan from Directors 30,827,315 - - 30,827,315
+ 113,669,051 39,109,251 1,530,000 154,308,302
+ Non-Derivative Financial Liabilities as at June 30, 2025
+
+ Security Deposit from Tenant - - 1,530,000 1,530,000
+ Trade and Other Payables 82,841,736 39,014,142 - 121,855,878
+ Loan from Directors 32,847,739 - - 32,847,739
+ 115,689,475 39,014,142 1,530,000 156,233,617
+
+31. RELATED PARTY TRANSACTIONS
+ Related parties of the Company comprise companies with common directorship, businesses under common control, directors
+ and key management personnel. The management considers that the terms of loans, advances and transactions with related
+ parties are not equivalent to those that prevail in arm's length transactions. No impairment loss, if any, is recognised in respect
+ of these balances. Similarly prices are set through internal negotiations between parties, without reference to market
+ benchmarks. Amounts due from / to related parties are disclosed in respective notes to these financial statements.
+ Transactions with related parties are as follows:
+
+ Name of Related Party Nature of Transaction
+ Finishers Limited - Under common management Power cost charges 1,200,000 2,400,000
+ Branded Shop - Under Common Management Rental Income 132,000 132,000
+ Arino - Under Common Management Rental Income 132,000 132,000
+ Aftab Alam - Director Loan received / (Repaid) (800,000) -
+ Saeed Alam - Director Loan received / (Repaid) (1,220,424) (453,975)
+32. FIGURES
+ Figures have been rounded off to the nearest rupee.
+
+
+
+
+ 35
+----
+Fateh Industries Ltd.
+____________________________________________________________________________________
+ Pattern of Share Holding - Form-34
+ Shareholders Statistics as at June 30, 2026
+ Fateh Industries Limited
+
+ Number of Total Shares
+ Shareholding
+ Shareholders Held
+ 129 From 1 To 100 3,866
+ 29 From 101 To 500 7,160
+ 7 From 501 To 1000 4,860
+ 8 From 1001 To 5000 16,434
+ 1 From 5001 To 10000 14,591
+ 4 From 15001 To 20000 67,828
+ 1 From 20001 To 25000 23,118
+ 1 From 30001 To 35000 32,437
+ 1 From 120001 To 125000 121,967
+ 1 From 165001 To 170000 169,333
+ 1 From 170001 To 175000 172,803
+ 1 From 210001 To 215000 214,811
+ 1 From 235001 To 240000 236,025
+ 1 From 260001 To 265000 264,000
+ 1 From 290001 To 295000 294,406
+ 1 From 355001 To 360000 356,361
+ 188 TOTAL 2,000,000
+
+
+Categories of Shareholders As At June 30, 2026
+
+ S. No. of Share
+ Categories Total Share Held Percentage
+ No. Holders
+
+
+ 1. Individuals 178 1,968,603 98.43%
+ 2. Mutual Funds 1 23,118 1.16%
+ 3. Investment Companies 2 1,046 0.05%
+ 4. Joint Stock Companies 4 4,316 0.22%
+ 5. Fiancial Instititions 1 2,823 0.14%
+ 6. Others 2 94 0.00%
+
+ TOTAL 188 2,000,000 100.00%
+
+
+
+
+ 37
+----
+Fateh Industries Ltd.
+____________________________________________________________________________________
+ Details of Pattern of Shareholding as per requirements of Code of Corporate
+ Governance as on June 30, 2026
+
+ S.No. Categories of Shareholders No. of Shares Held %
+
+1. Associated Companies
+
+ Fateh Sports Wear Limited 518
+ Total > 518 0.03%
+
+2. NIT / ICP
+ Investment Corporation of Pakistan 46
+ CDC Trustee - National Investment (Unit) Trust 23,118
+ Total > 23,164 1.16%
+3. Directors, CEO and their spouse and minor children
+
+ Mr. Rauf Alam - Director 264,000
+ Mr. Aftab Alam - Director 294,406
+ Mr. Saeed Alam - Chief Executive 356,361
+ Mr. Faraz Alam - Director 32,437
+ Mr. Ashhar Alam - Director 15,422
+ Mr. Jamal Alam - Director 15,372
+ Mrs. Seema Rauf - Director 214,811
+ Mr. Aneek Alam 18,392
+ Mr. Anhar Alam 18,642
+ Mrs. Shabana Aftab 236,025
+ Mrs. Rana Saeed 172,803
+ Total > 1,638,671 81.93%
+4. Executive Nil
+5. Public Sector Companies & Corporation Nil
+6. Banks,DFIs, NBFIs, Modarbas, Insurance
+ Companies, Mutual Funds & Others
+
+ National Bank of Pakistan 2,823
+ Fateh Mohammad Akber 2,774
+ Pakistan Industrial Credit & Investment Corporation 1,000
+ Fateh Textile Mills Limited 1,023
+ NCC - Pre settlement Account 51
+ Abandoned Properties 43
+ Maple Leaf Capital Limited 1
+ Total > 7,715 0.39%
+
+
+
+
+ 38

@@ -1,0 +1,771 @@
+Label: N26-023
+Company: Ghandhara Automobiles Limited
+Report year (YEAR): 2025
+
+SUSTAINABILITY
+ REPORT 2025
+
+
+
+
+ Balancing Growth With Responsibility
+09 | Ghandhara Automobiles Limited
+----
+NOTES
+ STATEMENT
+ TO THE
+ OF FINANCIAL
+ FINANCIAL STATEMENTS
+ POSITION
+ AS AT JUNE 30, 2025
+
+
+
+
+ 2025 2024
+ Note
+EQUITY AND LIABILITIES 
+
+Share capital and reserves 
+Share capital 19 570,025 570,025
+Capital reserves 
+ - share premium 1,102,721 1,102,721
+ - reserve for capital expenditures 1,000,000 1,000,000
+ - surplus on revaluation of fixed assets 20 4,210,177 4,267,407
+ 6,312,898 6,370,128
+Revenue reserve - unappropriated profits 3,606,157 1,158,994
+Total equity 10,489,080 8,099,147
+
+Liabilities 
+
+Non current liabilities 
+Lease liabilities 21 115,611 96,424
+Long term borrowings 22 433,365 534,277
+Deferred income - government grants 23 75,088 110,246
+Long term deposits 24 77,872 65,726
+Deferred taxation 25 585,434 403,666
+ 1,287,370 1,210,339
+Current liabilities 
+
+Customers advances and credit balances 
+ - contract liabilities 26 10,829,038 415,820
+Trade and other payables 27 3,224,186 1,156,996
+Accrued mark-up 4,755 58,392
+Short term borrowings 28 - 1,056,496
+Current portion of lease liabilities 21 41,243 40,976
+Current maturity of long term borrowings 22 142,291 278,657
+Current portion of deferred income - government grants 23 35,332 41,460
+Unclaimed dividends 10,193 10,579
+ 14,287,038 3,059,376
+Total liabilities 15,574,408 4,269,715
+Contingencies and commitments 29 
+
+Total equity and liabilities 
+ 26,063,488 12,368,862
+ 
+
+The annexed notes from 1 to 49 form an integral part of these financial statements.
+
+
+
+
+ Chief Executive Officer Director Chief Financial Officer
+
+
+
+ Annual Report 2025 | 72
+----
+NOTES TO THE FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED JUNE 30, 2025
+
+
+
+4.14.4 Cash and cash equivalents
+
+ Cash and cash equivalents are carried in the statement of financial position at amortised cost. For the purpose of cash
+ flow statement, cash and cash equivalents comprise of balances with banks and cash in hand.
+
+4.14.5 Borrowing cost 
+
+ Borrowing cost are recognized as an expense in the period in which they are incurred except where such costs are
+ directly attributable to the acquisition, construction or production of a qualifying asset in which case such costs are
+ capitalised as part of the cost of that asset.
+ 
+4.14.6 Government grants
+
+ Government grants are recognized at their fair value where there is a reasonable assurance that the grant will be
+ received and the Company will comply with all conditions of the grant. The benefit of a government loan at a below-
+ market rate of interest is treated as a government grant. Government grants relating to costs are deferred and recognized
+ in the statement of profit or loss over the period necessary to match them with the costs that they are intended to
+ compensate. 
+
+4.14.7 Foreign currency transactions and translation
+ 
+ The foreign currency transactions are translated into the functional currency using the exchange rates prevailing at the
+ dates of transactions. The closing balance of non-monetary items is included at the exchange rate prevailing on the date
+ of the transaction and monetary items are translated using the exchange rate prevailing on the reporting date. Foreign
+ exchange gains and losses resulting from the settlement of such transactions and from the translation at year-end
+ exchange rates of monetary assets and liabilities denominated in foreign currencies are recognized in statement of profit
+ or loss with other income / other operating expenses.
+
+4.14.8 Segment reporting 
+
+ Segment information is presented on the same basis as that used for internal reporting purposes by the Chief Operating
+ Decision Maker, who is responsible for allocating resources and assessing the performance of the operating segments.
+ On the basis of its internal reporting structure, the Company considers itself to be a single reportable segment. 
+
+4.14.9 Earnings per share 
+
+ The Company presents basic and diluted earnings per share (EPS) data for its ordinary shares. Basic EPS is calculated
+ by dividing the profit or loss attributable to ordinary shareholders of the Company by the weighted average number of
+ ordinary shares outstanding during the period. 
+ 
+4.14.10 Dividend and appropriation to reserves
+ 
+ Dividend and other appropriations to reserves are recognized in the period in which they are approved. 
+ 
+ 2025 2024
+5. PROPERTY, PLANT AND EQUIPMENT Note
+ 
+ Operating fixed assets 5.1 7,033,250 7,420,665
+ Capital work-in-progress includes: 
+ Buildings 5.8 455,054 189,000
+ Plant and machinery 214,452 33,445
+ Softwares, computers, and servers - 3,874
+ 669,506 226,319
+ 
+ 7,702,756 7,646,984
+
+
+
+
+ Annual Report 2025 | 86
+----
+NOTES TO THE FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED JUNE 30, 2025
+
+
+
+28.4Above facilities aggregated to Rs.1,950,000 thousand (2024: Rs.750,000 thousand) for opening letters of credits, letter
+ of guarantees facilities and finance against import merchandise facilities are also available to the Subsidiary Company
+ at Group level.
+ 
+29. CONTINGENCIES AND COMMITMENTS 
+
+29.1 Certain cases have been filed against the Company in respect of contractual workers matters. These cases are
+ pending before High Court of Sindh and National Industrial Relations Commission (NIRC), Karachi and NIRC full
+ bench, Islamabad the management is confident that the outcome of these cases will be in the Company’s favour.
+
+29.2 Commitments outstanding for irrevocable letters of credit and bank contract relating to capital expenditure, raw
+ materials and components as at June 30, 2025 aggregated to Rs.272,593 thousand (2024: Rs.151,159 thousand).
+ 
+29.3 Commitments outstanding for capital expenditure other than through letters of credit as at June 30, 2025 aggregated to
+ Rs.66,616 thousand (2024: Rs.261,000 thousand).
+ 
+29.4 Guarantees aggregating Rs.25,334 thousand (2024: Rs.22,279 thousand) are issued by banks of the Company
+ to various government and other institutions. Further, the Company has issued corporate guarantees aggregating
+ Rs.487,000 thousand (2024: Rs.586,346 thousand) to the commercial banks against running finances and letters of
+ credit facilities utilised by the Subsidiary Company. 
+ 2025 2024
+30. REVENUE - Net 
+ Note
+
+ Manufacturing activity
+
+Sales 29,607,026 6,278,829
+Less: 
+ - sales tax and federal excise duty 6,978,166 1,118,010
+ - commission 585,405 122,138
+ 7,563,571 1,240,148
+ 22,043,455 5,038,681
+Trading activity 
+
+Sales 1,349,319 419,149
+Less: 
+ - sales tax 206,198 64,368
+ - discount and commission 14,616 8,396
+ 220,814 72,764
+ 1,128,505 346,385
+ 23,171,960 5,385,066
+
+31. COST OF SALES 
+
+ Finished goods at beginning of the year 761,728 772,572
+ Cost of goods manufactured 31.1 18,382,758 4,857,796
+ Purchases - trading goods 1,186,099 277,698
+ 19,568,857 5,135,494
+ Finished goods at end of the year 11 (1,070,544) (761,728)
+ 19,260,041 5,146,338
+
+
+
+
+101 | Ghandhara Automobiles Limited
+----
+NOTES TO THE FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED JUNE 30, 2025
+
+
+
+38. EARNINGS / (LOSS) PER SHARE - BASIC AND DILUTED 2025 2024
+ Note
+38.1 Basic earnings / (loss) per share 
+
+ 
+ Profit / (loss) for the year 2,389,570 (258,806)
+
+ -- Number of shares --
+ 
+Weighted average ordinary shares in issue 57,002,500 57,002,500
+ 
+ -------- Rupees --------
+ 
+Earnings / (loss) per share - basic and diluted 41.92 (4.54)
+
+38.2 Diluted earnings per share
+
+ No figures for diluted earnings per share has been presented as the Company has not issued any instruments carrying
+ options which would have an impact on earnings per share when exercised.
+
+39. REMUNERATION OF CHIEF EXECUTIVE, DIRECTORS AND EXECUTIVES
+
+ 2025 2024
+ Chief Chief
+ Directors Executives Directors Executives
+ Executive Executive
+ ------------------------------------------ Rupees in ‘000 ------------------------------------------
+
+ Managerial remuneration 15,780 4,357 85,904 15,780 - 134,440
+ Bonus 44,800 - 58,388 1,400 - 10,321
+ Contribution to provident fund 850 - 4,258 850 - 6,269
+ Gratuity 850 - 2,914 850 - 3,876
+ Utilities 1,020 - 5,114 1,020 - 7,822
+ 63,300 4,357 156,578 19,900 - 162,728
+
+ Number of persons 1 1 20 1 - 32
+
+
+39.1 The Chief Executive is also entitled for the use of the Company maintained car, security, telephone, club and medical
+ expenses at actual. He is also entitled to receive other benefits as per Company policy applicable to all management
+ employees. 
+
+39.2 Certain Executives of the Company are also provided vehicles under company’s loan financed car policy. 
+
+39.3 Remuneration to other directors 
+
+ Aggregate amount charged in the financial statements for meeting fee to Directors was Rs.7,350 thousand (2024:
+ Rs.3,550 thousand). 
+
+40. TRANSACTIONS WITH RELATED PARTIES
+
+ Related parties comprise of the Holding Company, the Subsidiary Company, Associated Companies, directors of the
+ Company, companies in which directors are interested, staff retirement benefit plans, key management personnel and
+ close members of the families of the directors & key management personnel. The Company in the normal course of
+ business carries out transactions with various related parties. Amounts due from and to related parties are shown under
+ receivables and payables. Significant transactions with related parties are as follows:
+
+ Annual Report 2025 | 106
+----
+NOTES TO THE FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED JUNE 30, 2025
+
+
+
+41. PLANT CAPACITY
+
+ At truck plant, against the production capacity of 4,800 (2024: 4,800) vehicles on single shift basis, the Company
+ assembled 5,727 (2024: 3,024) trucks, buses and pickups of JAC, DongFeng and Isuzu on single shift along with
+ overtime basis. 
+
+ At car plant, against the designed annual production capacity of 6,000 (2024: 6,000) vehicles at car plant on single shift
+ basis, the Company during the year assembled 2,072 (2024: 165) vehicles. 
+
+ The Company has also processed 7,590 (2024: 3,099) truck cabs and pickups through paint shop.
+
+42. FINANCIAL RISK MANAGEMENT
+
+42.1 Financial risk factors 
+
+ The Company’s activities expose it to a variety of financial risks: credit risk, liquidity risk and market risk (including foreign
+ exchange risk, interest rate risk and price risk). The Company overall risk management program focuses on having
+ cost effective funding as well as to manage financial risk to minimize earnings volatility and provide maximum return to
+ shareholders. 
+
+ The Company’s Board of Directors has overall responsibility for the establishment and oversight of the Company’s risk
+ management framework. The Board is also responsible for developing and monitoring the Company’s risk management
+ policies.
+
+(a) Credit risk
+
+ Credit risk represents the risk of financial loss being caused if counterparty fails to perform as contracted or discharge
+ an obligation. 
+ 
+ Credit risk primarily arises from long term loans, long term deposits, due from Subsidiary Company, trade debts, loans
+ and advances, other receivables, accrued interest / mark-up, short term investment and bank balances. To manage
+ exposure to credit risk in respect of trade debts, management performs credit reviews taking into account the customer’s
+ financial position, past experience and other relevant factors. Where considered necessary, advance payments are
+ obtained. Credit risk on bank balances and margin held with banks is limited as the counter parties are banks with
+ reasonably crediting ratings. 
+
+ The maximum exposure to credit risk as at June 30, 2025 along with comparative is tabulated below: 
+ 2025 2024
+ 
+ Long term loans 9,927 4,176
+ Long term deposits 8,560 8,560
+ Due from Subsidiary Company 164,042 158,539
+ Trade debts 433,719 405,311
+ Loans and advances 4,922 2,140
+ Short term investments 4,670,329 -
+ Other receivables 41,138 48,207
+ Accrued interest / mark-up 19,330 15,131
+ Bank balances 5,027,883 1,051,140
+ 10,379,850 1,693,204
+ 
+ All exposure to credit risk for trade debts at the reporting date by geographic region is with-in Pakistan.
+
+
+
+
+ Annual Report 2025 | 108
+----
+NOTES TO THE FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED JUNE 30, 2025
+
+
+
+ Variable rate instruments 2025 2024
+
+ Financial assets
+ Due from the Subsidiary Company 164,042 158,539
+
+ Financial liabilities 
+ Long term borrowings - 136,188
+ Short term borrowings - 1,056,496
+ Liabilities against assets subject to finance lease 156,854 137,400
+ 156,854 1,330,084
+ Sensitivity analysis 
+
+At June 30, 2025, if the interest rates on the Company’s variable rate instruments had been 1% higher / (lower) with
+all other variables held constant, profit before tax for the year would have been Rs.72 thousand (2024: Rs.11,715
+thousand) lower / higher mainly as a result of net higher / (lower) interest income. 
+ 
+Price risk
+
+ Price risk represents the risk that the fair values or future cash flows of financial instruments will fluctuate because
+ of changes in market prices (other than those arising from foreign exchange risk or interest rate risk), whether those
+ changes are caused by factors specific to the individual financial instrument or its issuer, or factors affecting all similar
+ financial instruments traded in the market. 
+
+ The Company is exposed to price risk because of investments in mutual fund securities amounting to Rs.4,670,329
+ thousand (2024: Nil) and classified at fair value through profit or loss. The Company is not exposed to commodity
+ risk. 
+
+ At June 30, 2025, if fair value had been 1% higher / lower with all other variables held constant, the post-tax loss for
+ the year would have Rs.46,703 thousand (2024: Rs. Nil) higher / (lower) as a result of gain / (loss) on investments
+ classified as at fair value through profit or loss. 
+
+42.2
+ Fair value of financial assets and liabilities 
+ 
+ Fair value is the price that would be received to sell an asset or paid to transfer a liability in an orderly transaction
+ between market participants at the measurement date. Underlying the definition of fair value is the presumption that
+ the Company is going concern and there is no intention or requirement to curtail materially the scale of its operation or
+ to undertake a transaction on adverse terms.
+ 
+ The carrying values of all financial assets and liabilities reflected in the financial statements are a reasonable
+ approximation of their fair values. 
+ 
+ The table below analyses financial instruments carried at fair value, by valuation method. The different levels have
+ been defined as follows: 
+
+ - Quoted prices (unadjusted) in active markets for identical assets or liabilities [Level 1]. 
+ - Inputs other than quoted prices included within level 1 that are observable for the asset or liability, either directly
+ (that is, as prices) or indirectly (that is, derived from prices) [Level 2]. 
+ - Inputs for the asset or liability that are not based on observable market data (that is, unobservable inputs) [Level 3]. 
+
+ The Company’s financial assets measured at fair value comprise only of level 1 financial assets amounting to
+ Rs.4,670,329 thousand (2024: Nil). 
+ 
+ There were no transfers amongst the levels during the current and preceding year. The Company’s policy is to
+ recognise transfer into and transfers out of fair value hierarchy levels as at the end of the reporting periods.
+
+111 | Ghandhara Automobiles Limited
+----
+CATEGORIES OF SHAREHOLDERS
+As at of June 30, 2025
+ Category
+ Categories of Total Number Category
+S.No. wise no. of wise Parcentage
+ Shareholder of Shares held Shares
+ Folios/CDC held
+ Accounts
+ 1. Director, CEO, their Spouses and minor children 13 189,656 0.33
+ Lt. Gen. (Retd.) Ali Kuli Khan Khattak 76,086
+ Mr. Ahmad Kuli Khan Khattak 88,113
+ Mrs. Shahnaz Sajjad Ahmad 23,567
+ Mr. Muhammad Zia 648
+ Mr. Muhammad Saleem Baig 632
+ Mr. Manzoor Ahmed 10
+ Mr. Salman Rasheed (FCA) 500
+ Mr. Asim Arshid 100
+ 2. Associated companies, undertakings and related parties 4 31,921,887 56.00
+ Bibojee Services (Private) Limited 31,921,887
+
+
+ 3. NIT & ICP 2 1,232,332 2.16
+ CDC - Trustee National Investment (unit) Trust 1,226,582
+ Investment Corporation of Pakistan 5,750
+ 4. Banks, DFI & NBFI 4 542,306 0.95
+ National Bank of Pakistan 1,510
+ Samba Bank Limited 50,000
+ BANK ALFALAH LIMITED 390,796
+ HABIB BANK LIMITED-TREASURY DIVISION 100,000
+ 5. Insurance Companies 5 38,288 0.07
+ Gulf Insurance Company Limited 17,800
+ Dawood Family Takaful Limited 29,306
+ Premier Insurance Limited 20,488
+ 6. Modarabas & Mutual Funds 7 1,706,452 2.99
+ CDC - TRUSTEE HBL GROWTH FUND 299,000
+ CDC - TRUSTEE ATLAS STOCK MARKET FUND 275,065
+ CDC - TRUSTEE ALFALAH GHP ISLAMIC STOCK FUND 152,167
+ MC FSL - TRUSTEE JS GROWTH FUND 180,500
+ CDC - TRUSTEE AL HABIB STOCK FUND 160,000
+ CDC - TRUSTEE AL HABIB ISLAMIC STOCK FUND 195,520
+ CDC-TRUSTEE FAYSAL ISLAMIC
+ ASSET ALLOCATION FUND - II 444,200
+ 7. General Public (Local) 8,809 13,217,686 23.19
+ 8. General Public (Foreign) 484 368,631 0.65
+ 9. Foreign Companies 3 4,165,890 7.31
+ 10. Others 114 3,619,372 6.35
+ 9,445 57,002,500 100.00
+
+
+
+
+ Shareholders holding 10% or more Share Held Percentage
+ Voting interest in the Company
+
+ Bibojee Services (Private) Limited 31,921,887 56.00
+
+
+
+
+ Annual Report 2025 | 122
+----
+CONSOLIDATED STATEMENT OF
+ FINANCIAL POSITION
+ AS AT JUNE 30, 2025
+
+
+
+
+ 2025 2024
+ Note
+EQUITY AND LIABILITIES 
+
+Share capital and reserves 17 570,025 570,025 
+Share capital
+Capital reserves 
+ - share premium 1,102,721 1,102,721
+ - reserves for capital expenditures 1,000,000 1,000,000
+ - surplus on revaluation of fixed assets - net 18 5,125,282 5,245,306
+- Items directly credited to equity by an Associate 85,450 82,777
+ 7,313,453 7,430,804
+Revenue reserve - unappropriated profits 6,993,190 2,788,970
+Equity attributable to shareholders of the Holding Company 14,876,668 10,789,799
+Non-controlling interest 238 119
+Total equity 14,876,906 10,789,918
+
+Liabilities 
+
+Non current liabilities 
+Lease liabilities 19 144,525 107,449
+Long term borrowings 20 433,365 534,277
+Deferred income - government grants 21 75,088 110,246
+Long term deposits 22 85,372 72,726
+Deferred taxation - net 23 581,890 395,350 
+ 1,320,240
+ 1,220,048
+
+Current liabilities 
+
+Customers advances and credit balances 
+ - contract liabilities 24 12,134,590 713,241
+Trade and other payables 25 5,409,306 2,178,280
+Accrued mark-up 4,755 68,217
+Short term borrowings 26 - 1,259,226
+Current portion of lease liabilities 19 49,606 45,273
+Current maturity of long term borrowings 20 142,291 278,657
+Current portion of deferred income - government grants 21 35,332 41,460
+Unclaimed dividends 10,193 10,579
+ 17,786,073 4,594,933
+Total liabilities 19,106,313 5,814,981
+
+Contingencies and commitments 27 
+
+Total equity and liabilities 
+ 33,983,219 16,604,899
+ 
+
+The annexed notes from 1 to 48 form an integral part of these consolidated financial statements.
+
+
+
+
+ Chief Executive Officer Director Chief Financial Officer
+
+
+ Annual Report 2025 | 132
+----
+NOTES TO THE CONSOLIDATED
+ FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED JUNE 30, 2025
+
+
+
+20.1.3 This represents loan received from Dubai Islamic Bank under Islamic Temporary Economic Refinance Facility (ITERF)
+ introduced by State Bank of Pakistan for the purpose to finance import of brand new plant and machinery for Chery car
+ project. The facility is secured against 100% cash margin under lien over deposit account. Mark-up is chargeable at
+ SBP rate (1%) plus 3% bps per annum. The loan is for seven years with a grace period of two years and is repayable
+ in twenty equal quarterly instalments. During the period, the Holding Company repaid Rs. 80,000 thousand (2024: Rs.
+ 40,000 ).
+
+20.2 Adjustment pertaining to fair value of loan at 2025 2024
+ below market interest rate 
+
+ Balance at beginning of the year 151,706 196,855
+ Amortisation of loan (41,286) (45,149)
+ Balance at end of the year 110,420 151,706
+
+
+21. DEFERRED INCOME - GOVERNMENT GRANTS 
+
+
+ Balance at beginning of the year 151,706 196,855
+ Released to statement of profit or loss (41,286) (45,149)
+ 110,420 151,706
+ Current portion grouped under current liabilities (35,332) (41,460)
+ Balance at end of the year 75,088 110,246
+
+21.1The Company recognised government grant on below market interest loan received - (note 20.1.2 and note 20.1.3) in
+ accordance with IAS - 20 ‘Accounting for government grants and disclosure of government assistance’.
+ 2025 2024
+22. LONG TERM DEPOSITS - Interest free
+
+ Dealers’ deposit 84,261 63,615
+ Vendors 111 111
+ Others 1,000 9,000
+ 85,372 72,726
+
+23. DEFERRED TAXATION - Net 
+
+ The liability for deferred taxation comprises of temporary
+ differences relating to: 
+
+ - accelerated tax depreciation allowance 227,750 228,041
+ - surplus on revaluation of fixed assets 373,458 396,833
+ - provision for expected credit losses (7,865) (9,805)
+ - provision for other receivables - (998)
+ - provision for obsolete / slow moving inventories (11,453) (3,243)
+ - provision for bank balances - (1,134)
+ - unabsorbed tax depreciation of the Holding Company - (214,344)
+ 581,890 395,350
+
+24 This represents advances received from customers in respect of sale of vehicles and related parts. The opening balance
+ of contract liability has been recognized as revenue during the year.
+
+
+
+
+ Annual Report 2025 | 158
+----
+NOTES TO THE CONSOLIDATED
+ FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED JUNE 30, 2025
+
+
+
+25.4 Workers’ profit participation fund 2025 2024
+ Note
+
+ Balance at beginning of the year - 10,121
+ Allocation for the year 33 157,526 -
+ Interest on funds utilised in the 
+ Holding Company’s business 34 - 1,596
+ 157,526 11,717
+ Payment made during the year - (11,717)
+ Balance at end of the year 157,526 -
+
+25.5Includes deposits and instalments under the Group’s staff vehicle policy aggregating Rs. 50,474 thousand (2024:
+ Rs.49,470 thousand). 
+ 2025 2024
+26. SHORT TERM BORROWINGS Note
+ 
+ Running finances / musharakah 26.1 - 846,872
+ Finance against imported merchandise - Musawamah - 172,354
+ Term finance - short term loans 
+ carried mark-up @ 21.55 in preceding year - 240,000
+ - 1,259,226
+
+26.1 Running finances facilities available from commercial banks under mark-up arrangements aggregate to Rs.875,000
+ thousand including sub limits of facilities for opening letters of credits (2024:Rs.925,000 thousand) and are secured by
+ way of equitable, hypothecation and pari passu charge over fixed and current assets of the Group. These, during the
+ current financial year, carry mark-up at the rates ranging from 13.38% to 22.24% (2024: 22.96% to 24.91%) per annum.
+ The arrangements are expiring on April 30, 2026. 
+
+26.2 The facilities for opening letters of credit as at June 30, 2025 aggregate to Rs.7,907,900 thousand (2024: Rs.5,615,000
+ thousand) of which the amount remained unutilised at the year-end was Rs.6,220,699 thousand (2024: Rs.4,959,556
+ thousand). Further, the Group also has facilities of Finance against Import Merchandise, Finance Against Trust Receipts
+ (FATR) and Short Term finances aggregating Rs.2,500,000 thousand (2024: Rs.2,000,000 thousand) as sub limits of
+ these letters of credit facilities and letters of guarantee facilities aggregating Rs.280,000 thousand (2024: Rs.45,000
+ thousand) including Rs.30,000 thousand as sub limit of these letters of credit facilities. These facilities are secured
+ against effective pledge of imported consignments, first pari passu charge over land along with buildings and plant &
+ machinery and hypothecation charge over present and future stocks & books debts. The arrangements are expiring on
+ March 31, 2026.
+
+26.3 Facilities aggregated Rs.1,950,000 thousand (2024: Rs.750,000 thousand) out of the above mentioned facilities are
+ also available to the Group level. 
+
+27. CONTINGENCIES AND COMMITMENTS 
+
+27.1 Certain cases have been filed against the Holding Company in respect of employees matters. These cases are pending
+ before High Court of Sindh and National Industrial Relations Commission, Karachi . The management is confident that
+ the outcome of these cases will be in the Holding Company’s favour. 
+
+27.2 Commitment in respect of irrevocable letters of credit as at June 30, 2025 aggregate to Rs.504,803 thousand (2024:
+ Rs.153,451 thousand). 
+
+27.3 Commitments outstanding for capital expenditure other than through letters of credit as at June 30, 2025 aggregated to
+ Rs.66,616 thousand (2024: Rs.261,000 thousand).
+
+
+
+
+ Annual Report 2025 | 162
+----
+NOTES TO THE CONSOLIDATED
+ FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED JUNE 30, 2025
+
+
+
+39. PLANT CAPACITY
+
+ The Holding Company 
+
+ At truck plant, against the production capacity of 4,800 (2024: 4,800) vehicles on single shift basis, the Company assembled
+ 5,727 (2024: 3,024) trucks, buses and pickups of JAC, DongFeng and Isuzu on single shift along with overtime basis.
+
+ At car plant, against the designed annual production capacity of 6,000 (2024: 6,000) vehicles at car plant on single shift basis,
+ the Company during the year assembled 2,072 (2024: 165) vehicles.
+
+ The Holding Company has also processed 7,590 (2024: 3,099) truck cabs and pickups through paint shop. 
+
+40. FINANCIAL RISK MANAGEMENT
+
+40.1 Financial risk factors 
+
+ The Group has exposures to the following risks from its use of financial instruments: 
+
+ - credit risk; 
+ - liquidity risk; and 
+ - market risk (including foreign exchange risk, interest rate risk and price risk).
+
+ The Group overall risk management program focuses on having cost effective funding as well as to manage financial
+ risk to minimize earnings volatility and provide maximum return to shareholders. The board of directors has overall
+ responsibility for the establishment and overview of their Company’s risk management frame work. The board is also
+ responsible for developing and monitoring their Company’s risk management policies.
+
+(a) Credit risk
+
+ Credit risk represents the risk of financial loss being caused if counterparty fails to perform as contracted or discharge
+ an obligation. 
+
+ Credit risk primarily arises from long term loans, long term deposits, trade debts, loans and advances, other receivables,
+ accrued interest / mark-up, investments and bank balances. To manage exposure to credit risk in respect of trade debts,
+ management performs credit reviews taking into account the customer’s financial position, past experience and other
+ relevant factors. Where considered necessary, advance payments are obtained from. Credit risk on bank balances and
+ margin held with banks is limited as the counter parties are banks with reasonable crediting ratings. 
+
+ The maximum exposure to credit risk as at June 30, 2025 along with comparative is tabulated below: 
+ 2025 2024
+
+ 
+ Long term loans 15,188 9,146
+ Long term deposits 9,955 9,955
+ Trade debts 1,632,515 1,447,061
+ Loans and advances 8,372 5,042
+ Accrued interest / mark-up 16,910 13,681
+ Other receivables 40,910 97,796
+ Bank balances 5,989,185 1,186,912
+ 7,713,035 2,769,593
+ 
+ All exposure to credit risk for trade debts at the reporting date by geographic region is with-in Pakistan.
+
+
+
+169 | Ghandhara Automobiles Limited
+----
+NOTES TO THE CONSOLIDATED
+ FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED JUNE 30, 2025
+
+
+
+ Variable rate instruments - Financial liabilities 
+ 2025 2024
+
+
+Long term borrowings - 136,188
+Lease liabilities 194,131 152,722
+Short term borrowings - 1,259,226
+ 194,131 1,411,948
+Sensitivity analysis 
+
+At June 30, 2025, if the interest rates on the Group’s variable rate instruments had been 1% higher / (lower) with all other
+variables held constant, loss before tax for the year would have been Rs. 1,941 thousand (2024: Rs.14,119 thousand)
+lower / higher mainly as a result of net higher / (lower) interest expense. 
+ 
+Price risk
+
+ Price risk represents the risk that the fair values or future cash flows of financial instruments will fluctuate because
+ of changes in market prices (other than those arising from foreign exchange risk or interest rate risk), whether those
+ changes are caused by factors specific to the individual financial instrument or its issuer, or factors affecting all similar
+ financial instruments traded in the market. 
+ 
+ The Group is exposed to equity securities price risk because of investments in mutual fund securities amounting to
+ Rs. 4,670,329 (2024: Rs. Nil) and classified at fair value through profit or loss. The Group is not exposed to commodity
+ risk. 
+ 
+ At June 30, 2025, if fair value had been 1% higher / lower with all other variables held constant, the post-tax loss for the
+ year would have Rs. 46,703 (2024: Rs. Nil) higher / (lower) as a result of gain / (loss) on investments classified as at fair
+ value through profit or loss.
+ 
+40.2 Fair value of financial assets and liabilities 
+ 
+ Fair value is the price that would be received to sell an asset or paid to transfer a liability in an orderly transaction
+ between market participants at the measurement date. Underlying the definition of fair value is the presumption that
+ the Group is going concern and there is no intention or requirement to curtail materially the scale of its operation or to
+ undertake a transaction on adverse terms.
+
+ The carrying values of all financial assets and liabilities reflected in the financial statements are a reasonable
+ approximation of their fair values. 
+ 
+ The table below analyses financial instruments carried at fair value, by valuation method. The different levels have been
+ defined as follows:
+ 
+ - Quoted prices (unadjusted) in active markets for identical assets or liabilities [Level 1]. 
+ -Inputs other than quoted prices included within level 1 that are observable for the asset or liability, either directly (that
+ is, as prices) or indirectly (that is, derived from prices) [Level 2]. 
+ -Inputs for the asset or liability that are not based on observable market data (that is, unobservable inputs) [Level 3]. 
+
+ The Group’s financial assets measured at fair value comprise only of level 1 financial assets amounting to Rs. 4,670,329
+ (2024: Rs. Nil thousand). 
+ 
+ There were no transfers amongst the levels during the current and preceding year. The Group’s policy is to recognise
+ transfer into and transfers out of fair value hierarchy levels as at the end of the reporting periods.
+
+
+
+
+ Annual Report 2025 | 172

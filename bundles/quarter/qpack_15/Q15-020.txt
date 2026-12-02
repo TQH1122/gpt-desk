@@ -1,0 +1,71 @@
+Label: Q15-020
+
+FILE r.pdf pages=232 ocr=False consolidated_statements=True
+===== PLC page 188 =====
+TURNING CHALLENGES INTO OPPORTUNITIES   INTEGRATED ANNUAL REPORT 2026
+   Consolidated Statement of Profit or Loss   Consolidated Statement of Comprehensive Income
+   for the year ended June 30, 2026   for the year ended June 30, 2026
+372   			 2026
+   Note
+   2025
+   (Rupees in thousand)
+   			 2026
+   Note
+   2025
+   (Rupees in thousand)   373
+MARI ENERGIES   MARI ENERGIES
+LIMITED   LIMITED
+CONSOLIDATED   CONSOLIDATED
+FINANCIAL STATEMENTS   Gross sales		   218,008,203   200,214,139   Profit for the year		   86,825,132   65,381,214   FINANCIAL STATEMENTS
+Independent Auditor's   Independent Auditor's
+Report   Report
+Consolidated Statement
+of Financial Position
+   General sales tax		   (24,061,661)   (20,937,436)   Other comprehensive (loss) / income:   Consolidated Statement
+   of Financial Position
+Consolidated Statement
+of Profit or Loss
+   Excise duty		   (2,282,535)   (2,179,599)   Items that will not be subsequently reclassified
+   Consolidated Statement
+   of Profit or Loss
+Consolidated Statement
+of Comprehensive
+   					   (26,344,196)   (23,117,035)   to profit or loss:   Consolidated Statement
+   of Comprehensive
+Income   Income
+   Net sales		   26   191,664,007   177,097,104
+Consolidated Statement
+of Changes in Equity   		   Remeasurement gains / (losses) of defined benefit plans 		   78,175   (489,709)   Consolidated Statement
+   of Changes in Equity
+Consolidated Statement   Consolidated Statement
+of Cash Flows
+   Royalties		   27   (45,716,588)   (35,611,066)   		 Income tax effect related to remeasurement of   of Cash Flows
+Notes to the Consolidated   Notes to the Consolidated
+Financial Statements
+   Operating and administrative expenses   28   (44,451,967)   (41,113,352)   		 defined benefit plans   Financial Statements
+   Exploration and prospecting expenditure   29   (17,232,598)   (14,861,832)   			 - Current tax (charge) / credit		   (88,706)   298,090
+   Other charges   30   (4,838,146)   (5,359,455)   			 - Deferred tax credit / (charge)		   46,559   (4,265)
+   Other income - net   31   2,057,564   965,636   					   36,028   (195,884)
+   					   (110,181,735)   (95,980,069)
+   Operating profit		   81,482,272   81,117,035   Items that will be subsequently reclassified
+   to profit or loss:
+   Finance income   32   6,340,401   10,674,301
+   Finance cost   33   (4,489,690)   (3,489,400)   		   Effect of translation of investment in a foreign associate   16.1   (362,600)   243,153
+   Share of (loss) / profit in associate   16.1   (304,037)   291,214   		 Income tax effect related to effect of translation of
+   Profit before taxation		   83,028,946   88,593,150   			 investment in a foreign associate - deferred tax
+   Reversal of / (provision for) taxation 34   3,796,186   (23,211,936)   			 credit / (charge)		   90,650   (561,415)
+   Profit for the year		   86,825,132   65,381,214   					   (271,950)   (318,262)
+   Other comprehensive loss for the year		   (235,922)   (514,146)
+   Attributable to:
+   Equity holders of Mari Energies Limited		   86,878,198   65,368,932
+   Non-controlling interests		   (53,066)   12,282   Total comprehensive income for the year		   86,589,210   64,867,068
+   					   86,825,132   65,381,214
+   Attributable to:
+   Earnings per share - basic and diluted   Equity holders of Mari Energies Limited		   86,644,018   64,854,786
+   Non-controlling interests		   (54,808)   12,282
+   Earnings per ordinary share (Rupees)   35   72.36   54.45   					   86,589,210   64,867,068
+   The annexed notes 1 to 47 form an integral part of these consolidated financial statements.   The annexed notes 1 to 47 form an integral part of these consolidated financial statements.
+   Nabeel Rasheed   Faheem Haider   Abid Niaz Hasan   Lt Gen Anwar Ali Hyder   Nabeel Rasheed   Faheem Haider   Abid Niaz Hasan   Lt Gen Anwar Ali Hyder
+   Chief Financial Officer   Managing Director / CEO   Director   HI(M), (Retd)   Chief Financial Officer   Managing Director / CEO   Director   HI(M), (Retd)
+   Chairman   Chairman
+

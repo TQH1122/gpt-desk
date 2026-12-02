@@ -1,0 +1,853 @@
+Label: N24-022
+Company: D.G. Khan Cement Company Limited
+Report year (YEAR): 2025
+
+2025 DGKC Annual Report
+
+
+
+
+PRODUCTION FACILITIES
+ PLANT MAKE
+
+Description Site Manufacturer Capacity Year Installed
+Cement Plant (line-1) DGK UBE Industries, Japan 2,000 tpd 1986
+Cement Plant (line-1) DGK FLSmidth, Denmark 200 tpd 1994
+Cement Plant (line-2) DGK FLSmidth, Denmark 4,000 tpd 1998/2005
+Cement Plant (line-1) DGK FLSmidth, Denmark 500 tpd 2005
+Cement Plant KHP FLSmidth, Denmark 6,700 tpd 2007
+Kiln HUB FLSmidth, Denmark 9,000 tpd 2018
+Mills HUB Loesche GMBH, Germeny 2018
+Pack House HUB Haver & Boecker, Germeny 2018
+Captive Power Plant** HUB Niigata, Japan
+Captive Power Plant DGK Wartsila, Finland
+Captive Power Plant KHP Wartsila, Finland
+Coal Fired Power Plant DGK Sinoma, China 30 MW 2016
+WHR Plant DGK Nanjing Turbine Electricity Machinery Group Company 10.4 MW 2010
+WHR Plant KHP Sinoma, China 12 MW 2020
+RDF Plant KHP Vecoplan, Germany & Elden, Germany
+RDF Plant DGK Vecoplan, Germany & Elden, Germany
+WHR Plant HUB Sinoma, China 10 MW 2021
+Coal Fired Power Plant HUB Sinoma, China 30 MW 2021
+Solar Power Plant KHP China 6.9 MW 2023
+Solar Power Plant KHP China 3 MW 2024
+
+ PLANT CAPACITIES
+
+Factory Clinker Clinker
+ (Tons per day) (Tons per annum)
+Dera Ghazi Khan 6,700 2,010,000
+Khairpur 6,700 2,010,000
+Hub 9,000 2,700,000
+Total 22,400 6,720,000
+
+
+ IMPORTANT MACHINERIES’ CAPACITIES
+
+Machinery DGK KHP HUB TOTAL
+Limestone Crusher 1125 tph 1500 tph 1350 tph 3975 tph
+Raw Mill 490 tph 500 tph 654 tph 1644 tph
+Coal Mill 50 tph 52 tph 66 tph 168 tph
+Kiln 6700 tpd 6700 tpd 9,000 tpd 22,400 tpd
+Cement Mill 552 tph 350 tph 445 tph 1347 tph
+Pack House 960 tph (8x120) 600 tph (6x100) 792 h (6x132) 2362 tph
+
+
+ ELECTRICITY GENERATION CAPACITY (MW)
+
+ Furnace Oil Gas Dual Fuel WHR Solar Coal Total
+ (FO+G)
+DGP - 24.60 - 10.40 30.00 65.00
+KHP - - 33.00 12.00 9.9 - 54.90
+HUB 23.84 - - 10.00 1.02 30.00 64.86
+Total 23.84 24.60 33.00 32.40 10.92 60.00 184.76
+
+
+ ELECTRICITY REQUIREMENTS
+
+Factory MW
+DGK 42
+KHP 31
+HUB 40
+Total 113
+**Transferred to HUB from DGK site
+
+
+
+ 14
+----
+DGKC Annual Report 2025
+
+
+
+
+ RISKS AND
+ OPPORTUNITIES
+RISK MANAGEMENT FRAMEWORK 52
+RISK APPETITE AND TOLERANCE 53
+RISK REPORTING 54
+BOARD COMMITMENT TOWARDS RISK MANAGEMENT 54
+KEY RISKS AND OPPORTUNITIES 55
+RISK OF SUPPLY CHAIN DISRUPTION 59
+
+
+
+
+ 51
+----
+2025 DGKC Annual Report
+
+
+
+
+CATEGORIES OF SHAREHOLDERS
+AS ON JUNE 30, 2025
+
+ SHARES HELD %
+
+
+
+ 1. Directors, Chief Executive Officer, 18,905,576 4.32
+ and their spouse and minor children
+
+ 2. Associated Companies, undertakings 138,002,701 31.50
+ and related parties.
+
+ 3. NIT and ICP 1,469,928 0.34
+
+ 4. Banks Development Financial 18,170,160 4.15
+ Institutions Non Banking Financial
+ Institutions.
+
+ 5. Insurance Companies 7,257,201 1.66
+
+ 6. Modarabas and Mutual Funds 37,683,528 8.60
+
+ 7. Shareholders holding 10% 137,574,201 31.40
+
+ 8. General Public:
+
+ a. Local 66,878,586 15.26
+
+ b. Foreign 4,268,274 0.97
+
+ 9. Others
+
+ Joint Stock Companies 28,026,434 6.40
+ Investment Companies 18,034 0.00
+ Pension Funds, Provident Funds etc. 10,996,207 2.51
+ Foreign Companies 50,177,634 11.45
+ Charitable Trusts, Foundations and Others 1,559,625 0.36
+
+
+
+
+ 94
+----
+DGKC Annual Report 2025
+
+
+
+
+ADDITIONAL INFORMATION
+AS ON JUNE 30, 2025
+ No. of Shares %
+
+I. Associated Companies, undertakings and related parties
+
+ Nishat Mills Limited - Associated Company 137,574,201 31.40
+ Security General Insurance Company Limited - Related Party 428,500 0.10
+
+II. Mutual Funds:
+
+ CONFIDENCE MUTUAL FUND 573 0.00
+ UNICOL LIMITED EMPLOYEES PROVIDENT FUND 10,000 0.00
+ PRUDENTIAL STOCK FUND LTD. 413 0.00
+ CDC - TRUSTEE MCB PAKISTAN STOCK MARKET FUND 1,300,000 0.30
+ CDC - TRUSTEE HBL INVESTMENT FUND 180,000 0.04
+ CDC - TRUSTEE JS LARGE CAP. FUND 670,432 0.15
+ CDC - TRUSTEE HBL GROWTH FUND 620,000 0.14
+ CDC - TRUSTEE ALHAMRA ISLAMIC STOCK FUND 365,000 0.08
+ CDC - TRUSTEE ATLAS STOCK MARKET FUND 3,414,000 0.78
+ CDC - TRUSTEE MEEZAN BALANCED FUND 350,000 0.08
+ CDC - TRUSTEE JS ISLAMIC FUND 159,900 0.04
+ CDC - TRUSTEE ALFALAH GHP VALUE FUND 22,000 0.01
+ CDC - TRUSTEE UNIT TRUST OF PAKISTAN 406,400 0.09
+ CDC - TRUSTEE AKD INDEX TRACKER FUND 75,677 0.02
+ CDC - TRUSTEE AKD OPPORTUNITY FUND 25,000 0.01
+ CDC-TRUSTEE ALHAMRA ISLAMIC ASSET ALLOCATION FUND 135,000 0.03
+ CDC - TRUSTEE AL MEEZAN MUTUAL FUND 1,125,000 0.26
+ CDC - TRUSTEE MEEZAN ISLAMIC FUND 1,576,939 0.36
+ CDC - TRUSTEE UBL STOCK ADVANTAGE FUND 3,301,000 0.75
+ CDC - TRUSTEE ATLAS ISLAMIC STOCK FUND 1,521,000 0.35
+ CDC - TRUSTEE AL-AMEEN SHARIAH STOCK FUND 4,081,000 0.93
+ CDC - TRUSTEE MEEZAN TAHAFFUZ PENSION FUND - EQUITY SUB FUND 587,000 0.13
+ CDC - TRUSTEE APF-EQUITY SUB FUND 188,200 0.04
+ CDC - TRUSTEE JS PENSION SAVINGS FUND - EQUITY ACCOUNT 36,750 0.01
+ CDC - TRUSTEE HBL - STOCK FUND 213,000 0.05
+ CDC - TRUSTEE APIF - EQUITY SUB FUND 226,500 0.05
+ MC FSL - TRUSTEE JS GROWTH FUND 887,132 0.20
+ CDC - TRUSTEE HBL MULTI - ASSET FUND 23,100 0.01
+ CDC-TRUSTEE JS ISLAMIC PENSION SAVINGS FUND-EQUITY SUB FUND 17,946 0.00
+ CDC - TRUSTEE NIT-EQUITY MARKET OPPORTUNITY FUND 2,880,972 0.66
+ CDC - TRUSTEE ABL STOCK FUND 1,032,213 0.24
+ CDC - TRUSTEE AL HABIB STOCK FUND 670,188 0.15
+ CDC - TRUSTEE LAKSON EQUITY FUND 530,000 0.12
+ CDC - TRUSTEE NBP MAHANA AMDANI FUND - MT 230,399 0.05
+ CDC-TRUSTEE HBL ISLAMIC STOCK FUND 194,734 0.04
+ CDC - TRUSTEE HBL EQUITY FUND 80,000 0.02
+ CDC - TRUSTEE HBL IPF EQUITY SUB FUND 79,400 0.02
+ CDC - TRUSTEE HBL PF EQUITY SUB FUND 37,920 0.01
+ CDC - TRUSTEE ALFALAH GHP INCOME FUND - MT 79,180 0.02
+ CDC - TRUSTEE KSE MEEZAN INDEX FUND 610,277 0.14
+ MCBFSL - TRUSTEE PAK OMAN ADVANTAGE ASSET ALLOCATION FUND 30,000 0.01
+ CDC - TRUSTEE AL HABIB ISLAMIC STOCK FUND 1,025,000 0.23
+ MCBFSL - TRUSTEE ABL ISLAMIC STOCK FUND 452,500 0.10
+ CDC - TRUSTEE UBL ASSET ALLOCATION FUND 320,000 0.07
+ CDC - TRUSTEE FIRST CAPITAL MUTUAL FUND 10,000 0.00
+ CDC - TRUSTEE AL-AMEEN ISLAMIC ASSET ALLOCATION FUND 147,500 0.03
+ CDC - TRUSTEE AWT ISLAMIC STOCK FUND 275,707 0.06
+ CDC-TRUSTEE AL-AMEEN ISLAMIC RET. SAV. FUND-EQUITY SUB FUND 1,005,000 0.23
+ CDC - TRUSTEE UBL RETIREMENT SAVINGS FUND - EQUITY SUB FUND 695,000 0.16
+ CDC - TRUSTEE HBL ISLAMIC EQUITY FUND 505,000 0.12
+ CDC - TRUSTEE ABL ISLAMIC PENSION FUND - EQUITY SUB FUND 42,500 0.01
+ CDC - TRUSTEE ABL PENSION FUND - EQUITY SUB FUND 51,000 0.01
+ CDC - TRUSTEE AWT STOCK FUND 52,900 0.01
+
+
+ 95
+----
+DGKC Annual Report 2025
+
+
+
+
+Market Value per share Dividend per Share
+2025 165.6 2025 2
+2024 90.3 2024 Nil
+Percentage 83% Percentage 100%
+
+
+
+No. of Employees (Average) Revenue per Employee (000)
+2025 1,829 2025 39,307
+2024 1,870 2024 35,315
+Percentage -2% Percentage 11%
+
+
+
+Capacity Utilization Production (MT)
+2025 75% 2025 5,057,323
+2024 65% 2024 4,341,467
+ Percentage 16%
+
+
+
+
+ 101
+----
+2025 DGKC Annual Report
+
+
+
+
+ANALYSIS OF FINANCIAL
+PERFORMANCE
+After several challenging years, the Company delivered a Actual Budget
+healthy profit of PKR 8.68 billion during the period,
+ 1
+
+
+
+
+ Rs in million
+reflecting the strength of its business fundamentals and
+resilience in navigating a volatile operating environment. Sales 71,893 64,999
+This performance underscores management’s GP 18,506 9,038
+continued focus on operational efficiency, cost PBT&L 13,005 5,862
+discipline, and strategic initiatives aimed at sustainable
+growth. Comparison with last year and budgeted results
+are as follows: Future Prospects Of Profit
+Comparison with last year results Management remains cautiously optimistic about FY26,
+ as sector growth will depend on supportive government
+The Company delivered growth in both overall sales and policies and broader macroeconomic stability. Despite
+gross profit during FY 2025. This positive momentum, these challenges, the Company expects to sustain
+together with a significant reduction in finance cost, profitability through the following key drivers:
+translated into a notable improvement in profit before
+tax and levy. • Improvement in local dispatches, as early signs of
+ supportive government policies are expected to lift
+ demand compared to FY25.
+ 2025 2024
+ • Reconstruction activities following recent floods,
+ Rs in million
+ which are anticipated to provide incremental
+ Sales 71,893 66,039 demand for cement during the year.
+ GP 18,506 10,528
+ PBT&L 13,005 2,839 • Full-year contribution of the polypropylene bag
+ plant, which commenced commercial operations in
+ the last quarter of FY25 and will now operate at
+Although the plant remained under-utilized due to the scale, strengthening the Group’s bottom line.
+prevailing demand - supply gap in the local market,
+capacity utilization improved by 10% as the Company • Sustained clinker exports, enabling the Company to
+strategically leveraged export opportunities to mitigate maintain optimal capacity utilization and ensure
+the impact of softer domestic demand. Inflationary efficient absorption of fixed costs.
+pressures, further compounded by a significant increase
+in royalty charges, could not be fully passed on to • Exploration of export opportunities in the U.S.
+customers through price adjustments. In response, the market, aimed at diversifying revenue streams and
+Company undertook targeted cost optimization reinforcing the Company’s international presence.
+initiatives, including adjustments to the coal mix and the
+use of alternative fuels such as RDF and TDF. A detailed analysis of future prospects is available in the
+ ‘Future Outlook’ section of this report.
+Comparison with budget
+The Company’s results exceeded budget, with sales,
+gross profit, and profit before tax and levy showing
+marked improvement. Gross profit more than doubled,
+reflecting both improved volumes owing to exports and
+operational efficiencies, supported by the continued use
+of alternative fuels to mitigate cost pressures. Profit
+before tax and levy further benefited from lower finance
+costs following a reduction in discount rates, alongside
+steady dividend income.
+
+
+
+
+ 104
+----
+DGKC Annual Report 2025
+
+
+
+
+FINANCIAL RATIOS
+ FY 25 FY 24 FY 23 FY 22 FY 21 FY 20
+
+
+Profitability Ratios
+Gross Profit ratio % 25.74 15.94 14.70 17.97 17.89 4.17
+Net Profit to Sales % 12.07 0.82 (5.60) 5.12 8.25 (5.68)
+EBITDA Margin to Sales % 28.80 22.25 21.31 23.27 24.99 12.06
+Operating leverage ratio % 19.89 21.25 18.58 18.74 22.89 21.57
+Return on Equity (Average) % 10.18 0.77 (5.42) 4.15 5.31 (3.14)
+Return on Capital employed % 14.48 9.84 9.28 8.24 6.56 0.79
+Shareholders' Funds (Net Equity) Rs ('000') 94,667,478 75,847,538 64,192,277 69,918,102 73,477,873 66,644,157
+Return on Shareholders' Funds % 9.16 0.72 (5.66) 4.25 5.06 (3.24)
+
+Liquidity Ratios
+Current Ratio (times) Times 1.85 1.30 0.80 0.89 0.91 0.91
+Quick / Acid test ratio Times 1.01 0.66 0.32 0.36 0.52 0.56
+Cash to Current Liabilities Times 0.02 0.02 0.01 0.01 0.33 0.36
+Cash flow from operations to Sales Rs ('000') 10,034,132 6,029,545 6,504,238 (3,932,479) 6,161,981 (343,131)
+Cash flow to capital expenditures Rs ('000') (1,211,491) (1,676,953) (3,418,069) (1,739,551) (5,087,104) (7,374,428)
+Cash flow coverage ratio Times 4.09 1.65 1.99 0.26 3.59 1.30
+
+Investment /Market Ratios
+Earnings per Share (EPS) and diluted EPS Rs/Share 19.80 1.24 (8.30) 6.78 8.49 (4.93)
+Price Earnings ratio Times 8.36 72.92 (6.18) 9.21 13.88 (17.32)
+Price to Book ratio Times 0.77 0.52 0.35 0.39 0.70 0.56
+Dividend Yield ratio % 1.21 - - 1.60 0.85 1.17
+Dividend Payout ratio % 10% 0% 0% 15% 12% 0%
+Cash Dividend per share Rs/Share 2.00 - - 1.00 1.00 -
+Market value per share
+At 30-June Rs/Share 165.56 90.27 51.30 62.50 117.92 85.33
+High During the year Rs/Share 168.39 95.32 62.95 120.39 141.48 87.90
+Low during the year Rs/Share 73.30 41.54 39.00 52.25 90.45 42.31
+Breakup value per share
+(1) With FV reserves Rs/Share 216.08 173.12 146.52 159.59 167.71 152.11
+(2) Without FV reserves (all investments including Related party Rs/Share 138.91 119.05 117.74 127.05 121.38 112.75
+
+Capital Structure
+Financial leverage ratio % 15.01 24.80 31.57 34.03 31.76 36.65
+Weighted average cost of debt (excluding taxation) % 13.77 20.82 15.15 7.91 6.40 10.48
+Debt to Equity ratio
+Debt/ (Debt+Equity) (%) % 18.79 31.15 39.85 39.93 37.34 41.60
+Debt/ (Debt+Equity) (%) (w.r.t Market value) % 23.20 46.46 65.42 62.93 45.88 55.95
+Net assets per share Rs/Share 216.08 173.12 146.52 159.59 167.71 152.11
+Interest Cover /Time Interest earned ratio Times 5.35 1.84 2.05 3.78 3.86 0.99
+
+Activity / Turnover Ratios
+Total Assets turnover ratio (based on average total assets) % 50.57 48.36 47.91 42.30 33.73 29.77
+Fixed Assets turnover ratio (based on average total assets) % 91.51 81.47 78.74 69.17 53.52 46.52
+No. of Days in Inventory (including stores and spares) Days 140 133 150 175 154 126
+No. of Days in Receivables Days 8 5 7 9 14 22
+No. of Days in Payables Days 83 76 87 92 138 106
+Operating cycle Days 64 61 70 92 30 42
+
+Others
+No of employees (average during the year) No. 1,829 1,870 1,902 1,900 1,861 1,824
+Production per Employee Tons 2,765 2,322 2,433 3,353 3,361 3,751
+Revenue per Employee Rs ('000') 39,307 35,315 34,166 30,549 24,238 20,851
+Staff turnover ratio % 12.47 12.19 10.04 8.16 5.96 7.24
+% of Plant Availability % 75.26 64.61 68.87 94.79 93.08 101.81
+Customer Satisfaction Index (based on average no. of distributors) % 99.00 99.80 99.30 93.80 98.00 99.20
+Spares Inventory as % of Assets Cost % 6.02 5.94 5.40 5.18 4.50 4.41
+Maintenance Cost as % of Operating Expenses % 7.18 8.29 7.29 6.15 9.47 8.51
+
+
+
+
+ 107
+----
+2025 DGKC Annual Report
+
+
+
+SEGMENTAL REVIEW AND
+ANALYSIS
+Cement Segment higher input costs, while the balance sheet strengthened
+ with lower liabilities. Under achievement of production
+ capacity was due to mortality of milking cows and low
+Clinker capacity (per annum) 6,720,000 tons
+ health of some animals.
+
+Actual production during the year 5,057,323 tons
+ As at June 30, dairy segment has 3,634 (2024: 3,406)
+ mature milking animals.
+ Rs in thousand
+
+ Cement Sector FY25 FY24
+ Packaging Segment
+ Revenue 71,892,837 66,038,689
+ GP 18,505,671 10,528,260 Paper bag production capacity 160,000,000 bags
+ PBT&L 13,004,612 2,838,910 Actual paper bags produced 43,151,383 bags
+ PAT 8,675,059 542,396 Polypropylene bag production capacity 90,000,000 bags
+ Actual polypropylene bags produced 29,715,285 bags
+ GP% 25.7% 15.9%
+ PBT&L% 18.1% 4.3%
+ Rs in thousand
+ Total Assets 145,924,235 138,385,754
+ Paper FY25 FY24
+ Total liabilities 51,256,757 62,538,216
+ Revenue 3,293,830 2,496,760
+ GP 434,563 254,364
+Cement sector performance in FY25 was constrained by
+contracting local demand, with plant utilization PBT&L 645,453 (166,082)
+supported primarily by higher export volumes. PAT 510,181 (284,531)
+Inflationary pressures and a significant increase in GP% 13.2% 10.2%
+royalty costs continued to impact production costs, PBT&L% 19.6% -6.7%
+while lower discount rates helped reduce finance costs Total Assets 10,837,425 6,785,449
+and supported overall profitability.
+ Total liabilities 7,840,699 4,582,596
+
+
+Dairy Segment The packaging segment reported revenue of PKR 3.29
+ billion (FY24: PKR 2.50 billion), supported by higher
+Milk production capacity (per annum) 40,150,000 litres
+ volumes and improved operational efficiency. PBT&L
+ rose sharply to PKR 645.5 million, largely driven by a gain
+Actual production 39,710,384 litres
+ on the sale of the paper bag line following reduced
+ Rs in thousand demand, which also led to a decline in paper bag
+ production capacity. Gross profit improved to PKR 434.6
+ Dairy FY25 FY24 million (GP%: 13.2%).
+ Revenue 5,791,699 5,622,128
+ GP 942,786 938,408 Total assets increased to PKR 10.84 billion (FY24: 6.79
+ billion) with the commissioning of the polypropylene bag
+ PBT 1,137,650 1,141,080
+ plant, while total liabilities rose to PKR 7.84 billion (FY24:
+ PAT 674,708 759,164
+ 4.58 billion), primarily for project financing. Overall, the
+ GP% 16.3% 16.7% segment returned to profitability and is now strategically
+ PBT% 19.6% 20.3% positioned to meet market demand with its
+ Total Assets 5,573,063 5,268,136 polypropylene operations.
+ Total liabilities 1,464,669 1,601,701
+
+
+Dairy segment revenue increased modestly, supported
+by stable volumes and prices. Profitability remained
+largely stable, with slight margin compression due to
+
+
+ 114
+----
+2025 DGKC Annual Report
+
+
+
+Unconsolidated Statement of Financial Position
+
+
+ 2025 2024
+ Note (Rupees in thousand)
+
+
+
+EQUITY AND LIABILITIES
+
+SHARE CAPITAL AND RESERVES
+
+ Authorised share capital
+ - 950,000,000 (2024: 950,000,000)
+ ordinary shares of Rs 10 each 9,500,000 9,500,000
+ - 50,000,000 (2024: 50,000,000)
+ preference shares of Rs 10 each 500,000 500,000
+ 10,000,000 10,000,000
+
+ Issued, subscribed and paid up share capital
+ 438,119,118 (2024: 438,119,118)
+ ordinary shares of Rs 10 each 5 4,381,191 4,381,191
+ Other reserves 6 43,790,127 33,670,663
+ Revenue reserve: Un-appropriated profits 46,496,160 37,795,684
+ Total equity 94,667,478 75,847,538
+
+NON-CURRENT LIABILITIES
+
+ Long term finances from financial institutions - secured 7 10,093,829 15,965,116
+ Deferred government grant 8 70,135 154,614
+ Long term deposits 9 940,292 572,748
+ Employee benefits obligations 10 954,639 944,549
+ Deferred taxation 11 13,286,942 12,675,472
+ 25,345,837 30,312,499
+
+CURRENT LIABILITIES
+
+ Trade and other payables 12 13,333,448 12,394,455
+ Short term borrowings from financial institutions - secured 13 9,878,499 13,064,718
+ Accrued mark-up 14 229,652 1,280,446
+ Current portion of non-current liabilities 15 2,069,243 5,416,807
+ Unclaimed dividend 34,154 34,201
+ Income tax payable 330,834 -
+ Provision for taxation 35,090 35,090
+ 25,910,920 32,225,717
+
+CONTINGENCIES AND COMMITMENTS 16
+ 145,924,235 138,385,754
+
+
+
+The annexed notes 1 to 51 form an integral part of these unconsolidated financial statements.
+
+
+
+
+Chief Executive
+
+
+ 152
+----
+2025 DGKC Annual Report
+
+
+ 2025 2024
+ (Rupees in thousand)
+
+ MCB Bank Limited
+
+ 21,305,315 (2024: 21,305,315) fully paid
+ ordinary shares of Rs 10 each
+ Equity held: 1.80% (2024: 1.80%)
+ Cost - Rs 125.834 million (2024: Rs 125.834 million) - note 19.4 6,143,175 4,836,755
+
+ Adamjee Insurance Company Limited
+
+ 27,877,735 (2024: 27,877,735) fully paid
+ ordinary shares of Rs 10 each
+ Equity held: 7.97% (2024: 7.97%)
+ Cost - Rs 1,239.698 million (2024: Rs 1,239.698 million) 1,394,166 1,001,089
+ 7,675,496 6,008,052
+
+ Other Related Parties - FVOCI - unquoted:
+
+ Nishat Hotels and Properties Limited
+
+ 104,166,667 (2024: 104,166,667) fully paid
+ ordinary shares of Rs 10 each
+ Equity held: 8.55% (2024: 8.55%)
+ Cost - Rs 1,041.667 million (2024: Rs 1,041.667 million) - note 19.1.4 2,721,875 2,002,083
+
+ Hyundai Nishat Motor (Private) Limited
+
+ 195,623,000 (2024: 195,623,000 ) fully paid
+ ordinary shares of Rs 10 each
+ Equity held: 10% (2024: 10%)
+ Cost - Rs 1,956.23 million (2024: Rs 1,956.23 million) - note 19.1.5 3,562,379 3,671,625
+ 6,284,254 5,673,708
+
+ 20,136,405 16,293,887
+
+
+
+ 19.1.1 Nishat Packaging Limited (formerly known as Nishat Paper Products Company Limited) is principally
+ engaged in the manufacture and sale of packaging material. The registered office of the subsidiary is
+ situated at 53-A, Nishat House, Lawrence Road, Lahore and the manufacturing facilities are located at
+ Khairpur, District Chakwal on the Company's land and Quaid-e-Azam Business Park, Industrial Estate,
+ Sheikhupura.
+
+ 19.1.2 The principal activity of Nishat Dairy (Private) Limited is to carry on the business of production of raw milk.
+ The registered office of the subsidiary is situated at 53-A, Nishat House, Lawrence Road, Lahore and its
+ production facility and factory is situated at 1- KM Sukheki Road, Pindi Bhattian.
+
+ 19.1.3 D.G. Khan Cement Company (USA) LLC is a wholly owned subsidiary of D.G. Khan Cement Company
+ Limited situated in 509 Branard Street, Houston Texas, United States of America. The principle business of
+ the subsidiary is sale of cement products. The subsidiary has not yet commenced its commercial
+ operations.
+
+ 19.1.4 This represents investment in the ordinary shares of Nishat Hotels and Properties Limited ('NHPL') which
+ is principally engaged in establishing and managing a multi-purpose facility including a shopping mall,
+ hotel, and banquet halls in Johar Town, Lahore, by the name of 'Nishat Emporium'. Since NHPL's ordinary
+ shares are not listed, an independent valuer engaged by the Company has estimated a fair value of Rs
+ 26.13 per ordinary share as at June 30, 2025 (2024: Rs 19.22 per share) through a valuation technique
+ based on discounted cash flow analysis of NHPL. Hence, it has been classified under level 3 of fair value
+
+
+
+ 196
+----
+DGKC Annual Report 2025
+
+
+ 2025 2024
+ (Rupees in thousand)
+
+
+ 24.2 Investments at fair value through OCI - Others
+
+
+ Nishat (Chunian) Limited
+
+
+ 100,620 (2024: 100,620) fully paid ordinary shares of Rs 10 each
+ Equity held: 0.042% (2024: 0.042%)
+ Cost - Rs 0.832 million (2024: Rs 0.832 million) 4,137 2,637
+
+
+ 24.3 Investments at fair value through profit or loss
+
+
+ - Related party
+
+
+ Mutual funds
+ MCB Cash Management Optimizer (Number of units: 6,387,825 (2024: Nil)) 653,520 -
+
+
+ 24.4 Reconciliation of carrying amount
+
+
+ Opening balance 18,384,882 9,270,898
+ Fair value gain recognised in unconsolidated statement of
+ comprehensive income 4,966,698 9,113,984
+ Fair value gain recognised in unconsolidated statement of profit or loss 653,520 -
+ Closing balance 24,005,100 18,384,882
+
+
+25. Loans, advances, deposits, prepayments and other receivables
+
+
+ Advances
+ - To employees 11,206 13,659
+ - To suppliers - note 25.1 104,114 37,685
+ 115,320 51,344
+
+
+ Prepayments - note 25.2 9,740 5,900
+ Due from related parties - note 25.3 157,081 10,995
+ Letters of credit - margins, deposits, opening charges etc. - 574
+ Profit receivable on bank deposits 20,826 99
+ Balances with statutory authorities:
+ - Sales tax - net 890,840 73,900
+ - Excise duty - net 128,144 -
+ - Export rebate 16,766 15,304
+ 1,035,750 89,204
+
+
+ Other receivables - note 25.4 6,956 2,173
+ 1,345,673 160,289
+
+
+ 25.1 This includes advance payment to Pakistan Aviators and Aviation (Pvt.) Ltd, a related party, of Rs 0.25 million (2024:
+ Nil). The maximum aggregate amount outstanding at the end of any month during the year was Rs 0.25 million (2024:
+ Nil ). The balances are neither past due nor impaired.
+
+ 25.2 This represents prepayments to Adamjee Insurance Company Limited, a related party, of Rs 9.740 million (2024: Rs
+ 5.900 million) on account of insurance premium. The maximum aggregate amount outstanding at the end of any
+ month during the year was Rs 62.932 million (2024: Rs 19.728 million). The balances are neither past due nor impaired.
+
+
+
+
+ 201
+----
+DGKC Annual Report 2025
+
+
+ 2025 2024
+ (Rupees in thousand)
+ (Re-stated)
+
+
+39. Cash generated from operations
+
+
+ Profit before income tax 12,427,487 2,318,062
+ Adjustments for:
+ - Depreciation on operating fixed assets - note 17.1.3 3,802,916 3,829,907
+ - Amortization of intangible assets - note 18 29,686 23,545
+ - Gain on disposal of operating fixed assets - note 33 (36,385) (23,152)
+ - Dividend income - note 33 (3,958,258) (3,623,769)
+ - Capital work-in-progress projects charged off during the year - note 17.2 - 1,785
+ - Gain on disposal of investments - note 33 (17,485) (18,405)
+ - Reversal of impairment loss over subsidiary - note 33 - (162,789)
+ - Income on bank deposits - note 33 (84,011) (12,480)
+ - Provision for retirement benefits - notes 10.1.5 & 10.2.2 304,790 310,054
+ - Exchange loss / (gain) - note 32 577 (128,982)
+ - Provisions and unclaimed balances written back - note 33 (9,974) (50,122)
+ - Unrealised gain on mutual funds - note 33 (41,819) -
+ - Net impairment loss on financial assets - note 23.2 6,899 103,367
+ - Levy - note 35 577,125 520,848
+ - Finance cost - note 34 3,870,405 8,001,105
+ Profit before working capital changes 16,871,953 11,088,974
+
+
+ Effect on cash flows due to working capital changes:
+ - Decrease in stores, spares and loose tools 253,095 1,292,231
+ - (Increase) / decrease in stock-in-trade (495,611) 1,180,103
+ - (Increase) / decrease in trade debts (644,237) 234,331
+ - (Increase) / decrease in loans, advances, deposits, prepayments and
+ other receivables (1,122,739) 765,758
+ - Increase / (decrease) in trade and other payables 948,967 (1,338,722)
+ (1,060,525) 2,133,701
+ 15,811,428 13,222,675
+
+
+40. Cash and cash equivalents
+
+
+ Cash and bank balances - note 26 568,832 732,168
+ Short term borrowings - secured - note 13 (9,878,499) (13,064,718)
+ Mutual funds held at fair value through profit or loss - note 24 653,520 -
+ (8,656,147) (12,332,550)
+
+41. Transactions with related parties
+
+ The related parties include the subsidiaries, the Investor, related parties on the basis of common directorship, group companies,
+ key management personnel and post employment benefit plans. Key management personnel are those persons having authority
+ and responsibility for planning, directing and controlling the activities of the Company, directly or indirectly, including any director
+ (whether executive or otherwise) of that Company. The Company in the normal course of business carries out transactions with
+ various related parties. Amounts due from and to related parties are shown under receivables and payables. Related party
+ transactions carried out during the year are as follows:
+
+
+
+
+ 211
+----
+2025 DGKC Annual Report
+
+
+ 2025 2024
+ (Rupees in thousand)
+
+
+ Relationship with the Company Nature of transactions
+
+
+ i. Subsidiary companies Purchase of goods 2,554,074 2,614,724
+ Sales of goods and services 158,818 105,764
+ Rental income 1,080 966
+ Investment in subsidiary 8,462 -
+ Proceeds from disposal of investments 128,250 135,000
+
+
+ ii. Investor Sale of goods 27,467 29,174
+ Purchase of goods and services 948 2,467
+ Dividend income 90,869 151,448
+
+
+ iii. Other related parties Sale of goods 972 53,320
+ Insurance premium 307,332 269,692
+ Purchase of goods and services 227,221 292,923
+ Reimbursement of expenses 22,515 16,576
+ Insurance claims received 50,440 108,057
+ Rental income 955 855
+ Dividend income 3,844,521 3,458,781
+ Markup and principal payments 198,011 339,995
+
+
+ iv. Key management personnel Remuneration - note 41.1 413,383 351,079
+
+
+ v. Post employment benefit plans Expense charge in respect of
+ retirement benefit plan 304,790 310,054
+
+
+ Expense charge in respect of
+ contributory provident fund 150,220 141,743
+
+
+ 41.1 This represents remuneration of the chief executive, executive director and certain executives that are included in
+ the remuneration disclosed in note 38 to these unconsolidated financial statements.
+
+
+
+
+ 212
+----
+2025 DGKC Annual Report
+
+
+ 14.2 This includes accrued interest relating to commercial banks of Rs. 200.05 million (2024: 715.08 million) and profit
+ relating to Islamic banks of Rs 31.90 million (2024: 139.51 million).
+
+
+ 2025 2024
+ (Rupees in thousand)
+
+
+15. Current portion of non-current liabilities
+
+
+ Loans under refinance scheme - note 7.1.2 848,392 803,213
+ Long term finances - note 7.2.2 1,095,383 4,645,033
+ Accumulating compensated absences - note 10.2 55,006 697
+ Deferred government grant - note 8 83,624 128,767
+ 2,082,405 5,577,710
+
+16. Contingencies and commitments
+
+ 16.1 Contingencies
+
+ Contingent assets:
+
+ 16.1.1 The matter relating to interpretation of provisions of section 4(2) of the repealed Central Excise Act, 1944
+ ('1944 Act') has been decided by the honourable Supreme Court of Pakistan through its judgment dated
+ January 27, 2009 (upholding its previous judgment dated February 15, 2007). The longstanding
+ controversy between the Revenue Department and the taxpayers primarily related to the interpretation of
+ the provisions of section 4(2) of the 1944 Act wherein the department had a view that excise duty shall be
+ included as a component for determination of the value (retail price) for levying excise duty. The
+ departmental view was challenged by the taxpayers in appeals before the honourable High Court(s) of
+ Pakistan which, duly appreciating the contentions of the taxpayers, overturned the departmental view and
+ succeeded the appeals.
+
+ Now, since the controversy has attained finality up to the highest appellate level, the Cement segment has
+ initiated the process of claiming refund of excess excise duty paid by it during the periods from 1994 to
+ 1999 which aggregates Rs 1,115.145 million. The amount of refund, however, shall be incorporated in the
+ books of account once it is realized by the cement segment.
+
+ 16.1.2 The Income Tax Officer, while framing the assessments for the assessment years 1984-85 to 1990-91, has
+ taxed the income of the Cement segment on account of the interest on the deposits and sale of scrap etc.
+ The Appellate Tribunal on appeal filed by the cement segment issued an order in favour of the cement
+ segment for the assessment years 1984-85 to 1990-91. The Income Tax Department filed reference before
+ the Lahore High Court. Pending final outcome of such reference, no adjustment has been made in these
+ financial statements for the relief granted by the Appellate Tribunal aggregating to Rs 35.090 million.
+
+ Contingent liabilities:
+
+ 16.1.3 During the period 1994 to 1996, the cement segment imported plant and machinery relating to expansion
+ unit, for which exemption was claimed under various SROs from the levy of custom duty and other duties
+ including sales tax. As per the provisions of SRO 484(I)/92, 978(I)/95 and 569(I)/95, the exemption from the
+ statutory duty would be available only if the said plant and machinery was not manufactured locally.
+ However, the Custom Authorities rejected the claim of the cement segment by arguing that the said
+ machinery was on the list of locally manufactured machinery, published by the Federal Board of Revenue.
+ Consequently, the Cement segment appealed before the Lahore High Court, Multan Bench, which allowed
+ the Cement segment to release the machinery on furnishing indemnity bonds with the Custom Authorities.
+
+ Collector of Customs and Central Excise, Multan, passed an order dated November 26, 1999, against the
+ cement segment on the grounds that the said machinery was being manufactured locally during the time
+ when it was imported.
+
+ After various appeals at different forums, the honourable Supreme Court of Pakistan remanded the case
+
+
+
+ 268

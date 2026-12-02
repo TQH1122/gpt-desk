@@ -1,0 +1,690 @@
+Label: N04-014
+Company: Wafi Energy Pakistan Limited
+Report year (YEAR): 2025
+
+Table of
+Contents
+Governance and Compliance
+Company Information I 05
+Vision I 06
+About Waﬁ Energy Pakistan I 07
+Statement of General Business Principles I 11
+Chairperson’s Review I 15
+Board of Directors I 19
+Leadership Team I 28
+Director‘s Report I 29
+Notice of Annual General Meeting I 45
+Statement of Compliance I 49
+Independent Auditors’ Review Report I 52
+
+Our Performance
+Retail I 59
+Lubricants I 64
+HSSE Performance I 69
+Our People I 73
+Social Performance I 78
+
+Financials
+Performance at a Glance I 87
+Operating and Financial Highlights I 89
+Independent Auditors’ Report I 91
+Statement of Financial Position I 95
+Statement of Proﬁt or Loss and Other Comprehensive Income I 96
+Statement of Changes in Equity I 97
+Statement of Cash Flows I 98
+Notes to the Financial Statement I 99
+Attendance of the Board I 148
+Pattern of Shareholding I 149
+Form of Proxy I 152
+
+ Annual Report 2025 02
+----
+Statement of
+ Financial Position
+ For the year ended December 31, 2025
+
+ 2025 2024
+----------------------------------------------------------------------------------------------------------------------------------------------------------------(Rupees
+ ASSETS Note in '000)--------------------------------------
+ Non-current assets
+ Property, plant and equipment 4 25,824,299 23,066,532
+ Right-of-use assets 5 9,768,470 6,739,378
+ Intangible assets 6 3,067,332 3,615,035
+ Long-term investments 7 5,976,066 5,975,703
+ Long-term loans 8 24,981 25,920
+ Long-term deposits and prepayments 9 142,240 154,979
+ 44,803,388 39,577,547
+ Current assets
+ Stock-in-trade 11 45,090,268 45,624,393
+ Trade debts 12 9,847,773 7,734,206
+ Loans and advances 13 271,854 163,118
+ Short-term deposits and prepayments 14 370,823 177,183
+ Other receivables 15 4,134,786 5,206,842
+ Short-term investments 16 2,675,828 10,695,284
+ Bank balances 17 9,336,963 4,695,380
+ 71,728,295 74,296,406
+ TOTAL ASSETS 116,531,683 113,873,953
+ EQUITY AND LIABILITIES
+ Equity
+ Share capital 18 2,140,246 2,140,246
+ Share premium 11,991,012 11,991,012
+ General reserves 207,002 207,002
+ Unappropriated proﬁt 11,187,284 9,365,478
+ Remeasurement of post-employment
+ beneﬁts – actuarial loss (707,155) (641,179)
+ Unrealized loss on remeasurement of equity investment
+ classiﬁed as fair value through other comprehensive income (5,000) (5,000)
+ 24,813,389 23,057,559
+ Liabilities
+ Non-current liabilities
+ Asset retirement obligation 19 419,896 249,244
+ Long-term provisions 20 2,390,052 3,739,504
+ Long-term lease liabilities 21 10,605,608 6,837,201
+ Long-term payables 22 2,064,690 2,055,806
+ Deferred taxation - net 10 382,885 160,844
+ Provision for post-retirement medical beneﬁts 35.2 207,417 225,350
+ 16,070,548 13,267,949
+ Current liabilities
+ Trade and other payables 23 69,890,438 73,904,289
+ Advance received from customers (contract liabilities) 2,209,862 1,663,633
+ Unpaid dividend 25,500 19,053
+ Unclaimed dividend 233,628 269,746
+ Taxation - net 1,848,295 571,535
+ Current portion of asset retirement obligation 19 37,375 6,035
+ Current portion of long-term provisions 20 927,916 204,496
+ Current portion of long-term lease liabilities 21 474,732 573,231
+ Current portion of long-term payables 22 - 336,427
+ 75,647,746 77,548,445
+ Contingencies and commitments 25
+ TOTAL EQUITY AND LIABILITIES 116,531,683 113,873,953
+
+ The annexed notes from 1 to 48 form an integral part of these ﬁnancial statements.
+
+
+
+ Zarrar Mahmud Zubair Shaikh Imran R. Ibrahim
+ Chief Financial O icer Chief Executive O icer Director
+
+
+ 95 Annual Report 2025
+----
+Statement of
+ Cash Flows
+ For the year ended December 31, 2025
+
+ 2025 2024
+----------------------------------------------------------------------------------------------------------------------------------------------------------------(Rupees
+ Note in '000)--------------------------------------
+ CASH FLOWS FROM OPERATING ACTIVITIES
+
+ Cash generated from operations 38 5,642,094 11,444,845
+ Finance costs paid - (1,552)
+ Interest portion of lease liabilities paid 21 (1,295,263) (941,862)
+ Payment against pension and gratuity schemes 35.1.6 (19,652) (49,067)
+ Income tax paid (3,086,980) (1,404,399)
+ Final taxes paid (27,450) (6,748)
+ Long-term loans 939 4,733
+ Long-term deposits and prepayments 12,739 100,892
+ Post-retirement medical beneﬁts paid 35.2.2 (15,321) (16,025)
+ Payments against long-term payables 22 (485,550) -
+ Payments against long-term provisions 20 (557,710) (448,012)
+ Net cash generated from operating activities 167,846 8,682,805
+
+ CASH FLOWS FROM INVESTING ACTIVITIES
+
+ Fixed capital expenditure (5,012,697) (2,271,339)
+ Proceeds from disposal of operating assets 4.6 100,530 75,922
+ Proceeds from disposal of capital work-in-progress 11,000 -
+ Investment made in open ended shariah compliant mutual funds - (5,493,253)
+ Redemption of investment in open ended shariah compliant mutual funds 5,630,290 -
+ Dividend received from associate 7.1 1,945,407 2,080,000
+ Interest on saving accounts 31 1,286,252 1,299,615
+ Interest on treasury bills 31 215,562 86,527
+ Interest on term deposit receipts 31 235,595 734,849
+ Net cash generated from / (used in) investing activities 4,411,939 (3,487,679)
+
+ CASH FLOWS FROM FINANCING ACTIVITIES
+
+ Principal portion of lease liabilities paid (695,549) (586,739)
+ Dividends paid (1,741,868) (1,290,187)
+ Net cash used in ﬁnancing activities (2,437,417) (1,876,926)
+
+ Net increase in cash and cash equivalents 2,142,368 3,318,200
+
+ Cash and cash equivalents at the beginning of the year 9,870,423 6,552,223
+
+ Cash and cash equivalents at the end of the year 38.2 12,012,791 9,870,423
+
+
+
+ The annexed notes from 1 to 48 form an integral part of these ﬁnancial statements.
+
+
+
+
+ Zarrar Mahmud Zubair Shaikh Imran R. Ibrahim
+ Chief Financial O icer Chief Executive O icer Director
+
+
+ Annual Report 2025 98
+----
+15.7.4 The Company paid an amount of Rs. 365,667 thousand in relation to a demand order received from the ACIR dated August 16,
+ 2023, for tax year 2022 through which disallowances were made in respect of depreciation on assets at dealer operated sites,
+ tax loss on write-o s of assets, ageing for creditors and accrued liabilities, unrealized exchange loss and fee for technical
+ service among other disallowances collectively amounting to Rs. 4,942,780 thousand and super tax was levied at 10%. The
+ order raised a cumulative demand of Rs. 1,077,099 thousand. The Company ﬁled an appeal before CIR (A).
+
+ The CIR (A) through its order dated September 15, 2023, decided the matters of depreciation on assets at dealer operated sites,
+ tax loss on write-o s of assets and fee for technical services in favour of the Company while maintaining or remanding back
+ other issues to the tax department. Appeal e ect order dated September 26, 2023, reduced the outstanding demand to Rs.
+ 555,392 thousand out of which Rs. 505,479 thousand has been stayed on account of super tax as per the judgement of the
+ Supreme Court of Pakistan whereas, the remaining has been paid.
+
+ In respect of matters maintained or remanded back by CIR (A), the Company has ﬁled an appeal before ATIR.
+
+ 15.8 Includes amount receivable from Standard Chartered Bank Limited - a related party amounting to Rs. nil (2024: Rs. 4,473
+ thousand).
+
+ 2025 2024
+----------------------------------------------------------------------------------------------------------------------------------------------------------------(Rupees
+ Note in '000)--------------------------------------
+
+
+
+ 15.9 Provision for impairment
+
+ Balance at beginning of the year 2,363,003 4,266,969
+ Reversal made during the year 31 - (1,765,286)
+ Write-o s during the year - (138,680)
+ Balance at end of the year 2,363,003 2,363,003
+
+
+ 16 SHORT-TERM INVESTMENTS
+
+ Amortised cost:
+ - Treasury bills 16.1 - 5,112,524
+ - Term deposit receipts 16.2 2,675,828 62,519
+ 2,675,828 5,175,043
+ Fair value through proﬁt or loss:
+ - Open ended shariah compliant mutual funds 16.3 - 5,520,241
+ 2,675,828 10,695,284
+
+
+
+ 16.1 Represents investment made in treasury bills carrying an e ective interest rate of nil (2024: 13.00%) per annum which was
+ redeemed during the year.
+
+ 16.2 This carries interest at the rate of 10.50% (2024: 9.90%) per annum and having a maturity by February 02, 2026.
+
+ 16.3 Represents investment of nil units (2024: 110,405 thousand units) in open ended shariah compliant mutual funds.
+
+ 2025 2024
+----------------------------------------------------------------------------------------------------------------------------------------------------------------(Rupees
+ Note in '000)--------------------------------------
+ 17 BANK BALANCES
+
+ Current accounts 998,544 1,009,000
+ Saving accounts 17.1 8,338,419 3,686,380
+ 17.2 9,336,963 4,695,380
+
+
+
+ 17.1 These carry interest at the rate ranging from 8.00% to 10.90% (2024: 13.50%) per annum.
+
+
+
+
+ Annual Report 2025 118
+----
+25.1.2.5 In 2022, the DCIR passed an order for monitoring of taxes for tax year 2019 in which the Company was assessed to be in default
+ for not deducting and paying withholding taxes on on-invoice and o -invoice discounts, third party cost of salaries, wages and
+ beneﬁts and other related party expenses, including default surcharge collectively amounting to Rs. 805,970 thousand. The
+ Company ﬁled an appeal before CIR (A) against the order of the DCIR and paid the demand for o -invoice discounts amounting
+ to Rs. 73,745 thousand thereby reducing the outstanding demand to Rs. 732,224 thousand.
+ CIR (A) vide appellate order dated March 18, 2022, decided the issue of on-invoice discounts in favour of the Company.
+ However, the issue of o -invoice discounts was maintained while the matters of salaries, wages, beneﬁts and other related
+ party expenses were remanded back to DCIR. The Company ﬁled an appeal with ATIR which is still pending for hearing.
+25.1.2.6 In 2023, the Company received a demand order dated June 19, 2023, from ACIR in respect of tax year 2020 amounting to Rs.
+ 129,797 thousand. The demand pertained to disallowance of depreciation and initial allowance on assets at dealer operated
+ sites, tax loss on write-o s of assets, ageing for creditors and accrued liabilities, and fee for technical services, among other
+ disallowances collectively amounting to Rs. 3,084,536 thousand. The Company ﬁled an appeal before CIR (A).
+ CIR (A) vide appellate order dated October 25, 2023, decided the matters of disallowance of depreciation and initial allowance
+ on assets at dealer operated sites, fee for technical services and tax loss on write-o s of assets in favour of the Company while
+ maintaining or remanding back other issues against which an appeal has been ﬁled before ATIR.
+ An appeal e ect order dated May 20, 2024, was issued by the o icer against the CIR(A) order dated October 25, 2023 to give
+ e ect on the issues of the disallowance of depreciation and initial allowance on assets at dealer operated sites, fee for
+ technical services and tax loss on write-o s of assets. The ACIR has given e ect to the above order of CIR(A), reducing the
+ demand to Rs. 813 thousand.
+25.1.2.7 In 2024, the Company received a demand order from ACIR dated April 26, 2024, for tax year 2023 through which disallowances
+ were made in respect of ageing for creditors and accrued liabilities and unrealized exchange loss amounting to Rs. 6,217,748
+ thousand. In addition, super tax was levied at 4% as per the Islamabad High Court Order. The order raised a cumulative demand
+ of Rs. 832,485 thousand. The Company ﬁled an appeal before CIR (A). The Company has ﬁled stay with High Court of Sindh
+ through which the demand of Rs. 532,485 thousand has been secured meanwhile the Company has paid Rs. 300,000 thousand
+ as demand under protest.
+ The Company had also ﬁled rectiﬁcation application for adjustment of minimum tax carried forward from tax year 2022 Rs.
+ 834,438 thousand which has been rejected by the concerned o icer through order dated May 15, 2024. The Company has ﬁled
+ an appeal with the ATIR for the disallowance of the adjustment of the minimum tax carried forward. However, the appeal was
+ later withdrawn vide order ITA 1022 /KB/2024 dated November 12, 2025 for the reason that the beneﬁt of minimum tax carried
+ forward of tax year 2022 has been allowed in tax year 2024.
+ Subsequent to the year end, on January 28, 2026, the DCIR, issued recovery notice to the Company in respect of outstanding
+ demand related to super tax amounting to Rs. 421,187 thousand which was paid by the Company under protest following the
+ decision of Federal Constitutional Court on January 27, 2026 related to super tax.
+25.1.2.8 During the year, the DCIR passed an order dated November 27, 2025 for monitoring of taxes for tax year 2021 in which the
+ Company was assessed to be in default for not deducting and paying withholding taxes on on-invoice discounts and third party
+ cost of salaries, wages and beneﬁts, including default surcharge collectively amounting to Rs. 1,001,008 thousand. The
+ Company ﬁled an appeal before CIR (A) against the order of the DCIR and paid the demand of 10% to obtain stay under section
+ 140 of the Income tax Ordinance, 2001 against any recovery measures.
+25.1.2.9 The Company based on the merits of the aforementioned matters (note 25.1.2.1 to note 25.1.2.8) and as per the advice of its tax
+ consultant and legal advisors, expects a favourable outcome on these matters and accordingly, no provision has been made in
+ this respect in these ﬁnancial statements.
+25.1.3 Sales tax, Federal Excise Duty (FED) and Custom duty
+25.1.3.1 In 2011, the tax authorities after conducting post refund audit for the period September and October 2008 raised sales tax and
+ FED demands respectively amounting to Rs. 150,657 thousand and Rs. 173,799 thousand including penalty. These demands
+ primarily arose on account of non-charging of sales tax on supply of jet fuel to various airlines.
+ In 2012, the tax authorities adjusted sales tax demand of Rs. 173,799 thousand pertaining to September 2008 against sales tax
+ refundable. The Company in response to the aforementioned orders ﬁled appeals and sought stay against the demands with the
+ CIR (A), ATIR and High Court of Sindh. The appeals for September and October 2008 relating to non-charging of sales tax on
+ supply of jet fuel were decided in favour of the Company by the ATIR. However, the tax department ﬁled a reference application
+ before the High Court of Sindh which is still pending.
+ Additionally, in 2012, the tax authorities conducted sales tax and FED audit for period July 2009 to December 2009 and raised
+ additional sales tax and FED demands amounting to Rs. 89,324 thousand. The demand primarily arose on account of levying
+ FED on license fee, technical service fee and trademarks and manifestation fee. The Company ﬁled appeals before CIR (A)
+ against the demand.
+ In 2013, CIR (A) decid
+----
+2025 2024
+----------------------------------------------------------------------------------------------------------------------------------------------------------------(Rupees
+ Note in '000)--------------------------------------
+
+ 25.1.4 Claims not acknowledged as debt 3,856,600 4,458,476
+
+ 25.2 Commitments
+
+ Commitments for capital expenditure 3,075,441 2,389,684
+
+ Outstanding letters of credit 25.2.1 29,960,888 21,545,519
+
+ Outstanding bank guarantees 25.2.1 3,136,902 3,176,304
+
+ Outstanding bank contracts 588,186 334,585
+
+ Post-dated cheques 25.2.2 62,894,899 44,960,267
+
+ 25.2.1 Total facilities for letters of credit amount to Rs.63,024,491 thousand (2024: Rs.63,249,250 thousand) and for bank guarantees
+ amount to Rs. 30,211,889 thousand (2024: Rs. 5,600,000 thousand).
+
+ 25.2.2 These have been deposited with the Collector of Customs Port Qasim and Karachi Port Trust in accordance with the Customs'
+ Act, 1969 as an indemnity to adequately discharge the liability for the duties and taxes leviable on imports, as required under
+ the Finance Act, 2005. The maturity dates of these cheques extend to June 13, 2026.
+
+ 25.2.3 Commitments include the following from associated companies:
+ 2025 2024
+----------------------------------------------------------------------------------------------------------------------------------------------------------------(Rupees
+ Note in '000)--------------------------------------
+
+ Standard Chartered Bank (Pakistan) Limited
+
+ Outstanding letters of credit 635,848 2,065,194
+
+ Total facilities for letter of credits 9,524,491 9,749,250
+
+ Outstanding bank guarantees 2,355,506 2,446,775
+
+ Total facilities for bank guarantees 3,000,000 3,000,000
+
+ Outstanding bank contracts 4,185 334,585
+
+ Bank Alfalah Limited
+
+ Outstanding letters of credit 7,217,188 5,039,708
+
+ Total facilities for letter of credits 15,000,000 15,000,000
+
+ Outstanding bank contracts 421,507 -
+
+ 26 SALES
+
+ Gross sales, inclusive of sales tax 486,364,616 442,814,819
+ Trade discounts (9,325,516) (7,350,405)
+ 26.1 / 26.2 477,039,100 435,464,414
+
+ 26.1 Sales (inclusive of sales tax) from external customers for products of the Company are as follows:
+ 2025 2024
+----------------------------------------------------------------------------------------------------------------------------------------------------------------(Rupees in '000)--------------------------------------
+
+
+ - Petroleum products 477,039,100 435,444,425
+ - Others - 19,989
+ 477,039,100 435,464,414
+
+ 26.2 Includes all contract liabilities as at December 31, 2024, which were realized during the year.
+
+
+
+
+ 127 Annual Report 2025
+----
+30.3 Donations to parties exceeding higher of Rs. 1 million or 10% of total donations are as follows:
+ 2025 2024
+----------------------------------------------------------------------------------------------------------------------------------------------------------------(Rupees
+ Note in '000)--------------------------------------
+
+ National Rural Support Programme 10,877 18,913
+ Shell LiveWIRE Trust 19,656 18,000
+ 30,533 36,913
+ 31 OTHER INCOME
+
+ Income from ﬁnancial instruments
+ Interest on term deposit receipts 235,595 734,849
+ Interest on treasury bills 215,562 86,527
+ Interest on saving accounts 1,286,252 1,299,615
+ Exchange gain - net - 6,155
+ Reversal of provision for impairment on other receivables 15.9 - 1,765,286
+ Liabilities no longer payable written back 31.1 2,133,420 465,891
+ Dividend income on open ended shariah compliant mutual funds 110,049 26,988
+ Reversal of allowance for expected credit losses on trade debts - net 12.4 10,992 37,079
+ 3,991,870 4,422,390
+
+ Income from non-ﬁnancial instruments
+ Gain on disposal of operating assets 50,802 69,369
+ Gain on termination of leases 151,924 35,394
+ Scrap sales 10,823 40,934
+ Reversal of provision for impairment against operating assets - net 4.8 - 73,671
+ Reversal for impairment against capital work-in-progress 4.7.3 11,000 -
+ Reversal of asset retirement obligation 19 8,492 45,609
+ Estimate adjustment for asset retirement obligation - 102,809
+ Estimate adjustment for long-term provision 536,292 -
+ Shell card income 194,305 148,345
+ Others 32,478 60,859
+ 996,116 576,990
+
+ 4,987,986 4,999,380
+
+
+ 31.1 Represents amount in respect of credit notes issued by Shell Petroleum Company Limited, for waiver of amounts payables in
+ respect of various costs.
+ 2025 2024
+----------------------------------------------------------------------------------------------------------------------------------------------------------------(Rupees
+ Note in '000)--------------------------------------
+
+ 32 FINANCE COSTS
+
+ Bank charges 32.1 804,790 1,204,028
+ Accretion expense on asset retirement obligation 19 29,458 33,979
+ Accretion of interest on lease liabilities 21 1,295,263 941,862
+ Accretion expense on long-term payables 22 148,523 27,069
+ Accretion expense on long-term provisions 20 467,970 703,947
+ 2,746,004 2,910,885
+
+
+ 32.1 Includes a fee against bank guarantee provided by Asyad holding group - an associated company amounting to Rs. 28,573
+ thousand (2024: nil).
+
+
+
+
+ Annual Report 2025 130
+----
+36 REMUNERATION OF CHIEF EXECUTIVE, DIRECTORS AND EXECUTIVES
+
+ 2025 2024
+ Chief Directors Executives Chief Directors Executives
+ Executive* Executive
+----------------------------------------------------------------------------------------------------------------------------------(Rupees in '000)--------------------------------------------------------------------
+
+ Short-term beneﬁts
+
+ Directors' fee (note 36.2) - 12,897 - - 19,557 -
+ Managerial remuneration
+ (including bonus) 49,127 16,881 2,659,909 87,812 86,621 2,865,649
+
+ - House rent 6,200 - - 20,046 - -
+ - Fuel 1,092 507 192,542 1,620 1,800 194,838
+
+ Medical expenses 64 20 99,965 1,442 353 67,320
+ 56,483 30,305 2,952,416 110,920 108,331 3,127,807
+ Post-employment
+ beneﬁts
+
+ Company's contribution
+ to pension, gratuity
+ and provident funds 4,447 8,377 266,871 5,875 6,903 229,096
+
+ 60,930 38,682 3,219,287 116,795 115,234 3,356,903
+
+ Number of persons 2 10 398 1 10 376
+
+
+ * includes salary of Mr. Waqar I. Siddiqui who was the Chief Executive of the Company until January 31, 2025.
+
+ 36.1 As at December 31, 2025, the total number of Directors were 11 (2024: 10), excluding Chief Executive.
+
+ 36.2 Aggregate amount charged in these ﬁnancial statements in respect of fee to Non-Executive Directors amounts to Rs. 12,897
+ thousand (2024: Rs. 19,557 thousand).
+
+ 36.3 In addition, the Chief Executive and some of the Executives were also provided with free use of Company maintained work
+ related cars.
+
+ 37 RELATED PARTY TRANSACTIONS
+
+ The related parties of the Company comprise of the Parent Company, companies with common directorship, associate,
+ employees’ retirement funds, directors and key management personnel. All the transactions with related parties are entered
+ into at agreed terms in the normal course of business as approved by the Board of Directors of the Company. Transactions with
+ related parties are as follows:
+ 2025 2024
+----------------------------------------------------------------------------------------------------------------------------------------------------------------(Rupees in '000)--------------------------------------
+
+ Nature of relationship Nature of transactions
+
+ Parent Company Dividend paid 1,352,636 -
+
+ Associate Pipeline charges 927,659 627,790
+
+ Dividend received 1,653,596 1,768,000
+
+ Others 40,928 34,527
+
+
+
+
+ 137 Annual Report 2025
+----
+The Company analyses its interest rate exposure on a regular basis by monitoring existing facilities against prevailing
+ market interest rates and taking into account various other ﬁnancing options available.
+
+ As at reporting date, had interest rates on Company’s borrowings been 1% higher / lower with all other variables held
+ constant, pre-tax proﬁt for the year would have been lower / higher by Rs. 129,272 thousand (2024: Rs. 76,448 thousand).
+
+ iii) Equity price risk
+
+ Price risk represents the risk that the fair value or future cash ﬂows of ﬁnancial instruments will ﬂuctuate because of
+ changes in market prices (other than those arising from currency risk or interest rate risk), whether those changes are
+ caused by factors speciﬁc to the individual ﬁnancial instruments or its issuer or factors a ecting all similar ﬁnancial
+ instruments traded in the market. The Company is not exposed to equity price risk as currently the Company has no
+ investments in listed securities.
+
+ As at reporting date, the Company's investment in Arabian Sea Country Club Limited and investment in mutual funds is
+ measured at fair value. Sensitivity related to this risk is not material to these ﬁnancial statements.
+
+40.2.3 Liquidity risk
+
+ Liquidity risk is the risk that the Company will encounter di iculties in raising funds to meet commitments associated with
+ ﬁnancial instruments.
+
+ Through its treasury function, the Company continually monitors its liquidity position and ensures availability of funds by
+ maintaining ﬂexibility in funding by keeping committed credit lines available.
+
+ The maturity proﬁle of the Company's liabilities based on contractual payments is as follows:
+
+ 2025
+ Interest / Mark-up bearing Non-interest / Non-mark-up bearing Total
+ Maturity Maturity
+ Maturity up Maturity up
+ after one Subtotal after one Subtotal
+ to one year to one year
+ year year
+ --------------------------------------------------- (Ru pees ‘000) ---------------------------------------------------
+
+ Financial liabilities
+
+ Amortized cost
+ Trade and other payables - - - 68,053,200 - 68,053,200 68,053,200
+ Unclaimed dividend - - - 233,628 - 233,628 233,628
+ Unpaid dividend - - - 25,500 - 25,500 25,500
+ Lease liabilities 1,848,211 21,988,637 23,836,848 - - - 23,836,848
+ Long-term payables - 2,064,690 2,064,690 - - - 2,064,690
+ 1,848,211 24,053,327 25,901,538 68,312,328 - 68,312,328 94,213,866
+
+ 2024
+ Interest / Mark-up bearing Non-interest / Non-mark-up bearing Total
+ Maturity Maturity
+ Maturity up after one Subtotal Maturity up after one Subtotal
+ to one year year to one year year
+ -------------------------------------------------- (Ru pees ‘000) --------------------------------------------------
+
+ Financial liabilities
+
+ Amortized cost
+ Trade and other payables - - - 73,001,619 - 73,001,619 73,001,619
+ Unclaimed dividend - - - 269,746 - 269,746 269,746
+ Unpaid dividend - - - 19,053 - 19,053 19,053
+ Lease liabilities 1,258,813 13,865,475 15,124,288 - - - 15,124,288
+ Long-term payables 480,499 2,522,618 3,003,117 - - - 3,003,117
+ 1,739,312 16,388,093 18,127,405 73,290,418 - 73,290,418 91,417,823
+
+
+
+
+ Annual Report 2025 144
+----
+2025 2024
+----------------------------------------------------------------------------------------------------------------------------------------------------------------(Rupees
+ Note in '000)--------------------------------------
+
+ STATEMENT OF FINANCIAL POSITION
+
+ Assets
+ Long-term investments 7 5,976,066 5,975,703
+
+ Short-term investments
+ - Term deposit receipts 16 2,675,828 62,519
+ - Open ended shariah compliant mutual funds 16 - 5,520,241
+
+ Bank balances 6,700,705 1,174
+
+ Liabilities
+ Advance received from customers 2,209,862 1,663,633
+
+ STATEMENT OF PROFIT OR LOSS AND
+ OTHER COMPREHENSIVE INCOME
+ Net sales 468,921,450 427,946,465
+
+ Other income
+ Dividend received from open ended
+ - 31 110,049 26,988
+ shariah compliant mutual funds
+
+ - Interest on term deposit receipts 31 117,127 734,849
+
+ - Interest on saving accounts 31 228,497 1,299,615
+
+ - Share of proﬁt and other comprehensive income from
+ associate - net of tax 7.1 1,945,770 2,374,763
+ - Exchange gain - net 31 - 6,155
+
+ - Scrap sales 31 10,823 40,934
+
+ - Shell card income 31 194,305 148,345
+
+ Relationship with Shariah–compliant ﬁnancial institutions
+
+ The Company has relationships with banks, having Islamic window of operations, in respect of bank balances / instruments
+ amounting to Rs. 6,700,705 thousand (2024: Rs 1,174 thousand). The Company also has relationships with Shariah compliant
+ ﬁnancial institutions, Asset Management Companies (AMCs), in respect of investment in mutual funds amounting to Rs. nil
+ thousand (2024: Rs. 5,520,241 thousand).
+ 2025 2024
+----------------------------------------------------------------------------------------------------------------------------------------------------------------(Rupees in '000)--------------------------------------
+
+ 44 CAPACITY AND ACTUAL PERFORMANCE
+
+ Available capacity 94,870 94,870
+
+ Actual production 56,343 51,947
+
+
+ The above pertains to lubricant manufacturing plant of the Company and the production is carried out as per sales demand.
+
+ 2025 2024
+----------------------------------------------------------------------------------------------------------------------------------------------------------------(Rupees in '000)--------------------------------------
+
+ 45 NUMBER OF EMPLOYEES
+
+ Total employees as at year end 409 373
+
+ Average number of employees during the year 398 374
+
+
+
+
+ Annual Report 2025 146
+----
+Pattern of
+Shareholding
+For the year ended December 31, 2025
+ Number of Number of
+Shareholders' Category Shareholders Shares Held Percentage
+
+Associated Companies, Undertakings and Related Parties
+(name wise details)
+WAFI ENERGY HOLDING LIMITED 2 187,866,141 87.78
+
+
+NIT AND ICP
+National Bank of Pakistan 1 102 0.00
+
+Mutual Funds (name wise details)
+CDC - TRUSTEE MCB PAKISTAN STOCK MARKET FUND 1 570,000 0.27
+TRI-STAR MUTUAL FUND LIMITED 1 316 0.00
+CDC - TRUSTEE NBP ISLAMIC ENERGY FUND 1 428,459 0.20
+CDC - TRUSTEE MEEZAN ENERGY FUND 1 827,385 0.39
+
+
+Directors
+Za ar A. Khan 1 200 0.00
+Badaruddin F. Vellani 1 390 0.00
+Imran R. Ibrahim 1 140,886 0.07
+Parvez Ghias 1 100 0.00
+Amir R. Paracha 1 162 0.00
+
+Directors' spouses
+Mrs. Ayesha Zeba Gias 1 100 0.00
+ w/o Mr. Parvez Ghias
+
+Mrs. Samina Ibrahim 1 387,854 0.18
+ w/o Mr. Imran R Ibrahim
+
+Mrs. Fatima Vellani 1 26,694
+ w/o Mr. Badaruddin F. Vellani
+
+
+Executives 4 1,952 0.00
+
+Public Sector Companies and Corporations - - -
+
+Banks, Development Finance Institutions, Non-Banking 17 1,762,325 0.82
+Finance Institutions, Insurance Companies, Takaful,
+Modaraba and Pension Funds
+
+General Public
+a. Local 6,639 14,769,296 6.90
+b. Foreign 2 1,288 0.00
+
+Others 92 7,241,012 3.38
+ 6,769 214,024,662 100.00
+
+Shareholders Holding ﬁve percent or more Voting Rights in the
+Listed Company (name wise details)
+WAFI ENERGY HOLDING LIMITED 1 187,866,141 87.78
+
+
+ Annual Report 2025 150

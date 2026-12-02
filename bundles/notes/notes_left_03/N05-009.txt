@@ -1,0 +1,412 @@
+Label: N05-009
+Company: EFU General Insurance Limited
+Report year (YEAR): 2025
+
+Unconsolidated
+ Financial
+ Statements
+
+
+Unconsolidated Statement of Financial Position Unconsolidated Profit and Loss Account
+As at 31 December 2025 For the year ended 31 December 2025
+
+ 31 December 31 December 01 January Note 2025 2024
+ Note 2025 2024 2024 -------------- (Rupees in '000) --------------
+ (Restated) (Restated)
+ ----------------------------(Rupees in ‘000)-------------------------
+Assets Net insurance premium 23 14,509,416 14,552,144
+Property and equipment 5 3,914,724 3,669,772 3,485,818
+Intangible assets 6 - - - Net insurance claims 24 (6,030,532) (5,817,434)
+Investment properties 7 3,737,181 3,462,112 3,191,970
+Investment in subsidiary 8 7,612,613 8,120,149 9,132,138 Net commission and other acquisition costs 25 (2,596,575) (2,569,332)
+Investments Insurance claims and acquisition expenses (8,627,107) (8,386,766)
+ Equity securities 9 17,351,863 8,603,348 3,565,490 Management expenses 26 (3,695,022) (3,747,366)
+ Debt securities 10 8,976,422 14,483,919 12,982,564 Underwriting results 2,187,287 2,418,012
+ Term deposits 11 719,916 665,734 896,684
+ Investment income 27 5,356,779 2,254,619
+Loans and other receivables 12 1,490,729 920,669 441,912
+Insurance / reinsurance receivables 13 6,762,856 7,634,503 8,629,907 Rental income 28 138,738 128,901
+Reinsurance recoveries against outstanding claims 24 8,040,266 8,596,247 7,009,843 Other income 29 405,799 584,456
+Salvage recoveries accrued 115,305 92,600 99,276 Change in fair value of investment properties 7 269,247 269,721
+Deferred commission expense 25 1,483,625 1,510,828 1,491,266 Other expenses 30 (277,108) (210,148)
+Retirement benefit - pension 18 5,953 1,680 88,193
+ 5,893,455 3,027,549
+Prepayments 14 13,025,399 10,715,960 12,525,940
+Cash and bank 15 2,116,840 1,717,797 2,286,861 Results of operating activities 8,080,742 5,445,561
+ 75,353,692 70,195,318 65,827,862 Finance cost (15,993) (17,985)
+Total assets of window general takaful operations 3.26 10,272,566 8,171,782 6,785,688 Profit from window takaful operations - Operator's Fund 31 608,722 654,501
+Total assets 85,626,258 78,367,100 72,613,550 Profit before tax 8,673,471 6,082,077
+ Taxation 32
+Equity and Liabilities
+ Current (3,592,573) (2,688,745)
+Capital and reserves attributable to Company's equity holders Deferred 217,606 317,796
+Ordinary share capital 16 2,000,000 2,000,000 2,000,000 (3,374,967) (2,370,949)
+Reserves 17 20,138,685 18,964,631 15,674,047
+Unappropriated profit 17 5,251,713 3,205,197 2,733,704 Profit after tax 5,298,504 3,711,128
+Total equity 27,390,398 24,169,828 20,407,751
+
+Surplus on revaluation of property and equipment - net 5.3 1,366,641 1,268,014 1,139,550
+ Earnings (after tax) per share - Rupees 33 26.49 18.56
+Liabilities
+Underwriting provisions
+ Outstanding claims including IBNR 24 12,545,548 13,029,997 10,774,706
+ Unearned premium reserve 23 20,673,685 18,315,194 19,546,386 The annexed notes 1 to 45 form an integral part of these unconsolidated financial statements.
+ Unearned reinsurance commission 25 348,688 329,486 302,821
+Retirement benefit - gratuity 18 118,992 80,936 44,238
+Deferred taxation 19 1,359,217 1,426,822 360,812
+Premium received in advance 257,280 182,957 167,683
+Insurance / reinsurance payables 20 7,114,753 7,830,481 9,472,269
+Other creditors and accruals 21 5,113,253 4,622,888 3,804,028
+Taxation - provision less payments 849,356 362,981 817,640
+Total liabilities 48,380,772 46,181,742 45,290,583
+ 77,137,811 71,619,584 66,837,884
+Total liabilities and fund of window general takaful operations 3.26 8,488,447 6,747,516 5,775,666
+Total equity and liabilities 85,626,258 78,367,100 72,613,550
+Contingencies and commitments 22
+
+The annexed notes 1 to 45 form an integral part of these unconsolidated financial statements.
+
+ TAHER G. SACHAK HASANALI ABDULLAH NAJMUL HODA KHAN KAMRAN ARSHAD INAM SAIFUDDIN N. ZOOMKAWALA TAHER G. SACHAK HASANALI ABDULLAH NAJMUL HODA KHAN KAMRAN ARSHAD INAM SAIFUDDIN N. ZOOMKAWALA
+ Director Director Chief Financial Officer Managing Director & Chairman Director Director Chief Financial Officer Managing Director & Chairman
+ Chief Executive Officer Chief Executive Officer
+
+
+ 270
+ EFU GENERAL INSURANCE LTD
+ Karachi 03 March 2026 Karachi 03 March 2026
+ 271
+ ANNUAL REPORT 2025
+----
+Unconsolidated
+ Financial
+ Statements
+
+
+ 2024 Note 2025 2024
+ Recognized in Recognized in --------------- (Rupees in '000) ---------------
+ Balance as at Balance as at
+ profit and loss other compre- 21 OTHER CREDITORS AND ACCRUALS
+ 01 January 31 December
+ account hensive income
+ --------------------------------- (Rupees in ‘000) ---------------------------------- Security deposits against bond insurance 21.1 2,043,068 1,311,076
+ Agent commission payable 714,168 784,477
+ Deductible temporary difference
+ Impairment of available-for-sale equity securities 1,998,895 411,547 - 2,410,442 Unclaimed dividends 595,564 547,760
+ Defined benefit plan 24,111 - 54,302 78,413 Sales tax payable 581,294 647,064
+ Impairment of TFCs 15,848 - - 15,848 Accrued expenses 503,443 516,433
+ Right-of-use assets 6,895 2,448 - 9,343 Workers' welfare fund 450,196 277,873
+ Premium due but unpaid 413 5,391 - 5,804 Lease liabilities 21.2 94,803 118,784
+ 2,046,162 419,386 54,302 2,519,850 Unearned rentals 90,001 98,205
+ (Taxable) temporary difference Others 30,049 302,683
+ Unrealized gain on available-for-sale investments (370,298) - (1,352,102) (1,722,400) Federal insurance fee payable 10,667 18,533
+ Fair value of investment properties (1,152,437) (105,191) - (1,257,628)
+ 5,113,253 4,622,888
+ Revaluation of property and equipment (728,563) 6,284 (88,417) (810,696)
+ Effect of translation of foreign branch (86,826) - 2,530 (84,296)
+ 21.1 This represents margin deposit on account of performance and other bond policies issued by the Company.
+ Accelerated tax depreciation (68,850) (2,318) - (71,168)
+ Unrealized gain on investments at held-for-trading - (484) - (484)
+ (2,406,974) (101,709) (1,437,989) (3,946,672) 2025 2024
+ Net deferred tax (liability) / assets (360,812) 317,677 (1,383,687) (1,426,822) --------------- (Rupees in '000) ---------------
+ 21.2 Lease liability
+20 INSURANCE / REINSURANCE PAYABLES 2025 2024 Current 48,320 51,236
+ --------------- (Rupees in '000) --------------- Non-current 46,483 67,548
+ 94,803 118,784
+ Reinsurance companies 6,649,608 7,290,100
+ Coinsurance companies 465,145 540,381 2025 2024
+ 7,114,753 7,830,481 Financial Financial
+ Minimum Minimum
+ charges for Principal charges for Principal
+ lease lease
+ future outstanding future outstanding
+ The Company has coinsurance and reinsurance arrangements with various insurance and a domestic reinsurance Payments
+ periods
+ Payments
+ periods
+ company. Under the above arrangements, the receivable and payable balances originate mainly due to premiums ------------------------------------------------------(Rupees in ‘000)-------------------------------------------------
+ collected or claims settled by the lead insurer on behalf of other co-insurers, and in case of reinsurance, the premium
+ ceded to and claims recoverable from the reinsurer under the respective contracts. As per the prevailing industry Not later than one year 50,899 2,579 48,320 65,811 14,575 51,236
+ practices, settlements of balances under coinsurance arrangements are done between the respective insurance Later than one year and not later than
+ companies in normal course of business. The Company believes that the current balances of coinsurers and reinsurer five years 41,971 9,704 32,267 68,907 18,213 50,694
+ reflected in the records of the Company are based on the underlying contracts and transactions supported by Over five years 33,023 18,807 14,216 27,711 10,857 16,854
+ appropriate evidence. In this regard, the Company exchanged balance information with various coinsurers based on 125,893 31,090 94,803 162,429 43,645 118,784
+ significance of the balances and the reinsurers. This information corroborates the balance position of the Company
+ in all material respects. 22 CONTINGENCIES AND COMMITMENTS 
+ 
+ 22.1 The income tax assessment of the Company has been finalized up to the tax year 2025. 
+ 
+ 22.1.1 The income tax department made an assessment order for the assessment years 1999 - 2000 and 2000 - 2001 by
+ adding back provisions for the bonus to staff, provision for gratuity and excess management expenses. The Company
+ had filed appeals before the Commissioner, of Inland Revenue (Appeals). The appeals have been decided in the favor
+ of the income tax department. The Company has filed appeals before the Income Tax Appellate Tribunal (ITAT). If the
+ appeals are decided against the Company a tax liability of Rs. 13 million would arise. 
+ 
+
+
+
+
+ 308
+ EFU GENERAL INSURANCE LTD
+ 309
+ ANNUAL REPORT 2025
+----
+Unconsolidated
+ Financial
+ Statements
+
+
+22.1.2 The Income Tax Department (Audit) made an assessment order for the assessment year 2002 - 2003 by adding 22.1.9 Following the 18th Amendment to the Constitution, the Governments of Sindh, Punjab, and Balochistan introduced
+ certain items. The Company had filed an appeal before the Commissioner of Income Tax (Appeals). The appeal was the Workers Welfare Fund (WWF) levy through the Sindh WWF Act, 2014, the Punjab Workers Welfare Fund Act, 2019,
+ decided in favor of the Company. The Department had filed an appeal before the Income Tax Appellate Tribunal (ITAT) and the Balochistan Workers Welfare Fund Act, 2022. Notably, the Sindh WWF Act, 2014, was further amended in
+ and the same has been decided in the favor of the Company. The Department has filed an appeal before the High 2022 to encompass entities under the Shops Act. As a result of this amendment, insurance companies, which were
+ Court of Sindh against the order of the Income Tax Appellate Tribunal (ITAT) in respect of the estimated liability of previously exempt, are now required to contribute to the WWF under the provisions of the Sindh WWF Act. 
+ claims, excess perquisites and retrocession commission. If the appeal is decided against the Company a tax liability 
+ of Rs. 76 million would arise. 22.1.10 The Sindh Revenue Board (SRB) issued a notice to the Company, demanding WWF contributions for the years 2022
+ and 2023. The Company challenged this notice before the Honorable High Court of Sindh, contending that it operates
+22.1.3 The Commissioner of Inland Revenue (Audit) amended the tax assessment of the Company for the tax year 2005 as a trans-provincial entity across multiple provinces, and therefore, the Act cannot be applied to such companies.
+ to 2007 by disallowing prorated expenses. The Company had filed appeals before the Commissioner of Income Tax As a result, the Court issued an order restraining the SRB from collecting or recovering the WWF in Sindh, subject
+ (Appeals). The appeals were decided in favor of the Company. The Department then filed appeals before the Income to the submission of the disputed amount, as stated in the notice, via Pay Order to the Nazir of the Court. The Court
+ Tax Appellate Tribunal (ITAT). The Income Tax Appellate Tribunal (ITAT) passed an order in favor of the Company. further directed that once this amount is deposited, the SRB must maintain the status quo. In compliance with the
+ The Department then filed a reference before the High Court of Sindh. The High Court of Sindh maintained the Court’s order, the Company has submitted a Pay Order amounting to Rs. 215 million. 
+ decision of the Income Tax Appellate Tribunal (ITAT). The Department has filed appeals before the Supreme Court
+ of Pakistan against the decision of the High Court of Sindh in respect of proration of expenses and if the appeals 22.1.11 In 2014, 2015, 2016, 2017 and 2018, Searle Company Limited issued bonus shares (453,612, 312,993, 664,632,
+ are decided against the Company, a tax liability of Rs. 37 million would arise. 472,284 and 443,697 shares, respectively) after withholding 5 percent of bonus shares (22,680, 15,650, 34,981, 24,857
+ and 21,360 shares respectively). In this regard, a constitutional petition had been filed by the Company in the High
+ Court of Sindh challenging the applicability of withholding tax provision on bonus shares received by the Company.
+22.1.4 The Commissioner Inland Revenue (Audit) amended the tax assessment of the Company for the tax year 2008 by
+ The High Court of Sindh decided the case against the Company. Subsequently, the Company filed an appeal with a
+ adding capital gain on investments, depreciation on leased assets, admissible expenses, reinsurance premium ceded,
+ larger bench of the High Court of Sindh and in response; the Sindh High Court has suspended the earlier judgment
+ provision for leave encashment, amortization of premium relative to par and provision for outstanding claims (IBNR).
+ until the next date of hearing, which has not yet been decided. Consequently, the Company has not paid / provided an
+ The Company filed an appeal before the Commission of Income Tax (Appeals) against the order of the Income Tax
+ amount of Rs. 37 million being withholding tax on bonus shares. 
+ Commissioner (Audit). The Appeal was decided in favor of the Company except addition made on account of the 
+ reinsurance premium ceded. The Company had filed an appeal before the Income Tax Appellate Tribunal (ITAT) 22.1.12 The Sindh Revenue Board has issued SCNs under section 23 (1) of the Sindh Sales Tax on Services Act 2011 in
+ against the decision of the Income Tax Commissioner (Appeals) for maintaining the decision of the Income Tax respect of sales tax on reinsurance services, from July 2011 to December 2015, acquired from foreign reinsurers. The
+ Commissioner (Audit) with respect to confirming the addition made on account of reinsurance premium ceded. The Sindh High Court ruled in favour of the department in January 2025, but the Company, together with other insurers,
+ Income Tax Appellate Tribunal (ITAT) decided the case in favor of the Company. The Department had filed an appeal has appealed the decision to the Supreme Court of Pakistan. The matter has since been transferred to the Federal
+ in the Income Tax Appellate Tribunal (ITAT) against the decision of the Income Tax Commissioner (Appeals) for the Constitutional Court under CPLA No. 1040 of 2025. Legal advisors have confirmed that the Company has a strong
+ deletion of Capital Gain on Investments, provision for Leave Encashment, and Depreciation on Leased Asset. The arguable case with a likelihood of a favourable outcome, and therefore no provision has been recorded in the financial
+ Income Tax Appellate Tribunal (ITAT) decided the case in favor of the Company. The Department has filed appeals statements at this stage.
+ before the High Court of Sindh against the decision of the Income Tax Appellate Tr
+----
+Consolidated
+ Financial
+ Statements
+
+
+Statement of Financial Position CONSOLIDATED PROFIT AND LOSS ACCOUNT
+As at 31 December 2025 For the year ended 31 December 2025
+ 31 December 31 December 01 January
+ Note 2025 2024
+ Note 2025 2024 2024
+ (Restated) (Restated) (Restated)
+ -------------------------- (Rupees in '000) -------------------------- -------------- (Rupees in ‘000) --------------
+Assets
+Property and equipment 5 10,572,513 9,882,972 9,666,189 Net insurance premium 25 67,013,975 54,012,884
+Intangible assets including goodwill 6 2,508,741 3,556,100 5,598,587
+Investment properties 7 3,737,181 3,462,112 3,191,970
+Investment in associate 8 152,349 - - Net insurance claim expenses 26 (55,115,961) (46,941,753)
+Investments Net commission and other acquisition cost 27 (13,753,678) (10,362,006)
+ Equity securities 9 85,226,773 52,374,558 25,880,151 Insurance claims and acquisition expenses (68,869,639) (57,303,759)
+ Debt securities 10 200,151,592 206,603,076 175,305,523 Management expenses 28 (8,574,227) (8,408,536)
+ Term deposits 11 4,086,645 1,013,163 8,405,112
+ Underwriting results (10,429,891) (11,699,411)
+ Open-ended mutual funds 12 14,285,039 6,683,483 2,718,416
+Loans and other receivables 13 7,342,765 5,291,518 4,953,865 Investment income 29 34,016,099 41,322,778
+Insurance / reinsurance receivables 14 9,847,378 9,025,969 9,691,208 Net realized fair value gains on financial assets 30 1,714,808 1,611,232
+Reinsurance recoveries against outstanding claims 26 8,040,266 8,596,247 7,009,843 Net fair value gains on financial assets at fair value 31 20,398,026 21,106,155
+Salvage recoveries accrued 115,305 92,600 99,276 Net change in insurance liabilities (34,150,965) (43,082,651)
+Deferred commission expense 27 1,483,625 1,510,828 1,491,266
+ Rental income 32 138,738 128,901
+Retirement benefit 20 5,953 1,680 88,193
+Taxation - payments less provision 1,091,946 794,827 335,088 Other income 33 534,243 897,337
+Prepayments 15 13,172,413 10,864,107 12,663,930 Change in fair value of investment properties 7 269,247 269,721
+Cash and bank 16 7,985,510 7,387,415 7,341,653 Impairment of goodwill 6.1.1 (886,065) (1,689,850)
+ 369,805,994 327,140,655 274,440,270 Other expenses 34 (419,728) (368,101)
+Total assets of window general takaful operations 10,272,566 8,171,782 6,785,688
+ 21,614,403 20,195,522
+Total assets 380,078,560 335,312,437 281,225,958
+ Results of operating activities 11,184,512 8,496,111
+Equity and liabilities Finance cost (156,965) (92,180)
+ Share of profit of associate 8 2,349 -
+Ordinary share capital 17.2 2,000,000 2,000,000 2,000,000
+Reserves 17.3 19,944,850 18,975,730 15,625,981 Profit from window general takaful operations - Operator's fund 35 608,722 654,501
+Unappropriated profit 17.3 4,363,214 1,962,523 1,424,395 Profit before tax 11,638,618 9,058,432
+Equity attributable to equity holders of the Parent 26,308,064 22,938,253 19,050,376
+Non-controlling interest 39 6,029,685 5,677,325 4,327,868 Taxation 36 (4,800,443) (3,844,995)
+Total equity 32,337,749 28,615,578 23,378,244 Profit after tax 6,838,175 5,213,437
+Surplus on revaluation of property and equipment 18 2,487,310 2,333,439 2,266,140
+
+Liabilities Profit attributable to:
+Insurance liabilities - life insurance business 19 277,695,035 242,256,860 196,524,888 Equity holders of the Parent 5,648,061 3,781,449
+Underwriting provisions - general insurance business Non-controlling interest 39.2 1,190,114 1,431,988
+ Outstanding claims including IBNR 26 12,545,548 13,029,997 10,774,706
+ 6,838,175 5,213,437
+ Unearned premium reserves 25 20,673,685 18,315,194 19,546,386
+ Unearned reinsurance commission 27 348,688 329,486 302,821
+Retirement benefit obligations 20 118,992 80,936 44,238 Earnings per share - Rupees 37 28.24 18.91
+Deferred taxation 21 4,940,644 4,935,999 3,983,524
+Premium received in advance 2,632,355 2,355,594 1,940,090
+ The annexed notes from 1 to 51 form an integral part of these consolidated financial statements.
+Insurance / reinsurance payables 22 7,640,394 8,022,899 9,674,489
+Other creditors and accruals 23 10,169,713 8,288,939 7,014,766
+ 59,070,019 55,359,044 53,281,020
+Total liabilities 336,765,054 297,615,904 249,805,908
+ 371,590,113 328,564,921 275,450,292
+Total liabilities of window general takaful operations 8,488,447 6,747,516 5,775,666
+Total equity and liabilities 380,078,560 335,312,437 281,225,958
+Contingencies and commitments 24
+
+The annexed notes from 1 to 51 form an integral part of these consolidated financial statements.
+ TAHER G. SACHAK HASANALI ABDULLAH NAJMUL HODA KHAN KAMRAN ARSHAD INAM SAIFUDDIN N. ZOOMKAWALA TAHER G. SACHAK HASANALI ABDULLAH NAJMUL HODA KHAN KAMRAN ARSHAD INAM SAIFUDDIN N. ZOOMKAWALA
+ Director Director Chief Financial Officer Managing Director & Chairman Director Director Chief Financial Officer Managing Director & Chairman
+
+
+ 352 353
+ Chief Executive Officer Chief Executive Officer
+ Karachi 03 March 2026 Karachi 03 March 2026
+
+ EFU GENERAL INSURANCE LTD ANNUAL REPORT 2025
+----
+Financial
+Statements
+ WTO
+
+
+ Operator’s Fund Participants’ Takaful Fund 20 TAKAFUL BENEFITS / CLAIMS EXPENSE 2025 2024
+15 REVALUATION RESERVE 2025 2024 2025 2024 -------------- (Rupees in ‘000) --------------
+ ---------------------- (Rupees in ‘000)- ----------------------
+ Benefits / claims paid 1,839,584 1,293,708
+ Debt securities (6,995) 11,648 (7,341) 30,957 Less: Outstanding benefits / claims including IBNR - opening (1,103,705) (1,328,717)
+ Related deferred tax 2,728 (4,543) - - Add: Outstanding benefits / claims including IBNR - closing 1,125,191 1,103,705
+ (4,267) 7,105 (7,341) 30,957 Claims expense 1,861,070 1,068,696
+ Less:
+ Retakaful and other recoveries received 745,838 431,334
+16 OTHER CREDITORS AND ACCRUALS
+ Less: Retakaful and other recoveries in
+ respect of outstanding claims - opening (665,806) (826,919)
+ Agent commission payable 195,541 133,212 - -
+ Add: Retakaful and other recoveries in
+ Workers' welfare fund 47,898 35,475 - -
+ respect of outstanding claims - closing 534,064 665,806
+ Accrued expenses 15,142 15,032 - -
+ Retakaful and other recoveries revenue 614,096 270,221
+ Sales tax payable 1,893 2,643 48,734 34,340
+ Retirement benefit obligations 639 486 - - 1,246,974 798,475
+ Other creditors 310 337 9,772 17,012
+ Federal insurance fee payable - - 5,031 2,697 20.1 Benefit / claim development
+ 261,423 187,185 63,537 54,049 
+ The Operator maintains adequate reserves in respect of its takaful business in order to protect against adverse future
+17 CONTINGENCIES AND COMMITMENTS claims experience and developments. The uncertainties about the amount and timing of claim payments are normally
+ resolved within one year. The following table shows the development of the claims over a period of time. All amounts
+ There are no contingencies and commitments as at 31 December 2025 (2024: Nil). are presented in gross numbers before retakaful.
+
+18 NET CONTRIBUTION REVENUE 2025 2024 2021 and
+ 2025
+ Accident year 2022 2023 2024 (Including Total
+ -------------- (Rupees in ‘000) -------------- prior
+ IBNR)
+ ------------------------------------------------- (Rupees in ‘000) -------------------------------------------------
+ Written gross contribution 4,417,946 3,358,201
+ Estimate of ultimate claims costs:
+ Less: Wakala fee (1,574,277) (1,199,497)
+ Contribution net of wakala fee – At end of accident year 4,370,742 1,426,815 2,182,795 1,412,689 2,103,704 11,496,745
+ 2,843,669 2,158,704
+ Add: Unearned contribution reserve - opening 1,072,185 931,169 – One year later 4,328,833 1,251,078 1,986,116 1,144,629 - 8,710,656
+
+ Less: Unearned contribution reserve - closing (1,555,329) (1,072,185) – Two years later 4,305,910 1,380,161 1,818,143 - - 7,504,214
+ Contribution earned 2,360,525 2,017,688 – Three years later 4,291,922 1,407,560 - - - 5,699,482
+ – Four years later 4,232,678 - - - - 4,232,678
+ Less: Current estimate of cumulative claims 4,232,678 1,407,560 1,818,143 1,144,629 2,103,704 10,706,714
+ Retakaful contribution ceded 1,880,576 1,398,093 Cumulative payments to date (4,231,158) (1,393,062) (1,721,886) (1,067,278) (1,168,139) (9,581,523)
+ Add: Prepaid retakaful contribution - opening 624,597 530,772 1,520 14,498 96,257 77,351 935,565 1,125,191
+ Liability recognized in statement of financial position
+ Less: Prepaid retakaful contribution - closing (925,789) (624,597)
+ Retakaful expense 1,579,384 1,304,268 20.2 The provision for IBNR on the basis of actuarial valuation carried out as at 31 December 2025 amounted to Rs. 55.46
+ 781,141 713,420 million (2024: Rs. 57.84 million).
+
+19 RETAKAFUL REBATE EARNED 21 COMMISSION EXPENSE 2025 2024
+ -------------- (Rupees in ‘000) --------------
+ Retakaful rebate / commission received 341,831 270,108
+ Add: Unearned retakaful rebate / commission - opening 120,740 104,374 Commission paid or payable 436,866 379,764
+ Less: Unearned retakaful rebate / commission - closing (170,288) (120,740) Add: Deferred commission expense - opening 188,109 163,567
+ 292,283 253,742 Less: Deferred commission expense - closing (240,135) (188,109)
+ 384,840 355,222
+
+
+
+
+ 478
+ EFU GENERAL INSURANCE LTD ANNUAL REPORT 2025
+ 479
+----
+Additional
+Information
+
+
+
+
+PATTERN OF SHAREHOLDING GLOSSARY
+As at December 31, 2025
+ • Authorised Share Capital - The maximum value of share that a Company can issue.
+ • Bonus Shares - Free shares given to current shareholders out of proﬁt.
+ NUMBER OF SHARES
+ CATEGORIES OF SHAREHOLDERS PERCENTAGE • Book Value - The value of an asset as entered in a company's books.
+ SHAREHOLDERS HELD
+ • Capital Expenditure - The cost of long-term improvements and ﬁxed assets.
+ • Capital Gain - Portion of the total gain recognised on the sale of investments.
+ Associated Companies, Undertakings and Related Parties
+ • Claims - The amount payable under a contract of insurance arising from occurrence of an insured event.
+ Jahangir Siddiqui & Co. Ltd. 42,191,152 • Claims Incurred - The aggregate of all claims paid during the accounting period together with attributable
+ JS Bank Limited 5,455,675 claims handling expenses, where appropriate, adjusted by the gross claims reserve at the beginning and
+ JS Infocom Limited 679,200 end of the accounting period.
+ Jahangir Siddiqui & Sons Limited 97,900 • Commission - Remuneration to an intermediary for services such as selling and servicing an insurer’s
+ Jahangir Siddiqui Securities Services Limited 200,987 products.
+ JS Lands (Private) Limited 895,800
+ Energy Infrastructure Holding (Private) Limited 15,086,619 • Contribution - The amount payable by a Participant to the Participants’ Takaful Fund under a Takaful
+ Trustee - Future Trust 7,577,361 Contract for the purpose of mutual protection and assistance.
+ Future Trust 146,435 • Corporate Social Responsibility - Is a process with the aim to embrace responsibility for the company's
+ The Aga Khan University Foundation 162,162 actions and encourage a positive impact through its activities on the environment, consumers, employees,
+ Trustees EFU General Insurance Limited, Staff Provident Fund 252,851 communities, and all other members of the public who may also be considered as stakeholders.
+ Trustees EFU General Ins. Limited, Ofﬁcer's Pension Fund 68,101
+ Trustees EFU General Insurance Limited, Employees Gratuity Fund 128,456 • Deferred Commission - Expenses which vary with and are primarily related to the acquisition of new
+ Trustees EFU Life Assurance Limited, Employees Provident Fund 733 insurance contracts and renewal of existing contracts, which are deferred as they relate to a period of risk
+ Trustees EFU Health Insurance, Employees Provident Fund 44,800 subsequent to the Balance Sheet date.
+ 15 72,988,232 36.49 • Deferred Tax - An accounting concept (also known as future income taxes), meaning a future tax liability or
+ asset in respect of taxable temporary differences.
+ Directors, CEO & their Spouse and Minor Children
+ • Deﬁned Beneﬁt Plans - Are post-employment beneﬁt plans.
+ Saifuddin N. Zoomkawala 316,800 • Depreciation - Is the systematic allocation of the cost of an asset over its useful life.
+ Hasanali Abdullah 374,958 • Doubtful Debts - Is a debt where circumstances have rendered its ultimate recovery uncertain.
+ Taher G. Sachak 14,046 • Earnings per Share - Amounts of after tax proﬁt or loss attributable to ordinary shareholders of the entity.
+ Saad Bhimjee 1,000,842 • Equity Method - Method of accounting whereby the investment is initially recognized at cost and adjusted
+ Asad Nasir 500
+ Tanveer Sultan Moledina 396,181 periodically for the post-acquisition change in the investor's share of net assets of the investee.
+ Yasmin Hyder 100,000 • Exchange Gain / (Loss) - Difference resulting from translating a given number of units of one currency into
+ Kamran Arshad Inam 2,500 another currency at different exchange rates.
+ Lulua Saifuddin Zoomkawala 792,000 • Facultative Reinsurance - The reinsurer assumes a share of selected individual risks. The primary insurer
+ 9 2,997,827 1.50 can offer an individual risk in reinsurance, which the reinsurer accepts on a case by case basis.
+ NIT and ICP - - - • Fair Value - The amount for which an asset could be exchanged, or a liability settled, between
+ knowledgeable, willing business partners in an arm's length transaction.
+ Banks, Development Finance Institutions, Non-Banking Finance Companies 4 1,358,464 0.68 • General Insurance - All kinds of non-life Insurance i.e., Fire, Marine, Motor and all Other Insurance as deﬁned
+ in the Insurance Ordinance, 2000.
+ Modarabas and Mutual Funds 4 376,770 0.19 • General Takaful - Takaful other than Family Takaful.
+ General Public: • Gross Premium - Premium which an insurer is contractually entitled to receive from the insured in relation
+ to contracts of insurance.
+ Local 1,405 96,059,339 48.03 • Group Health Insurance - A single health policy covering a group of individuals, usually employees of the
+ Foreign 5 387,385 0.19 same company or members of the same association and their dependents.
+ • Human Resource Development - A framework for the expansion of within an organization through the
+ Others 39 25,831,983 12.92
+ development of both the organization and the individual to achieve performance improvement.
+ Total 1,481 200,000,000 100 • Impairment - The amount by which the carrying amount of an asset or a cash-generating unit exceeds its
+ recoverable amount.
+ Shareholders holding 5% or more voting interest • Incurred but not Reported (IBNR) - Claim incurred but not reported to the insurer until the ﬁnancial
+ statements reporting date.
+ Jahangir Siddiqui & Co. Ltd. 42,191,152 21.10
+ Munir Bhimjee 28,876,218 14.44 • Inflation - A general increase in prices and fall in the purchasing value of money.
+ Managing Committee of Ebrahim Alibhai Foundation 24,042,744 12.02 • Insurance Contract - A contract under which one party (the insurer) accepts signiﬁcant insurance risk from
+ Raﬁque R.Bhimjee 22,192,613 11.10 another party (the policyholder) by agreeing to compensate the policyholder for a speciﬁed uncertain future
+ Energy Infrastructure Holding (Private) Limited 15,086,619 7.54 event at an agreed consideration.
+ Jahangir Siddiqui 13,

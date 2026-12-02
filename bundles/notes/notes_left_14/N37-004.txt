@@ -1,0 +1,817 @@
+Label: N37-004
+Company: Pervez Ahmed Consultancy Services Ltd.
+Report year (YEAR): 2024
+
+Annual Report June 30, 2024
+
+
+
+
+Company Information 2
+
+Notice of Annual General Meeting 4
+
+Directors' Report 7
+
+Chairmans' Report 10
+
+Financial Highlights 11
+
+Statement of Compliance With Code of Corporate Governance 12
+
+Auditors' Review Report on Corporate Governance 14
+
+Auditors' Report to the Members 15
+
+Statement of Financial Position 19
+
+Statement of Profit or Loss 20
+
+Statement of Comprehensive Income 21
+
+Statement of Changes in Equity 22
+
+Statement of Cash Flows 23
+
+Notes to the Financial Statements 24
+
+Pattern of Shareholding
+
+Directors' Report (Urdu language)
+
+Form of Proxy
+
+
+
+
+ 01 Pervez Ahmed Consultancy Services Ltd.
+----
+Annual Report June 30, 2024
+
+
+ DIRECTORS' REPORT
+
+The Board of Directors of Pervez Ahmed Consultancy Services Limited is pleased to present the Annual Report of the
+Company for the year ended June 30, 2024 along-with the audited financial statements of the Company for the year
+ended June 30, 2024.
+Financial Review
+
+The Financial results of the Company for the year ended June 30, 2024 are as under;
+
+ Year Ended
+ June 30,2024 June 30,2023
+ Rupees Rupees
+
+ Operating revenue - 600,000
+ Operating expenses (2,069,442) (1,715,292)
+ Surplus on remeasurement of investments 78,075 323,241
+ Share of profit/(loss) of associate 3,149,922 (1,743,712)
+ Profit/(loss) before taxation 1,158,555 (2,535,763)
+ Taxation - (60,000)
+ Profit/(loss) after taxation 1,158,555 (2,595,763)
+ Earning/(loss) per share - basic & diluted 0.006 (0.014)
+
+Financial Results of the Company
+
+During the year under review, the Company recorded a profit of Rs. 1.16 million for the year ended June 30, 2024,
+compared to a loss of Rs. 2.60 million in the previous year. The profit for the year is mainly attributable to the share of
+profit of from associate. The basic and diluted earnings per share remained at Rs. 0.006
+
+The auditor has expressed an adverse opinion in the audit report regarding the going concern assumption and the
+pending litigations against the Company in Courts by a banker and a creditor. However, the management is making
+efforts to resolve these issues and regularize the operations of the Company.
+
+Economic Outlook
+
+The Government continues to face a challenging macroeconomic environment while maintaining progress towards
+macroeconomic stabilization and critical structural reforms. Economically, the country is grappling with severe inflation,
+a declining currency, and critically low foreign reserves, posing significant concerns for its financial stability. Situation
+in Pakistan remains chaotic after the 2024 election, and economic data shows that Pakistan's economic crisis will
+continue. However, it was reported that YoY headline inflation slowed to 6.9%, a 44-month low (since January 2021) as a
+result of "high base effect, declining global commodity and energy prices, and a stable exchange rate
+
+Statement of Ethics & Business Practices
+
+The Board has prepared and circulated the Statement of Ethics and Business Practices signed by every director of the
+Company as a token of acknowledgement of his/her understanding of the standards of conduct in relation to everybody
+associated or dealing with the Company.
+
+Dividend
+
+In view of negative cash flow and available accumulated losses, dividend can not be declared.
+
+ 07 Pervez Ahmed Consultancy Services Ltd.
+----
+Annual Report June 30, 2024
+
+Statement in Compliance to the Code of Corporate Governance
+
+The Board of Directors and the Company remain committed to the principles of good corporate management practices.
+The Board and management are cognizant of their responsibilities and monitor the performance of the Company to
+enhance the accuracy, comprehensiveness and transparency of financial and non-financial information. The Board is
+pleased to advise that the Company has complied, in all material respects, with the best practices contained in the Listed
+Companies (Code of Corporate Governance) Regulations 2019 as fully explained in the attached Statement of
+Compliance and there is no material departure from the best practices. Further, the following statements are being made:
+ 1 Proper books of accounts of the Company have been maintained.
+
+ 2 The financial statements prepared by the management of the Company present its state of affairs fairly, the result of
+ its operations, cash flows and change in equity.
+
+ 3 Appropriate accounting policies have been consistently applied in preparation of the financial statements and
+ accounting estimates are based on reasonable and prudent judgment.
+
+ 4 International Financial Reporting Standards, as applicable in Pakistan, have been followed in preparation of
+ financial statements and any departure there from has been adequately disclosed and explained.
+
+ 5 The system of internal control is sound in design and has been effectively implemented and monitored.
+
+ 6 The Company recorded profit of Rs. 1.16 million during the year and has accumulated losses of Rs. 1,630.25
+ million as at the balance sheet date. The current liabilities of the Company exceeds its current assets by Rs. 644.55
+ million. These factors may cast doubt about the entity's ability to continue as going concern. However, the
+ management is making continuous efforts to support the Company.
+
+ 7 There has been no material departure from the best practices of corporate governance as defined in the listing
+ regulations.
+
+ 8 Financial highlights for the last six years are annexed.
+Pattern of Shareholding
+
+The pattern of shareholding of the Company is annexed in the Annual Report
+
+Categories of Shareholding
+
+The categories of shareholding of the Company is annexed in the Annual Report
+
+Acknowledgement
+
+The Board is thankful to its valued shareholders for their confidence in the Company, the Securities & Exchange
+Commission of Pakistan and to the management of the Pakistan Stock Exchange Limited for their valuable support,
+assistance and guidance.
+
+
+
+ For & on behalf of the Board
+Lahore
+October 3, 2024
+
+ Ali Pervez Ahmed
+ Chief Executive
+
+
+ 09 Pervez Ahmed Consultancy Services Ltd.
+----
+Annual Report June 30, 2024
+
+Statement Of Financial Position
+As At June 30, 2024 2024 2023
+ NOTE RUPEES
+NON CURRENT ASSETS
+Property and equipment 5 16,588 21,600
+Long term investments 6 82,108,856 78,619,334
+Long term deposits 7 150,000 150,000
+ 82,275,444 78,790,934
+CURRENT ASSETS
+Short term investments 8 1,879,674 2,141,199
+Trade receivables 600,000 600,000
+Other receivables 580,000 580,000
+Advance tax 9 - -
+Bank balances 10 890,871 1,542,766
+ 3,950,545 4,863,965
+CURRENT LIABILITIES
+Trade and other payables 11 (481,080,512) (481,197,977)
+Unclaimed dividend (885,404) (885,404)
+Accrued interest 12 (21,757,327) (21,757,327)
+Short term borrowings 13 (89,839,551) (89,839,551)
+Due to related parties 14 (54,880,713) (53,350,713)
+Provision for taxation 22 (60,000) (60,000)
+ (648,503,507) (647,090,972)
+NET CURRENT ASSETS (644,552,962) (642,227,007)
+NON-CURRENT LIABILITIES - -
+NET ASSETS (562,277,518) (563,436,073)
+SHARE CAPITAL AND RESERVES
+Authorized share capital 15 2,300,000,000 2,300,000,000
+
+Issued share capital 16 1,865,684,870 1,865,684,870
+Discount on issue of shares 17 (818,331,810) (818,331,810)
+Accumulated losses (1,630,253,428) (1,631,411,983)
+ (582,900,368) (584,058,923)
+Share deposit money 18 20,622,850 20,622,850
+TOTAL EQUITY (562,277,518) (563,436,073)
+CONTINGENCIES AND COMMITMENTS 19 - -
+
+ (562,277,518) (563,436,073)
+
+The annexed notes from 1 to 35 form an integral part of these financial statements.
+
+
+ Lahore
+ Date: October 3, 2024 DIRECTOR CHIEF FINANCIAL OFFICER CHIEF EXECUTIVE
+
+
+ 19 Pervez Ahmed Consultancy Services Ltd.
+----
+Annual Report June 30, 2024
+
+Statement of Cash Flows
+ 2024 2023
+for the year ended June 30, 2024
+ RUPEES
+
+CASH FLOW FROM OPERATING ACTIVITIES
+Profit/(loss) before taxation 1,158,555 (2,535,763)
+
+Adjustments for non-cash and other items
+
+Changes in fair value of investments at FVTPL (78,075) (323,241)
+Advance Income Tax - 6,386,133
+Share of (profit)/loss of associate (3,149,922) 1,743,712
+Depreciation 5,012 6,698
+ (3,222,985) 7,813,302
+ (2,064,430) 5,277,539
+Changes in working capital
+
+Trade and other payables (117,465) (9,269,429)
+Trade receivables - (600,000)
+ (117,465) (9,869,429)
+Cash used in operations (2,181,895) (4,591,890)
+
+CASH FLOW FROM INVESTING ACTIVITIES - -
+
+Sale of short term investments - 583,159
+Net cash generated from investing activities - 583,159
+
+CASH FLOW FROM FINANCING ACTIVITIES
+
+Borrowings from related parties - net 1,530,000 4,077,330
+ .
+Net cash generated from financing activities 1,530,000 4,077,330
+
+NET DECREASE/INCREASE IN CASH AND CASH EQUIVALENTS (651,895) 68,599
+
+CASH AND CASH EQUIVALENTS AS AT BEGINNING OF THE
+ 1,542,766 1,474,167
+YEAR
+CASH AND CASH EQUIVALENTS AS AT END OF THE YEAR 890,871 1,542,766
+
+The annexed notes from 1 to 35 form an integral part of these financial statements.
+
+
+
+ Lahore
+ Date: October 3, 2024 DIRECTOR CHIEF FINANCIAL OFFICER CHIEF EXECUTIVE
+
+
+ 23 Pervez Ahmed Consultancy Services Ltd.
+----
+Annual Report June 30, 2024
+
+ 2024 2023
+ NOTE RUPEES
+ 6 LONG TERM INVESTMENTS
+
+ Investment in related parties 6.1 78,140,356 74,990,434
+ Other investments 6.2 3,968,500 3,628,900
+ 82,108,856 78,619,334
+ 6.1 Investment in related parties
+
+ Pervez Ahmed Capital (Private) Limited 6.1.1 78,140,356 74,990,434
+ Origins Fabrics (Private) Limited 6.1.2 - -
+ 78,140,356 74,990,434
+6.1.1 Pervez Ahmed Capital (Private) Limited
+ This represents investment in ordinary shares of Pervez Ahmed Capital (Private) Limited
+ ['PACPL'], an associate. PACPL is incorporated in Pakistan as a Private Limited Company
+ under the repealed Companies Ordinance, 1984 (now Companies Act, 2017). The principal
+ activity of the Company is to carry on the business of stock brokerage, underwriting and
+ investments. The registered office of the Company is situated at 1-A/565, Block – 3, Gulshan
+ The investment has been accounted for using the equity method. Particulars of investment
+ are as follows:
+ 2024 2023
+ RUPEES
+ Cost of investment
+ 8,498,300 (30-Jun-23: 8,498,300) fully paid ordinary shares of 84,983,000 84,983,000
+ Rs. 10 each
+ Share of post acquisition losses (6,842,644) (9,992,566)
+ 78,140,356 74,990,434
+
+ Percentage of ownership interest 49.36% 49.36%
+ Extracts of financial statements of associate
+ The assets and liabilities of Pervez Ahmed Capital (Private) Limited as at the reporting date
+ and related revenue and profit based on the associate's audited financial statements for the
+ reporting period are as follows:
+ 2024 2023
+ RUPEES
+ Non-current assets 20,733,828 14,225,852
+ Current assets 137,624,342 137,810,791
+ Non-current liabilities - -
+ Current liabilities 51,129 111,129
+ Profit/(loss) for the year 6,381,527 (3,532,640)
+ Share of profit/(loss) 3,149,922 (1,743,711)
+6.1.2 Origins Fabrics (Private) Limited
+ Cost of investment 9,000,000 9,000,000
+ Changes in fair value (9,000,000) (9,000,000)
+ - -
+ Pervez Ahmed
+ e) Consultancy Services Ltd. 36
+----
+Annual Report June 30, 2024
+
+ 2024 2023
+ NOTE RUPEES
+13 SHORT TERM BORROWINGS
+ These represent short term finances utilized under interest arrangements
+ from banking companies
+
+ Murabaha finance 13.1 87,137,771 87,137,771
+ Running finance 13.2 2,701,780 2,701,780
+ 89,839,551 89,839,551
+13.1 This facility was obtained from Al Baraka Bank (Pakistan) Limited (formerly known as Burj
+ Bank Limited) for trading in shariah compliant securities. The matter is under litigation as fully
+ explained in note 19.1.2.
+13.2 This facility was obtained from Summit Bank Limited. During the year ended 30 June 2011,
+ the bank accepted properties valued at Rs. 104 million and certain listed securities against
+ settlement of outstanding liabilitywith the remaining amount of Rs. 2.702 million to be waived
+ off after necessary approval of the board of the bank.
+ 2024 2023
+ NOTE RUPEES
+ 14 DUE TO RELATED PARTIES
+ Associated undertakings 14.1 17,852,931 16,322,931
+ Directors 14.2 37,027,782 37,027,782
+ 54,880,713 53,350,713
+14.1 This represent interest free advances obtained from associated undertakings. These are
+ unsecured and payable on demand.
+14.2 These represent interest free advances obtained from Directors of the Company. These are
+ unsecured and payable on demand.
+
+15 AUTHORIZED SHARE CAPITAL
+ 2024 2023 2024 2023
+ No. of shares RUPEES
+
+ 230,000,000 230,000,000 Ordinary shares of Rs. 10 2,300,000,000 2,300,000,000
+ each
+ 230,000,000 230,000,000 2,300,000,000 2,300,000,000
+
+
+16 ISSUED SHARE CAPITAL
+
+ 2024 2023 2024 2023
+ No. of shares NOTE RUPEES
+ Ordinary shares of Rs. 10
+ each
+ 59,928,500 59,928,500 Issued for cash 599,285,000 599,285,000
+
+ 17,529,079 17,529,079 Issued as fully paid bonus 175,290,790 175,290,790
+ shares
+ 29,390,860 29,390,860 Issued at discount for cash 293,908,600 293,908,600
+
+ 79,720,048 79,720,048 Issued at 797,200,480 797,200,480
+ discount for
+ other than
+ cash 16.1
+ 186,568,487 186,568,487 1,865,684,870 1,865,684,870
+
+ 39 Pervez Ahmed Consultancy Services Ltd.
+----
+Annual Report June 30, 2024
+16.1 These were issued to directors of the Company against acquisition of properties by the
+ Company for onward transfer to banking companies against settlement of debt finances.
+
+ 17 DISCOUNT ON ISSUE OF SHARES
+ This represents discount on issue of ordinary shares under section 84 of the repealed
+ Companies Ordinance, 1984 (now the Companies Act, 2017).
+ 18 SHARE DEPOSIT MONEY
+ These represent advances against issue of ordinary shares received form Pervez Ahmed
+ Capital (Private) Limited. Shares will be issued against these advances when the Boards of
+ Directors of the Company and Pervez Ahmed Capital (Private) Limited decide. Accordingly,
+ no interest has been charged on these advances.
+ 19 CONTINGENCIES AND COMMITMENTS
+19.1 Contingencies
+
+19.1.1 One of the creditors of the Company filed suit against the Company for the recovery of Rs. J.s Global
+ 36.57 million including late payment surcharge amounting to Rs. 17.45 million. The Company
+ has filed a counter claim of Rs. 18.86 million against the creditor. No provision has been
+ made in this regard as the management of the Company expects favorable outcome of the
+ suit.
+19.1.2 Al Baraka Bank (Pakistan) Limited in 2019 has filed a suit before the High Court of Lahore as
+ per writ petition C.O.S No. 2221/19 against the Company for recovery of outstanding
+ Murabaha Finance of Rs 87,137,771/-along with the relevant cost. Therefore, since 2019 the
+ Company has not recognized interest on short term borrowings as the outcome of the matter
+ cannot be determined at this stage. The legal counsel of the company is confident for the
+ favorable decision of the case.
+19.1.3 The Additional Registrar of Companies ['ARC'] Securities and Exchange Commission of
+ Pakistan has filed a petition number 9/2016 in the High Court of Lahore against the Company
+ and its directors whereby the ARC has prayed that the affairs of the Company be declared as
+ being conducted in an unlawful manner which is prejudicial for the shareholders, that the
+ Company and its Directors be ordered to buy back the shares of minority shareholders at a
+ price to be determined in accordance with Rule Book of Pakistan Stock Exchange Limited
+ and that the directors be held responsible for not conducting the brokerage business as
+ envisaged in the memorandum of association of the Company. The prayer has been made on
+ the following grounds:
+ a) The Company is not being run in accordance with the law and the state of affairs of the
+ Company are prejudicial to the interest of the minority shareholders as the some minority
+ shareholders have filed a complaint to that effect.
+ b) The Company has not declared any dividends since 2008-09 and its does not have a
+ bright future outlook as the directors have no concrete plan for the revival of business of
+ the Company.
+ c) The Company is principally a brokerage house and has sold its Trading Rights
+ Entitlement Certificate ['TREC'] of Lahore Stock Exchange, without which the Company
+ cannot operate as a brokerage house. (The TREC was sold without the authority of
+ shareholders in general meeting for which the directors of the Company have already
+ been fined Rs. 700,000 vide Securities and Exchange Commission of Pakistan's order
+
+ d) The Company has not recognized any provision against debt owed to a creditor of Rs.
+ 36.57 million including late payment surcharge amounting to Rs. 17.45 million.
+ e) The Company has not recognized interest on short term borrowings amounting to Rs.
+ 119.551 million up to 30 June 2024.
+ f) The Company has failed to comply with the best practices of the Code of Corporate
+
+ Pervez Ahmed Consultancy Services Ltd. 40
+----
+Annual Report June 30, 2024
+
+ The petition is pending adjudication. The outcome of the petition cannot be ascertained as at
+ the reporting date with certainty.
+
+19.2 Commitments
+ There are no material commitments as at the reporting date.
+
+ 2024 2023
+ NOTE RUPEES
+20 ADMINISTRATIVE EXPENSES
+ Legal and professional 40,870 93,824
+ Printing & stationery 16,000 -
+ Professional tax - Government of Punjab - 100,000
+ Fees and subscription 1,231,932 1,326,261
+ Auditor's remuneration 20.1 125,000 125,000
+ Advertisement 66,000 63,000
+ Depreciation 5 5,012 6,698
+ 1,484,814 1,714,783
+
+20.1 Auditor's remuneration
+
+ Annual statutory audit 100,000 100,000
+ Limited scope reviews and certifications 25,000 25,000
+ 125,000 125,000
+21 FINANCIAL CHARGES
+ Write off bank balances 584,441 -
+ Bank charges 187 509
+ 584,628 509
+
+22 PROVISION FOR TAXATION
+ Current tax 22.1 - 60,000
+ Deferred tax 22.3 - -
+ - 60,000
+
+22.1 No provision for taxation is made for the current year as there is no taxable activity performed
+ by the company.
+
+22.2 PRIOR YEAR
+ Adjustment of advance tax - 6,446,133.00
+ Adjustment of withholding tax payable - (6,446,133.00)
+
+ - -
+
+ Assessment under section 161 of the income tax ordinance has been completed up to year
+ 2018. No further demand has been established by the department. So, all the relevant
+ adjustment made accordingly.
+ 41 Pervez Ahmed Consultancy Services Ltd.
+----
+Annual Report June 30, 2024
+
+22.3 Unrecognized deferred tax assets
+ The Company has deferred tax asset of Rs. 2.081 million (2023: Rs. 4.001 million) which has
+ not been recognized as future taxable profits are not expected to be available against which
+ the asset could be utilized. The Company has Rs. 7.176 million (2023: Rs. 13.796 million) of
+ tax losses carried forward as at the reporting date and availableto the Company for utilization
+ against future taxable profits.
+ Unused tax losses for which no deferred tax asset has been recognized expire as follows:
+ Tax year Nature 2024 2023
+ RUPEES
+
+ 2024 18 Tax losses - 8,104,673
+ 2025 19 Tax losses 1,685,525 1,685,525
+ 2026 20 Tax losses 396,079 396,079
+ 2027 21 Tax losses 949,123 949,123
+ 2028 22 Tax losses 1,595,882 1,595,882
+ 2029 23 Tax losses 1,065,292 1,065,292
+ 2030 24 Tax losses 1,485,001 -
+ 7,176,902 13,796,574
+
+ 23 PROFIT/(LOSS) PER SHARE - BASIC AND DILUTED 2024 2023
+
+ Profit /(loss) attributable to ordinary shareholders Rupees 1,158,555 (2,595,763)
+
+ Weighted average number of ordinary shares No. of shares 186,568,487 186,568,487
+ outstanding during the year
+ Profit/(loss) per share - Basic Rupees 0.006 (0.014)
+
+ There is no anti-dilutive effect on the basic loss per share of the Company.
+ 24 TRANSACTIONS AND BALANCES WITH RELATED PARTIES
+ Related parties from the Company's perspective comprise associated companies and
+ undertakings, and key management personnel. Key management personnel are those
+ persons having authority and responsibility for planning,directing and controlling the activities
+ of the Company, directly or indirectly, and includes the Chief Executive and Directors of the
+ Company. Key management personnel do not draw any compensation from the Company.
+ Transactions with key management personnel and associated companies and undertakings
+ are limited to provision of temporary interest free loans to the Company. The details of
+ Company's related parties, with whom the Company had transactions during the year or has
+ balances outstanding as at the reporting date are as follows:
+ Name of related party Nature of relationship Basis of relationship Aggregate %
+ age of
+ shareholdin
+ g in the
+ Company
+ D.S. Textile Limited Associated company Common directorship 0.60%
+ Ali Pervez Ahmed Key management Chief executive officer 0.00%
+ personal
+ Ayesha Ahmed Key management Director 0.00%
+ Mansoor personal
+ Pervez Ahmed Capital Associated company Common directorship 0.00%
+ (Private) Limited
+ Details of transactions and balances with related parties is as follows:
+
+ Pervez Ahmed Consultancy Services Ltd. 42
+----
+Annual Report June 30, 2024
+
+ 2024 2023
+ RUPEES
+24.1 Transactions with related parties
+ Nature of relationshipNature of transactions
+ Associated companies Borrowings obtained 1,530,000 2,025,000
+ and undertakings
+
+24.2 Balances with related parties
+ Nature of relationshipNature of balance
+
+ Associated companies Borrowings 17,852,931 16,322,931
+ and undertakings Share deposit money 20,622,850 20,622,850
+
+ Key management Borrowings 37,027,782 37,027,782
+ personnel
+25 REMUNERATION OF CHIEF EXECUTIVE, DIRECTORS, AND EXECUTIVES
+
+ No amount was charged to profit or loss on account of remuneration of Chief Executive,
+ Directors and Executives.
+26 CAPITAL MANAGEMENT
+
+ All the efforts of the management is towards ensuring that the Company continues as a going
+ concern. The measures include introduction of capital by directors and sponsors of the
+ Company and settlement of debt finances. The Company monitors capital using the gearing
+ ratio which is debt divided by total capital employed. Debt comprises total borrowings less
+ cash and cash equivalents. Total capital comprises equity as shown in the balance sheet
+ plus debt. Gearing ratio of the Company has not been presented as the Company has
+ negative equity as at the reporting date.
+ There were no changes in the Company's approach to capital management during the year.
+ The Company is not subject to externally imposed capital requirements.
+
+27 FINANCIAL INSTRUMENTS
+
+ The carrying amounts of the Company's financial instruments by class and category are as follows:
+ 2024 2023
+ RUPEES
+27.1 Financial assets
+
+ Financial assets at amortized cost
+ Long term deposits 150,000 150,000
+ Bank balances 890,871 1,542,766
+
+ Financial assets mandatorily measured at fair value
+ through profit or loss
+ Long term investments 3,968,500 3,628,900
+ Short term investments 1,879,674 2,141,199
+
+ 6,889,045 7,462,865
+ 43 Pervez Ahmed Consultancy Services Ltd.
+----
+Annual Report June 30, 2024
+
+29.1.2 Non-recurring fair value measurements
+ There are no non-recurring fair value measurements as at the reporting date.
+
+ 29.2 Financial instruments not measured at fair value
+ The management considers the carrying amount of all financial instruments not measured at
+ fair value to approximate their carrying values.
+
+ 29.3 Assets and liabilities other than financial instruments.
+ None of the assets and liabilities other than financial instruments are measured at fair value.
+
+ 30 SHARES IN THE COMPANY HELD BY RELATED PARTIES
+ Ordinary shares in the Company held by related parties, other than chief executive and
+ 2024 2023
+ Number of Shares
+ D.S. Industries Limited 61,550 61,550
+ D.S. Textiles Limited 1,119,395 1,119,395
+ D.S. Apparel (Private) Limited 69,375 69,375
+ 1,250,320 1,250,320
+
+ 31 OPERATING SEGMENTS
+ The Company operates as single reportable segment only.
+
+ 32 NUMBER OF EMPLOYEES
+ There is no employee of the company as at the reporting date (2023: Nil).
+
+ 33 RECOVERABLE AMOUNTS AND IMPAIRMENT
+ As at the reporting date, recoverable amounts of all assets/cash generating units are equal to
+ or exceed their carrying amounts, unless stated otherwise in these financial statements.
+
+ 34 DATE OF AUTHORIZATION FOR ISSUE
+ These financial statements were authorized for issue on October 3, 2024 by the Board of
+ Directors of the Company.
+
+ 35 GENERAL
+ Comparative figures have been rearranged and reclassified, where necessary, for the
+ purpose of comparison. Significant reclassifications are referred to in relevant notes to the
+
+
+
+
+ Pervez Ahmed Consultancy Services Ltd. 48
+----
+Annual Report June 30, 2024
+
+ Pervez Ahmed Consultancy Services Limited
+ Categories of Shareholders
+ As At June 30, 2024
+
+
+ Categories Number Shares Held %age
+
+
+
+Associated Companies & Related Parties
+
+ D.S.Industries Limited 1 61,550 0.033
+ D.S.Textiles Limited 1 1,119,395 0.600
+ D.S.Apparel (Private) Limited 1 69,375 0.037
+ Mr. Pervez Ahmed 1 2,962,398 1.588
+
+Chief Executive & Directors
+
+
+Mr. Ali Pervez Ahmed - Chief Executive 1 762 0.000
+Mrs. Rehana Pervez Ahmed 1 735,140 0.394
+Mrs. Ayesha Ahmed Mansoor 1 735,866 0.394
+Mr. Muhammad Khalid Khan 1 646 0.000
+Mr. Muhammad Razzaq 1 1,000 0.001
+Mian Basit Rasheed 1 1,000 0.001
+Mr. Waqas Ahmad Khan 1 1,000 0.001
+
+Banks, DFI and NBFI 2 1,361 0.001
+
+Joint Stock Companies 22 2,093,949 1.122
+
+General Public (Local) 6,200 161,844,129 86.748
+
+General Public (Foreign) 178 16,814,916 9.013
+
+Others 3 126,000 0.068
+
+
+
+ Total 6416 186,568,487 100.000
+
+Detail of Shareholding of 5% and above. Shares Held Percentage
+ - -
+
+ 49 Pervez Ahmed Consultancy Services Ltd.
+----
+Annual Report June 30, 2024
+ Pattern of Shareholding
+ As At June 30, 2024
+ Number of Shareholding Total Number %age
+ Shareholders From To of Shares Held
+ 643 1 100 30,503 0.016
+ 733 101 500 287,725 0.154
+ 1,394 501 1,000 1,090,533 0.585
+ 1,535 1,001 5,000 4,387,929 2.352
+ 619 5,001 10,000 5,080,239 2.723
+ 265 10,001 15,000 3,472,765 1.861
+ 186 15,001 20,000 3,479,896 1.865
+ 142 20,001 25,000 3,330,711 1.785
+ 81 25,001 30,000 2,315,554 1.241
+ 47 30,001 35,000 1,563,052 0.838
+ 66 35,001 40,000 2,565,819 1.375
+ 33 40,001 45,000 1,439,277 0.771
+ 105 45,001 50,000 5,181,636 2.777
+ 33 50,001 55,000 1,740,544 0.933
+ 37 55,001 60,000 2,163,318 1.160
+ 21 60,001 65,000 1,323,785 0.710
+ 31 65,001 70,000 2,134,565 1.144
+ 20 70,001 75,000 1,467,080 0.786
+ 14 75,001 80,000 1,100,900 0.590
+ 9 80,001 85,000 755,500 0.405
+ 16 85,001 90,000 1,416,890 0.759
+ 9 90,001 95,000 842,872 0.452
+ 69 95,001 100,000 6,883,707 3.690
+ 16 100,001 105,000 1,646,855 0.883
+ 11 105,001 110,000 1,195,130 0.641
+ 12 110,001 115,000 1,357,326 0.728
+ 5 115,001 120,000 600,000 0.322
+ 10 120,001 125,000 1,237,631 0.663
+ 7 125,001 130,000 903,366 0.484
+ 1 130,001 135,000 132,000 0.071
+ 5 135,001 140,000 697,024 0.374
+ 5 140,001 145,000 719,337 0.386
+ 18 145,001 150,000 2,690,121 1.442
+ 5 150,001 155,000 760,646 0.408
+ 4 155,001 160,000 639,540 0.343
+ 1 160,001 165,000 165,000 0.088
+ 5 165,001 170,000 846,000 0.453
+ 6 170,001 175,000 1,046,500 0.561
+ 3 175,001 180,000 533,500 0.286
+ 3 180,001 185,000 552,500 0.296
+ 5 185,001 190,000 946,500 0.507
+ 3 190,001 195,000 585,000 0.314
+ 30 195,001 200,000 6,000,000 3.216
+ 7 200,001 205,000 1,423,500 0.763
+ 1 205,001 210,000 210,000 0.113
+ 5 215,001 220,000 1,090,329 0.584
+ 2 220,001 225,000 446,000 0.239
+ 1 225,001 230,000 228,500 0.122
+ 2 235,001 240,000 472,100 0.253
+ 5 245,001 250,000 1,250,000 0.670
+ 2 250,001 255,000 503,990 0.270
+ 1 255,001 260,000 256,898 0.138
+ 1 260,001 265,000 263,000 0.141
+ 1 270,001 275,000 270,500 0.145
+ 3 275,001 280,000 835,999 0.448
+ 2 280,001 285,000 561,749 0.301
+ 1 285,001 290,000 286,728 0.154
+ 1 290,001 295,000 291,000 0.156
+ 13 295,001 300,000 3,900,000 2.090
+ 1 300,001 305,000 300,500 0.161
+ 2 305,001 310,000 618,071 0.331
+ 3 310,001 315,000 941,832 0.505
+ 2 325,001 330,000 652,102 0.350
+ 3 330,001 335,000 1,000,275 0.536
+ 1 340,001 345,000 340,500 0.183
+ 3 345,001 350,000 1,046,000 0.561
+ 1 350,001 355,000 350,312 0.188
+ 3 355,001 360,000 1,078,000 0.578
+ 1 360,001 365,000 361,744 0.194
+ 3 375,001 380,000 1,137,300 0.610
+ 1 385,001 390,000 385,954 0.207
+ 6 395,001 400,000 2,400,000 1.286
+ 1 410,001 415,000 415,000 0.222
+ 2 425,001 430,000 857,000 0.459
+ 1 460,001 465,000 464,500 0.249
+ 1 465,001 470,000 468,500 0.251
+ 1 470,001 475,000 471,000 0.252
+ 1 480,001 485,000 480,305 0.257
+ 1 490,001 495,000 490,500 0.263
+ 10 495,001 500,000 4,997,000 2.678
+ 1 525,001 530,000 530,000 0.284
+ 1 535,001 540,000 539,500 0.289
+ 3 540,001 545,000 1,625,435 0.871
+ 1 545,001 550,000 550,000 0.295
+ 1 555,001 560,000 560,000 0.300
+ 1 565,001 570,000 570,000 0.306
+ 2 595,001 600,000 1,197,000 0.642
+ 1 630,001 635,000 633,742 0.340
+ 1 635,001 640,000 638,500 0.342
+ 1 645,001 650,000 646,250 0.346
+ 1 670,001 675,000 672,500 0.360
+ 1 695,001 700,000 700,000 0.375
+ 2 730,001 735,000 1,462,050 0.784
+ 1 795,001 800,000 800,000 0.429
+ 1 800,001 805,000 802,000 0.430
+ 1 810,001 815,000 812,500 0.435
+ 1 825,001 830,000 827,000 0.443
+ 2 895,001 900,000 1,800,000 0.965
+ 1 910,001 915,000 911,000 0.488
+ 1 915,001 920,000 918,000 0.492
+ 4 995,001 1,000,000 4,000,000 2.144
+ 1 1,000,001 1,005,000 1,000,321 0.536
+ 1 1,005,001 1,010,000 1,005,048 0.539
+ 1 1,020,001 1,025,000 1,020,100 0.547
+ 1 1,095,001 1,100,000 1,100,000 0.590
+ 1 1,115,001 1,120,000 1,119,395 0.600
+ 1 1,225,001 1,230,000 1,228,361 0.658
+ 1 1,270,001 1,275,000 1,271,500 0.682
+ 1 1,295,001 1,300,000 1,297,500 0.695
+ 1 1,380,001 1,385,000 1,385,000 0.742
+ 1 1,435,001 1,440,000 1,438,500 0.771
+ 1 1,480,001 1,485,000 1,480,767 0.794
+ 1 1,495,001 1,500,000 1,500,000 0.804
+ 1 1,520,001 1,525,000 1,523,500 0.817
+ 1 1,545,001 1,550,000 1,548,000 0.830
+ 1 1,580,001 1,585,000 1,584,580 0.849
+ 1 1,605,001 1,610,000 1,606,276 0.861
+ 1 1,720,001 1,722,624 1,722,624 0.923
+ 1 1,765,001 1,770,000 1,768,544 0.948
+ 2 1,860,001 1,865,000 3,727,452 1.998
+ 1 2,095,001 2,100,000 2,100,000 1.126
+ 1 2,120,001 2,125,000 2,124,520 1.139
+ 1 2,340,001 2,345,000 2,342,000 1.255
+ 1 2,895,001 2,900,000 2,900,000 1.554
+ 1 2,900,001 2,905,000 2,902,548 1.556
+ 1 3,820,001 3,825,000 3,821,010 2.048
+ 1 5,495,001 5,500,000 5,500,000 2.948
+ 1 6,495,001 6,500,000 6,500,000 3.484
+
+
+ 6416 186,568,487 100.000
+
+
+
+ Pervez Ahmed Consultancy Services Ltd. 50

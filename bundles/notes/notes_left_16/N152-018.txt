@@ -1,0 +1,751 @@
+Label: N152-018
+Company: DCL
+Report year (YEAR): 2014
+
+Directors Report
+The Board of Directors of Dewan Farooque Motors Limited is pleased to present its annual report
+along with the Company's audited financial statements for the year ended June 30, 2014 and
+welcomes you to the 16th Annual General Meeting.
+
+Financial Overview
+
+The summary of financial performance for the year, along with the comparative figures of financial
+year 2014 is as follows:
+
+ Year ended Year ended
+ June 30, 2014 June 30, 2013
+ ------(Rupees in thousand)------
+
+Gross Sales 1,195,574 3,553
+Gross (loss) (54,987) (165,072)
+Operating (loss) (183,761) (243,694)
+Net (loss) after tax (105,209) (316,740)
+
+
+Year under review:
+
+Overall automobile sales in FY14 showed an increase of 1% when compared with the last year,
+the total units sold being 136,888.The automobile market is going through a phase of stagnation
+due to economic uncertainty and inconsistent government policies.
+
+The above mentioned minimum increase in sales can be attributed primarily to two factors, the first
+being a reduction in car prices due to the appreciation of Pak Rupee against the US$. The second
+reason was the time period restriction imposed by the Government of Pakistan on import of used
+cars from 5 years to 3 years. However, for the first time in five years the commercial automobile
+markethas shown some sign of growth.
+
+During the year the Company managed to carry out limited production which was far below the
+normal capacity and thus was unable to absorb the fixed and other cost resulting in a loss. Due to
+non availability of banking lines the Company is unable to resume its normal operations. The details
+of overdue loans from the banks and other financial institutions/leasing companies have been
+disclosed in the notes to the accounts. To overcome the current financial situation the Company is
+taking various countermeasures and has taken up the matter with the banks. The proposal for re-
+profiling of Company's debts is expected to be completed in the near future and the operations of
+the Company will be normalized.
+
+The Auditors have qualified the report due to significance of the matter as referred in Para (a) and
+(b) of the Auditors Report. The Management has explained the status of the matter in respective
+notes to the financial statements. The Management is fully confident that the company would be
+able to, finalize the financial restructuring with the lenders and will come out of current situation.
+
+We humbly and gratefully bow our heads before Almighty Allah, the most Gracious and most
+Merciful, who has rewarded and blessed your Company with His Innumerable bounties in these
+difficult times.
+
+ IF YE GIVE THANKS, I WILL GIVE YOU MORE (AL-QURAN)
+
+
+
+
+ ANNUAL REPORT 2014 07
+----
+Balance Sheet
+As At June 30, 2014 Note June 30, June 30,
+ 2014 2013
+ ----------(Rs. in '000)----------
+ASSETS
+
+NON-CURRENT ASSETS
+
+ Property, Plant and Equipment 3 1,328,587 1,435,040
+ Long-term deposits (with leasing companies) 36,000 39,175
+
+CURRENT ASSETS
+
+ Stores and spares 4 71,235 74,722
+ Stock-in-trade 5 143,390 611,005
+ Trade debts - considered good 24,405 28,002
+ Short term loans to associated undertakings - considered good 6 738,984 752,919
+ Advances, deposits, prepayments and other receivables- considered Good 7 693,090 763,323
+ Investment 8 204,729 191,864
+ Taxation - net 9 27,514 22,789
+ Cash and bank balances 10 129,990 117,422
+
+ 2,033,337 2,562,046
+
+TOTAL ASSETS 3,397,924 4,036,261
+
+EQUITY AND LIABILITIES
+
+SHARE CAPITAL AND RESERVES
+
+
+ Share Capital
+
+ Authorized
+
+ 120,000,000 (2013: 120,000,000) Ordinary shares of Rs.10 each 1,200,000 1,200,000
+
+ Issued, subscribed and paid-up 11 1,087,353 1,087,353
+ Reserves (3,339,213) (3,246,869)
+
+ (2,251,860) (2,159,516)
+NON-CURRENT LIABILITIES
+ Long term loans - secured 12 - -
+ Liabilities against assets subject to finance lease 13 - -
+ Long term security deposits 16,700 17,700
+ Deferred Liabilities 14 4,527 4,552
+
+CURRENT LIABILITIES
+
+ Loan from director 24,499 24,499
+ Trade and other payables 15 2,242,666 2,614,199
+ Short term finances-secured 16 2,141,569 2,313,764
+ Current maturity of long term loans 1,179,429 1,179,429
+ Current maturity of liabilities against assets subject to finance lease 13 40,394 41,634
+ 5,628,557 6,173,525
+
+CONTINGENCIES AND COMMITMENTS 17
+
+TOTAL EQUITY AND LIABILITIES 3,397,924 4,036,261
+
+The annexed notes from 1 to 35 form an integral part of these financial statements.
+
+Statement under section 241 (2) of the Companies Ordinance, 1984
+The chief Executive Officer of the Company is presently out of country and hence, these financial statements have been signed by the
+two directors as required under section 241 (2) of the Companies Ordinance 1984.
+
+
+
+
+ Dewan Abdul Rehman Farooqui Haroon Iqbal
+ Director Director
+
+
+ ANNUAL REPORT 2014 17
+----
+Notes To The Financial Statements
+ For The Year Ended June 30, 2014
+
+
+ 1. THE COMPANY AND ITS OPERATIONS
+
+ Dewan Farooque Motors Limited was incorporated in Pakistan on December 28, 1998 as a
+ public limited company. The shares of the company are quoted on all the stock exchanges in
+ Pakistan. The registered office of the Company is situated at 7th floor, Block 'A', Finance and
+ Trade Centre, Off - Shahrah-e-Faisal, Karachi, while its manufacturing facilities is situated at
+ Jilianabad, Budhu Talpur, Distric Sajawal, Sindh.
+
+ The Company has entered into separate technical license / collaboration agreements with
+ Hyundai Motor Company, Korea and KIA Motors Corporation, Korea. The principal activity
+ of the Company is the assembly, progressive manufacturing and sales of Hyundai and KIA
+ vehicles in Pakistan.
+
+ The Company commenced commercial production through the interim facility from January 01,
+ 2000. The main facility came into commercial operation from January 01, 2001.
+
+ 1.1 GOING CONCERN ASSUMPTION
+
+ The company has incurred a Loss after taxation of Rs. 105.209 million during the year
+ ended June 30, 2014. As of that date it has accumulated losses of Rs.3.339 billion and
+ its current liabilities exceeded its current asset by Rs. 3.595 billion. Furthermore, cumulatively
+ the company has not provided markup on its borrowings from banks and financial institutions
+ amounting to Rs.3.337 billion. The working capital constraints resulted in closure of
+ production activities leading to gross loss situation. The Company has suspended its
+ production from November 2010 till August 2013 and against closed the production since
+ March 2014 . Further, the company has been unable to ensure timely repayments of debts
+ owing to financial institutions due to liquidity Problems and the short term facilities have
+ not been renewed by banks/financial institutions. Following course the lenders have gone
+ into litigations for repayment of liabilities through attachment and sale of Company's
+ hypoyhicated /mortgaged properties. as disclosed in note 17.3 to the financial statements.
+ The restructuring proposal submitted by the company to lenders is in the process of
+ negotiation and is expected to be approved in near future.These conditions indicates the
+ existance of material uncertainity, which may cast significant doubt about company ability
+ to continue as going concern.
+
+ These financial statements have been prepared on going concern assumption because the
+ above conditions are temporary and would reverse. The management is confident that the
+ outcome will be positive as the company is negotiating reprofiling of the debt with all the
+ lenders and is expected to be finalized in due course. Accordingly, the company has
+ approached its lenders for the restructuring of its entire debt in the following manner:
+
+
+ a) All the debt obligations of the company be converted into interest bearing long term
+ loan in proportion to their respective current exposures;
+
+ b) Principal to be repaid in 10 years inclusive of 1 year grace period.
+
+ c) Mark-up payable as on December 31, 2008 to be frozen and paid quarterly over
+ a period of three years commencing after 3 months from the restructuring date.
+
+
+
+22 ANNUAL REPORT 2014
+----
+Notes To The Financial Statements
+For The Year Ended June 30, 2014
+
+ The management believes that the restructuring proposal presented is workable and would
+ enable the company to service its debts. Therefore, the management is confident that the
+ proposal will be accepted by its lenders. Accordingly, these financial statements have been
+ prepared on a going concern basis.
+
+2. SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES
+
+ The significant accounting policies applied in preparation of these financial statements are set
+ out blow. These policies have been consistently applied to all the years presented, unless
+ otherwise stated.
+
+ 2.1 New and amended standards and interpretations
+
+ The Company has adopted the following amendments to IFRSs which became effective
+ during the year:
+
+ IAS 19  Employee Benefits (Revised)
+ IFRS 7  Financial Instruments : Disclosures  (Amendments)
+ -Amendments enhancing disclosures about offsetting of financial assets and financial liabilities
+
+ Improvements to Accounting Standards
+
+ IAS 1  Presentation of Financial Statements - Clarification of the requirements for comparative
+ information
+ IAS 16 Property, Plant and Equipment  Clarification of Servicing Equipment
+ IAS 32  Financial Instruments: Presentation  Tax Effects of Distribution to Holders of Equity
+ Instruments
+ IAS 34  Interim Financial Reporting  Interim Financial Reporting and Segment Information
+ for Total Assets and Liabilities
+
+ The adoption of the above standards, amendments, interpretations and improvements did
+ not have any material effect on the financial statements except disclosed in notes to the
+ financial statements.
+
+ 2.2 Statement of compliance
+
+ These financial statements have been prepared in accordance with approved accounting
+ standards as applicable in Pakistan with the exception of departure of IFRS as mentioned
+ in 22 to the financial statements, for which the management concludes that provisioning
+ of markup (note 22) would conflict with the objective of financial statements. Approved
+ accounting standards comprise of such International Financial Reporting Standards (IFRS)
+ issued by the International Accounting Standards Board as are notified under the Companies
+ Ordinance, 1984 provision of and directives issued under the Companies Ordinance,
+ 1984. In case requirement differ, the provisions of and directives of the Companies
+ Ordinance, 1984 shall prevail.
+
+ 2.3 Standards and amendments to approved accountingstandards that are not
+ yet effective
+
+ The following revised standards, amendments and interpretations with respect to the
+ approved accounting standards as applicable in Pakistan would be effective from the dates
+ mentioned below against the respective standard or interpretation:
+
+
+ ANNUAL REPORT 2014 23
+----
+Notes To The Financial Statements
+For The Year Ended June 30, 2014
+ June 30, June 30,
+ 2014 2013
+6. SHORT TERM LOANS TO ASSOCIATED ------(Rs. in '000)------
+ UNDERTAKINGS - Considered good
+
+ Dewan Automotive Engineering Limited 679,325 693,260
+ Dewan Motors (Private) Limited 59,659 59,659
+ 738,984 752,919
+
+7. ADVANCES, DEPOSITS, PREPAYMENTS AND
+ OTHER RECEIVABLES
+
+ Advances - Considered good
+ Suppliers and contractors
+ Considered good 1,996 36,103
+ Considered doubtful 181,467 181,467
+ 183,463 217,570
+ Less: Provision for doubtful advances (181,467) (181,467)
+ 1,996 36,103
+ Employees 1,885 1,228
+ Sales tax and custom duty 14,414 147,044
+ 18,295 184,375
+
+ Deposits
+ Margin against letters of guarantees 2,050 2,050
+ Others 12,335 10,990
+ 14,385 13,040
+ Prepayments
+ Insurance - 2,115
+
+ Other receivables
+ Insurance - 1,631
+ Markup on loans to associated undertakings (note 6) 660,410 562,162
+ 660,410 563,792
+ 693,090 763,323
+
+8. INVESTMENT - AVAILABLE FOR SALE
+
+ Investment in Ordinary shares of Dewan
+ Cement Limited (DCL) - Related party
+
+ 27,968,445 ordinary shares of Rs. 10 each
+ (2013:27,968,445 ordinary shares of Rs. 10 each) 279,685 279,685
+
+ Impairment loss due to change of value of investments
+ charged to profit and loss account (74,956) (87,821)
+ 204,729 191,864
+
+ Market value (Rupees per share) 7.32 6.86
+
+ Percentage of equity held 7.19% 7.19%
+
+
+ ANNUAL REPORT 2014 33
+----
+Notes To The Financial Statements
+ For The Year Ended June 30, 2014
+
+ 8.1 The market price of related party's share wherein company has investment shows
+ decreasing trend from the date of balance sheet to the date the financial statements were
+ authorized for issue. The market price of DCL's share as of September 26, 2014 (i.e.
+ the date on which the financial statements were authorised for issue) is Rs. 6.61 per
+ share, thereby decreasing the market value of the investment by Rs. 19.858 million.
+ 9. TAXATION
+
+ Income tax assessments of the company have been finalized upto and including the tax year
+ 2013 relating to income year ended June 30, 2013 and certain appeals are pending before
+ the income tax appellate authorities.
+ Note June 30, June 30,
+ 2014 2013
+ ------(Rs. in '000)------
+ 10. CASH AND BANK BALANCES
+
+ Cash in hand 675 696
+ Cash at banks in current accounts 10.1 129,315 116,725
+
+ 129,990 117,422
+ 10.1 One of the Company's current account has been blocked by the bank. The Company has
+ gone into litigation against this action of the bank demanding release of the blocked
+ amount. The matter is pending in the High Court of Sindh. Further, confirmation from
+ most of the banks are not received as the company is in litigation with banks.
+
+ 11. ISSUED, SUBSCRIBED AND PAID-UP-CAPITAL
+ June 30, June 30,
+ 2014 2013 Note 2014 2013
+ (No of Shares in 000) ------(Rs. in '000)------
+ 105,065 105,065 Ordinary shares of Rs.10/- each fully paid in cash 1,050,651 1,050,651
+
+ 3,670 3,670 Ordinary shares of Rs.10/- each, issued as fully
+ paid bonus shares 36,702 36,702
+ 108,735 108,735 1,087,353 1,087,353
+
+ 11.1 13,650,000 (2013: 13,650,000) shares held by Related party
+ 12. LONG TERM LOANS - secured
+
+ From banking companies and other financial institutions
+ Allied Bank Limited - I 12.1 71,429 71,429
+ Saudi Pak Agricultural and Investment Company - I 12.2 90,000 90,000
+ National Bank of Pakistan 12.3 62,500 62,500
+ NIB Bank ( formerly PICIC) 12.4 110,000 110,000
+ Pak Oman Investment Company Limited 12.5 82,500 82,500
+ Saudi Pak Agricultural and Investment Company - II 12.6 63,000 63,000
+ Summit Limited 12.7 700,000 700,000
+ 1,179,429 1,179,429
+
+ Less:- Current portion shown under current liabilities 12.8 1,179,429 1,179,429
+ - -
+
+
+34 ANNUAL REPORT 2014
+----
+Notes To The Financial Statements
+ For The Year Ended June 30, 2014
+
+ 15.1.1 The breakup of fair value of investments is:
+ June 30, 2014 June 30, 2013
+ ------ (Unaudited) ------
+ (Rs. in '000) (%) (Rs. in '000) (%)
+
+ Term Deposit Certificates 30,224 55 30,224 62
+ Money Market Fund 203 0 203 0
+ Bank balance 24,865 45 18,009 37
+ Total 55,292 100 48,436 100
+
+ 15.1.2 Investments of provident fund have been made in accordance with the provisions of
+ section 227 of the Companies Ordinance, 1984 and the rules formulated for this purpose.
+ June 30, June 30,
+ 2014 2013
+ ------(Rs. in '000)------
+
+ 16. SHORT TERM FINANCES - SECURED
+
+ Under mark-up / profit arrangements 2,141,569 2,313,764
+
+ The facilities for short term finances under markup / profit arrangements available from various
+ banks amounted to Rs. 2,255 (2013: Rs.2,605) million.
+ The rate of markup / profit ranges from 10.93% to 20% (2013: 10.28% to 20.00%) per annum.
+ The facilities are secured by way of pari passu charge against hypothecation of the companys
+ stock in trade and book debts and are generally for a period of one year, renewable at the
+ end of the period.
+ Since the company is in litigation with banks confirmations from most of them have not been
+ received.
+ 17. CONTINGENCIES AND COMMITMENTS
+ Contingencies
+ 17.1 The company, in the past, received demand notices from the Customs Authorities claiming
+ short recovery of Rs. 344.587 million in aggregate on account of custom duties, sales
+ tax and income tax on royalty paid to Hyundai Motor Company (HMC) and Kia Motor
+ Corporation (KMC), taking the view that the royalty pertains to the imported CKD kits
+ as opposed to company view that the same is independent of the import of CKD kits and
+ relates to the local manufacturing of the motor vehicles.
+ During the year ended June 30, 2008, the Custom, Excise and Sales Tax Appellate
+ Tribunal has decided the case in company's favor resulting in reversal of demand to the
+ extent of Rs.257.487 million. Against the decision of Custom, Excise and Sales Tax
+ Appellate Tribunal, the Custom Authorities have filed an appeal before the High Court
+ of Sindh which is pending for hearing. It is expected that the decision will be in favour
+ of the Company. The company also expect a similar decision against the cases for the
+ balance amount of Rs.87.1 million, as the facts of the cases and questions of law involved
+ are identical.
+
+38 ANNUAL REPORT 2014
+----
+Notes To The Financial Statements
+For The Year Ended June 30, 2014
+
+ 17.2 Letter of guarantees issued by the banks amounting to Rs. 250.336 (2013: Rs. 250.336)
+ million.
+ 17.3 In respect of liabilities towards banks / financial institutions disclosed in note 12,13,15
+ and 16 to the financial statements, the banks /financial institutions have filed suits in
+ Honorable High Court of Sindh at Karachi for recovery of their liabilities through attachment
+ and sale of Companys hypothecated / mortgaged properties. The aggregate suits amount
+ is Rs. 7.228 billion.
+ The management has disputed the claim and is strongly contesting the cases. The
+ management has filed counter claims alleging that the banks claims are highly exaggerated
+ as they have charged markup on markup and other levies higher than the rate of markup
+ agreed and other charges in violation of State Bank of Pakistan rules and all other
+ applicable laws of Pakistan. The management is hopeful that the decision will be in favor
+ of the company and the base less suits shall be rejected by the concerned courts. Since
+ all the cases are pending before Honorable Courts therefore the ultimate outcome cannot
+ be established at this stage.
+ Commitments
+ 17.4 Capital expenditure commitments outstanding amounts to Rs. Nil (2013: Nil ).
+ 17.5 Commitments in respect of letters of credit other than for capital expenditure amounts to
+ Rs. Nil (2013: Nil).
+
+18 OPERATING RESULTS
+ Manufacturing Trading Total
+ Note June 30, June 30, June 30, June 30, June 30, June 30,
+ 2014 2013 2014 2013 2014 2013
+ ------------------------------------------------( Rs. in '000 )---------------------------------------------------
+ Sales 1,192,475 - 3,099 3,533 1,195,574 3,533
+ Sales tax 173,155 - 480 489 173,635 489
+ Commission and discounts 35,160 - - - 35,160 -
+ 208,315 - 480 489 208,795 489
+
+ Net sales 984,160 - 2,619 3,044 986,779 3,044
+
+ Cost of sales
+ Opening stock 9,236 9,236 31,138 32,423 40,374 41,659
+ Cost of goods manufactured 18.1 1,092,854 165,593 - - 1,092,854 165,693
+ Purchases - - 2,946 1,138 2,946 1,138
+ Closing stock (64,888) (9,236) (29,520) (31,138) (94,408) (40,374)
+ 1,037,202 165,593 4,564 2,423 1,041,766 168,116
+ Gross (loss) / profit (53,042) (165,593) (1,945) 621 (54,987) (165,072)
+
+ Distribution expenses 19 65,962 - 176 39,255 66,138 39,255
+ Administration and general expenses 20 62,470 - 166 39,368 62,636 39,368
+ 128,432 - 342 78,622 128,774 78,622
+ Operating (Loss) / profit (181,474) (165,593) (2,287) (78,002) (183,761) (243,694)
+
+
+
+
+ ANNUAL REPORT 2014 39
+----
+Notes To The Financial Statements
+For The Year Ended June 30, 2014
+
+26. REMUNERATION OF CHIEF EXECUTIVE, DIRECTORS AND EXECUTIVES
+
+ The aggregate amount charged in the accounts for the remuneration to the Chief Executive,
+ Director and Executives are as follows:
+ June 30, 2014 June 30, 2013
+ Chief Chief
+ Executive Director Executives Executive Director Executives
+ ------------------------------------ Rs. in '000' ------------------------------------
+ Managerial remuneration - 1,347 22,975 - - 9,307
+ Bonus - - - - -
+ House rent, utilities and other benefits - 424 8,910 - - 5,133
+ Retirement benefits - 109 1,408 - - 775
+ Medical - 192 4,260 - - -
+ Leave passage / assistance - - - - -
+ - - 2,072 37,553 - - 15,215
+
+ No. of persons 1 1 9 1 - 6
+
+ The chief executive, director and certain executives of the company are provided free use of company maintained cars.
+
+
+27. TRANSACTIONS WITH ASSOCIATED UNDERTAKINGS / RELATED PARTIES
+
+ The related parties and associate undertakings comprise Hyundai Motor Company, Kia Motors
+ Corporation, associated companies, staff retirement funds, directors and key management
+ personnel. Transactions with related parties and associated undertakings, other than remuneration
+ and benefits to key management personnel disclosed in the respective notes, are as follows:
+
+ June 30, June 30,
+ 2014 2013
+ ------(Rs. in '000)------
+
+
+ Sales 32,034 1,170
+ Purchases 38,442 -
+ Markup charged for the period on short term loans to associated undertakings 101,219 119,347
+ Amount received against markup on short term loans to associated undertakings 2,971 23,437
+ Loan received from director - 24,499
+ Loan recovered from associated undertaking 13,935 122,781
+
+ Transactions with associated undertakings and related parties are undertaken on an arm's
+ length basis.
+
+28. PLANT CAPACITY AND PRODUCTION
+
+ Capacity of the plant on single shift basis is 10,000 (2013:10,000) units. Production during
+ the year from the facility is 909 (2013: Nil) units. The production for the year mostly remained
+ suspended due to freezing of working capital limits by banks.
+
+
+
+ ANNUAL REPORT 2014 43
+----
+Notes To The Financial Statements
+ For The Year Ended June 30, 2014
+
+ Interest / Markup bearing Non-Interest / Markup bearing Total
+ Interest/ Maturity upto Maturity after Maturity upto Maturity after June 30,
+ mark-up rate one year one year Sub-total one year one year Sub-total 2014
+ % -------------------------------------------------------(Rupees in 000)-------------------------------------------------------
+ ON-BALANCE SHEET FINACIAL INSTRUMENTS
+
+ June 30, 2014
+ FINANCIAL ASSETS
+ Trade debts - - - 24,405 - 24,405 24,405
+ Loans to associated undertakings 13.59 738,984 - 738,984 - - - 738,984
+ Advances, deposits and other receivables - - - 676,681 - 676,681 676,681
+ Investment - - - 204,729 - 204,729 204,729
+ Cash and bank balances - - - 129,990 - 129,990 129,990
+ 738,984 - 738,984 1,035,805 - 1,035,805 1,774,789
+
+ FINANCIAL LIABILITIES
+ Long term loans 14.51-16.01 1,179,429 - 1,179,429 - - - 1,179,429
+ Long term deposits - - - - 16,700 16,700 16,700
+ Trade and other payables - - - 2,239,429 - 2,239,429 2,239,429
+ Short term finances 10.93-20.00 2,141,569 - 2,141,569 - - - 2,141,569
+ 3,320,998 - 3,320,998 2,239,429 16,700 2,256,129 5,577,128
+
+ OFF-BALANCE SHEET FINACIAL INSTRUMENTS
+ Commitment in respect of letters of credit - - - - - - -
+ Outstanding bank guarantee - - - 233,336 17,000 250,336 250,336
+ - - - 233,336 17,000 250,336 250,336
+
+ Interest / Markup bearing Non-Interest / Markup bearing Total
+ Interest/ Maturity upto Maturity after Maturity upto Maturity after June 30,
+ mark-up rate one year one year Sub-total one year one year Sub-total 2013
+ % -------------------------------------------------------(Rupees in 000)-------------------------------------------------------
+ ON-BALANCE SHEET FINACIAL INSTRUME NTS
+
+ June 30, 2013
+ FINANCIAL ASSETS
+ Trade debts - - - 28,002 - 28,002 28,002
+ Loans to associated undertakings 14.15 752,919 - 752,919 - - - 752,919
+ Advances, deposits and other receivables - - - 578,060 - 578,060 578,060
+ Investment 191,864 - 191,864 191,864
+ Cash and bank balances - - - 117,422 - 117,422 117,422
+ 752,919 - 752,919 915,348 - 915,348 1,668,267
+ FINANCIAL LIABILITIES
+ Long term loans 14.51-16.01 1,179,429 - 1,179,429 - - - 1,179,429
+ Long term deposits - - - - 17,700 17,700 17,700
+ Trade and other payables - - - 2,333,479 - 2,333,479 2,333,479
+ Accrued markup / profit - - -
+ Short term finances 10.28-20.00 2,313,764 - 2,313,764 - - - 2,313,764
+ 3,493,193 - 3,493,193 2,333,479 17,700 2,351,179 5,844,372
+
+ OFF-BALANCE SHEET FINACIAL INSTRUMENTS
+ Commitment in respect of letters of credit - - - - - - -
+ Outstanding bank guarantee - - - 233,336 17,000 250,336 250,336
+ - - - 233,336 17,000 250,336 250,336
+
+
+46 ANNUAL REPORT 2014
+----
+Pattern of Shareholding the Code of Corporate Governance
+ as at June 30, 2014
+
+
+ Number of Number of Shares % of
+ Sr # Categories of Shareholders
+ Shareholders held Shareholding
+
+ 1. Associated Companies 1 13,650,000 12.55%
+ 2. NIT and ICP - - 0.00%
+ 3. Directors, CEO, their Spouses & Minor Children 8 44,431,836 40.86%
+ 4. Executives - - 0.00%
+ 5. Public Sector Companies & Corporations 55 4,255,849 3.91%
+ 6. Banks, Development Finance lnstitutions, Non-Banking Finance
+ Companies, Insurance Companies, Modarbas & Mutual Funds 5 25,675 0.02%
+ 7. Individuals 4,102 46,371,882 42.65%
+ TOTAL 4,171 108,735,242 100.00%
+
+ DETAILS OF CATEGORIES OF SHAREHOLDERS
+
+
+ Number of Number of Shares % of
+ Sr # Names
+ Shareholders held Shareholding
+
+ 1. Associated Companies
+ 1 Dewan Sugar Mills Limited 1 13,650,000 12.55%
+ 1 13,650,000 12.55%
+ 2. NIT and ICP - - -
+
+ 3. Directors, CEO, their Spouses & Minor Children
+ Directors and CEO
+ 3.1 Dewan Muhammad Yousuf Farooqui 1 41,255,654 37.94%
+ 3.2 Dewan Abdul Baqi Farooqui 1 2,505,682 2.30%
+ 3.2 Dewan Abdul Rehman Farooqui 1 195,500 0.18%
+ 3.3 Mr. Haroon Iqbal 1 1,000 0.00%
+ 3.4 Mr. Aziz ul Haq 1 500 0.00%
+ 3.6 Mr. Waseem-ul-Haque Ansari 1 500 0.00%
+ 3.7 Syed Muhammad Anwar 1 500 0.00%
+ 7 43,959,336 40.43%
+ Spouses of Directors and CEO
+ 4 Mrs. Hina Yousuf 1 472,500 0.43%
+ 1 472,500 0.43%
+ Minor Children of Directors and CEO - - -
+
+ SHAREHOLDERS HOLDING 5% OR MORE OF THE VOTING SHARES/ INTERESTS IN THE COMPANY
+
+ Number of Number of Shares % of
+ Sr # Names
+ Shareholders held Shareholding
+
+
+ 1 Dewan Muhammad Yousuf Farooqui 1 41,255,654 37.94%
+ 2 Dewan Sugar Mills Limited 1 13,650,000 12.55%
+
+ DETAILS OF TRADING IN THE SHARES OF THE COMPANY BY DIRECTORS, CEO, CFO, COMPANY SECRETARY,
+ THEIR SPOUSES AND MINOR CHILDREN
+
+
+ During the year under review, none of the CEO, CFO, Directors, Company Secretary, their spouses
+ and minor children have traded in the shares of the Company.
+
+
+
+
+48 ANNUAL REPORT 2014
+----
+Form 34
+THE COMPANIES ORDINANCE, 1984
+(Section 236(1) and 464)
+PATTERN OF SHAREHOLDING
+1. Incorporation Number 0039756
+
+2. Name of the Company DEWAN FAROOQUE MOTORS LIMITED
+
+3. Pattern of holding of the shares
+ held by the Shareholders as at 3 0 . 0 6 . 2 0 14
+ Number of Total Shares
+4. Shareholders Shareholdings held
+ 431 1 - 100 Shares 13,613
+ 464 101 - 500 Shares 199,231
+ 995 501 - 1,000 Shares 754,808
+ 1227 1,001 - 5,000 Shares 3,702,575
+ 434 5,001 - 10,000 Shares 3,613,886
+ 162 10,001 - 15,000 Shares 2,019,341
+ 71 15,001 - 20,000 Shares 1,338,981
+ 81 20,001 - 25,000 Shares 1,932,525
+ 33 25,001 - 30,000 Shares 952,382
+ 24 30,001 - 35,000 Shares 808,550
+ 35 35,001 - 40,000 Shares 1,372,500
+ 8 40,001 - 45,000 Shares 344,799
+ 49 45,001 - 50,000 Shares 2,430,775
+ 9 50,001 - 55,000 Shares 478,500
+ 14 55,001 - 60,000 Shares 820,500
+ 6 60,001 - 65,000 Shares 381,500
+ 4 65,001 - 70,000 Shares 277,000
+ 14 70,001 - 75,000 Shares 1,043,000
+ 2 75,001 - 80,000 Shares 160,000
+ 1 80,001 - 85,000 Shares 84,000
+ 7 85,001 - 90,000 Shares 619,303
+ 2 90,001 - 95,000 Shares 180,715
+ 30 95,001 - 100,000 Shares 2,990,292
+ 9 100,001 - 110,000 Shares 946,500
+ 1 110,001 - 120,000 Shares 120,000
+ 4 120,001 - 130,000 Shares 501,090
+ 4 130,001 - 140,000 Shares 548,500
+ 4 140,001 - 150,000 Shares 590,500
+ 3 150,001 - 160,000 Shares 468,000
+ 1 160,001 - 170,000 Shares 170,000
+ 4 170,001 - 180,000 Shares 703,606
+ 1 180,001 - 190,000 Shares 185,000
+ 3 190,001 - 200,000 Shares 595,500
+ 1 200,001 - 210,000 Shares 210,000
+ 3 210,001 - 220,000 Shares 646,000
+ 1 220,001 - 240,000 Shares 235,000
+ 2 240,001 - 250,000 Shares 498,182
+ 2 250,001 - 270,000 Shares 527,654
+ 1 270,001 - 290,000 Shares 290,000
+ 1 290,001 - 300,000 Shares 300,000
+ 1 300,001 - 370,000 Shares 365,000
+ 3 370,001 - 400,000 Shares 1,196,000
+ 1 400,001 - 420,000 Shares 404,000
+ 4 420,001 - 475,000 Shares 1,890,000
+ 1 475,001 - 500,000 Shares 500,000
+ 1 500,001 - 550,000 Shares 545,500
+ 2 550,001 - 580,000 Shares 1,152,500
+ 1 580,001 - 705,000 Shares 704,234
+ 1 705,001 - 800,000 Shares 778,500
+ 1 800,001 - 1,100,000 Shares 1,100,000
+ 1 1,100,001 - 1,370,000 Shares 1,365,000
+ 1 1,370,001 - 2,300,000 Shares 2,257,500
+ 3 2,300,001 - 2,600,000 Shares 7,517,046
+ 1 2,600,001 - 13,650,000 Shares 13,650,000
+ 1 13,650,001 - 41,255,654 Shares 41,255,654
+ 4,171 TOTAL 108,735,242
+
+
+
+
+ ANNUAL REPORT 2014 49
+----
+Form 34
+ THE COMPANIES ORDINANCE, 1984
+ (Section 236(1) and 464)
+ PATTERN OF SHAREHOLDING
+
+
+
+ 5. Categories of Shareholders Shares held Percentage
+
+ 5.1 Directors, Chief Executive Officer, their spouses and minor children 44,431,836 40.86%
+ 5.2 Associated Companies, undertakings and related parties 13,650,000 12.55%
+ 5.3 NIT and ICP - 0.00%
+ 5.4 Banks, Development Financial Institutions, Non-Banking Finance Companies 25,550 0.02%
+ 5.5 Insurance Companies - 0.00%
+ 5.6 Modarabas and Mutual Funds 125 0.00%
+ 5.7 Shareholders holding 5% 54,905,654 50.49%
+ 5.8 General Public
+ a. Local 46,354,002 42.63%
+ b. Foreign 17,880 0.02%
+ 5.9 Others (Joint Stock Companies, Brokrage Houses, Employees Funds & Trustees) 4,255,849 3.91%
+
+
+
+
+50 ANNUAL REPORT 2014

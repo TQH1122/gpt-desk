@@ -1,0 +1,722 @@
+Label: N12-003
+Company: First National Equities Limited
+Report year (YEAR): 2025
+
+Meetings of the Board of Directors: During the year under review, five (05) meetings of the Board
+ of Directors of the Company were held in Pakistan and the attendance position is as follows:
+ No. of
+Sr.
+ Name of Member Status Meetings
+No.
+ Attended
+ i. Mr. Adnan Amjad Khan Independent Director & Chairman 05
+ii. Mr. Muhammad Bilal Independent Director 05
+iii. Mr. Zeshan Tahir Independent Director 05
+iv. Mrs. Ayesha Anam Non-Executive Director 02
+v. Mr. Abid Yousaf Non-Executive Director 03
+vi. Mr. Amir Shehzad Executive Director 05
+vii. Mr. Ali A. Malik Director & CEO (Former) 00
+
+
+G. DIRECTORS’ STATEMENT
+ Following is the Directors' statement on Corporate and Financial Reporting framework:
+ 1. The financial statements, prepared by the management of the Company, present fairly its
+ state of affairs, the result of its operations, cash flows and changes in equity.
+ 2. Proper books of account of the Company have been maintained.
+ 3. Appropriate accounting policies have been consistently applied in preparation of the financial
+ statements and accounting estimates are based on reasonable and prudent judgment.
+ 4. International Financial Reporting Standards, as applicable in Pakistan, have been followed
+ in preparation of financial statements and any departure there from has been adequately
+ disclosed.
+ 5. The system of internal control is sound in design and has been effectively implemented and
+ monitored.
+ 6. There are no significant doubts upon the Company's ability to continue as a going concern.
+ 7. There has been no material departure from the best practices of corporate governance, as
+ detailed in the listing regulations.
+
+H. TRANSACTIONS WITH RELATED PARTIES
+ The company has fully complied with Companies (Related Party Transactions and Maintenance of
+ Related Records) Regulations, 2018. And all the transactions are carried out in the ordinary course
+ of business at an Arm's Length Basis. Kindly refer to note-29 in the Notes to the Financial Statements
+ for further details.
+----
+FIRST NATIONAL EQUITIES LIMITED
+STATEMENT OF FINANCIAL POSITION
+AS AT JUNE 30, 2025
+
+
+ June 30, June 30,
+ Note
+ 2025 2024
+ -------------Rupees-------------
+NON CURRENT ASSETS
+Property and equipment 4 195,194,299 35,423,755
+Intangible assets 5 33,422,750 23,834,771
+Long-term other receivable 6 - 27,399,082
+Investment in associate 7 70,787,772 72,181,394
+Strategic investment 8 1,069,221,476 1,069,221,476
+Long-term deposits 9 700,000 1,602,400
+ 1,369,326,297 1,229,662,878
+CURRENT ASSETS
+Short-term investments 10 33,588,957 31,768,361
+Trade debts 11 140,007,956 148,972,633
+Loans and advances 12 921,312 1,301,969
+Trade deposits 13 3,304,470 7,016,256
+Other receivables 14 133,198,426 134,685,218
+Advance tax-net 26,742,338 26,322,296
+Cash and bank balances 15 9,226,231 274,337,920
+ 346,989,690 624,404,653
+Total Assets 1,716,315,987 1,854,067,531
+NON CURRENT LIABILITIES
+Long-term financing 16 199,948,756 198,076,436
+Loan from sponsor 17 155,175,000 155,175,000
+Deferred taxation 18 33,556,562 26,852,841
+ 388,680,318 380,104,277
+
+CURRENT LIABILITIES
+Trade and other payables 19 209,408,376 283,626,763
+Unclaimed dividend 1,399,397 1,399,397
+Current portion of long-term financing 16 34,117,997 42,734,000
+Provident fund payable 768,554 544,764
+ 245,694,324 328,304,924
+Total Liabilities 634,374,642 708,409,201
+Contingencies and commitments 20 - -
+Net Assets 1,081,941,345 1,145,658,330
+
+REPRESENTED BY:
+Authorized share capital 21 5,000,000,000 5,000,000,000
+Issued, subscribed and paid-up share capital 21 2,672,863,310 2,672,863,310
+Discount on right shares (1,508,754,317) (1,508,754,317)
+Accumulated loss (92,333,025) (21,275,505)
+ 1,071,775,968 1,142,833,488
+Unrealized gain on re-measurement of investments classified at fair value through 10,165,377 2,824,842
+OCI
+ 1,081,941,345 1,145,658,330
+
+
+
+The annexed notes from 1 to 43 form an integral part of these financial statements.
+
+
+
+
+ ------------ s/d.------------ ------------ s/d.------------ --------- s/d.---------
+ Chief Executive Officer Chief Financial Officer Director
+----
+FIRST NATIONAL EQUITIES LIMITED
+NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2025
+
+ Agricultural Textile
+ - 501 Pak Agro Packaging Limited(GEM) - - 9,357 4,128
+ Refinery Companies
+ - 926,200 Cnergyico PK Limited - - 5,111,049 3,565,870
+ - 100 National Refinery Limited - - 30,483 26,548
+ Leasing Companies
+ - 112,500 SME Leasing Limited - - 130,500 267,750
+ Brokerage Companies
+ 2,350,000 - Pervez Ahmed Consultancy Services Limited 8,194,200 7,332,000 - -
+
+
+ 3,452,100 2,884,801 13,833,085 18,721,157 21,858,735 17,473,471
+
+ Unrealized gain/(loss) on re-measurement of investments classified at fair value through 4,888,072 (4,385,264)
+ profit or loss - net
+ 18,721,157 18,721,157 17,473,471 17,473,471
+
+
+10.3 The company holds 31,501 (2024: 39,390) shares of different inactive companies having no fair value at year end.
+10.4 Securities having market value of Rs. 23.972 million (2024: Rs 28.730 million) have been pledged with Pakistan Stock Exchange
+ Limited and National Clearing Company of Pakistan Limited to meet trading requirements.
+10.5 Equity investments measured at fair value through other comprehensive income includes 10,000 shares (2024: 10,000) of Pioneer
+ Cement Limited having market value of Rs. 2.281 million (2024: 1.687 million) are under litigation with Sindh Industrial Trading
+ Estate as disclosed in note 20.1 to these financial statements.
+
+ 11 TRADE DEBTS June June
+ Note
+ 30, 2025 30, 2024
+ ------------(Rupees)------------
+
+ Considered good 140,007,956 148,972,633
+ Considered doubtful 206,652,316 218,400,607
+ 11.1 346,660,272 367,373,240
+ Less: Provision for expected credit losses 11.3 (206,652,316) (218,400,607)
+ 140,007,956 148,972,633
+
+ 11.1 This includes Rs. 14.409 million (2024: Rs. 32.355 million) due from related parties and maximum aggregate amount outstanding at
+ any time during the year from related parties was Rs. 24.356 million (2024: Rs. 141.524 million).
+11.1.1 Names of each related party from whom the balance is outstanding is as follows:
+
+ Closing Receivable as at 30-Jun Maximum Balance outstanding
+ 2025 2024 2025 2024
+ Mr. Ali Aslam Malik - 5,074,063 - 56,300,498
+ Mr. Umer Ali Malik 13,796,306 17,406,458 17,407,740 25,566,067
+ Mr. Essa Ali Malik - 2,884,000 - 32,261,076
+ Ms. Fatima Ali Malik 70,000 2,724,665 2,726,685 15,403,492
+ Mrs. Adeela Ali 150 3,639,309 3,649,109 11,517,278
+ Other Related Parties 542,859 626,734 572,599 475,714
+ 14,409,315 32,355,229 24,356,133 141,524,125
+11.2 The Company holds securities with a cumulative fair value of Rs.445.014 million (2024:Rs.2,257.973 million) owned by its clients as
+ collateral against trade debts. Refer to note 3.7 for details around the Company's methodology for computing expected credit losses
+ under the expected credit loss model under IFRS 9.
+ June June
+ Note
+ 30, 2025 30, 2024
+ ------------(Rupees)------------
+11.3 Movement in provision for expected credit losses
+ Opening balance 218,400,607 232,719,068
+ Reversal for the year 26 (11,748,291) (14,318,461)
+ Closing balance 206,652,316 218,400,607
+
+ 12 LOANS AND ADVANCES
+
+ Advances - unsecured and considered good
+ - to employees against salary and expenses-net 921,312 1,301,969
+----
+FIRST NATIONAL EQUITIES LIMITED
+NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2025
+
+
+ 19 TRADE AND OTHER PAYABLES June June
+ Note
+ 30, 2025 30, 2024
+ ------------(Rupees)------------
+
+ Creditors 19.1 6,219,018 114,669,439
+ Other trade payables - net of commission and taxes 143,352,836 143,352,836
+ Accrued expenses 17,966,345 13,262,021
+ Others 19.2 41,870,177 12,342,467
+ 209,408,376 283,626,763
+
+19.1 This includes Rs.95,450 (2024 : Rs.265,205) due to related parties.
+19.2 This includes Rs.27 million (2024: Nil) payable to Mr. Ali Aslam Malik, a substantial shareholder and former Chief Executive
+ Officer of the Company. The balance is short-term, unsecured and interest-free.
+
+20 CONTINGENCIES AND COMMITMENTS
+20.1 Contingencies
+ a) Trade and other payables of the company include an amount of Rs. 143.353 million payable to M/S Abandoned Properties
+ Organization (APO) against which APO has additional claims against the company and the matter is under litigation in the Sindh
+ High Court since April 5,2013. The company's legal counsel is of the view that the company has a favorable case based on merit.
+ Accordingly, the company has not provided for the APO’s additional claims against the Company.
+ b) Civil litigation in the Sindh High Court is under process between Sindh Industrial Trading Estate (S.I.T.E.) and the Company, for
+ dispute of over and above markup after repayment as per agreement. The Company has settled its liability in the light of court order
+ dated October 21, 2013 by making payments amounting to Rs. 220 million. The Company, based on reasonable grounds, expects
+ that the ultimate outcome of the case will be in the favor of the Company.
+ c) The Assistant Commissioner, Sindh Revenue Board has started audit proceedings on the basis of audited accounts for the tax
+ period July 2014 to June 2020 and consequently passed order dated 2 February, 2022 creating a demand of Rs. 12.028 million. The
+ company has challenged the order before Commissioner (Appeals) Sindh Revenue Board. The Company, based on reasonable
+ grounds, expects that the ultimate outcome of the case will be in the favor of the company.
+ d) Company has filed writ petition in Lahore High Court against SECP for impugned investigation order dated 02-03-2021 and Court
+ has granted stay on it.
+ e) Bank Alfalah Limited has filed a litigation in the High Court of Sindh, Karachi, against First National Equities Limited (FNEL) and
+ another defendant. regarding an alleged recovery of PKR 656.016 million, inclusive of principal, mark-up, and other charges. The
+ Company has strongly contested the claims, citing multiple settlement agreements executed in 2020 and denying any default under
+ these agreements. The matter is pending adjudication and based on reasonable grounds the legal counsel, of the Company expects
+ that the ultimate outcome of the case will be in its favor.
+
+20.2 Commitments June June
+ 30, 2025 30, 2024
+ ------------(Rupees)------------
+ Settlement Commitments
+ Outstanding settlements against investments in regular market 11,640 7,378,899
+
+ 21 SHARE CAPITAL
+
+21.1 Authorized share capital
+ 500,000,000 (2024: 500,000,000) Ordinary shares of Rs. 10 each 5,000,000,000 5,000,000,000
+
+21.2 Issued, subscribed and paid-up share capital
+
+ 50,000,000 (2024: 50,000,000) Ordinary shares of Rs. 10 each 500,000,000 500,000,000
+ 7,500,000 (2024: 7,500,000) Ordinary shares of Rs. 10 each
+ 75,000,000 75,000,000
+ issued as fully paid bonus shares
+ 80,500,000 (2024: 80,500,000) Ordinary shares of Rs. 10 each
+ issued fully paid in cash as right shares at discount 805,000,000 805,000,000
+----
+FIRST NATIONAL EQUITIES LIMITED
+NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2025
+
+
+ June June
+ 30, 2025 30, 2024
+ ------------(Rupees)------------
+ 3,809,831 (2024: 3,809,831) Ordinary shares of Rs. 10 each
+ 38,098,310 38,098,310
+ issued fully paid in cash as right shares at discount
+ 125,476,500 (2024: 125,476,500) Ordinary shares of Rs. 10 each
+ 1,254,765,000 1,254,765,000
+ issued fully paid in cash as right shares at discount
+ 2,672,863,310 2,672,863,310
+
+ There is no agreement with shareholders for voting rights, board selection, rights of refusal, and block voting.
+
+21.3 The following shares were held by the related parties of the Company:
+ June 30, 2025 June 30, 2024
+ Shares held Percentage Shares held Percentage
+
+ First Florance Developers (Pvt.) Limited 71,280,577 26.67% 82,972,650 31.04%
+ Mr. Ali Aslam Malik 29,756,134 11.13% 29,756,134 11.13%
+ MCD Pakistan Limited 2,095,000 0.78% 2,452,950 0.92%
+ First Pakistan Securities Limited 8,061,308 3.02% 8,711,308 3.26%
+ Switch Securities (Pvt.) Limited 3,527,006 1.32% 3,527,006 1.32%
+
+ The Company's directors hold 107,400 shares as at June 30, 2025 (2024: 29,873,459 shares).
+
+22 OPERATING REVENUE June June
+ Note
+ 30, 2025 30, 2024
+ ------------(Rupees)------------
+
+ Brokerage income 22.1 5,678,883 30,959,644
+ Dividend income 2,880,111 2,956,948
+ 8,558,994 33,916,592
+22.1 Brokerage income
+ Gross Sales 6,518,218 35,062,605
+ Less: Sales tax 839,335 4,102,961
+ 5,678,883 30,959,644
+
+23 ADMINISTRATIVE EXPENSES
+ Salaries, allowances and other benefits 23.1 17,101,895 30,651,500
+ Rent, rates and taxes 1,954,014 2,702,542
+ Fuel, repairs and maintenance 2,791,876 5,679,456
+ Utilities 4,980,070 10,504,897
+ Fees and subscription 2,726,303 2,352,201
+ Travelling and conveyance 619,867 430,170
+ Depreciation 4 679,456 901,612
+ Legal and professional charges 6,481,800 8,666,670
+ Entertainment 2,425,628 6,218,791
+ Others 2,013,305 5,316,491
+ 41,774,214 73,424,330
+
+24 FINANCE COST
+ Mark-up on:
+ Margin trading - 817,005
+ Bank and other charges 47,885 19,716
+ 47,885 836,721
+ Notional expenses 16 25,256,319 23,224,599
+ 25,304,204 24,061,320
+----
+FIRST NATIONAL EQUITIES LIMITED
+NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2025
+
+
+27.4 The aggregate of minimum/ final tax and income tax, amounting to Rs.585,503 represents tax liability of the company calculated
+ under the relevant provisions of the Income Tax Ordinance, 2001.
+
+28 (LOSS)/EARNINGS PER SHARE - BASIC AND DILUTED
+ Basic (loss)/earnings per share is calculated by dividing profit after tax for the year by weighted average number of shares
+ outstanding during the period, as follows:
+ June June
+ 30, 2025 30, 2024
+ ------------(Rupees)------------
+ Loss after taxation attributable to ordinary shareholders (78,680,682) (51,472,661)
+ Weighted average number of ordinary shares in issue during the year 267,286,331 267,286,331
+ Loss per share (0.29) (0.19)
+28.1 No figure for diluted (loss)/earnings per share has been presented as the Company has not issued any dilutive instruments carrying
+ options which would have an impact on earnings per share when exercised.
+
+29 RELATED PARTY TRANSACTIONS
+ Related parties comprise of the Associated Companies, staff retirement funds, directors and key management personnel. The
+ Company in the normal course of business carries out transactions with various related parties at mutually agreed terms and
+ conditions. Detail of related parties to whom the Company have transacted along with relationship and transactions with related
+ parties, other than those which have been disclosed elsewhere in these financial statements, are as follows:
+ June 30, 2025
+
+ Key Management Associates Other related parties Total
+
+ Rupees
+ Transactions during the year
+ Purchase of marketable securities for and on behalf of 553,712,070 - 232,250 553,944,320
+ Sale of marketable securities for and on behalf of 561,638,639 10,903 1,883,072 563,532,614
+ Brokerage income - - 8,370 8,370
+ Remuneration to key management personnel 3,300,000 - - 3,300,000
+ Provident fund contribution accrued - - 259,104 259,104
+
+
+
+
+ June 30, 2024
+ Key Management Associates Other related parties Total
+ Rupees
+ Transactions during the year
+ Purchase of marketable securities for and on behalf of 12,580,437,927 - 15,282,374,223 27,862,812,150
+ Sale of marketable securities for and on behalf of 12,576,915,339 1,439,505 15,253,551,113 27,831,905,957
+ Remuneration to key management personnel 8,400,000 - - 8,400,000
+ Advance provided against purchases - - 17,150,000 17,150,000
+ Advance received back - - 17,800,000 17,800,000
+ Provident fund contribution accrued - - 345,407 345,407
+
+ RELATED PARTY TRANSACTIONS
+ Name and nature of relationship with related parties
+ Aggregate
+ Number of shares
+ Name / Description Basis of Relationship percentage of
+ as at June 30, 2025
+ holding
+ Mrs. Ayesha Anam Director of the company 0.00% 500
+ Mr. Adnan Amjad Khan Director of the company 0.00% 500
+ Mr. Zeeshan Tahir Director of the company 0.00% 500
+ Mr. Muhammad Bilal Director of the company 0.00% 500
+ Mr. Amir Shehzad Director of the company 0.04% 105,400
+ MCD Pakistan Limited Common Directorship 0.78% 2,095,000
+ Sponsor/Substantial
+ First Florance Developers (Pvt.) Limited 26.67% 71,280,577
+ Shareholder
+----
+FIRST NATIONAL EQUITIES LIMITED
+NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2025
+
+
+ Aggregate
+ Number of shares
+ Basis of Relationship percentage of
+ as at June 30, 2025
+ holding
+
+ Mr. Ali Aslam Malik Substantial Shareholder 11.13% 29,756,134
+ Coastal Company Limited Associated Company 0.04% 99,032
+ Kingbhai Digisol (Private) Limited Note 29.1 7.7% -
+ Substantial Shareholder is 2.96% 7,921,808
+ First Pakistan Securities Limited the member of the
+ company
+ Switch Securities (Private) Limited Significant Influence of 1.05% 2,816,506
+ substantial shareholder
+
+29.1 Shareholding figure presented reflect shareholding in Kingbhai's ordinary, voting shares only.
+29.2 The Company has not charged brokerage commission on trading of marketable securities by sponsors, directors and their
+ immediate family members in pursuance of PSX notice No. PSX/N-1258.
+
+30 REMUNERATION OF CHIEF EXECUTIVE, DIRECTORS AND EXECUTIVES
+
+ The aggregate amounts charged in the financial statements for remuneration, including benefits to the chief executive, directors and
+ executives of the Company as per terms of the employment are as follows:
+ June 30, 2025 June 30, 2024
+ Executive Executive
+ Chief Executive Executives Chief Executive Executives
+ Directors Directors
+ Rupees
+
+ Managerial remuneration 882,353 1,058,824 944,118 3,529,412 1,411,765 2,223,529
+ Medical allowances 88,235 105,882 94,412 352,941 141,176 222,353
+ Conveyance and travelling 132,353 158,824 141,618 529,412 211,765 333,529
+ House rent allowance 397,059 476,471 424,853 1,588,235 635,294 1,000,588
+ Number of persons 1 1 2 1 1 2
+
+ The chief executive, executive directors and executives are provided with the free use of Company's owned and maintained cars.
+ Remuneration to other directors
+ No amount is charged in the financial statements for fee to Directors for the year ended June 30, 2025 (2024: Rs. Nil).
+30.1 Executive mean an employee of a company other than chief executive and director whose basic salary exceeds 1.2 million.
+ 31 FINANCIAL INSTRUMENTS BY CATEGORY
+
+ June 30, 2025
+ Amortized cost FVOCI FVTPL Total
+
+ Rupees
+ Assets
+ Non-current assets
+ Long-term deposits 700,000 - - 700,000
+ Strategic investment - - 1,069,221,476 1,069,221,476
+
+ Current assets
+ Short-term investments - 14,867,800 18,721,157 33,588,957
+ Trade debts 140,007,956 - - 140,007,956
+ Loans and advances 921,312 - - 921,312
+ Trade deposits and short-term prepayments 3,304,470 - - 3,304,470
+ Other receivables 133,198,426 - - 133,198,426
+ Cash and bank balances 9,226,231 - - 9,226,231
+
+ Liabilities
+ Current liabilities
+ Trade and other payables 209,408,376 - - 209,408,376
+ Unclaimed dividend 1,399,397 - - 1,399,397
+ Current portion of long-term financing 34,117,997 - - 34,117,997
+ Provident fund payable 768,554 - - 768,554
+----
+FIRST NATIONAL EQUITIES LIMITED
+NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2025
+
+
+ An analysis of the significant financial assets that are individually impaired is as under. The factors in determining the impairment
+ loss mainly comprises management's assessment of potential loss which is expected to arise on these financial assets. Such
+ assessment is mainly based on the potential recoveries/cash flow from customers.
+
+ June 30, 2025
+ Total outstanding
+ Up to one month One to three months More than three months
+ amount
+ Rupees
+
+ Financial instruments:
+ Trade debts 346,660,272 80,036 2,671,899 343,908,337
+
+ June 30, 2024
+ Total outstanding
+ Up to one month One to three months More than three months
+ amount
+ Rupees
+
+ Financial instruments:
+ Trade debts 367,373,240 16,499,634 20,834,250 330,039,356
+
+
+ Although the Company has made provision against the aforementioned portfolio, the Company still holds certain collateral securities
+ The credit quality of Company's liquid funds can be assessed with reference to external credit ratings as follows:
+
+ June June
+ 30, 2025 30, 2024
+ -------(Rupees)----------
+ BANKS Short term Agency
+ Conventional Banks
+ Bank Alfalah Limited A1+ PACRA 9,195,038 (1,832,815)
+ MCB Bank Limited A1+ PACRA 33,171 33,171
+ Habib Metropolitan Bank Limited A1+ PACRA 15,368 15,368
+ Allied Bank Limited A1+ PACRA 2,279 2,279
+ The Bank of Punjab A1+ PACRA 14,466 14,466
+
+ NIB Bank Limited - - 4,706 4,706
+ Soneri Bank Limited A1+ PACRA 5,000 5,000
+ Bank AL Habib Limited A1+ PACRA 6,128 (6,752,850)
+ Shariah Compliant
+ Bank Makramah Limited (formerly Summit Bank Ltd.) - - (64,925) 282,848,595
+ 9,211,231 274,337,920
+
+
+32.3 Liquidity risk
+ Liquidity risk is the risk that the Company will encounter difficulty in meeting obligations associated with financial liabilities that are
+ settled by delivering cash or another financial asset. The Company currently is not exposed to significant level of liquidity risk,
+ keeping in view the current market situation. Negotiations are in progress with financial institutions to meet any deficit associated
+ with short-term liquidity commitments, should such a deficit arise.
+ The table below classifies the Company's financial liabilities into relevant maturity groupings based on the time to contractual
+ maturity date, as at the balance sheet date.
+
+
+
+
+ June 30, 2025
+
+ More than three months
+ Up to three months More than one year Total
+ and up to one year
+
+ Rupees
+
+ Current liabilities
+ Trade and other payables 66,055,540 - 143,352,836 209,408,376
+ Unclaimed dividend - 1,399,397 - 1,399,397
+ Current portion of long-term financing - 34,117,997 - 34,117,997
+ Provident fund - 253,072 - 253,072
+
+ Non current liabilities
+ Long-term financing - - 199,948,756 199,948,756
+
+ Loan from sponsor - - 155,175,000 155,175,000
+----
+FIRST NATIONAL EQUITIES LIMITED
+NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2025
+
+ June 30, 2024
+ More than three months
+ Up to three months More than one year Total
+ and up to one year
+
+ Rupees
+ Current liabilities
+ Trade and other payables 140,273,927 - 143,352,836 283,626,763
+ Unclaimed dividend - 1,399,397 - 1,399,397
+ Current portion of long-term financing - 42,734,000 - 42,734,000
+ Provident fund - 345,407 - 345,407
+
+ Non current liabilities
+ Long-term financing - - 198,076,436 198,076,436
+ Loan from sponsor - - 155,175,000 155,175,000
+
+
+32.4 Fair value of financial assets and liabilities
+ Various judgments and estimates are made in determining the fair value of financial instruments that are recognized and measured
+ at fair value in the Company's financial statements. To provide an indication about the reliability of inputs used in determining fair
+ value, financial instruments have been classified into three levels, as prescribed under accounting standards. An explanation of each
+ level follows the table:
+
+ Recurring Fair Value Measurement as Total
+ Level 1 Level 2 Level 3
+ at June 30, 2025 Rupees
+
+ Short-term investment - at FVOCI 14,867,800 - - 14,867,800
+ Short-term investment - at FVTPL 18,721,157 - - 18,721,157
+ Strategic investment - at FVTPL - - 1,069,221,476 1,069,221,476
+
+ Recurring Fair Value Measurement Total
+ Level 1 Level 2 Level 3
+ as at June 30, 2024 Rupees
+
+ Short-term investment - at FVOCI 14,294,890 - - 14,294,890
+ Short-term investment - at FVTPL 17,473,471 - - 17,473,471
+ Strategic investment - at FVTPL - - 1,069,221,476 1,069,221,476
+
+ In the fair value hierarchy in the preceding table, inputs and valuation techniques are as follows:
+
+ - Level 1: Quoted market price (unadjusted) in an active market
+ - Level 2: Valuation techniques based on observable inputs
+ - Level 3: Valuation techniques using significant unobservable inputs. This category includes all instruments where the valuation
+ technique includes inputs not based on observable data.
+ There were no transfers amongst the levels during the current and preceding year.
+
+33 CAPITAL RISK MANAGEMENT
+33.1 The objective of managing capital is to ensure the Company's ability to continue as a going concern so that it can continue to
+ provide adequate returns to shareholders and benefits for other stakeholders, and to maintain an optimal capital structure to reduce
+ the cost of capital.
+ In order to maintain or adjust the capital structure, the Company may adjust the amount of dividends paid to shareholders, return
+ capital to shareholders, issue new shares or sell assets to reduce debt.
+ Consistent with others in the industry, the Company manages its capital risk by monitoring its debt levels and liquid assets, and
+ keeping in view future investment requirements as well as shareholder expectations.
+
+ June June
+ 30, 2025 30, 2024
+ --------(Rupees)-----------
+
+ Total borrowings 389,241,753 395,985,436
+ Total equity 1,071,775,968 1,142,833,488
+ Total capital 1,461,017,721 1,538,818,924
+ Gearing ratio 26.64% 25.73%
+----
+STATEMENT UNDER SECTION 134(3) OF THE COMPANIES ACT, 2017.
+A. The sale of investment at best available price by the company in Kingbhai Digisol (Private)
+ Limited. Accordingly, management has decided to take the approval from its shareholders in our
+ forthcoming Annual General Meeting. Information required under section 134 (3) are given
+ below:
+ Name of Investee Company Kingbhai Digisol (Private) Limited
+ Nature, Amount and Extent of Investment To be calculated on the basis of Fair Market
+ Value (FMV)
+ Description/Name of Asset Ordinary Shares
+ Acquisition date of Asset 27-06-2019
+ Cost Rs. 500,000/-
+ Revalued amount and date of revaluation PKR 1.5 Billion
+ (30-06-2025)
+ Book value Carried out at Fair Value
+ Approximate current market price Negotiable market price which can be estimated
+ on the basis of prevailing market parameters and
+ is based on open market standards.
+ In case of sale, if the expected sale price is Not Applicable
+ lower than book value or fair value, then the
+ reasons thereof;
+ In case of lease of assets, tenure, lease Not Applicable
+ rentals, increment rate; mode/basis of
+ determination of lease rentals; and other
+ important terms and conditions of the lease;
+ Average market price of the shares intended to On the basis of Fair Market Value (FMV)
+ be sold during preceding six months
+ Break-up value of the shares intended to be Rs. 1245.76
+ sold on the basis of last audited financial
+ statement
+ Price at which shares will be sold On the basis of Fair Market Value (FMV)
+ Terms and conditions Not applicable
+ Benefits likely to accrue to the company and Capital Gains
+ the shareholders from the proposed
+ investment
+ The proposed manner of disposal of the said Sale of equity investment on the basis of Fair
+ asset Market Value (FMV)
+ In case the company has identified a buyer, Not applicable
+ who is a related party
+ Purpose of the sale or disposal of assets The purpose of sale of investment is to widen the
+ scale of company’s investment for expansion of
+ existing operational capacity and investment in
+ other profitable sectors. Capital Gains are
+ expected to accrue to members and further the
+ utilization of proceeds from this sale will be
+ decided by the company accordingly under the
+ relevant laws and jurisdiction.
+ Time and place for inspection of concerning The documents relevant to such disclosure can
+ documents be inspected at the principal office of the
+----
+ANNUAL REPORT 2025 |
+ The Companies ACT, 2017
+ The Companies (General Provisions and Forms) Regulations,
+ 2018[Section 227(2)(f)]
+ Pattern of Shareholding
+ PART -I Form - 20
+1.1 Name of The FirstNationalEquities Limited
+ PART -II
+2.1 Pattern of Holding of the Shares held by the Shareholders as at: June 30, 2025.
+
+2.2 Shareholding
+ Total Shares held
+ No. of Shareholders From To
+ 305 1 100 6,904
+ 253 101 500 101,145
+ 360 501 1,000 325,498
+ 885 1,001 5,000 2,637,891
+ 452 5,001 10,000 3,733,919
+ 201 10,001 15,000 2,655,781
+ 181 15,001 20,000 3,353,312
+ 126 20,001 25,000 2,963,107
+ 78 25,001 30,000 2,223,123
+ 71 30,001 35,000 2,363,891
+ 56 35,001 40,000 2,155,962
+ 27 40,001 45,000 1,147,895
+ 83 45,001 50,000 4,129,687
+ 31 50,001 55,000 1,641,510
+ 25 55,001 60,000 1,467,511
+ 24 60,001 65,000 1,525,342
+ 18 65,001 70,000 1,230,688
+ 32 70,001 75,000 2,371,434
+ 21 75,001 80,000 1,655,132
+ 15 80,001 85,000 1,239,127
+ 12 85,001 90,000 1,058,281
+ 8 90,001 95,000 735,716
+ 54 95,001 100,000 5,379,591
+ 15 100,001 105,000 1,533,503
+ 12 105,001 110,000 1,298,983
+ 10 110,001 115,000 1,122,881
+ 17 115,001 120,000 2,024,826
+ 15 120,001 125,000 1,853,300
+ 11 125,001 130,000 1,406,971
+ 7 130,001 135,000 933,076
+ 4 135,001 140,000 552,042
+ 5 140,001 145,000 720,000
+ 18 145,001 150,000 2,683,035
+ 8 150,001 155,000 1,227,413
+ 4 155,001 160,000 633,241
+ 1 160,001 165,000 165,000
+ 4 165,001 170,000 674,200
+ 4 170,001 175,000 695,018
+ 6 175,001 180,000 1,069,784
+ 1 180,001 185,000 180,500
+ 3 185,001 190,000 562,682
+ 1 190,001 195,000 193,000
+ 20 195,001 200,000 3,992,667
+ 8 200,001 205,000 1,618,790
+ 4 205,001 210,000 833,960
+ 3 210,001 215,000 639,769
+ 5 215,001 220,000 1,096,500
+ 3 220,001 225,000 670,090
+ 1 225,001 230,000 225,087
+ 2 230,001 235,000 468,500
+ 2 235,001 240,000 480,000
+ 2 240,001 245,000 483,000
+ 6 245,001 250,000 1,500,000
+----
+ANNUAL REPORT 2025 |
+
+
+
+
+First National Equities Limited As On: June 30, 2025
+2.3 Categories of Shareholder Folios Physical CDC Share held Percentage
+ 2.3.1 - Directors, CEO, Their Spouse and Minor Childern 5 - 107,400 107,400 0.04
+ 2.3.2 - Associated Companies, Undertakings & Related Parties 3 - 10,016,808 10,016,808 3.75
+ 2.3.4 - Banks, DFIs, NBFCs 1 - 1 00 ,0 00 100,000 0.04
+ 2.3.8 - A. General Public (Local) 3,596 31,953 180,099,332 180,131,285 67.39
+ 2.3.8 - B. General Public (Foreigner) 2 - 4,575 4,575 0.00
+ 2.3.9 - A. Other Companies (Local) 29 - 76,926,263 76 ,9 26 ,263 28.78
+ 3,636 31,953 267,254,378 267,286,331 100.00
+
+Shareholders More Than 10.00%
+ FIRST FLORANCE DEVELOPERS (PVT.) LIMITED 3 71,280,577 26.67
+ MR. ALI ASLAM MALIK 5 29,756,134 11.13

@@ -1,0 +1,841 @@
+Label: N08-005
+Company: Barkat Frisian Agro Limited
+Report year (YEAR): 2025
+
+TABLE OF CONTENTS
+
+10 09
+14 20
+ Chairman's Review CEO's Message
+
+
+
+
+27 43
+ Directors' Profile Directors' Report
+
+
+
+
+ Sustainability Financials at a Glance
+
+
+
+Dupont Analysis 36
+Gender Pay Gap 37
+Notice of Annual General Meeting (English) 38
+Wealth Generated And Distributed 44
+Review Report on Code of Corporate Governance 45
+Statement of Compliance with Code of Corporate Governance 46
+Report of the Audit Committee 50
+Auditor Report 53
+Financial Statements 59
+Pattern of Shareholding 96
+Directors' Report (Urdu) 101
+Chairmain Review Report (Urdu) 103
+
+
+
+
+ ANNUAL REPORT 2025 | 03
+----
+Pattern of Shareholding
+
+A statement of the pattern of shareholding in the Company as at 30 June 2025 is in subsequent pages.
+
+Related Party Transactions
+
+The Company has made the necessary disclosure about related party transactions in its financial
+statements annexed with this annual report. Such disclosure is in line with the requirements of the 4th
+Schedule to the Companies Act, 2017 and applicable International Financial Reporting Standards.
+
+Commitments and Contingencies
+
+As at the date of this report, there are no major commitments or contingencies affecting the financial
+position of the Company.
+
+Appointment of Auditors
+
+The Audit Committee and the Board have recommended to the shareholders the appointment of M/s
+Naveed Zafar Ashfaq Jaffery & Co., Chartered Accountants as auditors of the Company for FY 2026 in
+the ensuing Annual General Meeting.
+
+Acknowledgements
+
+Alhamdulillah, we are deeply grateful to our valued stakeholders—shareholders, bankers, Customers
+and partners—for their continued trust and support, which has enabled the Company’s growth and
+diversification over the past five years. We also thank the Pakistan Stock Exchange, the Securities &
+Exchange Commission of Pakistan, and the Central Depository Company for their cooperation. Above
+all, we appreciate the dedication of our employees, whose efforts remain the foundation of our success.
+Together, we are building not only a company but a lasting legacy of growth and achievement.
+
+
+
+
+ ANNUAL REPORT 2025 | 25
+----
+STATEMENT OF FINANCIAL POSITION
+AS AT JUNE 30, 2025
+
+
+ Note 2025 2024
+
+ ----------------(Rupees)---------------
+EQUITY AND LIABILITIES
+
+Share Capital and Reserves
+Share capital 5 309,990,384 90,000,000
+Share premium 6 1,093,430,873 -
+Revaluation surplus on property, plant and equipment 7 262,175,728 272,228,763
+Unappropriated profit 1,433,744,683 682,004,979
+ 3,099,341,668 1,044,233,742
+Non Current Liabilities
+Long term loan 8 625,000 1,875,000
+Long term loan from associate 9 - 138,981,808
+Lease liabilities 10 6,144,660 -
+Deferred liabilities 11 78,056,188 63,018,838
+ 84,825,848 203,875,646
+
+Current Liabilities
+Current portion of long term loan 8 1,250,000 10,384,394
+Current portion of long term loan from associate 9 - 15,790,009
+Current portion of lease liabilities 10 4,421,279 -
+Short term borrowings 12 314,846,538 433,956,414
+Loan from sponsors 13 - 57,987,364
+Trade and other payables 14 334,684,592 243,201,472
+Accrued markup 2,445,934 27,803,050
+ 657,648,343 789,122,703
+TOTAL EQUITY AND LIABILITIES 3,841,815,859 2,037,232,091
+
+Contingencies and commitments 15 - -
+
+ASSETS
+
+Non Current Assets
+Property, plant and equipment 16 810,861,965 693,777,870
+Right-of-use asset 17 9,627,842 -
+Long term deposits 18 6,276,230 5,633,330
+ 826,766,037 699,411,200
+
+Current Assets
+Stock in trade 19 447,332,754 311,028,794
+Trade debts 20 1,268,551,645 891,085,143
+Derivative asset 21 7,746,863 -
+Advances, deposits and prepayments 22 23,684,599 17,065,292
+Advance sales tax 126,548,824 30,000,000
+Advance tax - net 23 48,428,850 46,018,985
+Short term investments 24 1,021,462,467 106,075
+Cash and bank balances 25 71,293,820 42,516,602
+ 3,015,049,822 1,337,820,891
+TOTAL ASSETS 3,841,815,859 2,037,232,091
+
+
+The annexed notes 1 to 47 form an integral part of these financial statements.
+
+
+
+
+ CHIEF EXECUTIVE OFFICER DIRECTOR CHIEF FINANCIAL OFFICER
+
+60 | Barkat Frisian Agro Limited
+----
+NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2025
+
+
+
+4.22 Derivative financial instruments
+
+ The Company uses derivative financial instruments to hedge its exposure to foreign exchange arising from operational
+ activities. Any gain or loss from re-measuring the hedging instruments at fair value is recognized in the statement of profit or
+ loss.
+
+4.23 Offsetting of financial assets and liabilities
+
+ Financial assets and liabilities are offset and the net amount reported in the statement of financial position if, and only if, there
+ is a currently enforceable legal right to offset the recognized amounts and there is an intention to settle on a net basis or to
+ realize the assets and settle liabilities simultaneously. Incomes and expenses arising from such assets and liabilities are also
+ offset accordingly.
+
+
+ 2025 2024 2025 2024
+
+ ----------(Number of Shares)--------- ----------------(Rupees)---------------
+5 Share capital
+
+
+ Authorized share capital 310,000,000 1,000,000 310,000,000 100,000,000
+
+ Issued, subscribed and paid up capital
+
+ Ordinary shares of Rupee 1/- (2024 : 100/-) 309,990,384 900,000 309,990,384 90,000,000
+ each fully paid in cash
+
+5.1 The shareholders are entitled to receive all distributions including dividends and other entitlements in the form of cash, bonus
+ and right shares, as the case may be, as and when declared by the Company. All shares carry one vote per share without
+ restriction.
+ Note 2025 2024
+
+ ------Number of Shares------
+5.2 Movement in shares
+
+ Opening number of Shares 90,000,000 900,000
+ Right shares issued against:
+ - Conversion of loan 9 76,127,692 -
+ - Paid in cash by sponsors 76,127,692 -
+ 152,255,384 -
+ Ordinary shares issued to public against fully paid in cash 67,735,000 -
+ Closing number of Shares 5.2.1 309,990,384 900,000
+
+
+5.2.1 During the year, the shareholders of the Company, in an Extraordinary General Meeting held on September 25, 2025,
+ resolved to alter the existing share capital structure. As per the resolution, each ordinary share of the Company having a face
+ value of Rs. 100 was subdivided into 100 ordinary shares of Rs. 1 each. This alteration was carried out by way of a share
+ split and did not result in any change in the rights and privileges associated with the shares.
+
+ After the share split, the company issued 152.255 million rights shares at par value of Rs. 1 each on December 27, 2024. As
+ a result, the paid-up capital increased from 90 million shares to 242.255 million shares. The consideration for the rights
+ shares was settled through the conversion of a loan from a related party.
+
+ Further, the Company issued 67.735 million Initial Public Offering shares at Rs. 1 per share. The primary goal of this issue is
+ to fund the establishment of a new, state-of-the-art production facility at the M-3 Industrial City, Faisalabad and repayment of
+ loan from related party as mentioned in prospectus . This strategic expansion will enable the Company to scale its production
+ capacity, meeting the increasing demand for pasteurized egg products in both the domestic and export markets.
+
+
+ ANNUAL REPORT 2025 | 73
+----
+NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2025
+
+
+
+5.3 The status of utilization of initial Public Offer (IPO) proceeds are as follows:
+ Fund
+ Purpose of utilization of IPO proceeds Allocation Cost Utilize % of Utilization
+ (Rupees) (Rupees)
+
+ Plant and machinery 470,395,564 24,115,229 5%
+ Civil work and land development charges 212,646,072 77,730,555 37%
+ Mechanical and electrical installation 75,000,000 - 0%
+ project supports and infrastructure costs 122,513,364 4,000,000 3%
+ 880,555,000 105,845,784
+
+
+
+
+5.4 The un-utilized amount of IPO share proceeds has been invested in short-term investments in note 24.
+
+
+5.5 Ordinary shares of the Company held by associated undertakings and directors at year end are as follows:
+
+ 2025 2024 2025 2024
+
+ ----------(Percentage held)--------- ----------(Rupees)---------
+ Ordinary share capital
+
+ Frisian Eggs International B.V. 39% 50% 121,127,492 449,998
+ B&Z Enterprises (Private) Limited 26% 30% 79,941,585 269,990
+ Directors, Officers, their spouse and minor children 13% 20% 41,186,304 180,012
+
+ 2025 2024
+6 Share premium ----------(Rupees)---------
+
+ Received during the year 1,165,042,001 -
+ Share issuance cost (71,611,128) -
+ 1,093,430,873 -
+
+6.1 The share premium will be utilized, as per Section 81 (2) & (3) of the Companies Act, 2017, to write off preliminary expens-
+ es, share issue expenses, commission or discount on issue of shares, premium on redemption of preference shares, and
+ for issuing bonus shares to members.
+ 2025 2024
+
+ ----------(Rupees)---------
+7 Revaluation surplus on property, plant and equipment
+
+ Balance at the beginning of the year 320,711,356 -
+ Revaluation Surplus during the year - 329,434,921
+ Transfer in equity in respect of incremental deprecation - net of deferred tax (10,053,035) (6,193,731)
+ related deferred tax liabilities (4,106,169) (2,529,834)
+ 306,552,152 320,711,356
+ Less: Related deferred tax liability on:
+
+ Balance at the beginning of the year (48,482,593) -
+ Deferred tax liability recognized (refer note 2.3) - (51,012,427)
+ Incremental depreciation charged during the year transferred to profit and loss account 4,106,169 2,529,834
+
+ Surplus on revaluation of fixed assets as at June 30 262,175,728 272,228,763
+
+
+
+74 | Barkat Frisian Agro Limited
+----
+NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2025
+
+ Note 2025 2024
+ ----------------(Rupees)---------------
+12 Short term borrowings - Secured
+
+ Under Islamic arrangements
+ Tijarah financing 12.1 314,846,538 249,197,240
+ Musawammah financing - 184,759,174
+ 314,846,538 433,956,414
+
+12.1 The Company has entered into a tijarah financing facility with Meezan Bank Limited. of Rs. 315 million (2024: 315 million)
+ for meeting day to day operational needs. The arrangement carry profit at the rate of 3M KIBOR + 1.5%. Repayment of loan
+ is subject to the sale of stock against which the financing has been disbursed maximum upto 90 days from the date of
+ disbursement of loan. Arrangement is secured against pari passu equitable morgages on comapany's factory land and
+ building at WL 36 and 37 Bin Qasim industrial park. First pari passu hypothecation charge over plant and machinery and
+ specific receivables.
+
+13 Loan from sponsors
+
+ Opening balance 57,987,364 57,987,364
+ Receipts during the year 66,125,903 -
+ Repayments during the year (124,113,267) -
+ Closing Balance - 57,987,364
+
+13.1 This represents interest free loan taken from directors, shareholders and associated company for working capital
+ requirement and it was payable on demand.
+
+14 Trade and other payables
+
+ Creditors 14.1 259,740,042 158,937,546
+ Advance from customers 1,538,345 -
+ Sales tax payable - 45,068,391
+ Accrued expenses 7,455,147 5,347,635
+ Workers' profit participant fund 14.2 42,574,951 22,586,180
+ Workers' welfare fund 14.3 15,074,828 8,582,748
+ Withholding sales tax payable 4,431,507 951,385
+ Withholding income tax payable 3,497,871 1,534,947
+ Others 371,900 192,640
+ 334,684,592 243,201,472
+
+14.1 This includes balances from related party as follows:
+
+ Adil Poultry Farm 11,438,883 6,384,865
+ Adorn International 45,363,122 1,010
+ Amna Poultry Farm 2,965,077 2,610,250
+ Buksh Farms - 3,282,003
+ Sultan Poultry Farm - 1,787,145
+ Frisian Eggs International - 615,220
+ 59,767,082 14,680,492
+
+14.1.1 These are un–secured and for the normal course of business activities.
+
+14.2 Workers' profit participant fund
+
+ Opening balances 22,586,180 9,782,163
+ Interest charged during the year 2,904,351 845,442
+ Allocation for the year 39,670,600 22,586,180
+ Paid during the year (22,586,180) (10,627,605)
+ Closing balance 42,574,951 22,586,180
+
+
+78 | Barkat Frisian Agro Limited
+----
+NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2025
+
+ Note 2025 2024
+ ----------------(Rupees)---------------
+14.3 Workers' welfare fund
+
+ Opening balances 8,582,748 3,717,222
+ Charge for the year 15,074,828 8,582,748
+ Paid during the year (8,582,748) (3,717,222)
+ Closing balance 15,074,828 8,582,748
+
+15 Contingencies and commitments
+
+15.1 Contingencies
+
+15.1.1 The Government imposed minimum tax under Section 113 of the Income Tax Ordinance, 2001 for the tax year 2023 and
+ onwards. The Company, being situated in a Special Economic Zone (SEZ), along with other SEZ entities, has challenged the
+ applicability of this tax through Constitutional Petition No. C.P.D-6752/2022, currently pending adjudication before the
+ Honorable Sindh High Court. The Company believes it has a strong and arguable case on legal and factual grounds, with a
+ reasonable expectation of a favorable outcome. Nevertheless, as a matter of prudence and in compliance with applicable
+ financial reporting standards, the Company has recognized a provision and paid the minimum tax for the financial years
+ ended June 30, 2023 and June 30, 2024.
+
+15.2 Commitments
+
+15.2.1 The total ijarah rentals due under the ijarah agreements aggregate to amounting Rs. 18.949 million (2024 : 24.948 million)
+ and are payable in equal monthly installments. The Ijarah is partially secured by a personal guarantee of all local sponsors
+ and post dated cheques. The company intend to exercise the option of purchasing the assets under Ijarah at residual value
+ upon completion of Ijarah term.
+
+15.2.2 Letters of credit for capital expenditure amounting to Rs. 69.565 million (2024: Rs Nil).
+
+16 Property, plant and equipment
+
+ Note 2025 2024
+ ----------------(Rupees)---------------
+
+ Operating fixed assets 16.1 705,016,182 685,531,846
+ Capital work-in-progress (CWIP) 16.4 105,845,784 8,246,024
+ 810,861,965 693,777,870
+
+
+
+
+ ANNUAL REPORT 2025 | 79
+----
+NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2025
+
+16.1 Operating Fixed Assets
+ 2025
+ Cost / Revalued amount Accumulated Depreciation
+ Net book
+ Rate of
+ As at July 1, Revalution As at June 30, As at July 1, As at June 30, value as at
+ Owned Assets Additions Disposals depreciation For the Year Disposals
+ 2024 surplus 2025 2024 2025 June 30, 2025
+ (%)
+ Lease hold land 200,000,000 - - - 200,000,000 0% - - - - 200,000,000
+ Factory building 187,042,016 - - - 187,042,016 5% 31,775,259 7,763,338 - 39,538,597 147,503,419
+ Plant and machinery 404,419,627 55,516,534 - - 459,936,161 10% 85,988,261 35,218,475 - 121,206,736 338,729,425
+ Furniture and fixture 3,260,062 - - 3,260,062 10% 1,282,819 197,724 - 1,480,543 1,779,519
+ Office Equipment 3,440,991 496,094 - 3,937,085 10% 1,223,029 230,428 - 1,453,457 2,483,628
+ Computer 3,499,389 2,545,900 (90,000) 5,955,289 20% 1,280,205 754,667 (54,342) 1,980,530 3,974,759
+ Vehicle 7,262,417 5,965,379 - 13,227,796 20% 1,843,082 839,282 - 2,682,364 10,545,433
+ 808,924,501 64,523,907 (90,000) - 873,358,408 123,392,654 45,003,914 (54,342) 168,342,227 705,016,182
+
+ 2024
+ Cost / Revalued amount Accumulated Depreciation
+ Net book
+ Rate of
+ As at July 1, Revalution As at June 30, As at July 1, As at June 30, value as at
+ Owned Assets Additions Disposals depreciation For the Year Disposals
+ 2023 surplus 2024 2023 2024 June 30, 2024
+ (%)
+ Lease hold land 46,470,000 - - 153,530,000 200,000,000 - - - - 200,000,000
+ Factory building 134,325,840 - - 52,716,176 187,042,016 5% 24,759,381 7,015,878 - 31,775,259 155,266,756
+ Plant and machinery 216,057,781 65,173,099 - 123,188,746 404,419,627 10% 60,312,515 25,675,746 - 85,988,261 318,431,366
+ Furniture and fixture 3,260,062 - - - 3,260,062 10% 1,063,125 219,694 - 1,282,819 1,977,243
+ Office Equipment 3,400,991 40,000 - - 3,440,991 10% 956,817 266,212 - 1,223,029 2,217,962
+ Computer 2,324,489 1,174,900 - - 3,499,389 20% 891,581 388,624 - 1,280,205 2,219,184
+ Vehicle 6,049,417 3,248,000 (2,035,000) - 7,262,417 20% 893,165 1,067,777 (117,860) 1,843,082 5,419,335
+ 411,888,580 69,635,999 (2,035,000) 329,434,921 808,924,501 88,876,584 34,633,931 (117,860) 123,392,655 685,531,846
+
+
+16.2 The depreciation charged for the year has been allocated as follows:
+ Note 2025 2024
+ ----------------(Rupees)---------------
+
+ Cost of sales 27 43,179,537 32,911,318
+ Administrative expenses 29 1,824,377 1,722,613
+ 45,003,914 34,633,931
+
+16.3 Capital work-in-progress (CWIP)
+
+ Plant and machinery 24,115,229 -
+ Civil work and land development charges 77,730,555 8,246,024
+ project supports and infrastructure costs 4,000,000 -
+ 105,845,784 8,246,024
+
+
+16.4 Movement in capital work-in-progress is as follows: Note 2025 2024
+ ----------------(Rupees)---------------
+
+ Balance at the beginning of the year 8,246,024 -
+ Addition during the year 97,599,760 8,246,024
+ Transfers / adjustments to operating fixed assets during the year 17.1 - -
+ Balance at the end of the year 105,845,784 8,246,024
+
+16.5 Particular of immovable property
+
+ Location Usage of immovable property Total area
+ Port Qasim, Karachi Factory and production plant 2.5 Acre
+
+
+
+
+ 80 | Barkat Frisian Agro Limited
+----
+NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2025
+
+
+
+
+ 2025 2024
+
+ ----------------(Rupees)---------------
+
+21 Derivative asset 7,746,863 -
+
+21.1 The Company entered into forward exchange contracts to hedge foreign currency risk on export proceeds. At the
+ reporting date, these contracts had a positive fair value and are therefore recognized as a derivative asset in the
+ financial statements. The total notional amount of forward contracts outstanding is 1.739 million , with maturities
+ ranging from 3 to 6 months.
+ Note 2025 2024
+22 Advances, deposits and prepayments ----------------(Rupees)---------------
+
+ Advances to suppliers 5,234,364 4,994,698
+ loan to employees 22.1 8,286,793 6,835,168
+ Advance to employees 392,755 1,871,376
+ Margin against letter of credit 22.2 6,754,847 -
+ ERP License 960,573 1,594,586
+ Prepayments 22.3 2,042,629 906,716
+ Short term Lien to Mark 12,638 862,748
+ 23,684,599 17,065,292
+
+
+22.1 It represent interest free loans to employees in accordance with company' policy.
+
+22.2 This pertain to cash margin provided to bank for import for capital expenditure.
+
+22.3 These prepayments are mainly against insurance, and Building maintenance and are not considered doubtful.
+ These do not carry any mark-up arrangements.
+
+
+ Note 2025 2024
+
+ ----------------(Rupees)---------------
+23 Advance tax - net
+
+ Tax receivable as at 01 July 46,018,985 13,136,079
+ Tax payments / adjustments made during the year 2,409,865 73,674,982
+ 48,428,851 86,811,062
+ Less: Provision for tax - current year - (40,792,077)
+ Tax receivable as at 30 June 48,428,850 46,018,9850
+
+24 Short term investments
+
+ Investments - fair value through profit or loss 24.1 1,021,462,467 106,075
+
+24.1 Investments - fair value through profit or loss
+
+ Fair value at start of year 106,075 106,075
+ Acquisition of mutual fund 1,000,000,000 -
+ Realized gain on sale of investments during the year 19,121,598 -
+ Unrealized gain on re-measurement of
+ investment during the year 2,234,794 -
+ Fair value end of year 24.1.1 1,021,462,467 106,075
+
+
+
+82 | Barkat Frisian Agro Limited
+----
+NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2025
+
+
+
+
+ Note 2025 2024
+
+32 Other Income ----------------(Rupees)---------------
+
+ Income / return on financial assets
+ Income on short term investment 27,730,258 -
+ Markup waived on loan from related party 32.1 8,012,065 -
+ Liabilities written back 32.2 11,603,189 21,111,768
+ Dividend Income 169,429 -
+ Profit on saving accounts 8,928,487 6,320,087
+ 56,443,428 27,431,855
+
+ Income from non-financial assets - -
+ Other income 535,181 488,224
+ Gain on disposal of fixed asset - 117,860
+ 535,181 606,084
+ 56,978,609 28,037,939
+
+32.1 This represents the markup of EURO 26,632 waived by the associated company, Frisian Egg International B.V.
+
+32.2 This liability written back represents old outstanding creditors’ balances that have been written off during the
+ current year, and the resulting gain has been recognised in the statement of profit or loss.
+
+
+ Note 2025 2024
+
+33 Finance costs ----------------(Rupees)---------------
+
+ Mark–up / interest based loans:
+ Short term borrowings 64,469,590 106,886,995
+ Bank charges 9,345,747 3,725,845
+ Long term loan 686,727 7,139,330
+ Finance cost on associated company - 3,302,293
+ Lease liabilities 1,527,764 -
+ Workers' profit participant fund 2,904,351 1,554,535
+ 78,934,179 122,608,997
+
+34 Levy
+
+ Levy – minimum tax - 40,778,019
+ Adjustment of prior year super tax - (1,818,767)
+ Final tax -
+ - 38,959,252
+
+35 Income tax
+
+ current 35.1 - 1,832,825
+ Prior 2,709,549 -
+ Deferred tax (5,729,643)
+ (3,020,094) 1,832,825
+
+35.1 Reference: Clause (126E) of Part I of The second schedule of Income Tax Ordinance, 2001 (valid till TY 2022)
+ [(126E) Income derived by a zone enterprise as defined in the Special Economic Zones Act, 2012 (XX of 2012)
+ for a period of ten years starting from the date the developer certifies that the zone enterprise has commenced
+ commercial operation and for a period of ten years to a developer of zone starting from the date of signing of the
+ development agreement in the special economic zone as announced by the Federal Government].
+
+
+86 | Barkat Frisian Agro Limited
+----
+NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2025
+
+
+
+
+ 2025 2024
+
+36 Earnings per share ----------------(Rupees)---------------
+
+ Profit after taxation (Rupees) 741,686,669 379,762,587
+ Restated
+ Weighted average numbers of ordinary shares 201,393,974 90,000,000
+ Restated
+ Basic and diluted earnings per share (Rupees) 3.68 4.22
+
+36.1 Opening outstanding number of share 90,000,000 90,000,000
+
+ Add: Impact on weighted average number of
+ shares due to right shares issued 88,815,641 -
+
+ Add: Impact on weighted average number of
+ shares due to shares issued to general public 22,578,333 -
+ 201,393,974 90,000,000
+
+36.2 There were no convertible dilutive potential ordinary shares outstanding as at June 30, 2025 and 2024.
+
+ 2025 2024
+
+ ----------------(Rupees)---------------
+37 Cash and cash equivalents
+
+ Cash and bank balances 71,293,820 128,420,157
+
+38 Balances and transactions with related parties
+
+ The related parties comprise Parent, associated undertakings, directors of the Company and key management
+ personnel. The Company in the normal course of business carries out transactions with various related parties at
+ arm's length basis, unless otherwise disclosed specifically approved by the board of directors. Amounts due from
+ and due to related parties are shown under respective notes to the accounts.
+
+ Name of the related party Relationship
+
+ Frisian Eggs International B.V. Associated Company incorporated in Netherland
+ B&Z Enterprises (Pvt.) Ltd. Associated Company
+ Barkat steel (private) limited Associate by virtue of Common directorship
+ Adorn International (Private) limited Associate by virtue of Common directorship
+ Adil Poultry Farm Associate by virtue of Common directorship
+ Amna Poultry Farm Associate by virtue of Common directorship
+ Buksh Farms Associate by virtue of Common directorship
+ Sultan Poultry Farm Associate by virtue of Common directorship
+ Naheed Ali Associate person lineal Ascendent of CEO
+ Mr. Johan Stuiver Director
+ Mr. Paul Ettema Director
+ Mr. Muhammad Adil Ali Director
+ Mr. Waqas Gulzar Director
+ Mr. Anwar Ali Director
+ Mr. Mehmood Arshad Director
+ Ms. Nadia Ishtiaq Director
+ Muhammad Ali Key management personnel
+ Muhammad Farooq Zafar Key management personnel
+
+
+ ANNUAL REPORT 2025 | 87
+----
+NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2025
+
+
+
+ 39.3.3 Price risk
+
+ Price risk is the risk that the fair value or future cash flows from a financial instrument will fluctuate due to changes
+ in market prices (other than those arising from interest rate risk or currency risk), whether those changes are
+ caused by factors specific to the individual financial instrument or its issuer, or factors affecting all similar financial
+ instruments traded in the market. The Company has no exposure to price risk except in short term investments
+ held at fair value. The changes in the fair value of investment in mutual funds as a result of changes in the levels
+ of net asset value of units held by the Company. As at June 30, 2025, had there been increase / decrease in net
+ asset value by 1%, with all other variables held constant,the profit before tax for the year would have been higher
+ / lower by Rs 10.214 million.
+
+ 39.3.4 Fair value of financial assets and liabilities
+
+ The carrying values of financial assets and financial liabilities reported in the statement of financial position
+ approximate their fair values.
+
+ 40 Shariah compliance status disclosure
+ Note 2025 2024
+
+ ----------------(Rupees)---------------
+ Statement of financial position - Liabilities side
+
+ Long term loan from associate 9 - 154,771,817
+ Long term loans as per Islamic mode 8 1,875,000 12,259,394
+ Short term borrowings Islamic mode 12 314,846,538 433,956,414
+ Accrued markup on Islamic short term borrowing 2,445,934 27,803,050
+
+ Statement of financial position - Assets side
+
+ Deposit for ijara finanace 18.1 3,057,572 3,057,572
+ Short term investments 24 1,021,462,467 106,075
+ Shariah-compliant bank balances 25 71,293,820 42,516,602
+
+ Statement of profit or loss
+ Revenue earned from a Shariah-compliant 26 7,247,000,329 6,068,439,033
+ Income on short term investment 32 27,730,258 -
+ Profit on saving accounts 32 8,928,487 6,320,087
+ Income on short term investment 32 169,429 -
+ Profit paid on islamic mode of financing 33 65,156,317 114,026,324
+ Profit paid on Ijarah rental 29 5,619,641 4,224,080
+
+ 41 Capital risk management
+
+ The Company manages its capital structure and makes adjustments to it in the light of changes in economic
+ conditions. To maintain or adjust the capital structure, the Company may adjust the dividend payments to
+ shareholders or issue new shares. The management seeks to maintain a balance between higher returns that
+ might be possible with higher levels of borrowings and the advantages and security afforded by a sound capital
+ position.
+
+ The Company's objectives when managing capital are to ensure the Company's ability not only to continue as a
+ going concern but also to meet its requirements for expansion and enhancement of its business, to maximize
+ return of shareholders and to optimize capital structure and to reduce the cost of capital.
+
+
+
+
+ ANNUAL REPORT 2025 | 93
+----
+NOTES TO THE FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED JUNE 30, 2025
+
+ There were no transfers amongst the levels during the current and preceding year. The Company’s policy is to
+ recognise transfer into and transfers out of fair value hierarchy levels as at the end of the reporting periods.
+
+ Valuation techniques used to determine fair values
+
+ Investment in mutual funds
+
+ The fair values of investment in mutual funds is derived using net assets value (NAV) of mutual funds as at year
+ end, which are also published by Mutual Funds Association of Pakistan (MUFAP)
+
+ 43 Operating segments
+
+ These financial statements have been prepared on the basis of a single reportable segment. Revenue from
+ external customers for products of the Company is disclosed in note 26 to the financial statements.
+
+ 44 Annual production capacity 2025 2024
+ ----------------Tons---------------
+ Installed capacity 17,000 17,000
+ Actual production 14,994 12,680
+ 45 Corresponding figures
+ The corresponding figures have been rearranged and reclassified, wherever necessary, for the purpose of better
+ presentation. During the year the following major reclassifications were made:
+
+ Reclassified from Reclassified to Note Rupees
+
+ Advances, deposits and prepayments Advance sales tax 30,000,000
+
+ Administrative expenses Selling and distribution 28
+ Salaries and other benefits Salaries and benefits 3,339,934
+ Selling and distribution expense Selling and distribution 28
+ Marketing and selling Freight and forwarding 23,610,120
+ Marketing and selling Insurance 572,016
+
+ Cost of sales Cost of sales 27
+ Direct labour Salaries, wages and 22,535,098
+ Testing Certification and testing 1,043,044
+ Lab/Factory supplies Chemicals consumed 2,078,872
+ Administrative expenses Administrative expenses 29
+ SESSI and EOBI contribution Salaries and other 2,153,265
+ benefits
+ Income tax Levy 33 1,818,767
+ Other Income Exchange gain 30
+ Realized exchange gain Realized exchange gain 1,285,728
+
+ 46 General
+
+ 46.1 Figures have been rounded-off to the nearest rupee unless otherwise stated.
+ 2025 2024
+ 46.2 Number of employees
+ ----------------Number---------------
+ Total number of employees at the year end 114 62
+ Average number of employees during the year 88 59
+ 47 Date of authorization for issue
+ These financial statements were authorized for issue in the Board of Directors meeting held on 11 September 2025.
+
+
+
+
+CHIEF EXECUTIVE OFFICER DIRECTOR CHIEF FINANCIAL OFFICER
+
+ ANNUAL REPORT 2025 | 95
+----
+Pattern of Shareholding
+As at 30 June 2025
+
+ Categories of Shareholders Number of Shares Held Percentage
+ shareholders
+
+
+B&Z ENTERPRISE (PRIVATE) LIMITED 79,941,585 25.79
+
+FRISIAN EGG INTERNATIONAL B.V. 121,127,492 39.07
+
+ 201,069,077 64.86
+
+
+
+
+Pattern of Shareholding
+As at 30 June 2025
+
+ Shareholders' Category Number of Number of
+ Percentage
+ Shareholders Shares held
+
+
+Directors, Chief Executive Officer and their spouse(s) and minor children
+
+MOHAMMAD ALI ANSARI 1 3,901,000 1.26
+PAUL ETTEMA 1 100 0.00
+JOHAN STUIVER 1 100 0.00
+WAQAS GULZAR 1 24,225,538 7.81
+MUHAMMAD ADIL ALI 1 9,690,212 3.13
+NAHEED ALI ANSARI 1 3,369,354 1.09
+
+Associated Companies, undertakings and related parties
+B&Z ENTERPRISE (PRIVATE) LIMITED 1 79,941,585 25.79
+FRISIAN EGG INTERNATIONAL B.V. 1 121,127,492 39.07
+
+Executives - - -
+
+NIT and ICP - - -
+
+Banks Development Financial Institutions, Non-Banking
+Financial Institutions - - -
+
+Modarabas and Mutual Funds 22 11,077,338 3.57
+
+Insurance Companies & Takaful 3 385,310 0.12
+
+Joint Stock Companies 37 10,228,821 3.30
+
+General Public
+ a. Local 7,094 39,540,910 12.76
+ b. Foreign 328 1,709,810 0.55
+Foreign Companies - - -
+Others 38 4,792,814 1.55
+
+ Total 7,530 309,990,384 100.00
+
+
+ ANNUAL REPORT 2025 | 97

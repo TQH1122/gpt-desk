@@ -1,0 +1,728 @@
+Label: N35-009
+Company: JS Investments Limited
+Report year (YEAR): 2024
+
+JS Investments Limited
+Statement of Financial Position
+As at December 31, 2024
+
+ 2024 2023 2022
+ Restated Restated
+ASSETS Note ----------------------------- (Rupees) -----------------------------
+
+Non-current assets
+Property and equipment 4 253,840,269 238,962,606 275,654,014
+Intangible assets 5 1,869,156 3,655,853 6,469,897
+Investment in associates 10 2,562,473,076 1,234,676,831 1,034,071,682
+Long term investment 12 265,000 265,000 265,000
+Deferred taxation - net 15 187,807,059 101,098,308 -
+Long term loans and prepayments 6 4,177,994 1,899,600 2,152,930
+ 3,010,432,554 1,580,558,198 1,318,613,523
+Current assets
+Balances due from funds under management 7 205,482,407 125,531,519 124,610,226
+Loans and advances 8 11,299,390 5,865,567 2,336,220
+Deposits, prepayments and other receivables 9 164,102,064 148,952,169 97,347,215
+Short term investment 11 126,687,500 126,687,500 125,000,000
+Taxation - net 20,902,979 66,646,890 91,587,518
+Cash and bank balances 13 42,309,808 67,978,805 12,288,813
+ 570,784,148 541,662,450 453,169,992
+Total assets 3,581,216,702 2,122,220,648 1,771,783,515
+
+EQUITY AND LIABILITIES
+
+Share capital and reserves
+Authorised share capital 2,500,000,000 2,500,000,000 2,500,000,000
+
+
+Issued, subscribed and paid-up share capital 14 616,481,270 617,742,560 617,742,560
+Capital re-purchase reserve account 1,261,290 - -
+Unappropriated profit 1,493,843,514 1,047,678,821 737,654,383
+Total equity and reserves 2,111,586,074 1,665,421,381 1,355,396,943
+
+LIABILITIES
+
+Non-current liabilities
+Lease liabilities 16 154,928,225 157,085,116 213,734,571
+ 154,928,225 157,085,116 213,734,571
+Current liabilities
+Trade and other payables 17 372,806,296 267,608,528 173,481,210
+Short term borrowing 18 900,000,000 - -
+Unclaimed dividend 4,870,010 4,872,885 4,922,407
+Current maturity of lease liabilities 16 37,026,097 27,232,738 24,248,384
+ 1,314,702,403 299,714,151 202,652,001
+Total liabilities 1,469,630,628 456,799,267 416,386,572
+
+Contingencies and commitments 19 - - -
+
+Total equity and liabilities 3,581,216,702 2,122,220,648 1,771,783,515
+
+
+The annexed notes 1 to 35 form an integral part of these financial statements.
+
+
+
+
+ Chief Financial Officer Chief Executive Officer Director
+
+
+ ANNUAL REPORT 2024 66
+----
+6.1 These represent loans given to employees for purchase of motor vehicles loans and staff personal loans recoverable
+ through deduction from salaries over varying periods from four to five years. These loans are granted in accordance
+ with the terms of employment. The motor vehicle loans are secured by way of title to the motor vehicles being held in
+ the name of the Company and staff personal loan are secured by way of employee loan agreement, collateral on
+ security agreement, employee guarantors, and advance cheques. These loans are carrying mark-up at rates ranging
+ from 12.00% to 21.60% (2023: 17.93% to 22.14%) per annum. The Company has not discounted these loans at
+ market interest rates as the effect of such discounting is not material to these financial statements.
+
+ The maximum aggregate amount due from employees outstanding at the end of any month during the year was Rs.
+ 1.40 million (2023: Rs. 1.40 million).
+
+6.2 This represents payment made to Karachi Boat Club with respect to club membership fee for ten years and is
+ amortized over the said period.
+
+
+
+
+7. BALANCES DUE FROM FUNDS UNDER MANAGEMENT 2024 2023
+ Note -------------- (Rupees) --------------
+ Considered good - unsecured
+
+
+ Open-end Collective Investment Schemes - Related Parties
+ JS Growth Fund 53,758,247 51,882,344
+ JS Large Cap Fund 15,394,030 11,798,072
+ Unit Trust of Pakistan 19,898,851 17,585,634
+ JS Income Fund 18,033,649 7,292,015
+ JS Islamic Premium Fund 11,681 361,171
+ JS Islamic Fund 6,129,484 5,821,769
+ JS Fund of Funds 618,597 580,975
+ JS Islamic Income Fund 3,512,412 1,732,044
+ JS Cash Fund 27,269,717 17,104,732
+ JS Islamic Hybrid Fund of Funds - 830
+ JS Islamic Dedicated Equity Fund - 44,003
+ JS Fixed Term Munafa Fund 6,410,595 -
+ JS Islamic Daily Dividend Fund 870,739 954,145
+ JS Microfinance Sector Fund 23,931,470 3,882,121
+ JS Rental REIT Fund 714,835 702,687
+ JS Money Market Fund - 461,029
+ JS Government Securities Fund 23,250,115 -
+ 199,804,422 120,203,571
+
+
+ Voluntary Pension Funds
+ JS Pension Savings Fund 3,817,215 3,636,291
+ JS Islamic Pension Savings Fund 1,860,770 1,691,657
+ 5,677,985 5,327,948
+ 7.3 205,482,407 125,531,519
+
+
+
+
+ ANNUAL REPORT 2024 86
+----
+7.1 The Maximum aggregate amount outstanding at any time during the year calculated by reference
+ to month end balance are as under:
+ 2024 2023
+ -------------- (Rupees) --------------
+
+
+ Open-end Collective Investment Schemes - Related Parties
+ JS Growth Fund 53,758,157 51,882,404
+ JS Large Cap Fund 15,394,030 11,798,071
+ Unit Trust of Pakistan 19,898,851 17,586,411
+ JS Income Fund 19,341,543 7,148,880
+ JS Islamic Fund 6,129,475 5,816,706
+ JS Fund of Funds 710,082 635,548
+ JS Islamic Income Fund 3,512,382 2,598,015
+ JS Cash Fund 30,396,553 23,171,478
+ JS Islamic Hybrid Fund of Funds - 2,488
+ JS Islamic Dedicated Equity Fund - 44,003
+ JS Islamic Hybrid Fund of Funds - 3 - 14,001
+ JS Fixed Term Munafa Fund 7,028,765 -
+ JS Motion Picture Fund - 41,796
+ JS Islamic Daily Dividend Fund 3,079,556 1,708,054
+ JS Microfinance Sector Fund 23,931,470 4,909,875
+ JS Rental REIT Fund 714,497 702,318
+ JS Islamic Premium Fund 733,968 367,064
+ JS Money Market Fund 2,328,911 7,061,034
+ JS Government Securities Fund 23,250,000 18,620
+
+
+ Voluntary Pension Funds
+ JS Pension Savings Fund 3,817,213 3,636,294
+ JS Islamic Pension Savings Fund 2,522,228 1,823,365
+
+
+ 7.2 The ageing anaylsis of receivable from funds
+ under management is as follows:
+
+
+ Not Past due 112,179,404 32,228,516
+ Past due upto 3 months - -
+ Past due more than 3 months upto 6 months - -
+ Past due more than 6 months upto 12 months - -
+ Past due more than one year 93,303,003 93,303,003
+ 205,482,407 125,531,519
+
+
+
+
+ 7.3 These represent receivable on account of management fee, Sindh Sales Tax on management fee, sales load charged
+ on selected funds, Sindh Sales Tax on sales load. This also includes Federal Excise Duty receivable from the funds
+ under its management as more fully explained in note 17.1 to these financial statements.
+
+ 7.4 As per regulation 61 of the NBFC Regulations, the Management Company is entitled to a remuneration equal to an
+ amount not exceeding the maximum rate of management fee as disclosed in the offering document subject to the total
+ expense ratio limit. Keeping in view the maximum allowable threshold, the Management Company is charging its
+ remuneration at the rates as disclosed in note 20.1 to these financial statements.
+
+ 7.5 In accordance with Regulation 60 of the NBFC Regulations, the Company is entitled to charge fees and expenses
+ related to registrar services, accounting, operation and valuation services, related to a collective investment scheme
+ (CIS).
+
+
+
+
+87
+ Better Investments for a Better Future!
+----
+8. LOANS AND ADVANCES 2024 2023
+ Note -------------- (Rupees) --------------
+
+
+ Considered good - secured
+ Current portion of long-term loans to employees 6 989,918 280,064
+
+
+ Considered good - unsecured
+ Advances to:
+ - employees 4,267,298 2,087,750
+ - suppliers 6,042,174 3,497,753
+ 10,309,472 5,585,503
+ 11,299,390 5,865,567
+
+
+9. DEPOSITS, PREPAYMENTS AND OTHER RECEIVABLES
+
+
+ Other receivable from related parties and Sindh Sales Tax on rent 117,905,206 98,521,388
+ Security deposits 8,775,782 4,255,490
+ Prepayments 9,638,909 18,081,372
+ Others 28,078,520 28,390,272
+ 164,398,417 149,248,522
+
+
+ Provision against other receivable from related parties 9.1 (296,353) (296,353)
+ 164,102,064 148,952,169
+
+
+9.1 Movement in provision against other receivable
+
+
+ Opening balance 296,353 296,353
+ Provision made during the year - -
+ Closing balance 296,353 296,353
+
+
+ 2024 2023
+10. INVESTMENT IN ASSOCIATES Restated
+ Note -------------- (Rupees) --------------
+
+
+ Investment in units of mutual funds under 10.1 2,562,473,076 1,234,676,831
+ management - related parties
+
+
+
+
+ ANNUAL REPORT 2024 88
+----
+10.1 Investment in units of mutual funds under management - related parties
+
+ December 31, 2024
+ Investment
+ Investment Investment as at
+ Country of Percentage as at the Share of Dividend
+ Name of the investee fund / (redemptions) December
+ incorporation holding beginning profit Income
+ during the year 31, 2024
+ of the year
+ -------------------------------------- Rupees --------------------------------------
+Investment in associated undertaking
+JS Motion Picture Fund Pakistan 100.00% 74,830,000 - 20,369,866 (13,279,866) 81,920,000
+JS KPK Islamic Pension Fund - Equity Sub Fund Pakistan 100.00% 500,000 - - - 500,000
+JS KPK Islamic Pension Fund -Equity Index Sub Fund Pakistan 100.00% 500,000 - - - 500,000
+JS KPK Pension Fund - Equity Sub Fund Pakistan 100.00% 500,000 - - - 500,000
+JS KPK Pension Fund -Equity Index Sub Fund Pakistan 100.00% 500,000 - - - 500,000
+JS Islamic Income Fund Pakistan 0.00% 190,832,965 (191,323,035) 490,070 - -
+JS MicroFinance Sector Fund Pakistan 0.00% 15,302,642 (16,327,205) 1,024,563 - -
+JS Government Securities Fund Pakistan 0.00% 78,285,143 (82,114,156) 3,885,865 (56,852) -
+JS Money Market Fund Pakistan 0.00% 275,577,731 (277,494,748) 1,917,017 - -
+JS Cash Fund Pakistan 6.83% 135,177,112 1,397,723,328 18,070,923 (28,519) 1,550,942,844
+JS KPK Islamic Pension Fund - MM Sub Fund Pakistan 41.76% 30,819,329 - 6,305,065 - 37,124,394
+JS KPK Pension Fund - MM Sub Fund Pakistan 74.97% 30,819,329 - 6,454,822 - 37,274,151
+JS KPK Islamic Pension Fund - Debt Sub Fund Pakistan 100.00% 500,000 - - - 500,000
+JS KPK Pension Fund - Debt Sub Fund Pakistan 100.00% 500,000 - - - 500,000
+JS Islamic Pension Savings Fund Debt Pakistan 0.00% 7,493,668 (7,983,215) 489,547 - -
+JS Islamic Pension Savings Fund MM Pakistan 0.00% 603,437 (644,395) 40,958 - -
+JS Pension Savings Fund Debt Pakistan 0.00% 386,422 (414,553) 28,131 - -
+JS Pension Savings Fund MM Pakistan 0.00% 4,179,867 (4,491,320) 311,453 - -
+JS Fund of Funds Pakistan 92.76% 387,369,186 (255,500,000) 291,135,846 - 423,005,032
+Js Growth Fund Pakistan 3.53% - 121,481,008 5,835,647 - 127,316,655
+Unit Trust of Pakistan Pakistan 0.00% - (8,184,129) 8,184,129 - -
+Js Income Fund Pakistan 0.00% - (73,551,146) 74,759,551 (1,208,405) -
+JS Fixed Term Munafa Plan-10 Pakistan 2.06% - 300,000,000 1,890,000 - 301,890,000
+ 1,234,676,831 901,176,434 441,193,452 (14,573,642) 2,562,473,076
+
+ December 31, 2023 - Restated
+ Investment
+ Investment Investment as at
+ Country of Percentage as at the Share of Dividend
+ Name of the investee fund / (redemptions) December
+ incorporation holding beginning profit Income
+ during the year 31, 2023
+ of the year
+ -------------------------------------- Rupees --------------------------------------
+Investment in associated undertaking
+
+JS Motion Picture Fund Pakistan 100.00% 22,900,000 - 55,205,328 (3,275,328) 74,830,000
+JS KPK Islamic Pension Fund - Equity Sub Fund Pakistan 100.00% - 500,000 - - 500,000
+JS KPK Islamic Pension Fund -Equity Index Sub Fund Pakistan 100.00% - 500,000 - - 500,000
+JS KPK Pension Fund - Equity Sub Fund Pakistan 100.00% - 500,000 - - 500,000
+JS KPK Pension Fund -Equity Index Sub Fund Pakistan 100.00% - 500,000 - - 500,000
+JS Islamic Income Fund Pakistan 21.98% 240,093,268 (90,352,987) 41,242,924 (150,240) 190,832,965
+JS MicroFinance Sector Fund Pakistan 0.20% 269,953,513 (272,101,745) 17,911,286 (460,412) 15,302,642
+JS Government Securities Fund Pakistan 0.86% - 60,333,424 19,054,353 (1,102,634) 78,285,143
+JS Money Market Fund Pakistan 9.67% - 275,000,000 577,731 - 275,577,731
+JS Cash Fund Pakistan 0.47% 15,170,283 109,470,976 10,852,160 (316,307) 135,177,112
+JS KPK Islamic Pension Fund - MM Sub Fund Pakistan 100.00% - 30,562,603 256,726 - 30,819,329
+JS KPK Pension Fund - MM Sub Fund Pakistan 100.00% - 30,562,603 256,726 - 30,819,329
+JS KPK Islamic Pension Fund - Debt Sub Fund Pakistan 100.00% - 500,000 - - 500,000
+JS KPK Pension Fund - Debt Sub Fund Pakistan 100.00% - 500,000 - - 500,000
+JS Islamic Pension Savings Fund Debt Pakistan 21.32% 6,357,981 - 1,135,687 - 7,493,668
+JS Islamic Pension Savings Fund MM Pakistan 0.63% 499,947 - 103,490 - 603,437
+JS Pension Savings Fund Debt Pakistan 0.23% 22,095,922 (25,000,000) 3,290,500 - 386,422
+JS Pension Savings Fund MM Pakistan 1.08% 25,107,158 (25,000,000) 4,072,709 - 4,179,867
+JS Fund of Funds Pakistan 94.80% 309,876,329 (44,000,000) 121,492,857 - 387,369,186
+JS Islamic Pension Savings Fund - Equity Pakistan 0.00% 59,630,583 (71,038,640) 11,408,057 - -
+JS Pension Savings Fund Equity Pakistan 0.00% 57,500,087 (78,657,100) 21,157,013 - -
+JS Islamic Hybrid Fund of Funds - 7 Pakistan 0.00% 4,886,611 (4,773,222) (113,389) - -
+JS Islamic Hybrid Fund of Funds - 8 Pakistan 0.00% - 101,344 (101,344) - -
+JS Islamic Money Market Fund
+(Formerly: JS Islamic Daily Dividend Fund) Pakistan 0.00% - - 9,819,918 (9,819,918) -
+Js Growth Fund Pakistan 0.00% - 3,193,778 (3,193,778) - -
+Unit Trust of Pakistan Pakistan 0.00% - (2,281,553) 2,281,553 - -
+Js Income Fund Pakistan 0.00% - (5,442,816) 5,442,816 - -
+Js Islamic Fund Pakistan 0.00% - (9,395,964) 9,395,964 - -
+ 1,034,071,682 (115,819,299) 331,549,287 (15,124,839) 1,234,676,831
+ 89
+ Better Investments for a Better Future!
+----
+2024 2023
+11. SHORT TERM INVESTMENT Note ---------------- (Rupees) -----------------
+
+ At fair value through profit or loss
+ Term finance certificate 126,687,500 126,687,500
+
+
+11.1. This represents investment in AA+ rated, unsecured, subordinated, perpetual and non-cumulative term finance certificate of
+ Bank AL Habib Limited, having face value of Rs.125 million and carries profit at the rate of 6 Months KIBOR + 1.50% per
+ annum since 2018. The fair value of term finance certificate as at 31 December 2024 amounts to Rs. 126.69 million (31
+ December 2023: 126.69 million) with unrealised profit on remeasurement amounting to Rs. 1.69 million (31 December 2023:
+ Rs. 1.69 million).
+ 2024 2023
+12. LONG TERM INVESTMENT Note ---------------- (Rupees) -----------------
+
+ Shares of Mutual Funds Association of Pakistan 12.1 265,000 265,000
+
+12.1 During the year ended June 30, 2022, Mutual Funds Association of Pakistan (MUFAP) had converted into a Self- Regulatory
+ Organization (SRO) upon the directive of SECP and thus, was required to be registered under Section 42 of the Companies Act,
+ 2017. Since it was converted into a SRO, the capital requirements were met from all the Asset Management Companies
+ (AMCs) who are also the members of MUFAP. All AMCs contributed equally towards the share capital of MUFAP by subscribing
+ for 26,500 shares at a par value of Rs. 10 each, raising a total capital of Rs. 5,035,000 comprising of 503,500 shares of Rs. 10
+ each. Hence, the Company also subscribed for the shares of MUFAP being its member.
+
+13. CASH AND BANK BALANCES 2024 2023
+ Note ---------------- (Rupees) -----------------
+
+ Cash in hand 60,271 134,361
+ Cash at bank in:
+ Current accounts 549,733 549,733
+ Saving accounts 13.1 41,699,804 67,294,711
+ 42,249,537 67,844,444
+ 42,309,808 67,978,805
+
+13.1 These carry mark-up at the rates ranging from 13.00% to 20.82% (2023: 14.50% to 20.82%) per annum. It includes Rs. 39.057
+ million (2023: Rs. 65.220 million) held with JS Bank Limited (the Parent Company).
+
+14. SHARE CAPITAL
+ Authorised share capital
+
+ 2024 2023 2024 2023
+ (Shares) ------------ (Rupees) ------------
+ 200,000,000 200,000,000 Ordinary shares of Rs.10 each 2,000,000,000 2,000,000,000
+ Convertible preference
+
+ 50,000,000 50,000,000 shares of Rs.10 each 500,000,000 500,000,000
+ 250,000,000 250,000,000 2,500,000,000 2,500,000,000
+
+Issued, subscribed and paid-up capital
+
+ Ordinary shares of Rs.10 each
+ 21,250,000 21,250,000 issued as fully paid in cash 212,500,000 212,500,000
+
+ Ordinary shares of Rs.10 each
+ issued as fully paid on amalgamation with
+ 700,000 700,000 Confidence Financial Services Limited 7,000,000 7,000,000
+
+ Ordinary shares of Rs.10 each
+ 78,050,000 78,050,000 issued as fully paid bonus shares 780,500,000 780,500,000
+
+ Shares repurchased (2015: 19.8 million
+ (38,225,744) (38,225,744) and 2019: 18.4 million) (382,257,440) (382,257,440)
+
+ (126,129) - Shares repurchased (1,261,290) -
+
+ 61,648,127 61,774,256 616,481,270 617,742,560
+
+
+
+
+ 91
+ Better Investments for a Better Future!
+----
+16.2 The liability against assets subject to finance lease represents the lease entered into with a Modaraba for One vehicle (2023: One
+ vehicle). The periodic lease payments include profit rates ranging from KIBOR 3M to 6M plus 1% to 1.5% with floor of 7% to 7.5%
+ and ceiling of 18% (2023: KIBOR 3M to 6M plus 1% to 1.5% with floor of 7% to 7.5% and ceiling of 18%) per annum. The Company,
+ shall subject to compliance with the conditions specified in the lease agreements, purchase the assets from the lessor. There are no
+ financial restrictions in the lease agreements.
+
+ The Company has entered into lease agreements in respect of its various rented offices. These were initially measured at the present
+ value of remaining lease payments, discounted using the Company's incremental borrowing rate that ranges from 13.65% per
+ annum to 26.43% per annum. The lease liability are subsequently measured at amortised cost using the effective interest rate
+ method.
+
+
+ 2024 2023
+17. TRADE AND OTHER PAYABLES Note ------------- (Rupees) -------------
+
+ Federal excise duty payable 17.1 92,244,587 92,244,587
+ Sales tax payable 32,474,972 25,571,583
+ Staff bonus accrued 82,468,537 36,500,003
+ Accrued expenses 85,162,897 55,221,480
+ Provision for Sindh Workers' Welfare Fund 17.2 26,131,665 16,361,407
+ Salary payable 16,347 83,380
+ Fee and commission payable 33,534,039 21,114,316
+ Accrued profit on running musharakah 1,621,721 -
+ Other liabilities 19,151,531 20,511,772
+ 372,806,296 267,608,528
+
+17.1 This represents amount payable against Federal Excise Duty (FED) on management fees received / receivable from the Funds under
+ management. The amount is being held for payment to Federal Board of Revenue on the basis of stay order of the Honorable High
+ Court of Sindh dated September 04, 2013. The stay order was granted as a result of petition filed by asset management companies
+ on the forum of MUFAP against the amendment in Finance Act, 2013 which levied FED on the fees received by asset management
+ companies from funds under management.
+
+ The Honorable Sindh High Court in its decision dated July 16, 2016 maintained the previous order passed against other
+ constitutional petition whereby levy of FED is declared to be ‘Ultra Vires’ the Constitution. On September 23, 2016, the Federal
+ Government has filed an appeal against the said order in the Honorable Supreme Court of Pakistan (SCP) and thus, the previous
+ balance of FED has not been reversed.
+
+ Further, the Federal Government vide Finance Act, 2016 has excluded asset management companies and other non-banking finance
+ companies from charge of FED on their services. Accordingly, no provision for FED is made from July 01, 2016 onwards
+
+17.2 In view of promulgation of Sindh Workers Welfare Fund Act, 2014, wherein the financial institutions have also been brought into
+ definition of Industrial establishments, the Company has maintained an aggregated provision against Sindh Workers Welfare Fund
+ as the year end amounting to Rs. 26.13 million (2023: Rs. 16.36 million). The Company is under litigation with Sindh Revenue Board
+ vide Constitution Petition No. 1005 dated February 13, 2019, filed before the Honorable Sindh High Court, which is a pending
+ adjudication.
+
+ 2024 2023
+18. SHORT TERM BORROWING Note ------------- (Rupees) -------------
+
+ Running Musharakah from BankIslami Pakistan Limited 18.1 - 18.3 900,000,000 -
+
+18.1 This includes Running Musharakah (Shariah Compliant) amounting to Rs. 900 million in local currency. Bankislami Pakistan Limited
+ is fellow subsidiary of the parent company.
+
+18.2 Short term borrowings are secured by pledged over mutual fund units with 5% margin to be registered with SECP (excluding equity
+ based and microfinance sector funds). Unavailed facility at the year end was Rs. 600 million.
+
+18.3 Local currency profit rates is 3M kibor + 1% i.e. 13.18% (December 31, 2023: 0%) per annum.
+
+
+18.4 Under the terms of running musharakah, there are no financial covenants required to be complied with by the Company.
+ the Company is confident that the matter will be decided favourably and hence, no provision has been made.
+
+
+
+
+ 93
+ Better Investments for a Better Future!
+----
+20. REMUNERATION FROM FUNDS UNDER MANAGEMENT - NET 2024 2023
+ ------------- (Rupees) -------------
+ Management fee from collective investments schemes - related parties
+ JS Growth Fund 60,255,358 31,808,169
+ Unit Trust of Pakistan 36,265,137 21,260,213
+ JS Income Fund 102,523,401 22,204,792
+ JS Islamic Fund 6,317,175 4,426,754
+ JS Fund of Funds 694,537 356,926
+ JS Islamic Hybrid Fund of Funds - 7,936
+ JS Fixed Term Munafa Fund 31,380,090 -
+ JS Islamic Pension Savings Fund 1,581,649 512,890
+ JS Cash Fund 166,956,604 121,796,292
+ JS Islamic Income Fund 10,699,811 8,970,564
+ JS Islamic Dedicated Equity Fund - 193,174
+ JS Large Cap Fund 14,846,266 6,320,792
+ JS Islamic Hybrid Fund of Funds - 3 - 22,768
+ JS Motion Picture Fund - 41,796
+ JS Islamic Daily Dividend Fund 7,672,583 4,988,466
+ JS Microfinance Sector Fund 104,567,516 36,213,741
+ JS Rental REIT Fund 8,377,558 7,886,597
+ JS Money Market Fund 8,944,383 18,081,225
+ JS Government Securities Fund 32,615,048 18,620
+ 593,697,116 285,111,715
+ Management fee from voluntary pension schemes - related parties
+ JS Pension Savings Fund 6,851,552 5,745,222
+ JS Islamic Premium Fund 3,531,631 683,977
+ 10,383,183 6,429,199
+ 604,080,299 291,540,914
+ Less: Sindh Sales Tax (74,945,241) (33,540,107)
+ 529,135,058 258,000,807
+
+20.1 Under the provisions of the NBFC Regulations and the NBFC Rules, the management company of the Fund is entitled to an accrued
+ remuneration at the maximum rate of management fee chargeable to Collective Investment Scheme within allowed expense ratio
+ limit. An Asset Management Company shall be entitled to an accrued remuneration that has been verified by the trustee and is paid
+ in arrears. During the year ended December 31, 2024 the Company has charged management fee at the rates ranging from 0.00%
+ to 2.00% (2023: 0.00% to 2.00%).
+
+20.2 Total net asset value of the Funds under management as at December 31, 2024 amounts to Rs. 128.170 billion (2023: Rs. 87.234
+ billion).
+
+20.3 This represents Sindh Sales Tax charged at the rate of 13% on management fees accrued during January 2024 to June 2024 and
+ 15% on management fees accrued during July 2024 to December 2024 (December 31, 2023: 13%).
+
+
+20. REMUNERATION FROM FUNDS UNDER MANAGEMENT - NET 2024 2023
+ Note ------------- (Rupees) -------------
+
+ Unit Trust of Pakistan 336,087 -
+ JS Islamic Fund 26,658 1,959
+ JS Islamic Premium Fund 66,701 313,049
+ JS Growth Fund 42,511 111,976
+ JS Islamic Income Fund 97,636 100,101
+ JS Income Fund 297,786 271,683
+ JS Pension Savings Fund 46,039 10,292
+ JS Islamic Pension Savings Fund 162 1,107
+ JS Cash Fund 1,956,888 83,163
+ JS Large Cap Fund 406,683 -
+ JS Government Securities Fund 247,777 34,543
+ JS Money Market Fund 212,345 15,723,062
+ JS Microfinance Sector Fund 1,211,609 1,042,090
+ JS Islamic Daily Dividend Fund 144,335 556,029
+ 21.1 5,093,217 18,249,054
+
+21.1 This represents net commission income earned by the Company on account of sale of units made on behalf of the funds under
+ management.
+
+
+
+
+ 95
+ Better Investments for a Better Future!
+----
+29.4 In addition, meeting fees amounting to Rs.850,000 (2023: Rs.850,000) was paid to two non-executive directors for meetings
+ attended during the year (2023: two non-executive directors). The non-executive directors are not entitled to any remuneration
+ except meeting fees.
+
+29.5 The number of persons does not include those who resigned during the year but remuneration paid to them is included in the
+ above amounts.
+
+30. TRANSACTIONS AND OUTSTANDING BALANCES WITH RELATED PARTIES
+
+ Related parties of the Company comprise of JS Bank Limited (Parent Company), Jahangir Siddiqui & Co. Ltd. (Ultimate Parent
+ Company), associated companies , the collective investment and pension schemes managed by the Company, companies with
+ common directorship, staff provident fund, directors and key management employees. Contributions to the accounts in respect
+ of staff retirement benefits are made in accordance with terms of the contribution plans. Remuneration of the key management
+ personnel are in accordance with the terms of their employment. Transactions with other related parties are carried out as per
+ agreed terms. The aggregate value of transactions and outstanding balances as at 31 December, 2024 with related parties are as
+ follows:
+
+30.1 TRANSACTIONS DURING THE YEAR 2024 2023
+ ------------- (Rupees) -------------
+30.1.1 Funds under management
+
+ Remuneration - net 529,135,058 258,000,807
+ Commission received 5,093,217 18,249,054
+ Investments made 6,319,635,651 9,561,725,541
+ Investments disposed-off / matured 5,418,459,215 9,677,658,406
+ Expenses incurred on behalf of funds 504,319,580 239,772,177
+ Expenses reimbured from funds 474,655,247 195,368,605
+ Dividend received 14,573,642 15,124,839
+ Rent paid 32,470,238 21,549,308
+
+30.1.2 Jahangir Siddiqui & Co. Ltd. (JSCL)
+ Basis of relationship - Ultimate parent company
+ Percentage of shareholding - JSCL holds 75.02% shares of
+ JS Bank Limited (JSBL)
+
+ Rent paid 700,000 625,000
+ Reimbursement of annual subscription fee paid by JSCL
+ to World Economic Forum on behalf of the Company 7,051,500 7,051,500
+
+30.1.3 JS Bank Limited (JSBL)
+ Basis of relationship - Parent company
+ Percentage of shareholding - JSBL holds 84.73% shares
+ of the Company
+
+ Rent paid 6,590,691 -
+ Management fee sharing on distribution of mutual funds 6,127,775 1,369,965
+ Return on bank deposits 5,211,214 4,019,134
+ Bank charges 1,030,361 338,466
+
+ ASSOCIATED COMPANIES AND OTHER RELATED PARTIES
+
+30.1.4 Associated company - EFU General Insurance Limited
+ Basis of relationship - Shareholding of ultimate parent company
+ Percentage of shareholding - JSCL holds 21.10%
+
+ Insurance premium paid 2,951,876 1,872,317
+
+30.1.5 Associated company - EFU Life Assurance Limited
+ Basis of relationship - Shareholding of ultimate parent company
+ Percentage of shareholding - JSCL holds 20.05%
+
+ Insurance premium paid 2,836,133 1,958,279
+
+
+
+
+ 99
+ Better Investments for a Better Future!
+----
+30.1.6 Associated company - JS Investments Limited Staff 2024 2023
+ Provident Fund (the Fund) ------------- (Rupees) -------------
+
+ Basis of relationship - Staff retirement fund
+ Provident fund contributions made 14,044,390 11,197,521
+
+30.1.7 JS Global Capital Limited (JSGCL)
+ Basis of relationship - Fellow Subsidary of Parent Company
+ Basis of relationship - JSBL holds 92.90%
+
+ Rent paid 13,039,446 12,418,584
+ Expenses paid on behalf of the Company 1,156,712 1,075,742
+ Reimbursements of expenses by the Company 1,245,281 587,571
+
+
+30.1.8 Common Substantial Shareholder - JS Lands (Private) Limited
+ Basis of Relationship - Common Substantial Shareholder
+
+ Rent paid - -
+ Miscellaneous expense paid 31,907,399 29,719,424
+ Refund of rent to the Company - 14,378,133
+
+31.1.9 Common Directorship - Future Trust
+ Basis of relationship - common directorship of the Company
+
+ Amount paid under corporate social activity 1,000,000 -
+
+
+31.1.10 Common Directorship - Decibel BPO Private Limited
+ Basis of relationship - common directorship of the Company
+
+ Service Charges 169,500 -
+
+30.1.11 Transactions with substantial shareholder of the
+ Ultimate Parent Company
+
+
+ Use of name and advisory for the period 20,500,000 15,000,000
+
+30.1.12 BankIslami Pakistan Limited
+ Basis of relationship - Fellow Subsidary of Parent Company
+ Percentage of shareholding - JSBL holds 75.12%
+
+ Management fee sharing on distribution of mutual funds - 37,633
+ Running Finance availed 900,000,000 -
+ Profit on Running Finance 1,621,721 -
+ Bank charges 573,399
+
+
+30.1.13 Key Management Personnel
+
+ Remuneration 168,407,363 260,067,405
+ Directors' fee 879,996 879,996
+ Disbursements of personal loans and advances 8,269,808 2,132,033
+ Repayments of loans and advances 3,508,435 1,825,541
+
+30.2 Balance outstanding with related parties
+
+30.2.1 Funds under management
+ Basis of relationship - Funds managed by the Company
+
+ Receivable from funds under management 312,259,545 213,497,341
+ Payable to funds under management 4,319,259 13,915,880
+
+
+
+
+ ANNUAL REPORT 2024 100
+----
+PATTERN OF SHAREHOLDING
+As at December 31, 2024
+
+
+ Name of shareholder Shareholders Number of shares Per %
+
+ Directors, Chief Executive Officer and their spouse(s) and minor
+ children
+ MR. SULEMAN LALANI 1 2 0.00
+ MR. FAROOQ AHMED MALIK 1 500 0.00
+ MR. HASAN SHAHID 2 1,001 0.00
+ MS. AISHA FARIEL SALAHUDDIN 1 500 0.00
+ MS. IFFAT ZEHRA MANKANI 1 500 0.00
+ MS. MEDIHA KAMAL AFSAR 1 500 0.00
+ MIRZA MUHAMMAD SADEED HASSAN BARLAS 1 500 0.00
+
+ Associated companies, undertakings and related parties
+ J S BANK LIMITED 1 52,236,978 84.56
+ JAHANGIR SIDDIQUI & SONS LIMITED 1 5 0.00
+
+ Executives 2 1,001 0.00
+
+ Banks, Development Finance Institutions, Non-Banking
+ Financial Institution 1 19 0.00
+
+ Modarabas and Mutual Funds 2 3,653,500 5.91
+
+ General Public Local 1331 4,633,490 7.50
+
+ Others 31 1,245,760 2.02
+
+ Total 1377 61,774,256 100.00
+
+ Shareholders holding 10% or more Number of shares Shares Held
+
+ J S BANK LIMITED 1 52,236,978 84.56
+
+ Particulars Number of shares
+
+ Directors, Chief Executive Officer and their spouse(s) and minor
+ children 8 3,503
+ Associated companies, undertakings and related parties
+ Executives 2 52,236,983
+ Banks, Development Finance Institutions, Non-Banking Financial 2 1,001
+ Institution 1 19
+ Modarabas and Mutual Funds 2 3,653,500
+ General Public Local 1331 4,633,490
+ Others 31 1,245,760
+ Total 1377 61,774,256
+
+
+
+
+111
+ Better Investments for a Better Future!

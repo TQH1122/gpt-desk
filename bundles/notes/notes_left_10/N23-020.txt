@@ -1,0 +1,633 @@
+Label: N23-020
+Company: Atlas Honda Limited
+Report year (YEAR): 2025
+
+(PSQCA) regarding CO₂ emissions, noise levels, and smoke.
+All our products meet EURO II carbon emission standards. Emissions
+Greenhouse gas (GHG) emissions are regulated by limits
+established by the Environmental Protection Agency 30,000 23.00
+(EPA), and the Company ensures compliance by regularly 22.50
+monitoring total emissions at each production facility. Efforts 25,000
+are underway to minimize emissions to the greatest possible 22.00
+extent, with both short-term and long-term targets in place to 21.50
+reduce GHG emissions. The Company is actively exploring 20,000
+ 20.96 20.75
+opportunities to accelerate its transition to a low-carbon 21.00
+economy. 20.34
+ 15,000 20.50
+
+Direct CO₂ emissions result from combustion processes 20.00
+ 10,000
+that generate heat, electricity, and steam. These emissions, 19.50
+along with other GHGs, are measured at each production 25,270 20,061 24,133
+site and incorporated into the Company’s overall GHG 5,000 19.00
+ 2023 2024 2025
+emissions calculations. The reported GHG figures include
+ CO2 Tons CO2 kg / Motorcycle
+only emissions directly caused by the Company. The global
+warming potential of the relevant gases is sourced from the
+United Nations Framework Convention on Climate Change
+(UNFCCC).
+
+The Company does not generate biogenic CO₂ emissions in its operations. All emissions remain within the limits set by the
+National Environmental Quality Standards (NEQS) and are regularly reported to the EPA.
+
+ As part of its environmental commitment, the Company
+Emissions of other inorganic pollutants, such as nitrogen strictly avoids the use of ozone-depleting substances. The
+oxides (NOx), are minimal relative to the total emissions Company is in the process of replacing older air conditioners
+reported by the Company for the year. As a standard practice, with models that use R407c and R410a refrigerants, which
+the Company compares current emissions with those of the are ozone-friendly.
+previous year.
+ Solar Panels
+In the reporting year, total emissions amounted to 24,133
+tons, primarily consisting of CO₂. Scope 1 Emissions: 18,025 The Company is determined to extend its use of renewable
+tons and Scope 2 Emissions: 6,108 tons. During the year, the sources for energy. Installation of solar power systems is
+Emissions have increased by 20% from last year primarily on one of the major projects under the efforts in this area with
+account of 23% increase in production. However, emissions more than 9.5 Mega Watt of Solar Power Generation capacity
+per motorcycle were reduced to 20.34 kg per unit, marking a installed across locations of the Company which aims to
+2% reduction compared to 2024. No significant emissions of derive clean & affordable energy to reduce greenhouse
+ozone-depleting substances were recorded during the year. gas emissions and Atlas Honda’s dependence on fossil
+
+
+
+
+ Sustainability Report | 121
+----
+fuel or grid-based electricity. Installed solar system of Renewable /
+ Non-renewable Material Unit 2022 2023 2024 2025
+company has helped in generation of 35,933 GJ of energy
+from renewable resources, which represents 9% of its total Non-renewable Ferrous Ton 92,001 67,825 59,278 72,766
+energy consumption and more than 25% of total electricity Non-renewable Non-Ferrous Ton 10,130 7,337 6,092 7,478
+consumption.
+ Non-renewable Oil paints Ton 324 263 230 282
+Energy Conservation and Emission Non-renewable Lubricants KL 1,988 1,465 1,280 1,571
+Reduction Initiatives Both Rubber Ton 6,826 5,032 4,398 5,399
+ Non-renewable Plastic Ton 4,965 3,660 3,199 3,927
+Transitioning to energy-efficient practices and renewable
+energy sources is critical for mitigating climate risks and Waste resulting from the Company’s production processes
+enhancing resilience. To align with these priorities, the mainly includes waste water, metals, plastic & rubber scrap,
+Company has implemented targeted energy efficiency packing & used oil. Considering water-related environmental
+measures across its production facilities and offices, impacts from our discharged water, wastewater is treated
+significantly reducing energy consumption and CO₂ through Waste Water Treatment Plant before it is released in
+emissions. During the current year, these initiatives resulted sewerage drains to control the negative impacts and promote
+in energy savings of 1,525 GJ: a healthy environment. The remaining waste and effluents
+ are discharged through incineration, recycling, landfill and
+• Lighting upgrades: Replaced 50W fluorescent tubes disposal to legitimate contractors at certified waste disposal
+ facilities.. There were no significant spills during the year by the
+ with 10W LED lighting across 150 workstations.
+ Company nor were any reported by the external stakeholders
+ through the grievance reporting mechanism in place.
+• Pneumatic tool optimization: Switched from pneumatic
+ guns to manual jigs with gauge oil fittings. During the year, 8,057 tons of waste was released with the
+ reduced intensity of 0.5% per motorcycle. Furthermore,
+• Compressed air efficiency: Reduced nozzle diameter there were no significant spills during the year. During the
+ and replaced air couplers with in-house manufactured year, 96.7% of our non-hazardous waste (7,727 of 7,991 tons)
+ nozzles to minimize leaks. was diverted from landfill via recycling/reuse. Hazardous
+ waste was treated through incineration (132 tons).
+• Installed photovoltaic sensors on degreasing tanks to Waste by
+ regulate compressed air usage. Hazardous/ disposal Unit 2022 2023 2024 2025
+ Non-Hazardous method
+• Optimized air consumption in air micrometers.
+ Recycling/
+ Non-Hazardous Ton 9,611 7,727 6,143 7,602
+• HVAC improvements: Replaced six conventional air Reuse
+ coolers with energy-efficient HVAC duct systems.
+ Non-Hazardous Landfill Ton 319 264 88 73
+• Eco-friendly retrofits: Phased out mercury lighting in
+ favor of LED alternatives.
+ Incineration -
+Material, Effluents & Waste Hazardous
+ mass burn
+ Ton 124 132 115 132
+
+To ensure sustainable consumption and production practices
+necessarily entails to respect the biophysical boundaries of On-site
+ Non-Hazardous m3 250 250 250 250
+the planet and to reduce current consumption rates in order storage
+to fit with the biophysical capacity to produce ecosystem
+services and benefits. At Atlas Honda, environmentally Recycling, Waste Control and Wastage
+friendly use of raw materials is taken into account as early as Reduction Measures
+the development phase through life cycle engineering. The
+Company’s supply chain and material cycles have been shaped Throughout the year, the Company implemented several
+accordingly. Natural resources are being used in the most measures to optimize packaging for raw materials and
+efficient manner with the objective to minimize depletion of finished products, resulting in a reduction of approximately
+the planet's resources. The Company is working to replace 20 tons of waste. These actions demonstrate the Company’s
+artificial materials with renewable materials wherever it commitment to sustainability and resource efficiency. The
+makes technical, business and environmental sense and key initiatives are as follows:
+is socially viable. Consumption of raw materials, having • A total of 550 tons of aluminum waste generated from
+substantial impact on the environment, is closely monitored the die-casting process was successfully recycled, which
+and treated according to the Company’s environment policy. represents 7.35% of total non-ferrous casting materials
+The Company’s rejection percentage is less than 0.1% of consumed by the Company.
+incoming parts, the rejected parts are reworked as per the
+quality standards. The materials consumed in reclaimed • Aluminum Recovery from Dross: The Company
+products and their packaging is insignificant as compared recovered aluminum from dross, a byproduct of the
+to total material consumption. Following table shows the smelting process, reducing waste and minimizing the
+materials used: need for new aluminum production.
+
+122 Integrated Annual Report 2025
+----
+• Recycling of Swarf: The Company recycled swarf (metal These actions reflect the Company’s broader commitment
+ shavings) produced during manufacturing, turning waste to sustainable water management and to minimizing any
+ into reusable material and cutting down on waste. negative impacts it may cause, contribute to, or be linked to
+ through its business relationships.
+• Reusing Wooden Logs from Steel Sheet Packaging:
+ Wooden logs previously used for packing steel sheets were Water consumption and discharge is recorded through
+ repurposed as step bars for unit supply, helping to reduce flow meters installed at water storage tanks and treatment
+ wood waste and reuse materials within operations. plant. During the year, 573,410 cubic meters of water was
+ withdrawn, ground water being the primary source, with
+• Reusing Corrugated Sheet Separators: Corrugated sheet a reduced intensity of 3.0% as compared to the last year. A
+ separators, originally used for packing parts, were significant portion of this water comes from ground water.
+ repurposed for packing additional supply parts, reducing
+ the need for new packaging materials. The water is partially polluted during use in production
+ processes and is treated to reduce the pollutants to
+• Reusing Poly Bag Bottom Cases: Poly bag bottom cases acceptable limits, prescribed by National Environmental
+ were reused for part supply packaging, cutting down Quality Standards (NEQS), before using and discharging
+ on plastic waste and minimizing the demand for new into the canal water. After proper treatment, water used in
+ materials manufacturing process is discharged in sewerage system.
+ Such treatment removes pollutants from the water that
+ contains chemical contaminants, nutrient pollution, oil
+ Waste & grease, and suspended solids. This process makes the
+ same suitable for safe drainage. No water bodies or related
+ 9,000 10.00
+ habitats were significantly affected by water discharges of the
+ 8,000 9.00
+ Company as these areas are not designated as protected areas.
+
+ 7,000
+ 8.00
+ During the year, 103,214 cubic meters (18%) of the water was
+ recycled.
+ 6,000 7.22
+ 7.00
+ 5,000
+ 6.82 6,79
+ 6.00 Water
+ 4,000
+ 700,000 600.00
+ 3,000 5.00
+ 580.00
+ 8,373 6,596 8,057
+ 600,000
+ 2,000 4.00 560.00
+ 2023 2024 2025
+ 540.00
+ Waste Tons Waste kg / Motorcycle 500,000
+ 520.00
+
+Water 400,000 513.00 500.00
+ 498.12 483.18 480.00
+The Company is committed to reducing its water footprint 300,000
+ 460.00
+by encouraging water-efficient practices among employees 440.00
+and deploying water-saving technologies and equipment 200,000
+ 420.00
+wherever feasible. Recognizing that the majority of its water 596,872 481,569 573,411
+consumption arises from production processes, cooling 100,000 400.00
+ 2023 2024 2025
+systems, and domestic use by employees, the Company Water Cubic Meter Water Litre / Motorcycle
+regularly assesses its water-related impacts across operations.
+While the water withdrawn—primarily fresh water sourced
+from non-protected areas—does not directly affect protected Waste Water Treatment Plant
+species or ecosystems, the Company acknowledges the
+potential to contribute to local water stress in some regions. Water is used throughout the Company’s production
+ processes which results in wastewater. To prevent the
+To mitigate these impacts, the Company ensures the wastewater from being discharged as produced, waste water
+availability of clean drinking water and sanitation facilities from all over the plant is collected and treated to remove the
+at all business locations, promotes water reuse, and ensures harmful pollutants, at two Waste Water Treatment Plants
+the safe disposal of treated wastewater. Engagement with at manufacturing sites of the Company. The profile of the
+stakeholders and assessments of water availability, quality, receiving waterbody is however, not considered due to safe
+and access have guided these initiatives. Furthermore, the drainage after treatment. The Company, as a responsible
+Company recognizes the role of natural ecosystems such as organization abides by the legal requirements of waste water
+forests, wetlands, and soils in regulating water resources, and treatment as well as meets “Punjab Environmental Quality
+integrates this understanding into its sustainability planning. Standards”. This year, 487,752 cubic meters of water was
+
+
+ Sustainability Report | 123
+----
+Analysis of Non-Financial Performance
+Human Capital Key Indicators 2025 2024
+ Market Share 65%+ 60%+
+At Atlas Honda, the workforce remains the driving force
+behind the Company’s enduring reputation for quality, Product Portfolio 8 Models 8 Models
+innovation, and leadership in Pakistan’s motorcycle industry. Customer Satisfaction Index No. 1 No. 1
+As the country’s largest motorcycle manufacturer, Atlas
+Honda recognizes that long-term business performance is
+deeply rooted in the skills, commitment, and wellbeing of Social and Relationship Capital
+its employees. In 2025, the Company continued to invest in
+its people empowering them with the tools, training, and Atlas Honda maintains a widespread dealer network that
+culture necessary to sustain growth and excellence across all ensures product availability, customer service, and after-
+areas of operation. sales support across urban and rural areas. The Company
+ also works closely with a spectrum of vendors fostering
+ local industry development and ensuring supply chain
+ Key Indicators 2025 2024
+ resilience. The Company continues to invest in meaningful
+ Employees 2,782 2,718 relationships that reinforce its market leadership and social
+ Training Hours 23,792 21,960 responsibility.
+
+ Joiners 47 63
+ Key Indicators 2025 2024
+ Revenue / Employee 73.3 Million 58.6 Million
+ Dealer Network 780 770
+ Production / Employee 426 Units 356 Units
+ Local Vendor Base 124 123
+ Donations (Million) PKR 207.4 PKR 131.4
+Manufactured Capital
+ Wealth Distributed (Billion) PKR 51.7 PKR 40.5
+Atlas Honda’s manufactured capital serves as the backbone
+of its operational excellence and market leadership. With two Nature Capital
+strategically located manufacturing plants, the Company
+continues to meet growing demand while upholding global Atlas Honda recognizes the importance of preserving natural
+standards of quality and efficiency. Ongoing investments resources and minimizing its environmental footprint.
+in automation and process optimization ensure that Atlas As part of its sustainability strategy, the Company closely
+Honda’s manufacturing infrastructure remains agile, monitors resource consumption across its manufacturing
+scalable, and aligned with evolving market dynamics. operations and actively explores opportunities for efficiency
+ and conservation.
+ Key Indicators 2025 2024
+ Number of Manufacturing Plants 2 2 The Company’s operations are aligned with environmental
+ best practices and comply with national regulations.
+ Annual Production Capacity (Units) 1.5 Million 1.5 Million Efforts to reduce energy and water consumption include
+ Motorcycles Produced (Units) 1,186,746 966,768 process optimization, use of energy-efficient technologies,
+ and recycling initiatives. Atlas Honda also encourages
+ Localisation Ratio 90%+ 90%+
+ responsible material sourcing and continues to engage in
+ environmental awareness programs within its workforce.
+Intellectual Capital
+ Key Indicators 2025 2024
+With over six decades of manufacturing experience, Atlas
+Honda possesses deep technical know-how and process CO2 Reduction 2% 1%
+knowledge that drive product quality, operational efficiency, CO2 Emission (kg / unit) 20.34 20.75
+and continuous improvement. The Company’s strong
+ Raw Material Used (Tons) 89,852 73,197
+governance framework ensures responsible decision-
+making and long-term stakeholder confidence, while its Energy Consumption (GJ) 399,260 337,535
+brand remains synonymous with reliability, affordability, Water Intake 573,410 m 3
+ 481,569 m3
+and nationwide service support.
+
+
+
+
+156 Integrated Annual Report 2025
+----
+Statement of Economic Value Added
+ 2025 2024
+ -----------------Rupees in ‘000-----------------
+Net Profit After Tax 15,251,615 9,708,045
+Cost Of Capital (9,628,320) (7,772,665)
+Economic value added 5,623,295 1,935,380
+
+
+Cost of capital
+Total Assets 87,341,629 75,943,753
+Total Liabilities (50,979,091) (47,176,184)
+Capital Invested 36,362,538 28,767,569
+
+
+Weighted Average Cost of Capital 26.48% 27.02%
+
+
+Cost of Capital 9,628,320 7,772,665
+
+
+
+Comments on Economic Value Added
+
+As compared to the last year, Company demonstrated average cost of capital declined slightly to 26.48%. reflecting
+strong value creation for its shareholders,as reflected by a enhanced profitability and disciplined capital management.
+significant increase in economic value added (EVA). EVA The positive EVA trend underscores our commitment to
+rose to Rs. 5.62 billion, compared to Rs. 1.93 billion in the creating long term shareholder value through strategic
+previous year- an increase of 190%, due to increase in net investments and strong opeartional performance through
+profit after tax to Rs. 15.25 billion while the weighted efficient use of resources.
+
+
+
+
+ Statement of Economic Value Added
+
+
+ Cost of Capital
+
+
+
+
+ Economic value added
+
+
+
+
+ Net Pro��t After Tax
+
+
+
+ - 5,000,000 10,000,000 15,000,000 20,000,000
+
+ 2024 2025
+
+
+
+
+ Financial Statements, Analysis and Shareholder’s Information | 179
+----
+Quarterly Performance Analysis
+ Sales Gross Pro��t
+ 23.3% 20.8%
+ Q1 Q1
+ 47,421 Million 4,606 Million
+
+
+ 22.3% 16.5%
+ Q2 Q2
+ 45,524 Million 3,654 Million
+
+
+ Q3 26.4% Q3 25.9%
+ 53,911 Million 5,752 Million
+
+
+ 28.0% 36.8%
+ Q4 57,039 Million
+ Q4 8,168 Million
+
+ The Company started the year with a positive momentum Throughout the year, the Company continued to pursue
+ with a sales volume of 278,584 units in 1Q. The Company cost reduction measures including production process
+ registered a temporary dip in volumes for 2Q due to optimizations, solar capacity enhancement and better
+ seasonal impacts with 270,886 sales units. However, as resourcing of raw materials. These cost reduction
+ the year progressed, economic indicators witnessed measures graudally improved the margins of the
+ v-shaped recovery. Besides this, the Company Company (with the exception of 2Q where the volumes
+ successfully launched its new MMCs of CD70 and CG125 were lower due to seasonal impact). Further, decreasing
+ in August and September respectively which received an trend in material prices and the volume bene��t also
+ overwhelming response. helped in improvings margins once again from 3Q
+ onwards. Overall, the variation in gross pro��t from
+ By mid of August, as the in��ationary pressures subdued quarter to quarter basis was in line with the sales volumes
+ and agricultural cash ��ows started to realise, the sales of the respective quarter.
+ once again witessed upward trajectory enabling the
+ Company to register sales volumes of 316,799 and 329,932
+ units in 3Q and 4Q respectively. Moreover, successful
+ marketing strategies and prudent market positioning
+ enabled the Company to gain market share in a shrinking
+ two-wheeler industry. Accordingly, the company ended
+ the year with sales of 1,196K units with the total sales
+ revenue of Rs. 203.9 billion.
+
+ Pro��t Before Tax Pro��t After Tax
+ Q1 23.1% Q1 22.7%
+ 5,618 Million 3,461 Million
+
+
+ 20.7% 20.6%
+ Q2 Q2
+ 5,039 Million 3,143 Million
+
+
+ Q3 26.2% Q3 26.4%
+ 6,385 Million 4,031 Million
+
+
+ 30.0% 30.3%
+ Q4 7,299 Million
+ Q4 4,617 Million
+
+ Sales, marketing and general expenses (SGA) witnessed PAT followed was generally in line with PBT of the
+ an increase of Rs. 0.99 billion as compared to last year due Company on a quarter to quarter basis. E�fective tax rate
+ to in��ationay pressure and increase in sales volume. was registered at 37.3%. Overall, an increase of 57% was
+ However, as a percentage of sales, SGA remained as low recorded in PAT as compared to previous year to close at
+ as 3% of sales. On the other hand, prudent investment 15.3 billion. This translated into earning per share of Rs.
+ strategy and higher interest rates income played a pivotal 122.91 for the year, up by 57%.
+ role in improving the bottom line of the Company.
+ Broadly, pro��t before tax on a quarter to basis followed
+ the trajectory of gross pro��t and was registered at
+ Rs. 24.3 billion with a PBT ratio of 11.9%.
+
+
+ Analysis Of Variation In Interim Results With Final Accounts
+ The Company earned a gross margin and net margin before tax of 8.9% and 11.5% during the ��rst half of the ��nancial year, respectively.
+ As the year progressed, gradual reduction in infaltaionary pressures and agricultural in��ows helped in acceleration in sales. Futher, with
+ improved sales mix, cost reductions and successful model launches, gross pro��t margin increased from 8.9% to 10.9% in the second half.
+ Also, the Company was able to achieve net margin before tax of 11.9% in second half as compared to 11.5% in ��rst half.
+180 | Integrated Annual Report 2025
+----
+Statement of Financial Position
+As at March 31, 2025
+ 2025 2024
+Assets Note ---- Rupees in '000 ----
+Non Current Assets
+Property, plant and equipment 6 12,629,323 12,445,718
+Intangible assets 7 23,959 7,826
+Long term investments 8 400,519 350,593
+Long term loans and advances 9 119,841 106,531
+Long term deposits 10 43,887 41,672
+ 13,217,529 12,952,340
+Current Assets
+Stores, spares and loose tools 11 993,123 1,027,714
+Stock-in-trade 12 8,369,639 9,621,651
+Trade debts 13 2,506,086 1,021,954
+Loans and advances 14 102,015 89,211
+Trade deposits and prepayments 15 290,415 229,118
+Accrued mark-up / interest 1,063,361 656,355
+Other receivables 16 650,643 16,137
+Taxation - net 811 -
+Short term investments 17 30,048,664 13,959,667
+Bank balances 18 30,099,343 36,369,606
+Bank balances 74,124,100 62,991,413
+ 87,341,629 75,943,753
+
+Equity And Liabilities
+
+Equity
+Share capital 19 1,240,879 1,240,879
+Reserves 20 35,121,659 27,526,690
+ 36,362,538 28,767,569
+Liabilities
+
+Non Current Liabilities
+Lease liabilities 21 355,322 289,306
+Staff retirement benefits 22 743,615 663,559
+Deferred taxation 23 927,367 877,658
+ 2,026,304 1,830,523
+Current Liabilities
+Trade and other payables 24 48,697,061 43,151,951
+Taxation - net - 1,237,690
+Unclaimed dividend 203,441 215,084
+Dividend payable 25 - 682,949
+Current portion of lease liabilities 21 52,285 57,987
+ 48,952,787 45,345,661
+ 50,979,091 47,176,184
+Contingencies and commitments 27
+ 87,341,629 75,943,753
+
+The annexed notes 1 to 49 form an integral part of these financial statements.
+
+
+
+
+ Aamir H. Shirazi Saquib H. Shirazi Daniyal Ahmed Rasheed
+ Chairman Chief Executive Officer Chief Financial Officer
+
+
+184 Integrated Annual Report 2025
+----
+24.6.17 Historical information
+
+ 2025 2024 2023 2022 2021
+ ------------------------------------- Rupees in ‘000 -------------------------------------
+
+
+ Present value of defined benefit obligation 1,405,244 760,019 637,517 587,800 489,320
+ Fair value of plan assets 767,659 571,188 436,631 411,683 396,872
+ Deficit provided in financial statements 637,585 188,831 200,886 176,117 92,448
+
+24.7 Payable to staff retirement benefit funds - gratuity includes liability in respect of key management personnel aggregating to Rs.198,853
+ thousand (2024: Rs.107,847 thousand). 
+
+ This represents provision against infrastructure fee levied by the Government of Sindh through Sindh Finance (Amendment) Ordinance,
+ 2001. The levy of infrastructure fee is disputed and various companies have filed appeals before the High Court of Sindh (SHC). During the
+ pendency of these appeals, an interim arrangement has been agreed whereby bank guarantees furnished for consignments cleared upto
+ December 27, 2006 have been returned and bank guarantees have been furnished for 50% of the levy for consignment released subsequent to
+ December 27, 2006 while payment is made against the balance amount. 
+
+ The Company in preceding years also filed an appeal in the SHC and became a party to subject controversy raised through various appeals. The
+ SHC, through its interim order dated March 26, 2014 has granted the above mentioned interim relief to the Company and directed to take up
+ the petition along with identical petitions. The SHC on June 4, 2021, validated the levy of infrastructure fee and ordered encashment of bank
+ guarantees after 90 days from the date of order. The Company has filed a review in the Supreme Court of Pakistan (SCP), challenging the order
+ of SHC. On 1 September 2021, SCP suspended the operation of the SHC’s judgment and directed the petitioners to provide the bank guarantee
+ equivalent to the amount of levy claimed by the respondents against release of all future imported consignments.
+
+ As at March 31, 2025, the Company has provided bank guarantees amounting Rs.1,518,000 thousand in favour of The Director Excise and
+ Taxation, Government of Sindh for releasing the consignments imported from time to time and for the purpose of carriage of such goods by
+ road within the province of Sindh.
+
+ Other liabilities include vehicle deposits under Company’s vehicle policy aggregating Rs.61,595 thousand (2024: Rs.46,820 thousand).
+
+25. This includes amounts payable to Honda Motor Company Limited, Japan a related party.
+
+26. SHORT TERM BORROWINGS - Secured
+
+ Short term finance facilities available from various commercial and islamic banks under mark-up arrangements aggregate to Rs.7,090,000
+ thousand (2024: Rs.7,090,000 thousand) and are secured against pari passu hypothecation charge over the Company’s stock-in-trade and trade
+ debts to extent of Rs.16,305,334 thousand (2024: Rs.15,193,445 thousand). The rates of mark-up of these facilities during the year ranged from
+ 12.19% to 23.62% (2024: 21.56% to 23.91%) per annum. These facilities are expiring on various dates by February 28, 2026.
+
+ Ijarah facilities aggregating Rs.2,566,421 thousand.(2024: Rs. 1,389,557 thousand) {including Rs.902,000 thousand under Islamic Temporary
+ Economic Relief Facility (ITERF)} are also available to the Company from various banks. These facilities carry profit margin at the rates
+ ranging from SBP rate + 0.5% to KIBOR plus 0.25% to 0.50% per annum.
+
+ The facilities for opening letters of credit as at March 31, 2025 aggregated to Rs.15,150,000 thousand (2024: Rs.14,630,000 thousand) of which
+ the amount remained unutilised at year end was Rs.8,840,608 thousand (2024: Rs.10,654,175 thousand). These finance facilities are also
+ secured against pari passu joint hypothecation charge on stocks-in-trade and trade debts of the Company.
+
+27. CONTINGENCIES AND COMMITMENTS
+
+27.1 Contingencies
+
+27.1.1 Various cases have been filed against the Company by some former employees for reinstatement of service and are pending in different courts
+ of Pakistan. The management is confident that outcome of these cases will be in favour of the Company and hence no provision is made in
+ these financial statements.
+
+27.2 Outstanding bank guarantees
+
+27.2.1 Guarantees aggregating to Rs.3,859,614 thousand (2024: Rs.2,120,312 thousand) have been issued by commercial banks to government and
+ semi government institutions for import of raw materials and supply of goods.
+
+
+
+
+212 Integrated Annual Report 2025
+----
+Pattern of Shareholding
+As at March 31, 2025
+ Number of No. of
+Shareholders Category Percentage
+ Shareholder Shares held
+
+Associated Companies, Undertakings and related Parties:
+Atlas Insurance Limited 1 3,518,073 2.84%
+Honda Motor Company Limited 1 43,430,778 35.00%
+Shirazi Investments (Pvt) Limited 1 65,064,831 52.43%
+Atlas Foundation 1 1 0.00%
+
+ 4 112,013,683 90.27%
+
+NIT and ICP:
+National Bank Of Pakistan Trustee Department 1 31,705 0.03%
+IDBP (ICP Unit) 1 683 0.00%
+
+ 2 32,388 0.03%
+
+Directors, CEO and their Spouses and minor children and Associates:
+Mr.Aamir H. Shirazi 1 1 0.00%
+Mr.Saqib H. Shirazi (CEO) 1 1 0.00%
+Mr. Azam Faruque 1 500 0.00%
+Mr. Kazushi Yamanaka 1 1 0.00%
+Mr. Tetsuya Komine 1 1 0.00%
+Mr. Masanori Kito 1 1 0.00%
+Mr. Abid Naqvi 1 601 0.00%
+Ms. Mashmooma Zehra Majeed 1 501 0.00%
+
+
+ 8 1,607 0.00%
+
+Executives - 0.00%
+
+Public Sector Companies and Corporations - 0.00%
+
+Banks, Development Finance Institutions,
+Non-Banking Finance Institutions, Insurance
+Companies, Modaraba and Mutual Funds. 27 144,103 0.12%
+
+Individuals 3,345 11,710,463 9.44%
+
+Others 25 185,690 0.15%
+Total 3,411 124,087,935 100.00%
+
+
+Shareholders holding 10% or more voting interest
+
+Honda Motor Company Limited 43,430,778 35.00%
+Shirazi Investments (Pvt) Limited 65,064,831 52.43%
+
+
+There was no trading in the shares of the Company by Directors, their spouses, and minor children.
+
+
+
+
+ Financial Statements, Analysis and Shareholder’s Information | 227
+----
+Pattern of Shareholding
+As at March 31, 2025
+ Number of
+ Categories of Shareholders Shares held Percentage
+ shareholder(s)
+ Directors, CEO their spouse and minor children and Associates 8 1,607 0.00
+ *Associated Companies, undertakings and related parties 4 112,013,683 90.27
+ NIT and ICP 2 32,388 0.03
+ Banks, Development Finance Institutions,
+ Non-Banking Finance Institutions
+ Insurance Companies
+ Modarabas and Mutual Funds 27 144,103 0.13
+ General Public
+ Local 3,345 11,710,463 9.45
+ Foreign
+ Others
+ Joint Stock Companies 23 184,525 0.15
+ Cooperative Society 1 1,165 0.00
+ Trustee of Iftikhar Shirazi Family Trust 1 1 0.00
+ 3,411 124,087,935 100.00
+
+
+
+
+* Note : Composition of Shares Held by Associated Companies
+
+ Number of
+ Name of Company
+ shares held
+ Atlas Insurance Ltd 3,518,073
+ Honda Motor Company Ltd 43,430,778
+ Shirazi Investments (Pvt) Ltd 65,064,831
+ 112,013,682
+
+
+
+
+ Financial Statements, Analysis and Shareholder’s Information | 229

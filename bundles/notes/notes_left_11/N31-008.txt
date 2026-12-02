@@ -1,0 +1,568 @@
+Label: N31-008
+Company: Worldcall Telecom Limited
+Report year (YEAR): 2024
+
+Worldcall achieved a significant milestone through services sales for its technology stack. Worldcall re-purposed and
+customized its Hyperledger® based platform including web and app services for telecom network sharing. The unique
+solution would be instrumental in promoting shared economy for the UK based client. The delivery of software platform
+offers additional avenues of revenue for Worldcall moving forward. Skill-set developed would also be an asset for other
+client engagements.
+
+WorldCall Telecom Limited received last year the esteemed 17th Consumers Choice Award in the "Best Affordable
+Broadband Service" category. This prestigious acknowledgment underscores our steadfast commitment to delivering
+unparalleled services to our esteemed clientele. This recognition highlights the culmination of our tireless efforts in
+setting new industry benchmarks and surpassing customer expectations. It is a tribute to the collective diligence and
+dedication of our entire team. Heartfelt appreciation is extended to our loyal customers for their unwavering support and
+trust in our offerings. This accolade reinforces our pledge to continually provide reliable connectivity and exceptional
+experiences to all our valued patrons.
+
+For Blockchain deployment, in the initial phase, the authentication onboarding will be managed by the company, and
+smart contract development will be executed through in-house resources. On a conceptual plane, the Blockchain
+network deployed can be considered as a Blockchain-as-a-service, which can be utilized by business entities without
+any upfront investment in the blockchain infrastructure. This approach will allow businesses to focus on their core
+operations while utilizing the blockchain network to streamline their commercial transactions. In light of the foregoing,
+we believe that our blockchain network harbors immense potential to generate substantial value for our esteemed users
+and partners. We are ardently enthusiastic about introducing this pioneering solution to the market and cannot wait to
+witness its game-changing impact.
+
+WTL's proven track record of rising from the ashes under the guided leadership of our resilient management ensures that
+we are here to stay and we have not only survived but thrived whichever adversity that has come our way.
+
+Worldcall also received a boost through roll-out of GlobalTech's AI & Big Data Center of Excellence (CoE) within its
+premises. Through industry collaborations, CoE has gained significant traction and already secured industry
+collaborations and engagements for business development on the technology front. Worldcall provides back-office
+services for GlobalTech and would be benefiting from products and services that are put into commercial activation by
+the CoE. Market engagements has already started for nearly ten (10) different products including Worldcall portfolio.
+
+Technology transformation is nearing maturity and 2025 is going to be the transformative year where its financial gains
+would start to mature giving Worldcall a signficant boost in its business performance.
+
+CADNZ:
+
+The Company in coordination with other partners has finalized Go To Market (GTM) plans for its CADNZ product. CADNZ
+is a 360-degree Customer Relationship Management solution with integrated Customer Contact Center specifically
+tailored for the banking and financial sector. It provides system automation interface for financial institutions for their
+digital lending platform needs. All aspects of non-core banking software would be covered by this application. This
+product has huge potential in United States (USA) with small and mid-sized banks and credit unions as primary market.
+The product is modular and in future can be tailored / customized for other possible markets in Europe, UK and Middle
+East. Client engagement has started and on successful sales the Company stands to gain revenues from technology
+assets. The Company continues its investments in software for commercial activation.
+
+AUDITORS' REPORT
+
+The External Auditors have given their unqualified opinion on the financial statements of the parent company, on
+standalone basis, for the year ended December 31, 2024 wherein they have given a 'Material Uncertainty relating to
+Going Concern' para on going concern indicating that the Company has accumulated losses of Rs. 18,763.413 million
+and current liabilities exceeds current assets by Rs. 8,267.772 million. These conditions, along with other factors like
+declining revenue and contingencies and commitments as mentioned in note 21 to the financial statements, indicate the
+existence of a material uncertainty that may cast significant doubt about the Company's ability to continue as a going
+concern.
+
+The Company’s management however has carried out a going concern assessment of the Company and believes that
+the going concern assumption used for the preparation of these financial statements is appropriate.
+
+
+
+ 13 ANNUAL REPORT 2024
+----
+STATEMENT OF FINANCIAL POSITION AS AT DECEMBER 31, 2024
+ December 31, 2024 December 31, 2023
+
+ Note -----------(Rupees in '000)-----------
+SHARE CAPITAL AND RESERVES
+Authorized share capital 29,000,000 29,000,000
+
+Ordinary share capital 5 14,124,134 14,124,134
+Preference share capital 6 890,665 890,665
+Dividend on preference shares 7 320,329 320,329
+Capital reserves 8 233,279 144,397
+Accumulated loss (18,763,413) (17,523,888)
+Surplus on revaluation of fixed assets 9 3,237,162 1,666,966
+ 42,156 (377,397)
+NON-CURRENT LIABILITIES
+Term finance certificates 10 252,764 598,593
+Long term financing 11 321,928 375,563
+Sponsor's loan 12 2,491,848 2,478,060
+License fee payable 13 45,513 45,513
+Post employment benefits 14 188,527 204,432
+Long term deposit 15 - -
+Lease liabilities 16 177,079 194,739
+ 3,477,659 3,896,900
+CURRENT LIABILITIES
+Trade and other payables 17 7,505,354 7,334,997
+Accrued mark up 18 1,624,317 1,083,295
+Current and overdue portion of non-current liabilities 19 1,847,296 1,465,483
+Short term borrowings 20 108,805 108,513
+Unclaimed dividend 1,807 1,807
+Provision for taxation - net 312,908 298,409
+ 11,400,487 10,292,504
+Contingencies and Commitments 21 - -
+TOTAL EQUITY AND LIABILITIES 14,920,302 13,812,007
+
+Property, plant and equipment 22 6,594,144 4,994,941
+Right of use assets 23 3,412,141 3,155,830
+Intangible assets 24 57,540 257,410
+Investment properties 25 59,400 52,610
+Long term investment 26 - -
+Long term trade receivable 27 - -
+Deferred taxation 28 1,655,250 2,369,178
+Long term deposits 29 9,112 9,513
+CURRENT ASSETS 11,787,587 10,839,482
+Stores and spares 30 22,997 31,800
+Stock-in-trade 31 210,858 210,858
+Trade debts 32 1,118,108 1,140,060
+Loans and advances 33 622,998 548,579
+Deposits and prepayments 34 745,673 667,845
+Short term investments 35 41,922 40,986
+Other receivables 36 270,726 174,135
+Cash and bank balances 37 99,433 158,262
+ 3,132,715 2,972,525
+TOTAL ASSETS 14,920,302 13,812,007
+The annexed notes from 1 to 56 form an integral part of these financial statements.
+
+
+
+
+CHIEF EXECUTIVE OFFICER DIRECTOR CHIEF FINANCIAL OFFICER
+
+
+ 31 ANNUAL REPORT 2024
+----
+Effect on profit or loss
+ Had there been no change in Impact of change in accounting After incorporating effect of
+ accounting policy policy change in accounting policy
+ --------------------------------------------- Rupees'-----------------------------------------------
+ For the year ended Dec 31, 2024
+ Levy - minimum / final - (63,081) (63,081)
+ Loss before income tax (1,295,431) (63,081) (1,358,512)
+ Taxation - Income tax (62,984) 63,081 97
+ Had there been no change in Impact of change in accounting After incorporating effect of
+ accounting policy policy change in accounting policy
+ --------------------------------------------- Rupees'-----------------------------------------------
+ For the year ended Dec 31, 2023
+ Levy - minimum / final - (36,794) (36,794)
+ Loss before income tax (1,980,995) (36,794) (2,017,789)
+ Taxation - Income tax (46,139) 36,794 (9,345)
+2.2 Going concern assumption
+2.2.1 The Company has incurred a net loss of Rs. 1,358.609 million during the year ended December 31, 2024 (2023: Rs. 2,008.444 million).
+ As at December 31, 2024, the accumulated loss of the Company stands at Rs. 18,763.413 million (December 31, 2023: Rs. 17,523.888
+ million) and its current liabilities exceed its current assets by Rs. 8,267.772 million (December 31, 2023: Rs. 7,319.979 million). Further,
+ the Company’s telecommunication licenses to provide Long Distance & Int'l ( LDI) & Fixed Local loop ( FLL) services expired in July
+ 2024, and as of the reporting date, the renewal process has not been completed. Regarding the renewal of licenses the High Court of
+ Sindh at Karachi has remanded the matter to PTA for its decision while granting protection to licencees until the decision. As of
+ reporting date the Company was in discussion with Pakistan Telecommunications Authority (PTA) regarding the renewal of licenses.
+ These conditions, in conjunction with contingencies and commitments as mentioned in note 21, indicate the existence of material
+ uncertainty that cast significant doubt about the Company's ability to continue as a going concern and therefore, it may be unable to
+ realize its assets and discharge its liabilities in the normal course of business.
+ The Company’s management has carried out an assessment of going concern status of the group and believes that preparation of these
+ financial statements on going concern assumption is appropriate. The management has placed reliance on the following factors:
+2.2.2 Net Liabilities Position - Risk Mitigation
+ As mentioned above, there is a net current liability position of approximately Rs. 8.267 billion as on the reporting date, which has the following
+ major components:
+
+ Description Note Rs in million
+ Short term Borrowings 2.2.2.1 109
+ Pakistan Telecommunication Authority (PTA) 2.2.2.2 2,390
+ Claims of Parties Challenged 2.2.2.3 558
+ Continuing Business Partners 2.2.2.4 56
+ Contract liabilities 2.2.2.5 1,028
+ Provision for taxation 2.2.2.6 313
+ 4,454
+ The management believes that certain balances included in the above amounts do not represent immediately payable liabilities as detailed below:
+2.2.2.1 Short term borrowings represents funds obtained from a related party.
+2.2.2.2 Liabilities towards PTA as incorporated in these financial statements stand at approximately Rs. 2.4 billion which are not immediately payable
+ owing to non-fulfilment of certain conditions relating to the demand of such amounts. These conditions relate to the industry circumstances and
+ Court Orders.
+2.2.2.3 This amount represents the amounts owed to certain parties whose claims have been challenged by the Company in various judicial forums for
+ the breach and non-performance of their contractual obligations. Based on the merits of Company’s position, the management believes that such
+ amounts may not be immediately payable under the circumstances.
+
+2.2.2.4 The amount payable to creditors amounting Rs. 56 million represents routine trade credits extended by regular parties and these balances are of
+ revolving nature. Thus, no immediate net cash outlay would be required.
+
+2.2.2.5 Contract liabilities represents advances received from customers and this will be adjusted against future services. Based on which no cash
+ outflow will occur.
+
+2.2.2.6 The Company does not anticipate cash outlays on account of Provision for Taxation, since it has sufficient brought forward losses.
+2.2.3 Continued Support from a Majority Shareholder
+ The Company’s majority shareholder, Worldcall Services (Private) Limited (WSL) has given assurance to provide continued cash flow support to
+ the Company through its letter to the Company’s Board of Directors.
+
+
+ 37 ANNUAL REPORT 2024
+----
+Note 18
+Accrued Mark up 2024 2023
+ Note --------------(Rupees in '000)--------------
+Long term financing 5,133 -
+Term finance certificates 910,971 656,137
+Sponsor's loan 18.1 708,213 427,158
+ 1,624,317 1,083,295
+18.1 The reconciliation is as follows:
+ Opening balance 427,158 184,380
+ Add: Mark-up accrued during the year 286,370 198,579
+ 713,528 382,959
+ Less: Paid during the year - -
+ Add: Exchange (gain) / loss (5,315) 44,199
+ 708,213 427,158
+Note 19
+Current and Overdue Portion of Non-Current Liabilities 2024 2023
+ Note --------------(Rupees in '000)--------------
+
+
+Term finance certificates 10 1,020,744 780,745
+
+Mark-up payable on term finance certificate 10.1 582,320 452,495
+
+Long term financing 11 185,903 176,517
+
+Lease liabilities 16 58,329 55,726
+ 1,847,296 1,465,483
+
+
+Note 20
+Short Term Borrowings 2024 2023
+
+ Note --------------(Rupees in '000)--------------
+
+Banking companies (secured - interest bearing):
+
+- Running finances 20.1 - -
+
+Related parties (unsecured - interest free):
+
+- Ferret Consulting F.Z.C. 20.2 108,805 108,513
+ 108,805 108,513
+
+20.1 Movement in running finance facilities
+
+ Opening - 32,064
+
+ Payment/Adjustment during the year - -
+
+ Transferred to long term financing 20.1.1 - (32,064)
+ Closing - -
+
+
+20.1.1 In previous year , the Company restructured its running finance facility with Standard Chartered Bank Limited amounting to Rs 32.064
+ million, which is transferred to long term finance facility. For detail refer Note 11.4.
+
+
+20.2 This represents interest free USD denominated loan received from M/s Ferret Consulting - F.Z.C to meet working capital
+ requirements. The accumulated balance as at reporting date is USD 390,191 (2023: USD 384,253). In the absence of written
+ agreement, the amount is repayable on demand.
+
+
+ 63 ANNUAL REPORT 2024
+----
+INDEPENDENT AUDITORS' REPORT
+ TO THE MEMBERS OF WORLDCALL TELECOM LIMITED
+ REPORT ON THE AUDIT OF THE CONSOLIDATED FINANCIAL STATEMENTS
+We have audited the annexed consolidated financial statements of WorldCall Telecom Limited and its subsidiary (the Group), which comprise
+the consolidated statement of financial position as at December 31,2024, and the consolidated statement of profit or loss, the consolidated
+statement of comprehensive income, the consolidated statement of changes in equity, the consolidated statement of cash flows for the year
+then ended, and notes to the consolidated financial statements, including material accounting policy information and other explanatory
+information.
+In our opinion, consolidated financial statements give a true and fair view of the consolidated financial position of the group as at December 31,
+2024 and of its consolidated financial performance and its consolidated cash flows for the year then ended in accordance with the accounting
+and reporting standards as applicable in Pakistan.
+Basis for Opinion
+We conducted our audit in accordance with International Standards on Auditing (ISAs) as applicable in Pakistan. Our responsibilities under
+those standards are further described in the Auditor's Responsibilities for the Audit of the Consolidated Financial Statements section of our
+report. We are independent of the Group in accordance with the International Ethics Standards Board for Accountants' Code of Ethics for
+Professional Accountants as adopted by the Institute of Chartered Accountants of Pakistan (the Code) and we have fulfilled our other ethical
+responsibilities in accordance with the Code. We believe that the audit evidence we have obtained is sufficient and appropriate to provide a basis
+for our opinion.
+Material Uncertainty relating to Going Concern
+We draw attention to Note 2.2 in the annexed consolidated financial statements, which states that the Group has incurred a loss after taxation of
+Rs. 1,363.938 million during the year ended December 31, 2024 (2023: Rs. 2,013.944 million) which includes the impact of write back of liabilities
+for Rs. 57.646 million (2023: Rs. 13.556 million). As at December 31, 2024, the accumulated loss of the Group stands at Rs. 18,796.711 million
+(2023: Rs. 17,551.856 million) and its current liabilities exceed its current assets by Rs. 8,301.733 million (2023: Rs. 7,348.912 million). These
+conditions along with contingencies and commitments as mentioned in note 21, indicate the existence of material uncertainties that cast
+significant doubt about the Group's ability to continue as a going concern and therefore, it may be unable to realize its assets and discharge its
+liabilities in the normal course of business. Our opinion is not modified in respect of this matter.
+Emphasis of Matter Paragraph
+We draw attention to note 27 to the accompanying financial statements, wherein the Group recognize deferred tax asset of Rs. 1,655,250 million,
+the realization of which would depend on generation of sufficient profits in the future as projected by the management. Our opinion is not
+modified in respect of this matter.
+Key Audit Matter(s)
+Key audit matters are those matters that, in our professional judgement, were of most significance in our audit of the Consolidated financial
+statements of the current period. These matters were addressed in the context of our audit of the consolidated financial statements as a whole,
+and in forming our opinion thereon, and we do not provide a separate opinion on these matters.
+In addition to the matter described in the Material Uncertainty Related to Going Concern section and Emphasis of Matter paragraph, we have
+determined the matters described below to be the key audit matters to be communicated in our report.
+Following are the Key audit matter(s):
+Sr. No. Key Audit Matter(s) How the matter was addressed in our audit
+ 01. Revenue Recognition Our audit procedures to assess the recognition of revenue
+ ·
+ The Group has reported revenue amounting to Rs. 5,046.440 amongst others, include the following:
+ million for the year ended December 31, 2024 for details refer Obtaining an understanding of the process relating to
+ ·
+ note 37 to the financial statements. recognition of revenue and testing the design, implementation
+ and operating effectiveness of key internal controls over
+ There is a risk around the accuracy and completeness of recording of revenue.
+ revenue recorded. The complex billing system that involves Comparing a sample of transactions comprising of various
+ ·
+ processing a large volume of data making it inherent industry revenue streams recorded during the year with relevant
+ risk. underlying supporting documents and cash receipt where
+ We identified recognition of revenue as a key audit matter applicable.
+ because; We evaluated the relevant IT systems and the design of
+ ·
+ controls, and tested the operating effectiveness of controls
+ (i) revenue is one of the key performance indicators of the over the:
+ Company o capturing and recording of revenue transactions;
+ (ii) it gives rise to an inherent risk that revenue could be o authorization of rate changes and the input of this
+ subject to misstatement to meet expectations or targets information to the billing systems- and
+ and o calculation of amounts billed to customers.
+ (iii) recognition and measurement of revenue and contract We also tested a sample of customer bills and checked these to
+ ·
+ related assets may involve significant judgement as per cash received from customers.
+ IFRS-15 “Revenue from Contracts with Customers'”. Assessing the appropriateness of accounting policies for
+ ·
+ revenue recognition and relevant contract assets and liabilities
+ for compliance with applicable financial reporting framework
+ including their correct application to the amounts recognized
+ during the year
+ Inspecting journal entries relating to revenue recognized
+ ·
+ during the year and the corresponding underlying
+ documentation for those j
+----
+CONSOLIDATED STATEMENT OF FINANCIAL POSITION AS AT DECEMBER 31, 2024
+ December 31, 2024 December 31, 2023
+ Note -----------(Rupees in '000)-----------
+SHARE CAPITAL AND RESERVES
+Authorized share capital 29,000,000 29,000,000
+
+Ordinary share capital 5 14,124,134 14,124,134
+Preference share capital 6 890,665 890,665
+Dividend on preference shares 7 320,329 320,329
+Capital reserves 8 233,279 144,397
+Accumulated loss (18,796,711) (17,551,856)
+Surplus on revaluation of fixed assets 9 3,237,162 1,666,966
+ 8,858 (405,365)
+NON-CURRENT LIABILITIES
+Term finance certificates 10 252,764 598,593
+Long term financing 11 321,928 375,563
+Sponsor's loan 12 2,491,848 2,478,060
+License fee payable 13 45,513 45,513
+Post employment benefits 14 188,527 204,432
+Long term deposit 15 - -
+Lease liabilities 16 177,079 194,739
+ 3,477,659 3,896,900
+CURRENT LIABILITIES
+Trade and other payables 17 7,507,776 7,337,421
+Accrued mark up 18 1,624,317 1,083,295
+Current and overdue portion of non-current liabilities 19 1,847,296 1,465,483
+Short term borrowings 20 108,805 108,513
+Unclaimed dividend 1,807 1,807
+Provision for taxation - net 312,876 298,376
+ 11,402,877 10,294,895
+Contingencies and Commitments 21 - -
+TOTAL EQUITY AND LIABILITIES 14,889,394 13,786,430
+
+Property, plant and equipment 22 6,594,807 4,995,906
+Right of use assets 23 3,412,141 3,155,830
+Intangible assets 24 57,540 257,410
+Investment properties 25 59,400 52,610
+Long term trade receivable 26 - -
+Deferred taxation 27 1,655,250 2,369,178
+Long term deposits 28 9,112 9,513
+ 11,788,250 10,840,447
+CURRENT ASSETS
+Stores and spares 29 . 22,997 31,800
+Stock-in-trade 30 210,858 210,858
+Trade debts 31 1,118,306 1,140,259
+Loans and advances 32 623,035 548,617
+Deposits and prepayments 33 745,673 667,845
+Short term investments 34 41,922 40,986
+Other receivables 35 238,903 147,339
+Cash and bank balances 36 99,450 158,279
+ 3,101,144 2,945,983
+TOTAL ASSETS 14,889,394 13,786,430
+
+The annexed notes from 1 to 55 form an integral part of these financial statements.
+
+
+
+
+CHIEF EXECUTIVE OFFICER DIRECTOR CHIEF FINANCIAL OFFICER
+
+
+ 100 ANNUAL REPORT 2024
+----
+Accordingly, the impact has been incorporated in these consolidated financial statements retrospectively in accordance with the requirement of
+ International Accounting Standard (IAS 8) – ‘Accounting Policies, Change in Accounting Estimates and Errors’. There has been no effect on the
+ Statement of Financial Position, Earnings per share and Statement of Changes in Equity as a result of this change.
+Effect on consolidated profit or loss
+ Had there been no change in Impact of change in accounting After incorporating effect of
+ accounting policy policy change in accounting policy
+ --------------------------------------------- Rupees'-----------------------------------------------
+ For the year ended Dec 31, 2024
+ Levy - minimum/final - (63,081) (63,081)
+ Loss before income tax (1,300,760) (63,081) (1,363,841)
+ Taxation - Income tax (62,984) 63,081 97
+ Had there been no change in Impact of change in accounting After incorporating effect of
+ accounting policy policy change in accounting policy
+ --------------------------------------------- Rupees'-----------------------------------------------
+ For the year ended Dec 31, 2023
+ Levy - minimum/final - (36,794) (36,794)
+ Loss before income tax (1,986,495) (36,794) (2,023,289)
+ Taxation - Income tax (46,139) 36,794 (9,345)
+2.2 Going concern assumption
+2.2.1 The group has incurred a net loss of Rs. 1,363.938 million during the year ended December 31, 2024 (2023: Rs. 2,013.944 million). As
+ at December 31, 2024, the accumulated loss of the group stands at Rs. 18,796.711 million (December 31, 2023: Rs. 17,551.857
+ million) and its current liabilities exceed its current assets by Rs. 8,301.733 million (December 31, 2023: Rs. 7,348.912 million). Further,
+ the Company’s telecommunication licenses to provide Long Distance & Int'l ( LDI) & Fixed Local loop ( FLL) services expired in July
+ 2024, and as of the reporting date, the renewal process has not been completed. Regarding the renewal of licenses, the High Court of
+ Sindh at Karachi has remanded the matter to PTA for its decision while granting protection to licensees until the decision. As of
+ reporting date the Company was in discussion with Pakistan Telecommunications Authority (PTA) regarding the renewal of licenses.
+ These conditions, in conjunction with contingencies and commitments as mentioned in note 21, indicate the existence of material
+ uncertainty that cast significant doubt about the group's ability to continue as a going concern and therefore, it may be unable to realize
+ its assets and discharge its liabilities in the normal course of business.
+ The group's management has carried out an assessment of going concern status of the group and believes that preparation of these
+ financial statements on going concern assumption is appropriate. The management has placed reliance on the following factors:
+2.2.2 Net Liabilities Position - Risk Mitigation
+ As mentioned above, there is a net current liability position of approximately Rs. 8.302 billion as on the reporting date, which has the following
+ major components:
+ Description Note Rs in million
+ Short term Borrowings 2.2.2.1 109
+ Pakistan Telecommunication Authority (PTA) 2.2.2.2 2,390
+ Claims of Parties Challenged 2.2.2.3 558
+ Continuing Business Partners 2.2.2.4 56
+ Contract liabilities 2.2.2.5 1,028
+ Provision for taxation 2.2.2.6 313
+ 4,454
+ The management believes that certain balances included in the above amounts do not represent immediately payable liabilities as detailed below:
+2.2.2.1 Short term borrowings represents funds obtained from a related party.
+2.2.2.2 Liabilities towards PTA as incorporated in these financial statements stand at approximately Rs. 2.4 billion which are not immediately payable
+ owing to non-fulfilment of certain conditions relating to the demand of such amounts. These conditions relate to the industry circumstances and
+ Court Orders.
+2.2.2.3 This amount represents the amounts owed to certain parties whose claims have been challenged by the group in various judicial forums for the
+ breach and non-performance of their contractual obligations. Based on the merits of group’s position, the management believes that such
+ amounts may not be immediately payable under the circumstances.
+2.2.2.4 The amount payable to creditors amounting Rs. 56 million represents routine trade credits extended by regular parties and these balances are of
+ revolving nature. Thus, no immediate net cash outlay would be required.
+2.2.2.5 Contract liabilities represents advances received from customers and this will be adjusted against future services. Based on which no cash
+ outflow will occur.
+2.2.2.6 The group does not anticipate cash outlays on account of Provision for Taxation, since it has sufficient brought forward losses.
+2.2.3 Continued Support from a Majority Shareholder
+ The group’s majority shareholder, Worldcall Services (Private) Limited (WSL) has given assurance to provide continued cash flow support to the
+ group through its letter to the group’s Board of Directors.
+
+
+ 106 ANNUAL REPORT 2024
+----
+PATTERN OF SHAREHOLDING
+ AS AT 31 DECEMBER 2024
+
+ Incorporation Number : 0042200 OF 15-03-2001
+ NO. OF SHAREHOLDING TOTAL
+ SHAREHOLDERS FROM TO SHARES HELD
+ 1775 1 - 100 68,983
+ 2303 101 - 500 866,212
+ 4269 501 - 1,000 3,280,400
+ 5867 1,001 - 5,000 17,424,050
+ 2609 5,001 - 10,000 21,600,788
+ 5299 10,001 - 50,000 143,631,305
+ 1964 50,001 - 100,000 156,342,635
+ 2565 100,001 - 500,000 612,582,732
+ 540 500,001 - 1,000,000 407,783,056
+ 537 1,000,001 - 5,000,000 1,166,382,090
+ 89 5,000,001 - 15,000,000 718,341,603
+ 15 15,000,001 - 50,000,000 365,704,593
+ 8 50,000,001 - 100,000,000 591,866,587
+ 1 776,410,001 - 776,415,000 776,414,152
+ 27841 Total 4,982,289,186
+
+ Categories of Shareholders Shares held Percentage
+
+ Directors, Chief Executive Officer and 255,339 0.01%
+ their spouses and minor children
+
+ Associated Companies, Undertakings 975,032,585 19.57%
+ and Related parties
+
+ NIT and ICP - 0.00%
+
+ Banks, 14,494,993 0.29%
+
+ Insurance Companies 707 0.00%
+ Modarabas and Mutual Funds 2,449,000 0.05%
+
+ * Shareholders holding 10% or more 854,914,152 17.16%
+
+ General Public
+ a. Local 3,180,267,910 63.83%
+ b. Foreign 344,788,162 6.92%
+
+ Others
+ - Joint Stock Companies 464,863,559 9.33%
+ - Foreign Companies 136,931 0.00%
+ Total * 4,982,289,186 100.00%
+
+ * Note:- Total is except for shareholders holding 10% or more as some of the
+ shareholders are reflected in more than one category.
+
+164 ANNUAL REPORT 2024
+----
+PATTERN OF SHAREHOLDING UNDER CODE OF CORPORATE GOVERNANCE
+ AS ON 31 DECEMBER 2024
+ Form-34
+ CATEGORIES OF SHAREHOLDERS SHAREHOLDERS SHARES HELD PERCENTAGE
+
+ Directors, Chief Executive Officer and their Spouse & Minor Children
+ Mr. Mehdi Mohamed Jawad Abdullah Al Abduwani 1 20,000 0.00%
+ Mr. Syed Salman Ali Shah 1 9,000 0.00%
+ Mr. Muhammad Shoaib 2 222,689 0.00%
+ Mr. Babar Ali Syed 1 650 0.00%
+ Mr. Muhammad Azhar Saeed 1 500 0.00%
+ Mrs. Hina Babar 1 1,000 0.00%
+ Mr. Mubasher Lucman 1 500 0.00%
+ Mr. Tariq Hasan 1 500 0.00%
+ Mr. Abbas Raza 1 500 0.00%
+
+ Associated Companies, Undertaking and Related Parties
+ Worldcall Services (Pvt.) Limited 2 854,914,152 17.16%
+ Ferret Consulting F.Z.C. 3 103,860,500 2.08%
+ GlobalTech World (Pvt.) Limited 1 2,923,889 0.06%
+
+ AMB Management Consultants (Pvt.) Limited 2 13,334,044 0.27%
+
+ Mutual Funds 1 1,500,000 0.03%
+
+ Public Sector Companies and Corporations
+ - - 0.00%
+ Banks, Development Financial Institutions, Non-Banking, Finance
+ Companies, Insurance Companies and Modarabas 11 15,444,700 0.31%
+
+
+ Executives 2 275,000 0.01%
+
+
+ General Public
+
+ - Local 25857 3,179,992,910 63.83%
+
+ - Foreign 1832 344,788,162 6.92%
+
+ Others
+
+ - Joint Stock Companies 119 464,863,559 9.33%
+
+ - Foreign Companies 1 136,931 0.00%
+
+ 27841 4,982,289,186 100.00%
+
+
+ Shareholders holding 10% or more voting rights in the Company
+
+ WorldCall Services (Pvt.) Limited 2 854,914,152 17.16%
+
+
+*There was no trading in the shares of the company by Directors, their spouses and minor children.
+
+
+
+
+ 165 ANNUAL REPORT 2024

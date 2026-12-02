@@ -1,0 +1,920 @@
+Label: N34-001
+Company: Symmetry Group Limited
+Report year (YEAR): 2025
+
+www.symmetrygroup.biz
+
+
+
+
+ Financial
+ Performance
+ Overview
+
+ FY2025 was a milestone year for Symmetry Group, delivering record revenues, higher operating income, and stronger net earnings. The topline
+ reflected expansion in core services, execution of large-scale campaigns, new public sector assignments, and growing export demand. This diversified
+ base enhanced stability and reduced reliance on any single market segment.
+
+
+ Cost of sales increased during the year, largely due to the amortization of software development costs. While these costs were capitalized in FY2024
+ when the assets were under development, accounting standards require that once completed, they be expensed as OPEX over their useful life. This
+ shift resulted in higher reported cost of sales in FY2025, representing the natural transition of intellectual property from the development stage into
+ active deployment.
+
+
+ Despite these higher OPEX charges, the Group continued to strengthen its financial position with a healthier balance sheet, lower leverage, and
+ strong liquidity. These achievements provide a solid foundation for long-term growth and support the upcoming launch of strategic initiatives, includ-
+ ing the planned Aurion IPO in FY2026.
+
+
+
+
+Key Figures (PKR ‘000)
+
+ Particulars FY2025 FY2024 Change
+
+ Revenue (Net) 767,415 578,030 +33%
+
+
+ Gross Profit 415,281 362,251 +15%
+
+
+ Operating Profit 213,966 173,066 +22%
+
+
+ Profit Before Tax 186,270 159,908 +16%
+
+
+ Profit After Tax 168,140 137,263 +22%
+
+
+ EPS (PKR) 0.59 0.51 +16%
+
+
+
+
+Commentary
+
+Revenue
+
+The Group delivered strong topline growth, supported by consistent contributions from existing clients, the addition of new large-scale campaigns, and the successful entry
+into regulated public sector projects. Export revenues also gained momentum, particularly in GCC markets, reinforcing Symmetry’s role as a regional player.
+
+
+
+
+ 18
+----
+www.symmetrygroup.biz
+
+
+
+
+ Investor
+ Information
+
+ Pattern of Shareholding Pattern of Shareholding
+ The Shareholding Pattern of the company is given below as at 30th June 2025:
+
+
+
+
+ Number Of Shareholding To Total Share
+ Share Holders from Held
+
+ 1099 1 100 38,545
+
+
+ 1458 101 500 540,105
+
+
+ 1333 501 1000 1,183,573
+
+
+ 3080 1001 5000 8,770,470
+
+
+ 1187 5001 10000 9,539,066
+
+
+ 456 10001 15000 5,847,313
+
+
+ 282 15001 20000 5,205,345
+
+
+ 203 20001 25000 4,770,179
+
+
+ 119 25001 30000 3,378,303
+
+
+ 82 30001 35000 2,704,417
+
+
+ 66 35001 40000 2,532,010
+
+
+ 55 40001 45000 2,343,524
+
+
+ 116 45001 50000 5,728,117
+
+
+ 33 50001 55000 1,756,927
+
+
+ 31 55001 60000 1,814,475
+
+
+ 19 60001 65000 1,197,690
+
+
+ 22 65001 70000 1,498,303
+
+
+ 15 70001 75000 1,090,143
+
+
+
+
+38
+----
+www.symmetrygroup.biz
+
+
+
+
+ 1 1090001 1095000 1,090,670
+
+
+ 1 2490001 2495000 2,493,403
+
+
+ 1 3860001 3865000 3,862,296
+
+
+ 1 7640001 7645000 7,640,257
+
+
+ 1 7995001 8000000 8,000,000
+
+
+ 1 9995001 10000000 10,000,000
+
+
+ 1 35655001 35660000 35,655,690
+
+
+ 1 48990001 48995000 48,990,657
+
+
+ 1 67285001 67290000 67,285,853
+
+
+ 9888 285,245,524
+
+
+
+
+ Category Wise Shareholding
+
+
+ Categories of No. of Shares Held % of Capital
+ Shareholders Shareholders
+
+ Directors 7 169,932,206 59.57%
+
+
+ Insurance Companies and
+ 1 15,610 0.01%
+ Takaful
+
+
+ Banks, DFIs, NBFIs 0 0 0.00%
+
+
+ Joint Stock Companies 37 2,244,851 0.79%
+
+
+ Modaraba and Mutual Fund 1 52,000 0.02%
+
+
+ Others 3 2,674,135 0.94%
+
+
+ General Public 9839 110,326,722 38.68%
+
+
+ Total 9,888 285,245,524 100%
+
+
+
+
+ Key Shareholders
+
+ Name of Share held % of Capital
+ Shareholder
+
+ Mr. Sarocsh Ahmed 84,646,347 29.67%
+
+
+
+ Mr. Adil Ahmed 85,285,853 29.90%
+
+
+
+
+41
+----
+www.symmetrygroup.biz
+
+
+Symmetry Group Limited
+Unconsolidated Statement of Financial Position
+As at June 30, 2025
+ 2025 2024
+ Note ––––––––– Rupees –––––––––
+ASSETS (Restated)
+Non-current assets
+Property and equipment 5 121,810,715 159,494,803
+Right-of-use assets 6 92,321,144 112,396,280
+Intangible assets 7 32,185,581 146,347,537
+Long term prepayments 8 58,804,485 79,984,230
+Investment in subsidiaries 9 14,623,840 10,996,000
+Long term deposits 10 4,279,308 634,000
+ 324,025,073 509,852,850
+Current assets
+Trade debts 11 204,553,441 277,951,241
+Loan, advances, deposits and prepayments 12 4,180,107 4,019,943
+Short term investments 13 73,000,000 73,000,000
+Due from related parties 14 673,837,291 192,127,957
+Taxation - net 15 25,628,524 29,476,489
+Current portion of long term prepayments 8 21,179,644 21,179,545
+Cash and bank balances 16 26,510 28,256
+ 1,002,405,517 597,783,431
+Total assets 1,326,430,590 1,107,636,281
+
+EQUITY AND LIABILITIES
+
+Share capital and reserves
+Authorized capital
+300,000,000 (2024: 300,000,000)
+ ordinary shares of Re. 1/- each 300,000,000 300,000,000
+
+Issued, subscribed and paid-up capital 17 285,245,524 285,245,524
+
+Capital reserves
+Share premium 273,268,397 273,268,397
+Revenue reserves
+Unappropriated profits 418,866,582 289,431,760
+ 977,380,503 847,945,681
+Non-current liabilities
+Lease liabilities 18 88,251,371 90,942,965
+Staff retirement benefits 19 418,602 -
+Deferred taxation - net 20 1,447,924 3,355,629
+ 90,117,897 94,298,594
+Current liabilities
+Trade and other payables 21 70,948,367 69,435,306
+Short term borrowing 22 114,473,248 63,966,514
+Due to related parties 23 44,216,045 9,122,259
+Accrued markup 24 4,786,031 6,908,338
+Current portion of lease liability 18 23,948,835 15,853,368
+Unclaimed dividend 559,664 106,221
+ 258,932,190 165,392,006
+Contingencies and commitments 25 - -
+Total equity and liabilities 1,326,430,590 1,107,636,281
+
+The annexed notes from 1 to 44 form an integral part of these unconsolidated financial statements.
+
+
+
+
+ ____________________ __________________ ______________________
+ Chief Executive Director Chief Financial Officer
+
+ 60
+----
+www.symmetrygroup.biz
+
+
+Symmetry Group Limited
+Unconsolidated Statement of Cash Flows
+For the year ended June 30, 2025
+ 2025 2024
+CASH FLOWS FROM OPERATING ACTIVITIES Note ––––– Rupees –––––
+ (Restated)
+Profit before levies and taxation 172,393,773 140,073,353
+Adjustments for:
+ - Depreciation on property and equipment 5.2 43,168,371 19,824,443
+ - Depreciation on right-of-use assets 6 16,461,379 9,987,830
+ - Amortization on intangible assets 7.1 - -
+ - Amortization on long term prepayment 8 21,179,646 4,792,480
+ - Unrealised exchange (gain) / loss 29.1 (5,178,012) 1,249,735
+ - Interest income on short term investments 29 (12,293,003) (9,335,478)
+ - Gain on disposal of property and equipment 29 - (3,238,902)
+ - Write off of intangible asset 7.1 - 1,818,213
+ - Current service cost on gratuity 418,602 -
+ - Finance costs 31 39,819,750 30,223,438
+ 103,576,733 55,321,759
+Operating profit before working capital changes 275,970,506 195,395,112
+Working capital changes
+Decrease / (increase) in current assets
+ - Trade debts 78,575,812 78,422,880
+ - Loan, advances, deposits and prepayments (160,164) (2,597,186)
+ - Due from related parties - net (308,232,439) (97,552,698)
+ - Due to related parties - net - (75,822,155)
+Increase / (decrease) in current liabilities
+ - Trade and other payables (2,114,779) 19,623,885
+ (231,931,570) (77,925,274)
+Cash generated from operations 44,038,936 117,469,838
+Income tax paid (12,494,404) (35,611,816)
+Long term deposits (3,645,308) (190,000)
+Net cash generated from operating activities 27,899,224 81,668,022
+
+CASH FLOWS FROM INVESTING ACTIVITIES
+Additions to property and equipment (3,469,408) (155,425,908)
+Sale proceeds on disposal of property and equipment - 11,185,000
+Development expenditure on intangible assets (59,314,939) (87,381,999)
+Long term prepayment - (105,956,255)
+Additions to right-of-use assets - (698,741)
+Interest received on short term investments 12,293,003 9,335,478
+Short term investments - net - (73,000,000)
+Net cash used in investing activities (50,491,344) (401,942,425)
+CASH FLOWS FROM FINANCING ACTIVITIES
+Repayment of lease liability - Principal portion 7,002,755 (17,095,789)
+Loan obtained from director 109,448,092 99,611,727
+Loan repaid to director (65,754,306) (112,532,768)
+Loan repaid to related party (8,600,000) -
+Proceeds from issue of shares - 379,411,764
+IPO costs directly attributable to issue of shares - (17,908,073)
+Dividend paid (28,070,844) (14,156,055)
+Finance cost paid (41,942,057) (27,225,528)
+Net cash (used in) / generated from financing activities (27,916,360) 290,105,278
+Net decrease in cash and cash equivalents (50,508,480) (30,169,125)
+Cash and cash equivalents as at the beginning of the year (63,938,258) (33,769,133)
+Cash and cash equivalents as at the end of the year 35 (114,446,738) (63,938,258)
+The annexed notes from 1 to 44 form an integral part of these unconsolidated financial statements.
+
+
+
+
+ ____________________ __________________ ______________________
+ Chief Executive Director Chief Financial Officer
+
+
+
+ 64
+----
+www.symmetrygroup.biz
+
+
+ 2025 2024
+24. ACCRUED MARKUP ---------- (Rupees) ----------
+
+ - Short term borrowing 3,604,242 3,472,964
+ - Loan from related party - 3,087,518
+ - Financing of payroll 1,115,562 201,011
+ - Lease liability 66,227 146,845
+ 4,786,031 6,908,338
+
+25. CONTINGENCIES AND COMMITMENTS
+
+ There were no material contingences and commitments known to exist as at reporting date (2024: None).
+
+ 2025 2024
+26. REVENUE - net Note ---------- (Rupees) ----------
+
+ Gross Revenue 551,000,881 433,560,478
+ Less: Sales tax (24,950,201) (20,625,732)
+ 26.1 526,050,680 412,934,746
+
+26.1 The net revenue has been arrived by offsetting an amount of Rs. 62.773 million (2024: Rs. 151.183 million)
+ representing Billing on behalf of vendors with the gross billing made to customer amounting to Rs. 585.477
+ million (2024: Rs. 551.236 million).The net revenue comprises of following:
+
+ 2025 2024
+ Note ---------- (Rupees) ----------
+
+ Revenue 26.1.1 522,703,748 400,052,540
+ Commission - net 26.1.2 3,346,932 12,882,206
+ 526,050,680 412,934,746
+26.1.1 Disaggregation of revenue
+
+ The Company analyses its net revenue by the following streams:
+
+ June 30, 2025
+
+ Local Export Total
+ ----------------------------------- (Rupees) -----------------------------------
+ Transformation
+ Design, development & maintenance 38,132,264 388,774,729 426,906,993
+ Retainer 36,284,106 9,990,500 46,274,606
+ 74,416,370 398,765,229 473,181,599
+ Interactive
+ Digital Public Relations 6,343,180 - 6,343,180
+ Media 1,486,689 - 1,486,689
+ Content - - -
+ Retainer 29,686,989 11,595,069 41,282,058
+ 37,516,858 11,595,069 49,111,927
+
+ Digital commerce - Trade service - - -
+ Mobility 410,222 - 410,222
+ 112,343,450 410,360,298 522,703,748
+
+
+
+ June 30, 2024
+ Local Export Total
+ ----------------------------------- (Rupees) -----------------------------------
+ Transformation
+ Design, development & maintenance 33,808,188 252,313,328 286,121,516
+ Retainer 31,961,940 15,892,892 47,854,832
+ 65,770,128 268,206,220 333,976,348
+ Interactive
+ Digital Public Relations 13,710,659 - 13,710,659
+ 8 6 Media 9,710,252 - 9,710,252
+ Content 1,182,480 - 1,182,480
+----
+www.symmetrygroup.biz
+
+
+ 2025 2024
+31. FINANCE COSTS ---------- (Rupees) ----------
+ (Restated)
+ Markup charges on:
+ - running finance 14,272,390 10,291,678
+ - leases liability 19,586,062 14,626,890
+ - Financing of payroll 2,184,362 1,563,880
+ - loan payable to a related party 1,030,586 1,032,000
+ 37,073,400 27,514,448
+ Bank charges 1,314,845 1,401,709
+ Discounting bill charges 1,431,505 1,307,281
+ 39,819,750 30,223,438
+
+ 2025 2024
+32. LEVIES ---------- (Rupees) ----------
+
+ Income tax - FTR 1,029,531 763,999
+
+ 2025 2024
+ ---------- (Rupees) ----------
+33. TAXATION - NET (Restated)
+
+ Current tax 13,161,209 8,252,455
+ Prior tax 2,151,629 475,313
+ 15,312,838 8,727,768
+ Deferred tax - net (1,907,705) 2,605,105
+ 13,405,133 11,332,873
+
+33.1 Relationship between average effective tax rate and
+ an applicable tax rate
+
+ Profit before levies and taxation 172,393,773 140,073,353
+
+ Tax at the applicable rate of 29% (2024: 29%) 49,994,194 40,621,272
+ Tax effect of:
+ - income assessed under minimum tax regime - -
+ - income assessed under final tax regime (39,030,531) (28,663,761)
+ - expense / (income) that are not allowable in determining
+ the taxable income - net 289,841 (1,099,951)
+ - prior tax 2,151,629 475,313
+ 13,405,133 11,332,873
+34. EARNINGS PER SHARE - basic and diluted
+ Profit for the year 157,959,109 127,976,481
+
+ Weighted average number of ordinary shares
+ outstanding during the year 285,245,524 270,539,642
+
+ Earnings per share - basic and diluted 0.55 0.47
+
+ There is no dilutive effect on the basic earnings per share of the Company.
+ 2025 2024
+35. CASH AND CASH EQUIVALENTS Note –––––– Rupees ––––––
+ Cash and cash equivalents comprise of the following items:
+
+ Cash and bank balances 16 26,510 28,256
+ Short term running finances 22 (114,473,248) (63,966,514)
+ (114,446,738) (63,938,258)
+
+
+ 89
+----
+www.symmetrygroup.biz
+
+
+36. REMUNERATION OF CHIEF EXECUTIVE, DIRECTOR AND EXECUTIVES
+
+ The aggregate amount charged in these unconsolidated financial statements for remuneration including all
+ benefits to the chief executive, director and executives of the Company were as follows:
+
+ June 30, 2025 June 30, 2024
+ Chief Director Executives Total Chief Director Executives Total
+ Executive Executive
+ -------------------------------------------------------------------------------- (Rupees) --------------------------------------------------------------------------------
+ Managerial remuneration
+ - Basic salaries 5,171,112 5,171,112 38,557,946 48,900,170 4,870,086 4,870,086 43,387,361 53,127,533
+ - Other allowances 5,197,684 5,197,684 34,332,726 44,728,094 2,553,914 2,553,914 23,297,484 28,405,312
+ 10,368,796 10,368,796 72,890,672 93,628,264 7,424,000 7,424,000 66,684,845 81,532,845
+ Number of persons 1 1 17 1 1 21
+
+36.1 The chief executive and a director are also provided with cars maintained by the Company.
+
+37. RELATED PARTY DISCLOSURES
+
+ The related parties comprises of the group companies, directors, key management personnel and their close family
+ members.
+
+ The Company in the normal course of business carries out transactions with various related parties. Details of
+ transactions with related parties, other than those which have been specifically disclosed elsewhere are as follows:
+
+ Relationship
+ Name of the Transactions during the
+ and percentage Note 2025 2024
+ related party year and year end balances
+ shareholding
+ ––––––––– Rupees –––––––––
+ Iris Digital (Private) Subsidiairy Transactions during the year
+ Limited (ID)
+ Expenses incurred by Company 150,045,980 383,695,691
+ Expenses reimbursed by ID 164,020,748 260,190,282
+
+ Balance as at June 30, 2025
+ Receivable Balance 14 33,708,486 47,683,254
+ Symmetry Digital Subsidiairy Transactions during the year
+ (Private) Limited Expenses incurred on its behalf 97,176,605 98,545,556
+ (SD) Expenses incurred by Company 131,386,580 -
+ Expenses reimbursed by SD - 148,415,000
+
+ Balance as at June 30, 2025
+ Receivable Balance 14 178,654,678 144,444,703
+ Symmetry EMEA Subsidiairy Transactions during the year
+ FZC
+ Intangibles transferred at cost 7.1 173,476,895 -
+ Client's receivables 287,997,232 -
+ Balance as at June 30, 2025
+ Receivable balance 14 461,474,127 -
+ Mr. Syed Sarocsh Chief Executive Transactions during the year
+ Ahmed Officer
+ Loan received 109,448,092 99,611,727
+ Loan repaid 66,034,306 112,532,768
+
+ Balance as at June 30, 2025
+ Payable Balance 23 44,216,045 522,259
+ Ms. Dur-e-Shahwar Family Member Transactions during the year
+ of Director
+ Markup charged 31 1,030,586 1,032,000
+
+ Accrued markup against loan - 3,087,518
+ Balance outstanding against loan 23 - 8,600,000
+
+
+ 90
+----
+www.symmetrygroup.biz
+
+
+ Note (b) - Credit risk exposure on due from related parties
+
+ The ageing of related party at the reporting date is as follows:
+
+ June 30, 2025 June 30, 2024
+ Life time
+ Life time expected
+ Gross value expected credit Gross value
+ credit losses
+ losses
+ ––––––––––––––––––––––––––––– Rupees –––––––––––––––––––––––––––––
+ Not past dues - - 24,623,691 -
+ 1-90 Days 191,202,392 - 28,897,000 -
+ 91-180 Days 222,123,473 - 19,869,063 -
+ 181-270 Days 112,154,649 - 14,210,000 -
+ 271-360 Days 62,424,708 - 104,528,203 -
+ More than 360 days 85,932,069 - - -
+ 673,837,291 - 192,127,957 -
+
+
+ This represent due from subsidiaries in respect of business expense incurred on behalf of subsidiaries.
+ Management does not expect to incur material losses against those balances.
+
+ Note (c) - Credit risk exposure on bank balances
+
+ The Company's credit risk on liquid funds is limited because the counter parties are banks with reasonably high
+ credit ratings. As of the reporting date, the external credit ratings of the Company's bankers were as follows:
+
+ Rating Rating
+ Agency Short term Long-term
+
+ Bank AL Habib Limited PACRA A1+ AAA
+ Askari Bank Limited PACRA A1+ AA+
+
+ Concentration of credit risk
+
+ Concentration of credit risk arises when a number of financial instruments or contracts are entered into with the
+ same party, or when counter parties are engaged in similar business activities, or activities in the same geographic
+ region, or have similar economic features that would cause their ability to meet contractual obligations to be
+ similarly affected by changes in economic, political or other conditions. Concentrations of credit risk indicate the
+ relative sensitivity of the Company’s performance to developments affecting a particular industry. As of the
+ reporting date, the Company was exposed to the following concentrations of credit risk:
+
+
+ June 30, 2025 June 30, 2024
+ % of
+ % of total
+ Total exposure Concentration Total exposure Concentration
+ total
+ exposure
+ exposure
+ –––––-–––––-–––––-–––––––-–––––––––– Rupees –––-–––––-–––––-–––––––-–––––––-–––––
+
+ Trade debts 204,553,441 37,471,644 18% 277,951,241 42,699,864 15%
+ Bank balances 24,500 12,476 51% 24,556 12,476 51%
+ Short term investments 73,000,000 73,000,000 100% 73,000,000 73,000,000 100%
+ 110,484,120 115,712,340
+
+38.1.2 Liquidity risk
+ Liquidity risk is the risk that the Company will encounter difficulty in meeting obligations associated with
+ financial liabilities that are settled by delivering cash or another financial asset. Liquidity risk arises because of the
+ possibility that the Company could be required to pay its liabilities earlier than expected or difficulty in raising
+ funds to meet commitments associated with financial liabilities as they fall due. The Company’s approach to
+ managing liquidity is to ensure, as far as possible, that it will always have sufficient liquidity to meet its liabilities
+ when due, under both normal and stressed conditions, without incurring unacceptable losses or risking damage to
+ the Company's reputation.
+ The following are the contractual maturities of financial liabilities, including estimated interest payments:
+
+
+ 92
+----
+www.symmetrygroup.biz
+
+
+Symmetry Group Limited
+
+Consolidated Statement of Financial Position
+As at June 30, 2025
+ 2025 2024
+ (Restated)
+ASSETS Note ––––––––– Rupees –––––––––
+Non-current assets
+Property and equipment 5 178,014,777 238,897,158
+Right-of-use assets 6 92,321,144 112,396,280
+Intangible assets 7 1,204,966,946 146,347,537
+Goodwill 8 42,777,721 42,777,721
+Long term prepayments 9 110,455,018 154,997,369
+Long-term deposits 10 4,279,308 634,000
+ 1,632,814,914 696,050,065
+Current assets
+Trade debts 11 293,606,689 348,151,703
+Advances, deposits and prepayments 12 4,359,669 4,089,945
+Short term investments 13 73,000,000 73,000,000
+Taxation - net 14 89,314,002 76,104,590
+Current maturity - long term prepayments 9 44,542,250 44,542,151
+Cash and bank balances 15 349,896,347 80,756
+ 854,718,957 545,969,145
+Total assets 2,487,533,871 1,242,019,210
+
+EQUITY AND LIABILITIES
+
+Share capital and reserves
+Authorized capital
+300,000,000 (June 30, 2024: 300,000,000)
+ ordinary shares of Re. 1/- each 300,000,000 300,000,000
+
+Issued, subscribed and paid-up capital 16 285,245,524 285,245,524
+Capital reserves
+Share premium 273,268,397 273,268,397
+Surplus on revaluation of intangible assets - net 17 875,110,632 -
+Foregin currency translation reserve (1,915,101) -
+ 1,146,463,928 273,268,397
+Revenue reserves
+Unappropriated profits 493,158,730 353,034,520
+ 1,924,868,182 911,548,441
+Non-controlling interest 36,025,053 81,959
+ 1,960,893,235 911,630,400
+
+Non-current liabilities
+Lease liabilities 18 88,251,371 90,942,965
+Staff retirement benefits - Staff gratuity 19 418,602 -
+Deferred tax liabilities - net 20 89,344,559 3,972,599
+ 178,014,532 94,915,564
+Current liabilities
+Trade and other payables 21 160,018,269 139,225,737
+Short term borrowing 22 114,473,248 63,966,514
+Due to related parties 23 44,216,045 9,122,259
+Accrued markup 24 5,410,043 7,199,147
+Current portion of lease liability 18 23,948,835 15,853,368
+Unclaimed dividend 559,664 106,221
+ 348,626,104 235,473,246
+Contingencies and commitments 25
+Total equity and liabilities 2,487,533,871 1,242,019,210
+
+The annexed notes from 1 to 44 form an integral part of these consolidated financial statements.
+
+
+ ____________________ __________________ ______________________
+ Chief Executive Director Chief Financial Officer
+
+ 104
+----
+www.symmetrygroup.biz
+
+
+22.1 This represents running finance facility obtained from M/s. Bank AL Habib Limited against available limit of Rs.
+ 115 million (June 30, 2024: Rs. 65 million), which carries mark-up at the rate of deposit rate plus 2.00% up to
+ Rs. 65 million and base rate plus 2.00% above Rs. 65 million (June 30, 2024: 3 months deposit rate plus 2%)
+ payable quarterly in arrears. The facility is secured against hypothecation charge over receivables of the Parent
+ Company amounting to Rs. 67 million to be registered with SECP, equitable mortgage over commercial and
+ residential properties located in DHA Karachi, lien over TDRs with 110% margin, and personal guarantees of
+ directors and property owners. Amount unutilized for such facility as at June 30, 2025 was Rs. 0.53 million (June
+ 30, 2024: Rs. 1.03 million).
+
+
+ 2025 2024
+23. DUE TO RELATED PARTIES Note ---------- (Rupees) ----------
+
+ Loan payable to related parties - unsecured
+ - Ms. Dur-e-Shahwar - 8,600,000
+ - Payable to director 23.1 44,216,045 522,259
+ 44,216,045 9,122,259
+
+23.1 This represent interest free loan obtained from Mr. Syed Sarocsh Ahmed (executive director of the Parent
+ Company). The loan is payable on demand and has been obtained to meet working capital needs of the Company.
+ The maximum aggregate amount outstanding to the director at any time during the year, calculated by reference
+ to month-end balances is Rs. 44.22 million (2024: Rs. 9.67 million).
+
+ 2025 2024
+24. ACCRUED MARKUP ---------- (Rupees) ----------
+
+ - Short term borrowing 3,604,242 3,472,964
+ - Loan from Ms. Dur-e-Shahwar - 3,087,518
+ - Financing of payroll 1,739,574 491,820
+ - Lease liability 66,227 146,845
+ 5,410,043 7,199,147
+
+25. CONTINGENCIES AND COMMITMENTS
+
+ There were no contingences and commitments as at reporting date (June 30, 2024: None).
+
+ 2025 2024
+26. REVENUE - net ---------- (Rupees) ----------
+
+ Gross Revenue 834,393,935 629,764,169
+ Less: Sales tax (66,978,817) (51,734,621)
+ 767,415,118 578,029,548
+
+26.1 The net revenue of the Group has been arrived by offsetting an amount of Rs. 404.333 million (2024: Rs.
+ 630.665 million) representing billing on behalf of vendors with the gross billing made to customers amounting to
+ Rs. 1,149.013 million (2024: Rs. 1,168.818 million).The net revenue comprises of following:
+
+ 2025 2024
+ Note ---------- (Rupees) ----------
+
+ Revenue 26.1.1 756,640,027 558,274,995
+ Commission - net 26.1.2 10,775,091 19,754,553
+ 767,415,118 578,029,548
+
+
+
+ 132
+----
+www.symmetrygroup.biz
+
+
+
+
+33.1 Relationship between average effective tax rate and 2025 2024
+ an applicable tax rate ---------- (Rupees) ----------
+ (Restated)
+
+ Profit before levies and taxation 186,269,879 159,908,378
+
+ Tax at the applicable rate 20% to 29% (2024: 20% to 29%) 57,115,410 46,373,430
+ Tax effect of:
+ - income assessed under minimum tax regime - 198,122
+ - income assessed under final tax regime (39,030,531) (28,663,761)
+ - expense / (income) that are not allowable in determining (2,954,751) (2,779,352)
+ the taxable income - net
+ - prior tax 134,351 1,099,536
+ 15,264,479 16,227,975
+
+34. EARNINGS PER SHARE - basic and diluted
+
+ Profit after taxation attributable to the owner of the Parent 168,648,497 137,248,949
+
+ Weighted average number of ordinary shares
+ outstanding during the year 285,245,524 270,539,642
+
+ Earnings per share - basic and diluted 0.59 0.51
+
+ There is no dilutive effect on the basic earnings per share of the Group.
+ 2025 2024
+35. CASH AND CASH EQUIVALENTS Note –––––– Rupees ––––––
+
+ Cash and cash equivalents comprise of the following items:
+
+ Cash and bank balances 15 349,896,347 80,756
+ Short term running finance 22 (114,473,248) (63,966,514)
+ 235,423,099 (63,885,758)
+
+36. REMUNERATION OF CHIEF EXECUTIVE, DIRECTOR AND EXECUTIVES
+
+ The aggregate amount charged in these consolidated financial statements for remuneration including all benefits
+ to the Chief Executive, Directors and Executives of the Group were as follows:
+
+ 2025 2024
+ Chief Directors Executives Total Chief Directors Executives Total
+ Executives Executives
+ -------------------------------------------------------------------------------- (Rupees) --------------------------------------------------------------------------------
+ Managerial remuneration
+ - Basic Salaries 8,952,000 8,952,000 88,063,608 105,967,608 8,385,993 11,484,327 78,823,069 98,693,389
+ - Other allowances 8,998,001 8,998,001 65,253,749 83,249,751 4,397,007 5,994,673 41,552,158 51,943,838
+ 17,950,001 17,950,001 153,317,357 189,217,359 12,783,000 17,479,000 120,375,227 150,637,227
+
+ Number of persons 2 2 46 3 3 38
+
+
+37. RELATED PARTY DISCLOSURES
+
+ The related parties of the Group comprise of the directors and their close family members.
+
+ The Group in the normal course of business carries out transactions with various related parties. Details of
+ transactions with related parties, other than those which have been specifically disclosed elsewhere are as
+ follows:
+
+
+
+ Relationship and
+ Name of the related Transactions during the year
+ percentage 2025 2024
+ party and year end balances
+ shareholding
+ ––––––––– Rupees –––––––––
+ Syed Sarocsh Ahmed Chief Executive Transactions during the year
+ Officer of Parent
+ Loan received 109,448,092 99,611,727
+ Loan repaid 66,034,306 112,532,768
+ 136 Balance outstanding against loan 44,216,045 522,259
+----
+www.symmetrygroup.biz
+
+
+
+38.1.2 Liquidity risk
+
+ Liquidity risk is the risk that the Company will encounter difficulty in meeting obligations associated with
+ financial liabilities that are settled by delivering cash or another financial asset. Liquidity risk arises because of
+ the possibility that the Company could be required to pay its liabilities earlier than expected or difficulty in
+ raising funds to meet commitments associated with financial liabilities as they fall due. The Company’s approach
+ to managing liquidity is to ensure, as far as possible, that it will always have sufficient liquidity to meet its
+ liabilities when due, under both normal and stressed conditions, without incurring unacceptable losses or risking
+ damage to the Company's reputation.
+
+ The following are the contractual maturities of financial liabilities, including estimated interest payments:
+ Carrying Contractual Payble Six months Six to twelve One to five More than
+ amount cash flows on demand or less months years five years
+ ––––––––––––––––––––––––––––––––––––––––––––––––– Rupees –––––––––––––––––––––––––––––––––––––––––––––––––
+ June 30, 2025
+
+ Lease liabilities 112,200,206 173,630,169 - (8,981,408) (9,391,570) (98,439,327) (56,817,864)
+ Due to related parties 44,216,045 44,216,045 (44,216,045) - - - -
+ Trade and other payables 117,457,700 117,457,700 - (117,457,700) - - -
+ Accrued mark-up 1,805,801 1,805,801 - (1,805,801) - - -
+ Short term borrowings 118,077,490 118,077,490 (118,077,490) - - - -
+ 393,757,242 455,187,205 (162,293,535) (128,244,909) (9,391,570) (98,439,327) (56,817,864)
+
+
+ Carrying Contractual Payable Six months Six to twelve One to five More than
+ amount cash flows on demand or less months years five years
+ ––––––––––––––––––––––––––––––––––––––––––––––––– Rupees –––––––––––––––––––––––––––––––––––––––––––––––––
+ June 30, 2024
+
+ Lease liabilities - restated 106,796,333 263,159,970 - (11,219,217) (11,449,783) (129,885,247) (110,605,723)
+ Due from related parties 12,209,777 12,209,777 (12,209,777) - - - -
+ Trade and other payables - restated 96,593,441 96,593,441 - (96,593,441) - - -
+ Accrued markup 1,805,801 1,805,801 - (1,805,801)
+ Short term borrowings 67,439,478 67,439,478 (67,439,478) - - - -
+ 284,844,830 441,208,467 (79,649,255) (109,618,459) (11,449,783) (129,885,247) (110,605,723)
+
+
+38.1.3 Market risk
+
+ Market risk is the risk that the value of the financial instrument may fluctuate as a result of changes in market
+ interest rates or the market price due to a change in credit rating of the issuer or the instrument, change in market
+ sentiments, speculative activities, supply and demand of securities and liquidity in the market. Market risk
+ comprises of currency risk, interest rate risk and other price risk.
+
+ (a) Currency risk
+
+ Currency risk is the risk that the fair value or future cash flows of a financial instrument will fluctuate
+ because of changes in foreign exchange rates. Foreign Currency risk arises mainly where receivables and
+ payables exist due to transactions entered into foreign currencies. As of the reporting date, the Group was
+ exposed to currency risk on receivable that are denominated in US Dollars as follows:
+
+ June 30, 2025 June 30, 2024
+ Rupees US Dollars Rupees US Dollar
+
+
+ Foreign trade receivable 186,145,153 $ 655,521 209,870,444 $ 723,981
+
+
+ 139

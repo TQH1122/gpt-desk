@@ -1,0 +1,761 @@
+Label: N09-023
+Company: Blessed Textiles Limited
+Report year (YEAR): 2025
+
+The transactions entered with the related parties include, but are not limited to, sale & purchase of
+ goods, dividends paid and received, investments and divestment made (in accordance with the
+ approval of shareholders and board where applicable). The nature of relationship with these related
+ parties has also been stated in the financial statements for the year ended June 30, 2025.
+ TRANSACTIONS AND BALANCES WITH RELATED PARTIES
+
+ Related parties from the Company's perspective comprise Associated Companies, Key Management Personnel and Sponsor
+ Shareholders. Key Management Personnel are those persons having authority and responsibility for planning, directing and
+ controlling the activities of the Company, directly or indirectly, and includes the Chief Executive and Directors of the
+ Company. The details of Company's related parties, with whom the Company had transactions during the year or has
+ balances outstanding as at the reporting date are as follows:
+
+ Name of related party Nature/basis of relationship
+
+
+
+ Faisal Spinning Mills Limited Associated Company [Common Directorship]
+ Bhanero Textiles Mills Limited Associated Company [Common Directorship]
+ Bhanero Energy Limited Associated Company [Common Directorship]
+ Admiral (Private) Limited Associated Company [Common Directorship]
+ Mohammad Amin Key Management Personnel [Chief Executive Officer]
+ Adil Shakeel Key Management Personnel [Director]
+ Mohammad Shaheen Key Management Personnel [Director]
+ Nazli Shakeel Shareholder [Sponsor]
+ Hamza Shakeel Shareholder [Sponsor]
+ Faisal Shakeel Shareholder [Sponsor]
+
+ Transactions with Key Management Personnel are limited to payment of short term employee benefits and obtaining of
+ interest free loans only. Transactions with Sponsor Shareholders are limited obtaining of interest fee loans only. The
+ Company in the normal course of business carries out various transactions with Associated Companies and continues to
+ have a policy whereby all such transactions are carried out on commercial terms and conditions which are equivalent to
+ those prevailing in an orderly transaction between market participants at the date of transaction.
+ Detail of transactions and balances with related parties is as follows:
+ 30-Jun-25 30-Jun-24
+ Rupees Rupees
+
+ Transactions with related parties
+
+ Nature of relationship Nature of transactions
+ Associated Companies Sale of yarn 5,876,974,520 3,844,879,526
+ Sale of fabric 238,506,637 537,897,581
+ Sale of viscose / cotton 14,900,199 342,648,825
+ Sale of machinery - 12,862,000
+ Purchase of cotton 64,586,798 24,427,555
+ Purchase of yarn 326,549,576 329,992,824
+ Purchase of fabric - 2,867,130
+ Purchase of machinery - 708,000
+ Purchase of electricity 288,998,213 1,212,068
+ Services received 618,000 618,000
+
+
+
+
+Annual Report 2025 Blessed Textiles Ltd 9
+----
+notified under this Act as well as through directives issued by the Securities and Exchange Commission of
+Pakistan.
+
+Outlook of the Economy
+In 2025, Pakistan’s economy stands at a critical juncture, navigating delicately between recovery, reform,
+and regional complexities. With nominal GDP estimated between $341 and $350 billion, the country is
+showing signs of stabilization after enduring prolonged inflation, political volatility and global economic
+headwinds. Despite its abundant natural resources and workforce, sustained economic progress hinges on
+deep structural reforms. The GDP depicts that country filled with untapped potential but weighed down by
+systemic challenges. The moderate projected growth of 2.5 percent to 3.5 percent in 2025 is a positive step
+forward, but not enough to absorb unemployment or increase per capita income meaningfully.
+
+The State Bank of Pakistan’s tight monetary policy during fiscal year 2024–25, aimed at curbing inflation,
+exerted significant pressure on the textile sector. Elevated interest rates increased working capital costs,
+discouraged investment in modernization and capacity expansion and eroded overall profitability. These
+financial constraints, compounded by high energy tariffs and regulatory complexities, weakened the
+sector’s competitiveness relative to regional peers and posed risks to its long-term viability and contribution
+to the national economy.
+
+Although inflation showed signs of easing recorded at 4.1 percent in July and 3.0 percent in August, 2025
+the SBP identified renewed uncertainty stemming from crop losses and supply chain disruptions. In
+September 2025 MPC meeting, the SBP opted to maintain the policy rate at 11 percent, citing short-term
+economic disruptions caused by recent rains and flooding.
+
+The textile sector, accounting for more than 60 percent in 2024-25 of the country’s total exports which was
+gearing up to receive greater export revenues only a few years ago, has begun losing the momentum. In
+the fiscal year 2024-25, Pakistan’s textile exports reached $17.88 billion a 7.22 percent increase from the
+previous year primarily driven by value added sub sectors such as apparel and bedwear whereas cotton
+yarn and cotton cloth showed a decline as compared to previous year. The textile sector should remain
+cautious due weak global demand, geopolitical tensions due to trade agreement and tariffs, decline in
+global capacity utilization by almost 28 percent, shifting trends towards sustainable and eco-friendly
+sourcing and elevated energy prices.
+
+Another challenge faced by the textiles sector is continuous decline of cotton production due to erratic
+weather patterns and reduced acreage. The cotton production in Pakistan has been in the downward
+trajectory to weather, policy shifts, poor seed quality, lack of R & D and competing crops have eroded
+cotton’s dominance. The country observed a sharp decline in the fiscal year 2024–25, with total arrivals
+dropping from 8.39 million bales in 2023–24 to just 5.52 million bales a staggering 34 percent year-on-year
+decrease. This led to higher raw material costs and increased reliance on imported cotton, further straining
+margins.
+
+The board remains committed to steering the company through these turbulent times and strategic cost
+management, operational efficiency and diversification will be key focus areas in the coming year. We urge
+
+
+
+
+ Annual Report 2025 Blessed Textiles Ltd 18
+----
+BLESSED TEXTILES LIMITED
+STATEMENT OF FINANCIAL POSITION
+AS AT 30 JUNE 2025
+
+ Note 30-Jun-25 30-Jun-24
+ Rupees Rupees
+
+EQUITY AND LIABILITIES
+
+EQUITY
+Authorized share capital 6 65,000,000 65,000,000
+
+Issued share capital 7 64,320,000 64,320,000
+General reserve 8 7,000,000,000 7,000,000,000
+Loan from directors and sponsors 9 102,660,500 102,660,500
+Retained earnings 793,448,058 915,581,818
+TOTAL EQUITY 7,960,428,558 8,082,562,318
+
+LIABILITIES
+
+NON-CURRENT LIABILITIES
+Long term borrowings 10 3,157,365,541 3,713,703,359
+Employees retirement benefits 11 354,512,534 298,181,818
+Deferred grant 12 35,009,608 49,435,971
+ 3,546,887,683 4,061,321,148
+
+CURRENT LIABILITIES
+Trade and other payables 13 3,238,822,589 2,567,253,032
+Unclaimed dividend 9,261,690 8,598,269
+Short term borrowings 14 9,222,351,749 6,968,160,949
+Accrued interest/profit on borrowings 15 582,946,264 733,600,052
+Current maturity of non-current liabilities 16 710,491,402 611,278,986
+
+ 13,763,873,694 10,888,891,288
+TOTAL LIABILITIES 17,310,761,377 14,950,212,436
+
+CONTINGENCIES AND COMMITMENTS 17
+TOTAL EQUITY AND LIABILITIES 25,271,189,935 23,032,774,754
+
+The annexed notes from 1 to 56 form an integral part of these financial statemements
+
+
+
+
+ MOHAMMAD SALIM ABDUL BASIT JANJUA MUHAMMAD AMIN
+ Director Chief Financial Officer Chief Executive Officer
+
+
+
+
+Annual Report 2025 Blessed Textiles Ltd 41
+----
+BLESSED TEXTILES LIMITED
+NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED 30 JUNE 2025
+
+ The Company has unused tax losses amounting to Rs. 834.67 million (30-Jun-24: Rs. 834.67 million) and tax credits amounting to Rs.
+ 682.74 million (30-Jun-24: Rs. 682.74 million) as at the reporting date. However, the Company has not recognised deferred tax as the
+ Company is subject to and expects to remain in non-tax/levy regime for the forseeable future.
+
+
+
+ Valid till Nature 30-Jun-25 30-Jun-24
+ Tax Year Rupees Rupees
+
+ 2030 Tax losses [Business] 224,579,232 224,579,232
+ Indefinite Tax losses [Depreciation] 610,085,821 610,085,821
+ 834,665,053 834,665,053
+
+ 2026 Tax credits 157,485,660 157,485,660
+ 2027 Tax credits 158,001,235 158,001,235
+ 2028 Tax credits 367,253,366 367,253,366
+ 682,740,261 682,740,261
+
+ (d) Provisions for levies and income taxes under Income Tax Ordinance, 2001 (see note 34)
+ The Company takes into account the current income tax law and decisions taken by appellate and other relevant legal forums while
+ estimating its provisions for income taxes, levies and tax contingencies under the Income Tax Ordinance, 2001 ['the Ordinance'].
+
+
+ The provision for levies under the Ordinance are estimated at Rs. 373.009 million (30-Jun-24: Rs. 282.829 million) respectively. The
+ management believes that the provision for levies made in the financial statements is sufficient to discharge related liabilities under the
+ Ordinance.
+
+2.4 Functional currency
+
+ These financial statements have been prepared in Pak Rupees which is the Company's functional currency. The amounts reported in these
+ financial statements have been rounded to the nearest Rupees unless specified otherwise.
+
+2.5 Date of authorization for issue
+
+ These financial statements have been approved by the Board of Directors of the Company and authorized for issue on 30 September 2025.
+
+
+
+3 NEW AND REVISED STANDARDS, INTERPRETATIONS AND AMENDMENTS EFFECTIVE DURING THE YEAR.
+
+ The following new and revised International Financial Reporting Standards [IFRS] and International Accounting Standards [IAS], interpretations
+ of and amendments to IFRS and IAS are effective in the current period but are either not relevant to the Company or their application does not
+ have any material impact on the financial statements of the Company other than presentation and disclosures, except as stated otherwise.
+
+
+
+3.1 Classification of Liabilities as Current or Non-Current (Amendments to IAS 1)
+ The amendments aim to promote consistency in applying the requirements by helping companies determine whether, in the statement of
+ financial position, debt and other liabilities with an uncertain settlement date should be classified as current (due or potentially due to be settled
+ within one year) or non-current.
+
+3.2 Lease Liability in a Sale and Leaseback (Amendments to IFRS 16)
+ The amendment clarifies how a seller-lessee subsequently measures sale and leaseback transactions that satisfy the requirements in IFRS 15 to
+ be accounted for as a sale.
+
+
+3.3 Non-current Liabilities with Covenants (Amendments to IAS 1)
+ The amendment clarifies how conditions with which an entity must comply within twelve months after the reporting period affect the classification
+ of a liability.
+
+3.4 Supplier Finance Arrangements (Amendments to IAS 7 and IFRS 7)
+ The amendments add disclosure requirements, and ‘signposts’ within existing disclosure requirements, that ask entities to provide qualitative and
+ quantitative information about supplier finance arrangements.
+
+4 NEW AND REVISED STANDARDS, INTERPRETATIONS AND AMENDMENTS NOT YET EFFECTIVE.
+
+ The following standards, interpretations and amendments are in issue which are not effective as at the reporting date and have not been early
+ adopted by the Company.
+
+
+
+
+Annual Report 2025 Blessed Textiles Ltd 49
+----
+BLESSED TEXTILES LIMITED
+NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED 30 JUNE 2025
+
+14 SHORT TERM BORROWINGS
+ Shariah compliant borrowings
+ Running musharakah 14.1 4,148,950,352 2,017,500,000
+ 4,148,950,352 2,017,500,000
+
+ Conventional borrowings
+ Running finances 14.2 573,401,397 1,367,700,339
+ Term loans 14.3 4,500,000,000 1,650,000,000
+ Import finance 14.4 - 1,932,960,610
+ 5,073,401,397 4,950,660,949
+ 9,222,351,749 6,968,160,949
+
+14.1 These facilities have been obtained from various banking companies for working capital requirements and are secured by charge over present
+ and future current assets of the Company. These carry profit at one to three months KIBOR plus 0.10% to 0.75% per annum (30-Jun-24: one to
+ three months KIBOR plus 0.25% to 1% per annum), payable quarterly.
+
+14.2 These facilities has been obtained from various banking companies for working capital requirements and are secured by charge over present and
+ future current assets of the Company and demand promissory notes. These carry interest at rates ranging from one to three months KIBOR plus
+ 0.30% to 1% per annum (30-Jun-24: one to three months KIBOR plus 0.35% to 1% per annum) payable quarterly.
+
+
+
+14.3 These facilities have been obtained from various banking companies for working capital requirements and are secured by charge over present
+ and future current assets of the Company. These carry interest at one to three months KIBOR plus 0.1% to 1% per annum (30-Jun-24: one
+ month KIBOR plus 1% per annum), payable quarterly.
+
+14.4 These facilities has been obtained from various banking companies to finance retirement of import documents and are secured by charge over
+ present and future current assets of the Company and duly accepted bills of exchange back by trust receipts. These carry interest at rates
+ ranging from 5.75% to 6.5% (30-Jun-24: 5.75% to 6.5%) per annum, payable on maturity.
+
+
+
+14.5 The aggregate available short term funded facilities amounts to Rs. 15,545 million (30-Jun-24: Rs. 13,073 million) out of which Rs. 6,292 million
+ (30-Jun-24: Rs. 6,105 million) remained unavailed as at the reporting date.
+
+14.6 For mortgages and charges on assets as security for liabilities, refer to note 46 to the financial statements.
+
+ Note 30-Jun-25 30-Jun-24
+ Rupees Rupees
+
+15 ACCRUED INTEREST/PROFIT ON BORROWINGS
+
+ Long term borrowings 447,632,864 450,396,621
+ Short term borrowings 135,313,400 283,203,431
+ 582,946,264 733,600,052
+
+
+
+16 CURRENT MATURITY OF NON-CURRENT LIABILITIES
+
+ Long term borrowings 10 696,065,038 594,777,385
+ Deferred grant 12 14,426,364 16,501,601
+ 710,491,402 611,278,986
+
+17 CONTINGENCIES AND COMMITMENTS
+
+17.1 Contingencies
+17.1.1 Various banking companies have issued guarantees on behalf of the Company and discounted receivables of the Company as detailed below:
+
+
+ 30-Jun-25 30-Jun-24
+ Rupees Rupees
+
+ Bank guarantees 1,287,184,846 992,861,646
+ Bills discounted 1,444,742,754 1,143,516,018
+
+17.1.2 For tax year 2021, Additional Commissioner Inland Revenue ['ACIR'], on 08 April 2022, served notice to amend assessment under section 122(9)
+ of the Ordinance whereby tax credits of Rs. 129.6 million and various deductions/adjustments for Rs. 292.51 million were intended to be
+ disallowed and minimum tax on trading revenue of Rs. 313.85 million was intended to be imposed. The Company has submitted its reply on 28
+ July 2022. The assessment is pending finalization.
+
+
+
+
+Annual Report 2025 Blessed Textiles Ltd 61
+----
+BLESSED TEXTILES LIMITED
+NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED 30 JUNE 2025
+
+17.1.3 The Company has filed civil petitions for leave to appeal before the Supreme Court of Pakistan ['the SCP'] vide CPLA No. 605-K, 606-K of 2020
+ for tax years 2018 and 2019 respectively against recovery of super tax. The SCP has granted stay subject to the condition that the Company
+ deposits 50% of respective impugned tax amounts of super tax. The Company has paid the 50% of impugned super tax during the previous year.
+
+
+
+ 30-Jun-25 30-Jun-24
+ Rupees Rupees
+17.2 Commitments
+
+17.2.1 Commitments under irrevocable letters of credit for:
+ Purchase of property, plant and equipment - 59,942,000
+ Purchase of stores and spares 17,857,993 210,096,856
+ Purchase of raw material 2,553,980,924 485,434,112
+ 2,571,838,917 755,472,968
+
+17.2.2 Commitments for capital expenditure 169,000,000 29,335,735
+
+17.2.3 Commitments under ijarah contracts
+
+ The aggregated amount of ujrah payments for ijarah financing and the period in which these payments will become due are as follows:
+
+ 30-Jun-25 30-Jun-24
+ Rupees Rupees
+
+ Payments not later than one year 52,425,768 61,167,773
+ Payments later than one year 116,019,502 197,756,416
+ 168,445,270 258,924,189
+
+
+
+
+Annual Report 2025 Blessed Textiles Ltd 62
+----
+BLESSED TEXTILES LIMITED
+NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED 30 JUNE 2025
+
+ Note 30-Jun-25 30-Jun-24
+ Rupees Rupees
+
+18.4 The depreciation charge for the year has been allocated as follows:
+
+ Cost of sales 28 774,212,412 781,466,774
+ Administrative expenses 31 8,201,751 6,083,772
+ 782,414,163 787,550,546
+
+18.4.1 Plant and machinery includes borrowing cost capitalized during the year amounting to Rs. nil (30-Jun-24: Rs. 31,687,756) at capitalization rate of
+ nil (30-Jun-24: 23.04% to 23.30%). The expansion has been financed by long term financing.
+
+ 30-Jun-25 30-Jun-24
+ Rupees Rupees
+
+19 LONG TERM DEPOSITS
+
+ Utility companies and regulatory authorities 44,481,875 44,481,875
+ Banking companies and financial institutions 21,811,007 16,559,114
+ 66,292,882 61,040,989
+
+19.1 These have been deposited with various utility companies. These are classified as 'financial assets at amortized cost' under IFRS 9 which are
+ required to be carried at amortized cost. However, these, being held for an indefinite period with no fixed maturity date, are carried at cost as their
+ amortized cost is impracticable to determine.
+
+19.2 These represent security deposits against vehicle ijarah facilities obtained from banking companies and financial institutions adjustable at the
+ end of Ijarah contract.
+
+
+
+
+Annual Report 2025 Blessed Textiles Ltd 67
+----
+BLESSED TEXTILES LIMITED
+NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED 30 JUNE 2025
+
+39 CHANGES IN LIABILITIES ARISING FROM FINANCING ACTIVITIES
+ 30-Jun-25
+ Long term Short term Unclaimed
+ borrowings borrowings dividend
+ Rupees Rupees Rupees
+
+ As at beginning of the year 4,308,480,744 6,968,160,949 8,598,269
+ Obtained during the year 59,737,000 2,255,486,361 -
+ Repaid during the year (531,288,765) - -
+ Foreign exchange gain - (1,295,561) -
+ Deferred grant amortized 16,501,600 - -
+ Dividend paid - - 663,421
+ As at end of the year 3,853,430,579 9,222,351,749 9,261,690
+
+
+
+ 30-Jun-24
+ Long term Short term Unclaimed
+ borrowings borrowings dividend
+ Rupees Rupees Rupees
+
+ As at beginning of the year 4,802,821,980 9,243,031,713 8,613,908
+ Obtained during the year 100,000,000 - -
+ Repaid during the year (612,798,925) (2,274,335,003) -
+ Deferred grant amortized 18,457,689 - -
+ Foreign exchange gain - (535,761) -
+ Dividend declared - - 106,128,000
+ Dividend paid - - (106,143,639)
+ As at end of the year 4,308,480,744 6,968,160,949 8,598,269
+
+40 TRANSACTIONS AND BALANCES WITH RELATED PARTIES
+
+ The details of the Company's related parties, with whom the Company had transactions during the year or has balances outstanding as at the
+ reporting date, are as follows:
+
+ Name of related party Nature/basis of relationship
+ Faisal Spinning Mills Limited Associated Company [Common Directorship]
+ Bhanero Textiles Mills Limited Associated Company [Common Directorship]
+ Bhanero Energy Limited Associated Company [Common Directorship]
+ Admiral (Private) Limited Associated Company [Common Directorship]
+ Mohammad Amin Key Management Personnel [Chief Executive Officer]
+ Adil Shakeel Key Management Personnel [Director]
+ Mohammad Shaheen Key Management Personnel [Director]
+ Nazli Shakeel Shareholder [Sponsor]
+ Hamza Shakeel Shareholder [Sponsor]
+ Faisal Shakeel Shareholder [Sponsor]
+
+ The Company continues to have a policy whereby all transactions with related parties entered into in the ordinary course of business are carried
+ out on commercial terms and conditions which are equivalent to those prevailing in an arm's length transaction with the exceptions as approved
+ by the Board of Directors. Detail of transactions with related parties during the reporting period and balances with them as at the reporting date
+ are as follows:
+
+ 30-Jun-25 30-Jun-24
+ Rupees Rupees
+
+40.1 Transactions with related parties
+
+ Nature of relationship Nature of transactions
+ Associated Companies Sale of yarn 5,876,974,520 3,844,879,526
+ Sale of fabric 238,506,637 537,897,581
+ Sale of viscose/cotton 14,900,199 342,648,825
+ Sale of machinery - 12,862,000
+ Purchase of cotton 64,586,798 24,427,555
+ Purchase of yarn 326,549,576 329,992,824
+ Purchase of fabric - 2,867,130
+ Purchase of machinery - 708,000
+ Purchase of electricity 288,998,213 1,212,068
+ Services received 618,000 618,000
+ Key Management Personnel Short term employee benefits 31,200,000 31,200,000
+
+
+
+
+Annual Report 2025 Blessed Textiles Ltd 73
+----
+BLESSED TEXTILES LIMITED
+NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED 30 JUNE 2025
+
+ 30-Jun-25 30-Jun-24
+ Rupees Rupees
+
+40.2 Balances with related parties
+
+ Nature of relationship Nature of balance
+
+ Key management personnel Loan from directors 22,113,900 22,113,900
+ Sponsors Loan from sponsors 80,546,600 80,546,600
+
+41 CONTRACTS WITH CUSTOMERS
+
+41.1 Contract balances
+
+ The information about receivables and contract liabilities from contracts with customers is as follows:
+
+ Nature of balance Presented in financial statements as Note 30-Jun-25 30-Jun-24
+ Rupees Rupees
+
+ Receivables Trade receivables 21 3,605,250,342 2,980,869,705
+ Contract liabilities Contract liabilities 13 9,932,135 35,310,223
+ 3,615,182,477 3,016,179,928
+
+41.2 Changes in contract liabilities
+
+ Significant changes in contract liabilities are as follows:
+
+ Note 30-Jun-25 30-Jun-24
+ Rupees Rupees
+
+ As at beginning of the year 35,310,223 22,158,035
+ Revenue recognized against contract liability as at beginning of the year (35,310,223) (22,158,035)
+ Net increase due to cash received in excess of revenue recognized 9,932,135 35,310,223
+ As at end of the year 13 9,932,135 35,310,223
+
+41.3 Impairment losses
+
+ The Company during the year has recognized (30-Jun-24: reversed) Rs. 7.425 million (30-Jun-24: Rs. 4.636 million) as impairment allowance (30-
+ Jun-24: reversals) for expected credit losses on receivables (trade receivables) arising from the Company's contracts with customers.
+
+
+
+42 FINANCIAL INSTRUMENTS
+
+ The carrying amounts of the Company's financial instruments by class and category are as follows:
+
+ Note 30-Jun-25 30-Jun-24
+ Rupees Rupees
+
+42.1 Financial assets
+
+ Financial assets at amortized cost
+ Long term deposits 19 44,481,875 44,481,875
+ Trade receivables 21 3,567,500,994 2,950,545,094
+ Short term deposits 22 1,002,181,149 509,929,358
+ Advances to employees 24 10,910,327 15,003,327
+ Bank balances 26 847,602,796 945,862,986
+ 5,472,677,141 4,465,822,640
+
+
+
+
+Annual Report 2025 Blessed Textiles Ltd 74
+----
+BLESSED TEXTILES LIMITED
+NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED 30 JUNE 2025
+
+48.3.3 Segment liabilities
+ 30-Jun-25
+ Spinning Weaving Total
+ Rupees Rupees Rupees
+ Total for reportable segments 15,785,327,642 1,105,716,918 16,891,044,560
+ Un-allocated liabilities
+ Levies payable 410,455,127
+ Unclaimed dividend 9,261,690
+ Total for the Company 15,785,327,642 1,105,716,918 17,310,761,377
+
+ 30-Jun-24
+ Spinning Weaving Total
+ Rupees Rupees Rupees
+ Total for reportable segments 13,417,647,859 1,174,224,905 14,591,872,764
+ Un-allocated liabilities
+ Levies payable 349,741,403
+ Unclaimed dividend 8,598,269
+ Total for the Company 13,417,647,859 1,174,224,905 14,950,212,436
+
+48.4 Geographical information
+
+ The Company's operations are not distributed geographically. All non-current assets of the Company are situated in Pakistan.
+
+48.5 Information about significant customers
+
+ Revenue derived from two (30-Jun-24: one) individual significant external customers, to whom sales in excess of 10% of the Company's total
+ sales were made during the year, amounts to Rs. 7,804.6 million. (30-Jun-24: Rs. nil).
+
+49 SHARES IN THE COMPANY HELD BY RELATED PARTIES
+
+ Ordinary shares in the Company held by related parties is as follows:
+
+ 30-Jun-25 30-Jun-24
+ No of shares No of shares
+
+ Faisal Spinning Mills Limited 1,189,160 1,189,160
+ Admiral (Private) Limited 76,878 -
+ 1,266,038 1,189,160
+
+50 PLANT CAPACITY AND ACTUAL PRODUCTION
+
+ Unit 30-Jun-25 30-Jun-24
+
+ Spinning
+ Number of spindles installed No. 87,888 86,496
+ Plant capacity on the basis of utilization converted into 20s count Kgs 35,700 35,154
+ Actual production during the year Kgs 33,549 29,939
+
+ Weaving
+ Number of looms installed No. 150 150
+ Plant capacity on the basis of utilization converted into 50 picks Mtrs 27,930 27,848
+ Actual production during the year Mtrs 21,428 27,930
+
+ It is difficult to precisely compare production capacity and the resultant production converted into base count in the textile industry since it
+ fluctuates widely depending on various factors such as count of yarn spun, raw materials used, spindle speed and twist, picks etc. It would also
+ vary according to the pattern of production adopted in a particular year.
+
+ 30-Jun-25 30-Jun-24
+ Rupees Rupees
+51 SHAHRIAH DISCLOSURES
+
+ Loans/advances obtained as per Islamic mode 6,559,554,441 4,631,952,881
+ Shariah compliant bank deposits/bank balances 460,345,170 518,942,951
+ Profit earned from shariah compliant bank deposits/bank balances 111,780,164 91,002,561
+ Revenue earned from a shariah compliant business segment 30,433,100,980 31,821,773,255
+ Gain/loss or dividend earned from shariah compliant investments - -
+ Exchange gain earned from actual currency 20,236,179 167,129,270
+ Profit paid on Islamic mode of financing 722,183,776 813,122,296
+ Interest paid on any conventional loan or advances 612,265,329 1,017,176,693
+
+
+
+
+Annual Report 2025 Blessed Textiles Ltd 83
+----
+Blessed Textiles Limited
+Historical Data for the Year Ended June 30, 2025
+ Year-Wise Operating Data
+ 2025 2024 2023 2022 2021 2020
+
+Spinning Unit
+
+Spindle installed 87,888 86,496 86,496 73,440 72,240 68,640
+Spindles worked 87,888 86,496 86,496 73,440 72,240 68,640
+Installed capacity after conversion into 20/s count - Kg 35,700,000 35,154,000 35,154,000 29,570,000 27,583,000 23,405,000
+Actual production converted into 20s - Kg 33,549,000 29,939,000 26,369,000 28,551,000 26,639,000 25,354,000
+
+
+Weaving Unit
+
+Air jet looms installed 150 150 150 150 150 140
+Air jet looms worked 150 150 150 150 150 140
+Installed capacity after conversion into 50 picks - Meter 27,930,000 27,848,000 27,848,000 30,866,000 29,355,000 29,355,000
+Actual production converted to 50 picks - Meter 21,428,000 27,930,000 25,061,000 25,044,000 23,820,000 23,714,000
+
+
+ Year-Wise Financial Data
+ 2025 2024 2023 2022 2021 2020
+ Rupees in Thousands
+
+Profit and loss account
+ Turnover (Net) 30,433,101 31,821,773 24,156,586 22,030,769 15,430,567 12,359,646
+ Gross profit 2,194,284 1,222,063 2,572,223 5,054,580 3,309,978 1,247,768
+ Operating profit 1,151,318 282,664 1,690,130 4,010,783 2,666,496 855,987
+ Financial expenses 1,248,200 1,988,895 997,357 221,279 224,785 306,630
+ Profit/(Loss) before tax (96,882) (1,706,231) 692,773 3,789,504 2,441,711 549,357
+ Profit/(Loss) after tax (96,882) (1,706,231) 921,041 3,206,701 2,145,301 425,277
+ Cash dividend - - 106,128 212,256 212,256 150,509
+
+Balance Sheet
+ Share Capital 64,320 64,320 64,320 64,320 64,320 64,320
+ Reserves 7,000,000 7,000,000 7,000,000 7,000,000 5,500,000 3,800,000
+ Shareholder equity 7,960,429 8,082,562 9,914,105 9,118,311 6,024,705 3,889,547
+ Long term loans 3,157,366 3,713,703 4,452,610 3,061,920 1,893,206 1,959,433
+ Short term loan 6,968,161 6,968,161 9,243,032 2,559,054 - 3,480,258
+ Current liabilities 13,763,874 10,888,891 12,970,987 5,150,047 1,327,122 4,271,426
+ Current portion of long term loans 710,491 611,279 368,670 364,484 461,487 59,566
+ Fixed assets 7,727,699 7,747,044 7,710,715 3,830,370 3,661,241 3,811,341
+ Current assets 17,380,293 15,067,201 19,274,694 11,570,273 6,117,459 6,936,294
+
+
+
+
+ Annual Report 2025 Blessed Textiles Ltd 85
+----
+BLESSED TEXTILE LIMITED
+CATEGORIES OF SHAREHOLDERS
+AS AT JUNE 30, 2025
+
+ NUMBERS OF SHARES
+SR # CATEGORIES OF SHAREHOLDERS PERCENTAGE %
+ SHAREHOLDERS HELD
+
+ 1 Directors, Chief Executive Officer, and their
+ 22 2,152,940 33.47
+ spouse and minor children.
+
+ Associated Companies, Undertaking and Related
+ 2 19 2,172,278 33.77
+ Parties
+
+ Banks Development Financial Institutions, Non
+ 3 1 31 0.00
+ Banking Financial Institutions.
+
+ 4 Insurance Company 1 393,900 6.12
+
+ 5 Modarabas and Mutual Funds 1 18,500 0.29
+
+ Share holders holding 10% - Associated
+ 6 1 1,189,160 18.49
+ Undertaking
+
+ 7 General Public
+ Local 660 483,841 7.52
+ Foreign - - -
+
+ 8 Other Companies 7 20,750 0.32
+
+ 9 Joint Stock Companies 2 600 0.01
+ 714 6,432,000 100.00
+
+
+
+
+ Annual Report 2025 Blessed Textiles Ltd 87
+----
+DETAIL OF PATTERN OF SHAREHOLDING
+AS AT JUNE 30, 2025
+INFORMATION REQUIRED UNDER THE CODE OF CORPORATE GOVERNANCE
+ NUMBER OF
+SR # CATEGORIES OF SHAREHOLDERS PERCENTAGE
+ SHARES HELD
+
+ 1 ASSOCIATED COMPANIES UNDERTAKINGS AND RELATED PARTIES
+
+ ADMIRAL (PVT) LTD 1.20 76,878
+ M/S. FAISAL SPINNING MILLS LTD 18.49 1,189,160
+ MR. MUHAMMAD SHAKEEL 0.47 30,000
+ MR. FARRUKH SALEEM 1.41 91,000
+ MR. YOUSUF SALEEM 1.96 126,100
+ MR. SAQIB SALEEM 1.47 94,700
+ MR. MUHAMMAD QASIM 6.30 405,144
+ MR. FAISAL SHAKEEL 4.12 265,196
+ MR. HAMZA SHAKEEL 4.12 265,197
+ MR. ABDULLAH BILAL 1.53 98,100
+ MR. MUHAMMAD UMER 0.04 2,500
+ MR. YAHYAA FARRUKH 2.35 151,194
+ MRS. NAZLI BEGUM 3.66 235,196
+ MRS. SABA YOUSUF 1.71 109,794
+ MRS. SABA SAQIB 2.29 147,494
+ MRS. SUMBUL QASIM 1.15 73,785
+
+ 2 DIRECTORS, CHIEF EXECUTIVE AND THEIR SPOUSE AND MINOR CHILDREN
+
+ MR. MUHAMMAD SHAHEEN 1.07 69,000
+ MR. MUHAMMAD SALEEM 0.78 50,000
+ MR. KHURRAM SALEEM 0.99 63,900
+ MR. BILAL SHARIF 3.58 230,285
+ MR. MUHAMMAD AMIN 2.31 148,528
+ MR. ADIL SHAKEEL 4.12 265,196
+ MR. MUSTAFA TANVIR 0.04 2,500
+ MR. ASIF ELAHI 0.04 2,500
+ MR. TAUQEER AHMED SHEIKH 0.04 2,500
+ MRS. SAMIA BILAL 8.33 536,000
+ MRS. YASMIN BEGUM 0.65 42,000
+ MRS. SEEMA BEGUM 0.58 37,428
+ MRS. AMNA KHURRAM 2.73 175,803
+ MRS. FATIMA AMIN 5.14 330,400
+ MRS. MARIUM ADIL 0.01 500
+ MASTER AZAAN BILAL 1.53 98,200
+ MASTER ALI BILAL 1.53 98,200
+
+
+
+
+ Annual Report 2025 Blessed Textiles Ltd 88

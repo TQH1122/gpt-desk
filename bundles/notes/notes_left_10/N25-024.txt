@@ -1,0 +1,778 @@
+Label: N25-024
+Company: Air Link Communication Limited
+Report year (YEAR): 2025
+
+Consolidated Performance (PKR mln)
+ PARTICULARS June 30, 2025 June 30, 2024
+
+ Turnover 104,379 129,742
+
+ Gross Proﬁt 11,014 9,667
+
+ Proﬁt before taxation 6,206 5,602
+
+ Net proﬁt for the year 4,747 4,625
+
+
+
+
+ FUTURE PROSPECTS
+
+The Company is embarking on a journey The Company is also gradually expanding its
+of expansion and investment in techno- retail presence, with plans to open more-
+logical advancements. To support this high-end retail stores in large malls and com-
+initiative, the Company has acquired an mercial centers across the country. It is placing
+eight-acre parcel of land in the Sundar special emphasis on cost optimization, inte-
+Green Economic Zone to increase produc- grating AI tools, and adopting technological
+tion capacity and expand its advancements in its daily operations.
+product portfolio.
+ With agility and discipline, the Company is
+In late FY2025, the Company com- committed to delivering sustained value in a
+mencedproduction and distribution of complex and evolving economic environ-
+Xiaomi's smart LED televisions, with plans ment.
+to further expand its production capacity. Backed by a strong operational foundation
+ and a forward-looking approach, the Board is
+Additionally, management is working to conﬁdent in achieving sustained ﬁnancial
+initiate the production and distribution of growth, improved margins, and long-term
+selected household appliances starting competitiveness in FY 2026 and beyond.
+inFY 2026 and beyond.
+
+
+
+
+ COMPOSITION OF BOARD OF
+ DIRECTORS AND COMMITTEES
+ Air Link Communication Limited
+
+ In line with the requirements, the Company Board of Directors
+ is represented by Independent, Non-Executive and Executive
+ Directors with gender diversity.
+
+
+ Total Number of Directors
+
+ Male - 6
+ Female - 1
+ 77
+----
+Air Link Communication Limited
+Unconsolidated Statement Of Financial Position
+As At June 30, 2025
+
+ 2025 2024
+ASSETS Note Rupees Rupees
+ NON CURRENT ASSETS
+ Property, plant and equipment 6 1,717,852,344 441,776,053
+ Intangible assets 7 2,658,275 7,312,382
+ Investment in subsidiary 8 8,000,000,000 8,000,000,000
+ Long term loans 9 36,309,398 25,225,678
+ Long term deposits 30,609,746 7,454,250
+ Deferred tax asset 10 326,855,368 191,615,119
+ 10,114,285,131 8,673,383,482
+ CURRENT ASSETS
+ Stores and spares 33,220,743 32,970,164
+ Stock in trade 11 6,933,365,217 2,837,017,237
+ Trade debts 12 5,810,920,561 3,527,099,204
+ Loans and advances 13 5,481,752,667 4,145,760,804
+ Trade deposits, prepayments and other receivables 14 4,090,731,420 2,464,683,453
+ Tax refunds due from the Government 15 972,842,996 615,027,385
+ Short term investments 16 1,108,404,318 621,195,618
+ Cash and bank balances 17 3,907,827,965 1,219,456,144
+ 28,339,065,887 15,463,210,009
+TOTAL ASSETS
+ 38,453,351,018 24,136,593,491
+EQUITY AND LIABILITIES
+ SHARE CAPITAL AND RESERVES
+ Authorized share capital
+ 600,000,000 (June 30, 2024: 600,000,000) ordinary
+ shares of Rs. 10 each 18.1 6,000,000,000 6,000,000,000
+ Issued, subscribed and paid up capital 18.2 3,952,692,310 3,952,692,310
+ Share premium - capital reserve 19 3,556,176,808 3,556,176,808
+ Accumulated proﬁt - revenue reserve 6,890,523,149 6,002,365,424
+ General reserves - revenue reserve 44,559,977 44,559,977
+ 14,443,952,244 13,555,794,519
+ NON CURRENT LIABILITIES
+ Long term loans 20 200,000,000 300,000,000
+ Lease liabilities 21 371,309,621 106,407,928
+ Deﬁned beneﬁt liability 22 47,987,316 32,674,356
+ 619,296,937 439,082,284
+ CURRENT LIABILITIES
+ Accrued and other liabilities 23 886,230,046 961,887,150
+ Contract liabilities 403,138,941 578,399,044
+ Short term borrowings 24 18,413,703,494 6,287,760,506
+ Accrued markup 25 495,365,734 318,154,209
+ Provision for taxation 1,539,011,955 835,501,683
+ Current portion of non current liabilities 26 313,042,552 373,576,203
+ Unclaimed dividend 1,339,609,115 786,437,893
+ 23,390,101,837 10,141,716,688
+TOTAL EQUITY AND LIABILITIES 38,453,351,018 24,136,593,491
+CONTINGENCIES AND COMMITMENTS 27
+The annexed notes from 1 to 49 form an integral part of these unconsolidated ﬁnancial statements.
+
+
+
+
+ CHIEF EXECUTIVE OFFICER CHIEF FINANCIAL OFFICER DIRECTOR
+
+ 115
+----
+Air Link Communication Limited
+Unconsolidated Statement Of Cash Flows
+For The Year Ended June 30, 2025
+ 2025 2024
+ Note Rupees Rupees
+CASH FLOW FROM OPERATING ACTIVITIES
+ Proﬁt before taxation 4,132,068,576 3,211,567,618
+Adjustments for:
+ Depreciation on property, plant and equipment 6.6 156,532,846 127,437,233
+ Amortization on intangible assets 7 4,654,107 4,777,724
+ Impairment allowance for slow moving and obsolete stock 11.1 11,083,090 16,446,694
+ Allowance for expected credit loss - trade debts- net 12.1 3,091,647 (6,738,456)
+ Provision for gratuity 22.2 28,861,195 18,395,989
+ Provision for Workers' Welfare Funds (WWF) 33 19,172,418 67,259,315
+ Provision for Workers' Proﬁt Participation Funds (WPPF) 33 120,026,120 176,998,199
+ Investment in mutual funds written off 33 - 301,300
+ Finance cost 34 1,943,442,113 1,203,948,906
+ (Gain) / loss on disposal of operating ﬁxed assets 32 (20,653,741) 22,931,316
+ Loss / (gain) on disposal of term ﬁnance certiﬁcate 33 - 44,459,531
+ Markup on loan given to subsidiary 32 (505,934,110) (40,291,966)
+ Proﬁt on investments 32 (222,577,732) (100,113,210)
+ 1,537,697,953 1,535,812,575
+Operating proﬁt before working capital changes 5,669,766,529 4,747,380,193
+Effect on cash ﬂow due to working capital changes:
+(Increase) / decrease in current assets
+ Stock in trade (4,107,431,070) 233,803,778
+ Stores and spares (250,579) (12,612,786)
+ Trade debts (2,286,913,004) (1,473,593,867)
+ Loans and advances (841,141,473) (514,932,011)
+ Trade deposits, prepayments and other receivable (1,626,047,967) 1,242,988,275
+ Tax refunds due from the Government (357,815,611) (315,332,382)
+(Decrease) / increase in current liabilities
+ Trade payables, accrued and other liabilities (116,174,112) (665,352,253)
+ Contract liabilities (175,260,103) (1,038,007,248)
+ (9,511,033,919) (2,543,038,494)
+Cash (used in) / generated from operations (3,841,267,390) 2,204,341,699
+ Finance cost paid (1,690,962,923) (971,963,722)
+ Long term deposits (23,155,496) -
+ Gratuity paid (19,939,061) (16,092,018)
+ WPPF Paid (98,681,530) -
+ Income tax paid (100,000,000) (4,021,029)
+Net Cash (used in) / generated from operating activities (5,774,006,400) 1,212,264,930
+CASH FLOW FROM INVESTING ACTIVITIES
+ Additions in operating ﬁxed assets (506,507,204) (145,062,665)
+ Additions in capital work in progress (569,552,896) -
+ Proceeds from disposal of operating ﬁxed assets (97,643,486) (74,750,000)
+ Investment in subsidiary - (2,500,000,000)
+ Additions in intangible assets - (1,822,671)
+ Long term investment encashed - 255,540,469
+ Interest income received 203,736,433 135,636,642
+ Short term investments - net (499,000,000) (400,000,000)
+Net cash used in investing activities (1,273,680,181) (2,580,958,225)
+CASH FLOW FROM FINANCING ACTIVITIES
+ Lease liability repaid (143,805,806) (115,872,307)
+ Long term loans - net (230,000,000) (348,282,214)
+ Dividend paid (2,016,078,780) (1,154,760,696)
+ Short term borrowings - net 12,125,942,988 3,660,506,360
+Net cash generated from ﬁnancing activities 9,736,058,402 2,041,591,143
+Net increase in cash and cash equivalents 2,688,371,821 672,897,848
+Cash and Cash equivalents at the beginning of the year 17 1,219,456,144 546,558,296
+Cash and Cash equivalents at the end of the year 3,907,827,965 1,219,456,144
+The annexed notes from 1 to 49 form an integral part of these unconsolidated ﬁnancial statements.
+
+
+
+CHIEF EXECUTIVE OFFICER CHIEF FINANCIAL OFFICER DIRECTOR
+
+ 119
+ 3
+----
+12.1 Movement in allowance for expected credit loss is as follows:
+
+ As at July 01, 8,348,676 15,087,132
+ Charge / (reversal) during the year 30 3,091,647 (6,738,456)
+ As at June 30, 11,440,323 8,348,676
+
+
+13 LOANS AND ADVANCES
+ Receivable from related party
+ Loan for working capital requirements 13.1 3,619,237,058 3,758,361,688
+ Markup accrued on loan 505,934,110 40,291,966
+ Advances considered good - unsecured 4,125,171,168 3,798,653,654
+
+ Advances to suppliers 13.2 1,290,526,662 324,186,583
+ Current portion of long term loans 9 66,054,837 22,710,132
+ Advance to employees against Company expenses - 64,300
+ Advance to employees against loaned / mobile sets - 146,135
+ 1,356,581,499 347,107,150
+ 5,481,752,667 4,145,760,804
+
+13.1 This represents an amount receivable against expenses incurred to meet working capital requirement of the
+ Subsidiary Company. This amount carries markup charged at 3 month KIBOR plus 3% and is expected to be
+ repaid within one month from the reporting year end. The maximum aggregated amount outstanding at
+ any month end is Rs. 4,125.17 million (2024: Rs. 3,798.65 million).
+
+13.2 This represents amount given as advance to suppliers against purchase of stock in trade.
+
+
+
+
+14 TRADE DEPOSITS, PREPAYMENTS AND OTHER RECEIVABLES
+ Advances to clearing agent 14.1 1,013 13,590,448
+ Prepayments 12,020,979 6,408,123
+ 12,021,992 19,998,571
+ Receivable from others
+ Margin against bank guarantee and letters
+ of credit 2,196,043,648 2,087,587,890
+ Due from brand owners 14.2 1,852,033,181 357,096,992
+ Accrued markup on savings accounts 30,632,599 -
+ 4,078,709,428 2,444,684,882
+ 4,090,731,420 2,464,683,453
+
+14.1 This represents amount deposited with custom authorities against import clearance.
+
+14.2 This represents due from brand owners on account of various incentives and promotions offered by them,
+ and other costs reimbursed by them.
+
+15 TAX REFUNDS DUE FROM THE GOVERNMENT
+
+ Income tax 888,766,427 552,417,605
+ Prepaid assets - 59,453,627
+ Sales tax 84,076,569 3,156,153
+ 972,842,996 615,027,385
+
+
+
+ 141
+----
+27 CONTINGENCIES AND COMMITMENTS
+
+ 27.1 Contingencies
+
+27.1.1 A number of legal cases have been ﬁled against the Company by individuals at various forums
+ relating to several disputes / difference of opinion primarily in relation to consumer court matters.
+ Due to their nature, it is not possible to quantify their ﬁnancial impact at present. However, the
+ management and the Company’s legal advisors are of the view that the outcome of these cases is
+ expected to be favourable and a liability, if, any, arising on the settlement of these cases is not likely to
+ be material. Accordingly, no provision has been made for any liability that may arise as a result of
+ these cases in these unconsolidated ﬁnancial statements.
+27.1.2 The Company has challenge the super tax matter pertaining to tax year 2018 and 2019 before the
+ Honourable Lahore High Court vide reference no. 3150 and 3148 respectively. The matter is Still
+ subjudice before the Honourable Court, but no decision has been made by the Honourable Court, The
+ potential impact of Super tax in case of unfavourable decision might be Rs. 49.720 million. However,
+ the legal counsil fully believes positive outcome due to "Final tax Regime Basis" being commercial
+ importer before tax year 2019.
+
+
+27.2 Commitments
+
+ Letters of credit and Bank Guarantees 2,196,043,648 2,087,587,890
+
+
+ Commitement relating to construction of Sundar Industrial Estate and MM tower amounting to Rs.
+ 1,305.44 million (2024: Nil).
+
+ 28 REVENUE FROM CONTRACTS WITH
+ CUSTOMERS - NET
+ Sales - Local 62,288,252,474 58,518,523,757
+ Service income 70,711,201 56,342,461
+ Gross sales 62,358,963,675 58,574,866,218
+ Less: Sales tax (2,004,716,624) (44,363,419)
+ 60,354,247,051 58,530,502,799
+ Less: Discount (4,218,825,983) (2,248,084,002)
+ 56,135,421,068 56,282,418,797
+
+
+ 2025 2024
+ Geographical region: Note Rupees Rupees
+
+
+ Pakistan 62,358,963,675 58,574,866,218
+
+
+ Timing of transfer of goods and services:
+ At a point in time 62,358,963,675 58,574,866,218
+
+
+ Contract balances
+ Trade debt 5,810,920,561 3,527,099,204
+ Contract liabilities 28.1 403,138,941 578,399,044
+
+
+28.1 This represents the liability recognized in respect of consideration received from customers before
+ the satisfaction of performance obligation. Revenue recognized in the reporting period that was
+ included in the contract liabilities balance at the beginning of the year amounts to Rs. 578.399 million
+ (2024: Rs.1,671.813 million). The balance of contract liability as at June 30, 2025 is expected to be
+ recognized as revenue within one year.
+
+
+
+
+ 149
+----
+32 OTHER INCOME
+ Proﬁt on investments 97,309,917 100,113,210
+ Proﬁt on savings accounts 125,267,815 -
+ Markup income on loan given to subsidiary 505,934,110 40,291,966
+ Gain on disposal of operating ﬁxed assets 20,653,741 -
+ 749,165,583 140,405,176
+
+
+
+33 OTHER EXPENSE
+
+ Provision for Workers' Welfare Fund 23.1 19,172,418 67,259,315
+ Provision for Workers' Proﬁt Participation Fund 23.2 120,026,120 176,998,199
+ Increase in provision for slow moving and
+ obsolete stock 11.1 11,083,090 16,446,694
+ Loss on disposal of term ﬁnance certiﬁcate - 44,459,531
+ Loss on disposal of operating ﬁxed asset - 22,931,316
+ Investment in mutual funds written off - 301,300
+ 150,281,628 328,396,355
+
+
+ 2025 2024
+34 FINANCE COST Note Rupees Rupees
+
+ Bank charges 111,314,870 99,436,780
+ Interest / markup on:
+ -Short term borrowings 1,816,630,668 987,479,479
+ -Long term loans 82,176,385 183,218,116
+ -Lease liabilities 44,635,060 16,797,590
+ -Workers' Proﬁt Participation Fund - 16,453,721
+ 2,054,756,983 1,303,385,686
+35 TAXATION
+ Current tax:
+ Current 35.2 796,421,966 520,299,024
+ Prior 7,088,306 (194,531,375)
+ 803,510,272 325,767,649
+
+ (132,747,827) (173,541,908)
+ 670,762,445 152,225,741
+ Current tax liability for the year as per the
+ Ordinance 803,510,272 325,767,649
+ Portion of current tax liability as per tax laws, (803,510,272) (325,767,649)
+ representing income tax under IAS 12
+ Portion of current tax computed as per tax laws,
+ representing levy in terms of requirements of
+ IFRIC 21/IAS 37 - -
+ - -
+
+
+
+
+ 152
+----
+37 RELATIONSHIPS AND TRANSACTIONS WITH RELATED PARTIES
+ The related parties comprise of subsidiary, and the Company's Directors and key management
+ personnel. Balances with related parties are disclosed in respective notes to the unconsolidated
+ ﬁnancial statements. Signiﬁcant transactions with related parties other than those disclosed
+ elsewhere in the unconsolidated ﬁnancial statements are as follows:
+
+ Name of related party Nature of transaction Rupees Rupees
+
+ Select Technologies Expenses paid on behalf of the Subsidiary 54,080,003,503 80,720,741,345
+ (Private) Limited - a
+ Subsidiary Company Expenses reimbursed by the Subsidiary 54,184,875,694 78,869,949,680
+
+ Expenses paid by the Subsidiary on behalf of the Company 37,315,202,417 55,944,922,691
+
+ Expenses reimbursed by the Company 37,315,202,417 55,944,922,691
+
+ Purchase of TVs from the Subsidiary 666,876,685 -
+
+ Markup income 505,934,110 40,291,966
+
+ Outstanding balance as at June 30,
+
+ Receivable from the Subsidiary 4,125,171,168 3,798,653,654
+
+
+
+38 REMUNERATION OF CHIEF EXECUTIVE AND EXECUTIVES
+ The aggregate amounts charged in the unconsolidated ﬁnancial statements in respect of
+ remuneration, including all beneﬁts to Chief Executive Ofﬁcer, Directors and executives of the
+ Company are as follows:
+
+ Chief Executive Directors Executives
+ 2025 2024 2025 2024 2025 2024
+ Rupees
+
+ Managerial remuneration 54,086,400 54,837,600 25,149,144 10,761,188 309,803,424 240,212,437
+ Gratuity 10,577,153 5,293,941 9,972,567 2,424,424 52,011,026 25,878,887
+ Medical allowance 3,513,600 3,562,400 1,633,764 699,072 20,125,584 15,604,745
+ Bonus - 5,000,000 14,375,000 778,067 - 19,525,785
+ 68,177,153 68,693,941 51,130,475 14,662,751 381,940,034 301,221,854
+
+ Number of persons 1 1 4 4 113 85
+
+
+ The Chief Executive Ofﬁcer is provided with company-maintained car. No remuneration is paid to
+ directors other than Chief Executive Ofﬁcer and one executive director. Meeting fee amounts to Rs.
+ 2.5 million (2024: Rs. 2.5 million) are paid to 3 (2024: 3) independent Directors. Some executives have
+ been provided with company maintained vehicles and are also entitled to fuel allowances.
+
+
+39 FINANCIAL RISK MANAGEMENT OBJECTIVES AND POLICIES
+ The Company’s principal ﬁnancial liabilities comprise of long-term loan, short-term borrowings,
+ unclaimed dividend and trade and other payables. The major portion of these ﬁnancial liabilities
+ include short-term borrowing that is availed to meet the working capital requirements. The
+ Company’s principal ﬁnancial assets include trade debts, other receivables, loans and advances,
+ deposits, short-term and long-term investment and cash and bank balances.
+
+ The Company is exposed to market risk, credit risk and liquidity risk. The Company’s senior
+ management oversees the risk proﬁle and is supported by the ﬁnance department that advises on
+ ﬁnancial risks and the appropriate ﬁnancial risk governance framework for the Company. This
+ department also provides assurance to the Company’s senior management that the Company’s
+ ﬁnancial risk-taking activities are governed by appropriate policies and procedures and that ﬁnancial
+ risks are identiﬁed, measured and managed in accordance with Company’s policies and risk appetite.
+ The Board of Directors reviews and approves policies for managing each of these risks which are
+ summarized below:
+ 154
+----
+41 CAPITAL MANAGEMENT
+ The Company's objectives when managing capital are to safeguard the Company's ability to continue
+ as a going concern so that it can continue to provide returns for shareholders and beneﬁts for other
+ stakeholders.
+
+ In order to maintain or adjust the capital structure, the Company may adjust the return capital to
+ shareholders, issue new shares or sell assets to reduce debt.
+
+ Consistent with the industry norms, the Company monitors its capital on the basis of gearing ratio.
+ The ratio is calculated as net debt divided by total capital plus debt. Net debt is calculated as total
+ borrowings as shown in the statement of ﬁnancial position less cash and cash equivalents. Total
+ capital is calculated as 'equity' as shown in the statement of ﬁnancial position plus net debt (as
+ deﬁned above).
+
+ 2025 2024
+ Rupees Rupees
+ The debt to equity ratio is as follows:
+ Long term loan 400,000,000 630,000,000
+ Short term borrowings 18,413,703,494 6,287,760,506
+ Cash and cash equivalent (3,907,827,965) (1,219,456,144)
+ Short term investments 1,108,404,318 621,195,618
+ Net debt 16,014,279,847 6,319,499,980
+ Total equity 14,443,952,244 13,555,794,519
+ Total capital 30,458,232,091 19,875,294,499
+ Capital gearing ratio 53% 32%
+
+
+
+ 42 CAPACITY AND PRODUCTION 2025 2024
+ Number of Number of
+ handsets handsets
+ Cell phones
+ - Maximum capacity 1,200,000 1,200,000
+ - Actual production 785,039 652,421
+
+
+42.1 The Company has not yet reached its maximum production capacity, as the optimal market demand
+ has not been achieved. This shortfall is primarily due to the depreciation of the rupee against foreign
+ currencies, which has led to an increase in the prices of mobile phones. Consequently, the purchasing
+ power of consumers has diminished.
+
+
+
+43 NUMBER OF EMPLOYEES 2025 2024
+ Number Number
+
+ As at reporting date:
+ Permanent staff 252 213
+ Outsourced factory staff 419 177
+ 671 390
+
+
+ Average during the year 531 291
+
+
+
+
+ 160
+----
+Air Link Communication Limited
+Consolidated Statement Of Financial Position
+As at June 30, 2025
+
+ 2025 2024
+ ASSETS
+ Note Rupees Rupees
+ NON CURRENT ASSETS
+ Property, plant and equipment 6 11,088,666,474 8,334,755,859
+ Investment property 7 1,935,770,352 1,401,500,000
+ Intangible assets 8 2,658,275 7,445,148
+ Long term loans and deposits 9 105,818,317 37,572,751
+ Deferred tax asset 21 326,854,998 191,615,119
+ 13,459,768,416 9,972,888,877
+ CURRENT ASSETS
+ Stores and spares 34,983,839 35,089,855
+ Stock in trade 10 18,925,063,503 8,109,466,346
+ Trade debts 11 7,537,001,348 3,527,099,204
+ Loans and advances 12 1,356,581,499 347,107,150
+ Trade deposits, prepayments and other receivables 13 12,174,884,857 12,811,384,377
+ Tax refunds due from the Government 14 3,367,866,624 626,740,754
+ Short term investments 15 2,908,499,770 2,800,401,233
+ Cash and bank balances 16 4,152,557,630 2,288,039,864
+ 50,457,439,070 30,545,328,783
+ TOTAL ASSETS 63,917,207,486 40,518,217,660
+ EQUITY AND LIABILITIES
+ SHARE CAPITAL AND RESERVES
+ Authorized share capital
+ 600,000,000 (June 30, 2024: 600,000,000)
+ ordinary shares of Rs. 10 each 17.1 6,000,000,000 6,000,000,000
+
+ Issued, subscribed and paid up capital 17.2 3,952,692,310 3,952,692,310
+ Share premium - capital reserve 18 3,556,176,808 3,556,176,808
+ Unappropriated proﬁt - revenue reserve 9,690,715,195 7,515,922,412
+ General reserves - revenue reserve 44,559,977 44,559,977
+ 17,244,144,290 15,069,351,507
+ NON CURRENT LIABILITIES
+ Long term loans 19 1,216,863,955 1,609,175,638
+ Lease liabilities 20 426,696,510 157,896,016
+ Deferred tax liability 21 856,649,010 425,969,321
+ Deﬁned beneﬁt liability 22 47,987,316 32,674,356
+ 2,548,196,791 2,225,715,331
+ CURRENT LIABILITIES
+ Trade payables, accrued and other liabilities 23 9,101,196,543 5,167,302,651
+ Contract liabilities 403,138,941 578,399,044
+ Short term borrowings 24 29,570,649,494 13,722,586,937
+ Accrued markup 25 711,597,342 508,511,593
+ Provision for taxation 2,012,509,321 1,531,025,380
+ Current portion of non current liabilities 26 986,165,648 928,887,324
+ Unclaimed dividend 1,339,609,116 786,437,893
+ 44,124,866,405 23,223,150,822
+ TOTAL EQUITY AND LIABILITIES 63,917,207,486 40,518,217,660
+ CONTINGENCIES AND COMMITMENTS 27
+ The annexed notes from 1 to 49 form an integral part of these consolidated ﬁnancial statements.
+
+
+
+ CHIEF EXECUTIVE OFFICER CHIEF FINANCIAL OFFICER DIRECTOR
+
+ 169
+----
+27. CONTINGENCIES AND COMMITMENTS
+ 27.1 Contingencies
+ 27.1.1 A number of legal cases have been ﬁled against the Group by individuals at various forums
+ relating to several disputes / difference of opinion primarily in relation to consumer court matters. Due
+ to their nature, it is not possible to quantify their ﬁnancial impact at present. However, the manage-
+ ment and the Group’s legal advisors are of the view that the outcome of these cases is expected to be
+ favourable and a liability, if, any, arising on the settlement of these cases is not likely to be material.
+ Accordingly, no provision has been made for any liability that may arise as a result of these cases in
+ these consolidated ﬁnancial statements.
+
+ 27.1.2 The Holding Company has challenge the super tax matter pertaining to tax year 2018 and 2019
+ before the Honourable Lahore High Court vide reference no. 3150 and 3148 respectively. The matter is
+ Still subjudice before the Honourable Court, but no decision has been made by the Honourable Court.
+ The potential impact of Super tax in case of unfavourable decision might be Rs. 49.720 million. Howev-
+ er, the legal counsil fully believes positive outcome due to "Final tax Regime Basis" being commercial
+ importer before tax year 2019.
+
+ 27.1.3 The Subsidiary Company has received a notice under section 205(1B) of the Income Tax Ordi-
+ nance, 2001, in respect of Tax Year 2024, proposing a tax demand of Rs. 19.97 million through order
+ dated April 30, 2025, on account of shortfall in payment of advance tax. The Subsidiary Company has
+ submitted its response to the tax authorities and ﬁled an appeal before the Commissioner Inland Reve-
+ nue on May 15, 2025. The matter is currently pending adjudication, and no ﬁnal order has been passed
+ as of the reporting date.
+
+
+ 27.2 Commitments
+ Margin against Guarantees and Letter of Credit
+ 10,249,554,472 12,335,402,090
+
+ Commitement relating to construction of Sundar Industrial Estate and MM tower amounting to Rs.
+ 3,342 million (2024: Nil) and Rs. 33 million (2024: Nil).
+
+
+28 REVENUE FROM CONTRACTS WITH CUSTOMERS - NET
+
+ Sales - Local 119,464,975,396 131,978,523,227
+ Service income 70,711,201 56,342,461
+ Gross sales 119,535,686,597 132,034,865,688
+ Less: Sales tax (10,762,809,086) (44,363,419)
+ 108,772,877,511 131,990,502,269
+ Less: Discount (4,393,776,012) (2,248,084,002)
+ 104,379,101,499 129,742,418,267
+
+ Geographical region:
+
+ Pakistan 119,535,686,597 132,034,865,688
+
+
+ 2025 2024
+ Note Rupees Rupees
+ Timing of transfer of goods and services:
+
+
+ At a point in time 119,535,686,597 132,034,865,688
+
+
+ Contract balances
+
+ Trade debt 7,537,001,348 3,527,099,204
+ Contract liabilities 28.1 403,138,941 578,399,044
+
+
+ 210
+----
+2025 2024
+ Note Rupees Rupees
+31 SELLING AND DISTRIBUTION COSTS
+ Salaries, wages and beneﬁts 31.1 175,806,334 136,601,021
+ Freight outward 2,569,370 3,309,321
+ Advertisement and promotions 11,153,942 8,080,924
+ Depreciation 6.3 70,439,781 57,346,755
+ Travelling and conveyance 32,220,514 17,720,113
+ Packing expense 340,599 1,456,371
+ Amortization 8.2 2,094,348 2,149,976
+ Utilities 8,451,769 30,895,204
+ Insurance 12,891,273 -
+ Postage and communication 52,437,873 61,392,443
+ 368,405,803 318,952,128
+
+
+31.1 Salaries, wages and beneﬁts include Rs. 14.43 million (2024: Rs. 9.18 million) in respect of
+gratuity fund.
+
+
+
+32 OTHER INCOME
+ Proﬁt on investments 345,357,869 460,517,506
+ Proﬁt on savings accounts 143,318,046 -
+ Fair value gain on investment properties 310,645,190 50,741,536
+ Rental Income 63,162,462 51,574,546
+ Gain on disposal of operating ﬁxed assets 20,653,741 -
+ 883,137,308 562,833,588
+
+33 OTHER EXPENSE
+ Provision for Workers' Welfare Fund 23.2 40,710,782 98,736,900
+ Provision for Workers' Proﬁt Participation Fund 23.3 224,903,310 296,546,595
+ Increase in provision for slow moving and 10.1
+ obsolete stock 11,083,090 16,446,694
+ Loss on disposal of term ﬁnance certiﬁcate - 44,459,531
+ Loss on disposal of operating ﬁxed asset - 22,931,316
+ Investment in mutual funds written off - 301,300
+ 276,697,182 479,422,336
+
+34 FINANCE COST
+ Bank charges 297,372,507 308,342,730
+ Interest / markup on:
+ - Short term borrowings 3,505,367,764 1,971,548,858
+ - Long term loans 82,176,385 655,317,510
+ - Lease liabilities 59,507,074 22,469,367
+ - Workers' Proﬁt Participation Fund - 16,453,721
+ 3,944,423,730 2,974,132,186
+
+
+
+
+ 213
+----
+35.3 This includes adjustment of tax credit amounting to Rs. 495.345 million (2024: 617 million) under
+ section 65 (D). The Parent Company made an investment in ﬁnancial year 2021 for establishing and
+ operating a new industrial undertaking. Under the section 65 (D) of the Income Tax Ordinance, 2001 (the
+ Ordinance), for a period of 5 years beginning ﬁnancial year 2021, the Parent Company can claim tax credit
+ against minimum tax and ﬁnal taxes payable under any of the provisions of the Ordinance on the taxable
+ income arising from such industrial undertaking; calculated with reference to proportion of the equity
+ investment to the total investment. There are no non-tax conditions attached to these credits except
+ source of ﬁnancing. Subsequent to the Parent Company's investment, the Finance Act, 2021 has repealed
+ the section 65 (D) with effective date of 01 July 2021. During the year, the Parent Company availed the tax
+ credit while ﬁling the tax return for the tax year 2023. Management of Parent Company, based on the
+ opinion from the Parent Company's tax advisor, is conﬁdent that Parent Company has a legitimate claim,
+ considering the Parent Company's right to tax credit was established upon investment when section 65
+ (D) was in effect.
+
+
+
+
+ 36 EARNINGS PER SHARE - BASIC AND DILUTED
+ Proﬁt attributable to ordinary equity holders for
+ basic earnings 4,747,941,189 4,625,498,105
+
+
+ Numbers Numbers
+
+
+ Weighted average number of ordinary shares
+ adjusted for the effect of dilution 18 395,269,231 395,269,231
+
+
+ Rupees Rupees
+
+ Earning per share - basic and diluted 12.01 11.70
+
+
+
+
+ 37 RELATIONSHIPS AND TRANSACTIONS WITH RELATED PARTIES
+ The related parties include remuneration of key management personnel which is disclosed in note 38.
+
+
+38 REMUNERATION OF CHIEF EXECUTIVE AND EXECUTIVES
+ The aggregate amounts charged in the consolidated ﬁnancial statements in respect of remuneration,
+ including all beneﬁts to Chief Executive, Directors and executives of the Group are as follows:
+
+ Chief Executive Directors Executives
+ 2025 2024 2025 2024 2025 2024
+ Rupees
+
+Managerial remuneration 54,086,400 54,837,600 25,149,144 10,761,188 309,803,424 240,212,437
+Gratuity 10,577,153 5,293,941 9,972,567 2,424,424 52,011,026 25,878,887
+Medical allowance 3,513,600 3,562,400 1,633,764 699,072 20,125,584 15,604,745
+Bonus
+ - 5,000,000 14,375,000 778,067 - 19,525,785
+ 68,177,153 68,693,941 51,130,475 14,662,751 381,940,034 301,221,854
+Number of persons 1 1 4 4 113 85
+
+
+
+
+ 215
+----
+41. CAPITAL MANAGEMENT
+The Group's objectives when managing capital are to safeguard. The Group's ability to continue as a
+going concern so that it can continue to provide returns for shareholders and beneﬁts for other stake-
+holders.
+In order to maintain or adjust the capital structure, the Group may adjust the return capital to share-
+holders, issue new shares or sell assets to reduce debt.
+Consistent with the industry norms, the Group monitors its capital on the basis of gearing ratio. The
+ratio is calculated as net debt divided by total capital plus debt. Net debt is calculated as total borrow-
+ings as shown in the statement of ﬁnancial position less cash and cash equivalents. Total capital is
+calculated as 'equity' as shown in the statement of ﬁnancial position plus net debt (as deﬁned above).
+ 2025 2024
+ Rupees Rupees
+ The debt to equity ratio is as follows:
+
+ Long term loan 2,076,685,647 2,491,610,578
+ Short term borrowings 29,570,649,494 13,722,586,937
+ Short term investments 2,908,499,770 2,800,401,233
+ Cash and cash equivalent (4,152,557,630) (2,288,039,864)
+ Net debt 30,403,277,281 16,726,558,884
+ Total equity 17,244,144,290 15,069,351,507
+ Total capital 47,647,421,571 31,795,910,391
+ Capital gearing ratio 64% 53%
+
+
+
+
+42 CAPACITY AND PRODUCTION
+ Number of Number of
+ handsets handsets
+
+ Cell phones
+ - Maximum capacity 4,700,000 4,200,000
+ - Actual production 2,800,568 3,190,994
+
+ LEDs
+ - Maximum capacity 180,000 -
+ - Actual production 9,496 -
+
+
+42.1 The assembly plant was able to open enough LCs in the current year as the government
+removed restrictions, leading to higher production in the year.
+
+
+42.2 The Group produces the mobile phones as per the demand of the customers.
+
+
+
+
+ 223

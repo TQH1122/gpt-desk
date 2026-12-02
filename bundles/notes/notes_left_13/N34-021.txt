@@ -1,0 +1,952 @@
+Label: N34-021
+Company: United Brands Limited
+Report year (YEAR): 2025
+
+Contents
+Vision Statement and Mission Statement 1
+Company Information 3
+Notice of Annual General Meeting 4
+Chairman's Review Report 20
+Financial Highlights 22
+Review Report to the Members on Statement of Compliance with
+ the Code of Corporate Governance 23
+Statement of Compliance with the Code of Corporate Governance 24
+Directors' Report 28
+Directors' Report Urdu 33
+Auditors' Report to the Members - Unconsolidated 38
+Unconsolidated Financial Statements 42
+Notes to the Unconsolidated Financial Statements 46
+Consolidated Directors' Report 83
+Consolidated Directors' Report Urdu 88
+Auditors' Report to the Members - Consolidated 93
+Consolidated Financial Statements 97
+Notes to the Consolidated Financial Statements 101
+Pattern of Shareholding 140
+Gender Pay Gap Statement 143
+Proxy Form 144
+----
+UNITED BRANDS LIMITED
+UNCONSOLIDATED STATEMENT OF FINANCIAL POSITION
+AS AT JUNE 30, 2025
+
+ Note 2025 2024
+ (Rupees in ‘000’)
+ ASSETS
+ NON-CURRENT ASSETS
+ Property and equipment 4 529 4,076
+ Investment in subsidiary 6 25,000 25,000
+ 25,529 29,076
+ CURRENT ASSETS
+ Inventories 7 379,085 505,384
+ Trade and other receivables 8 190,850 273,762
+ Taxation - payments less provision 9 35,693 30,923
+ Prepayments and advances 10 13,636 18,498
+ Sales tax refunds due from Government - net 11 79,361 76,564
+ Accrued interest 305 551
+ Cash and bank balances 12 93,092 75,368
+ 792,022 981,050
+ TOTAL ASSETS 817,551 1,010,126
+
+ SHARE CAPITAL AND RESERVES
+ Issued, subscribed and paid-up capital 13 918,000 918,000
+ Accumulated losses (1,156,281) (1,085,834)
+ (238,281) (167,834)
+ CURRENT LIABILITIES
+
+ Trade and other payables 14 980,599 1,077,534
+ Short-term borrowings 15 74,002 98,108
+ Accrued mark-up 878 1,965
+ Unclaimed dividend 353 353
+ 1,055,832 1,177,960
+ 1,055,832 1,177,960
+ TOTAL LIABILITIES
+ CONTINGENCIES AND COMMITMENTS 16
+
+ TOTAL EQUITY AND LIABILITIES 817,551 1,010,126
+
+
+
+
+The annexed notes from 1 to 38 form an integral part of these unconsolidated ﬁnancial statements.
+
+
+
+
+ Zubair Razzak Palwala Rizwan Ahmed Mehboob Yasin
+ Chief Executive Ofﬁcer Director Chief Financial Ofﬁﬁcer
+
+
+
+ ANNUAL REPORT JUNE 2025 | 42
+----
+UNITED BRANDS LIMITED
+NOTES TO AND FORMING PART OF THE UNCONSOLIDATED FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2025
+
+ 2025 2024
+7. INVENTORIES (Rupees ‘000)
+
+ Raw and packaging materials 28,929 28,929
+
+ Finished goods - manufactured 2,216 3,524
+
+ Trading goods - In Hand - note 7.1 359,521 506,285
+
+ Less: Provision for obsolescence - note 7.2 (28,606) (35,715)
+
+ 330,915 470,570
+
+ - In Transit 17,025 2,361
+
+ Total 379,085 505,384
+
+
+7.1 As at June 30, 2025, stock has been written down by Rs. 0.29 million (2024: Nil) to arrive at its net realisable value
+ of Rs 0.89 million (2024 : Nil).
+
+ 2025 2024
+7.2 Provision for obsolescence (Rupees ‘000)
+ Balance as at July 1 35,715 32,767
+ Charge for the year 23,979 1,912
+ 59,694 34,679
+
+ Claims raised - 34,650
+ Written off during the year (31,088) (33,614)
+ Balance as at June 30 28,606 35,715
+
+
+
+
+9. TRADE AND OTHER RECEIVABLES
+
+ Trade receivables - note 8.1 91,150 146,200
+ Other receivables - note 8.2 99,700 127,562
+ 190,850 273,762
+
+
+9.1 Trade receivables
+
+ Unsecured - Considered good
+
+ - Due from related parties - note 8.1.1 2,231 2,422
+ - Others - note 8.1.2 & 8.1.3 161,101 185,182
+
+ 163,332 187,604
+ Less: Allowance for expected credit
+ loss - note 8.1.4 (72,182) (41,404)
+ 91,150 146,200
+
+
+
+
+ ANNUAL REPORT JUNE 2025 | 58
+----
+UNITED BRANDS LIMITED
+ NOTES TO AND FORMING PART OF THE UNCONSOLIDATED FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED JUNE 30, 2025
+ 8.1.1 As at June 30, 2025, age analysis of trade receivables from related parties is as follows:
+
+ Name of related party Gross Past due Provision Reversal of Amount Net Maximum
+ amount amount for provision due written amount amount
+ due doubtful for off due outstandin
+ receivable doubtful g at any
+ s receivable time during
+ s the year
+ -------------------------------------------------------- (Rupees '000) --------------------------------------------------------
+ Year ended June 30, 2025
+
+ The Searle Company Limited 375 375 - - - 375 375
+ United Retails (SMC-Private) Limited 1,856 1,720 - - - 1,856 3,160
+ 2,231 2,095 - - - 2,231 3,535
+
+ Year ended June 30, 2024
+ The Searle Compnay Limited 375 - - - - 375 375
+ United Retails (SMC-Private) Limited 2,047 - - - - 2,047 2,047
+ 2,422 - - - - 2,422 2,422
+
+
+ 8.1.1.1 As at June 30, 2025, the age analysis of trade receivables due from related parties are as follows:
+
+
+
+ 2025 2024
+ (Rupees ‘000)
+ Not yet due 136 426
+
+ Past due 25 362
+ - Less than 30 days 213 454
+ - 31 to 90 days 1,061 589
+ - 91 to 360 days 796 591
+ - More than 360 days
+ 2,231 2,422
+
+ 8.1.2 The maximum aggregate amount of receivable outstanding at any time at the end of any month during the year is
+ Rs. 305.125 million.
+
+ 8.1.3 As at June 30, 2025, the age analysis of these trade receivables is as follows:
+
+
+
+
+59 | UNITED BRANDS LIMITED
+----
+UNITED BRANDS LIMITED
+NOTES TO AND FORMING PART OF THE UNCONSOLIDATED FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2025
+
+ 2025 2024
+ (Rupees ‘000)
+ Not yet due 7,626 30,566
+
+ Past due 6,775 56,205
+ - Less than 30 days 6,713 44,577
+ - 31 to 90 days 108,409 31,817
+ - 91 to 360 days 31,578 22,017
+ - More than 360 days 153,475 154,616
+
+ 161,101 185,182
+8.1.4 Allowance for expected credit losses
+ Balance as at July 01 41,404 34,436
+ Recognition of expected credit losses
+ charge during the year 30,778 6,968
+
+ Balance as at June 30 72,182 41,404
+
+8.2 Other receivables - unsecured considered good
+
+ Related party - note 8.2.1 & 8.2.3 9,078 34,845
+ Others - note 8.2.2 90,622 92,717
+ 99,700 127,562
+
+8.2.1 This represents amount receivable from IBL Healthcare Limited amounting to Rs. 8.93 million (2024: Rs. 20.7
+ million) in respect of claims, discounts and bonus relating to sales of Canderel and from The Searle Company
+ Limited amounting to Rs. 0.14 million (2024: Rs. 1.3 million) in respect of salaries and entertainment expense
+ claims. The remaining from IBL Logistics (Private) Limited amounting to Nil (2024: Rs. 12.8 million) in respect of
+ intercompany cross charge and fund transfer.
+
+8.2.2 This represents receivable from principals in respect of stock claims, expenses and others.
+
+8.2.3 As at June 30, 2025, age analysis of other receivables from related party is as follows:
+
+Name of related party Gross Past due Provision for Reversal of Amount due Net amount Maximum
+ amount due amount doubtful provision for written off due amount
+ receivables doubtful outstanding
+ receivables at any time
+ during the
+ year
+
+ ------------------------------------------------------ (Rupees '000) ------------------------------------------------------
+Year ended June 30, 2025
+IBL Healthcare Limited 8,935 3,796 - - - 8,935 31,580
+The Searle Compnay Limited 143 143 - - - 143 1,256
+ 9,078 3,939 - - - 9,078 32,836
+
+
+
+Year ended June 30, 2024
+IBL Healthcare Limited 20,792 - - - - 20,792 20,792
+The Searle Compnay Limited 1,256 - - - - 1,256 1,256
+IBL Logistics (Private) Limited 12,797 - - - - 12,797 12,797
+ 34,845 - - - - 34,845 34,845
+
+
+
+
+ ANNUAL REPORT JUNE 2025 | 60
+----
+UNITED BRANDS LIMITED
+ NOTES TO AND FORMING PART OF THE UNCONSOLIDATED FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED JUNE 30, 2025
+
+ 2025 2024
+ (Rupees ‘000)
+ 14. TRADE AND OTHER PAYABLES
+
+ Trade creditors 271,000 337,655
+ Accrued liabilities 29,636 134,478
+ Payable to IBL Operations (Private) Limited - note 14.1 507,253 497,867
+ Payable to IBL Healthcare Limited - note 14.2 90,490 63,027
+ Payable to International Brands
+ (Private) Limited - note 14.3 31,595 31,595
+ Payable to The Searle Company Limited - note 14.2 18,894 2,123
+ Payable to IBL Logistics (Private) Limited 24,937 -
+ EOBI and SESSI payable 4,031 3,902
+ Payable to employees' provident fund 789 431
+ Tax deducted at source and payable to statutory authorities 1,805 3,296
+ Others 169 3,160
+ 980,599 1,077,534
+
+ 14.1 This includes amount payable to IBL Operations (Private) Limited - associated company under agreement for
+ sharing of expenses relating to sales and administrative infrastructure. It also includes Rs. 395.59 million as funds
+ transferred to the Company to meet working capital requirements which do not carry mark-up and are repayable
+ on demand.
+
+ 14.2 This represents amount payable in respect of goods purchased from related parties.
+
+ 14.3 This represents amount payable on account of corporate service charges.
+
+ 14.4 All investments in collective investment schemes, listed equity and listed debt securities out of provident fund have
+ been made in accordance with the provisions of section 218 of the Companies Act, 2017 and Employees Provident
+ Fund (Investment in Listed Securities) Rules, 2016 and the conditions speciﬁed thereunder.
+
+ 2025 2024
+
+ 15. SHORT-TERM BORROWINGS (Rupees ‘000)
+
+ Finance against short term loans from
+ Islamic banks 74,002 98,108
+
+ 15.1 This represents Tijarah facility obtained from commercial bank, having limit of Rs. 100 million (2024: Rs. 100
+ million) out of which Rs. 26 million (2024: Rs. 2 million) remains unutilised for Tijarah facility at the reporting
+ date.The arrangements carry mark-up ranging from 1.75% to 2% above six months KIBOR (2024: 1.75% to 2%
+ above six months KIBOR) with a maximum aggregate limit of Rs. 100 million (2024: Rs. 248 million).
+
+ 15.2 In accordance with the terms of agreement, the Company is obliged to comply with a covenant (current ratio). The
+ details of the covenant is:
+
+ Type of Ratio Minimum Requirement
+ Current Ratio At least 1.0x
+
+ As of the reporting date, the Company has not complied with its covenant, i.e. current ratio.
+
+ 16. CONTINGENCIES AND COMMITMENTS
+
+
+
+
+63 | UNITED BRANDS LIMITED
+----
+UNITED BRANDS LIMITED
+ NOTES TO AND FORMING PART OF THE UNCONSOLIDATED FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED JUNE 30, 2025
+
+ distributing goods on behalf of principal which are located outside Pakistan. Thus, entire revenue from sale of
+ goods declared in unconsolidated ﬁnancial Statement was held subject to SST at the applicable rate. The
+ Company challenged the order before Commissioner (Appeals), SRB who granted stay against recovery of
+ demand , however, the hearing of the main appeal is still pending. The management, based on the opinion
+ of its tax advisor, considers that the legal and factual aspects of the case have not been considered and is
+ conﬁdent that the matter will ultimately be decided in favour of the Company and accordingly no provision has
+ been recognised in these unconsolidated ﬁnancial statements.
+
+ 16.1.7 During the year ended June 30, 2024, Gulbahar Industries (Pvt.) Limited, operating under the brand name
+ "Livvel", ﬁled Suit No. 6471 of 2024 before the Honorable Senior Civil Judge at Karachi East against the
+ Company. The suit pertains to recovery of outstanding dues amounting to Rs. 39.29 million and damages
+ arising from alleged non-fulﬁllment of contractual obligations under the Distribution Agreement dated October
+ 20, 2022.
+
+ The Plaintiff has claimed that United Brands failed to meet monthly sales targets, accumulated unsold
+ inventory, and defaulted on payments despite extended incentives and discounts. The Company has
+ submitted a formal response denying the allegations and asserting that the excess inventory was supplied
+ unilaterally by Livvel, contrary to the agreed terms, and that payments were to be made based on actual sales
+ rather than inventory received. The case is currently pending adjudication. The Company based on the advice
+ of its legal council is of the view that the case will ultimately be decided in the favour of the Company,
+ accordingly, no provision has been made in these unconsolidated ﬁnancial statements in respect of the said
+ claim.
+
+ 16.2 Commitments
+
+ The facilities for opening letter of credit and guarantees as at June 30, 2025 amounted to Rs. Nil million (2024:
+ Rs. 8.6 million) and Rs.132.09 million (2024: Rs. 132.09 million) respectively. The amount remaining unutilised
+ at the year end for letter of credit and guarantees was Nil (2024: Rs. Nil) and Nil (2024: Nil) respectively.
+
+ The facilities are secured by way of pari passu charge against hypothecation of the Company's current assets.
+ Moreover, the Parent Company has pledged 3,553,873 shares of The Searle Company Limited against letter of
+ guarantees.
+
+ 2025 2024
+ 17. REVENUE FROM CONTRACTS WITH CUSTOMERS (Rupees ‘000)
+
+ Local Sales
+ - Manufactured goods 3,488 5,690
+ - Trading Stock 1,496,936 1,390,266
+ - Revenue from services - note 17.2 - 2,549
+ 1,500,424 1,398,505
+ Less:
+ - Trade discount 35,528 37,649
+ - Sales returns 64,388 42,767
+ - Sales tax 223,744 197,250
+ (323,660) (277,666)
+ 1,176,764 1,120,839
+
+
+
+
+65 | UNITED BRANDS LIMITED
+----
+UNITED BRANDS LIMITED
+ NOTES TO AND FORMING PART OF THE UNCONSOLIDATED FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED JUNE 30, 2025
+
+
+ 32.1 The Directors and Executives are entitled for medicalJune
+ facility
+ 30,to the extent of reimbursement of actual expenditure
+ and other beneﬁts in accordance with their terms of employment.
+ 2020 Furthermore, the remuneration of Chief Financial
+ Ofﬁcer and Chief Executive Ofﬁcer is borne by IBL Operations (Private) Limited and The Searle Company Limited.
+
+ 32.2 In addition to the above, fee paid to directors and chief executive for attending Board of Directors meetings during
+ the year amounted to Rs. 1.540 million (2024: Rs. 1.026 million).
+
+ 33. SEGMENT INFORMATION
+
+ Based on internal reporting structure for the year, no reportable segments were identiﬁed that were of accounting
+ signiﬁcance for decision making.
+
+ 34. RELATED PARTY TRANSACTIONS
+
+ The related parties comprise of associated undertakings, directors of the Company and key management
+ personnel. The Company continues to have a policy whereby transactions with related parties are entered into at
+ commercial terms, approved policy and at rate agreed under a contract / arrangement / agreement. Remuneration
+ of key management personnel are in accordance with their terms of contractual engagements.
+
+ Key management personnel are those persons having authority and responsibility for planning, directing and
+ controlling the activities of the Company. The Company considers its Chief Executive Ofﬁcer, Chief Financial Ofﬁcer,
+ Company Secretary and Non-Executive Directors to be its key management personnel. There are no transactions
+ with key management personnel other than their terms of employment / entitlement.
+
+ 34.1 The following transactions were carried out with related parties during the year:
+
+
+ Nature of relationship Nature of transactions 2025 2024
+ (Rupees ‘000)
+ Parent Company - Sale of goods 392 26
+
+ Subsidiary Company - Expense paid by Company on 5,049 792
+ behalf of IBL Logistics (Private) Limited
+ - Purchase return - 1,192
+ - Sale of goods 121 -
+ - Services obtained 10,845 10,307
+ - Funds received to working capital 17,618 -
+
+ Associated - Purchase of goods 135,928 89,795
+ companies - Allocation of expenses - note 34.2 15,364 20,233
+ - Expense paid by IBL Operations (Private) 10,735 46,284
+ Limited on behalf of the Company
+ - Expense paid by Company on behalf of 49,165 -
+ IBL Operations (Private) Limited
+ - Funds received for working capital - note 14.1 32,453 363,139
+ - Sale of goods 2,518 3,256
+ - Expenses incurred on behalf of Associate - 1,256
+
+ Employees' Provident - Contributions paid 2,548 2,687
+ Fund
+
+
+
+
+79 | UNITED BRANDS LIMITED
+----
+UNITED BRANDS LIMITED
+ CONSOLIDATED STATEMENT OF FINANCIAL POSITION
+ AS AT JUNE 30, 2025
+
+ Note 2025 2024
+ (Rupees in ‘000’)
+
+ ASSETS
+ Non-current assets
+ Property and equipment 4 17,411 13,302
+ Deferred taxation 6 13,495 -
+ Long-term deposits 7 4,685 13,963
+ 35,591 27,265
+
+ Current assets
+ Inventories 549,562 634,144
+ Trade and other receivables 8 597,190 832,190
+ Prepayments, deposits and advances 9 51,296 39,207
+ Taxation - payments less provision 10 45,014 22,116
+ Sales tax refunds due from Government - net 16,360 9,668
+ Accrued interest 11 305 551
+ Cash and bank balances 118,558 96,822
+ 12
+ 1,378,285 1,634,698
+ Total assets 1,413,876 1,661,963
+
+ EQUITY AND LIABILITIES
+ Share capital and reserves
+ Issued, subscribed and paid-up capital 13 918,000 918,000
+ Accumulated losses (941,008) (934,596)
+ (23,008) (16,596)
+
+ Current Liabilities
+ Trade and other payables 14 1,361,651 1,578,133
+ Short-term borrowings 15 74,002 98,108
+ Accrued mark-up 878 1,965
+ Unclaimed dividend 353 353
+ 1,436,884 1,678,559
+ Total liabilities 1,436,884 1,678,559
+ Contingencies and commitments 16
+
+ Total equity and liabilities 1,413,876 1,661,963
+
+
+
+
+ The annexed notes from 1 to 38 form an integral part of these consolidated ﬁnancial statements.
+
+
+
+
+ Zubair Razzak Palwala Rizwan Ahmed Mehboob Yasin
+ Chief Executive Ofﬁcer Director Chief Financial Ofﬁﬁcer
+
+
+
+97 | UNITED BRANDS LIMITED
+----
+UNITED BRANDS LIMITED
+NOTES TO AND FORMING PART OF THE CONSOLIDATED FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2025
+
+6.2 The amount of beneﬁt is determined, based on the ﬁnancial projections of the Company for future years. The
+ determination of future taxable proﬁt is most sensitive to certain key assumptions such as capacity utilisation, gross
+ margin percentage, inﬂation and KIBOR rates. Any signiﬁcant change in the key assumption may have an effect on
+ the realisability of the deferred tax asset.
+
+7. LONG-TERM DEPOSITS
+
+ This includes security deposit paid against various warehouses obtained on rental basis.
+
+ 2025 2024
+ (Rupees ‘000)
+7. INVENTORIES
+
+ Raw and packaging materials 152,304 125,240
+ Finished goods - manufactured 2,216 3,524
+ Finished goods - assembled 4,775 2,845
+ Trading goods -In hand 373,242 500,174
+ -In transit 17,025 2,361
+ 549,562 634,144
+
+7.1 As at June 30 2025, stock of ﬁnished products has been written down by Rs. 1.07 million (2024 : Nil) to arrive at its
+ net realisable value of Rs. 1.60 million (2024 : Nil).
+ 2025 2024
+
+8. TRADE AND OTHER RECEIVABLES (Rupees ‘000)
+
+ Trade receivables - note 9.1 471,144 696,002
+ Other receivables - note 9.2 126,046 136,188
+ 597,190 832,190
+
+9.1 Trade receivables
+
+ Unsecured - Considered good
+
+ Due from Related party - note 9.1.1 94,851 292,583
+ Others - note 9.1.3 473,735 455,462
+ 568,586 748,045
+
+ Less: Allowance for expected credit loss - note 9.1.4 (97,441) (52,043)
+ 471,144 696,002
+
+
+
+
+ ANNUAL REPORT JUNE 2025 | 114
+----
+UNITED BRANDS LIMITED
+ NOTES TO AND FORMING PART OF THE CONSOLIDATED FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED JUNE 30, 2025
+
+ 9.1.1 As at June 30, 2025, age analysis of trade receivables from related parties is as follows:
+
+
+ Name of related party Gross Past due Provision Reversal Amount Net Maximum
+ amount amount for of due written amount amount
+ due doubtful provision off due outstandin
+ receivable for g at any
+ s doubtful time during
+ receivable the year
+ ------------------------------------------------- Rupees '000 -------------------------------------------------
+ Year ended June 30, 2025
+
+ The Searle Company Limited 77,911 52,652 - - - 77,910 276,610
+
+ IBL Health Care Limited 7,524 3,815 - - - 7,524 11,061
+
+ United Retail (Private) Limited 4,972 57 - - - 4,972 6,219
+
+ Universal Retail (Private) Limited 4,444 2,216 - - - 4,444 2,359
+
+ 94,851 58,740 - - - 94,851 296,249
+
+ Year ended June 30, 2024
+
+ The Searle Company Limited 257,344 236,954 - - - 257,344 262,693
+
+ IBL Health Care Limited 4,198 3,848 - - - 4,198 13,657
+
+ The Searle Pakistan Limited 23,576 21,403 - - - 23,576 23,576
+
+ United Retail (Private) Limited 5,106 3,059 - - - 5,106 5,106
+
+ Universal Retail (Private) Limited 2,359 2,359 - - - 2,359 2,612
+
+ 292,583 267,623 - - - 292,583 307,644
+
+
+
+
+ 9.1.1.1 As at June 30, 2025, age analysis of trade receivables from related parties is as follows:
+
+
+
+
+115 | UNITED BRANDS LIMITED
+----
+UNITED BRANDS LIMITED
+NOTES TO AND FORMING PART OF THE CONSOLIDATED FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2025
+
+ 2025 2024
+ (Rupees ‘000)
+ Not yet due
+ Past due 36,111 24,169
+ - Less than 30 days 2,921 23,612
+ - 31 to 90 days 24,504 41,124
+ - 91 to 360 days 21,499 175,938
+ - Older than 360 days 9,815 27,740
+ 94,851 292,583
+
+9.1.2 The maximum aggregate amount of receivable outstanding at any time at the end of any month during the year is
+ Rs. 866.03 million.
+
+9.1.3 As at June 30, 2025, the age analysis of these trade receivables is as follows:
+ 2025 2024
+ (Rupees ‘000)
+ Not yet due
+ 187,396 194,417
+ Past due
+ - Less than 30 days 24,241 137,546
+ - 31 to 90 days 68,630 63,902
+ - 90 to 360 days 141,300 36,427
+ - More than 360 days 52,787 23,170
+ 286,958 261,045
+
+ 474,354 455,462
+
+9.1.4 Allowance for expected credit losses
+ Balance as at July 01 52,043 38,621
+ Recognition of expected credit losses
+ charge during the year - net 59,119 13,422
+ Written-off against loss allowance (13,721) -
+ Balance as at June 30 97,441 52,043
+
+
+
+
+9.2 Other receivables - unsecured Considered good
+
+ Related parties - notes 9.2.1 & 9.2.3 30,486 41,582
+ Others - note 9.2.2 95,560 94,606
+
+ 126,046 136,188
+
+9.2.1 This represents amount receivable from IBL Healthcare Limited amounting to Rs. 8.93 million (2024: Rs. 20.7
+ million) in respect of claims, discounts and bonus relating to sales of Canderel, amount receivable from Searle
+ Company Limited amounting to Rs. 0.14 million (2024: Rs 1.3 million) in respect of salaries and entertainment
+ expense claims and amount receivable from Universal (Private) Limited amounting to Rs. 21.4 million (2024: Rs.
+ 19.5 million) in respect of warehousing expenses paid on behalf of the associated company.
+
+9.2.2 This represents receivable from principals in respect of stock claims, expenses and others.
+
+
+
+
+ ANNUAL REPORT JUNE 2025 | 116
+----
+UNITED BRANDS LIMITED
+ NOTES TO AND FORMING PART OF THE CONSOLIDATED FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED JUNE 30, 2025
+
+ 9.2.3 As at June 30, 2025, age analysis of other receivables from related party is as follows:
+
+ Name of related party Gross Past due Provision Reversal of Amount Net amount Maximum
+ amount amount for doubtful provision due written due amount
+ due receivables for doubtful off outstanding
+ receivables at any time
+ during the
+ year
+ ------------------------------------------- Rupees in '000 --------------------------------------------
+ Year ended June 30, 2025
+
+ Universal Retail (Private) Limited 21,408 21,408 - - - 21,408 21,408
+ The Searle Compnay Limited 143 143 - - - 143 1,256
+ IBL HealthCare Limited 8,935 3,796 - - - 8,935 31,580
+
+ 30,486 25,347 - - - 30,486 54,244
+
+ Year ended June 30, 2024
+
+ Universal (Private) Limited 19,534 19,534 - - - 19,534 19,534
+
+
+ The Searle Compnay Limited 1,256 1,256 - - - 1,256 1,256
+
+ IBL HealthCare Limited 20,792 20,792 - - - 20,792 20,792
+
+ 41,582 41,582 - - - 41,582 41,582
+
+ 2025 2024
+
+ 10. PREPAYMENTS , DEPOSITS AND ADVANCES (Rupees ‘000)
+
+ Prepayments and deposits - note 10.1 5,215 14,634
+ Advances - note 10.2 46,081 24,573
+ 51,296 39,207
+ 10.1 Prepayments and deposits
+
+ Prepayments - unsecured 170 2,543
+ Prepaid rent 5,045 3,391
+ Deposit against letter of credit - note 9.1.1 - 8,700
+ 5,215 14,634
+
+ 9.1.1 This represents amount paid to a commercial bank against letter of credit as per the BPRD Circular No 02 of 2017
+ issued by SBP under the Banking Companies Ordinance, 1962 for the import of goods.
+
+ 2025 2024
+
+ 10.2. Advances - unsecured - note 10.2.1 (Rupees ‘000)
+
+ Advance to suppliers - note 10.2.2 37,080 13,768
+ Advance to employees 2,035 1,279
+ Others - note 10.2.3 6,966 9,526
+
+ 46,081 24,573
+
+
+
+
+117 | UNITED BRANDS LIMITED
+----
+UNITED BRANDS LIMITED
+ NOTES TO AND FORMING PART OF THE CONSOLIDATED FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED JUNE 30, 2025
+ 13. ISSUED, SUBSCRIBED AND PAID-UP CAPITAL
+
+ Number of Shares
+ 2025 2024
+ 100,000,000 100,000,000 Ordinary shares of Rs. 10/- each 1,000,000 1,000,000
+
+ Issued, Subscribed and Paid-up Share Capital
+ Number of Shares
+ 2025 2024
+
+ 91,800,000 91,800,000 Ordinary shares of Rs. 10/- each fully paid 918,000 918,000
+ in cash
+
+ 13.1 As at June 30, 2025 International Brands (Private) Limited together with its nominees held 88,200,462 (2023:
+ 88,200,462) ordinary shares of Rs. 10 each.
+ 2025 2024
+ (Rupees ‘000)
+ 14. TRADE AND OTHER PAYABLES
+ 326,093 365,840
+ Trade creditors
+ Accrued liabilities
+ 278,019 374,256
+ Payable to IBL Operations (Private) Limited - note 14.1 563,878 584,804
+ Payable to The Searle Company Limited - note 14.2 18,894 87,446
+ Payable to IBL Healthcare Limited - note 14.2 90,490 63,027
+ Payable to International Brands (Private) Limited - note 14.3 31,595 31,595
+ Withholding tax payable 42,779 52,909
+ Payable to employees' provident fund - note 14.4 1,010 1,085
+ EOBI and SESSI payable 4,031 3,902
+ Others 4,862 13,269
+ 1,361,651 1,578,133
+
+ 14.1 This represents amount payable to IBL Operations (Private) Limited - associated company under agreement for
+ sharing of expenses relating to sales and administrative infrastructure. It also includes Rs. 395.59 million as funds
+ transferred to the Group to meet working capital requirements which do not carry mark-up and are repayable on
+ demand.
+
+ 14.2 This represents amount payable in respect of goods purchased from a related party.
+
+ 14.3 This represents amount payable on account of corporate service charges.
+
+ 14.4 All investments in collective investment schemes, listed equity and listed debt securities out of provident fund have
+ been made in accordance with the provisions of section 218 of the Companies Act, 2017 and Employees Provident
+ Fund (Investment in Listed Securities) Rules, 2016 and the conditions speciﬁed thereunder
+
+ 2025 2024
+ (Rupees ‘000)
+ 15. SHORT-TERM BORROWINGS
+
+ Finance against short term loans from
+ 74,002 98,108
+ Islamic banks - note 15.1
+ 74,002 98,108
+
+
+
+
+119 | UNITED BRANDS LIMITED
+----
+UNITED BRANDS LIMITED
+ NOTES TO AND FORMING PART OF THE CONSOLIDATED FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED JUNE 30, 2025
+
+ 2024
+ Short-term Unclaimed Total
+ borrowing dividend
+ including
+ accrued mark-
+ up thereon
+ ------------------------- Rupees '000 -----------------------------------
+ Balance as at July 1, 2023 270,528 353 270,881
+ Changes from financing cash flows:
+ Changes in short-term borrowings (157,655) - (157,655)
+ Dividend paid - -
+ Total changes in financing activities (157,655) - (157,655)
+
+ Other changes:
+ Finance cost 33,682 - 33,682
+ Finance cost paid (46,482) - (46,482)
+ Total other changes (12,800) - (12,800)
+ Balance as at June 30, 2024 100,073 353 100,426
+
+
+
+ 30. CAPITAL RISK MANAGEMENT
+
+ The Group's objectives when managing capital are to safeguard the Group's ability to continue as a going concern,
+ so that it can provide adequate returns to shareholders and beneﬁts to other stakeholders and to maintain an
+ optimal capital structure to reduce cost of capital.
+
+ The Group ﬁnances its operations through equity, borrowings and management of working capital with a view to
+ maintain an appropriate mix between various sources of ﬁnance to minimise risk.
+
+ The debt to capital ratios at June 30, 2025 and at 2024 were as follows:
+
+ 2025 2024
+ (Rupees ‘000)
+
+ Total borrowings 74,002 275,443
+ Cash and bank (118,558) (129,150)
+ Net (cash) / debt (44,556) 146,293
+ Equity (23,008) 29,323
+
+ Total capital (67,564) 175,616
+
+ Debt to capital ratio 0.66 0.83
+
+
+
+
+135 | UNITED BRANDS LIMITED
+----
+Pattern of Shareholding
+As of June 30, 2025
+
+ Number of Shares
+ Categories of Shareholders Percentage
+ Shareholders Held
+ Directors and their spouse(s) and minor children 7 260,023 0.28%
+ Associated Companies, undertaking and related parties 2 88,243,591 96.13%
+ Executive 0 - 0.00%
+ NIT and ICP 1 1,650 0.00%
+ Banks DFIs, NBFIs 1 4 0.00%
+ Insurance Companies 0 - 0.00%
+ Modarabas and Mutual Funds 0 - 0.0%
+ General Public Foreign 10 10,587 0.01%
+ General Public Local 1,075 2,965,870 3.23%
+ Foreign Companies 0 - 0.00%
+ Others 11 318,275 0.32%
+ Total 1,107 91,800,000 100%
+
+
+ Number of Shares
+ Percentage
+ Share holders holding 10% or more Shareholders Held
+
+ International Brands Limited 1 88,200,462 96.08%
+
+ Number of Shareholders Shareholding’s Slab Total Shares Held
+
+ 679 1 to 100 11,301
+ 136 101 to 500 45,293
+ 85 501 to 1000 74,695
+ 135 1001 to 5000 338,054
+ 16 5001 to 10000 120,602
+ 15 10001 to 15000 189,815
+ 5 15001 to 20000 90,000
+ 8 20001 to 25000 187,619
+ 4 25001 to 30000 110,300
+ 1 35001 to 40000 37,491
+ 7 40001 to 45000 299,076
+ 1 45001 to 50000 45,036
+ 3 50001 to 55000 156,820
+ 1 60001 to 65000 61,500
+ 2 75001 to 80000 154,825
+ 1 100001 to 105000 100,750
+ 1 125001 to 130000 125,541
+ 1 140001 to 145000 145,000
+ 1 155001 to 160000 156,677
+ 1 200001 to 205000 201,199
+ 1 215001 to 220000 219,570
+ 1 335001 to 340000 336,750
+ 1 390001 to 395000 391,624
+ 1 88200001 to 88205000 88,200,462
+ 1107 91,800,000
+
+
+
+ ANNUAL REPORT JUNE 2025 | 140
+----
+Pattern of Shareholding
+ As of June 30, 2025
+
+ S. No. Folio No./CDS Name of No. of No. of %
+ Account No. Shareholders Shareholders shares
+
+ Directors And Their Spouse(S) And Minor Children
+
+ 1 843 MR. MONIS ABDULLAH 4,250 0.00
+ 2 03277-39675 MUNIS ABDULLA 201,199 0.22
+ 3 818 SYED NADEEM AHMED 4,250 0.00
+ 4 1009 MR. ABDUL SAMAD 500 0.00
+ 5 02113-1037 Zubair Razzak Palwala 6,200 0.01
+ 6 03277-23215 FAIZA NAEEM 43,124 0.05
+ 7 06122-104240 TAYYABA RASHEED 500 0.00
+
+ 7 260,023 0.28
+
+ Associated Companies, undertakings and related parties
+
+ S. No. Folio No./CDS Name of No. of No. of %
+ Account No. Shareholders Shareholders shares
+
+ 1 03277-2937 INTERNATIONAL BRANDS LTD. 88,200,462 96.08
+ 2 03277-12714 SHAKILA RASHID 43,129 0.05
+ 2 88,243,591 96.13
+ Executive
+
+ S. No. Folio No./CDS Name of No. of No. of %
+ Account No. Shareholders Shareholders shares
+
+ 1 NIL
+
+ NIT and ICP
+
+ S. No. Folio No./CDS Name of No. of No. of %
+ Account No. Shareholders Shareholders shares
+
+ 1 00083-36 IDBL (ICP Unit) 1 1,650 0.00
+ 1 1,650 0.00
+
+ Banks, DFIs, NBFCs, insurance companies, takaful, modarbas,pension funds
+ S. No. Folio No./CDS Name of No. of No. of %
+ Account No. Shareholders Shareholders shares
+
+ 1 03889-28 NATIONAL BANK OF PAKISTAN 1 4 0.00
+ 1 4 0.00
+ Insurance Companies
+ S. No. Folio No./CDS Name of No. of No. of %
+ Account No. Shareholders Shareholders shares
+
+ 1 NIL -
+
+
+
+
+141 | UNITED BRANDS LIMITED

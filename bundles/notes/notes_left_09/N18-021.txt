@@ -1,0 +1,934 @@
+Label: N18-021
+Company: Premier Insurance Limited
+Report year (YEAR): 2025
+
+STATEMENT OF FINANCIAL POSITION
+As at December 31, 2025
+
+ 2025 2024 2023
+ Restated Restated
+ Note ----------------------- Rupees in '000 -----------------------
+ASSETS
+ Property and equipment 7 205,506 206,511 196,594
+ Intangible assets 8 266 380 543
+ Investment properties 9 349,326 346,939 346,758
+ Investment in an associate 10 293,749 312,221 259,222
+ Investment - equity securities 11 1,104,950 940,744 701,565
+ Loans and other receivables 12 73,712 80,650 24,852
+ Insurance / reinsurance receivables 13 355,854 470,602 477,430
+ Reinsurance recoveries against outstanding claims 27 170,357 207,465 276,075
+ Salvage recoveries accrued 9,476 4,075 1,397
+ Deferred commission expense 28 24,626 18,707 21,517
+ Taxation - payment less provision 28,497 23,972 19,478
+ Deferred taxation 14 52,943 51,803 50,746
+ Prepayments 15 115,173 120,027 81,282
+ Cash and bank 16 13,920 54,457 39,063
+ 2,798,355 2,838,553 2,496,522
+Total assets of Window Takaful Operations - Operator's Fund 17.1 183,285 167,117 119,339
+Total assets of Window Takaful Operations - Participant's Fund 17.2 373,244 306,258 234,517
+TOTAL ASSETS 3,354,884 3,311,928 2,850,378
+
+EQUITY AND LIABILITIES
+
+ Capital and reserves attributable to Company's equity holders
+ Ordinary share capital 18 505,650 505,650 505,650
+ Reserves 19 1,604,439 1,633,291 1,450,085
+ Accumulated losses (817,041) (939,890) (1,008,339)
+TOTAL EQUITY 1,293,048 1,199,051 947,396
+
+LIABILITIES
+ Underwriting provisions
+ Outstanding claims including IBNR 27 500,876 490,710 607,489
+ Unearned premium reserves 26 271,436 284,803 273,246
+ Unearned reinsurance commission 28 25,324 26,133 12,738
+ Retirement benefit obligations 20 7,531 5,975 6,935
+ Liabilities under diminishing musharka 21 5,125 6,411 -
+ Lease liabilities 22 4,055 5,285 3,954
+ Insurance / reinsurance payables 23 505,652 667,741 469,773
+ Other creditors and accruals 24 280,213 233,908 248,167
+TOTAL LIABILITIES 1,600,212 1,743,389 1,622,302
+
+Total liabilities of Window Takaful Operations - Operator's Fund 17.1 88,380 63,229 46,163
+Total funds & liabilities of Window Takaful Operations -
+ Participant's Fund 17.2 373,244 306,258 234,517
+TOTAL EQUITY AND LIABILITIES 3,354,884 3,311,928 2,850,378
+
+CONTINGENCIES AND COMMITMENTS 25
+
+The annexed notes from 1 to 49 form an integral part of these financial statements.
+
+
+
+
+Chairman Chief Executive Officer Director Director Chief Financial Officer
+
+
+ Annual Report 2025 33
+----
+NOTES TO AND FORMING PARTS OF THE FINANCIAL STATEMENTS
+For the year ended December 31, 2025
+ The tables below set out the fair values as at the end of reporting year and the amount
+ of change in the fair value during that year for the following two groups of financial assets
+ separately:
+
+ a) financial assets with contractual terms that give rise on specified dates to cash flows
+ that are solely payment of principal and interest ("SPPI") on the principal amount
+ outstanding, excluding any financial asset that meets the definition of held for trading
+ in IFRS 9, or that is managed and whose performance is evaluated on a fair value
+ basis, and
+
+ b) all other financial assets:
+
+ Fair value of financial assets as at December 31, 2025 and change in fair value during
+ the year.
+
+ December 31, 2025
+ Fail the SPPI Test Pass the SPPI Test
+ Fair Change in Carrying Cost less Change in
+ value unrealized Value impairment unrealized
+ gain or gain or (loss)
+ (loss) during during the
+ the year year
+ ------------------------------------- Rupees in '000 -------------------------------------
+
+ Financial assets
+ Investment in associate 293,749 - - - -
+ Investments
+ - Equity securities -
+ available for sale 756,110 348,841 - - -
+ - Mutual funds -
+ available for sale 54,476 12,572 - - -
+ Loan and other receivables* 15,244 - 15,244 - -
+ Cash and bank * 13,920 - 13,920 - -
+
+ TOTAL 1,133,499 361,413 29,164 - -
+
+
+ * The carrying amount of these financial assets measured applying IAS 39 are a reasonable approximation of
+ the fair values.
+
+4. CHANGE IN ACCOUNTING POLICY - S.R.O 311(I)/2025 - 'AMENDMENTS TO THE GENERAL
+ TAKAFUL ACCOUNTING REGULATIONS, 2019
+
+ Securities and Exchange Commission of Pakistan (SECP) through its S.R.O. 311(I)/2025 dated
+ March 03, 2025, made amendments to the General Takaful Accounting Regulations, 2019 whereby
+ Insurers whose window takaful operations form twenty-five percent (25%) or more of their overall
+ operations based on gross contribution, may as an alternative to disclose their Takaful results
+ in their published financial statements as follows:
+
+ (a) the assets and liabilities of the conventional operations shall be consolidated with the
+ assets and liabilities of window general takaful operations (i.e. OPF and PTF) in the
+ statement of financial position of the insurer;
+
+
+
+ Annual Report 2025 43
+----
+NOTES TO AND FORMING PARTS OF THE FINANCIAL STATEMENTS
+For the year ended December 31, 2025
+
+11. INVESTMENTS - EQUITY SECURITIES
+
+ 2025 2024
+ Cost Impairment / Unrealised Carrying Cost Impairment / Unrealised Carrying
+ provision for gain during value provision for gain during value
+ the year the year the year the year
+ --------------------------------------------- Rupees in '000 ---------------------------------------------
+ Available-for-sale
+ Investment in equity securities
+ At fair value
+ Related parties
+ Listed shares 187,663 - 127,170 314,834 187,816 - 102,124 289,940
+ Unlisted shares - - - - - - - -
+ Other than related parties
+ Listed shares 512,488 - 209,098 721,586 343,549 - 243,328 586,877
+ Unlisted shares
+ At cost
+ Other than related parties
+ Unlisted shares 1,483 - - 1,483 1,483 - - 1,483
+ Investment in mutual funds * 54,476 - 12,572 67,048 47,268 - 15,176 62,444
+ Total investments 756,110 - 348,841 1,104,950 580,116 - 360,628 940,744
+
+
+* Investment in mutual funds includes units placed as statutory deposit with State Bank of Pakistan
+ in compliance of section 29 of Insurance Ordinance, 2000.
+
+
+ Note 2025 2024
+12 LOANS AND OTHER RECEIVABLES
+ --------- Rupees in '000 ---------
+
+ Considered good- Unsecured
+ Mark-up and dividend receivable 371 7
+ Loans to employees 12.1 1,250 1,058
+ Deposits 12.2 33,017 22,464
+ Receivables against sale of investment 12.3 23,830 35,020
+ Advance to agents - 3,922
+ Other receivables 15,244 18,179
+ 73,712 80,650
+
+
+12.1 These are short term, unsecured interest free loans and advances provided to permanent employees
+ of the Company adjustable against salaries.
+
+12.2 This includes deposit made to a legal advisor for representing the Company in Appellate Tribunal.
+
+12.3 This represents the closing cash balance held with BMA Securities against sale and purchase of
+ shares.
+
+
+
+
+ Annual Report 2025 63
+----
+NOTES TO AND FORMING PARTS OF THE FINANCIAL STATEMENTS
+For the year ended December 31, 2025
+ Note 2025 2024
+ --------- Rupees in '000 ---------
+29 MANAGEMENT EXPENSES
+
+ Employee benefit cost 29.1 127,131 137,201
+ Travelling expenses 2,986 2,083
+ Advertisement and sales promotion 5,771 2,086
+ Printing and stationary 1,492 1,760
+ Depreciation on property and equipment 7.1 6,771 5,449
+ Depreciation on right of use assets 7.3 1,297 1,273
+ Amortization 8 114 163
+ Rent, rates and taxes 4,462 3,342
+ Legal and professional charges 11,221 6,140
+ Electricity, gas and water 5,024 7,182
+ Entertainment 1,961 1,752
+ Vehicle running expenses 2,351 2,534
+ Office repairs and maintenance 2,991 3,451
+ IT and software related expense 3,259 2,365
+ Bank charges 134 86
+ Postages, telegrams and telephone 2,714 3,104
+ Insurance expense 1,786 1,982
+ Annual supervision fee SECP 680 1,048
+ Bad and doubtful debts 10,114 50,444
+ Others 1,346 1,528
+ 193,605 234,973
+
+29.1 Employee benefit cost
+
+ Salaries, allowance and other benefits 118,445 131,483
+ Charges for post employment benefit 8,686 5,718
+ 127,131 137,201
+30 INVESTMENT INCOME
+
+ Income from equity securities and mutual fund units
+ Available for sale
+ Dividend income
+ - Equity securities 47,004 43,823
+ - Mutual funds 9,609 15,773
+
+ Net realized gain on investments
+ Available for sale
+ - Equity securities 222,991 148,231
+ - Mutual funds 209 6,731
+ Total investment income 279,813 214,558
+
+ Less: investment related expenses (46,690) (2,257)
+ 233,123 212,301
+
+
+
+
+ Annual Report 2025 77
+----
+NOTES TO AND FORMING PARTS OF THE FINANCIAL STATEMENTS
+For the year ended December 31, 2025
+ 2025 2024
+ --------- Rupees in '000 ---------
+36 EARNINGS PER SHARE - BASIC AND DILUTED
+
+ Profit for the year 122,666 69,059
+
+ -- Number of shares in '000 --
+
+ Weighted average number of ordinary shares
+ outstanding during the year 50,565 50,565
+
+ --------- Rupees ---------
+
+ Earnings per share - basic and diluted 2.43 1.37
+
+
+ No figure for diluted earnings per share has been presented as the Company has not issued any
+ instrument which would dilute its basic profit / (loss) per share when exercised.
+
+37 REMUNERATION OF CHIEF EXECUTIVE, DIRECTOR AND EXECUTIVES
+
+ The aggregate amount charged in the accounts for remuneration, including all benefits, to the Chief
+ Executive, Directors and Executives of the Company are as follows:
+
+
+ Chief Executive Director Executive
+ 2025 2024 2025 2024 2025 2024
+ ---------------------------- Rupees in '000 ----------------------------
+
+ Managerial remuneration - - 5,034 2,946 78,572 81,107
+ Leave encashment - - - - 395 1,210
+ Fuel and travelling - - 1,255 2,317 15,869 17,423
+ Contribution to defined
+ contribution plan - - 405 257 3,938 3,827
+ Rent and
+ house maintenance - - 1,378 982 21,139 21,800
+ Utilities - - 1,378 982 17,801 17,556
+ Medical - - - 24 2,367 2,498
+ Others - - 5,933 3,396 18,414 5,662
+ - - 15,383 10,904 158,495 151,083
+
+ Number of persons 1 1 1 1 49 48
+
+
+
+
+37.1 Director fee for the year for attending the Board meetings is Rs. 740 thousand (2024: Rs. 860 thousand).
+
+37.2 Chief Executive Officer did not take any kind of remuneration from the Company.
+
+
+
+
+ Annual Report 2025 79
+----
+NOTES TO AND FORMING PARTS OF THE FINANCIAL STATEMENTS
+ For the year ended December 31, 2025
+
+ 38 NUMBER OF EMPLOYEES
+
+ The total and average number of employees during the year ended December 31, 2025 and 2024
+ are as follows:
+
+ 2025 2024
+ -------- Number --------
+
+ As at year end 90 82
+ Average during the year 87 83
+
+
+ 39 RELATED PARTY TRANSACTIONS
+
+ Related parties comprise of associated companies, entities under common control, entities with
+ common directors, shareholder and key management personnel of the Company. Transactions with
+ related parties are carried out at terms as agreed by the Board of Directors of the Company. The
+ compensation to key management personnel is carried out on basis of employment terms and
+ conditions. The transactions with related parties are as follows:
+
+ 2025 2024
+ --------- Rupees in '000 ---------
+ Transactions during the year
+
+ Associated Companies
+ Premium underwritten 124,938 136,004
+ Premium received 154,686 144,987
+ Claims paid 64,099 53,012
+ Dividend received 13,195 8,912
+ Commission paid - 1,530
+ Others 2,106 10,591
+
+ Others
+ Premium underwritten 498 20
+ Premium received 581 7
+ Claims paid 110 -
+
+ Balances
+
+ Associated Companies
+ Premium receivable 71,744 82,967
+ Claims outstanding 35,065 49,450
+ Commission outstanding 1,180 1,180
+
+ Others
+ Premium receivable 134 134
+
+ 39.1 Company's contribution toward staff provident fund for the year is Rs. 3.26 million (2024: Rs. 3.44
+ million).
+
+
+80 Premier Insurance Limited
+----
+NOTES TO AND FORMING PARTS OF THE FINANCIAL STATEMENTS
+For the year ended December 31, 2025
+
+ 2025 2024
+ --------- Rupees in '000 ---------
+
+ Bank deposits 13,830 54,165
+ Premium due but unpaid - net of provision 199,721 253,376
+ Amount due from other insurers / reinsurers - net of provision 156,133 217,226
+ Accrued investment income 371 7
+ Reinsurance recoveries against outstanding claims 170,357 207,465
+ Deposits and other receivables 73,341 80,643
+ 613,752 812,881
+
+
+
+ General provision is made for receivables according to the Company's policies. The remaining
+ past due balances were not impaired as they relate to a number of policy holders and other insurers
+ / reinsurers for whom there is no history of default.
+
+
+
+ 2025 2024
+ --------- Rupees in '000 ---------
+ The age analysis of premium due but unpaid is as follows:
+
+ Up to 1 year 100,256 158,006
+ 1 -2 years 24,476 9,620
+ 2 - 3 years 3,196 4,681
+ Over 3 years 259,782 264,002
+ 387,710 436,309
+
+
+ The age analysis of premium due but unpaid from related parties is as follows:
+
+ Up to 1 year 52,495 74,302
+ 1 -2 years 13,988 4,128
+ 2 - 3 years 3,173 1,131
+ Over 3 years 2,222 3,539
+ 71,878 83,100
+
+
+ The credit quality of claim recoveries from Reinsurance Companies can be assessed with reference
+ to external credit ratings.
+
+
+
+
+ Annual Report 2025 87
+----
+NOTES TO AND FORMING PARTS OF THE FINANCIAL STATEMENTS
+ For the year ended December 31, 2025
+
+ Amount due Reinsurance Other 2025 2024
+ from recoveries reinsurance
+ reinsurance against asset
+ operators outstanding
+ claims
+ ---------------------------- Rupees in '000 ----------------------------
+ A or above 269,195 166,098 110,789 546,082 516,023
+ BBB 52,874 4,259 2,841 59,974 131,718
+ Others 1,804 - 1,543 3,347 59,644
+ Total 323,874 170,357 115,173 609,404 707,385
+
+
+ The credit quality of the Company's bank balances can be assessed with reference to external credit
+ ratings as follows:
+ 2025
+ Bank Rating Short Long
+ agency term term
+ MCB Bank Limited PACRA A1+ AAA
+ JS Bank Limited PACRA A-1+ AA
+ Faysal Bank Limited PACRA / VIS A-1+ AA
+ Habib Metropolitan Bank Limited PACRA A-1+ AA+
+ National Bank Limited PACRA / VIS A-1+ AAA
+ United Bank Limited VIS A-1+ AAA
+ FINCA Microfinance Bank Limited VIS A-2 A-
+ Allied Bank Limited PACRA A-1+ AAA
+ Habib Bank Limited VIS A-1+ AAA
+
+ 43.3 Liquidity risk
+
+ Liquidity risk is the risk that the Company will encounter difficulty in meeting obligations associated
+ with financial liabilities that are settled by delivering cash or another financial asset. Liquidity risk
+ arises because of the possibility that the Company could be required to pay its liabilities earlier
+ than expected or would have difficulty in raising funds to meet commitments associated with
+ financial liabilities as they fall due.
+
+ The following are the contractual maturities of financial liabilities, including interest payments,
+ excluding the impact of netting agreements:
+ 2025
+ Within 1 2-5 More than Total
+ year years 5 years
+
+ ---------------------------- (Rupees in '000) ----------------------------
+ Financial liabilities
+ Outstanding claims
+ including IBNR 500,876 - - 500,876
+ Lease liabilities 1,943 3,182 - 5,125
+ Insurance / reinsurance Payables 505,652 - - 505,652
+ Other creditors and accruals 266,213 - - 266,213
+ Unclaimed dividend - - - -
+ Total liabilities of Window Takaful
+ Operations - OPF and PTF 387,954 - - 387,954
+ 1,662,638 3,182 - 1,665,820
+
+
+88 Premier Insurance Limited
+----
+NOTES TO AND FORMING PARTS OF THE FINANCIAL STATEMENTS
+ For the year ended December 31, 2025
+
+ Interest / Mark-up bearing Non- interest / Non - mark-up bearing
+ 2025 Effective Maturity Maturity Sub-total Maturity Maturity Sub-total Total
+ rate % per up to after up to after
+ annum one year one year one year one year
+
+ ----------------------------------------------- Rupees in '000 -----------------------------------------------
+
+ FINANCIAL ASSETS
+ Investments in equity securities - - - - - - -
+ Investments in associates - - - 293,749 293,749 293,749
+ Loans and other receivables - - - 33,069 40,643 73,712 73,712
+ Insurance receivables - - - 355,854 - 355,854 355,854
+ Reinsurance recoveries against
+ outstanding claims - - - 170,357 - 170,357 170,357
+ Salvage recoveries accrued - - - 9,476 - 9,476 9,476
+ Cash 11,280 - 11,280 2,640 - 2,640 13,920
+ Total assets of Window Takaful - - - - - -
+ Operations - OPF and PTF 600 100,196 100,796 252,351 - 252,351 353,148
+ December 31, 2025 11,880 100,196 112,076 823,747 334,392 1,158,139 1,270,216
+
+ FINANCIAL LIABILITIES
+ Outstanding claims including IBNR - - - 500,876 - 500,876 500,876
+ Insurance payables - - - 505,652 - 505,652 505,652
+ Other creditors and accruals - - - 280,213 - 280,213 280,213
+ Lease liabilities - - - 3,121 6,059 9,180 9,180
+ Total liabilities of Window Takaful - - - - - - -
+ Operations - OPF and PTF - - - 127,688 260,266 387,954 387,954
+ December 31, 2025 - - - 1,417,550 266,325 1,683,875 1,683,875
+
+ OFF BALANCE SHEET ITEMS
+ Capital commitments - - - 15,038 - 15,038 15,038
+ December 31, 2025 - - - 15,038 - 15,038 15,038
+
+ Interest risk sensitivity gap 11,880 100,196 112,076 (593,803) 68,067 (525,736) (413,659)
+
+
+
+
+90 Premier Insurance Limited
+----
+NOTES TO AND FORMING PARTS OF THE FINANCIAL STATEMENTS
+For the year ended December 31, 2025
+
+ Interest / Mark-up bearing Non- interest / Non - mark-up bearing
+ 2024 Effective Maturity Maturity Sub-total Maturity Maturity Sub-total Total
+ rate % per up to after up to after
+ annum one year one year one year one year
+
+ ----------------------------------------------- Rupees in '000 -----------------------------------------------
+FINANCIAL ASSETS
+Investments in equity securities - - - - - - -
+Investments in associates - - - 365,220 365,220 365,220
+Loans and other receivables - - - 40,007 40,643 80,650 80,650
+Insurance receivables - - - 470,602 - 470,602 470,602
+Reinsurance recoveries against
+ outstanding claims - - - 207,465 - 207,465 207,465
+Salvage recoveries accrued - - - 4,075 - 4,075 4,075
+Cash 3.54 - 20.50 48,464 - 48,464 5,701 - 5,701 54,165
+Total assets of Window Takaful
+ Operations - OPF and PTF 600 104,897 105,497 195,096 - 195,096 300,594
+December 31, 2024 49,064 104,897 153,961 922,946 405,863 1,328,809 1,482,771
+
+FINANCIAL LIABILITIES
+Outstanding claims including IBNR - - - 490,710 - 490,710 490,710
+Insurance payables - - - 667,741 - 667,741 667,741
+Other creditors and accruals - - - 233,908 - 233,908 233,908
+Lease liabilities - - - 2,517 9,180 11,697 11,697
+Total liabilities of Window Takaful - - - - - - -
+ Operations - OPF and PTF - - - 101,319 218,451 319,770 319,770
+December 31, 2024 - - - 1,496,195 227,631 1,723,826 1,723,826
+
+OFF BALANCE SHEET ITEMS
+Capital commitments - - - 15,038 - 15,038 15,038
+December 31, 2024 - - - 15,038 - 15,038 15,038
+
+Interest risk sensitivity gap 49,064 104,897 153,961 (573,249) 178,232 (395,017) (241,055)
+
+
+ Fair value sensitivity analysis for fixed rate instruments
+
+ The Company does not account for any fixed rate financial assets and liabilities at fair value through
+ profit or loss. Therefore, a change in interest rate at the reporting date would not affect profit and
+ loss account.
+
+ Cash flow sensitivity analysis for variable rate instruments
+
+ The Company does not account for any variable rate financial assets and liabilities. Therefore, a
+ change in interest rate at the reporting date would not affect profit and loss account.
+
+43.4.2 Currency risk
+
+ Foreign currency risk is the risk that the fair value of future cash flows of a financial instrument will
+ fluctuate because of changes in foreign exchange rates. Foreign currency risk arises mainly where
+ receivables and payables exist due to transactions entered into are denominated in foreign
+ currencies. The Company, at present is not materially exposed to currency risk as majority of the
+ transactions are carried out in Pak Rupees.
+
+ Annual Report 2025 91
+----
+NOTES TO AND FORMING PARTS OF THE FINANCIAL STATEMENTS
+For the year ended December 31, 2025
+
+ All investments in collective investment scheme, listed equity and listed debt securities from the
+ provident fund have been made in accordance with the provisions of section 218 of Companies Act,
+ 2017 and the conditions specified thereunder.
+
+ Break-up of investments
+ Mutual Funds 128,875
+ Bank balance 1,025
+
+
+46 FAIR VALUE OF FINANCIAL INSTRUMENTS
+
+ IFRS 13 defines fair value as an exit price. Fair value is the price that would be received to sell an
+ asset or paid to transfer a liability in an orderly transaction between market participants at the
+ measurement date.
+
+ All assets and liabilities for which fair value is measured or disclosed in these financial statements
+ are categorized within the fair value hierarchy, described as follows, based on the lowest level input
+ that is significant to the fair value measurement as a whole:
+
+ Level 1: Quoted (unadjusted) market prices in active markets for identical assets or liabilities.
+
+ Level 2: Valuation techniques for which the lowest level input that is significant to the fair value
+ measurement is directly observable.
+
+ Level 3: Valuation techniques for which the lowest level input that is significant to the fair value
+ measurement is unobservable.
+
+ There had been no transfers between the fair value of hierarchy during the year.
+
+ Following are the assets which are either measured at fair value or for which fair value is only disclosed
+ and is different from their carrying value:
+
+
+ 2025
+ Fair Value Measurement
+ Level 1 Level 2 Level 3
+ --------- Rupees in '000 ---------
+
+ Available for sale investments
+ (measured at fair value)
+
+ Equity securities 1,036,420 1,483 -
+ Mutual fund units - 67,049 -
+ Investment property - 349,326
+ 1,036,420 417,858 -
+
+
+
+
+ Annual Report 2025 95
+----
+PREMIER INSURANCE LIMITED - WINDOW TAKAFUL OPERATIONS
+STATEMENT OF FINANCIAL POSITION
+As at December 31, 2025
+
+ Operator's Fund Participant's Takaful Fund
+ 2025 2024 2025 2024
+ASSETS Note ----------------------- Rupees in '000 -----------------------
+Investments
+ Mutual funds 6 - - 12,093 10,515
+ Term deposits 7 - - 600 600
+Qard-e-hasna contributed to PTF 8 99,903 99,903 - -
+Other receivables 9 804 450 85,128 52,241
+Receivable from PTF 10 54,618 44,848 - -
+Takaful / retakaful receivables 11 - - 111,491 85,172
+Retakaful recoveries against outstanding claims 19 - - 5,956 8,867
+Salvage recoveries accrued - - 461 7,110
+Deferred wakala expense 22 - - 57,064 40,127
+Deferred commission expense 23 17,340 10,384 - -
+Prepayments 12 - - 22,067 16,652
+Cash and bank 13 10,742 11,532 78,384 84,974
+
+TOTAL ASSETS 183,407 167,117 373,244 306,258
+
+FUNDS AND LIABILITIES
+
+Funds attributable to:
+
+Operator's Fund (OPF)
+Statutory fund 50,000 50,000 - -
+Accumulated losses (184,491) (141,883) - -
+Total Operator's Fund (134,491) (91,883) - -
+
+Participant's Takaful Fund (PTF)
+Ceded money - - 500 500
+Unrealized gain on available for sale investments - - 1,892 1,326
+Accumulated deficit - - (78,069) (60,234)
+Balance of Participant's Takaful Fund - - (75,677) (58,408)
+
+Qard-e-Hasna 99,903 99,903
+
+LIABILITIES
+PTF Underwriting provisions
+ Outstanding claims including IBNR 19 - - 74,589 65,211
+ Unearned contribution reserve 17 - - 163,039 114,619
+ Contribution deficiency reserve - - - 985
+ Reserve for Unearned retakaful rebate 18 - - 4,116 3,413
+ - - 241,744 184,228
+
+Unearned wakala fees 22 57,064 40,127 - -
+Takaful / retakaful payables - - 30,799 25,902
+Payable to OPF 14 - - 54,618 44,848
+Other creditors and accruals 15 260,834 218,873 21,857 9,785
+ 317,898 259,000 107,274 80,535
+TOTAL LIABILITIES 317,898 259,000 349,018 264,763
+TOTAL FUND AND LIABILITIES 183,407 167,117 373,244 306,258
+CONTINGENCIES AND COMMITMENTS 16
+
+The annexed notes from 1 to 39 form an integral part of these financial statements.
+
+
+
+Chairman Chief Executive Officer Director Director Chief Financial Officer
+
+ Annual Report 2025 103
+----
+PREMIER INSURANCE LIMITED - WINDOW TAKAFUL OPERATIONS
+ NOTES TO THE FINANCIAL STATEMENTS
+ For the year ended December 31, 2025
+
+ 2025
+ Operator's Fund Fail the SPPI Test Pass the SPPI Test
+ Fair Change in Carrying Cost less Change in
+ value unrealized Value impairment unrealized
+ gain or gain or (loss)
+ (loss) during during the
+ the year year
+ ------------------------------- (Rupees) -------------------------------
+
+
+ Financial assets - - - - -
+ Cash and bank - - 10,742 - -
+ TOTAL - - 10,742 - -
+
+
+
+ 2025
+ Participant's Takaful Fund Fail the SPPI Test Pass the SPPI Test
+ Fair Change in Carrying Cost less Change in
+ value unrealized Value impairment unrealized
+ gain or gain or (loss)
+ (loss) during during the
+ the year year
+ ------------------------------- (Rupees) -------------------------------
+
+ Financial assets
+ Investments
+ - Mutual funds - available for sale 9,733 2,361 - - -
+ - Term Deposits - - 600 - -
+ other receivables* - - 401 - -
+ Cash and bank 1,002 - 77,361 - -
+ TOTAL 10,735 2,361 78,362 - -
+
+
+
+ * The carrying amount of these financial assets measured applying IAS 39 are a reasonable approximation of
+ the fair values.
+
+ Carrying value of all other financial assets approximates to their fair values since these either
+ have short term maturity or are frequently repriced.
+
+
+
+
+112 Premier Insurance Limited - Window Takaful Operations
+----
+PREMIER INSURANCE LIMITED - WINDOW TAKAFUL OPERATIONS
+NOTES TO THE FINANCIAL STATEMENTS
+For the year ended December 31, 2025
+
+
+6. INVESTMENTS IN MUTUAL FUNDS - PTF
+
+ 2025 2024
+ Impairment / Carrying Impairment / Carrying
+ Cost provision for value Cost provision for value
+ the year the year
+
+ -------------------------------------- Rupees in '000 --------------------------------------
+
+ Available for sale
+ Mutual fund units 9,733 - 12,093 8,720 - 10,515
+ 9,733 - 12,093 8,720 - 10,515
+
+
+7. INVESTMENTS IN TERM DEPOSITS - PTF
+
+ 2025 2024
+ Impairment / Carrying Impairment / Carrying
+ Cost provision for value Cost provision for value
+ the year the year
+
+ Note -------------------------------------- Rupees in '000 --------------------------------------
+
+ Held to maturity
+ Term deposit receipt 7.1 600 - 600 600 - 600
+ 600 - 600 600 - 600
+
+
+
+ 7.1 This represents a term deposit placed within Meezan Bank Limited carrying profit at the
+ average rate of 9.61% per annum (2024: 11.93%) maturing on Mar 03, 2026.
+
+ 2025 2024
+ --------- Rupees in '000 ---------
+8. QARD-E-HASNA CONTRIBUTED TO PTF
+
+ As at January 01, 2025 99,903 93,903
+ Qard-e-Hasna contributed during the year - 6,000
+ As at December 31, 2025 99,903 99,903
+
+
+
+
+ Annual Report 2025 125
+----
+PREMIER INSURANCE LIMITED - WINDOW TAKAFUL OPERATIONS
+ NOTES TO THE FINANCIAL STATEMENTS
+ For the year ended December 31, 2025
+
+
+ 16. CONTINGENCIES AND COMMITMENTS
+
+ There were no contingencies and commitments as at reporting date December 31, 2025 (2024: Nil).
+
+ 2025 2024
+ --------- Rupees in '000 ---------
+ 17. NET CONTRIBUTION-PTF
+
+ Written gross contribution 338,421 233,620
+ Less: Wakala fee (101,512) (70,904)
+ Contribution net of Wakala fee 236,909 162,716
+ Add: Unearned contribution reserve opening 114,619 88,051
+ Less: Unearned contribution reserve closing (163,039) (114,619)
+ Contribution earned 188,489 136,148
+ Less: Retakaful contribution ceded 45,766 34,864
+ Add: Prepaid retakaful contribution opening 15,643 12,862
+ Less: Prepaid retakaful contribution closing (17,663) (15,643)
+ Retakaful expense 43,746 32,083
+ Net contribution 144,743 104,065
+
+
+
+ 2025 2024
+ --------- Rupees in '000 ---------
+ 18. RETAKAFUL REBATE - PTF
+
+ Rebate from re-takaful received 9,740 6,851
+ Add: Deferred rebate opening 3,413 2,484
+ Less: Deferred rebate closing (4,116) (3,413)
+ Retakaful rebate earned 9,037 5,922
+
+ 19. NET CLAIMS EXPENSE - PTF
+
+ Claims paid or payable 156,217 112,862
+ Less: Outstanding claims including IBNR opening (65,211) (54,901)
+ Add: Outstanding claims including IBNR closing 74,589 65,211
+ Claims expense 165,595 123,172
+
+ Less: Retakaful and other recoveries received 3,052 14,434
+ Less: Retakaful recoveries against outstanding claims - opening (8,867) (15,202)
+ Add: Retakaful recoveries against outstanding claims - closing 5,956 8,867
+ Retakaful and other recoveries revenue 141 8,099
+ Net claims expense 165,454 115,073
+
+
+
+
+128 Premier Insurance Limited - Window Takaful Operations
+----
+CATEGORIES OF SHAREHOLDING
+As at December 31, 2025
+
+
+
+
+ No. of No. of Percentage
+SNO. Shareholders Category Shareholder Shares
+
+1 Directors, Chief Executive Officer,
+ and their spouse and minor children 9 2,721,101 5.38
+
+2 Associated Companies, Undertakings
+ and related Parties 10 13,428,803 26.56
+
+3 NIT and ICP
+
+4 Banks, Development Financial Institutions,
+ Non Banking Financial Institutions 5 861,560 1.70
+
+5 Insurance Companies 2 289 0.00
+
+6 Modarabas and Mutual Funds 2 158 0.00
+
+7 Share holders holding 10% 1 9,266,031 18.32
+
+8 General Public :
+ a. local 2,061 29,528,248 58.40
+ b .Foreign - - -
+
+9 Others 42 4,024,946 7.96
+
+ Total (excluding : share holders holding 10%) 2,131 50,565,105 100
+
+
+
+
+ Annual Report 2025 145
+----
+CATEGORY DETAILS OF SHAREHOLDING
+ As at December 31, 2025
+
+ Directors, Chief Executive Officer, and their spouse and minor children
+
+ SNO. FOLIO NAME HOLDING
+ 1 03277-104904 SHARIK BASHIR 410,775
+ 2 03277-2772 SALMAN RAFI 137,567
+ 3 03277-48704 NADEEM MAQBOOL 478,724
+ 4 03277-48705 NAZIA MAQBOOL 202,251
+ 5 03277-9900 IMRAN MAQBOOL 489,278
+ 6 03525-4544 AHSAN BASHIR 394,411
+ 7 03525-5627 ASMA IMRAN MAQBOOL 153,299
+ 8 03525-72378 KHALID BASHIR 294,467
+ 9 03525-96446 BEGUM TANVEER KHALID BASHIR 160,329
+
+ TOTAL >> 2,721,101
+
+ Associated Companies, Undertakings and related Parties
+
+ 1 635 M/S.MUHAMMAD AMIN MUHAMMAD BASHIR LTD. 213
+ 2 02113-1292 MOHD AMIN MOHA BASHIR LTD 11,510
+ 3 02113-2720 EQUITY TEXTILES LIMITED 1,579,749
+ 4 03277-2582 JUBILEE SPINNING & WEAVING MILLS LIMITED 18,682
+ 5 03277-31027 CRESCENT FIBRES LTD 69,621
+ 6 03525-16675 CRESCENT COTTON MILLS LTD 303,384
+ 7 03525-48327 SURAJ COTTON MILLS LTD. 1,298,971
+ 8 03525-48328 SHAMS TEXTILE MILLS LIMITED 739,069
+ 9 03525-48329 CRESCENT POWERTEC LIMITED 9,266,031
+ 10 03525-8794 THE CRESCENT TEXTILE MILLS LTD 141,573
+
+ TOTAL >> 13,428,803
+
+ Banks, Development Financial Institutions, Non Banking Financial Institutions
+
+ 1 133 M/S. BIBOJEE INVESTMENT LIMITED. 12,526
+ 2 593 INDUSTRIAL DEVELOPMENT BANK LIMITED 791
+ 3 00083-36 IDBL (ICP UNIT) 97
+ 4 03277-7003 PAKISTAN INDUSTRIAL DEVELOPMENT CORP. 847,948
+ 5 03525-100145 ESCORTS INVESTMENT BANK LIMITED 198
+
+ TOTAL >> 861,560
+
+ Insurance Companies
+
+ 1 673 M/S.STATE LIFE INSURANCE CORPN.OF PAK. 172
+ 2 03277-8997 THE CRESCENT STAR INSURANCE CO.LTD. 117
+
+ TOTAL >> 289
+
+ Modarabas and Mutual Funds
+
+ 1 1501 M/S.FIRST INTERFUND MODARABA. 117
+ 2 1781 M/S.FIRST CONFIDENCE MODARABA. 41
+
+ TOTAL >> 158
+
+
+
+146 Premier Insurance Limited - Window Takaful Operations

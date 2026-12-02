@@ -1,0 +1,833 @@
+Label: N31-005
+Company: Atlas Battery Limited
+Report year (YEAR): 2025
+
+Pattern of Shareholding
+ AS AT JUNE 30, 2025
+ NO. OF HAVING SHARES SHARES PERCENTAGE
+ SHAREHOLDERS FROM TO HELD
+  1 100  0.15%
+  101 500  0.82%
+ 421 501 1,000 326,441 0.93%
+  1,001 5,000  
+  5,001 10,000  1.93%
+ 32 10,001 15,000 388,666 1.11%
+ 15 15,001 20,000 260,446 
+ 12 20,001 25,000  
+ 8 25,001 30,000 226,628 0.65%
+ 4 30,001 35,000 128,992 
+ 6 35,001 40,000 233,189 
+ 1 40,001 45,000 43,813 0.13%
+ 1 55,001 60,000  
+ 5 60,001 65,000 315,562 0.90%
+ 1  80,000  0.22%
+ 1 85,001 90,000  0.25%
+ 1 95,001 100,000 100,000 0.29%
+ 3 100,001 105,000  
+ 1 125,001 130,000 125,192 0.36%
+ 1 140,001 145,000 142,500 0.41%
+ 1 160,001 165,000 163,518 
+ 1 195,001 200,000  0.56%
+ 2 215,001 220,000  1.24%
+ 1    
+ 1 610,001 615,000 610,632 
+ 1 640,001 645,000  1.84%
+ 1 655,001 660,000 655,1 1 1 
+ 1    2.11%
+ 1 5,250,001 5,255,000 5,252,516 15.00%
+ 1 20,610,001 20,615,000 20,611,466 58.86%
+ 3,944  100.00%
+
+ The slabs representing nil holding have been omitted.
+
+ Categories of Shareholders Number of Number of Percentage
+ Shareholders Shares held
+
+ 'LUHFWRUV&KLHI([HFXWLYHDQGWKHLUVSRXVHDQGPLQRUFKLOGUHQ  1,443 0.00%
+ Associated companies, undertakings & related parties (Note 1) 4  
+ NIT and ICP 5  0.01%
+ Modarabas and Mutual Funds 2 4,494 0.01%
+ Banks, DFIs & NBFCs 1 4,543 0.01%
+ Insurance Companies 6  1.12%
+ General Public
+ Local 3,882  
+ Foreign - - -
+ Others:
+ Joint Stock Companies 32  2.60%
+ Hamid Adamjee Trust 1 1,000 0.00%
+ Trustees Al-Bader Welfare Trust 1  0.02%
+ Trustee of Iftikhar Shirazi Family Trust 1 1 0.00%
+ Trustee Aloo & Minocher Dinshaw Charitable Trust 1 3,500 0.01%
+ 7UXVWHH*XO$KPHG7H[WLOH0LOOV/WG(033URYLGHQW)XQG 1 1,800 0.01%
+ 3,944  100.00%
+ Note:
+ 1. Following shareholders are shown under Associated Companies category:
+ Atlas Foundation  1.84%
+ Atlas Insurance Limited 610,632 
+ GS Yuasa International Limited - Japan 5,252,516 15.00%
+ Shirazi Investments (Private) Limited 20,611,466 58.86%
+  
+
+
+
+Annual Report 2025 | 30
+----
+Pattern of Shareholding
+AS AT JUNE 30, 2025
+Information required under the Code of Corporate Governance
+
+Categories of Shareholders Number of Number of Percentage of
+ Shareholders Shares held Shares held
+
+Directors, Chief Executive and their spouse and minor children
+
+Mr. Aamir H. Shirazi 1 1 -
+Mr. Ali H. Shirazi 1 1 -
+Mr. Bashir Makki 1 1 -
+Mr. Fahd Kamal Chinoy 1  -
+Ms. Mehreen Amin 1 1 -
+Mr. Sanaullah Qureshi 1 1 -
+Mr. Toru Furuya 1 1 -
+  1,443 0.00%
+
+Associated Companies, Undertakings and Related Parties
+
+Atlas Foundation 1  1.84%
+Atlas Insurance Limited 1 610,632 
+GS Yuasa International Limited - Japan 1 5,252,516 15.00%
+Shirazi Investments (Private) Limited 1 20,611,466 58.86%
+ 4  
+
+NIT and ICP
+
+Investment Corporation of Pakistan 4 3,080 0.01%
+,'%/ ,&38QLW 1 295 -
+ 5  0.01%
+
+Banks, Development Finance Institutions,
+ Non-Banking Finance Companies,
+ Insurance Companies and Modarabas   1.13%
+
+Mutual Funds 2 4,494 0.01%
+
+General Public 3,882  
+
+Others  923,300 2.64%
+
+ 3,944  100.00%
+
+Shareholders holding 10% or more voting interest
+
+GS Yuasa International Limited - Japan 1 5,252,516 15.00%
+Shirazi Investments (Private) Limited 1 20,611,466 58.86%
+
+
+
+
+ Annual Report 2025 | 31
+----
+Statement of Financial Position
+AS AT JUNE 30, 2025
+ 2025 2024
+ Note ----- Rupees in ‘000 -----
+EQUITY AND LIABILITIES
+
+Share capital and reserves
+
+Authorised capital
+150,000,000 (2024: 150,000,000) ordinary
+ shares of Rs.10 each 1,500,000 1,500,000
+Issued, subscribed and paid-up capital 19  
+
+Revenue reserves
+ General reserve  
+ 8QDSSURSULDWHGSUR²WV 1,664,064 2,281,911
+  
+Capital reserve
+ Surplus on revaluation of leasehold land 20 849,586 849,586
+Total equity  
+
+Liabilities
+
+Non-current liabilities
+
+Lease liabilities 21 482,930 600,934
+Long term borrowings 22  
+Deferred income - government grant 23  
+6WDIIUHWLUHPHQWEHQH²WV 24  
+'HIHUUHGWD[DWLRQ 25 161,818 
+ 2,082,109 1,543,166
+Current liabilities
+
+Trade and other payables 26 3,526,232 
+6DOHVWD[SD\DEOHQHW  -
+Accrued mark-up   
+Current portion of lease liabilities 21  55,025
+Current maturity of long term borrowings 22  
+Current portion of deferred income - government grant 23 4,869 5,650
+Short term borrowings 28 4,489,053 9,168,203
+8QFODLPHGGLYLGHQG  
+  13,255,941
+
+Total liabilities  
+
+Contingencies and commitments 29
+
+Total equity and liabilities 18,908,846 
+
+7KHDQQH[HGQRWHVWRIRUPDQLQWHJUDOSDUWRIWKHVH²QDQFLDOVWDWHPHQWV
+
+
+
+
+ Aamir H. Shirazi Ali H. Shirazi Muhammad Shoaib
+ Chairman President / Chief Executive *OPLM-PUHUJPHS6ѝJLY
+
+ Annual Report 2025 | 141
+----
+2025 2024
+ --- Rupees in ‘000 --- --- Rupees in ‘000 ---
+ Vendor Name Cost Net Book Value Cost Net Book Value
+
+ A.R Enterprises  693 2,064 841
+ Al Huda Plastics 1,409  3,406 962
+ Diwan Plastic Industries - -  4,604
+ Industrial Technical Services 5,151 2,643  2,382
+ Malta Auto Industries (Private) Limited - -  4,413
+ Precision Polymers (Private) Limited  42,040  36,026
+ Polymer Engineering Products - - 26,829 
+ N H Enterprises - - 691 155
+ Nobel Enterprises 140 38 140 42
+ QZ Plastics  8,546 - -
+ Atlas Engineering (Private) Limited - a
+ related party 155,982   113,815
+ 265,096 168,594 281,699 
+
+6.7 7KHGHWDLOVRIRSHUDWLQJ²[HGDVVHWVGLVSRVHGGXULQJWKH\HDUDUHDVIROORZV
+
+ Accumulated Net book Sale (Loss) /
+ Particular of assets Cost Mode of disposal Particulars of buyers
+ depreciation value proceeds gain
+ ----------------------- Rupees in '000 -----------------------
+ Assets having net book
+ value exceeding
+ Rs.500,000 each
+ Plant and machinery
+ 4,681  2,002  (31)
+ 3,151 1,938 1,213 1,194 (19)
+   682 81 (601) Negotiation M/s. Malik Traders, S.I.T.E. Karachi.
+ 1,416  589  (519)
+   592 45  
+ 3,150 2,319 831 2,345 1,514 Negotiation Mr. Sher Khan, S.I.T.E. Karachi.
+ 15,530 9,621 5,909  (203)
+ )XUQLWXUHDQG²[WXUHV  158 551 809 258 Negotiation M/s. Star Entnrerprises, S.I.T.E. Karachi.
+
+
+ Vehicles
+ 1,501 455 1,046 4,136 3,090 Negotiation 0U8VPDQ6KDKLG+%6HFWRU%1RUWK
+ Karachi.
+ 4,915 1,364 3,551 3,551 - Company Policy 0V0XGDVVDUD+DVDQ([HPSOR\HH
+ 4,084 804 3,280 3,280 - Company Policy 0U1DYHHG=DPDQ([HPSOR\HH
+ 4,084 1,082 3,002 3,002 - Company Policy 0V$\HVKD,TEDO([HPSOR\HH
+ 3,459 1,924 1,535 1,535 - Company Policy 0U0XKDPPDG6DTLE.KDQ([HPSOR\HH
+ 3,382 2,066 1,316 1,316 - Company Policy Mr. Sami Ahmed, Key Management Personnel
+ 3,024 994 2,030 2,030 - Company Policy Mr. Irfan Ahmed Khatri, Employee
+ 3,024 994 2,030 2,030 - Company Policy Mr. Iftikhar Hasan Faridy, Employee
+ 2,612  1,849 1,849 - Company Policy 0U0XKDPPDG0DNNL6DMLG([HPSOR\HH
+ 2,563 1,545 1,018 1,018 - Company Policy Mr. Furqan Rasheed, Employee
+ 2,498    - Company Policy 0U0XKDPPDG$ULI([HPSOR\HH
+  624 1,352 1,352 - Company Policy Mr. Muhammad Shahid, Employee
+  1,050 695 695 - Company Policy 0U$ULI0HKPRRG([HPSOR\HH
+ 1,655 813 842 842 - Company Policy 0U)DUD]$KPHG.KDQ([HPSOR\HH
+ 1,398 833 565 565 - Company Policy Mr. Syed Faraz Haider Rizvi, Employee
+ 1,398 854 544 544 - Company Policy Mr. Shehzaib Ghalib, Employee
+ 1,395  693 693 - Company Policy Mr. Ammar Bin Khizer, Employee
+ 1,335 619   - Company Policy 0U<DVLU7DX²T(PSOR\HH
+ 1,335 681 654 654 - Company Policy 0U6\HG1XPDLU$OL([HPSOR\HH
+  19,838  30,635 3,090
+
+
+ Various assets having
+ net book value upto
+ Rs.500,000 each 26,052 15,042 11,010 10,512 (498)
+ 2025  44,659 45,015  
+ 2024 65,365 28,695  36,461 (209)
+
+
+
+
+ Annual Report 2025 | 157
+----
+2025 2024
+ 6.8 Capital work-in-progress Note --- Rupees in ‘000 ---
+ Building on leasehold land 2,989 -
+ Plant and machinery 23,564 16,516
+ )XUQLWXUHDQG²[WXUHV - 
+ Air conditioners  410
+ Vehicles  2,169
+ Intangible asset - 609
+ 6.8.1  23,880
+
+ 6.8.1 Movement in capital work-in-progress
+ Balance at beginning of the year 23,880 
+ Additions during the year  48,900
+ 7UDQVIHUUHGWRRSHUDWLQJ²[HGDVVHWV    
+ Balance at end of the year 6.8.2  23,880
+
+ 6.8.2 Includes advance payments to related parties amounting to Rs.268 thousand (2024: Rs.2,169 thousand)
+ to Atlas Honda Limited and Rs.6,349 (2024: Rs.Nil) to Honda Atlas Cars (Pakistan) Limited for purchase
+ of vehicles.
+ 2025 2024
+ 6.9 Right of use assets Note --- Rupees in ‘000 ---
+
+ Balance at beginning of the year 482,539 
+ Addition during the year - 55,168
+ $GMXVWPHQWGXHWROHDVHPRGL²FDWLRQ 21.1 (14,692) 150,909
+ Depreciation charged during the year 6.9.1   (101,355)
+ Net book value at end of the year  482,539
+
+ 6.9.1 'HSUHFLDWLRQH[SHQVHUHODWLQJWRULJKWRIXVHDVVHWRI5VWKRXVDQGKDVEHHQFKDUJHGLQ«&RVWRI
+ VDOHV¬5VWKRXVDQGLQ«'LVWULEXWLRQFRVW¬DQG5VWKRXVDQGLQ«$GPLQLVWUDWLYHH[SHQVHV¬
+
+ 7. INTANGIBLE ASSETS ERP
+ Software
+ implementation Total
+ licenses
+ cost
+ ----------- Rupees in ‘000 -----------
+ At July 1, 2023
+ Cost 32,505  39,905
+ Accumulated amortisation      
+ Net book value  - 
+ Year ended June 30, 2024
+ Opening net book value  - 
+ Additions 1,835 - 1,835
+ Amortisation charge (2,520) - (2,520)
+ Closing net book value  - 
+ At June 30, 2024
+ Cost 34,340  
+ Accumulated amortisation (32,283)   (39,683)
+ Net book value  - 
+ Year ended June 30, 2025
+ Opening net book value  - 
+ Amortisation charge (1,325) - (1,325)
+ Closing net book value  - 
+ At June 30, 2025
+ Cost 34,340  
+ Accumulated amortisation (33,608)   (41,008)
+ Net book value  - 
+ Amortisation rate (% per annum) 50 50
+
+
+
+
+Annual Report 2025 | 158
+----
+7.1 Intangible assets as at June 30, 2025 include items having an aggregate cost of Rs.39,903 thousand
+ (2024: Rs.39,014 thousand) that have been fully amortised and still in use of the Company.
+
+ 2025 2024
+7.2 Amortisation charge has been allocated as follows: Note --- Rupees in ‘000 ---
+
+ Cost of sales 31  60
+ $GPLQLVWUDWLYHH[SHQVHV 33 595 2,460
+ 1,325 2,520
+
+8. INVESTMENTS
+
+ Available for sale -8QTXRWHG
+ Arabian Sea Country Club Limited
+ 100,000 ordinary shares of Rs.10 each - cost 1,000 1,000
+ Less: impairment in the value of investment 1,000 1,000
+ - -
+
+9. LONG TERM LOANS
+
+ Considered good - secured
+ Related parties - key management personnel 1,681 4,019
+ Loans to employees - others  5,824
+ 9.1 11,156 9,843
+ Recoverable within one year -
+ Key management personnel (1,681) (2,638)
+ Others   (3,442)
+ 14   (6,080)
+  
+
+9.1 7KHVH UHSUHVHQW LQWHUHVWIUHH ORDQV WR H[HFXWLYHV DQG RWKHU HPSOR\HHV DV SHU WHUPV RI HPSOR\PHQW
+ 7KHVHORDQVDUHSURYLGHGIRUWKHSXUFKDVHRIPRWRUF\FOHVDQGRWKHUVSHFL²HGUHDVRQV/RDQVDJJUHJDWLQJ
+ Rs.3,393 thousand (2024: Rs.2,133 thousand) are provided for the purchase of motorcycles and are
+ UHFRYHUDEOHLQPRQWKO\LQVWDOPHQWVRYHUDSHULRGRIIRUW\HLJKWPRQWKVIRUPDQDJHPHQWVWDIIDQG²IW\
+ four months for non-management staff. Other loans are recoverable over a period of twelve to twenty
+ four months. These loans are secured by the registration of motorcycles in the name of the Company and
+ HPSOR\HHV¬YHVWHGUHWLUHPHQWEHQH²WV
+
+9.2 7KHPD[LPXPDPRXQWRXWVWDQGLQJDWWKHHQGRIDQ\PRQWKGXULQJWKH\HDUHQGHG-XQHIURP
+ key management personnel (related party) aggregated to Rs.4,460 thousand (2024: Rs.4,469 thousand).
+
+9.3 7KHFDUU\LQJYDOXHVRIWKHVHORDQVDUHQHLWKHUSDVWGXHQRULPSDLUHG7KHFUHGLWTXDOLW\RIWKHVH²QDQFLDO
+ assets can be assessed with reference to no default in recent history.
+
+10. LONG TERM DEPOSITS 2025 2024
+ --- Rupees in ‘000 ---
+ Considered good - unsecured and interest-free
+ Security deposits for:
+ - utilities 24,094 4,019
+ - rent agreements  
+ - others 14,012 14,012
+  29,838
+
+
+
+
+ Annual Report 2025 | 159
+----
+2025 2024
+ 11. STORES, SPARES AND LOOSE TOOLS Note --- Rupees in ‘000 ---
+
+ Maintenance spares
+ - in hand 266,505 208,882
+ - in transit 15,593 16,955
+ Consumables stores 410,488 341,409
+ Loose tools 2,263 1,245
+ 694,849 568,491
+
+ 12. STOCK-IN-TRADE
+
+ Raw materials and components:
+ - in hand 2,665,944 
+ - with third parties 12.1  102,080
+ 3,163,102 
+ Work-in-process  2,400,998
+ Finished goods 2,131,048 2,453,246
+ Items in transit  84,102
+  11,909,129
+
+ 12.1 ,QFOXGHV UDZ PDWHULDOV DPRXQWLQJ WR 5V WKRXVDQG  5V WKRXVDQG  DQG ZRUNLQSURFHVV
+ amounting to Rs.5,020 thousand (2024: Rs.3,913 thousand) held with Atlas Engineering (Private) Limited
+ - a related party.
+
+ 12.2 6WRFNLQWUDGHDQGWUDGHGHEWVXSWRDPD[LPXPDPRXQWRI5VWKRXVDQG 5V
+ thousand) are under hypothecation of commercial banks as security for short term borrowings (note 28).
+
+ 13. TRADE DEBTS - 8QVHFXUHG 2025 2024
+ Note ---- Rupees in ‘000 ----
+
+ Considered good
+ Honda Atlas Cars (Pakistan) Limited - a related party 10,264 
+ Others  3,061,933
+  
+ Considered doubtful
+ Others 53,809 50,692
+ 2,661,321 
+ 3URYLVLRQIRUH[SHFWHGFUHGLWORVV 13.1 (53,809) (50,692)
+  
+
+ 13.1 Provision for expected credit loss
+
+ Balance at beginning of the year 50,692 31,295
+ 3URYLVLRQIRUH[SHFWHGFUHGLWORVV  
+ Balance at end of the year 53,809 50,692
+
+ 13.2 The ageing of trade debts at Related parties Others
+ June 30, is as follows: 2025 2024 2025 2024
+ ----------------- Rupees in ‘000 -----------------
+
+ Less than 30 days 10,264  1,923,400 2,460,529
+ 31 - 180 days -  692,196 599,639
+ 181 days to 365 days - - 1,899 29,323
+ Over one year - - 33,562 23,134
+ 10,264   3,112,625
+ 3URYLVLRQIRUH[SHFWHGFUHGLWORVV - - (53,809) (50,692)
+ 10,264   3,061,933
+
+ 13.3 Trade debts which are past due beyond one year have been impaired and fully provided for.
+
+
+
+Annual Report 2025 | 160
+----
+13.4 7KHPD[LPXPDJJUHJDWHDPRXQWRIWUDGHUHFHLYDEOHIURPUHODWHGSDUWLHVDWWKHHQGRIDQ\PRQWKGXULQJ
+ the year was Rs.464,331 thousand (2024: Rs.211,292 thousand).
+
+14. LOANS AND ADVANCES 2025 2024
+ Note ---- Rupees in ‘000 ----
+
+ Considered good and interest-free
+ Secured
+ Current portion of long term loans to employees 9  6,080
+ Unsecured
+ /RDQVWRVWDIIRWKHUWKDQH[HFXWLYHV 14.1 318 243
+ $GYDQFHVWRVWDIIIRUH[SHQVHV 510 2,839
+ Advances to suppliers, contractors and others 14.2  13,284
+ 15,031 22,446
+
+14.1 These represent interest-free welfare loans and salary advance provided to employees in accordance
+ with the Company’s policy and have maturities upto ten months.
+
+14.2 As at June 30, 2025, no advance were due from related parties. (2024: Rs.160 thousand paid to Atlas
+ Honda Limited - a related party against purchase of motorcycle for employee).
+
+15. DEPOSITS AND PREPAYMENTS 2025 2024
+ Note ---- Rupees in ‘000 ----
+
+ Considered good and unsecured
+ Deposits - interest-free  
+ Margins against letter of credit  
+ Prepayments 15.1 12,268 14,520
+ 30,931 
+
+15.1 ,QFOXGHVSUHSD\PHQWVRI5VWKRXVDQG 5V1LO WR6KLUD]L7UDGLQJ&RPSDQ\ 3ULYDWH /LPLWHG
+ DQG5V1LO 5VWKRXVDQG WR,QWHJUDWLRQ;SHUWVUHODWHGSDUWLHV
+
+16. INVESTMENTS DWIDLUYDOXHWKURXJKSUR²WRUORVV
+
+ 2025 2024 2025 2024
+ -- Number of units -- ---- Rupees in ‘000 ----
+
+ 5,991,033  HBL Money Market Fund 620,685 390,023
+
+16.1 7KHVHXQLWVDUHXQGHUOLHQRIDFRPPHUFLDOEDQNDJDLQVWJXDUDQWHHVDJJUHJDWLQJ5VWKRXVDQG
+ 5VWKRXVDQG LVVXHGLQIDYRXURI6XL6RXWKHUQ*DV&R/WG([FLVH 7D[DWLRQ'HSDUWPHQW
+ Government of Sindh, K-Electric Ltd. and Controller of Military Accounts (Defence Purchase) on behalf
+ of the Company.
+
+17. 7KLVUHSUHVHQWVVDOHVWD[SDLGXQGHUSURWHVW
+
+18. BANK BALANCES 2025 2024
+ Note ---- Rupees in ‘000 ----
+
+ Balances with banks on:
+ current accounts
+ ^LQFOXGLQJ86 86 ` 151,203 106,949
+ saving accounts 4 3
+ Cheques-in-hand 18.2  1,084,640
+ 1,028,210 1,191,592
+
+18.1 Saving deposit accounts carry mark-up upto 9.5% per annum.
+
+18.2 5HSUHVHQWVEDQNLQJLQVWUXPHQWVUHFHLYHGE\WKH&RPSDQ\IURPGHDOHUVDWUHJLRQDORI²FHVLQUHVSHFWRI
+ sales but not deposited in the Company’s bank accounts till reporting date.
+
+
+
+ Annual Report 2025 | 161
+----
+Management Non-management Total
+ 2025 2024 2025 2024 2025 2024
+24.1.4 Balance sheet reconciliation ------------------------------ Rupees in '000 ------------------------------
+
+ 3UHVHQWYDOXHRIGH²QHGEHQH²WREOLJDWLRQ
+ at June 30 - note 24.1.5 344,112 258,350  2,212 346,091 260,562
+ Fair value of plan assets at
+ June 30 - note 24.1.6 (304,632) (180,553) - - (304,632) (180,553)
+ Receivable from related parties
+ in respect of transferees     - -    
+ Liability at end of the year    2,212  
+ 3D\DEOHZLWKLQQH[WWZHOYHPRQWKV     - -    
+ - -  2,212  2,212
+
+24.1.5 Movement in the present value of
+ GH²QHGEHQH²WREOLJDWLRQ
+
+ Balance at beginning of the year 258,350 144,544 2,212 2,261 260,562 146,805
+ %HQH²WVSDLG       (403) (15,806) (11,350)
+ Current service cost  10,149  153  10,302
+ Past service cost - 84,031 - - - 84,031
+ Interest cost 38,103  293 351 38,396 23,608
+ Re-measurements on obligation 45,568   (150) 45,638 
+ Recognised in respect of transfers (233)  - - (233) 
+ Balance at end of the year 344,112 258,350  2,212 346,091 260,562
+
+24.1.6 Movement in the fair value of plan assets
+
+ Balance at beginning of the year 180,553 124,489 - - 180,553 124,489
+ Contributions   - -  
+ %HQH²WVSDLG     - -    
+ Interest income  20,342 - -  20,342
+ Re-measurements   - -  
+ Amount transferred from other
+ group companies 811 409 - - 811 409
+ Balance at end of the year 304,632 180,553 - - 304,632 180,553
+
+24.1.7 Expense recognised in statement
+ RISUR²WRUORVV
+
+ Current service cost  10,149  153  10,302
+ Past service cost - 84,031 - - - 84,031
+ Net interest cost 10,593 2,915 293 351 10,886 3,266
+   430 504 28,420 
+
+24.1.8 Re-measurements recognised in
+ other comprehensive income
+
+ Loss arising from change in
+ ²QDQFLDODVVXPSWLRQV  3,086 10   3,113
+ ([SHULHQFHORVV JDLQ 8,500 3,521 60   8,560 3,344
+ Gain on re-measurement of plan assets     - -    
+ Net re-measurements  (21,081)  (150) 10,821 (21,231)
+
+
+
+
+ Annual Report 2025 | 165
+----
+Management Non-management Total
+ 2025 2024 2025 2024 2025 2024
+ 24.1.9 Net liability recognised ------------------------------ Rupees in '000 ------------------------------
+
+ Balance at beginning of the year   2,212 2,261  20,833
+ Charge for the year   430 504 28,420 
+ Contributions made during the year       (403)    
+ Re-measurements recognised in
+ other comprehensive income  (21,081)  (150) 10,821 (21,231)
+ Recognised liability as at June 30    2,212  
+ 3D\DEOHZLWKLQQH[WWZHOYHPRQWKV     - -    
+ - -  2,212  2,212
+
+ 24.1.10 Plan assets comprise of:
+
+ Debt securities  11,411 - -  11,411
+ Equity instrument - mutual funds units 299,890 169,044 - - 299,890 169,044
+ Cash and cash equivalent 3,525 98 - - 3,525 98
+ 304,632 180,553 - - 304,632 180,553
+
+ Management Non-management
+ 2025 2024 2025 2024
+ 24.1.11 Actuarial assumptions used ------------- % per annum -------------
+
+ Discount rate at June 30    
+ ([SHFWHGUDWHRILQFUHDVHLQIXWXUHVDODULHV ²UVW\HDU  16.00% 13.00% 16.00%
+ - long term    
+ Demographic assumptions
+ - Mortality rates (for death in service) SLIC SLIC SLIC SLIC
+ (2001-05)-1 (2001-05)-1 (2001-05)-1 (2001-05)-1
+ - Rates of employee turnover Moderate Moderate Light Light
+
+ 24.1.12 Sensitivity analysis for actuarial assumptions
+
+ 7KHVHQVLWLYLW\RIWKHGH²QHGEHQH²WREOLJDWLRQWRFKDQJHVLQSULQFLSDODVVXPSWLRQVLV
+
+ ,PSDFWRQGH²QHGEHQH²WREOLJDWLRQ
+ Change in Increase in Decrease in
+ assumptions assumption assumption
+ ---- Rupees in ‘000 ----
+
+ Discount rate 1.00% (26,012) 
+ Increase in future salaries 1.00%   
+ Withdrawal rates : light / moderate 
+ Withdrawal rates : heavy (2,063)
+
+ The sensitivity analysis is based on a change in an assumption while holding all other assumptions
+ constant. In practice, this is unlikely to occur, and change in some of the assumptions may be correlated.
+ :KHQ FDOFXODWLQJ WKH VHQVLWLYLW\ RI WKH GH²QHG EHQH²W REOLJDWLRQ WR VLJQL²FDQW DFWXDULDO DVVXPSWLRQV
+ WKHVDPHPHWKRG SUHVHQWYDOXHRIGH²QHGEHQH²WREOLJDWLRQFDOFXODWHGZLWKWKHSURMHFWHGXQLWFUHGLW
+ method at the end of reporting period) has been applied as when calculating the gratuity liability
+ UHFRJQL]HGZLWKLQWKHVWDWHPHQWRI²QDQFLDOSRVLWLRQ
+
+ The method and types of assumptions used in preparing the sensitivity analysis did not change compared
+ to the previous period.
+
+ 24.1.13 7KHH[SHFWHGUHWXUQRQSODQDVVHWVZDVGHWHUPLQHGE\FRQVLGHULQJWKHH[SHFWHGUHWXUQVDYDLODEOHRQWKH
+ DVVHWVXQGHUO\LQJWKHFXUUHQWLQYHVWPHQWSROLF\([SHFWHG\LHOGVRQ²[HGLQWHUHVWLQYHVWPHQWVDUHEDVHG
+ on gross redemption yields as at the reporting date.
+
+
+
+Annual Report 2025 | 166
+----
+37.3 5HFRQFLOLDWLRQRIFXUUHQWWD[FKDUJHGDVSHUWD[ODZVIRUWKH\HDUZLWKFXUUHQWWD[UHFRJQL]HGLQWKHSUR²W
+ and loss account, is as follows:
+
+ 2025 2024
+ ---- Rupees in ‘000 ----
+
+ &XUUHQWWD[OLDELOLW\IRUWKH\HDUDVSHUDSSOLFDEOHWD[ODZV 515,252 903,449
+ 3RUWLRQRIFXUUHQWWD[OLDELOLW\DVSHUWD[ODZVUHSUHVHQWLQJ
+ LQFRPHWD[XQGHU,$6   (888,320)
+ 3RUWLRQRIFXUUHQWWD[FRPSXWHGDVSHUWD[ODZVUHSUHVHQWLQJ
+ OHY\LQWHUPVRIUHTXLUHPHQWVRI,)5,&,$6   (15,129)
+ - -
+
+ 37.4 5HODWLRQVKLSEHWZHHQOHYLHVFXUUHQWWD[FKDUJHDQGDFFRXQWLQJSUR²WIRUWKH\HDULVDVIROORZV
+
+ 2025 2024
+ ---- Rupees in ‘000 ----
+
+ 3UR²WEHIRUHLQFRPHDQG²QDOWD[HV 625,292 
+ 7D[DWWKHDSSOLFDEOHUDWHRI 181,335 
+ 7D[HIIHFWRI
+ H[SHQVHVQRWGHGXFWLEOHIRUWD[SXUSRVHV 1,032,344 1,062,969
+ H[SHQVHVGHGXFWLEOHIRUWD[SXUSRVHVEXW
+ QRWWDNHQWRSUR²WDQGORVVDFFRXQW (1,022,095) (992,901)
+ LQFRPHQRWVXEMHFWWRWD[LQFRPHVXEMHFW
+ WR²QDOWD[UHJLPHWD[FUHGLWV (13,458)  
+ 0LQLPXPWD[GLIIHUHQWLDO  -
+ 6XSHUWD[RQKLJKHDUQLQJSHUVRQV 65,428 
+ Tax charge 515,252 903,449
+
+ 38. EARNINGS PER SHARE 2025 2024
+ ---- Rupees in ‘000 ----
+ 38.1 Basic earnings per share
+
+ 1HWSUR²WIRUWKH\HDU 91,205 1,343,649
+
+ -- Number of shares --
+
+ Weighted average ordinary shares in issue  
+
+ --------- Rupees ---------
+
+ Earnings per share 2.60 
+
+ 38.2 Diluted earnings per share
+
+ 1R ²JXUHV IRU GLOXWHG HDUQLQJV SHU VKDUH KDV EHHQ SUHVHQWHG DV WKH &RPSDQ\ KDV QRW LVVXHG DQ\
+ LQVWUXPHQWVFDUU\LQJRSWLRQVZKLFKZRXOGKDYHDQLPSDFWRQHDUQLQJVSHUVKDUHZKHQH[HUFLVHG
+
+ 39. TRANSACTIONS WITH RELATED PARTIES
+
+ Related parties comprise of the Holding Company, Associated Companies, directors of the Company,
+ FRPSDQLHVLQZKLFKGLUHFWRUVDUHLQWHUHVWHGNH\PDQDJHPHQWSHUVRQQHOSRVWHPSOR\PHQWEHQH²WSODQV
+ and close members of the families of the directors and key management personnel. The Company in
+ the normal course of business carries out transactions with various related parties at mutually agreed
+ terms and conditions. Detail of related parties (with whom the Company has transacted) along with
+ relationship and transactions with related parties, other than those which have been disclosed elsewhere
+ LQWKHVH²QDQFLDOVWDWHPHQWVDUHDVIROORZV
+
+
+
+
+Annual Report 2025 | 178
+----
+2025 2024
+ 39.2 Transactions with related parties --- Rupees in ‘000 ---
+
+ The Holding Company
+ Lease rentals paid 126,955 
+ Service charges paid 39,656 30,505
+ Dividend paid 412,229 206,115
+ 3XUFKDVHRIRSHUDWLQJ²[HGDVVHWV  943
+ 5HLPEXUVHPHQWRIH[SHQVHV 139 -
+ Associated companies
+ Sales of:
+ - goods  2,009,628
+ RSHUDWLQJ²[HGDVVHWV - 5,039
+ Purchases of:
+ - goods  6,808,015
+ RSHUDWLQJ²[HGDVVHWV 282,292 
+ - intangible asset - 
+ - consumables / services 55,832 
+ Lease rental paid 3,028 
+ 5HLPEXUVHPHQWRIH[SHQVHV 2,341 4,614
+ ([SHQVHVFKDUJHG 41 918
+ Insurance premium 423,139 
+ Insurance claims  
+ Dividend paid 130,138 286,931
+ Royalty and technical fee 403,555 449,833
+ Contribution to pension funds  25,356
+ Donation paid  61,981
+
+ Other related parties
+ Contributions paid to:
+ - gratuity funds  
+ - provident fund 6,895 6,559
+ 6DODULHVDQGRWKHUVKRUWWHUPHPSOR\PHQWEHQH²WV
+ to key management personnel 192,422 
+ 6DOHRIRSHUDWLQJ²[HGDVVHWXQGHU&RPSDQ\SROLF\ 1,316 5,318
+
+ The related party status of outstanding balances as at June 30, 2025 is included in ‘Capital work-in-
+ progress - note 6.8.2’, ‘Long term loans - note 9’, ‘Stock-in-trade - note 12.1 and 12.2’, ‘Trade debts - note
+ ¬«/RDQVDQGDGYDQFHVQRWH¬«GHSRVLWVDQGSUHSD\PHQWVQRWH¬«VWDIIUHWLUHPHQWEHQH²WV
+ - note 24.2.1’ and ‘Trade and other payables - note 26.1, note 26.2 and note 26.4’ respectively. These are
+ settled in ordinary course of business.
+
+ 40. REMUNERATION OF CHIEF EXECUTIVE, DIRECTORS AND EXECUTIVES
+
+ 7KHDJJUHJDWHDPRXQWVFKDUJHGGXULQJWKH\HDULQUHVSHFWRIUHPXQHUDWLRQLQFOXGLQJFHUWDLQEHQH²WV
+ WRWKH&KLHI([HFXWLYH'LUHFWRUVDQG([HFXWLYHVRIWKH&RPSDQ\DUHDVIROORZV
+
+ ----------- Directors -----------
+ Executives
+ Chief Executive Others
+ 2025 2024 2025 2024 2025 2024
+ ---------------------------- Rupees in '000 ----------------------------
+
+ Managerial remuneration  31,059 - -  140,904
+ House rent and utilities 26,435  - - 120,630 98,633
+ Bonus  15,400 - - 48,903 
+ 5HWLUHPHQWEHQH²WV 4,154 3,416 - -  
+ Medical and others 1,030 1,348 - - 8,140 8,030
+ 80,084  - -  332,908
+ Number of persons 1 1 - - 66 59
+
+
+
+
+Annual Report 2025 | 180
+----
+41.3 Financial instruments by categories
+
+ At June 30, 2025 At June 30, 2024
+ At fair value At fair value
+ Amortised Amortised
+ WKURXJKSUR²W Total WKURXJKSUR²W Total
+ Cost Cost
+ or loss or loss
+ ---------- Rupees in ‘000 ---------- ---------- Rupees in ‘000 ----------
+ Financial assets
+ Long term loans  -   - 
+ Long term deposits  -  29,838 - 29,838
+ Trade debts  -   - 
+ Loans and advances 8,262 - 8,262 9,162 - 9,162
+ Deposits and prepayments  -   - 
+ Investments - 620,685 620,685 - 390,023 390,023
+ Bank balances 1,028,210 - 1,028,210 1,191,592 - 1,191,592
+  620,685 4,329,851 4,330,694 390,023 
+
+ Financial liabilities
+ at amortised cost
+ 2025 2024
+ ------ Rupees in ‘000 -----
+ Financial liabilities
+ Long term borrowings including current maturity 1,651,156 899,484
+ Trade and other payables 2,949,453 
+ Accrued mark-up  
+ Short term borrowings 4,489,053 9,168,203
+ 8QFODLPHGGLYLGHQG  
+  13,389,843
+
+41.4 Capital risk management
+
+ The Company’s objectives when managing capital are to safeguard the Company’s ability to continue as
+ DJRLQJFRQFHUQLQRUGHUWRSURYLGHUHWXUQVIRUVKDUHKROGHUVDQGEHQH²WVIRURWKHUVWDNHKROGHUVDQGWR
+ maintain an optimal capital structure to reduce the cost of capital.
+
+ The Company manages its capital structure by monitoring return on net assets and makes adjustments
+ in the light of changes in economic conditions. In order to maintain or adjust the capital structure, the
+ Company may adjust the amount of dividends paid to shareholders and / or issue new shares. There was
+ no change to the Company’s approach to capital management during the year. The Company monitors
+ capital on the basis of gearing ratio calculated as follows:
+
+ 2025 2024
+ --- Rupees in ‘000 ---
+
+ Total borrowings  
+ Bank balances (1,028,210) (1,191,592)
+ Net debt 5,689,536 9,532,054
+ Total Equity  
+ Total Capital 13,590,856 18,051,221
+ Gearing ratio 42% 53%
+
+42. PLANT CAPACITY AND ACTUAL PRODUCTION
+
+ The production capacity of the plant cannot be determined as this depends upon the relative proportion
+ of various types of automotive and motorcycle batteries produced.
+
+43. ENTITY-WIDE INFORMATION
+
+ 7KHVH²QDQFLDOVWDWHPHQWVKDYHEHHQSUHSDUHGRQWKHEDVLVRIWKHVLQJOHUHSRUWDEOHVHJPHQW
+
+
+
+
+ Annual Report 2025 | 185

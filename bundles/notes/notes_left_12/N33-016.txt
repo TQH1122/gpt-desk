@@ -1,0 +1,709 @@
+Label: N33-016
+Company: Faisal Spinning Mills Limited
+Report year (YEAR): 2024
+
+Related Party Transactions
+ The related parties comprise holding company, subsidiaries and associated undertakings, other related group companies, directors of the Company, key
+ management personnel and post employment benefit plans. The Company in the normal course of business carries out sale and purchase of goods and
+ services transactions with various related parties. Names, basis of relationship, nature and description of related party transactions along with
+ monetary value are as follows:
+
+ Percentage
+ of
+ Name of the related party Basis of relationship shareholding
+ Bhanero Textiles Limited Common directorship N/A
+ Blessed Textiles Limited Common directorship 18.49%
+ Bhanero Energy Limited Common directorship N/A
+ Admiral (Private) Limited Directorship of close family relative N/A
+ Mohammad Salim Director 0.29%
+ Yasmeen Begum Directorship of close family relative 2.39%
+ Khurram Salim Director 2.00%
+ Farrukh Salim Directorship of close family relative 1.37%
+ Yousaf Salim Directorship of close family relative 3.13%
+ Saqib Salim Directorship of close family relative 1.99%
+ Muhammad Umer Directorship of close family relative 0.97%
+ Yahya Farrukh Directorship of close family relative 2.74%
+ Amna Khurram Directorship of close family relative 1.10%
+ Saba Yousaf Directorship of close family relative 0.98%
+ Saba Saqib Directorship of close family relative 2.12%
+ Bilal Sharif Director / Chief executive 3.64%
+ Samia Bilal Directorship of close family relative 5.34%
+ Abdullah Bilal Directorship of close family relative 3.37%
+ Ali Bilal Directorship of close family relative 3.37%
+ Azan Bilal Directorship of close family relative 3.37%
+ Mohammad Shaheen Director 0.33%
+ Mohammad Amin Director 4.61%
+ Seema Shaheen Directorship of close family relative 3.35%
+ Mohammad Qasim Directorship of close family relative 3.95%
+ Fatima Amin Directorship of close family relative 4.51%
+ Sumbul Qasim Directorship of close family relative 2.35%
+ Mohammad Shakeel Directorship of close family relative 0.48%
+ Nazli Shakeel Directorship of close family relative 4.29%
+ Adil Shakeel Directorship of close family relative 4.77%
+ Faisal Shakeel Directorship of close family relative 4.77%
+ Hamza Shakeel Director 4.77%
+
+ Nature of relationship Nature of transactions 2024 2023
+ Rupees Rupees
+ Associated undertaking
+ Sales of fabric 124,346,113 27,604,549
+ Sales of yarn 29,143,584 13,381,559
+ Purchase of yarn 4,165,270,350 3,586,289,535
+ Purchase of cotton 307,118,741 703,026,274
+ Sales of cotton 24,098,925 -
+ Purchase of fabric 863,612,838 3,033,601,964
+ Misc purchases 10,384 -
+ Services received 618,000 309,000
+ Dividend received 19,621,140 39,242,280
+ Electricity purchased 51,855,186 10,351,833
+ Loan received from directors and sponsors during the year - 134,937,600
+
+
+
+
+Annual Report 2024 Faisal Spinning Mills Ltd 10
+----
+Faisal Spinning Mills Limited
+Statement of Financial Position
+As at June 30, 2024
+ Note June 30, 2024 June 30, 2023 June 30, 2022 Note June 30, 2024 June 30, 2023 June 30, 2022
+ Restated Restated Restated Restated
+ EQUITY AND LIABILITIES PKR PKR PKR ASSETS PKR PKR PKR
+
+SHARE CAPITAL AND RESERVES NON CURRENT ASSETS
+
+Authorized capital Property, plant and equipment 19 10,072,944,353 10,117,690,255 10,256,372,692
+12,000,000 (2023: 12,000,000) ordinary shares of
+PKR 10 each 120,000,000 120,000,000 120,000,000 Long term investment 20 1,473,665,420 1,812,284,390 1,684,136,537
+
+Issued, subscribed and paid up capital 6 100,000,000 100,000,000 100,000,000 Long term deposits 21 36,424,217 31,189,580 27,532,315
+Reserves 7 11,312,047,267 12,843,890,414 11,603,522,389 11,583,033,990 11,961,164,225 11,968,041,544
+Loan from directors and sponsors 8 1,072,718,600 1,072,718,600 937,781,000
+ 12,484,765,867 14,016,609,014 12,641,303,389
+
+NON CURRENT LIABILITIES CURRENT ASSETS
+Long term financing - secured 9 3,518,351,068 4,019,675,982 4,632,023,289 Stores, spare parts and loose tools 22 973,061,588 741,495,000 451,133,609
+Employees retirement benefits 10 523,158,797 395,311,495 279,196,638 Stock in trade 23 12,339,666,757 15,327,363,107 5,537,520,571
+Deferred taxation 11 219,266,073 270,058,919 250,836,741 Trade debts 24 4,088,867,198 3,693,493,152 3,259,091,468
+Deferred government grant 12 78,304,326 103,090,128 130,363,502 Loans and advances 25 153,968,696 183,321,157 189,066,437
+ 4,339,080,264 4,788,136,524 5,292,420,170 Trade deposits and prepayments 26 422,174,330 431,245,292 333,171,706
+ Other receivables 27 44,437,540 96,401,357 34,982,109
+ Income tax refundable 28 572,896,986 408,225,866 53,170,097
+CURRENT LIABILITIES Sales tax refundable 29 936,509,067 1,324,147,128 984,175,231
+Trade and other payables 13 4,609,261,606 4,520,278,022 3,755,979,081 Cash and bank balances 30 575,411,747 579,854,395 4,442,516,331
+Unclaimed dividend 14 19,460,365 18,325,851 16,262,328 20,106,993,909 22,785,546,454 15,284,827,559
+Accrued markup / interest 15 203,105,617 416,282,045 59,739,714
+Short term borrowings - secured 16 9,244,461,651 10,260,976,667 4,872,154,197
+Current portion of non current liabilities 17 789,892,529 726,102,556 615,010,224
+ 14,866,181,768 15,941,965,141 9,319,145,544
+
+
+CONTINGENCIES AND COMMITMENTS 18 - - -
+
+TOTAL EQUITY AND LIABILITIES 31,690,027,899 34,746,710,679 27,252,869,103 TOTAL ASSETS 31,690,027,899 34,746,710,679 27,252,869,103
+
+The annexed notes from 1 to 53 form an integral part of these financial statements.
+
+
+
+
+Chief Executive Director Chief Financial Officer
+
+
+
+
+ Annual Report 2024 Faisal Spinning Mills Ltd 43
+----
+FAISAL SPINNING MILLS LIMITED
+Notes to the financial statements
+For the year ended June 30, 2024
+ Increase in Decrease in
+ assumption assumption
+ Discount rate (18,019,997) 18,956,988
+ Expected rate of increase in future salary 18,956,988 (18,331,557)
+ 10.7 The expected post employement benefit cost comprising of service cost and net interest for the year ending 30th June 2025 works out to Rs.
+ 213,035,545.
+ 10.8 The weighted average duration of defined benefit obligation is 5 years.
+ June 30, 2024 June 30, 2023
+11 Deferred Taxation Restated
+ Rs. Rs.
+ Deferred tax liability on taxable temporary differences 219,266,073 270,058,919
+ Deferred tax asset on deductible temporary differences - -
+ 219,266,073 270,058,919
+
+ 2024
+ Recognized in other
+ As at Recognized in profit As at
+ comprehensive
+ July 01, 2023 or loss June 30, 2024
+ income
+
+ Taxable temporary differences
+ Accelerated tax depreciation on owned assets - - - -
+ Investment in associated company 270,058,919 (50,792,846) - 219,266,073
+ 270,058,919 (50,792,846) - 219,266,073
+ Deductible temporary differences
+ Provision for employee benefit - - - -
+ Provision for doubtful debts and obsolete store - - - -
+ - - - -
+ 270,058,919 (50,792,846) - 219,266,073
+
+
+ 2023
+
+ Recognized in other
+ As at Recognized in profit As at
+ comprehensive
+ July 01, 2022 or loss June 30, 2023
+ income
+ Taxable temporary differences
+ Accelerated tax depreciation on owned assets - - - -
+ Investment in associated company 250,836,741 19,222,178 - 270,058,919
+ 250,836,741 19,222,178 - 270,058,919
+ Deductible temporary differences
+ Provision for employee benefit - - - -
+ Provision for doubtful debts and obsolete store - - - -
+ - - - -
+ 250,836,741 19,222,178 - 270,058,919
+ 11.1 Deferred tax is provided for only investment in associates and unused tax credit expected to be expired. Deferred tax has been calculated at 15% of the
+ timing differences arising on investment in associate based on tax rates notified by the Government of Pakistan for dividends of current and future
+ years. Deferred tax on temporary differences other than Investment on associate is not recognized for the year as effective tax rate is zero as per
+ guidance issued by ICAP.
+ June 30, 2024 June 30, 2023
+12 Deferred government grant Note Rs. Rs.
+ Balance at beginning of the year 130,363,502 157,647,366
+ Amortized during the year (27,277,373) (27,283,864)
+ 103,086,129 130,363,502
+ Less: current portion 17 (24,781,803) (27,273,374)
+ Balance at the end of the year 78,304,326 103,090,128
+ 12.1 The Company obtained long-term loan agreements with Bank Al Falah Limited and United bank limited under "SBP Temporary Economic Refinance
+ Facility" for additions of new plant & machinery. The facilities carry mark-up at State Bank of Pakistan (SBP) rate 1% plus bank’s spread of 0.75% per
+ annum starting from the date of disbursement and is payable in arrears on quarterly basis. The loans have been measured at fair value in accordance
+ with IFRS 9 (Financial Instruments) using market rates at SBP approval dates of each tranche. The difference between fair value of loan and loan
+ proceeds has been recognized as deferred grant as per requirements of IAS 20 (Accounting for Government Grants and Disclosure of Government
+ Assistance) and as per selected opinion issued in November 2020 by the Institute of Chartered Accountants of Pakistan.
+
+13 Trade and Other Payables
+ Creditors 2,450,132,672 2,096,313,850
+ Accrued liabilities 671,463,224 706,889,098
+ Advance from customers & others 13.1 89,797,123 279,809,343
+ Road Infrastructure cess payable 13.2 708,998,702 602,416,909
+ Gas Infrastructure cess payable 13.3 409,741,290 467,316,662
+ Workers' profit participation fund 13.4 - 79,614,251
+ Workers' welfare fund 13.5 224,064,703 235,087,755
+ Others 55,063,892 52,830,154
+ 4,609,261,606 4,520,278,022
+
+
+
+
+ Annual Report 2024 Faisal Spinning Mills Ltd 58
+----
+FAISAL SPINNING MILLS LIMITED
+Notes to the financial statements
+For the year ended June 30, 2024
+
+ 16.1 The aggregate approved short term borrowing facilities amounted to Rs. 24,451.25 Million (2023: Rs. 19,850.75 Million). Out of total facilities, facilities of
+ Rs. 14,843.52 Million (2023: Rs. 9,608.86 million) are unavailed at the reporting date.
+ 16.2 Facilities, other than those described in Note 16.3 and 16.4, are subject to mark-up ranging from 1 to 3 month KIBOR + spread between 0.1% to 2%
+ (2023: 1 to 3 month KIBOR + spread between 0.1% to 2%) per annum payable quarterly.
+ 16.3 The rates of mark-up range from 5.6% to 6.75% (2023: Nil) per annum during the year on the balance outstanding.
+ 16.4 The rates of mark-up range from 2% to 19% (2023: 3% to 19%) per annum during the year on the balance outstanding.
+ 16.5 Short term facilities are secured against hypothecation charge on stock, stores and receivables.
+17 Current Portion of Non Current Liabilities June 30, 2024 June 30, 2023
+ Note Rs. Rs.
+ Long term financing 765,110,726 698,829,182
+ Deferred government grant 24,781,803 27,273,374
+ 789,892,529 726,102,556
+18 Contingencies and Commitments
+ Contingencies
+ 18.1 In normal course of business, the Company has issued Post dated cheques / indemnity bonds amounting to Rs. 23,243.12 Million (2023: Rs. 5,016.65
+ Million) in favour of collector of customs in lieu of custom and sales tax levies against various statutory notification and the indemnity bond furnished by
+ the Company are likely to be released after fulfilment of the terms of related SRO's.
+ 18.2 Bank guarantees issued to utility companies on behalf of the company amounting Rs. 454.95 million (June 30, 2023: Rs. 451.20 million), Excise and
+ Taxation - Government of Sindh Rs. 656.41 million (June 30, 2023: Rs. 585.51 million), Excise and Taxation - Government of Punjab Rs. 7.90 million (June
+ 30, 2023: Rs. 7.90 million) and Pakistan State Oil Company Limited Rs. 2.250 million (June 30, 2023: Rs. 2.250 million).
+ 18.3 The Company vide petition ICA 239111 of 2018 filed before the High Court of Lahore challenged the recovery of Cotton Cess against the judgment
+ passed in writ petition No. 311009 of 2016 and writ petition No. 214708 of 2018 respectively. No further date is fixed for hearing.
+ 18.4 The Government has levid Super Tax on high earning persons as well on companies assessd under final tax regime, which was levied by the Government
+ for the tax year 2022 in addition to corporate tax rate of 29%. The Company together with other parties challenged it for tax year 2022 in the Sindh High
+ Court who decided the matter in favour of the petitioners ultra vires to the Constitution of Pakistan.
+ The FBR challenged the said decision before the Supreme Court of Pakistan who, vide interim order dated February 2023, directed that the taxpayers
+ shall pay super tax to Nazir on the direction of sindh high court. The Company, complying with the directions, provided security of 100% super tax to the
+ Nazir of High Court. 50% of which was encashed and deposited with the FBR.The hearing and appeal before the Supreme Court of Pakistan is pending.
+ Amendments made through finance act 2023 are also being challenged in honorable high courts.
+ 18.5 Bills discounted 5,293,441,788 6,549,622,870
+ 18.6 Share of contingencies of its associated company, Blessed Textiles Limited:
+ Bank guarantees 183,562,089 180,430,246
+ Bills discounted 211,415,346 382,520,529
+ Post dated cheques 2,577,127,929 2,806,892,240
+ 2,972,105,364 3,369,843,015
+ Commitments
+ 18.7 Letters of credit for: (Raw material, stores & machinery) 5,230,879,829 705,867,442
+ 18.8 Share of commitments of its associated company Blessed Textiles Limited:
+ - purchase of fixed assets / capital commitments 40,417,922 -
+ - purchase of stores and spares 38,843,094 4,056,669
+ - purchase of raw material 89,747,952 81,275,919
+ 169,008,968 85,332,588
+ 18.9 Ijarah Vehicles:
+ The Company has entered into Ijarah arrangements for vehicles with Meezan Bank Limited. These arrangements have been made for the period of five
+ years. This arrangements carry Mark up 3 Month KIBOR+ 0.50 per annum. The rate would be fixed for the first three months on the last working day
+ before the first disbursement date and subsequently on each last working day immediately preceding the beginning of next three months. Lease rentals
+ shall be revised in accordance with the change in KIBOR to appropriately reflect the Bench Mark. Future Ijarah payments due under these arrangements
+ at the period end are as follows:
+ Not later than one year 29,176,716 13,710,843
+ Later than one year & not later than five years 95,409,381 40,030,459
+ Later than five years - -
+ 124,586,097 53,741,302
+19 Property, Plant and Equipment
+ Operating fixed assets 19.1 9,096,167,363 9,832,038,951
+ Capital work in progress 19.6 976,776,990 285,651,304
+ 10,072,944,353 10,117,690,255
+
+
+
+
+ Annual Report 2024 Faisal Spinning Mills Ltd 60
+----
+FAISAL SPINNING MILLS LIMITED
+Notes to the financial statements
+For the year ended June 30, 2024
+
+ 19.6 Capital work in progress 2024
+ As at Additions Transfers As at
+ July 01, 2023 June 30, 2024
+ Rs. Rs. Rs. Rs.
+ Building and other civil works 100,861,752 113,503,757 - 214,365,509
+ Plant and machinery 174,016,552 468,097,519 (76,133,885) 565,980,186
+ Electric installation - 189,932,160 - 189,932,160
+ Others 10,773,000 39,650,321 (43,924,186) 6,499,135
+ 285,651,304 811,183,757 (120,058,071) 976,776,990
+ 2023
+ As at Additions Transfers As at
+ July 01, 2022 June 30, 2023
+ Rs. Rs. Rs. Rs.
+ Building and other civil works 102,591,146 283,118,339 (284,847,733) 100,861,752
+ Plant and machinery 261,958,591 378,891,019 (466,833,058) 174,016,552
+ Electric installation 746,562 24,121,682 (24,868,244) -
+ Others - 20,307,231 (9,534,231) 10,773,000
+ 365,296,299 706,438,271 (786,083,266) 285,651,304
+
+20 Long term Investment June 30, 2024 June 30, 2023
+ Restated
+ Investment in associates Note Rs. Rs.
+ Investment in shares of Blessed Textiles Limited 1,473,665,420 1,812,284,390
+ Cost of investment 1,189,160 ordinary shares of Rs. 10 each ( 2023: 1,189,160 shares) 11,891,600 11,891,600
+ Accumulated share of post acquisition profit / OCI - net of dividends received 1,800,392,790 1,672,244,937
+ Share of profit for the year (315,451,214) 170,283,670
+ Share of OCI for the year (3,546,616) (2,893,537)
+ Dividend received during the year (19,621,140) (39,242,280)
+ 1,461,773,820 1,800,392,790
+ 1,473,665,420 1,812,284,390
+
+ Total assets 23,032,774,754 27,639,131,516
+ Total liabilities 14,950,212,436 17,725,026,584
+ Net assets 8,082,562,318 9,914,104,932
+ Company's share of associate's net assets 1,494,319,000 1,832,937,970
+ Sales- net 31,821,773,255 24,156,586,324
+ Profit for the year (1,706,231,465) 921,040,535
+ OCI for the year (19,183,149) (15,650,738)
+ Company's share of associate's profit for the year (315,451,214) 170,283,670
+ Company's share of OCI for the year (3,546,616) (2,893,537)
+ Company's share of Contingencies for the year 2,972,105,364 3,369,843,015
+ Company's share of Commitments for the year 169,008,968 85,332,588
+ Market value per share 241.99 331.62
+
+ 20.1 Summarized Statement of Financial Position
+ Non Current Assets 7,965,574,161 8,364,437,646
+ Current Assets 15,067,200,593 19,274,693,870
+ 23,032,774,754 27,639,131,516
+ Non Current Liabilities 4,061,321,148 4,754,039,998
+ Current Liabilities 10,888,891,288 12,970,986,586
+ 14,950,212,436 17,725,026,584
+ Net Assets 8,082,562,318 9,914,104,932
+
+ 20.2 Summarized Statement of Profit or Loss
+ Revenue 31,821,773,255 24,156,586,324
+ (Loss) / Profit before taxation (1,706,231,465) 1,013,920,699
+ 20.3 Reconciliation to carrying amount
+ Opening net assets 9,811,444,432 9,118,310,635
+ Profit for the year (1,706,231,465) 921,040,535
+ OCI (19,183,149) (15,650,738)
+ Dividend paid during the year (106,128,000) (212,256,000)
+ (1,831,542,614) 693,133,797
+ 7,979,901,818 9,811,444,432
+ Loan from directors 102,660,500 102,660,500
+ Net assets 8,082,562,318 9,914,104,932
+ Shareholding in associate 18.49% 18.49%
+ Proportion of associate ownership 1,475,338,937 1,813,957,907
+ Other adjustments (1,673,517) (1,673,517)
+ 1,473,665,420 1,812,284,390
+
+
+
+ Annual Report 2024 Faisal Spinning Mills Ltd 63
+----
+FAISAL SPINNING MILLS LIMITED
+Notes to the financial statements
+For the year ended June 30, 2024
+ June 30, 2023
+ Loan from directors Long term Short term Unclaimed
+ and sponsors finances borrowings dividend
+
+
+ As at beginning of the year 937,781,000 5,219,749,649 4,872,154,197 16,262,328
+ Long term finances obtained - 53,629,032 - -
+ Repayment of loan 134,937,600 (582,157,381) - -
+ Loan accretion - 27,283,864 - -
+ Net increase in short term borrowings - - 5,388,822,470 -
+ Dividend declared - - - 214,500,000
+ Dividend paid - - - (212,436,477)
+ As at end of the year 1,072,718,600 4,718,505,164 10,260,976,667 18,325,851
+
+42 Remuneration of Chief Executive, Directors and Executives
+ Chief Executive Director Executives Chief Executive Director Executives
+ June 30, 2024 June 30, 2024 June 30, 2024 June 30, 2023 June 30, 2023 June 30, 2023
+ Rs. Rs. Rs. Rs. Rs. Rs.
+ Remuneration 9,600,000 - 196,032,101 9,600,000 - 134,541,661
+ Allowances - - 33,512,282 - - 23,056,013
+ Post employment benefits - - 30,911,963 - - 21,853,985
+ 9,600,000 - 260,456,346 9,600,000 - 179,451,659
+ Number of persons 1 - 60 1 - 49
+
+ 42.1 In addition to the above, the Chief Executive Officer and all directors are provided with free use of Company maintained cars and telephone for business
+ use.
+ 42.2 No remuneration to non executive directors have been paid.
+43 Related Party Transactions
+ The related parties comprise holding company, subsidiaries and associated undertakings, other related group companies, directors of the Company, key
+ management personnel and post employment benefit plans. The Company in the normal course of business carries out sale and purchase of goods and services
+ transactions with various related parties. Names, basis of relationship, nature and description of related party transactions along with monetary value are as follows:
+
+ Name of the related party Basis of relationship Percentage of shareholding
+ Bhanero Textiles Limited Common directorship N/A
+ Blessed Textiles Limited Common directorship 18.49%
+ Bhanero Energy Limited Common directorship N/A
+ Admiral (Private) Limited Directorship of close family relative N/A
+ Mohammad Salim Director 0.29%
+ Yasmeen Begum Directorship of close family relative 2.39%
+ Khurram Salim Director 2.00%
+ Farrukh Salim Directorship of close family relative 1.37%
+ Yousaf Salim Directorship of close family relative 3.13%
+ Saqib Salim Directorship of close family relative 1.99%
+ Muhammad Umer Directorship of close family relative 0.97%
+ Yahya Farrukh Directorship of close family relative 2.74%
+ Amna Khurram Directorship of close family relative 1.10%
+ Saba Yousaf Directorship of close family relative 0.98%
+ Saba Saqib Directorship of close family relative 2.12%
+ Bilal Sharif Director / Chief executive 3.64%
+ Samia Bilal Directorship of close family relative 5.34%
+ Abdullah Bilal Directorship of close family relative 3.37%
+ Ali Bilal Directorship of close family relative 3.37%
+ Azan Bilal Directorship of close family relative 3.37%
+ Mohammad Shaheen Director 0.33%
+ Mohammad Amin Director 4.09%
+ Seema Shaheen Directorship of close family relative 1.58%
+ Mohammad Qasim Directorship of close family relative 6.24%
+ Fatima Amin Directorship of close family relative 4.51%
+ Sumbul Qasim Directorship of close family relative 2.36%
+ Mohammad Shakeel Directorship of close family relative 0.48%
+ Nazli Shakeel Directorship of close family relative 4.29%
+ Adil Shakeel Directorship of close family relative 4.77%
+ Faisal Shakeel Directorship of close family relative 4.77%
+ Hamza Shakeel Director 4.77%
+ Nature of relationship Nature of transactions 2024 2023
+ Rupees Rupees
+ Associated undertaking
+ Sales of fabric 124,346,113 27,604,549
+ Sales of yarn 29,143,584 13,381,559
+ Purchase of yarn 4,165,270,350 3,586,289,535
+ Purchase of cotton 307,118,741 703,026,274
+ Sales of cotton 24,098,925 -
+ Purchase of fabric 863,612,838 3,033,601,964
+ Misc purchases 10,384 -
+ Services received 618,000 309,000
+ Dividend received 19,621,140 39,242,280
+ Electricity purchased 51,855,186 10,351,833
+ Loan received from directors and sponsors during the year - 134,937,600
+ Retirement benefits Provision for gratuity 188,581,844 157,474,674
+ 43.1 Detail of compensation to key management personnel comprising of chief executive officer, director and executives is disclosed in note 42.
+ Annual Report 2024 68
+----
+FAISAL SPINNING MILLS LIMITED
+Notes to the financial statements
+For the year ended June 30, 2024
+50 Plant Capacity and Actual Production 2024 2023
+
+50.1 Spinning unit
+ Number of spindles installed 38,208 38,208
+ Installed capacity in kilograms converted into 20/1 23,161,653 23,161,653
+ Actual production of yarn in kilograms 22,321,532 20,101,182
+50.2 Weaving unit
+ Number of looms installed 265 265
+ Installed capacity in meters, after conversion into 50 picks 68,379,830 68,379,830
+ Actual production of fabric in meters 39,682,149 38,211,707
+50.3 Finishing / Processing unit
+ Production capacity in meters 33,000,000 33,000,000
+ Actual production in meters 35,151,288 34,338,963
+50.4 Home Textile / Stitching
+ The plant capacity of this division is indeterminable due to multi product plans involving varying processes of manufacturing and run length of order lots.
+50.5 It is difficult to precisely describe production capacity and the resultant production in the textile industry since it fluctuates widely depending on various factors such
+ as count of yarn spun, raw material used, spindle speed, twist etc, in case of spinning. In case of weaving fluctuation depends on factors such as loom width, width
+ of fabric produced, type of yarn used etc. It would vary accordingly to the pattern of production adopted in a particular year.
+51 DATE OF AUTHORIZATION FOR ISSUE
+ These financial statements have been approved by the board of directors of the Company and authorized for issue on September 30, 2024.
+52 NUMBER OF EMPLOYEES 2024 2023
+
+
+ As at the reporting date 2,202 2,094
+
+ Average for the year 2,169 2,004
+
+53 GENERAL
+ The figures have been rounded off to the nearest Rupee.
+
+
+
+
+ Chief Executive Director Chief Financial Officer
+
+
+
+
+ Annual Report 2024 Faisal Spinning Mills Ltd 77
+----
+Faisal Spinning Mills Limited
+Historical Data for the Year Ended June 30, 2024
+ Year-Wise Operating Data
+ 2024 2023 2022 2021 2020 2019
+Spinning Unit
+Spindle installed 38,208 38,208 38,208 38,208 38,208 38,208
+Spindles worked - Average 38,208 38,208 38,208 38,208 38,208 38,208
+Installed capacity after conversion into 20/s count - Kg 23,161,653 23,161,653 23,161,653 23,161,653 23,485,861 24,916,086
+Actual production - Kg 22,321,532 20,101,182 22,834,826 19,921,801 20,628,185 19,448,902
+
+
+Weaving Unit
+Air jet looms installed 265 265 265 265 265 265
+Air jet looms worked 265 265 265 265 265 265
+Installed capacity after conversion into 50 picks - Meter 68,379,830 68,379,830 67,578,655 64,308,255 64,308,255 64,308,255
+Actual production - Meter 39,682,149 38,211,707 41,155,105 40,242,805 43,789,732 44,560,931
+
+Finshing Unit
+Production Capacity in meters 33,000,000 33,000,000 28,000,000 26,766,667 - -
+Actual Production - Meter 35,151,288 34,338,963 28,674,769 7,133,010 - -
+(Year 2021 Inclusive of Trial & Commercial)
+ Year-Wise Financial Data
+ 2024 2023 2022 2021 2020 2019
+ Rupees in Thousands
+
+Profit and loss account
+ Turnover (Net) 45,029,601 37,672,808 32,074,370 17,065,186 14,895,550 14,028,566
+ Gross profit 2,741,109 4,562,231 6,372,386 2,488,776 1,410,283 1,884,038
+ Operating profit 402,878 2,519,050 4,540,496 2,440,270 858,601 1,275,441
+ Financial expenses 1,608,042 1,267,154 408,214 296,590 246,852 290,548
+ Share profit/(loss) of associate (315,451) 138,814 592,861 396,627 78,626 117,479
+ Profit/(Loss) before tax (1,520,616) 1,390,710 4,725,143 2,540,307 690,375 1,102,372
+ Profit/(Loss) after tax (1,383,771) 1,488,896 4,098,223 2,300,119 523,879 918,500
+ Cash dividend - 115,000 214,500 214,500 150,000 185,000
+
+Balance Sheet
+ Share capital 100,000 100,000 100,000 100,000 100,000 100,000
+ Reserves 11,312,047 12,843,890 11,603,522 7,300,000 5,300,000 4,900,000
+ Shareholder equity 12,484,766 14,016,609 12,641,303 8,588,498 5,831,060 5,280,827
+ Long term loans 3,518,351 4,019,676 4,632,023 4,404,730 5,831,060 1,478,484
+ Short term loan 9,244,462 10,260,977 4,872,154 1,878,178 3,876,009 1,430,911
+ Current liabilities 14,866,182 15,941,965 9,319,146 3,699,052 5,006,663 2,467,436
+ Current portion of long term loans 789,893 726,103 615,010 359,135 55,003 226,342
+ Fixed assets 9,096,167 9,832,039 9,891,076 8,619,791 3,860,627 3,533,394
+ Current assets 20,106,994 22,785,546 15,284,828 7,919,505 8,499,266 5,925,995
+
+
+
+
+ Annual Report 2024 Faisal Spinning Mills Ltd 78
+----
+FAISAL SPINNING MILLS LIMITED
+CATEGORIES OF SHAREHOLDERS
+AS AT JUNE 30, 2024
+
+ NUMBERS OF
+SR # CATEGORIES OF SHAREHOLDERS SHARES HELD PERCENTAGE %
+ SHAREHOLDERS
+
+ 1 Directors, Chief Executive Officer, and their
+ 17 3,679,385 36.79
+ spouse and minor children.
+
+ 2 Associated Companies, Undertaking and
+ 16 3,958,415 39.58
+ Related Parties
+
+ 3 NIT and ICP 1 500 0.01
+
+ 4 Banks Development Financial Institutions, Non
+ 1 3,600 0.04
+ Banking Financial Institutions.
+
+ 5 Insurance Company 1 222,700 2.23
+
+ 6 Share holders holding 10% 1 1,282,900 12.83
+
+ 7 General Public
+ Local 762 850,771 8.51
+ Foreign - - -
+
+ 8 Other Companies 2 2 0.00
+
+ 9 Joint Stock Companies 2 1,727 0.02
+
+ 803 10,000,000 100.00
+
+
+
+
+ Annual Report 2024 Faisal Spinning Mills Ltd 80
+----
+DETAIL OF PATTERN OF SHAREHOLDING
+AS AT JUNE 30, 2024
+INFORMATION REQUIRED UNDER THE CODE OF CORPORATE GOVERNANCE
+ NUMBER OF
+SR # CATEGORIES OF SHAREHOLDERS PERCENTAGE
+ SHARES HELD
+
+ 1 ASSOCIATED COMPANIES UNDERTAKINGS AND RELATED PARTIES
+
+ ADMIRAL (PVT) LTD 12.83 1,282,900
+ MR. MOHAMMAD SHAKEEL 0.48 48,077
+ MR. ADIL SHAKEEL 4.77 477,321
+ MR. FARRUKH SALEEM 1.37 136,919
+ MR. YOUSUF SALEEM 3.13 312,688
+ MR. SAQIB SALEEM 1.99 199,055
+ MR. MUHAMMAD QASIM 6.24 624,110
+ MR. FAISAL SHAKEEL 4.77 477,321
+ MR. ABDULLAH BILAL 3.37 337,257
+ MR. MUHAMMAD UMER 0.97 97,000
+ MR. YAHYAA FURRUKH 2.74 274,000
+ MRS. MARIUM ADIL 0.01 500
+ MRS. NAZLI BEGUM 4.29 429,244
+ MRS. SABA YOUSUF 0.98 97,923
+ MRS. SABA SAQIB 2.12 211,500
+ MRS. SUMBUL QASIM 2.36 235,500
+
+ 2 NIT AND ICP
+
+ INVESTMENT CORPORATION OF PAKISTAN 0.01 500
+
+ 3 DIRECTORS, CHIEF EXECUTIVE AND THEIR SPOUSE AND MINOR
+ CHILDREN
+
+ MR. MUHAMMAD SALEEM 0.29 28,846
+ MR. MUHAMMAD SHAHEEN 0.33 32,692
+ MR. KHURRAM SALEEM 2.00 200,380
+ MR. BILAL SHARIF 3.64 363,841
+ MR. MUHAMMAD AMIN 4.09 408,611
+ MR. HAMZA SHAKEEL 4.77 477,322
+ MR. ASIF ELAHI 0.01 500
+ MR. MUSTAFA TANVIR 0.01 500
+ MR. TAUQEER AHMED SHEIKH 0.01 600
+ MRS. YASMIN BEGUM 2.39 238,577
+ MRS. SEEMA BEGUM 1.58 158,333
+ MRS. AMNA KHURRAM 1.10 109,500
+ MRS. SAMIA BILAL 5.34 533,960
+ MRS. FATIMA AMIN 4.51 451,000
+ MASTER ALI BILAL 3.37 337,361
+ MASTER AZAAN BILAL 3.37 337,362
+
+ BANKS DEVELOPMENT FINANCIAL INSTITUTIONS, NON BANKING
+ 4
+ FINANCIAL INSTITUTIONS AND INSURANCE COMPANIES
+
+ NATIONAL
+ Annual ReportDEVELOPMENT
+ 2024 FINANCE CORPORATION
+ Faisal Spinning(INVESTAR)
+ Mills Ltd 0.04 81 3,600
+ STATE LIFE INSURANCE CORPORATION OF PAKISTAN 2.23 222,700
+----
+FAISAL SPINNING MILLS LIMITED
+PATTERN OF SHAREHOLDING
+AS AT JUNE 30, 2024
+ NUMBERS OF SHARE HOLDING TOTAL SHARES
+ PERCENTAGE
+ SHAREHOLDERS FROM TO HELD
+
+ 364 1 100 10,738 0.11
+
+ 319 101 500 146,522 1.47
+
+ 31 501 1000 28,500 0.29
+
+ 38 1001 5000 95,673 0.96
+
+ 12 5001 10000 87,711 0.88
+
+ 3 10001 15000 34,400 0.34
+
+ 1 15001 20000 16,000 0.16
+
+ 1 25001 30000 28,846 0.29
+
+ 2 30001 35000 66,348 0.66
+
+ 1 35001 40000 38,900 0.39
+
+ 2 45001 50000 98,077 0.98
+
+ 1 50001 55000 52,700 0.53
+
+ 2 95001 100000 194,923 1.95
+
+ 1 105001 110000 109,500 1.10
+
+ 1 125001 130000 126,400 1.26
+
+ 2 135001 140000 275,919 2.76
+
+ 1 155001 160000 158,333 1.58
+
+ 1 195001 200000 199,055 1.99
+
+ 1 200001 205000 200,380 2.00
+
+ 1 210001 215000 211,500 2.12
+
+ 1 220001 225000 222,700 2.23
+
+ 1 230001 235000 235,000 2.35
+
+ 1 235001 240000 237,577 2.38
+
+ 1 270001 275000 274,000 2.74
+
+ 1 310001 315000 312,688 3.13
+
+ 3 335001 340000 1,011,980 10.12
+
+ 1 360001 365000 363,841 3.64
+
+ 1 405001 410000 408,611 4.09
+
+ 1 425001 430000 429,244 4.29
+
+ 1 450001 455000 451,000 4.51
+
+ 3 475001 480000 1,431,964 14.32
+
+ 1 530001 535000 533,960 5.34
+
+ 1 620001 625000 624,110 6.24
+
+ 1 1280001 1285000 1,282,900 12.83
+
+ 803 10,000,000 100.00
+
+ * Note: The slabs representing nil holding have been omitted.
+
+
+
+
+ Annual Report 2024 Faisal Spinning Mills Ltd 83

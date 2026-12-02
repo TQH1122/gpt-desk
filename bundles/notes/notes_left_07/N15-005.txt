@@ -1,0 +1,710 @@
+Label: N15-005
+Company: Burj Clean Energy Modaraba(GEM)
+Report year (YEAR): 2026
+
+Financial charges increased to PKR 79.26 million technology, was formally inaugurated on May 13,
+(2025: PKR 0.36 million) as the Modaraba drew down 2026 at a ceremony at the project site led by Mr. Arif
+long-term ﬁnancing for the wind project and issued Habib, Chairman of Arif Habib Group, alongside
+Short-Term Sukuk; in addition, borrowing costs of PKR senior leadership from Power Cement and BCEM.
+152.55 million relating to the wind project were The project is the Modaraba's ﬂagship renewable
+capitalised during construction. After operating and energy asset and Pakistan's ﬁrst Shariah-compliant
+administrative expenses of PKR 56.93 million, wind power project.
+Modaraba Management Company remuneration
+(including Sindh Sales Tax) of PKR 18.76 million and • Operational capability: Through the Power Cement
+Sindh Workers' Welfare Fund of PKR 2.94 million, the asset, the Modaraba built hands-on experience in
+Modaraba earned a proﬁt before taxation of PKR managing curtailment, SCADA systems, grid trips
+140.70 million (2025: PKR 54.96 million) and a proﬁt and rental settlement, strengthening its ability to
+after taxation of PKR 91.29 million (2025: PKR 43.03 structure and operate Shariah-compliant
+million), an increase of 112%. Earnings per certiﬁcate renewable energy assets for industrial clients.
+improved to PKR 0.91 (2025: PKR 0.43).
+ • Credit rating and funding: During the year, the
+Total assets grew to PKR 4,024.70 million (2025: PKR Modaraba issued three privately placed
+1,124.71 million), led by the capitalisation of the 7.5MW Short-Term Sukuk aggregating PKR 1,830 million,
+wind asset, which took property, plant and equipment including the ﬁrst Sukuk issued by a Modaraba in
+to PKR 1,876.32 million, and short-term investments of Pakistan, of which the ﬁrst two issues were fully
+PKR 730.00 million. This expansion was funded repaid on maturity. VIS Credit Rating Company
+through long-term ﬁnancing of PKR 1,689.67 million, Limited reaﬃrmed the Modaraba's entity ratings of
+primarily the syndicated Musharaka facility for the 'A/A1' with a Stable outlook and assigned a rating of
+wind project, and Short-Term Sukuk of PKR 1,015.95 'A1' to its Short-Term Sukuk, supporting access to
+million outstanding at year end. Certiﬁcate Holders' diversiﬁed Shariah-compliant funding.
+equity stood at PKR 1,128.04 million (2025: PKR
+1,063.03 million) after the proﬁt distribution of PKR Economic Review
+60.00 million (Rs. 0.39 per certiﬁcate) for the period Pakistan's economy moved further from stabilization
+ended June 30, 2026, with a net debt to equity ratio of towards growth during the ﬁscal year ended June 30,
+2. 32:1. 2026, despite three signiﬁcant external shocks:
+On consolidated basis, including the results of the tariﬀ-related trade uncertainty at the start of the year,
+wholly-owned subsidiary, Burj Solar Energy (Private) the monsoon ﬂoods of August and September 2025,
+Limited, which operates a 7MW captive solar plant, and the Middle East conﬂict that erupted in the
+consolidated total income from operations stood at second half of the year..
+PKR 362.52 million (2025: PKR 144.55 million), including
+Ijarah rental income of PKR 220.25 million. The Group For the Modaraba, elevated energy prices and grid
+earned a proﬁt before taxation of PKR 167.66 million tariﬀs continue to strengthen the economic case for
+(2025: PKR 71.44 million) and a proﬁt after taxation of captive renewable energy among industrial
+PKR 93.54 million (2025: PKR 59.37 million), translating consumers, while the higher interest rate environment
+into consolidated earnings per certiﬁcate of PKR 0.94 underscores the importance of disciplined project
+(2025: PKR 0.59). Consolidated total assets and structuring and diversiﬁed, cost-eﬃcient funding.
+Certiﬁcate Holders' equity stood at PKR 4,418.47
+million and PKR 1,146.63 million, respectively. Proﬁt Distribution
+ The Board is pleased to announce a cash dividend of
+Operational Highlights PKR 60 Million i.e. Rs. 0.60/- per certiﬁcate of Rs. 10/-
+During the year ended June 30, 2026, BCEM remained each, subject to deduction of zakat and tax at source,
+committed to its core objective of promoting clean where applicable.
+and renewable energy solutions and moved from
+origination to delivery of its ﬁrst renewable energy Sustainability Strategy
+asset. Key operational achievements during the year Burj Clean Energy Modaraba is committed to
+include: advancing Pakistan’s renewable energy landscape
+ through sustainable and innovative solutions. Our
+• Commissioning of Pakistan's ﬁrst captive wind strategy emphasizes the development and operation
+ of distributed clean energy projects, including leasing
+ turbine: In September 2025, BCEM and Power renewable equipment, investing in green
+ Cement Limited signed Pakistan's ﬁrst green technologies, and providing energy storage solutions.
+ captive power transaction for a 7.5MW wind captive We actively promote energy eﬃciency, conduct R&D
+ power plant at Power Cement's facility in for sustainable technologies, and facilitate carbon
+ Nooriabad, backed by a PKR 1,640 million credit and I-REC trading. By serving commercial,
+ syndicated Musharaka facility from The Bank of industrial, government, and residential sectors, we
+ Punjab, National Bank of Pakistan and Pak Kuwait aim to reduce environmental impact, support national
+ Investment Company. The turbine, ﬁnanced by clean energy goals, and create long-term value for
+ BCEM under an Ijarah structure and delivered by stakeholders while strengthening Pakistan’s transition
+ Orient Energy Systems using GOLDWIND to a low-carbon economy.
+
+
+
+ ANNUAL REPORT 2026 21
+----
+UNCONSOLIDATED STATEMENT OF FINANCIAL POSITION
+AS AT JUNE 30, 2026
+
+ Note 2026 2025
+ (Rupees)
+
+ASSETS
+
+ NON-CURRENT ASSETS
+ Property, plant and equipment 5 1,876,319,523 108,783,179
+ Intangible assets 7,228,801 3,600,000
+ Diminishing musharaka financing 6 12,809,342 -
+ Long term investments 7 791,119,600 791,119,600
+ Long term deposits and prepayments 8 7,855,000 9,639,582
+ Preliminary expenses and floatation costs 9 29,806,545 38,435,709
+ 2,725,138,811 951,578,070
+ CURRENT ASSETS
+ Ijara rental receivable 10 83,146,417 -
+ Current portion of diminishing musharaka financing 6 2,066,634 -
+ Short term investment 11 730,000,000 -
+ Loans, advances, deposits, prepayments and other receivables 12 144,098,791 78,365,573
+ Due from related parties 13 253,991,189 53,342,846
+ Cash and bank balances 14 86,260,819 41,420,216
+ 1,299,563,850 173,128,635
+ TOTAL ASSETS 4,024,702,661 1,124,706,705
+ EQUITY AND LIABILITIES
+ CAPITAL AND RESERVES
+
+ Authorized certificate capital 100,000,000
+ (2025: 100,000,000) certificates of Rs.10 each 1,000,000,000 1,000,000,000
+
+ Issued. subscribed and paid-up certificate capital 15 1,000,000,000 1,000,000,000
+ Advance against future issue of certificates 16 35,000,000 20,000,000
+ Unappropriated profit 93,042,071 43,032,514
+ 1,128,042,071 1,063,032,514
+ NON-CURRENT LIABILITIES
+ Lease liability 17 27,982,033 3,238,649
+ Long term financing - secured 18 1,622,730,189 -
+ Long term payable 19 28,179,086 -
+ Employee benefit obligation 38 17,810,292 7,407,232
+ Deferred tax 20 16,284,048 -
+ 1,712,985,648 10,645,881
+ CURRENT LIABILITIES
+ Current maturity of lease liability 17 10,216,261 1,637,683
+ Current maturity of long term financing - secured 18 66,939,816 -
+ Trade and other payables 21 65,678,267 16,129,417
+ Due to related parties 22 - 21,473,792
+ Short term borrowing 23 1,015,949,811 -
+ Accrued markup 4,741,951 -
+ Unclaimed dividend 382,644 -
+ Taxation - net 19,766,192 11,787,418
+ 1,183,674,942 51,028,310
+TOTAL EQUITY AND LIABILITIES 4,024,702,661 1,124,706,705
+
+CONTINGENCIES AND COMMITMENTS 24
+
+The annexed notes from 1 to 48 form an integral part of these financial statements.
+
+
+
+
+ Chief Executive Officer Chief Financial Officer Director Director
+
+
+62 BURJ CLEAN ENERGY MODARABA
+----
+4.18 Segment reporting
+
+ Segment reporting is based on the operating (business) segments of the Modaraba. An operating segment is a component of the
+ Modaraba that engages in business activities from which it may earn revenue and incur expenses. An operating segment's
+ operating results are reviewed regularly by the Management Committee of the Modaraba to make decisions about resources to
+ be allocated to the segment and assess its performance, and for which discrete financial information is available. The modaraba
+ represent as a single reporting segment. Segment results that are reported to the Chief Operating Decision Maker (CODM)
+ includes items directly attributable to a segment as well as those that can be allocated on a reasonable basis. The business
+ segments are engaged in providing products or services which are subject to risk and rewards which differ from the risk and
+ rewards of other segments.
+
+4.19 Borrowing costs
+
+ Borrowing costs are recognised as an expense in the period in which these are incurred, except, where such costs are directly
+ attributable to the acquisition, construction or production of a qualifying asset in which case such costs are capitalised as part
+ of the cost of that asset. Borrowing costs include exchange differences arising from foreign currency borrowings to the extent
+ these are regarded as an adjustment to borrowing costs.
+
+4.20 Related party transactions
+
+ Transactions with related parties are based on normal commercial rates at the same terms and conditions as applicable to third
+ party transactions.
+
+4.21 Foreign currency transactions and translation
+
+ Transactions in foreign currencies are translated into Pak Rupees at the rates of exchange prevailing on the date of transactions.
+ Monetary assets and liabilities denominated in foreign currencies are translated into Pak Rupee equivalents using the exchange
+ rates at the reporting date. Non-monetary assets and liabilities are stated using exchange rates that existed when the values
+ were determined. Exchange differences on foreign currency transactions and translations are included in the statement of profit
+ or loss and comprehensive income.
+
+ Note 2026 2025
+ (Rupees)
+5. PROPERTY, PLANT AND EQUIPMENT
+
+ Property plant and equipment held as
+ - Operating and ijara assets 5.1 1,631,967,121 6,454,503
+ - Right of use assets 5.2 40,794,956 4,810,647
+ 1,672,762,077 11,265,150
+ - Capital work in progress 5.3 203,557,446 97,518,029
+ 1,876,319,523 108,783,179
+
+
+
+
+74 BURJ CLEAN ENERGY MODARABA
+----
+Balance as at Additions Transfer Balance as at
+ July 01, 2025 during the year during the year June 30, 2026
+ (Rupees)
+5.3 Capital work in progress (CWIP)
+
+ Engineering, procurement & construction 13,535,000 1,478,046,197 (1,491,581,197) -
+ Other attributable cost 83,983,029 212,907,027 (93,332,610) 203,557,446
+ Solar power systems and related accessories - 32,410,598 (32,410,598) -
+ 97,518,029 1,723,363,822 (1,617,324,405) 203,557,446
+
+
+5.3.1 The borrowing costs capitalised during the year in respect of qualifying assets and related capital work in progress amounted to
+ Rs.152.553 million (2025: Nil). Borrowing costs related to general borrowings were capitalised at the weighted average rate of
+ 15.63% (2025: Nil).
+
+5.3.2 Transfer during the year include amounting to Rs. 1,584 million and Rs. 14.985 million to the property plant and equipment
+ and diminishing musharaka financing, respectively.
+
+
+ 2026 2025
+ (Rupees)
+6. DIMINISHING MUSHARAKA FINANCING
+
+ Diminishing musharaka financing:
+ Related Parties 5,154,084 -
+ Others 9,831,344 -
+ 14,985,428 -
+ Less: Allowance for expected credit loss (109,452) -
+ 14,875,976 -
+ Less: Current portion (2,066,634) -
+ 12,809,342 -
+
+
+
+6.1 This represents financing of home solar panels, inverters, mounting structures, wirings, batteries, protection devices, meters,
+ ancillary equipment and accessories necessary for its proper installation and operation installed at the customer's residence. The
+ term of financing is for three to seven years.
+
+6.2 The aging of Diminishing Musharaka Financing to related party balances at the reporting date is as follows:
+
+
+
+ Not due 4,693,407 -
+ Past due 1-30 days 34,997 -
+ Past due 31-60 days 35,580 -
+ Past due 61-90 days 36,173 -
+ Past due more than 90 days 353,927 -
+ 5,154,084 -
+
+
+6.3 The maximum amount outstanding from a related party during the year based on month end balances, was Rs. 36,173.
+
+6.4 Movement of allowance for expected credit losses in respect of diminishing musharaka financing:
+
+
+ Balance as at July 01 - -
+ Charge for the year/period 109,452 -
+ Write off during the year/period - -
+ 109,452 -
+ Balance as at June 30 109,452 -
+
+
+
+
+76 BURJ CLEAN ENERGY MODARABA
+----
+Note 2026 2025
+ (Rupees)
+21. TRADE AND OTHER PAYABLES
+
+ Accrued expenses 36,376,932 13,480,742
+ Audit fee payable 1,040,000 -
+ Sindh Workers' Welfare Fund 21.1 2,936,875 1,121,601
+ Sales tax payable 24,079,260 1,527,074
+ Advance from customers 1,245,200 -
+ 65,678,267 16,129,417
+
+
+21.1 Sindh Workers' Welfare Fund
+
+ Balance at beginning of the year/period 1,121,601 -
+ Additions during the year/period 2,936,875 1,121,601
+ Payments made during the year/period (1,121,601) -
+ Balance at end of the year/period 2,936,875 1,121,601
+
+
+
+22. DUE TO RELATED PARTY
+
+ Burj Investment Management Limited - 12,759,322
+ Burj Solar Energy (Private) Limited - 3,000,994
+ Burj Wind Energy (Private) Limited - 5,713,476
+ - 21,473,792
+
+
+
+23. SHORT TERM BORROWING
+ Description As at Finance As at
+ Receipts Repaid
+ Note July 01, 2025 cost June 30, 2026
+ (Rupees)
+
+ Sukuk certificates I 23.1 - 683,300,000 61,692,932 (744,992,932) -
+ Sukuk certificates II 23.2 - 130,000,000 5,188,888 (135,188,888) -
+ Sukuk certificates III 23.3 - 988,175,000 27,774,811 - 1,015,949,811
+ - 1,801,475,000 94,656,631 (880,181,820) 1,015,949,811
+
+
+
+23.1 This represents Sukuk Certificates issued on July 10, 2025 amounting to Rs. 700 million at a profit of 6 months KIBOR plus
+ 1.75% per annum. The mark-up and the principal is paid at the time of maturity on January 09, 2026. The sukuk certificates
+ were rated, unsecured and privately placed.
+
+23.2 This represents Sukuk Certificates issued on December 22, 2025 amounting to Rs. 130 million at a profit of 3 months KIBOR
+ plus 1.75% per annum in the form of private placement. The mark-up and the principal is paid at the time of maturity on March
+ 29, 2026.
+
+23.3 This represents Sukuk Certificates issued on April 23, 2026 amounting to Rs. 1000 million at a profit of 6 months KIBOR plus
+ 1.5% per annum. The sukuk certificates were rated, unsecured and privately placed. The mark-up and the principal is payable
+ at the time of maturity on October 23, 2026.
+
+24. CONTINGENCIES AND COMMITMENTS
+
+24.1 There were no contingencies and commitments as at June 30, 2026 (2025: Nil).
+
+
+
+
+82 BURJ CLEAN ENERGY MODARABA
+----
+CONSOLIDATED STATEMENT OF FINANCIAL POSITION
+AS AT JUNE 30, 2026
+
+ Note 2026 2025
+ (Rupees)
+
+ASSETS
+
+ NON-CURRENT ASSETS
+ Property, plant and equipment 5 2,401,118,798 679,836,650
+ Intangible assets 7,228,801 3,600,000
+ Diminishing musharaka financing 6 12,809,342 -
+ Long term investments 7 572,180,000 572,180,000
+ Long term deposits and prepayments 8 7,855,000 9,639,582
+ Preliminary expenses and floatation costs 9 29,806,545 38,435,709
+ 3,030,998,486 1,303,691,941
+ CURRENT ASSETS
+ Trade debts & ijara rentals receivable 10 111,994,154 28,139,473
+ Current portion of diminishing musharaka financing 6 2,066,634 -
+ Short term investment 11 788,171,300 68,042,675
+ Loans, advances, deposits, prepayments and other receivables 12 144,841,001 108,387,982
+ Due from related parties 13 245,373,449 53,400,106
+ Cash and bank balances 14 95,026,777 56,610,416
+ 1,387,473,315 314,580,652
+ TOTAL ASSETS 4,418,471,801 1,618,272,593
+ EQUITY AND LIABILITIES
+ CAPITAL AND RESERVES
+
+ Authorized certificate capital 100,000,000
+ (2025: 100,000,000) certificates of Rs.10 each 1,000,000,000 1,000,000,000
+
+ Issued subscribed and paid-up certificate capital 15 1,000,000,000 1,000,000,000
+ Advance against future issue of certificates 16 35,000,000 20,000,000
+ Unappropriated profit 111,632,382 59,372,934
+ 1,146,632,382 1,079,372,934
+ NON-CURRENT LIABILITIES
+ Lease liability 17 27,982,033 6,506,546
+ Long term financing - secured 18 1,912,785,105 351,119,117
+ Security deposit 19 33,401,694 33,401,694
+ Long term payable 20 22,230,169 -
+ Employee benefit obligation 40 17,810,292 7,407,232
+ Deferred tax 21 17,574,048 -
+ 2,031,783,341 398,434,589
+ CURRENT LIABILITIES
+ Current maturity of lease liability 17 10,216,261 2,945,150
+ Current maturity of long term financing - secured 18 128,004,016 61,064,200
+ Trade and other payables 22 47,937,021 18,604,359
+ Due to related parties 23 15,841,153 47,361,521
+ Short term borrowing 24 1,015,949,811 -
+ Accrued markup 4,741,951 -
+ Unclaimed dividend 382,644 -
+ Taxation - net 25 16,983,221 10,489,840
+ 1,240,056,078 140,465,070
+TOTAL EQUITY AND LIABILITIES 4,418,471,801 1,618,272,593
+
+CONTINGENCIES AND COMMITMENTS 26
+
+The annexed notes from 1 to 50 form an integral part of these consolidated financial statements.
+
+
+
+
+ Chief Executive Officer Chief Financial Officer Director Director
+
+
+104 BURJ CLEAN ENERGY MODARABA
+----
+Note 2026 2025
+ (Rupees)
+7. LONG TERM INVESTMENTS
+
+ At fair value through other comprehensive income
+
+ JPL Holding PTE Limited 7.1 572,180,000 572,180,000
+
+
+7.1 The Holding Company has a 5.07% equity holding in JPL Holding PTE. Limited, a company incorporated and domiciled in
+ the Republic of Singapore, with its registered office and principal place of business is located at 9 Straits View # 06-07,
+ Marina One West Tower, Singapore 018937.The investment has no material contingencies as of June 30, 2026.
+
+
+8. LONG TERM DEPOSITS AND PREPAYMENTS
+
+ Prepayments 5,250,000 5,850,000
+ Deposits 3,205,000 4,389,582
+ 8,455,000 10,239,582
+ Less: current portion 12 (600,000) (600,000)
+ 7,855,000 9,639,582
+
+
+9. PRELIMINARY EXPENSES AND FLOATATION COSTS
+
+ At the beginning of the year 38,435,709 -
+ Additions during the year / period 9.1 - 43,145,824
+ Amortization charged during the year / period (8,629,164) (4,710,115)
+ At the end of the year 29,806,545 38,435,709
+
+
+
+9.1 This represents expenses incurred in respect of issue of the Modaraba certificates to the public and includes cost of organization
+ and floatation of the Holding Modaraba, cost of printing, publication and distribution of the prospectus, underwriting expenses,
+ commission to the bankers to the issue and brokerage and other ancillary cost.
+
+
+10. TRADE DEBTS & IJARA RENTALS RECEIVABLE
+
+ Ijara / lease rental receivable 111,994,154 28,139,473
+
+
+11. SHORT TERM INVESTMENT
+
+ At amortised cost:
+ Term deposits receipts 11.1 730,000,000 -
+ At fair value through profit or loss:
+ Investment in mutual funds 11.2 58,171,300 68,042,675
+ 788,171,300 68,042,675
+
+
+11.1 These carry profit at the rate of 10.5% to 11.63% per annum from Bank Islami Pakistan Limited having maturity ranges from
+ one month to twelve months.
+
+11.2 Investment in mutual funds
+
+ 2026 2025 2026 2025
+ ––––––– Number of units ––––––– Cost Fair value Cost Fair value
+ –––––––––––––––––––––––––––––––––––––––––––––– Rupees ––––––––––––––––––––––––––––––––––––––––
+
+ 665,878 893,959 Meezan Rozana Amdani Fund 33,293,917 33,293,917 44,697,964 44,697,964
+ 497,548 466,894 Meezan Daily Income Fund 24,877,383 24,877,383 23,344,711 23,344,711
+ 1,163,426 1,360,853 58,171,300 58,171,300 68,042,675 68,042,675
+
+
+
+
+ ANNUAL REPORT 2026 119
+----
+Note 2026 2025
+ (Rupees)
+22. TRADE AND OTHER PAYABLES
+
+ Accrued expenses 36,376,932 13,480,742
+ Withholding tax payable 1,416,949 119,174
+ Audit fee payable 1,752,800 546,000
+ Sindh Workers' Welfare Fund 22.1 2,936,875 1,121,601
+ Advance from customers 1,245,200 -
+ Other payable 4,208,265 3,336,842
+ 47,937,021 18,604,359
+
+22.1 Sindh Workers' Welfare Fund
+
+ At the beginning of the year 1,121,601 -
+ Additions during the year / period 2,936,875 1,121,601
+ Payments made during the year / period (1,121,601) -
+ At the end of the year 2,936,875 1,121,601
+
+23. DUE TO RELATED PARTY
+
+ Burj Investment Management Limited 7,642,515 29,901,837
+ Burj Wind Energy (Private) Limited 8,198,638 17,459,684
+ 15,841,153 47,361,521
+
+24. SHORT TERM BORROWING
+ Description As at Finance As at
+ Receipts Repaid
+ Note July 01, 2025 cost June 30, 2026
+ (Rupees)
+
+ Sukuk certificates I 24.1 - 683,300,000 61,692,932 (744,992,932) -
+ Sukuk certificates II 24.2 - 130,000,000 5,188,888 (135,188,888) -
+ Sukuk certificates III 24.3 - 988,175,000 27,774,811 - 1,015,949,811
+ - 1,801,475,000 94,656,631 (880,181,820) 1,015,949,811
+
+
+24.1 This represents Sukuk Certificates issued on July 10, 2025 amounting to Rs. 700 million at a profit of 6 months KIBOR plus
+ 1.75% per annum. The mark-up and the principal is paid at the time of maturity on January 09, 2026. The sukuk certificates
+ were rated, unsecured and privately placed.
+
+24.2 This represents Sukuk Certificates issued on December 22, 2025 amounting to Rs. 130 million at a profit of 3 months KIBOR
+ plus 1.75% per annum in the form of private placement. The mark-up and the principal is paid at the time of maturity on March
+ 29, 2026.
+
+24.3 This represents Sukuk Certificates issued on April 23, 2026 amounting to Rs. 1000 million at a profit of 6 months KIBOR plus
+ 1.5% per annum. The sukuk certificates were rated, unsecured and privately placed. The mark-up and the principal is payable
+ at the time of maturity on October 23, 2026.
+
+25. TAXATION - NET
+
+ At the beginning of the year 10,489,840 -
+ Balance due to acquisition - (489,126)
+ Tax deducted during the year (42,378,115) (17,751,754)
+ Advance tax paid for the current tax year (2,462,318) -
+ Income tax paid during the period / year (6,377,702) -
+ Levies charge for the year 2,094,798 19,875,742
+ Current tax for the year 55,616,718 8,854,978
+ At the end of the year 16,983,221 10,489,840
+
+26. CONTINGENCIES AND COMMITMENTS
+
+26.1 There were no contingencies and commitments as at June 30, 2026 (2025: Nil).
+
+
+124 BURJ CLEAN ENERGY MODARABA
+----
+Note 2026 2025
+ (Rupees)
+30.2 Auditors' remuneration:
+
+ Audit fee for unconsolidated financial statements 1,100,000 950,000
+ Audit fee for consolidated financial statements 300,000 250,000
+ Fee for half yearly review 150,000 100,000
+ Statutory certifications and other services 80,000 150,000
+ Out of pocket expenses 220,000 145,000
+ 1,850,000 1,595,000
+
+
+31. OTHER INCOME
+
+ Income from financial assets
+ Dividend income - 20,984,329
+ Income from investment in mutual funds 7,223,443 8,708,408
+ Profit on bank deposits 32,251,364 11,138,783
+ Gain on initial recognition of financial liability 31.1 18,817,748 -
+
+ Income from non financial assets
+ Insurance claim - 7,755,400
+ Claim against revenue loss - 9,000,000
+ Exchange gain on foreign currency balance - 23,078
+ Bargain purchase gain 31.2 - 12,051,685
+ Others - 485,600
+ 58,292,555 70,147,283
+
+
+31.1 This represents gain on initial recognition of vehicles acquired during the period as disclosed in the Note 19.
+
+31.2 Bargain purchase gain
+
+ Fair value of consideration paid - 218,939,600
+ Fair value of noncontrolling interest - -
+ - 218,939,600
+ Less:
+ Total assets - 779,578,580
+ Total liabilities - (548,587,295)
+ - 230,991,285
+ - (12,051,685)
+
+
+31.3 This represents bargain purchase gain on the acquisition of the subsidiary arising due to the net identifiable assets of the
+ subsidiary at the time of acquisition exceeding the purchase price.
+
+32. FINANCIAL CHARGES
+
+ Profit on
+ - Long term finance 76,022,118 41,818,791
+ - Short term finance 37,225,286 -
+ - Lease liabilities 17 441,812 3,435,256
+ - Interest unwinding on payable to related party 1,575,281 -
+ - Exchange loss on foreign currency balance 14,115 -
+ 115,278,612 45,254,047
+
+
+33. MODARABA MANAGEMENT COMPANY`S REMUNERATION
+
+ Modaraba Management Company's remuneration 33.1 16,315,970 6,231,116
+
+
+
+
+126 BURJ CLEAN ENERGY MODARABA
+----
+44.2 Liquidity risk
+
+ Liquidity risk is the risk that the Group will not be able to generate sufficient cash resources to settle its obligations in full as they
+ fall due or can only do so on terms that are materially disadvantageous. In the case of Group, the liquidity level of Group
+ remained on satisfactory level during the year and Group did not face any difficulty or problem for generation of liquidity.
+
+ The following are the contractual maturities of financial liabilities, including estimated profit payments:
+
+
+ 2026
+ Carrying Contractual Within Between Later than Total
+ Amount Cashflows 1 year 1 to 5 years 5 years
+ (Rupees)
+
+ Diminishing musharaka financing 14,875,976 14,875,976 2,066,634 9,731,172 3,078,170 14,875,976
+ Long term financing - secured 2,040,789,121 2,040,789,121 128,004,016 776,176,486 1,136,608,619 2,040,789,121
+ Security deposit 33,401,694 33,401,694 - - 33,401,694 33,401,694
+ Short term borrowing 1,015,949,811 1,015,949,811 1,015,949,811 - - 1,015,949,811
+ Lease liabilities 38,198,294 38,198,294 10,169,810 28,028,484 - 38,198,294
+ Long term payable 22,230,169 22,230,169 - 22,230,169 - 22,230,169
+ Trade and other payables 47,937,021 47,937,021 47,937,021 - - 47,937,021
+ Finance cost accrued 4,741,951 4,741,951 4,741,951 - - 4,741,951
+ Unclaimed dividend 382,644 382,644 382,644 - - 382,644
+ 3,218,506,681 3,218,506,681 1,209,251,887 836,166,311 1,173,088,483 3,218,506,681
+
+ Mitigating / managing the risk
+
+ The Group’s policy is to invest the majority of its assets in investments that includes Term deposit receipts and Mutual Funds
+ that are having short-term maturities. Only a limited proportion of its investments are of long-term in nature.
+
+ 2025
+ Carrying Contractual Within Between Later than Total
+ Amount Cashflows 1 year 1 to 5 years 5 years
+ (Rupees)
+
+ Long term financing - secured 412,183,317 412,183,317 128,004,016 (913,493,514) 1,197,672,815 412,183,317
+ Security deposit 33,401,694 33,401,694 68,247,283 (68,247,283) 33,401,694 33,401,694
+ Trade and other payables 18,604,359 13,480,742 13,480,742 - - 13,480,742
+ Lease liabilities 9,451,696 5,726,648 3,493,217 2,233,431 - 5,726,648
+ Due to related parties 47,361,521 21,473,792 21,473,792 - - 21,473,792
+ 75,417,576 40,681,182 38,447,751 2,233,431 - 40,681,182
+
+
+44.3 Market risk
+
+ Market risk is the risk that the value of the financial instrument may fluctuate as a result of changes in market interest rates or
+ the market price due to change in credit rating of the issuer or the instrument, change in market sentiments, speculative
+ activities, supply and demand of securities and liquidity in the market. The Group incurs financial liabilities to manage its market
+ risk. All such activities are carried out with the approval of the Board.
+
+ Market risk management is further analysed in three categories:
+
+ (a) Interest rate risk management
+ (b) Currency risk management
+ (c) Price risk management
+
+ (a) Interest rate risk
+
+ The interest rate risk is the risk that the fair value of the financial instrument will fluctuate due to the changes in the market
+ interest rates. Sensitivity to the interest rate risk arises from mismatch of financial assets and liabilities that mature in a given
+ period.
+
+
+
+ ANNUAL REPORT 2026 135
+----
+(c) Price risk
+
+ Other price risk represents the risk that the fair value or future cash flows of a financial instrument will fluctuate because of
+ changes in the market prices (other than those arising from interest / mark up rate risk or currency risk), whether those
+ changes are caused by factors specific to the individual financial instrument or its issuer, or factors affecting all or similar
+ financial instruments traded in the market. As of the reporting date, the Group was not exposed to any price.
+
+
+ 2026 2025
+ (Rupees)
+
+45. FINANCIAL INSTRUMENTS BY CATEGORY
+
+ Financial assets as per statement of financial position:
+ - At fair value through other comprehensive income
+ Long term investment - JPL Holding PTE. Limited 572,180,000 572,180,000
+ - At fair value through profit or loss
+ Short term investments in mutual funds 58,171,300 68,042,675
+
+ - At amortized cost
+ Long term deposits 3,205,000 4,389,582
+ Trade debts & Ijara rental receivables 111,994,154 28,139,473
+ Short term investments in Term deposit receipts 730,000,000 -
+ Loans, deposits and other receivables 22,099,798 107,787,982
+ Due from related parties 245,373,449 53,400,106
+ Bank balances 95,026,777 56,610,416
+ 1,207,699,178 250,327,559
+ Total financial assets 1,838,050,478 890,550,234
+
+ Financial liabilities as per statement of financial position:
+
+ - At amortized cost
+ Long term financing - secured 2,040,789,121 412,183,317
+ Short term borrowing 1,015,949,811 -
+ Lease liabilities 38,198,294 9,451,696
+ Long term payable 22,230,169 -
+ Trade and other payables 46,691,821 18,604,359
+ Finance cost accrued 4,741,951 -
+ Due to related parties 15,841,153 47,361,521
+ Unclaimed dividend 382,644 -
+ 3,184,824,964 487,600,893
+
+
+46. CAPITAL RISK MANAGEMENT
+
+ The Group's objective when managing capital, is to safeguard the Group's ability to provide return to certificate holders and
+ benefits for other stakeholders, and to maintain a strong capital base to support the sustained development of its business. The
+ Board regularly monitors the capital structure of the Group by ensuring that appropriate capital is injected and manages its
+ capital structure by monitoring return on net assets and makes adjustments to it in the light of changes in economic conditions.
+ There were no changes to the Group's approach to capital management during the period and the Group is not subject to
+ externally imposed capital requirements.
+
+ The Group manages its capital structure by making adjustments to it in the light of changes in economic conditions. To manage
+ its capital structure, the Holding Modaraba may issue certificates or use dividend policy to influence the retention rate.
+
+
+
+
+ ANNUAL REPORT 2026 137

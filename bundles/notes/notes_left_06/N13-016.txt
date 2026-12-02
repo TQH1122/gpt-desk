@@ -1,0 +1,679 @@
+Label: N13-016
+Company: Popular Islamic Modaraba
+Report year (YEAR): 2026
+
+Chairman’s Review Report
+It is my privilege to present the Annual Report of Popular Islamic Modaraba (PIM) for the year
+ended June 30, 2026. The year under review remained challenging for the financial sector,
+characterized by changing interest rates, inflationary pressures, subdued economic activity and
+heightened competition within the Islamic financial services industry. Despite these challenges,
+your Modaraba remained focused on maintaining operational stability, prudent risk management
+and adherence to its Shariah and regulatory responsibilities.
+During the year, PIM continued to pursue its business objectives with a disciplined approach, while
+maintaining a strong focus on the quality of its financing portfolio and efficient utilization of
+available resources. The changing interest-rate environment and lower financing yields, coupled
+with a challenging economic environment, affected the Modaraba’s income during the year.
+Consequently, profit after taxation stood at Rs. 15.04 million, compared with Rs. 25.71 million in
+the preceding year. Nevertheless, management remained focused on controlling costs,
+strengthening recoveries and protecting the overall financial position of the Modaraba.
+The Board of Directors continued to discharge its responsibilities with due diligence and in
+accordance with applicable laws, regulations, the Code of Corporate Governance and the Shariah
+Governance Regulations, 2023. The Board regularly reviewed the Modaraba’s business
+performance, financial position, strategic direction, risk profile, regulatory matters and Shariah
+compliance. Matters requiring consideration were appropriately presented by Management, the
+auditors, legal advisors and Shariah Advisor to facilitate informed decision-making.
+
+The Board also remained committed to maintaining effective corporate governance, transparency
+and accountability. Board meetings were supported by timely circulation of relevant agendas,
+reports and supporting documents, enabling directors to actively participate in deliberations and
+exercise effective oversight. The annual evaluation of the Board and its members was also
+undertaken in accordance with the applicable requirements.
+Looking ahead, the Modaraba will continue to focus on strengthening its core business,
+diversifying income sources, improving asset quality and identifying viable Shariah-compliant
+financing and investment opportunities. Management will remain mindful of the prevailing
+economic and market conditions and will adopt a prudent approach towards risk, liquidity and
+deployment of funds.
+On behalf of the Board, I extend my appreciation to our certificate holders, customers, regulators
+and other stakeholders for their continued confidence and support. I also acknowledge the
+commitment and efforts of the Management and employees of Popular Islamic Modaraba. The
+Board remains committed to strengthening PIM as a responsible and sustainable Islamic financial
+institution and to protecting the long-term interests of its valued certificate holders.
+ ----SD----
+Imamuddin Shouqeen
+Chairman
+
+September 30, 2026
+
+ -3-
+----
+Directors’ Report
+The Board of Directors of the Popular Islamic Modaraba Management Company (Pvt.) Limited,
+the Management Company of Popular Islamic Modaraba (the Modaraba), is pleased to present its
+report together with the audited financial statements and Auditor’s Report for the year ended June
+30, 2026.
+
+1. REVIEW OF ECONOMY:
+
+Pakistan’s economy showed a moderate recovery during FY 2025-26, with GDP growth
+improving to 3.7% compared with 3.2% in the previous year. The improvement was supported by
+improved macroeconomic conditions, fiscal consolidation and recovery in economic activity.
+
+During the year, Standard & Poor’s Global Ratings upgraded Pakistan’s long-term sovereign credit
+rating from ‘B-’ to ‘B’ with a stable outlook. The upgrade reflected improvements in institutional
+capacity, fiscal consolidation and progress in economic reforms.
+
+The external sector continued to require close monitoring., however, remained under pressure. The
+external sector remained subject to external and trade-related pressures during the year. The trade
+deficit widened amid elevated imports and external-sector pressures, while the current account
+remained relatively contained during the year. Strong workers’ remittances provided significant
+support to the external account.
+
+Inflationary pressures increased during the latter part of the financial year and reached 11.10% in
+June 2026. The economic outlook has also been affected by geopolitical developments,
+particularly conflict and tensions in the Middle East, with implications for supply chain
+disruptions, energy prices and the cost of imported raw materials. Prolonged geopolitical tensions
+may further affect inflation, external balances and business conditions.
+
+The State Bank of Pakistan kept the policy rate unchanged at 11.5% at its Monetary Policy
+Committee meeting held on September 14, 2026.
+
+Going forward, Pakistan’s economic outlook will remain sensitive to global energy prices,
+geopolitical developments, inflationary trends and external financing conditions.
+
+2. Financial Highlights:
+
+The summarized financial results for the year ended June 30, 2026 are as under:
+
+
+
+
+ -5-
+----
+ Appropriate accounting policies have been consistently applied in preparation of financial
+ statements, and accounting estimates used are based on reasonable and prudent judgment.
+
+  Relevant International Financial Reporting Standards (IFRS) and applicable Islamic
+ Financial Accounting Standards (IFAS), as applicable in Pakistan, provisions of the
+ Modaraba Companies and Modarabas (Floating and Control) Ordinance, 1980, the
+ Modaraba Companies and Modaraba Rules, 1981, Modaraba Regulations, 2021 and
+ directives of Securities and Exchange Commission of Pakistan have been followed in
+ preparation of financial statements, and any departures there from have been adequately
+ disclosed.
+
+  The system of internal control is appropriately designed and has been effectively
+ implemented and monitored.
+
+  There is no significant doubt about the Modaraba’s ability to continue as a going concern.
+
+  There are no outstanding statutory payments on account of taxes, duties, levies and charges
+ as at June 30, 2026 except for those disclosed in the financial statements.
+
+  During the year under review, Four (4) meetings of the Board of Directors were held and
+ all Directors attended all four meetings.
+
+  The pattern of holding certificates by the Certificate Holders is included in this annual
+ report.
+
+  The Directors, CEO, CFO/ Company Secretary and their spouses and minor children did
+ not carry out any transaction in the certificates of Modaraba during the year.
+8. Sustainability Committee (Regulation 10A):
+
+In accordance with Regulation 10A of the Listed Companies (Code of Corporate Governance)
+Regulations, 2019, as amended by S.R.O. 920(I)/2024 dated June 12, 2024, the Modaraba
+acknowledges the importance of Environmental, Social and Governance (ESG) principles in its
+business practices.
+
+During the year, the Board oversaw sustainability-related matters as part of its overall governance
+and risk oversight responsibilities. The Modaraba has undertaken initiatives relating to responsible
+financing, employee welfare, energy conservation, Shariah-compliant investment practices and
+community support.
+
+The Board will continue to review sustainability-related risks and opportunities, including their
+potential impact on the Modaraba’s strategy and operations, and will strengthen the relevant
+policies, targets, monitoring mechanisms and disclosures in accordance with applicable regulatory
+requirements.
+
+ -8-
+----
+STATEMENT OF FINANCIAL POSITION
+ AS AT JUNE 30, 2026
+
+ 2026 2025
+ASSETS Note Rupees Rupees
+
+Non-Current Assets
+Property and equipment - owned 4 10,448 15,902
+Property and equipment - Ijarah 5 2,706,302 6,475,296
+Diminishing musharaka financing 6 99,018,580 112,433,767
+Deferred tax asset-net 7 5,109,564 5,395,763
+ 106,844,894 124,320,728
+Current Assets
+Murabaha finance 8 10,056,078 31,228,831
+Current portion of diminishing musharaka 6 77,598,647 56,502,625
+Advances and other receivables 9 20,604,823 22,097,507
+Cash and bank balances 10 15,366,500 3,933,087
+ 123,626,047 113,762,050
+
+ 230,470,941 238,082,778
+EQUITY AND LIABILITIES
+
+CAPITAL AND RESERVES
+Authorized certificate capital 20,000,000
+(2025: 20,000,000) modaraba certificates
+of Rs. 10 each. 200,000,000 200,000,000
+
+Issued, subscribed and paid-up certificate capital 11 200,000,000 200,000,000
+Statutory reserve 12 28,982,350 28,982,350
+Accumulated losses (14,605,989) (9,641,925)
+Advance against equity - -
+ 214,376,361 219,340,425
+LIABILITIES
+
+Non-Current Liabilities
+Security deposits against Ijarah 718,280 1,299,279
+Deferred liability 3,058,460 2,830,002
+ 3,776,740 4,129,281
+Current Liabilities
+Accrued and other liabilities 13 1,488,847 1,367,724
+Current portion of security deposit against Ijarah 725,070 1,095,620
+Charity payable - -
+Advance Rentals Received 14 787,377 2,024,116
+Provision for taxation 4,124,609 5,151,656
+Unclaimed profit distribution 4,074,569 3,205,011
+Loan from management company 15 - -
+Management fee payable - net 971,624 1,538,213
+Sales tax on management fee 145,744 230,732
+ 12,317,840 14,613,072
+Contingencies and Commitments 16
+
+ 230,470,941 238,082,778
+
+The annexed notes from 1 to 34 form an integral part of these financial statements.
+
+ For Popular Islamic Modaraba Management Company (Private) Limited (Management Company)
+
+
+ --SD-- --SD-- --SD-- --SD--
+
+Chief Executive Officer Chief Financial Officer Director Director
+
+
+ -25-
+----
+Details of related parties of the Modaraba
+ Basis of Percentage of
+ Name of related party Nature of relationship relationship Certificate
+
+
+ Popular Islamic Modaraba Management
+ Management Commpany Management Company Company of the 57.82%
+ (Private) Limited Modaraba
+
+ Staff Gratuity Fund Associate Common
+ Management
+
+3.16 Offsetting of Financial Assets and Financial Liabilities
+
+ Financial assets and financial liabilities are set off and only the net amount is reported in the statement of financial
+ position when there is a legally enforceable right to set off the recognized amount and the Modaraba intends to
+ either settle on a net basis, or to realize the asset and settle the liability simultaneously.
+
+3.17 Segment Reporting
+
+ As per IFRS 8: "Operating Segments", segments are reported in a manner consistent with the internal reporting
+ used by the chief operating decision-maker. The Chief Executive Officer has been identified as the chief operating
+ decision-maker, who is responsible for allocating resources and assessing performance of the operating segments.
+ Segments reported are Ijarah, Murabaha and diminishing musharaka financing.
+
+3.18 Contingencies
+
+ Contingencies are disclosed when the Modaraba has possible obligation that arises from past event and whose
+ existence will be confirmed only by occurrence or non-occurrence of one or more uncertain future events not wholly
+ within the control of entity, or a present obligation that arises from past event but is not recognized because it is not
+ probable that an outflow of resources embodying economic benefit will be required to settle the obligation or, when
+ amount of obligation cannot be measured with sufficient reliability.
+
+
+3.19 Certificate capital and earning per certificate
+
+ The Modaraba presents basic and diluted earnings per certificate data for its ordinary certificates. Basic earning per
+ certificate is calculated by dividing the profit or loss attributable to ordinary certificate holders of the Modaraba by
+ the weighted average number of certificates outstanding during the year. Diluted earning per certificate is
+ determined by adjusting the profit or loss attributable to ordinary certificate holders and the weighted average
+ number of ordinary certificates outstanding for the effects of all dilutive potential ordinary certificates.
+
+
+ Ordinary certificates are classified as equity and are recorded at their face value. Incremental costs directly
+ attributable to the issue of new certificates or options are shown in equity as a deduction, net of tax, from the
+ proceeds.
+
+3.20 Profit distribution and other appropriations of profit
+
+ Profit distribution and other appropriations of profit are recognized in the year in which these are approved. Transfer
+ to statutory reserve and any of the mandatory appropriations as may be required by law are recognized in the period
+ to which these relate.
+
+ -37-
+----
+9. ADVANCES AND OTHER RECEIVABLES
+
+ Advances 14,159,200 18,356,388
+ Loan to employees 9.1 366,850 369,850
+ Profit / rental receivable 3,973,196 2,031,368
+ Other receivable 1,074,821 469,265
+ Advance income tax 1,030,756 870,636
+ 20,604,823 22,097,507
+
+9.1 This includes interest free loan to employees in accordance with the policy of the Modaraba duly approved by the Board.
+ 2026 2025
+10. CASH AND BANK BALANCES Note Rupees Rupees
+
+ In hand 70,040 133,370
+ At banks
+ Deposit accounts 10.1 13,042,251 2,411,478
+ Dividend account 2,179,266 1,310,168
+ State Bank of Pakistan 74,943 78,071
+ 15,296,460 3,799,717
+
+ 15,366,500 3,933,087
+
+10.1 Deposit accounts are Shariah compliant and rate of profit on deposit accounts ranges from 4.81% to 6.75% (2025: 5.72% to 7.25%) per annum.
+
+10.2 All bank accounts are maintained within Pakistan.
+
+11. CERTIFICATE CAPITAL
+
+ 2026 2025 2026 2025
+ Number of Certificates
+
+ 20,000,000 20,000,000 Modaraba certificates of Rs. 10 each fully paid-up in cash 200,000,000 200,000,000
+
+12. STATUTORY RESERVE
+
+ Balance at beginning of the year 28,982,350 29,225,542
+ Transferred during the year from statement of profit or loss - (243,192)
+ 28,982,350 28,982,350
+
+13. ACCRUED AND OTHER LIABILITIES
+
+ Accrued expenses 370,000 281,000
+ Withholding tax payable 23,652 26,776
+ Worker's welfare fund 13.1 395,368 579,906
+ Other liabilities 699,827 480,042
+ 1,488,847 1,367,724
+13.1 MOVEMENT OF WORKER'S WELFARE FUND
+
+ Balance as at July 01 579,906 788,176
+ Addition during the year 395,368 579,906
+ Payment of Worker's Welfare Fund (579,906) (788,176)
+ Balance as at June 30 395,368 579,906
+
+13.2 Reconciliation of charity payable:
+
+ Balance as at July 01, - 677,553
+ Addition during the year - 242,019
+ Paid to recognized charitable organizations - (919,572)
+ Balance as at June 30,2026 - -
+
+14. ADVANCE RENTALS RECEIVED
+
+ Advance rentals received 787,377 2,024,116
+
+15. LOAN FROM MANAGEMENT COMPANY - -
+
+16. CONTINGENCIES AND COMMITMENTS
+
+ In the Banking Court Suit No. 2/2002 FIM v/s Trade & Trade & Others was decreed on 25-07-2003 in favor of Modaraba and Execution Application bearing No. 74/2003 was
+ filed. Thereafter, In Honorable High Court of Sindh an Appeal (1st Appeal 67/2019) was filed for the same case. The case was fixed on May 11, 2026 for serving fresh
+ notices. The last case was fixed on August 4, 2026 for arguments. The next date of the case is fixed on October 13, 2026 by the Roster Fixation for further arguments and
+ the Modaraba's legal counsel is confident that the same will be decided in favor of the Modaraba.
+
+17. INCOME
+
+ Income on Murabaha 2,455,198 3,756,215
+ Income on Ijarah 3,447,930 6,702,389
+ Income on Diminishing Musharaka 22,868,305 31,283,940
+ 28,771,434 41,742,544
+
+
+
+ -41-
+----
+22. RELATED PARTY TRANSACTIONS
+
+ The related parties comprise of associated undertakings, directors of the Modaraba Management Company. The Modaraba, in the normal course of business carries
+ out transactions with these related parties. Significant transactions with related parties are as follows:
+
+ 2026 2025
+ Name of the Nature of transactions Relationship Rupees Rupees
+ related party
+
+ Popular Islamic Modaraba management fee paid Associated Company 1,538,213 1,527,453
+ Modaraba Sales tax on modaraba management fee Associated Company 230,732 198,569
+ Management
+ Company Gratuity expense Gratuity scheme 228,457 705,899
+ (Pvt) Ltd.
+ Modaraba management fee payable Associated Company 971,624 1,538,213
+ Sales tax on modaraba management
+ fee payable Associated Company 22.1 145,744 230,732
+
+ Loan obtained from modaraba management 32,000,000 10,500,000
+ company Associated Company
+
+ Loan repaid to modaraba management Associated Company (32,000,000) (10,500,000)
+ company
+
+ Advance against equity Certificate holders -
+ Advance against equity - converted to equity - 60,000,000
+
+ Popular Islamic Balance as at the year end
+ Modaraba Loan payable to modaraba management
+ Management company Associated Company - -
+ Company
+ (Pvt) Ltd. Modaraba management fee payable Associated Company 971,624 1,538,213
+ Sales tax on modaraba management
+ fees payable Associated Company 145,744 230,732
+
+ Gratuity payable Gratuity scheme 3,058,460 2,830,002
+
+ Advance Against equity Associated Company - -
+
+22.1 The Sindh sales tax levied on remuneration of Modaraba Management Company has been charged at the rate of 15% (2025: 15%).
+
+23. FINANCIAL INSTRUMENT AND RELATED DISCLOSURES
+
+23.1 Financial risk management
+
+ The Modaraba's objective in managing risks is the creation and protection of Certificate holder's value. Risk is inherent in the Modaraba activities, but it is managed through a process
+ of ongoing identification, measurement and monitoring, subject to risk limits and other controls. The process of risk management is critical to the Modaraba's continuing profitability.
+ The Modaraba is exposed to market risk (which includes profit rate risk and price risk), credit risk and liquidity risk arising from the financial instruments it holds.
+
+ The Modaraba primarily invests in Ijaraha (lease) assets, diminishing musharaka and murabaha. Such investments are subject to varying degrees of risk, which emanate from various
+ factors that include but are not limited to:
+
+
+ - Credit risk
+ - Liquidity risk
+ - Market risk
+
+
+23.2 Credit risk and concentration of credit risk
+
+ Credit risk is the risk that one party to a financial instrument will fail to discharge an obligation and cause the other party to incur a financial loss. The Modaraba attempts to control
+ credit risk by monitoring credit exposures, limiting transactions with various parties and continuous monitoring of credit worthiness of dealing parties. The management understands
+ that the Modaraba is not exposed to any major concentration of credit risk.
+
+ Exposure to Credit Risk
+ The maximum exposure to credit risk before any credit enhancements at June 30, 2026 is the carrying amount of the financial assets as set out below:
+ 2026 2025
+ Business Rupees Rupees
+
+ Murabaha finance 10,056,078 31,228,831
+ Diminishing musharaka 176,617,227 168,936,392
+ Loan and other receivable 5,414,867 2,870,483
+ Bank balances 15,296,460 3,799,717
+
+ 207,384,631 206,835,423
+
+ Concentration of credit risk
+ Concentration is the relative sensitivity of the Modaraba's performance to development affecting a particular industry or geographical location.
+
+ Concentration of risks arise when a number of financial instruments or contracts are entered into with the same counterparty, or where a number of counterparties are engaged in
+ similar business activities, or activities in the same geographical region, or have similar economic, political and other conditions.
+
+ The Modaraba's portfolio of financial assets is broadly diversified and transactions are entered into with diverse credit worthy counterparties thereby mitigating any significant
+ concentration of credit risk. Details of Modaraba's concentration of credit risk by industrial distribution are as follows:
+
+
+
+
+ -43-
+----
+Impairment of financial assets
+ The Company assesses impairment of its financial assets using the expected credit loss (ECL) model under IFRS 9, Financial Instruments . The allowance for impairment recognised
+ against Diminishing Musharaka is disclosed in note 6. Management has assessed the credit quality of all other financial assets at the reporting date. It considers that, apart from the
+ impairment already provided for, none of the Company's other financial assets are impaired and no further allowance for expected credit losses is required.
+
+
+ Segment by class of business of Ijarah assets 2026 2025
+ Rupees % Rupees %
+
+ Cargo, trading and distribution 1,448,730 53.53 3,687,327 56.94
+ Individual 1,257,572 46.47 2,787,968 43.06
+ Hotels and resorts - -
+ 2,706,302 100 6,475,295 100
+
+ Segment by class of business of Diminishing Musharaka and Murabaha
+
+ 2026 2025
+ Rupees % Rupees %
+ Diminishing Musharaka
+ Investment companies, firms & bank 113,666,891 64.36 70,153,261 41.53
+ Individuals 62,950,336 35.64 98,783,131 58.47
+ 176,617,227 100 168,936,392 100
+ Murabaha
+ Manufacturers and Exporters 3,157,990 31.40 23,330,743 74.71
+ Spare parts manufacturers 5,467,688 54.37 6,467,688 20.71
+ Individual 1,430,400 14.22 1,430,400 4.58
+ 10,056,078 100 31,228,831 100
+
+23.2.1 Modaraba's operations are restricted to Pakistan only.
+
+23.3 Credit quality
+
+ The credit quality of Modaraba's liquid funds can be assessed with reference to external credit ratings as follows:
+
+ Rating Rating Short Rating 2026 2025
+ Long Term Agency
+ Term Rupees Rupees
+
+ Al-Baraka Bank Limited AA- A-1 JCR - VIS 15,221,517 3,721,646
+
+23.4 Liquidity risk
+ The Modaraba defines liquidity risk as the risk that funds will not be available to meet liabilities as they fall due.
+ A range of tools is used for the management of liquidity. These comprise commitment and under writings guidelines, key balance sheet ratios and medium-term funding requirements.
+ Moreover, day-to-day monitoring of future cash flows takes place and suitable levels of liquid reserves are maintained by the business.
+
+ 2026
+ Up to one One year to Over five years Total
+ year five years
+ ---------------------------------Rupees--------------------------------
+ Financial assets
+ Murabaha finance 10,056,078 - 10,056,078
+ Diminishing musharaka 77,598,647 99,018,580 176,617,227
+ Advances and other receivables 5,414,867 - 5,414,867
+ Cash and bank balances 15,366,500 - 15,366,500
+ 108,436,091 99,018,580 207,454,671
+ Financial liabilities
+ Loan from management company - - -
+ Accrued and other liabilities 1,069,827 - 1,069,827
+ Charity payable - - -
+ Unclaimed profit distribution 4,074,569 - 4,074,569
+ Management fee payable - net 971,624 - 971,624
+ 6,116,020 - 6,116,020
+
+ On-balance sheet gap 102,320,071 99,018,580 201,338,651
+
+ 2025
+ Up to one year One year to Over five years Total
+ five years
+ ---------------------------------Rupees--------------------------------
+ Financial assets
+ Murabaha finance 31,228,831 - 31,228,831
+ Diminishing musharaka 56,502,625 112,433,767 168,936,392
+ Advances and other receivables 2,870,483 - 2,870,483
+ Cash and bank balances 3,933,087 - 3,933,087
+
+ 94,535,026 112,433,767 206,968,793
+ Financial liabilities
+ Loan from management company - - -
+ Accrued and other liabilities 761,042 - 761,042
+ Charity payable - - -
+ Unclaimed profit distribution 3,205,011 - 3,205,011
+ Management fee payable - net 1,538,213 - 1,538,213
+
+ 5,504,266 - 5,504,266
+
+ On-balance sheet gap 89,030,760 112,433,767 201,464,525
+
+
+
+
+ -44-
+----
+23.5 Market risk
+
+ The risk that fair value or future cash flows of a financial instrument will fluctuate because of changes in market prices of securities due to a change in credit rating of the issuer or
+ the instrument, change in market sentiments, speculative activities, supply and demand of securities and liquidity in the market.
+
+ Market price risk
+ The risk that fair value or future cash flows of a financial instrument will fluctuate because of changes in market prices of securities due to a change in credit rating of the issuer or
+ the instrument, change in market segments, speculative activities, supply and demand of securities and liquidity in the market. The Modaraba is not exposed to any price risk.
+
+
+ Profit rate risk
+ Profit rate risk arises from the effects of fluctuations in the prevailing levels of market profit rates on the fair value of financial assets and liabilities and future cash flows.
+
+ Risk Exposure
+ The Modaraba has diminishing musharaka financing portfolio and certificate of musharaka. The majority of diminshing musharaka financing portfolio and certificate of musharaka is linked
+ with KIBOR rate as a bench mark. The Modaraba reviews KIBOR on diminishing musharaka financing portfolio and certificate of musharaka on six monthly basis.
+
+
+ As at June 30, 2026, the profile of the Modaraba’s variable value financial instruments were as follows:
+
+ Variable rate instruments
+ 2026 2025
+ Assets Rupees Rupees
+ Diminishing Musharaka 176,617,227 168,936,392
+ Murabaha 10,056,078 31,228,831 37,823,806
+ 186,673,305 200,165,223 151,125,316
+
+ Fair value sensitivity analysis for variable rate instruments
+
+ An increase of 100 basis points in profit rates would have increased / decreased the profit and loss by the amounts shown below. Reduction in profit rates by 100 basis points would have
+ a vice versa impact. This analysis assumes that all variables remain constant. The analysis is performed on the same basis for the comparative period.
+
+ Changes in Profits/(Loss) Changes in Profits/(Loss)
+ Rupees Rupees
+ Asset class (Having (Increase / Decrease)
+ variable interest rates) (+/-)
+
+ Assets
+ Diminishing Musharaka 100 basis points 1,766,172 1,689,364 1,133,015
+ Murabaha 100 basis points 100,561 312,288 378,238
+
+ Above sensitivities are calculated on the assumption that all factors remain constant except profit rates and resulting variation in fair values of the subjugated investments and impact on the
+ profit and loss.
+
+ Risk Management / Mitigation
+
+ The Modaraba monitors the profit rate environment on a regular basis to manage its exposure to profit rate fluctuations. As the Modaraba holds only floating rate instruments, its risk
+ management focuses on monitoring the profit rate sensitivity gap between financial assets and liabilities. The Modaraba ensures that any mismatch in repricing tenors is managed within
+ defined risk limits. In line with its policy, the Modaraba refrains from holding profit-bearing instruments that could significantly increase sensitivity to market profit rate movements beyond
+ the acceptable threshold.
+
+ Fair value sensitivity analysis for fixed rate instruments
+ The Modaraba does not account for any fixed rate financial assets and liabilities at fair value through profit or loss. Therefore a change in interest rates at the reporting date would
+ not affect profit and loss account.
+
+24. CAPITAL RISK MANAGEMENT
+
+ The Modaraba’s objectives when managing capital are to safeguard the Modaraba’s ability to continue as a going concern in order to provide returns for certificate holders and
+ benefits for other stakeholders and to maintain an optimal capital structure.
+
+ In order to maintain or adjust the capital structure, the Modaraba may adjust the amount of dividends paid to certificate holders, return capital to Certificate holders or issue new
+ certificates or sell assets to reduce debt.
+
+ Consistent with others in the industry, the Modaraba manages its capital risk by monitoring its liquid assets and keeping in view future investment requirements and expectation of
+ the certificate holders
+
+ As at June 30, 2026 and 2025, the Modaraba had surplus reserves to meets its requirements.
+
+25. FAIR VALUE OF FINANCIAL INSTRUMENTS
+
+ The Modaraba is of the view that the fair market value of most of the remaining financial assets and financial liabilities are not significantly different from their carrying amounts.
+
+
+25.1 Fair value hierarchy
+
+ Fair value is defined as the price that would be received to sell an asset or paid to transfer a liability in an orderly transaction between market participants at the measurement date.
+
+
+ Fair values are categorized into different levels in a fair value hierarchy based on the inputs used in the valuation techniques as follows:
+
+ Level 1 : Fair value measurements using quoted (unadjusted) in active markets for identical asset or liability.
+ Level 2 : Fair value measurements using inputs other than quoted prices included within Level 1 that are observable for the asset or liability, either directly (i.e. as prices) or indirectly
+ (i.e. derived from prices).
+ Level 3 : Fair value measurements using inputs for the asset or liability that are not based on observable market data (i.e. unobservable inputs).
+
+
+
+
+ -45-
+----
+Pattern of Shareholdings
+# Of Shareholders Shareholdings'Slab Total Shares Held
+ 147 1 TO 100 3,981
+ 783 101 TO 500 382,669
+ 62 501 TO 1000 59,023
+ 50 1001 TO 5000 137,063
+ 20 5001 TO 10000 168,373
+ 12 10001 TO 15000 165,025
+ 7 15001 TO 20000 129,650
+ 6 20001 TO 25000 142,311
+ 2 25001 TO 30000 56,000
+ 3 35001 TO 40000 106,340
+ 2 45001 TO 50000 95,500
+ 1 65001 TO 70000 65,660
+ 2 70001 TO 75000 141,700
+ 1 95001 TO 100000 100,000
+ 1 110001 TO 115000 111,500
+ 1 115001 TO 120000 118,333
+ 1 225001 TO 230000 225,571
+ 4 775001 TO 780000 3,113,252
+ 2 1555001 TO 1560000 3,113,050
+ 1 11560001 TO 11565000 11,564,999
+ 1108 20,000,000
+
+
+
+
+ -50-
+----
+Pattern of Shareholding Report
+ As of June 30, 2026
+ Categories of Shareholders Shareholders Shares Held Percentage
+
+Directors, Cheif Executive Officer, and their spouse(s) and minor children
+MALIK JUNAID EMAM 1 1,556,625 7.78
+IMAMUDDIN SHOUQEEN 1 1,556,425 7.78
+SHAHBAZ ALI MALIK 1 778,313 3.89
+NAWABZADA KAMRAN HUSSAIN MUGHAL 1 100 0.00
+
+Associated Companies, undertakings and related parties 4 13,899,938 69.50
+
+NIT & ICP 1 16,700 0.08
+
+Banks Development Financial Institutions, Non Banking Financial Financial Institutions. 3 28,000 0.14
+
+Insurance Companies - - -
+
+Modarabas and Mutual Funds - - -
+
+General Public
+ a. Local 1,074 1,961,304 9.81
+ b. Foreign 11 5,935 0.03
+Foreign Companies - - -
+Others 11 196,660 0.98
+ Totals 1,108 20,000,000 100.00
+
+
+
+ Share holders holding 10% or more Shares Held Percentage
+
+POPULAR ISLAMIC MODARABA MANAGEMENT COMPANY (PVT.) LIMITED 11,564,999 57.82
+
+
+
+
+ -51-

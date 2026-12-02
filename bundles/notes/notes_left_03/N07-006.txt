@@ -1,0 +1,450 @@
+Label: N07-006
+Company: Akzo Nobel Pakistan Limited
+Report year (YEAR): 2025
+
+STRATEGY SUSTAINABILITY LEADERSHIP AND GOVERNANCE FINANCIAL STATEMENTS | 13
+
+
+
+
+STRATEGY
+AkzoNobel operates a global portfolio of Paints and Coatings • Superdurable architectural powder coatings containing bio- specialized, high-value fire protection market and help meet
+businesses. Our approach is therefore focused on the specific attributed raw materials that help deliver reduced product carbon growing customer demand for this globally recognized technology
+requirements of different markets and customers, which results in footprint, achieved through our ongoing value chain partnership • Around €20 million is being invested at our North American
+distinct and effective strategies to outperform in the areas where with Arkema and BASF Powder Coatings sites in the US and Mexico. This will support our
+we’re active. • A new generation waterborne basecoat for vehicle repair which business in the region by removing capability and capacity
+ requires just a single visit to the spray booth, enabling faster constraints for our full powder offering and enable production of
+We’ve established the following overarching strategic pillars across processing times compared with the conventional basecoat our market-leading differentiated aesthetics for the architectural
+our portfolio of businesses: application method, and reducing both energy costs and carbon segment
+• Sustainability-driven innovation emissions
+• Growth in focus segments and markets • Next generation clearcoat for consumer electronics applications Mid-term ambitions:
+• Industrial excellence and simplifying our execution model which combines premium aesthetics with exceptional stain and
+• Active portfolio management wear resistance
+ • A “sunscreen” coating system in China which features a radiative
+ ADJUSTED EBITDA RETURN ON
+These pillars provide the foundation for our sustainable long-term cooling topcoat and a thermal radiation barrier mid-coat, helping
+value creation moving forward and are described in more detail in to cool down buildings and make them more energy efficient, MARGIN* INVESTMENT (ROI)*
+this chapter. compared with using standard mid-coat and topcoat solutions for
+ the same application
+ >16% 16-19%
+Sustainability-driven innovation Adjusted EBITDA* Industrial excellence
+ Growth in focus segments and markets growth benefit
+ CAGR: >6% €300 mln by 2027
+We’re committed to capturing the opportunities that sustainability
+presents as a catalyst for innovation. We recognize that sustainability Our growth strategy targets continued investment in growth markets
+is driving changes in our industry and believe this aligns with our and segments where we have differentiated positions, such as Volume growth Leverage ratio*
+strengths in innovation and our leadership position in sustainability. aerospace coatings, powder coatings, and marine and protective CAGR: ~2x investment grade
+ coatings. + Low single digit %
+We’re developing products that are more sustainable, which enables
+us to gain market share and generate higher margins in certain In these markets, our enhanced operational performance is Subject to ongoing market uncertainties and assuming constant currencies, on a standalone
+ basis and excludes any effects from the proposed merger with Axalta. CAGR on 2023
+markets. We’re also focused on accelerating our development supporting our mid-term growth ambitions. We also launched a baseline.
+efforts and reducing time to market. number of targeted growth investments during the year:
+ * Alternative Performance Measure: refer to Note 3 of the Consolidated financial statements
+ • A major €50 million upgrade is underway at our Waukegan, Illinois, for more details, including a reconciliation to the most directly comparable IFRS measure.
+During 2025, we launched several solutions that demonstrate our facility in the US – the company’s biggest aerospace coatings
+commitment to advance towards a more sustainable future, production site – positioning us to meet forecast production levels
+especially in our three main end-user segments – the built and support a strong, multi-year pipeline in this rapidly growing
+environment, transport and consumer goods. They included: segment
+• Award-winning powder coatings technology for protecting electric • In the UK, we’re investing more than €15 million on filler
+ battery bottom plates for EVs, tripling the life of the battery modernization and starting Chartek production at our marine and
+ shielding coatings, compared with using standard solutions for the protective site in Felling. This will strengthen our position in the
+ same application method
+
+
+AkzoNobel Report 2025
+----
+STRATEGY SUSTAINABILITY LEADERSHIP AND GOVERNANCE FINANCIAL STATEMENTS | 44
+
+
+
+ENVIRONMENTAL
+
+
+
+
+achieving our strategic objectives – such as a lack of resilience – and GHG emission reduction targets: Breakdown Scope 3
+prioritize these risks based on our risk appetite. This approach Our 50% (absolute) reduction target for 2030 encompasses the
+allows us to identify relevant risks and adapt to, or mitigate, these
+ Scope and methodology following categories, covering around 96% of our total Scope 3
+risks. In addition to our risk management approach, the other key emissions:
+areas that influence our resilience are (sustainable) operations, We have a target of 50% carbon emissions reduction for Scope 1 • Upstream: Category 1 (purchased goods and services, including
+innovation and the ability to adapt. and Scope 2 (market-based) by 2030 (baseline 2018, absolute) and packaging)
+ a target of 50% carbon emissions reduction for Scope 3 by 2030 • Downstream: Category 10 and 11 (application and use of sold
+We have the following mitigations in place: (baseline 2018, absolute). This is validated by the Science Based products), VOC emissions and Category 12 (end-of-life)
+• A balanced geographic presence with revenue generated from all Targets initiative and is in line with a 1.5˚C global warming scenario.
+ regions and continued investment focus on higher growth markets Our 2025 Scope 3 data can be found at the end of this section
+ to optimize geographic spread and reduce the risk of a certain Breakdown Scopes 1 and 2 (GHG emissions table) on page 46.
+ region (or business) being impacted by climate risk Our GHG emissions under Scope 1 are spread over the fuels we use
+• Measures to improve our industrial operations, such as reducing at our sites, with natural gas being the largest contributor. The
+ complexity, improving capacity utilization and investing in the material emissions from Scope 2 are almost all related to our non-
+ modernization of our sites, helping to mitigate climate risk renewable electricity, with only some sites purchasing steam and hot
+• Ongoing portfolio adjustments and new product introductions, water from external suppliers. We currently have 16 sites (2024: 10)
+ strengthening our ability to adapt while supporting business using electricity generators with non-renewable fuels for back-up
+ continuity and continued customer relevance and emergencies. Their energy production has reduced from 1.5
+ GWh in 2024 to 0.46 GWh in 2025.
+Internal carbon pricing
+We have sustainability assessments in place for all material
+ Scopes 1 and 2 energy consumption and GHG emissions
+investment projects. For the last nine years, we’ve implemented an
+ 2024 2025
+internal carbon price for these investment decisions, anticipating the
+impact of future carbon pricing, such as EU Emission trading system Scope 1 - Direct emissions GWh GHG (ktCO2eq) GWh GHG (ktCO2eq)
+ETS2. The cost impact is now also actively used in small project Crude oil and petroleum products 36.5 9.2 27.4 7.0
+evaluations, with the goal to drive decarbonization investments at Natural gas 239.7 48.4 236.0 47.7
+our production sites. Annually, we quantify the potential transition Other fossil sources 0.0 0.0 0.0 0.0
+risk impact of any global carbon taxation by multiplying our carbon Renewable fuel sources 1.6 0.0 1.6 0.0
+footprint (Scopes 1 and 2) with the internal carbon price. To analyze Self-generated renewable electricity 16.6 0.0 20.6 0.0
+different potential scenarios, we calculate the impact using a carbon Total 294.4 57.6 285.6 54.7
+price ranging from €50 to €120 per ton, the latter being the
+ Scope 2 - Indirect emissions (market-based) GWh GHG (ktCO2eq) GWh GHG (ktCO2eq)
+suggested price by the Net Zero Climate organization. That range
+ Electricity from fossil fuels 177.2 107.2 158.1 93.7
+results in an impact well below 1% of 2025 revenues. Our suppliers
+ Steam and hot water from fossil fuels 22.5 4.5 19.0 3.8
+and customers might be impacted by carbon pricing, which creates
+ Electricity from nuclear power 11.0 0.0 9.8 0.0
+both risks and opportunities. For example, we can mitigate the
+ Electricity and hot water from renewables 342.0 0.0 354.1 0.0
+carbon cost impact for our customers by offering more sustainable
+ Total 552.7 111.7 541.0 97.5
+solutions.
+
+
+
+
+AkzoNobel Report 2025
+----
+STRATEGY SUSTAINABILITY LEADERSHIP AND GOVERNANCE FINANCIAL STATEMENTS | 48
+
+
+
+ENVIRONMENTAL
+
+
+
+
+Policy, actions and targets SVHCs, per hazard class
+ 2024 2025
+
+At AkzoNobel, SVHCs are only used in our products when it’s both
+ Hazard class Hazard class/End- SVHC sourced SVHC sourced SVHC leaving our
+permitted by applicable legislation and required by the need for the acronym point full name (in tons) (in tons) facilities1 (in tons)
+unique properties and performance. As part of this approach, we Carcinogenic (Article
+continuously invest in sustainable innovation to reduce carbon Carc 57a) 1,299 1,452 1,053
+footprint and the use of SVHCs. Our policy relates to SVHCs Endocrine disrupting
+purchased and used in our own operations. The policy is reviewed properties (Article 57(f)
+ ED ENV - environment) 8,808 8,638 671
+and updated, if necessary, on an annual basis. Monitoring of the
+ Endocrine disrupting
+substances used in our products is a continuous process conducted properties (Article 57(f)
+by our Product Safety and Regulatory Affairs (PSRA) department. ED HH - human health) 8,168 7,700 285
+The Executive Committee is accountable for implementation of the Equivalent level of
+policy. Currently, we don’t have a generic policy or target for the concern having
+ probable serious
+phase out of all SVHCs.
+ effects to the
+ environment (Article
+The total amount of SVHCs procured in 2025 amounted to 22,946 EqLoC ENV 57(f) - environment) 7,356 7,373 671
+tons (2024: 23,234), representing <1% of total purchased volumes, Equivalent level of
+based on the substances of very high concern as included in the concern having
+ probable serious
+REACH list as per January 1 of the reporting year, which is the same effects to human health
+as last year. The total amount in the table opposite doesn’t reconcile (Article 57(f) - human
+to this number as certain substances have multiple end-point hazard EqLoC HH health) 7,356 7,373 671
+ Muta Mutagenic (Article 57b) 3,273 3,068 2,906
+classes. The difference between sourced and sold volumes is related
+ PBT PBT (Article 57d) 86 42 96
+to the irreversible chemical conversion that many of the SVHCs we
+ Toxic for reproduction
+use undergo during the manufacturing process, which means they Repro (Article 57c) 8,721 8,124 630
+are no longer present as identifiable SVHCs in our end products. The
+ Respiratory sensitising
+total quantity of SVHCs leaving our facilities as part of products is properties (Article 57(f)
+26% of the procured quantity of SVHCs, and mainly relates to Resp. Sens. - human health) 1,979 1,915 205
+SVHCs with mutagenic and carcinogenic hazard classes. vPvB vPvB (Article 57e) 110 193 187
+
+ 1 Newly reported data point, therefore no availability of comparative data for 2024.
+The vast majority (>97%) of our SVHC purchases relate to our
+Performance Coatings businesses (2024: >95%). In terms of our
+sold products containing SVHCs, >90% relate to the same business.
+
+
+
+
+AkzoNobel Report 2025
+----
+STRATEGY SUSTAINABILITY LEADERSHIP AND GOVERNANCE FINANCIAL STATEMENTS | 73
+
+
+
+
+METRICS TABLE
+
+SUSTAINABILITY PERFORMANCE SUMMARY1
+
+
+ Unit of
+Chapter ESRS DR Metric name measurement 2021 2022 2023 2024 2025 Target 2030
+Own workforce ESRS 2 ESRS 2 General disclosures Supervisory Board equal gender representation (percentage of female) % 33 43
+Own workforce ESRS 2 ESRS 2 General disclosures Board of Management equal gender representation (percentage of female) % 0 0
+Own workforce ESRS 2 ESRS 2 General disclosures Executive Committee equal gender representation (percentage of female) % 20 11
+Own workforce ESRS 2 ESRS 2 General disclosures Number of employees at executive level (top management) Number 305 257
+Own workforce ESRS 2 ESRS 2 General disclosures Female executives % 22 26 25 26 27 30
+Own workforce ESRS 2 ESRS 2 General disclosures Number of non-executive members Number 9 7
+Own workforce ESRS 2 ESRS 2 General disclosures Percentage of employees at top management level % 1 1
+Climate change E1 E1-5 Total energy consumption related to own operations MWh 905,814 844,508 843,146 847,081 826,606
+Climate change E1 E1-5 Non-renewable energy production MWh 1,475 457
+Climate change E1 E1-5 Renewable energy production MWh 9,708 12,642 18,077 20,042 26,660
+ Energy intensity from activities in high climate impact sectors (total energy
+Climate change E1 E1-5 consumption per net revenue) MWh/€ 0.00008 0.00008
+Climate change E1 E1-5 Total energy consumption from activities in high climate impact sectors MWh 905,814 844,508 843,146 847,081 826,606
+Climate change E1 E1-5 Total energy consumption from fossil sources MWh 475,835 440,448
+Climate change E1 E1-5 Total energy consumption from nuclear sources MWh 11,092 9,821
+Climate change E1 E1-5 Total energy consumption from renewable sources MWh 260,488 272,844 333,540 360,154 376,338
+Climate change E1 E1-5 Fuel consumption from renewable sources MWh 1,562 1,603
+ Consumption of purchased or acquired electricity, heat, steam, and cooling from
+Climate change E1 E1-5 renewable sources MWh 341,961 354,095
+Climate change E1 E1-5 Consumption of self-generated non-fuel renewable energy MWh 8,759 11,139 15,957 16,631 20,641
+Climate change E1 E1-5 Fuel consumption from crude oil and petroleum products MWh 36,516 27,431
+Climate change E1 E1-5 Fuel consumption from natural gas MWh 270,391 253,859 246,523 239,643 235,947
+Climate change E1 E1-5 Fuel consumption from other fossil sources MWh 0 0
+ Consumption of purchased or acquired electricity, heat, steam, or cooling from fossil
+Climate change E1 E1-5 sources MWh 199,676 177,070
+Climate change E1 E1-5 Percentage of fossil sources in total energy consumption % 56 53
+Climate change E1 E1-5 Percentage of energy consumption from nuclear sources in total energy consumption % 1 1
+Climate change E1 E1-5 Percentage of renewable sources in total energy consumption % 29 32 40 43 46
+Climate change E1 E1-5 Net revenue from activities in high climate impact sectors € millions 10,711 10,158
+Climate change E1 E1-5 Net revenue from activities other than in high climate impact sectors € millions 0 0
+Climate change E1 E1-6 Net revenue2 € millions 10,711 10,158
+Climate change E1 E1-6 Net revenue used to calculate GHG intensity € millions 10,711 10,158
+Climate change E1 E1-6 GHG emissions intensity, location-based (total GHG emissions per net revenue) tCO2eq/€ 0.00126 0.00122
+
+1 All data points with no data before 2024 are newly reported data points resulting from the implementation of CSRD, with no availability of historical reliable and/or comparative data.
+2 This reconciles to revenue as included in the Consolidated statement of income of the Financial statements.
+
+
+
+
+AkzoNobel Report 2025
+----
+STRATEGY SUSTAINABILITY LEADERSHIP AND GOVERNANCE FINANCIAL STATEMENTS | 74
+
+
+
+METRICS TABLE
+
+
+
+
+ Unit of
+Chapter ESRS DR Metric name measurement 2021 2022 2023 2024 2025 Target 2030
+Climate change E1 E1-6 GHG emissions intensity, market-based (total GHG emissions per net revenue) tCO2eq/€ 0.00125 0.00121
+Climate change E1 E1-6 Percentage of Scope 1 GHG emissions from regulated emission trading schemes % 0 0
+ Percentage of contractual instruments used for purchase of energy bundled with
+Climate change E1 E1-6 attributes about energy generation in relation to Scope 2 GHG emissions % 28 41
+ Percentage of contractual instruments used for purchase of unbundled energy
+Climate change E1 E1-6 attribute claims in relation to Scope 2 GHG emissions % 35 26
+Climate change E1 E1-6 Percentage of contractual instruments, Scope 2 GHG emissions % 63 67
+Climate change E1 E1-6 Percentage of GHG Scope 3 calculated using primary data % 5 14 19
+Climate change E1 Other disclosures Total energy consumption per ton of production KWh/t 271 272 253 251 248 2203
+Climate change E1 Other disclosures Renewable electricity (own operations) % 45 50 62 65 69 100
+ Total amount of substances of very high concern that are generated or used during
+Pollution E2 E2-5 production or that are procured Metric ton 23,234 22,946
+Pollution E2 E2-5 Total amount of substances of very high concern that leave our facilities Metric ton 6,037
+Water and marine
+resources E3 E3-4 Total water consumption in areas at water risk, including high water stress areas m3 402,782 698,484
+ The % of post-consumer recycled (PCR) content in plastic packaging Decorative
+Circular economy E5 E5-4 Paints Europe % 43 53 50 (by 2025)
+Circular economy E5 E5-4 Post-consumer recycled (PCR) content in plastic packaging Decorative Paints Europe Metric ton 6,754 6,321
+Circular economy E5 E5-5 Total waste generated Metric ton 96,910 95,646
+Circular economy E5 E5-5 Total amount of hazardous waste Metric ton 51,295 48,224
+Circular economy E5 E5-5 Hazardous waste diverted from disposal Metric ton 35,231 32,597
+Circular economy E5 E5-5 Hazardous waste directed to disposal Metric ton 16,065 15,628
+Circular economy E5 E5-5 Non-hazardous waste directed to disposal Metric ton 13,546 12,196
+Circular economy E5 E5-5 Non-hazardous waste diverted from disposal Metric ton 32,068 35,226
+Circular economy E5 E5-5 Hazardous waste directed to disposal by incineration (W2) Metric ton 12,567 11,874
+Circular economy E5 E5-5 Non-hazardous waste directed to disposal by incineration (W5) Metric ton 9,568 8,507
+Circular economy E5 E5-5 Hazardous waste directed to disposal by landfilling (W1) Metric ton 190 92
+Circular economy E5 E5-5 Non-hazardous waste directed to disposal by landfilling (W4) Metric ton 2,352 2,239
+Circular economy E5 E5-5 Hazardous waste directed to disposal by other disposal operations (W3) Metric ton 3,307 3,662
+Circular economy E5 E5-5 Non-hazardous waste directed to disposal by other disposal operations (W6) Metric ton 1,625 1,450
+Circular economy E5 E5-5 Hazardous waste diverted from disposal by recycling (W7) Metric ton 24,546 21,674
+Circular economy E5 E5-5 Non-hazardous waste diverted from disposal by recycling (W8) Metric ton 25,619 26,373
+Circular economy E5 E5-5 Hazardous waste diverted from disposal by other recovery operations (W9) Metric ton 10,684 10,923
+Circular economy E5 E5-5 Non-hazardous waste diverted from disposal by other recovery operations (W10) Metric ton 6,449 8,853
+Circular economy E5 E5-5 Non-recycled waste Metric ton 46,744 47,599
+Circular economy E5 E5-5 Percentage of non-recycled waste % 48 50
+ Expected durability of the products placed on the market, in relation to the industry
+Circular economy E5 E5-5 average for each product group as % of revenue % 13.3 14.1
+Circular economy E5 Other disclosures Circular use of materials in our own operations % 58 54 55 74 75 100
+
+3 Baseline for total energy efficiency as of 2018 is 275 KWh/t.
+
+
+
+
+AkzoNobel Report 2025
+----
+STRATEGY SUSTAINABILITY LEADERSHIP AND GOVERNANCE FINANCIAL STATEMENTS | 119
+
+
+
+
+REMUNERATION REPORT
+
+
+
+Remuneration for the Board of Management in 2025
+
+Remuneration of Board of Management for the reported financial year in €
+ Fixed remuneration Variable remuneration
+ Post-contract Termination and other Fixed/
+ Base salary Fringe benefits1 One-year STI2 Multi-year variable LTI compensation benefits Total remuneration Variable
+ Based on 2024 2025 2024 2025 2024 2025 2024 2025 2024 2025 2024 2025 2024 2025 2025
+Greg Poux–
+Guillaume IFRS 2
+(CEO) expenses3 1,290,000 1,290,000 154,700 155,500 934,928 1,491,111 2,773,163 3,107,602 215,400 249,700 — — 5,368,191 6,293,913 27/73
+ Market value
+ at year-end4 1,290,000 1,290,000 154,700 155,500 934,928 1,491,111 1,411,906 2,697,922 215,400 249,700 — — 4,006,934 5,884,233 29/71
+Maarten de IFRS 2
+Vries (CFO) expenses3 830,000 830,000 35,400 36,200 421,474 767,518 1,457,838 1,518,645 192,600 192,600 — — 2,937,312 3,344,963 32/68
+ Market value
+ at year-end4 830,000 830,000 35,400 36,200 421,474 767,518 838,797 1,317,378 192,600 192,600 — — 2,318,271 3,143,696 34/66
+1 Fringe benefits consist of car arrangements, social security contributions for Maarten de Vries and Greg Poux-Guillaume and for the latter also temporary housing contributions.
+2 For 2024 and 2025, the Board of Management members are investing 50% of their STI proceeds (net after tax) under the Share-Matching Plan.
+3 Costs relating to share awards include non-cash expenses of Performance-Related Share Plan and Share-Matching Plan.
+4 Market value at year-end for multi-year variable LTI is based on the number of shares that became unconditional during the year, multiplied by the share price of €59.20 at December 31, 2025 (December 31, 2024: €57.96).
+
+
+This section presents insights into how the Remuneration Policy for For the financial objectives, 40% is based on adjusted operating reports dropped by 20% and the number of senior executives was
+the Board of Management was implemented in 2025. Actual income (OPI) and 30% is based on free cash flow (FCF). For the non- reduced by 18%.
+remuneration was determined in line with the Remuneration Policy financial objectives, a combination of individual objectives for both
+and no derogation of the policy has been applied. The Supervisory the CFO and CEO were selected. These objectives have been The second personal objective was industrial excellence, which
+Board has conducted scenario analyses when determining the organized around four priorities related to transformation, industrial accounted for 30% of the individual objectives and was assessed at
+(variable) remuneration outcomes. This included the assessment on excellence, portfolio management and people. The allocation of 98%. We initiated six site closures in 2025 as part of our industrial
+remuneration outcomes under the various performance scenarios percentages to each category suggests a balanced approach, excellence program, which aims to reduce complexity, improve
+and the impact of share price development (threshold and below, at- reflecting a comprehensive strategy aimed at organizational growth, capacity utilization and modernize our manufacturing footprint. This
+target and maximum). simplification of the execution model and sustainable innovation. program also includes making targeted investments, such as the
+ recently launched upgrade to our largest Aerospace Coatings
+ The first personal objective relates to organizational efficiency and manufacturing facility, located in Waukegan in the US, and the
+Base salary
+ accounted for 45%. This objective was realized at 144%. To upgrade to our site in Montataire (France). OTIF (on-time, in-full)
+In 2025, no salary adjustments were made for the CEO and CFO. enhance the efficiency of its functions, the company is simplifying remained stable at 89%.
+The salary of CEO Greg Poux-Guillaume was €1,290,000. CFO operations, accelerating decision-making and streamlining the
+Maarten de Vries earned a base salary of €830,000. company’s management structure. The plan for 2025 involved a The third personal objective, portfolio management, accounted for
+ targeted reduction of 2,200 positions globally, a reduction in 15% and was evaluated at 140%. The aim of this objective was to
+Short-term incentives (STI) managerial functions, increased team sizes and less senior executive invest in market leadership positions and recycle capital to priority
+With regard to the 2025 STI, 70% is measured on financial positions. The actual reduction in the number of positions amounted areas. The company sold its stake in Akzo Nobel India Limited,
+objectives that reflect the profitable growth the strategy aims for. The to 2,900 positions globally. The span of control improved across the including the decorative paints and liquid coatings activities in India.
+remaining 30% is measured on quantifiable non-financial objectives. organization by 14%. The number of managers with less than four The divestment, completed in December 2025, realized exceptional
+ value at 25x EBITDA1.
+1 EBITDA for the fiscal year ending March 31, 2025
+
+
+
+
+AkzoNobel Report 2025
+----
+STRATEGY SUSTAINABILITY LEADERSHIP AND GOVERNANCE FINANCIAL STATEMENTS | 126
+
+
+
+
+REMUNERATION REPORT
+
+
+
+Five-year analysis • In 2021, total rewards (including benefits) for former CEO Thierry
+The overviews below and on the next page provide illustrative insights into the Board of Management remuneration and company performance Vanlancker included a one-off share grant to compensate for loss
+over the last five reported financial years. of shares due to the two-year reappointment and the fact that
+ shares granted from 2021 would only vest on a pro-rated basis
+Board of Management remuneration five-year analysis in € thousands • 2022 presented us with the continued impact of the COVID-19
+(based on IFRS 2 expenses for multi-year variable). Percentages indicate year-on-year changes. pandemic, the geopolitical consequences of the war in Ukraine,
+ shortages and significant price increases in raw materials and
+ CEO transportation. This volatile business climate had a severe impact
+ CFO on the results of the company. Consequently, all financial
+ components of the short and long-term incentives did not meet
+ the threshold and delivered no pay-out. The annualized total
+ +13% +17% compensation for Thierry Vanlancker reduced by 65% compared
+ with 2021, to €1,912,210 versus €5,514,195 in the previous year.
+ 6,271 6,294
+ +9% This reflects the fact that his short-term incentive paid out around
+ +48% half and no shares granted under the LTI plan 2020 vested
+ 5,368
+ 4,935 • In 2023, in response to the challenges posed by an unpredictable
+ macro-economic landscape, we outlined a set of strategic
+ -47% +14% priorities designed to guide us with resilience and adaptability. This
+ +146% +6% resulted in above target pay-out on the financial metrics of the
+ -27% 3,337 3,345
+ 2,937 short-term incentive. Vesting under the 2021-2023 LTI Plan was
+ 2,774
+ 2,583 minimal, but the total compensation levels showed a better
+ -56% balance between our commitment to stakeholders and our ability
+ to reward and retain
+ 1,129
+
+
+ 2021 2022 2023 2024 2025
+
+In years of transition, the compensation for the newly appointed Board of Management member has been annualized.
+
+
+
+
+AkzoNobel Report 2025
+----
+STRATEGY SUSTAINABILITY LEADERSHIP AND GOVERNANCE FINANCIAL STATEMENTS | 162
+
+
+
+NOTES TO THE CONSOLIDATED FINANCIAL STATEMENTS
+
+
+
+
+Expiration year of loss carryforwards 2025
+in € millions 2026 2027 2028 2029 2030 Later Unlimited Total Deferred tax
+Total loss carryforwards 3 4 23 22 14 66 3,058 3,190 808
+Loss carryforwards not recognized in deferred tax assets (2) (4) (8) (9) (6) (61) (2,390) (2,480) (629)
+Total loss carryforwards recognized 1 — 15 13 8 5 668 710 179
+
+
+Expiration year of loss carryforwards 2024
+in € millions 2025 2026 2027 2028 2029 Later Unlimited Total Deferred tax
+Total loss carryforwards 1 4 6 59 26 40 3,149 3,285 844
+Loss carryforwards not recognized in deferred tax assets (1) (1) (5) (10) (11) (27) (2,389) (2,444) (615)
+Total loss carryforwards recognized — 3 1 49 15 13 760 841 229
+
+
+
+
+Uncertain tax positions Impact OECD Pillar Two framework
+
+Liabilities for uncertain tax positions are recognized if and to the extent it is probable that additional taxes AkzoNobel is within the scope of the OECD Pillar Two rules. Pillar Two legislation was enacted in the
+will become due, and the amount can be measured reliably. Judgment is involved in the determination of Netherlands, and is effective for AkzoNobel as of January 1, 2024. The 2025 current tax expense related to
+such liabilities. Probability is assessed by applying interpretation of legislation and relevant case law. Pillar Two is approximately €2 million (2024: €1 million), which is attributable to earnings in a limited number
+ of countries.
+Our assessments of uncertain tax positions are based on our best estimate of how the tax authorities
+concerned are likely to evaluate and respond to the cases in question, taking into account expert advice as
+needed. Uncertain tax positions for which liabilities have been recorded, mainly relate to international
+transfer pricing and deductibility of expenses. Income tax recognized in equity
+
+In certain cases, uncertain tax positions are related to disputes with tax authorities. Such cases are usually The following table shows income tax items recognized in equity by category.
+strongly contested and defended by the company, often assisted by outside counsel and/or experts.
+ Income tax recognized in equity
+The net carrying amount of liabilities for uncertain tax positions is €39 million (2024: €71 million); this
+ in € millions 2024 2025
+amount is included in the appropriate tax balances. The net decrease is mainly due to utilization of a liability
+ Currency exchange differences on intercompany loans of a permanent nature — 1
+for an uncertain tax position following settlement of the related tax audit in 2025.
+ Share-based compensation — —
+ Post-retirement benefits 31 (8)
+ Total 31 (7)
+ Current tax 1 1
+ Deferred tax 30 (8)
+ Total 31 (7)
+
+
+
+AkzoNobel Report 2025

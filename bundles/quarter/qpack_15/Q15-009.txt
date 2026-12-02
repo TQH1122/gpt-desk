@@ -1,0 +1,32 @@
+Label: Q15-009
+
+FILE r.pdf pages=20 ocr=False consolidated_statements=False
+===== PLS page 8 =====
+   CONDENSED INTERIM STATEMENT OF PROFIT OR LOSS
+   AND OTHER COMPREHENSIVE INCOME (UN-AUDITED)
+   FOR THE HALF YEAR ENDED JUNE 30, 2026
+   Quarter ended   Half year ended
+   June 30,   June 30,   June 30,   June 30,
+   2026   2025   2026   2025
+   Note   --------------- Rupees in ‘000 ---------------
+   Revenue from contracts with customers - net   10   14,490,967   14,720,667   31,519,292   30,300,807
+   Cost of sales   (8,952,110)   (9,344,065)   (19,597,073)   (19,598,316)
+   Gross profit   5,538,857   5,376,602   11,922,219   10,702,491
+   Selling, marketing and distribution expenses   11   (1,443,035)   (1,521,892)   (2,738,931)   (2,586,108)
+   Administrative expenses   (675,835)   (479,878)   (1,258,385)   (1,018,030)
+   Other operating expenses   (301,363)   (304,901)   (676,835)   (613,537)
+   Other income   12   531,262   525,529   713,172   744,793
+   Operating profit   3,649,886   3,595,460   7,961,240   7,229,609
+   Financial charges   (6,176)   (100,317)   (29,525)   (214,416)
+   Profit before levies and income tax   3,643,710   3,495,143   7,931,715   7,015,193
+   Levies - Minimum tax   -   -   -   -
+   Profit before income tax   3,643,710   3,495,143   7,931,715   7,015,193
+   Income tax - net   13   (1,673,771)   (1,426,332)   (3,351,071)   (2,819,836)
+   Profit after taxation   1,969,939   2,068,811   4,580,644   4,195,357
+   Other comprehensive income   -   -   -   -
+   Total comprehensive income   1,969,939   2,068,811   4,580,644   4,195,357
+   Earnings per share - Rupees   14   6.19   6.50   14.38   13.17
+   The annexed notes from 1 to 21 form an integral part of these condensed interim financial statements.
+   Director   Acting Chief Financial Officer   Director
+6   HALF YE AR R EP O RT 2026 | G S K PAK I STAN
+

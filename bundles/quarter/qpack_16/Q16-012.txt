@@ -1,0 +1,31 @@
+Label: Q16-012
+
+FILE r.pdf pages=100 ocr=False consolidated_statements=False
+===== PLS page 43 =====
+STATEMENT OF PROFIT OR LOSS
+FOR THE YEAR ENDED JUNE 30, 2026
+   2026   2025
+   Note   Rupees   Rupees
+Revenue   27   4,679,408,633   3,607,041,808
+Cost of revenue   28 (3,830,228,177)   (2,986,556,249)
+Gross Profit   849,180,456   620,485,559
+Administrative expenses   29   (182,639,770)   (169,436,293)
+Selling and distribution expenses   30   (162,096,711)   (99,570,145)
+Operating Profit   504,443,975   351,479,121
+Other operating expenses   31   (157,339,681)   (26,787,316)
+Other income   32   22,290,295   42,890,486
+Finance cost   33   (256,701,135)   (325,492,747)
+Profit before Minimum Tax Differential and Taxation   112,693,454   42,089,544
+Minimum tax differential   34   (5,504,404)   (43,378,796)
+Profit / (Loss) before Taxation   107,189,050   (1,289,252)
+Charge for taxation   35
+Current tax - For the year   (54,830,383)   (1,709,227)
+   Prior year   -   13,936,202
+Deferred tax   17,083,810   44,802,651
+   (37,746,573)   57,029,626
+Net Profit for the Year   69,442,477   55,740,374
+Earnings per Share - Basic and Diluted   36   1.98   1.59
+The annexed notes from 1 to 48 form an integral part of these financial statements.
+  CHIEF EXECUTIVE OFFICER   DIRECTOR   CHIEF FINANCIAL OFFICER
+   ANNUAL REPORT 2026   41
+

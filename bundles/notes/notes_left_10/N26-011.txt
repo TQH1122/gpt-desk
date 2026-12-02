@@ -1,0 +1,887 @@
+Label: N26-011
+Company: Attock Cement Pakistan Limited
+Report year (YEAR): 2025
+
+STATEMENT OF FINANCIAL POSITION
+ AS AT JUNE 30, 2025
+
+ Note 2025 2024
+ (Rupees ‘000)
+
+ASSETS
+
+Non-current assets
+ Fixed assets - property, plant and equipment 4 37,340,023 37,405,300
+ Long - term investment 5 86,942 70,574
+ Long - term loans and advances 6 57,123 52,576
+ Long - term deposits 7 99,940 99,940
+ Employee benefit prepayments 21 - 181,311
+ 37,584,028 37,809,701
+Current assets
+ Inventories 8 7,652,895 6,552,573
+ Trade receivables - considered good 9 812,385 1,665,507
+ Loans and advances 10 131,502 95,834
+ Short - term deposits and prepayments 11 548,854 247,787
+ Other receivables 12 169,103 139,231
+ Taxation - payments less provisions 13 1,899,563 1,957,304
+ Tax refunds due from Government - Sales tax 234,802 495,161
+ Cash and bank balances 14 1,388,582 954,821
+ 12,837,686 12,108,218
+
+ Investment - held for sale - divestment 15 - 3,256,110
+
+Total assets 50,421,714 53,174,029
+
+EQUITY AND LIABILITIES
+Share capital and reserves
+ Share capital - issued, subscribed and paid-up 16 1,374,270 1,374,270
+ Unappropriated profit 21,126,609 20,142,373
+ 22,500,879 21,516,643
+LIABILITIES
+Non-current liabilities
+ Long - term loans 17 4,806,612 5,761,696
+ Deferred income - Government grant 18 601,282 836,250
+ Lease liabilities 19 827 9,671
+ Deferred tax liabilities 20 5,130,434 4,784,919
+ Employee benefit obligations 21 159,966 48,271
+ 10,699,121 11,440,807
+Current liabilities
+ Trade and other payables 22 8,062,195 10,318,398
+ Unclaimed dividend 12,387 12,001
+ Accrued mark-up 23 178,568 312,921
+ Short - term borrowings 24 8,946,111 9,549,626
+ Current portion of lease liabilities 19 22,453 23,633
+ 17,221,714 20,216,579
+Total liabilities 27,920,835 31,657,386
+
+Contingencies and commitments 25
+
+Total equity and liabilities 50,421,714 53,174,029
+
+
+The annexed notes 1 to 50 form an integral part of these financial statements.
+
+
+
+
+ Muhammad Rehan Babar Bashir Nawaz Abdus Sattar
+ Chief Financial Officer Chief Executive Director
+
+ 76 ATTOCK CEMENT ANNUAL REPORT 2025
+----
+STATEMENT OF CHANGES IN EQUITY
+ FOR THE YEAR ENDED JUNE 30, 2025
+
+
+
+ Issued,
+ subscribed Unappropriated
+ Total
+ and paid up profit
+ capital
+ (Rupees ‘000)
+
+Balance as at July 01, 2023 1,374,270 17,594,244 18,968,514
+
+Profit for the year ended June 30, 2024 - 3,566,522 3,566,522
+
+Other comprehensive income for the year ended June 30, 2024 - 149,736 149,736
+
+Total comprehensive income for the year ended June 30, 2024 - 3,716,258 3,716,258
+
+Transaction with owners in their capacity as owners
+
+- Final dividend for the year ended
+ June 30, 2023 @ Rs. 6 per share - (824,562) (824,562)
+- Interim dividend for the year ending
+ June 30, 2024 @ Rs. 2.50 per share - (343,567) (343,567)
+
+Balance as at June 30, 2024 1,374,270 20,142,373 21,516,643
+
+Profit for the year ended June 30, 2025 - 1,731,091 1,731,091
+
+Other comprehensive loss for the year ended June 30, 2025 - (197,147) (197,147)
+
+Total comprehensive income for the year ended June 30, 2025 - 1,533,944 1,533,944
+
+Transaction with owners in their capacity as owners
+
+- Final dividend for the year ended
+ June 30, 2024 @ Rs. 4 per share - (549,708) (549,708)
+
+Balance as at June 30, 2025 1,374,270 21,126,609 22,500,879
+
+
+
+The annexed notes 1 to 50 form an integral part of these financial statements.
+
+
+
+
+ Muhammad Rehan Babar Bashir Nawaz Abdus Sattar
+ Chief Financial Officer Chief Executive Director
+
+ 78 ATTOCK CEMENT ANNUAL REPORT 2025
+----
+STATEMENT OF CASH FLOWS
+FOR THE YEAR ENDED JUNE 30, 2025
+
+
+
+ Note 2025 2024
+ (Rupees ‘000)
+CASH FLOWS FROM OPERATING ACTIVITIES
+
+ Cash generated from operations 38 2,422,831 40,086
+ Finance cost paid - conventional (2,029,483) (1,121,110)
+ Finance cost paid - islamic (121,986) (81,745)
+ Income tax and levies - net (596,355) (587,427)
+ (Increase) / decrease in long - term loans and advances (4,547) 432
+ Employee benefit obligations paid (64,553) (112,319)
+Net cash used in operating activities (394,093) (1,862,083)
+
+CASH FLOWS FROM INVESTING ACTIVITIES
+
+ Fixed capital expenditure incurred (1,286,761) (3,722,423)
+ Proceeds received against divestment of associate 3,260,430 -
+ Proceeds from disposal of operating assets 30,265 32,566
+ Purchase of mutual fund units (1,350,000) -
+ Proceeds from sale of mutual fund units 1,365,191 1,831,150
+ Encashment / (placement) in Term Deposits 212,945 (212,945)
+ Purchase of Pakistan Investment Bond (29,906,451) -
+ Proceeds from sale of Pakistan Investment Bond 30,854,334 -
+ Mark-up received 85,137 90,390
+Net cash generated from / (used in) investing activities 3,265,090 (1,981,262)
+
+CASH FLOWS FROM FINANCING ACTIVITIES
+
+ Dividend paid (549,322) (1,167,403)
+ Repayment of long - term loan (1,081,295) (1,256,211)
+ Export refinance loan obtained 10,994,000 5,875,000
+ Export refinance loan repaid (8,527,200) (5,247,800)
+ Lease rentals paid (27,904) (22,070)
+Net cash generated from / (used in) financing activities 808,279 (1,818,484)
+
+Net increase / (decrease) in cash and cash equivalents 3,679,276 (5,661,829)
+
+Cash and cash equivalents at beginning of the year (5,071,255) 590,574
+
+Cash and cash equivalents at end of the year 39 (1,391,979) (5,071,255)
+
+
+The annexed notes 1 to 50 form an integral part of these financial statements.
+
+
+
+
+ Muhammad Rehan Babar Bashir Nawaz Abdus Sattar
+ Chief Financial Officer Chief Executive Director
+
+ ATTOCK CEMENT ANNUAL REPORT 2025 79
+----
+NOTES TO AND FORMING PART OF THE
+ FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED JUNE 30, 2025
+
+
+5.2 Set out below is the summarised financial information for Attock Information Technology Services (Private) Limited
+ which is accounted for using the equity method.
+
+ 2025 2024
+ (Rupees ‘000)
+
+ Revenue 306,998 218,438
+
+ Profit after taxation 163,681 132,255
+
+ Non-current assets 136,019 97,113
+ Current assets 790,782 657,110
+ Non-current liabilities (12,595) (7,510)
+ Current liabilities (44,789) (40,976)
+
+ Net assets 869,417 705,737
+
+ Carrying value 86,942 70,574
+
+
+5.3 The Board of directors in their meeting held on June 27, 2025, resolved to initiate the process of divestment of
+ associate to one of its related parties along with the direction to determine the valuation of the said shares.
+ Management is further directed to engage in a negotiation with an appropriate sister concern.
+
+
+ 2025 2024
+ (Rupees ‘000)
+
+6. LONG-TERM LOANS AND ADVANCES
+
+ Employees - note 6.1 128,140 126,124
+ 128,140 126,124
+
+ Less: Recoverable within one year - note 10 (71,017) (73,548)
+ Long - term portion 57,123 52,576
+
+
+6.1 Amounts receivable from employees represent house rent advances given according to the Company’s service
+ rules. Executives and other employees are also provided with car, motor cycle, marriage and welfare loans. These
+ loans and advances are recoverable in twelve to sixty monthly instalments and are interest free. These loans and
+ advances are secured against the retirement fund balances of the employees.
+
+6.2 Long term loans and advances have been carried at cost as the effect of carrying these balances at amortised cost
+ would not be material in the overall context of these financial statements.
+
+
+7. LONG - TERM DEPOSITS
+
+ These are security deposits held with K-Electric Limited and do not carry any mark up arrangement.
+
+
+
+
+ 94 ATTOCK CEMENT ANNUAL REPORT 2025
+----
+NOTES TO AND FORMING PART OF THE
+ FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED JUNE 30, 2025
+
+
+ 2025 2024
+ (Rupees ‘000)
+10. LOANS AND ADVANCES
+
+ Current portion of long - term loans and advances - note 6 71,017 73,548
+ Advances to suppliers 55,084 22,226
+ Other advances - employees 5,401 60
+ 131,502 95,834
+
+
+
+11. SHORT-TERM DEPOSITS AND PREPAYMENTS
+
+ Deposits - considered good 12,056 12,242
+ Prepayments 58,534 53,462
+ Margin against bank guarantee - note 11.1 478,264 182,083
+ 548,854 247,787
+
+
+
+11.1 This represents margin held as security by commercial banks against performance guarantee issued in favor
+ of different cases mainly in respect of infrastructure cess amounting to Rs. 467 million (2024: Rs. 175 million).
+
+
+
+ 2025 2024
+ (Rupees ‘000)
+12. OTHER RECEIVABLES
+
+ Export rebate receivable 3,193 2,944
+ Due from related parties - notes 12.1 & 12.2 42,897 661
+ Others 123,013 135,626
+ 169,103 139,231
+
+
+
+12.1 This includes receivable amounting to Rs. 41.55 million (2024: Rs. Nil) from Pharaon Investment Group Limited
+ Holding S.A.L., Lebanon ( the Parent Company).
+
+
+12.2 The maximum aggregate amount due from the related parties at the end of any month during the year was
+ Rs. 42.89 million (2024: Rs. 4.88 million).
+
+
+13. TAXATION - PAYMENTS LESS PROVISIONS
+
+ This includes refund orders received during the year amounting to Rs. 763.79 million pertaining to tax years
+ 2020, 2021, 2023 and 2024.
+
+
+
+
+ 96 ATTOCK CEMENT ANNUAL REPORT 2025
+----
+NOTES TO AND FORMING PART OF THE
+ FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED JUNE 30, 2025
+
+
+15.1 This represents investment in Saqr Al Keetan for Cement Production Company Limited (SAKCPCL) which has
+ been disposed off during the year in accordance with the Share Purchase Agreement (SPA) dated May 26,
+ 2023 for the divestment of its entire shareholding in SAKCPCL.
+
+ 2025 2024
+ (Rupees ‘000)
+16. SHARE CAPITAL
+
+ Authorised share capital
+ 200,000,000 ordinary shares of Rs. 10 each
+ (2024: 200,000,000 ordinary shares of Rs. 10 each) 2,000,000 2,000,000
+
+ Issued, subscribed and paid-up capital
+ Ordinary shares of Rs. 10 each
+
+ 2025 2024
+ No. of Shares
+
+ 29,747,965 29,747,965 Shares allotted for consideration paid in cash 297,480 297,480
+
+ 4,132,510 4,132,510 Shares allotted for consideration other than
+ cash - plant and machinery 41,325 41,325
+
+ 103,546,486 103,546,486 Shares allotted as bonus shares 1,035,465 1,035,465
+ 137,426,961 137,426,961 1,374,270 1,374,270
+
+
+16.1 As at June 30, 2025, Pharaon Investment Group Limited (Holding) S.A.L, Lebanon and its nominees held
+ 115,526,349 (2024: 115,526,349) ordinary shares of Rs. 10 each.
+
+
+16.2 All ordinary shares rank equally with regard to the Company’s residual assets. Holders of these shares are
+ entitled to dividends as declared from time to time and are entitled to one vote per share at general meeting
+ of the Company.
+
+
+ 2025 2024
+ (Rupees ‘000)
+17. LONG-TERM LOANS
+
+ Balance at the beginning of the year 6,842,991 7,691,738
+
+ Interest expense including impact of unwinding 445,880 559,157
+
+ Less:
+ - Reclassification of government grant - note 18 - 135,803
+ - Repayments during the year (1,438,709) (1,543,707)
+ (1,438,709) (1,407,904)
+ Less: Current portion of long - term loan - note 24 (1,043,550) (1,081,295)
+ 4,806,612 5,761,696
+
+
+
+
+ 98 ATTOCK CEMENT ANNUAL REPORT 2025
+----
+NOTES TO AND FORMING PART OF THE
+ FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED JUNE 30, 2025
+
+
+21.1.11 Composition of plan assets: 2025 2024 2025 2024
+ Pension Funds Gratuity Funds
+ (Amount (Amount (Amount (Amount
+ % % % %
+ in '000) in '000) in '000) in '000)
+
+
+ Market Treasury Bills 352,897 51.46 472,085 69.50 328,985 40.50 500,150 68.24
+ Term Finance Certificates 45,239 6.60 71,018 10.45 40,159 4.90 65,675 8.96
+ Open-ended Mutual Funds 287,164 41.88 135,241 19.91 440,688 54.20 165,175 22.54
+ Other (including bank balance) 419 0.06 962 0.14 3,264 0.40 1,947 0.26
+ 685,719 100.00 679,306 100.00 813,096 100.00 732,947 100.00
+
+
+
+21.1.12 Actuarial assumptions 2025 2024
+
+ First Second Third Fourth & First Second Third Fourth &
+ onwards onwards
+ (Year)
+
+ Expected rate of increase in salaries
+ - Management staff
+ Senior management 12.50% 10.00% 12.00% 10.00% 15.00% 10.00% 12.00% 13.00%
+ Junior management 12.50% 10.00% 12.00% 10.00% 15.00% 10.00% 12.00% 13.00%
+ - Non-management staff 15.00% 10.00% 15.00% 10.00% 15.00% 10.00% 15.00% 13.00%
+
+
+ The discount factor used for pension and gratuity funds is 11.75% (2024: 14.75%).
+
+21.1.13 Pre-retirement mortality was assumed to be SLIC (2001-05) for males and females, as the case may be, but
+ rated down by one year.
+
+21.1.14 The Company ensures asset / liability matching by investing in government securities, bank deposits, mutual
+ funds and does not use derivatives to manage its risk.
+
+21.1.15 The expected return on respective plan assets has been determined by considering the expected returns
+ available on the assets underlying the current investment policy. Expected yields on fixed interest
+ investments are based on gross redemption yields as at the statement of financial position date.
+
+21.1.16 Sensitivity analysis for actuarial assumptions
+
+ The sensitivity of the defined benefit obligation to changes in the weighted principal assumptions is:
+
+
+ Impact on defined benefit obligation
+ Pension Funds Gratuity Funds
+ Change in Increase in Decrease in Increase in Decrease in
+ assumption assumption assumption assumption assumption
+ (Rupees ‘000)
+ At June 30, 2025
+ Discount rate 0.5% (25,845) 27,455 (37,374) 39,539
+ Future salary increases 0.5% 17,288 (16,456) 30,094 (28,425)
+
+ At June 30, 2024
+ Discount rate 0.5% (23,823) 25,542 (30,337) 32,508
+ Future salary increases 0.5% 9,649 (15,649) 24,914 (23,542)
+
+
+
+104 ATTOCK CEMENT ANNUAL REPORT 2025
+----
+NOTES TO AND FORMING PART OF THE
+ FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED JUNE 30, 2025
+
+
+ 2025 2024
+ (Rupees ‘000)
+22. TRADE AND OTHER PAYABLES
+ Creditors - note 22.1 1,619,152 1,201,467
+ Accrued liabilities - note 22.1 3,390,474 3,805,811
+ PSI marking fee payable - note 22.2 388,995 344,488
+ Electricity charges payable - note 22.3 47,004 216,651
+ Excise duty payable on sales 42,918 100,036
+ Infrastructure Cess - note 22.4 630,092 394,190
+ Workers’ Welfare Fund - note 22.5 202,558 292,784
+ Workers' Profits Participation Fund - note 22.6 151,879 87,234
+ Current portion of deferred income - government grant - note 18 234,716 264,287
+ Contract Liability - advances from customers - note 22.8 1,131,469 701,428
+ Security deposits - note 14.2 75,385 211,445
+ Retention money 80,293 2,628,103
+ Payable to provident fund - note 22.7 - 14,268
+ Taxes deducted at source and payable to statutory authorities 60,043 48,922
+ Others 7,217 7,284
+ 8,062,195 10,318,398
+
+
+22.1 Creditors, accrued liabilities and other liabilities include Rs. 9.60 million and Rs. 5.76 million (2024: Rs. 5.65
+ million and Rs. 5.61 million) in respect of amounts due to related parties.
+
+22.2 This represents liability recorded in respect of marking fee under Pakistan Standards and Quality Control
+ Authority (PSQCA) Act, 1996. The Company is under a industry-wide dispute on the basis of calculation of
+ marking fee.
+
+22.3 This includes Rs. Nil (2024: Rs. 13.3 million) and Rs. Nil (2024: Rs. 16.0 million) in respect of fuel charge
+ adjustment and additional surcharge respectively. In respect of additional surcharge, the Company has
+ however challenged the levy before the High Court of Sindh which is pending adjudication.
+
+22.4 This represents levy of Infrastructure Cess under the Sindh Finance Act, 1994 and the related amendments.
+ The Company has challenged the levy before the Sindh High Court (SHC) and obtained an interim order
+ directing the Company to pay 50% of the fee and submit bank guarantees for the remaining 50%. SHC
+ decided the case against the Company and declared the law as constitutional. Aggrieved by the decision of
+ SHC, the Company filed an appeal in Supreme Court of Pakistan (SCP) and obtained a stay against the order
+ of SHC. SCP further ordered that the imports should be released on submission of fresh bank guarantees
+ equivalent to the duty under the existing law. Currently, the rate of fee is 1.85% of assessed value of goods. As
+ at June 30, 2025, the cummulative guarantee issued in respect of the above case amounted to Rs. 842 million.
+
+22.5 This includes Rs. 94.34 million in respect of certain matters which the Company is contesting with tax
+ authorities.
+
+ The Company has also received an Order from Balochistan Revenue Authority (BRA) dated March 12, 2024
+ demanding a payment of Rs. 573.39 million on account of Workers Welfare Fund (WWF) against which the
+ Company has already made payments to the Federal government. The Company has filed a petition and
+ obtained a stay against the said Order from Islamabad High Court on a ground that the Company is a
+ trans-provincial establishment operating industrial and commercial activities across Pakistan and is liable to
+ pay WWF under Workers Welfare Fund Ordinance, 1971 to the Federal Authorities.
+
+
+
+
+106 ATTOCK CEMENT ANNUAL REPORT 2025
+----
+25.2.3 The Company is contesting the above matters and the management is confident that the outcome of the
+ above appeals would be favourable, hence no provision has been made in these financial statements.
+
+ Commitments
+
+25.3 Commitments for capital expenditure outstanding as at June 30, 2025 amounted to Rs. 6 million (2024: Rs. 920
+ million).
+
+25.4 The facilities for opening letters of credit and guarantee as at June 30, 2025 amounted to Rs. 10.10 billion (2024:
+ Rs. 13.61 billion) of which unutilised balance at year end amounted to Rs. 6.92 billion (2024: Rs. 11.37 billion).
+
+
+ 2025 2024
+ (Rupees ‘000)
+26. REVENUE FROM CONTRACTS WITH CUSTOMERS
+
+ Local sale of goods 29,571,743 25,562,431
+ Sales tax (4,940,768) (4,203,892)
+ Federal excise duty (4,877,624) (2,463,208)
+ (9,818,392) (6,667,100)
+ Rebates and discounts (697,813) (631,211)
+ Net local sale of goods 19,055,538 18,264,120
+
+ Export sales - note 26.2 14,933,326 11,407,611
+ Freight (679,784) (1,135,203)
+ 14,253,542 10,272,408
+ 33,309,080 28,536,528
+
+
+26.1 The Company sells cement and clinker to dealers and other organisations / institutions. Out of these, one
+ (2024: two) of the Company's customer contribute more than 10% in the net revenue of the Company
+ amounting to Rs 4.28 billion (2024: Rs. 6.96 billion).
+
+
+26.2 Export sales comprise of sales made in the following regions:
+ 2025 2024
+ (Rupees ‘000)
+
+ Africa and Middle East Asia 5,909,452 3,055,575
+ Sri Lanka 4,178,412 4,513,604
+ Bangladesh 4,707,366 3,706,762
+ Others 138,096 131,670
+ 14,933,326 11,407,611
+
+
+
+
+ ATTOCK CEMENT ANNUAL REPORT 2025 109
+----
+NOTES TO AND FORMING PART OF THE
+ FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED JUNE 30, 2025
+
+
+ 2025 2024
+ (Rupees ‘000)
+
+30. OTHER EXPENSES
+
+ Workers' Welfare Fund - note 22.5 28,956 -
+ Workers' Profits Participation Fund - note 22.6 151,879 87,234
+ 180,835 87,234
+
+
+31. OTHER INCOME
+
+ Income from financial assets
+ Income on savings accounts under interest / markup arrangements 32,396 22,598
+
+ Gain on disposal of Pakistan Investment Bond - note 34.1 994,649 -
+
+ Net fair value loss on Pakistan Investment Bond classified
+ at fair value through profit or loss (46,766) -
+
+ Gain on disposal of open ended mutual fund units 15,191 26,335
+
+ Income on term deposit receipts 52,741 67,792
+
+ Income from non-financial assets
+ Gain on disposal of operating assets 24,433 27,715
+
+ Others
+ Export rebate 1,260 1,923
+ Scrap sales 90,409 8,583
+ Unwinding of government grant - note 31.1 264,539 3,800
+ Others 4,597 165
+ 1,433,449 158,911
+
+
+31.1 This represents unwinding of grant income related to borrowing facilities availed at subsidised rates.
+ Previously, the grant income was capitalised in property, plant and equipment till June 30, 2024.
+
+
+ 2025 2024
+ (Rupees ‘000)
+
+32. GAIN ON DISPOSAL OF SUBSIDIARY
+ Saqr Al Keetan For Cement Production
+ Company Limited (SAKCPCL)
+
+ Gain on disposal of SAKCPCL - as subsidiary - note 32.1 - 4,331,302
+ Impairment on SAKCPCL classified as Held for Sale - note 32.2 - (41,652)
+ - 4,289,650
+
+
+
+
+112 ATTOCK CEMENT ANNUAL REPORT 2025
+----
+32.1 GAIN ON DISPOSAL OF SUBSIDIARY
+
+ As mentioned in note 15, this represents prior year gain on divestment of 18,000,000 shares of Saqr Al Keetan
+ for Cement Production Company Limited amounting to Rs. Nil (June 30, 2024: Rs. 4.33 billion). This gain
+ represents exchange difference, non-competing fee and consideration for loss of majority control.
+
+ The calculation of the gain on disposal is as under:
+
+ 2025 2024
+ (Rupees ‘000)
+
+ Consideration received against the disposal of 30% interest in a subsidiary - 3,359,948
+ Fair value of the remaining interest held - 3,297,762
+ - 6,657,710
+ Less:
+ Cost of investment in subsidiary - (1,823,001)
+ Balance receivable from subsidiary - (503,407)
+ - (2,326,408)
+
+ - 4,331,302
+
+32.2 IMPAIRMENT ON HELD FOR SALE INVESTMENT
+
+ This represents prior year impact of remeasurement of investment in SAKCPCL classified as Held for sale
+ at its realisable value as per the requirment of IFRS 5 'Non-current assets classified as held for sale i.e fair
+ value less cost to sell.
+
+
+33. GAIN ON DISPOSAL OF ASSOCIATE
+
+ As mentioned in note 15, this represents the gain on divestment of 9,000,000 shares of Saqr Al Keetan for
+ Cement Production Company Limited amounting to Rs. 4.32 million (June 30, 2024: Nil). This gain represents
+ exchange difference.
+
+ 2025 2024
+ (Rupees ‘000)
+34. FINANCE COST
+
+ Conventional
+ Mark-up on:
+ Long-term loans 445,880 42,293
+ Short-term borrowings - note 34.1 1,256,228 137,862
+ 1,702,108 180,155
+ Islamic
+ Short-term finance under running musharakah 36,063 36,686
+
+ Bank charges and commission 74,753 63,850
+ Interest on Workers' Profits Participation Fund - note 22.6 3,250 3,697
+ Exchange loss - net 17,461 48,001
+ Finance charges on finance lease 4,043 7,489
+ 1,837,678 339,878
+
+34.1 This includes markup amounting to Rs. 793.51 million (2024: Rs. Nil) incurred in respect of short term running
+ finance obtained to fund investment in Pakistan Investment Bond.
+
+
+
+ ATTOCK CEMENT ANNUAL REPORT 2025 113
+----
+2025 2024
+ (Rupees ‘000)
+
+38. CASH GENERATED FROM OPERATIONS
+
+ Profit before income tax and levies 2,856,748 5,947,018
+
+ Add / (less): adjustments for non-cash charges and other items
+ Depreciation - note 4.1.1 1,727,454 1,057,978
+ Gain on disposal of property, plant and equipment - note 31 (24,433) (27,715)
+ Net fair value loss on Pakistan Investment Bond
+ classified at fair value through profit or loss - note 31 46,766 -
+
+ Gain on disposal of Pakistan Investment Bond - note 31 (994,649) -
+ Gain on disposal of subsidiary - note 32 - (4,289,650)
+ Gain on disposal of associate - note 33 (4,320) -
+ Gain on sale of open ended mutual fund units - note 31 (15,191) (26,335)
+ Provision for stores, spares and loose tools 13,967 9,861
+ Income on savings accounts under interest /
+ markup arrangements - note 31 (32,396) (22,598)
+ Income on term deposit receipts - note 31 (52,741) (67,792)
+ Finance cost - note 34 1,742,214 224,330
+ Employee benefit obligations 34,366 68,384
+ Government grant recognised in income - note 31 (264,539) (3,800)
+ Share of net income of associate accounted
+ for using the equity method - note 5 (16,368) (13,226)
+ Profit before working capital changes 5,016,878 2,856,455
+
+ Effect on cash flow due to working capital changes
+
+ (Increase) / decrease in current assets
+ Inventories (1,114,289) (2,747,289)
+ Trade receivables 853,122 (277,559)
+ Loans and advances (35,668) 10,294
+ Short term deposits and prepayments (301,067) (155,454)
+ Tax refunds due from Government - sales tax 260,359 (497,201)
+ Other receivables (29,872) (24,753)
+ (367,415) (3,691,962)
+ (Decrease) / increase in current liabilities
+ Trade and other payables (2,226,632) 875,593
+ (2,594,047) (2,816,369)
+ Cash generated from operations 2,422,831 40,086
+
+
+39. CASH AND CASH EQUIVALENTS
+
+ Cash and bank balances - note 14 (excluding
+ TDR having term of more than 3 months) 1,013,582 366,876
+ Short-term running finance - note 24 (2,405,561) (5,438,131)
+ (1,391,979) (5,071,255)
+
+
+39.1 Short term borrowings other than running finance have been reclassified as financing activities in the statement
+ of cash flows which was previously included as cash and cash equivalents.
+
+
+ ATTOCK CEMENT ANNUAL REPORT 2025 115
+----
+NOTES TO AND FORMING PART OF THE
+ FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED JUNE 30, 2025
+
+
+40. REMUNERATION TO CHIEF EXECUTIVE, DIRECTORS AND EXECUTIVES
+
+ The aggregate amounts charged in these financial statements for remuneration to Chief Executive, Directors and
+ Executives are as follows:
+
+ Chief Executive Directors Executives
+ 2025 2024 2025 2024 2025 2024
+ (Rupees ‘000)
+
+ Managerial remuneration 55,009 50,008 34,482 30,650 298,728 234,812
+ Housing allowance 15,002 13,639 9,404 8,359 91,800 72,196
+ Utility allowance 6,668 6,062 4,180 3,715 20,400 16,044
+ Bonus 30,560 28,546 17,222 19,544 157,795 157,468
+ Retirement benefits - - 5,293 4,705 40,889 32,392
+ Others - note 40.2 8,506 6,748 18,934 17,540 37,278 34,215
+ 115,745 105,003 89,515 84,513 646,890 547,127
+
+ 1 1 5 5 64 60
+
+
+
+40.1 The Chief Executive, Executive Director and certain Executives are provided with free use of Company
+ maintained cars and are also provided with medical facilities in accordance with their entitlements.
+
+40.2 This includes fee paid to non-executive directors for attending 5 (2024: 5) Board of Directors meetings during
+ the year amounted to Rs. 14.18 million (2024: Rs. 14.23 million).
+
+
+41. TRANSACTIONS WITH RELATED PARTIES
+
+ The related parties comprise of associated undertakings, other related group companies and persons, major
+ shareholders, directors of the Company, staff retirement benefit fund and key management personnel. The
+ Company carries out transactions with various related parties in the normal course of business and all the
+ transactions with related parties have been carried out in accordance with agreed terms.
+
+ Key management personnel are those persons having authority and responsibility for planning, directing and
+ controlling the activities of the Company. The Company considers its Chief Executive Officer, Chief Financial
+ Officer, Company Secretary, Non-Executive Directors and departmental heads to be its key management
+ personnel.
+
+ There are no transactions with key management personnel other than their terms of employment /
+ entitlement. Amounts due to related parties are shown under respective note to the financial statement.
+ Details of transactions / balances with related parties other than those disclosed elsewhere in the financial
+ statements are as follows:
+
+
+
+
+116 ATTOCK CEMENT ANNUAL REPORT 2025
+----
+2025 2024
+ (Rupees ‘000)
+41.1 TRANSACTIONS WITH RELATED PARTIES
+
+ Transactions with related parties during the year are as follows:
+
+ Holding company
+ Dividend paid 462,105 981,974
+ Recovery of expenses 43,048 -
+
+ Associated companies
+ Purchase of goods 173,187 293,474
+ Reimbursement of expenses 8,587 17,012
+ Recovery of expenses from related parties 13,247 5,450
+ Sale of goods 261 1,673
+
+ Other related parties
+ Payments made to provident fund 94,338 68,190
+ Payments made to retirement benefit funds 64,553 112,319
+
+ Key management personnel
+ Salaries and other short-term employee benefits 191,415 173,593
+ Post-employment benefits 3,831 7,120
+
+
+ The related party status of outstanding balances as at June 30, 2025 is included in other receivables, loans and
+ advances and trade and other payables. These are settled in the ordinary course of business.
+
+41.2 Following are the related parties including associated companies with whom the Company had entered into
+ transactions or have arrangement / agreement in place:
+
+
+ Country of Aggregate %
+ S.No. Company Name Basis of relationship
+ Incorporation of Shareholding
+
+ 1. Pharaon Investment Group Limited Holding
+ S.A.L., Lebanon (PIGL) Parent / Holding Company Lebanon 84.06%
+ 2. Attock Petroleum Limited Group Company / Common directorship Pakistan N/A
+
+ 3. Attock Refinery Limited Group Company / Common directorship Pakistan N/A
+ 4. Falcon Pakistan (Private) Limited Group Company / Common directorship Pakistan N/A
+ 5. National Refinery Limited Group Company / Common directorship Pakistan N/A
+ 6. Pakistan Oilfields Limited Group Company / Common directorship Pakistan N/A
+ 7. The Attock Oil Company Limited Group Company / Common directorship England N/A
+ 8. Pharaon Commercial Investment Group Limited Group Company / Common directorship Saudi Arabia N/A
+ 9. Attock Cement Pakistan Limited
+ - Management Employees Gratuity Fund Other related party Pakistan N/A
+ 10. Attock Cement Pakistan Limited
+ - Non Management Employees Gratuity Fund Other related party Pakistan N/A
+ 11. Attock Cement Pakistan Limited
+ - Management Employees Pension Fund Other related party Pakistan N/A
+ 12. Attock Cement Pakistan Limited
+ - Non Management Employees Pension Fund Other related party Pakistan N/A
+ 13. Attock Cement Pakistan Limited
+ - Employees Provident Fund Other related party Pakistan N/A
+
+
+ ATTOCK CEMENT ANNUAL REPORT 2025 117
+----
+2024
+ Short-term
+ borrowings Long - term lease Unclaimed Total
+ (other than
+ running financing liabilities dividend
+ finances)
+ (Rupees ‘000)
+
+ Balance as at July 1, 2023 2,403,000 7,691,738 38,955 11,275 10,144,968
+
+ Changes from ﬁnancing cash ﬂows
+ Repayment of long-term loan - (1,256,211) - - (1,256,211)
+ Lease liability paid - - (22,070) - (22,070)
+ Export refinance loan obtained 5,875,000 - - - 5,875,000
+ Export refinance loan repaid (5,247,800) - - - (5,247,800)
+ Dividend paid - - - (1,167,403) (1,167,403)
+ Total changes from financing activities 627,200 (1,256,211) (22,070) (1,167,403) (1,818,484)
+
+ Other changes
+ Interest expense - 559,157 7,489 - 566,646
+ Interest paid - (287,496) (7,489) - (294,985)
+ Impact of modification - - 16,419 - 16,419
+ Dividend declared - - - 1,168,129 1,168,129
+ Reclassification of government grant - 135,803 - - 135,803
+ Total loan related other changes - 407,464 16,419 1,168,129 1,592,012
+
+ Balance as at June 30, 2024 3,030,200 6,842,991 33,304 12,001 9,918,496
+
+
+ 2025 2024
+ (Metric tons)
+45. CAPACITY AND PRODUCTION
+
+ Production capacity
+ - Clinker 4,097,285 4,097,285
+
+ - Cement 4,302,150 3,027,150
+
+ Actual production
+ - Clinker 2,801,955 2,375,379
+
+ - Cement 1,328,297 1,361,223
+
+
+45.1 The production capacity is based on standard 300 days. Actual production is based on actual production days and
+ market demand.
+
+
+46. GENERAL
+
+ The financial statements are presented in Pakistani Rupee, which is the Company's functional and presentation
+ currency and figures are rounded off to the nearest thousand of Rupees.
+
+
+
+
+ ATTOCK CEMENT ANNUAL REPORT 2025 125

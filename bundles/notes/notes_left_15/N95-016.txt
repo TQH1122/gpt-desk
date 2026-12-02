@@ -1,0 +1,751 @@
+Label: N95-016
+Company: PSX
+Report year (YEAR): 2023
+
+Unconsolidated Statement of Financial Position
+ as at December 31, 2023
+
+
+
+ December 31, December 31, Note December 31, December 31,
+ 2023 2022 2023 2022
+ US $ in ‘000 Rupees in ‘000
+ ASSETS
+ 553,948 311,904 Cash and balances with treasury banks 5 156,136,308 87,913,426
+ 8,712 12,203 Balances with other banks 6 2,455,601 3,439,468
+ 33,414 100,128 Lendings to financial institutions 7 9,418,003 28,222,195
+ 4,081,159 3,984,654 Investments - net 8 1,150,318,089 1,123,117,088
+ 2,772,991 3,000,206 Advances - net 9 781,597,230 845,640,176
+ 433,071 289,074 Fixed assets 10 122,065,722 81,478,561
+ 12,096 10,515 Intangible assets 11 3,409,291 2,963,902
+ 13,558 46,127 Deferred tax assets 12 3,821,594 13,001,349
+ 355,122 231,307 Other assets - net 13 100,094,817 65,196,693
+ 8,264,071 7,986,118 2,329,316,655 2,250,972,858
+
+ LIABILITIES
+ 33,075 50,236 Bills payable 15 9,322,405 14,159,643
+ 1,325,740 1,881,832 Borrowings 16 373,674,042 530,414,493
+ 5,948,410 5,400,885 Deposits and other accounts 17 1,676,623,075 1,522,297,479
+ - - Liabilities against assets subject to finance lease - -
+ - - Sub-ordinated debt - -
+ - - Deferred tax liabilities - -
+ 267,659 199,708 Other liabilities 18 75,442,669 56,289,835
+ 7,574,884 7,532,661 2,135,062,191 2,123,161,450
+ 689,187 453,457 NET ASSETS 194,254,464 127,811,408
+
+ REPRESENTED BY
+ 40,626 40,626 Share capital 19 11,450,739 11,450,739
+ 134,682 111,529 Reserves 37,961,636 31,435,453
+ 142,055 18,706 Surplus on revaluation of assets - net of tax 20 40,039,632 5,272,401
+ 371,824 282,596 Unappropriated profit 104,802,457 79,652,815
+ 689,187 453,457 194,254,464 127,811,408
+
+ CONTINGENCIES AND COMMITMENTS 21
+
+ The annexed notes 1 to 45 and annexures I to III form an integral part of these unconsolidated financial statements.
+
+
+
+
+ Muhammad Atif Mirza Aizid Razzaq Gill Mubashir A. Akhtar
+ Chief Financial Officer President and Chief Executive Director
+
+ Zafar Iqbal Mohammad Naeem Mukhtar
+ Director Chairman
+
+
+198 Annual Report 2023
+----
+Notes to the Unconsolidated Financial Statements
+for the year ended December 31, 2023
+
+
+
+ Note December 31, December 31,
+ 2023 2022
+ Rupees in ‘000
+
+ Unsecured
+ Call borrowings 16.9 2,677,677 5,524,914
+ Overdrawn nostro accounts 192,355 435,271
+ Musharaka borrowing 16.10 14,350,000 23,050,000
+ Other borrowings - 26,600
+ 17,220,032 29,036,785
+
+ 373,674,042 530,414,493
+
+
+16.1 This represents local currency borrowing from the State Bank of Pakistan against government securities, carrying mark-up at the
+ rate of 22.08% to 22.09% (2022: 16.16% to 16.19%) per annum, maturing on various dates latest by January 26, 2024.
+
+16.2 The Bank has entered into various agreements for financing with the State Bank of Pakistan for extending export finance to
+ customers. As per agreements, the Bank has granted to State Bank of Pakistan the right to recover the outstanding amount from
+ the Bank at the date of maturity of the finance by directly debiting the current account maintained by the Bank with the SBP. The
+ borrowing carries mark-up at the rate of 1.00% to 2.00% (2022: 1.00% to 2.00%) per annum. These borrowings are repayable
+ within six months from the deal date.
+
+16.3 This represents Long Term Financing facility availed by the Bank for further extending the same to its customers, for a maximum
+ period of 10 years. The borrowing carries mark-up at the rate of 16% to 17.5% (2022: 1.50%, 2.50% and 3.00%) per annum for
+ financing up-to 3 years, 5 years & 10 years respectively.
+
+16.4 These represent borrowings from the State Bank of Pakistan availed by the Bank for financing power projects and facilities using
+ alternative and renewable energy (solar, wind, hydro, biogas, bio-fuels, bagasse cogeneration, and geothermal as fuel) for a
+ maximum period of 12 years under Category I and for a maximum period of 10 years under Category II and III. The borrowing
+ carries mark-up at the rate of 3% for Category I, 2% for Category II and 3% for Category III.
+
+16.5 These borrowings have been obtained from the State Bank of Pakistan for providing concessionary refinancing facility to the
+ industry for purchase of new imported and locally manufactured plant & machinery to set up new projects. These borrowings are
+ repayable within a period of ten years including a grace period of upto 2 years. These carry mark up rate of 1% per annum.
+
+16.6 These borrowings have been obtained from the State Bank of Pakistan for providing refinancing facility to wide range of SME
+ clusters / sectors for purchase of new and imported / local plant and machinery for BMR of existing units and setting up new SME
+ units. These borrowings are repayable for a maximum period of 10 years. These carry mark up rate ranging from 6% per annum.
+
+16.7 These borrowings have been obtained from the State Bank of Pakistan to provide emergency financing to hospitals and medical
+ centres to develop capacity for the treatment of COVID-19 patients. The maximum financing under the facility is Rs. 500 million
+ per hospital / medical centre with a tenor of 5 years, including a grace period of upto 6 months. These carry mark-up at a rate of
+ 0% to 2% per annum.
+
+16.8 These represent borrowings in local currency from local interbank markets against government securities, carrying mark-up at the
+ rate of 22% (2022: 16% to 16.05%) per annum, maturing on January 09, 2024.
+
+16.9 These represent unsecured borrowings in foreign currency from foreign interbank markets, carrying mark-up at the rate of 9.80%
+ to 11.90% (2022: 5% to 11%) per annum. These borrowings are maturing on various dates, latest by February 14, 2024.
+
+16.10 This represents unsecured local currency borrowings by Islamic banking business under Musharaka agreement at profit of
+ 21.75% to 22.5% (2022: 14% to 16.25%) per annum, maturing on various dates, latest by January 05, 2024.
+
+16.11 Note 8.2.1 includes the carrying amount of investments given as collateral against re-purchase agreement borrowings.
+
+
+ December 31, December 31,
+ 2023 2022
+ Rupees in ‘000
+
+
+16.12 Particulars of borrowings with respect to currencies
+
+
+ In local currency 370,804,011 524,454,308
+ In foreign currencies 2,870,031 5,960,185
+ 373,674,042 530,414,493
+
+
+
+
+ Allied Bank Limited 229
+----
+Notes to the Unconsolidated Financial Statements
+ for the year ended December 31, 2023
+
+
+
+ Note December 31, December 31,
+ 2023 2022
+ Rupees in ‘000
+
+
+ 21 CONTINGENCIES AND COMMITMENTS
+
+
+ Guarantees 21.1 66,315,450 49,109,776
+ Commitments 21.2 495,953,754 408,196,152
+ Other contingent liabilities 21.3 6,987,410 7,005,967
+ 569,256,614 464,311,895
+
+
+ 21.1 Guarantees
+
+
+ Financial guarantees 5,603,283 5,225,364
+ Performance guarantees 13,503,642 11,296,136
+ Other guarantees 47,208,525 32,588,276
+ 66,315,450 49,109,776
+
+
+ 21.2 Commitments
+
+
+ Documentary credits and short term trade related transactions:
+ letters of credit 153,136,140 139,083,930
+
+
+ Commitments in respect of:
+ - forward foreign exchange contracts 21.2.1 322,127,301 238,516,233
+ - forward government securities transactions 21.2.2 11,439,221 24,046,280
+ - operating leases 21.2.3 298,754 231,174
+
+
+ Commitments for acquisition of:
+ - fixed assets 8,054,382 5,672,996
+ - intangible assets 897,956 645,539
+ 495,953,754 408,196,152
+ 21.2.1 Commitments in respect of forward foreign
+ exchange contracts
+
+
+ Purchase 180,292,360 160,636,134
+ Sale 141,834,941 77,880,099
+ 322,127,301 238,516,233
+ 21.2.2 Commitments in respect of forward government securities
+ transanctions
+
+
+ Purchase 10,053,843 22,219,131
+ Sale 1,385,378 1,827,149
+ 11,439,221 24,046,280
+ 21.2.3 Commitments in respect of operating leases
+
+
+ Not later than one year 112,416 58,039
+ Later than one year and not later than five years 162,545 128,510
+ Later than five years 23,793 44,625
+ 298,754 231,174
+ 21.3 Other contingent liabilities
+
+
+ 21.3.1 Claims against the Bank not acknowledged as debt 21.3.1.1 6,987,410 7,005,967
+
+ 21.3.1.1This represent certain claims by third parties against the Bank, which are being contested in Courts of law. The management is of
+ the view that these relate to the normal course of the business and the possibility of an outflow of economic resource is remote.
+
+
+234 Annual Report 2023
+----
+Notes to the Unconsolidated Financial Statements
+for the year ended December 31, 2023
+
+
+
+39 SEGMENT INFORMATION
+
+39.1 Segment Details with respect to Business Activities
+
+
+ December 31, 2023
+ Corporate & Commercial Trading &
+ Islamic
+ Investment and Retail Sale Other Total
+ Banking
+ Banking Banking (Treasury)
+ Rupees in ‘000
+
+
+ Profit & Loss
+ Net mark-up / return / profit 119,873,099 (156,066,479) 140,324,432 8,561,048 587,212 113,279,312
+ Inter segment revenue - net (117,178,022) 281,976,540 (146,027,805) - (18,770,713) -
+ Non mark-up / return / interest income 6,179,654 7,465,828 9,492,779 667,832 620,948 24,427,041
+ Total Income 8,874,731 133,375,889 3,789,406 9,228,880 (17,562,553) 137,706,353
+
+
+ Segment direct expenses 812,765 22,269,329 251,608 1,842,413 23,796,095 48,972,210
+ Total expenses 812,765 22,269,329 251,608 1,842,413 23,796,095 48,972,210
+ Provisions (3,171,735) (574,914) (287,719) (3,451) 1,060,846 (2,976,973)
+ Profit before tax 4,890,231 110,531,646 3,250,079 7,383,016 (40,297,802) 85,757,170
+
+
+ Statement of Financial Position
+ Cash & Bank balances 63,911 52,567,988 87,420,356 7,981,515 10,558,139 158,591,909
+ Investments 56,323,830 - 1,055,128,295 38,360,057 505,907 1,150,318,089
+ Net inter segment lending (637,179,804) 1,431,073,958 (920,483,266) (427,931) 127,017,043 -
+ Lendings to financial institutions - - 16,191,116 - (6,773,113) 9,418,003
+ Advances - performing 658,585,879 32,393,352 - 79,621,981 10,497,696 781,098,908
+ Advances - non-performing 296,254 174,347 - 5,729 12,562,699 13,039,029
+ Provision against advances (226,742) (129,247) - (7,338) (12,177,380) (12,540,707)
+ Advances - net 658,655,391 32,438,452 - 79,620,372 10,883,015 781,597,230
+ Operating fixed assets 152,919 74,579,541 5,707 887,783 49,849,063 125,475,013
+ Others 8,271,993 15,956,021 40,787,167 5,126,241 33,774,989 103,916,411
+ Total Assets 86,288,240 1,606,615,960 279,049,375 131,548,037 225,815,043 2,329,316,655
+ - -
+ Borrowings 80,418,586 3,160,687 279,576,794 17,276,361 (6,758,386) 373,674,042
+ Deposits & other accounts 3,332,467 1,573,043,102 - 95,333,605 4,913,901 1,676,623,075
+ Others 2,537,187 30,412,171 (527,419) 3,904,191 48,438,944 84,765,074
+ Total liabilities 86,288,240 1,606,615,960 279,049,375 116,514,157 46,594,459 2,135,062,191
+ Equity and Reserves - - - 15,033,880 179,220,584 194,254,464
+ Total Equity and Liabilities 86,288,240 1,606,615,960 279,049,375 131,548,037 225,815,043 2,329,316,655
+
+
+ Contingencies & Commitments 192,589,491 20,824,987 333,566,522 5,984,115 16,291,499 569,256,614
+
+
+
+
+ Allied Bank Limited 251
+----
+Notes to the Unconsolidated Financial Statements
+ for the year ended December 31, 2023
+
+
+
+
+ December 31, 2022
+ Corporate & Commercial Trading &
+ Islamic
+ Investment and Retail Sale Other Total
+ Banking
+ Banking Banking (Treasury)
+ Rupees in ‘000
+
+
+ Profit & Loss
+ Net mark-up, return, profit 59,927,883 (91,934,132) 94,434,395 3,734,291 556,392 66,718,829
+ Inter segment revenue - net (62,503,949) 172,253,651 (96,578,957) - (13,170,745) -
+ Non mark-up, return, interest income 6,417,491 5,347,758 8,092,109 383,640 434,386 20,675,384
+ Total Income / (Loss) 3,841,425 85,667,277 5,947,547 4,117,931 (12,179,967) 87,394,213
+
+
+ Segment direct expenses 726,506 20,165,543 217,956 1,644,684 18,275,499 41,030,188
+ Total expenses 726,506 20,165,543 217,956 1,644,684 18,275,499 41,030,188
+ Provisions (669,701) (169,362) - (3,653) 1,104,709 261,993
+ Profit before tax 2,445,218 65,332,372 5,729,591 2,469,594 (29,350,757) 46,626,018
+
+
+ Statement of Financial Position
+ Cash & Bank balances 118,949 23,235,294 52,356,522 9,172,647 6,469,482 91,352,894
+ Investments 41,851,146 - 1,052,517,808 28,248,134 500,000 1,123,117,088
+ Net inter segment lending (677,012,766) 1,338,867,914 (744,862,684) (2,112,619) 85,120,155 -
+ Lendings to financial institutions 3,622,894 - 25,361,758 3,000,000 (3,762,457) 28,222,195
+ Advances - performing 726,427,837 40,639,969 - 66,762,206 10,554,643 844,384,655
+ Advances - non-performing 632,538 506,437 - 9,675 11,955,032 13,103,682
+ Provision against advances (340,782) (184,235) - (3,886) (11,319,258) (11,848,161)
+ Advances - net 726,719,593 40,962,171 - 66,767,995 11,190,417 845,640,176
+ Operating fixed assets 146,400 51,949,842 8,416 1,222,069 31,115,736 84,442,463
+ Others 6,314,510 14,881,391 28,651,784 3,434,983 24,915,374 78,198,042
+ Total Assets 101,760,726 1,469,896,612 414,033,604 109,733,209 155,548,707 2,250,972,858
+
+
+ Borrowings 89,126,377 4,761,729 412,961,398 27,105,292 (3,540,303) 530,414,493
+ Deposits & other accounts 10,383,466 1,436,908,922 - 71,870,126 3,134,965 1,522,297,479
+ Others 2,250,883 28,225,961 1,072,206 3,445,447 35,454,981 70,449,478
+ Total liabilities 101,760,726 1,469,896,612 414,033,604 102,420,865 35,049,643 2,123,161,450
+ Equity and Reserves - - - 7,312,344 120,499,064 127,811,408
+ Total Equity & liabilities 101,760,726 1,469,896,612 414,033,604 109,733,209 155,548,707 2,250,972,858
+
+
+ Contingencies & Commitments 166,531,969 18,581,086 262,562,513 3,027,651 13,608,676 464,311,895
+
+
+
+
+252 Annual Report 2023
+----
+Notes to the Unconsolidated Financial Statements
+for the year ended December 31, 2023
+
+
+
+39.2 GEOGRAPHICAL SEGMENT ANALYSIS
+
+
+ December 31, 2023
+ Domestic Middle
+ Operations East China Total
+ Rupees in ‘000
+
+ Profit and Loss Account
+ Net mark-up, return, profit 111,733,893 1,545,419 - 113,279,312
+ Inter segment revenue - net 483,113 (483,113) - -
+ Non mark-up / return / interest income 24,421,011 6,030 - 24,427,041
+ Total Income 136,638,017 1,068,336 - 137,706,353
+
+ Segment direct expenses (48,737,065) (202,793) (32,352) (48,972,210)
+ Total expenses (48,737,065) (202,793) (32,352) (48,972,210)
+ Provisions (833,592) (2,143,381) - (2,976,973)
+ Profit / (loss) before tax 87,067,360 (1,277,838) (32,352) 85,757,170
+
+ Statement of Financial Position
+ Cash & Bank balances 158,589,094 2,815 - 158,591,909
+ Investments 1,136,641,091 13,676,998 - 1,150,318,089
+ Net inter segment lendings 6,716,740 - - 6,716,740
+ Lendings to financial institutions 2,701,263 - - 2,701,263
+ Advances - performing 779,877,512 1,221,396 - 781,098,908
+ Advances - non-performing 13,039,029 - - 13,039,029
+ Provision against advances (12,396,149) (144,558) - (12,540,707)
+ Advances - net 780,520,392 1,076,838 - 781,597,230
+ Operating fixed assets 125,392,111 82,902 - 125,475,013
+ Others 103,505,071 411,340 - 103,916,411
+ Total Assets 2,314,065,762 15,250,893 - 2,329,316,655
+
+ Borrowings 364,279,625 2,677,677 - 366,957,302
+ Subordinated debt - - - -
+ Deposits & other accounts 1,673,290,608 3,332,467 - 1,676,623,075
+ Net inter segment borrowing - 6,716,740 - 6,716,740
+ Others 84,572,361 192,713 - 84,765,074
+ Total liabilities 2,122,142,594 12,919,597 - 2,135,062,191
+ Equity 191,923,168 2,331,296 - 194,254,464
+ Total Equity and liabilities 2,314,065,762 15,250,893 - 2,329,316,655
+
+ Contingencies and commitments 569,256,614 - - 569,256,614
+
+
+
+
+ Allied Bank Limited 253
+----
+Notes to the Unconsolidated Financial Statements
+ for the year ended December 31, 2023
+
+
+
+
+ December 31, 2022
+ Domestic Middle
+ Operations East China Total
+ Rupees in ‘000
+
+ Profit and Loss Account
+ Net mark-up, return, profit 65,420,995 1,297,834 - 66,718,829
+ Inter segment revenue - net 602,279 (602,279) - -
+ Non mark-up, return, interest income 20,471,974 203,410 - 20,675,384
+ Total Income 86,495,248 898,965 - 87,394,213
+
+ Segment direct expenses (40,835,266) (162,894) (32,028) (41,030,188)
+ Total expenses (40,835,266) (162,894) (32,028) (41,030,188)
+ Provisions 526,190 (264,197) - 261,993
+ Profit or (loss) before tax 46,186,172 471,874 (32,028) 46,626,018
+
+ Statement of Financial Position
+
+ Cash & Bank balances 91,260,654 92,240 - 91,352,894
+ Investments 1,115,975,700 7,141,388 - 1,123,117,088
+ Net inter segment lendings 2,762,457 - - 2,762,457
+ Lendings to financial institutions 25,459,738 - - 25,459,738
+ Advances - performing 839,581,925 4,802,730 - 844,384,655
+ Advances - non-performing 13,103,682 - - 13,103,682
+ Provision against advances (11,808,714) (39,447) - (11,848,161)
+ Advances - net 840,876,893 4,763,283 - 845,640,176
+ Operating fixed assets 84,375,864 66,599 - 84,442,463
+ Others 74,214,992 3,983,050 - 78,198,042
+ Total Assets 2,234,926,298 16,046,560 - 2,250,972,858
+
+ Borrowings 522,896,987 4,755,049 - 527,652,036
+ Subordinated debt - - - -
+ Deposits & other accounts 1,511,914,013 10,383,466 - 1,522,297,479
+ Net inter segment borrowing - 2,762,457 - 2,762,457
+ Others 70,317,922 131,556 - 70,449,478
+ Total liabilities 2,105,128,922 18,032,528 - 2,123,161,450
+ Equity 129,797,376 (1,985,968) - 127,811,408
+ Total Equity and liabilities 2,234,926,298 16,046,560 - 2,250,972,858
+
+ Contingencies and commitments 464,311,895 - - 464,311,895
+
+
+
+
+254 Annual Report 2023
+----
+256
+ December 31, 2023 December 31, 2022
+
+ Key Other Key Othe
+ Joint Joint
+ Parent Directors management Subsidiaries Associates* related Parent Directors management Subsidiaries Associates* related
+ venture venture
+ personnel parties personnel parties
+
+ Rupees in ‘000
+
+
+
+ Other Assets
+
+
+ Interest or mark-up accrued - 13,464 94,881 3,616 8,660 - - - 5,128 93,943 - 11,489 - -
+ Receivable from staff retirement fund - - - - - - 5,238,086 - - - - - - 4,228,764
+
+
+
+
+Annual Report 2023
+ Other receivable - - - 66,547 - - - 60,679
+ Provision against other assets - - - - - - - - - - - - - -
+
+ Borrowings
+ Opening balance - - - - - - - - - - - - - -
+ Borrowings during the year - - - - - - - - - - - - - -
+ for the year ended December 31, 2023
+
+
+
+
+ Settled during the year - - - - - - - - - - - - - -
+ Transfer in and (out) - net - - - - - - - - - - - - - -
+ Closing balance - - - - - - - - - - - - - -
+
+
+ Subordinated debt
+ Opening balance - - - - - - - - - - - - - -
+ Issued or Purchased during the year - - - - - - - - - - - - - -
+ Redemption and Sold during the year - - - - - - - - - - - - - -
+ Closing balance - - - - - - - - - - - - - -
+ - - - - - - - - - - - - - -
+ Deposits and other accounts
+ Notes to the Unconsolidated Financial Statements
+
+
+
+
+ Opening balance 1,716 53,731 51,333 21,629 111,965 - 2,128,234 100,304 391,278 46,188 17,578 60,450 - 38,313,174
+ Received during the year 21,582,782 510,062 1,116,106 10,686,205 9,933,381 - 292,662,647 14,706,290 376,987 801,274 3,598,102 245,176 - 425,704,709
+ Withdrawn during the year (21,571,535) (516,899) (1,132,339) (10,674,436) (10,008,221) - (286,951,418) (14,804,878) (714,534) (796,129) (3,594,051) (193,661) - (461,889,649)
+ Transfer in and (out) - net - - - - - - - - - - - - - -
+ Closing balance 12,963 46,894 35,100 33,398 37,125 - 7,839,463 1,716 53,731 51,333 21,629 111,965 - 2,128,234
+
+
+ Other Liabilities
+ Interest or mark-up payable - - - - - - - - - - - - - -
+ Payable to staff retirement fund - - - - - - - - - - - - - -
+ Other liabilities - - - - - - - - - - - - - -
+ Contingencies and Commitments
+ Other contingencies - - - - 1,842,309 - - - - - - 50,931 - -
+----
+ISLAMIC BANKING BUSINESS
+Notes to the Annexure II
+for the year ended December 31, 2023
+
+ December 31, December 31,
+ 2023 2022
+ Rupees in ‘000
+
+6 CHARITY FUND
+
+ Opening Balance 828 46
+
+ Additions during the period:
+ Received from customers on account of delayed payment 3,653 5,615
+ Dividend purification amount - -
+ Other Non-Shariah compliant income - -
+ Profit on charity saving account 506 263
+ Others 13 4
+ 4,172 5,882
+ Payments and utilization during the period:
+ Education - 1,000
+ Health 1,500 1,100
+ Other 2,500 3,000
+ 4,000 5,100
+ Closing Balance 1,000 828
+
+6.1 During the year charity exceeding Rs 0.5 million
+
+ Akhuwat Islamic Microfinance 2,000 2,500
+ Sundas Foundation 1,000 -
+ International Islamic University (IIU) Endowment Fund - 1,000
+ 3,000 3,500
+6.2 During the year charity to related party is Nil. (2022: Nil)
+
+7 ISLAMIC BANKING BUSINESS UNAPPROPRIATED PROFIT
+
+ Opening Balance 3,199,155 729,561
+ Add: Islamic Banking profit / (loss) for the period 7,383,016 2,469,594
+ Less: Taxation - -
+ Less: Reserves - -
+ Less: Transferred / Remitted to Head Office - -
+ Closing Balance 10,582,171 3,199,155
+
+8 CONTINGENCIES AND COMMITMENTS
+
+ -Guarantees 2,278,575 1,249,848
+ -Commitments 2,989,376 930,995
+ -Other contingent liabilities 716,164 846,808
+ 5,984,115 3,027,651
+
+9 PROFIT/RETURN EARNED ON FINANCING, INVESTMENTS AND PLACEMENTS
+
+ Profit earned on:
+ Financings 13,534,311 7,982,044
+ Investments 6,042,279 3,596,038
+ Placements 144,330 43,570
+ 19,720,920 11,621,652
+
+10 PROFIT ON DEPOSITS AND OTHER DUES EXPENSED
+
+ Deposits and other accounts 8,763,328 4,460,504
+ Due to Financial Institutions 2,253,852 3,402,697
+ Other Expenses (IFRS-16) 142,692 24,160
+ 11,159,872 7,887,361
+
+
+
+
+ Allied Bank Limited 283
+----
+Notes to the Consolidated Financial Statements
+for the year ended December 31, 2023
+
+
+
+ Note December 31, December 31,
+ 2023 2022
+ Rupees in ‘000
+
+16 BORROWINGS
+ Secured
+ Borrowings from State Bank of Pakistan
+ Repurchase agreement borrowings 16.1 270,000,000 400,000,000
+ Under export refinance scheme 16.2 28,652,901 36,313,038
+ Under payroll refinance scheme - 58,349
+ Under long term financing facility 16.3 28,265,781 35,586,853
+ Under financing scheme for renewable energy 16.4 7,253,956 3,455,619
+ Under Temporary Economic Refinance Scheme 16.5 12,741,909 13,273,360
+ Under refinance scheme for modernization of SMEs 16.6 8,182 16,364
+ Refinance and credit guarantee scheme for women entrepreneurs 13,517 11,018
+ Under refinance scheme for combating COVID-19 16.7 133,325 163,580
+ 347,069,571 488,878,181
+
+ Repurchase agreement borrowings from financial institutions 16.8 1,843,392 12,499,527
+ Trading liability 7,541,047 -
+
+ Unsecured
+
+ Call borrowings 16.9 2,677,677 5,524,914
+ Overdrawn nostro accounts 192,355 435,271
+ Musharaka borrowing 16.10 14,350,000 23,050,000
+ Other borrowings - 26,600
+ 17,220,032 29,036,785
+ 373,674,042 530,414,493
+
+16.1 This represents local currency borrowing from the State Bank of Pakistan against government securities, carrying mark-up at the
+ rate of 22.08% to 22.09% (2022: 16.16% to 16.19%) per annum, maturing on various dates latest by January 26, 2024.
+
+16.2 The Bank has entered into various agreements for financing with the State Bank of Pakistan for extending export finance to
+ customers. As per agreements, the Bank has granted to State Bank of Pakistan the right to recover the outstanding amount from
+ the Bank at the date of maturity of the finance by directly debiting the current account maintained by the Bank with the SBP. The
+ borrowing carries mark-up at the rate of 1.00% to 2.00% (2022: 1.00% to 2.00%) per annum. These borrowings are repayable
+ within six months from the deal date.
+
+16.3 This represents Long Term Financing facility availed by the Bank for further extending the same to its customers, for a maximum
+ period of 10 years. The borrowing carries mark-up at the rate of 16.00%, 17.5% and 3.00% (2022: 1.50%, 2.50% and 3.00%)
+ per annum for financing up-to 3 years, 5 years & 10 years respectively.
+
+16.4 These represent borrowings from the State Bank of Pakistan availed by the Bank for financing power projects and facilities using
+ alternative and renewable energy (solar, wind, hydro, biogas, bio-fuels, bagasse cogeneration, and geothermal as fuel) for a
+ maximum period of 12 years under Category I and for a maximum period of 10 years under Category II and III. The borrowing
+ carries mark-up at the rate of 3% for Category I, 2% for Category II and 3% for Category III.
+
+16.5 These borrowings have been obtained from the State Bank of Pakistan for providing concessionary refinancing facility to the
+ industry for purchase of new imported and locally manufactured plant & machinery to set up new projects. These borrowings are
+ repayable within a period of ten years including a grace period of upto 2 years. These carry mark up rate of 1% per annum.
+
+16.6 These borrowings have been obtained from the State Bank of Pakistan for providing refinancing facility to wide range of SME
+ clusters / sectors for purchase of new and imported / local plant and machinery for BMR of existing units and setting up new SME
+ units. These borrowings are repayable for a maximum period of 10 years. These carry mark up rate ranging from 6% per annum.
+
+16.7 These borrowings have been obtained from the State Bank of Pakistan to provide emergency financing to hospitals and medical
+ centres to develop capacity for the treatment of COVID-19 patients. The maximum financing under the facility is Rs. 500 million
+ per hospital / medical centre with a tenor of 5 years, including a grace period of upto 6 months. These carry mark-up at a rate of
+ 0% to 2% per annum.
+
+16.8 These represent borrowings in local currency from local interbank markets against government securities, carrying mark-up at the
+ rate of 22% (2022: 16% to 16.05%) per annum, maturing on January 09, 2024.
+
+
+
+
+ Allied Bank Limited 327
+----
+Notes to the Consolidated Financial Statements
+for the year ended December 31, 2023
+
+
+
+39 SEGMENT INFORMATION
+
+39.1 Segment Details with respect to Business Activities
+
+
+ December 31, 2023
+ Corporate & Commercial Trading & Asset
+ Islamic
+ Investment and Retail Sale Management Others Total
+ Banking
+ Banking Banking (Treasury) Company
+ Rupees in ‘000
+
+
+Profit & Loss Account
+Net mark-up, return, profit 119,873,099 (156,066,479) 140,324,432 8,561,047 (366,804) 587,214 112,912,509
+Inter segment revenue - net (117,178,022) 281,976,540 (146,027,805) - - (18,770,713) -
+Non mark-up / return / interest income 6,179,654 7,465,828 9,492,779 641,564 2,183,009 600,161 26,562,995
+Total Income 8,874,731 133,375,889 3,789,406 9,202,611 1,816,205 (17,583,338) 139,475,504
+
+
+Segment direct expenses 812,765 22,269,329 251,608 1,905,712 764,416 23,685,742 49,689,572
+Total expenses 812,765 22,269,329 251,608 1,905,712 764,416 23,685,742 49,689,572
+Provisions (3,171,735) (574,914) (287,719) (3,451) - 1,060,846 (2,976,973)
+Profit before tax 4,890,231 110,531,646 3,250,079 7,293,448 1,051,789 (40,208,234) 86,808,959
+Statement of Financial Position
+Cash & Bank balances 63,911 52,567,988 87,420,356 7,981,515 21,442 10,524,741 158,579,953
+Investments 56,323,830 - 1,055,128,295 38,360,057 4,779,114 5,907 1,154,597,203
+Net inter segment lending (637,179,804) 1,431,073,958 (920,483,266) (427,931) - 127,017,043 -
+Lendings to financial institutions - - 16,191,116 - - (6,773,113) 9,418,003
+Advances - performing 658,585,879 32,393,352 - 79,621,981 199,225 8,997,696 779,798,133
+Advances - non-performing 296,254 174,347 - 5,729 - 12,562,699 13,039,029
+Provision against advances (226,742) (129,247) - (7,338) - (12,177,380) (12,540,707)
+Advances - net 658,655,391 32,438,452 - 79,620,372 199,225 9,383,015 780,296,455
+Operating fixed assets 152,919 74,579,541 5,707 887,783 412,017 49,773,926 125,811,893
+Others 8,271,993 15,956,021 40,787,167 5,126,241 530,232 33,674,812 104,346,466
+Total Assets 86,288,240 1,606,615,960 279,049,375 131,548,037 5,942,030 223,606,331 2,333,049,973
+Borrowings 80,418,586 3,160,687 279,576,794 17,276,361 - (6,758,386) 373,674,042
+Deposits & other accounts 3,332,467 1,573,043,102 - 95,333,605 - 4,880,503 1,676,589,677
+Others 2,537,187 30,412,171 (527,419) 3,904,191 2,295,319 46,838,767 85,460,216
+Total liabilities 86,288,240 1,606,615,960 279,049,375 116,514,157 2,295,319 44,960,884 2,135,723,935
+Equity and Reserves - - - 15,033,880 3,646,711 178,645,447 197,326,038
+Total Equity and Liabilities 86,288,240 1,606,615,960 279,049,375 131,548,037 5,942,030 223,606,331 2,333,049,973
+Contingencies and Commitments 192,589,491 20,824,987 333,566,522 5,984,115 - 16,291,499 569,256,614
+
+
+
+
+ Allied Bank Limited 351
+----
+Notes to the Consolidated Financial Statements
+for the year ended December 31, 2023
+
+
+
+39.2 GEOGRAPHICAL SEGMENT ANALYSIS
+ December 31, 2023
+ Domestic Middle
+ Operations East China Total
+ Rupees in ‘000
+
+ Profit & Loss Account
+ Net mark-up, return, profit 111,367,090 1,545,419 - 112,912,509
+ Inter segment revenue - net 483,113 (483,113) - -
+ Non mark-up / return / interest income 26,556,965 6,030 - 26,562,995
+ Total Income 138,407,168 1,068,336 - 139,475,504
+
+ Segment direct expenses (49,454,427) (202,793) (32,352) (49,689,572)
+ Total expenses (49,454,427) (202,793) (32,352) (49,689,572)
+ Provisions (833,592) (2,143,381) - (2,976,973)
+ Profit / (loss) before tax 88,119,149 (1,277,838) (32,352) 86,808,959
+
+ Statement of Financial Position
+
+ Cash & Bank balances 158,577,138 2,815 - 158,579,953
+ Investments 1,140,920,205 13,676,998 - 1,154,597,203
+ Net inter segment lendings 6,716,740 - - 6,716,740
+ Lendings to financial institutions 2,701,263 - - 2,701,263
+ Advances – performing 778,576,737 1,221,396 - 779,798,133
+ Advances - non-performing 13,039,029 - - 13,039,029
+ Provision against advances (12,396,149) (144,558) - (12,540,707)
+ Advances - net 779,219,617 1,076,838 - 780,296,455
+ Operating fixed assets 125,728,991 82,902 - 125,811,893
+ Others 103,935,126 411,340 - 104,346,466
+ Total Assets 2,317,799,080 15,250,893 - 2,333,049,973
+
+ Borrowings 364,279,625 2,677,677 - 366,957,302
+ Subordinated debt - - - -
+ Deposits & other accounts 1,673,257,210 3,332,467 - 1,676,589,677
+ Net inter segment borrowing - 6,716,740 - 6,716,740
+ Others 85,267,503 192,713 - 85,460,216
+ Total liabilities 2,122,804,338 12,919,597 - 2,135,723,935
+ Equity 194,994,742 2,331,296 - 197,326,038
+ Total Equity & liabilities 2,317,799,080 15,250,893 - 2,333,049,973
+
+ Contingencies and commitments 569,256,614 - - 569,256,614
+
+
+
+
+ Allied Bank Limited 353

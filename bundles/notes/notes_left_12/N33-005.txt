@@ -1,0 +1,684 @@
+Label: N33-005
+Company: Century Insurance Company Limited
+Report year (YEAR): 2024
+
+Pattern of Shareholding
+ Incorporation No.K-192/8927 1985-86
+ CUIN Registration No.0013587
+
+ No. of Shareholding Total Shares
+ Shareholders From To Held
+
+ 417 1 100 6,135
+ 145 101 500 40,850
+ 126 501 1,000 88,560
+ 232 1,001 5,000 550,730
+ 80 5,001 10,000 562,386
+ 30 10,001 15,000 362,358
+ 12 15,001 20,000 198,770
+ 13 20,001 25,000 285,451
+ 6 25,001 30,000 170,087
+ 8 30,001 35,000 263,037
+ 6 35,001 40,000 217,252
+ 4 40,001 45,000 174,800
+ 2 45,001 50,000 98,901
+ 2 50,001 55,000 105,570
+ 2 55,001 60,000 116,142
+ 4 60,001 65,000 244,658
+ 1 65,001 70,000 66,550
+ 1 70,001 75,000 70,941
+ 3 75,001 80,000 232,338
+ 1 85,001 90,000 85,340
+ 1 90,001 95,000 93,513
+ 1 95,001 100,000 95,603
+ 1 145,001 150,000 148,550
+ 1 185,001 190,000 189,092
+ 1 190,001 195,000 191,876
+ 1 215,001 220,000 217,500
+ 1 265,001 270,000 269,000
+ 1 295,001 300,000 300,000
+ 1 410,001 415,000 415,000
+ 1 465,001 470,000 465,914
+ 1 515,001 520,000 516,231
+ 1 715,001 720,000 720,000
+ 1 800,001 805,000 802,649
+ 1 1,385,001 1,390,000 1,388,475
+ 1 3,145,001 3,150,000 3,148,000
+ 1 5,490,001 5,495,000 5,492,413
+ 1 7,870,001 7,875,000 7,873,097
+ 1 13,035,001 13,040,000 13,037,355
+ 1 16,020,001 16,025,000 16,021,360
+ 1,114 Total 55,326,484
+
+Categories of Shareholders Shares Held Percentage
+
+Directors, Chief Executive, their spouse and minor children 289,155 0.52
+Associated Companies, undertakings and related parties 42,430,360 76.69
+NIT and ICP NIL -
+Banks, Development Financial Institutions, Non-Banking
+ Financial Institutions 1,388,475 2.51
+Insurance Companies NIL -
+Modaraba & Mutual Funds 465,914 0.84
+Shareholders holding 10% or more 36,931,812 66.75
+General Public 6,581,546 11.90
+Others 4,171,034 7.54
+NOTE: Some of the shareholders are reflected in more than one category.
+
+ Century Insurance Company Limited 49
+----
+Details of Pattern of Shareholding
+ As per requirement of code of corporate governance as at December 31, 2024
+
+ Categories of Shareholders No. of Shares held
+
+ i) ASSOCIATED COMPANIES, UNDERTAKINGS AND RELATED PARTIES
+ 1. M/s. SIZA (Pvt.) Limited 7,873,097
+ 2. M/s. SIZA Services (Pvt.) Limited 13,037,355
+ 3. M/s. SIZA Commodities (Pvt.) Limited 5,492,413
+ 4. M/s. Premier Fashions (Pvt.) Limited 16,021,360
+ 5. Mr. Sultan Ali Lakhani 653
+ 6. Mrs. Shaista Sultan Ali Lakhani 435
+ 7. Mrs. Fatima Lakhani 217
+ 8. Mr. Babar Ali Lakhani 1,887
+ 9. Mr. Bilal Ali Lakhani 617
+ 10. Mr. Danish Ali Lakhani 1,598
+ 11. Ms. Anika Amin Lakhani 728
+
+ ii) MUTUAL FUND
+ 1. CDC – Trustee Golden Arrow Selected Stock Fund 465,914
+ iii) DIRECTORS, CHIEF EXECUTIVE, THEIR SPOUSE AND MINOR CHILDREN
+
+ 1. Mr. Iqbal Ali Lakhani Chairman/Director 282,520
+ 2. Mr. Amin Mohammed Lakhani Director 1,941
+ 3. Ms. Anushka Lakhani Director 1,773
+ 4. Mr. Aftab Ahmad Director 550
+ 5. Mr. Mohammad Hussain Hirji Director/Chief Executive Officer 605
+ 6. Mr. Jawed Akhlaq Director 500
+ 7. Mr. Atiq Anwar Mahmudi Director 500
+ 8. Mrs. Ronak Iqbal Lakhani
+ W/o. Mr. Iqbal Ali Lakhani 435
+ 9. Mrs. Saira Amin Lakhani
+ W/o. Mr. Amin Mohammed Lakhani 331
+ iv) EXECUTIVES 605
+
+ v) PUBLIC SECTOR COMPANIES AND CORPORATIONS 26,801
+
+ vi) BANKS, DEVELOPMENT FINANCIAL INSTITUTIONS, 
+ NON-BANKING FINANCIAL INSTITUTIONS, INSURANCE
+ COMPANIES, TAKAFUL, MODARABAS AND PENSION FUNDS 1,388,475
+
+ vii) SHAREHOLDERS HOLDING 5% OR MORE
+ M/s. Khadija & Kassamali Resources (Pvt) Limited 3,148,000
+ (Other than those reported at (i) (1, 2, 3 & 4)
+
+ viii) INDIVIDUAL AND OTHER THAN THOSE 10,725,174
+ MENTIONED ABOVE 
+
+ 55,326,484
+
+
+
+
+50 Annual Report 2024
+----
+Statement of Financial Position
+As at December 31, 2024
+
+
+ December 31, December 31,
+ 2024 2023
+ Note --------- (Rupees)---------
+Assets
+Property and equipment 7 165,902,592 100,890,307
+Intangible assets 8 54,250 747,250
+Investment in associates 9 77,630,779 73,966,924
+Investments
+ Equity securities 10 1,210,857,038 941,604,326
+ Debt securities 11 2,111,443,916 1,851,391,049
+Loan and other receivable 12 105,215,771 95,975,373
+Insurance / reinsurance receivable 13 1,006,520,483 822,041,695
+Reinsurance recoveries against outstanding claims 25 187,320,804 193,897,623
+Salvage recoveries accrued 5,675,536 2,785,000
+Deferred commission expense 26 44,220,466 32,747,815
+Deferred taxation 20 - 1,941,781
+Retirement benefit obligations 14 18,755,863 14,059,440
+Prepayments 15 345,209,637 280,250,689
+Cash and bank 16 265,532,244 436,347,757
+ 5,544,339,379 4,848,647,029
+
+Total assets of Window Takaful Operations - Operator's fund 17 303,980,652 223,551,545
+
+Total Assets 5,848,320,031 5,072,198,574
+
+
+
+Equity and Liabilities
+Authorized share capital
+(70,000,000 Ordinary shares of Rs. 10 each) 700,000,000 700,000,000
+
+Capital and reserves attributable to Company's equity holders
+Ordinary share capital 18 553,264,840 553,264,840
+Share premium 254,024,260 254,024,260
+Reserves 19 311,395,677 216,463,724
+Unappropriated profits 2,144,039,986 1,799,315,078
+
+Total Equity 3,262,724,763 2,823,067,902
+
+Liabilities
+Underwriting Provisions
+ Outstanding claims including IBNR 25 437,137,544 397,707,648
+ Unearned premium reserve 24 1,032,531,259 816,790,202
+ Unearned reinsurance commission 26 68,651,541 53,028,033
+ 1,538,320,344 1,267,525,883
+
+Deferred taxation 20 60,901,840 -
+Premiums received in advance 5,000,978 7,260,474
+Insurance / reinsurance payables 21 561,065,557 593,491,964
+Other creditors and accruals 22 226,859,797 164,448,644
+Taxation - provision less payments 89,764,370 136,226,166
+Total Liabilities 2,481,912,886 2,168,953,131
+
+Total liabilities of Window Takaful Operations - Operator's fund 17 103,682,382 80,177,541
+
+Total Equity and Liabilities 5,848,320,031 5,072,198,574
+
+Contingencies and commitments 23
+
+The annexed notes from 1 to 45 form an integral part of these financial statements.
+
+
+
+
+Iqbal Ali Lakhani Amin Mohammed Lakhani Aftab Ahmad Mohammad Hussain Hirji Nawaid Jamal
+ Chairman Director Director Director & Chief Executive Chief Financial Officer
+
+
+74 Annual Report 2024
+----
+December 31, December 31,
+ 2024 2023
+9.3 Percentage of holding of equity in associates is as follows: --------- (Rupees) ---------
+
+ Colgate Palmolive (Pakistan) Limited 0.037% 0.037%
+ Century Paper & Board Mills Limited 0.428% 0.428%
+
+9.4 The following is summarized financial information of CPPL and CPBML as at and for the twelve month period
+ ended December 31, 2023 / nine months period ended September 30, 2024. Based on their respective
+ unaudited condensed interim financial information and quarterly financial information prepared in modified for fair
+ value and other adjustments and differences in the Company's accounting policies:
+ Colgate Palmolive (Pakistan) Limited Century Paper & Board Mills Limited
+ December 31, December 31, September 30, December 31,
+ 2024 2023 2024 2023
+ ( Un-audited) ( Un-audited) ( Un-audited) ( Un-audited)
+ ------------------------------- (Rupees) -------------------------------
+ For the period ended
+ Revenues 116,078,350,000 91,800,389,000 40,750,142,000 33,417,243,000
+
+ Profit after tax 19,617,252,000 13,564,436,000 316,934,000 1,068,428,000
+ Other comprehensive (loss) / income (42,903,000) (73,349,000) 46,026,000 (19,484,000)
+ Total comprehensive income 19,574,349,000 13,491,087,000 362,960,000 1,048,944,000
+
+ At period end
+ Non current assets 9,980,473,000 8,335,593,000 11,278,144,000 11,830,870,000
+ Current assets 47,410,781,000 45,932,257,000 19,795,590,000 17,390,937,000
+ Non current liabilities (2,106,837,000) (1,780,384,000) (4,377,817,000) (5,347,717,000)
+ Current liabilities (19,073,718,000) (22,013,039,000) (12,866,762,000) (10,407,895,000)
+ Net assets 36,210,699,000 30,474,427,000 13,829,155,000 13,466,195,000
+
+ Interest in net assets of investee at end of the year 13,318,623 11,208,770 59,212,621 57,658,520
+ Fair value and other adjustments at acquisition 5,099,535 5,099,734 - -
+ Carrying amount of interest in equity accounted investees
+ at end of the year 18,418,158 16,308,504 59,212,621 57,658,520
+
+ December 31, 2024 December 31, 20223
+ Cost Unrealised Cost Unrealised
+ Impairment Carrying Impairment Carrying
+ gain on gain / (loss) on
+ on AFS value on AFS value
+ revaluation revaluation
+10. INVESTMENTS IN EQUITY SECURITIES Note ------------------------------------------------------------- (Rupees) -------------------------------------------------------------
+
+ Available for sale 10.1 658,021,561 - 217,708,935 875,730,496 672,443,300 - 137,005,741 809,449,041
+ Held for trading 10.2 245,477,320 - 89,649,222 335,126,542 100,180,211 - 31,975,074 132,155,285
+ 903,498,881 - 307,358,157 1,210,857,038 772,623,511 - 168,980,815 941,604,326
+10.1 Available for sale
+ Related parties
+ Mutual funds 10.1.1 522,649,799 - 205,373,631 728,023,430 364,055,116 - 121,904,871 485,959,987
+
+ Others
+ Listed shares - - - - 4,926,319 - 2,312,515 7,238,834
+ Unlisted shares 75,283 - - 75,283 75,283 - - 75,283
+ Mutual funds 135,296,479 - 12,335,304 147,631,783 303,386,582 - 12,788,355 316,174,937
+ 135,371,762 - 12,335,304 147,707,066 308,388,184 - 15,100,870 323,489,054
+
+ 658,021,561 - 217,708,935 875,730,496 672,443,300 - 137,005,741 809,449,041
+
+10.2 Investment at fair value through profit and Loss
+ Listed shares 245,477,320 - 89,649,222 335,126,542 100,180,211 - 31,975,074 132,155,285
+
+
+
+
+ Century Insurance Company Limited 95
+----
+Notes to and Forming part of the
+Financial Statements
+For the year ended December 31, 2024
+
+
+10.1.1 Related parties
+ December 31, 2024 December 31, 2023
+ December 31, December 31, Face value Name of entity Unrealised Unrealised
+ per unit Impairment Carrying Impairment Carrying
+ 2024 2023 Cost gain on Cost gain on
+ on AFS value on AFS value
+ revaluation revaluation
+ ----- (Number of units) ----- -- (Rupees) -- --------------------------------------------------------- (Rupees) ---------------------------------------------------------
+ Open-end mutual funds
+ 3,008,367 1,594,792 100 Lakson Money Market Fund 322,649,799 - 14,837,231 337,487,030 164,055,116 - 2,003,925 166,059,041
+
+ Closed-end fund
+ 200 200 1,000,000 Lakson Private Equity Fund 200,000,000 - 190,536,400 390,536,400 200,000,000 - 119,900,946 319,900,946
+ 522,649,799 - 205,373,631 728,023,430 364,055,116 - 121,904,870 485,959,987
+
+
+ December 31, 2024 December 31, 2023
+ Unrealised
+ Carrying Unrealised gain Carrying
+ Cost gain / (loss) on Cost
+ value on revaluation value
+ revaluation
+11. INVESTMENTS IN DEBT SECURITIES
+ Note ----------------------------------------------------- (Rupees) -----------------------------------------------------
+ Held for trading
+ Government securities 11.1.1 732,245,396 2,289,144 734,534,540 970,984,235 4,194,996 975,179,231
+
+
+ Held to maturity
+ Government securities 11.1.2 & 11.1.3 29,866,776 - 29,866,776 29,827,578 - 29,827,578
+
+
+
+ Available for sale
+ Sukkuk 11.1.4 25,000,000 - 25,000,000 25,000,000 - 25,000,000
+ Term finance certificate 11.1.5 237,726,400 - 237,726,400 342,597,600 1,195,251 343,792,851
+ Government securities 11.1.6 1,038,527,010 45,789,190 1,084,316,200 483,244,131 (5,652,742) 477,591,389
+ 1,301,253,410 45,789,190 1,347,042,600 850,841,731 (4,457,491) 846,384,240
+
+
+ 2,063,365,582 48,078,334 2,111,443,916 1,851,653,544 (262,495) 1,851,391,049
+
+
+11.1 Particulars of debt securities are as follow
+
+11.1.1 Pakistan Investment Bonds Carrying Value
+ December 31, December 31,
+ Type of security Maturity date Profit rate Profit payment Face value 2024 2023
+ ------ (%) ------ -- (Rupees) -- ------------- (Rupees)-------------
+
+
+ Pakistan Investment Bond - 10 years August 22, 2029 19.482 Semi Annually 35,000,000 34,496,000 34,427,750
+ Pakistan Investment Bond - 10 years July 25, 2029 20.434 Semi Annually 6,000,000 5,900,400 5,906,850
+ Pakistan Investment Bond - 5 years May 06, 2026 13.341 Semi Annually 198,500,000 197,864,800 194,773,163
+ Pakistan Investment Bond - 10 years November 04, 2031 13.341 Semi Annually 22,500,000 21,489,750 21,330,563
+ Pakistan Investment Bond - 5 years November 17, 2026 13.422 Semi Annually 123,200,000 121,007,040 119,584,080
+ Pakistan Investment Bond - 5 years April 06, 2028 13.422 Semi Annually 341,000,000 333,873,100 331,196,250
+ Pakistan Investment Bond - 5 years December 14, 2028 14.233 Semi Annually 20,500,000 19,903,450 19,798,900
+ Pakistan Investment Bond - 5 years September 19, 2024 - Semi Annually 25,000,000 - 23,465,425
+ Pakistan Investment Bond - 2 years December 30, 2023 - Semi Annually 225,000,000 - 224,696,250
+ 734,534,540 975,179,231
+
+11.1.2 Pakistan Investment Bonds
+
+ Carrying Value
+ December 31, December 31,
+ Type of security Maturity date Profit rate Profit payment Face value 2024 2023
+ ------ (%) ------ -- (Rupees) -- ------------- (Rupees)-------------
+
+ Pakistan Investment Bond - 10 years May 31, 2028 16.229 Semi Annually 30,000,000 29,866,776 29,827,578
+ 4 29,866,776 29,827,578
+ The market value of held to maturity debt securities is Rs. 29.435 million (2023: Rs. 29.386 million).
+
+11.1.3 These securities are placed with State Bank of Pakistan as statutory deposit in accordance with the requirement of clause (a) of sub section 2 of section 29 of the Insurance Ordinance, 2000.
+
+
+
+
+96 Annual Report 2024
+----
+Notes to and Forming part of the
+Financial Statements
+For the year ended December 31, 2024
+
+
+ December 31, December 31,
+ 2024 2023
+22.4 Accrued expenses -------------- (Rupees) --------------
+
+ Auditor's remuneration 1,301,685 1,516,600
+ Professional services fee 440,000 456,624
+ Provision for compensated absences 11,784,318 10,517,618
+ Utilities 253,326 250,646
+ Others 4,695,797 4,877,444
+ 18,475,126 17,618,932
+
+22.5 This represents amount withheld from employees' salary against motor vehicle installments.
+
+ December 31, December 31,
+ 2024 2023
+ -------------- (Rupees) --------------
+22.6 Lease liability
+
+ Opening balance 18,623,853 40,661,057
+ Additions 36,826,812 -
+ Finance cost 7,196,979 3,767,436
+ Terminations - (4,363,837)
+ Payment made (18,308,755) (21,440,803)
+ Closing balance 44,338,889 18,623,853
+
+
+23. CONTINGENCIES AND COMMITMENTS
+
+23.1 Contingencies
+
+ During the preceding years, the Company received orders under section 122(5A) passed by the Additional
+ Commissioner Inland Revenue (ACIR) for the Tax Years 2016 on issue of treating dividend income as single
+ basket income and to be taxed @ 35% instead of fixed rate of 10% and issue of super tax resulting aggregate
+ demand of Rs. 20.889 million. We have filed appeal against the said orders to CIT (Appeals) where the issue of
+ treating dividend income have been decided in company's favor and issue of super tax against the company.
+ Further, the demand after taking appeal effect has been paid by the company amounting to Rs. 17.265 million.
+ The company has filed appeal with Appellate Tribunal Inland Revenue on the issue of charging super tax.
+ During the year 2016, the Company received orders under section 122(5A) passed by the Additional
+ Commissioner Inland Revenue (ACIR) for the Tax Years 2015 on issue of treating dividend income as single
+ basket income and to be taxed @ 35% instead of fixed rate of 10% resulting aggregate demand of Rs. 0.936
+ million which has been paid by the company under protest. The Company has filed appeal against the said
+ orders to CIT (Appeals) which is pending adjudication. It is further submitted that Appeal on similar issue in
+ respect of Tax Year 2014 have been decided in company's favor by the CIT (Appeals).
+ During the year 2022, the Company received order under section 122(5A) passed by the Additional Commissioner
+ Inland Revenue (ACIR) for the Tax Years 2020 and disallowed the unrealized loss on impairment in value of
+ available for sale securities and certain expenses resulting aggregate demand of Rs. 7.709 million. We have
+ filed appeal against the said order to CIT (Appeals) on which Commissioner Inland Revenue passed the remand
+ back order on the issue of allowance of Taxable Capital Loss. The remand back proceedings has been initiated
+ and reply for the same have been submitted and appeal effect order is pending from FBR.
+ The Company, based on the opinion of its tax advisor, is confident that the ultimate outcome of the appeals will
+ be in its favor. Hence, no provision for the said demands has been made in these financial statements.
+
+
+
+
+104 Annual Report 2024
+----
+Notes to and Forming part of the
+Financial Statements
+For the year ended December 31, 2024
+
+
+34. RELATED PARTY TRANSACTIONS
+
+ Related parties comprise of group companies, window takaful operations, directors and their close family members,
+ staff retirement funds, key management personnel and major shareholders of the Company. The associated
+ companies are associated either based on equity or due to the same management and / or common directors.
+ All transactions involving related parties arising in the normal course of business are conducted at agreed terms
+ and conditions. Transactions with the key management personnel are made under their terms of employment /
+ entitlements. Contributions to the employee retirement benefits are made in accordance with the terms of employee
+ retirement benefit schemes.
+ Balances and transactions with related parties during the year, other than those which have been disclosed
+ elsewhere in these financial statements, are as follows:
+ Name of related party Premiums Claims Dividend Bonus Dividend Retirement
+ Basis of Relationship Insurance Investment Sales of shares Expenses
+ Premium written paid in mutual / units of received share received paid Fund
+ receivable funds mutual funds
+
+ ------------------------------------------------------------------------------- (Rupees) -------------------------------------------------------------------------------
+ Associated companies / undertaking
+ Accuracy Surgical Limited Common Director 857,993 1,764,093 2,076,995 - - - - - - -
+ Anchor Commodities (Private) Limited Common Director 588,800 2,757,960 889,863 - - - - - - -
+ Caraway (Private) Limited Common Director 75,945 263,030 - - - - - - - -
+ Century Paper & Board Mills Limited Common Director 73,919,161 202,968,702 49,484,697 - - - - - 2,271,481 -
+ Colgate Palmolive (Pakistan) Limited Common Director 334,477,968 544,073,920 101,952,100 - - 5,089,530 - - 1,185,403 -
+ Concave Ventures (Private) Limited Common Director - 658 - - - - - - - -
+ Concave Digital Solutions (Private) Limited Common Director - (18,267) 25,590 - - - - - - -
+ Concave Agri Services (Private) Limited Common Director 214,000 214,406 72,492 - - - - - - -
+ Concave Technology Solutions (Private) Limited Common Director - (14,159) 46,400 - - - - - - -
+ Cyber Internet Services (Private) Limited Common Director 52,456,447 122,966,444 134,211,238 - - - - - 2,848,793 -
+ Fly Jinnah Services (Pvt) Ltd. Common Director - 61,586,874 - - - - - - - -
+ GAM Corporation (Private) Limited Common Director - - 1,988,888 - - - - - - -
+ Hasanali and Gulbanoo Lakhani Foundation Trustee 1,513,691 1,931,736 1,355,441 - - - - - 1,086,978 -
+ ICE Animations (Private) Limited Common Director 2,156,026 3,624,898 2,835,811 - - - - - - -
+ Lakson Business Solution Limited Common Director 2,046,544 2,606,050 3,345,176 - - - - - 4,443,812 -
+ Lakson Investments Limited Common Director 582,967 5,257,262 3,489,142 - - - - - 11,723,793 -
+ Lakson Money Market Fund Common Director - - - 1,636,842,255 1,498,402,254 - - - - -
+ Lakson Medical Trust Trustee - 69,933 14,300 - - - - - - -
+ Merit Packaging Limited Common Director 863,353 22,521,098 3,280,054 - - - - - - -
+ Naya Pay (Pvt) Ltd. Common Director 3,543,723 8,676,381 6,764,002 - - - - - - -
+ Orthopedic And Medical Institute (Pvt) Ltd. Common Director - 4,900,768 133,676 - - - - - - -
+ Premier Fashions (Private) Limited Common Director and 28.96% shares held - 24,579 - - - - - 72,096,120 - -
+ Princeton Travels (Private) Limited Common Director 427,462 356,719 207,028 - - - - - 619,164 -
+ Siza (Private) Limited Common Director and 14.23% shares held 189,472 1,240,949 200,943 - - - - 35,428,937 3,834,726 -
+ Siza Commodities (Private) Limited Common Director and 9.93% shares held 87,997 331,010 160,882 - - - - 24,715,859 - -
+ Siza Foods (Private) Limited Common Director 81,864,930 81,506,865 34,235,347 - - - - - - -
+ Siza Services (Private) Limited Common Director and 23.56% shares held 1,416,378 7,345,804 8,352,683 - - - - 58,668,098 9,941,294 -
+ Sybrid (Private) Limited Common Director 12,802,451 27,697,491 28,156,584 - - - - - 314,827 -
+
+
+
+ Others
+ Express Publication (Private) Limited Common Management 37,129,408 37,173,138 29,897,329 - - - - - 1,191,370 -
+ Express Digital (Private) Limited Common Management 1,590,938 2,754,149 2,439,379 - - - - - - -
+ Matrix Press (Private) Limited Common Management - 132,737 - - - - - - - -
+ Misha Fashion (Private) Limited Common Management 640,105 1,802,263 - - - - - - - -
+ Printek (Private) Limited Common Management - 385,200 - - - - - - - -
+ Reliance Chemicals (Pvt) Limited Common Management 98,987 128,171 - - - - - - - -
+ Television Media Network (Private) Limited Common Management 42,510,233 41,246,114 33,226,248 - - - - - - -
+ Century Insurance Window Takaful Operations Common Management - - - - - - - - - 32,124,393
+
+
+ Director, Chief Executive ,their spouses and relatives - 2,979,630 2,625,077 - - - - 1,328,811 - -
+
+
+ Key management personnel - 180,662 162,258 - - - - 111,623
+
+
+ Retirement benefit plans
+ Contribution to staff provident fund - - - - - - - - - 11,220,733
+ Contribution to staff gratuity fund - - - - - - - - - 4,144,306
+ December 31, 2024 652,054,979 1,191,437,268 451,629,623 1,636,842,255 1,498,402,254 5,089,530 - 192,349,448 39,461,641 47,489,432
+
+
+ December 31, 2023 380,786,520 1,084,816,748 314,672,763 1,905,601,507 1,921,556,929 2,848,049 822,958 106,158,434 59,091,019 17,421,906
+
+
+
+
+110 Annual Report 2024
+----
+Notes to and Forming part of the
+Financial Statements
+For the year ended December 31, 2024
+
+
+ fluctuation in unit prices through a related party as disclosed in note 34. Market prices are subject to fluctuation
+ and consequently the amount realized in the subsequent sale of an investment may significantly differ from the
+ reported market value. Furthermore, amount realized in the sale of a particular security / units may be affected
+ by the relative quantity of the security / units being sold.
+
+ The following table summarizes the Company's price risk as at December 31, 2024 and as at December 31,
+ 2023. It shows the effects of an estimated increase of 10% in the market prices as on those dates. A decrease
+ of 10% in the fair values of the quoted securities would affect it in a similar and opposite manner:
+
+ Fair value Price Effect on fair
+ change value
+ --- (Rupees) --- --- (Rupees) ---
+
+ December 31, 2024 1,210,857,038 +10% 121,085,704
+
+ (1,210,857,038) -10% (121,085,704)
+
+ December 31, 2023 941,604,326 +10% 94,160,433
+
+ (941,604,326) -10% (94,160,433)
+
+ 
+37.2.1.2 Foreign currency risk
+
+
+ Foreign currency risk is the risk that the fair value or future cash flows of financial instruments will fluctuate
+ because of changes in foreign exchange rates. At present, the Company, is not exposed to foreign currency
+ risk.
+
+37.2.2 Liquidity risk 
+
+ 
+ Liquidity risk is the risk that the Company will encounter difficulty in meeting its financial obligations as they
+ fall due. Liquidity risk arises because of the possibility that the Company could be required to pay its liabilities
+ earlier than expected or difficulty in raising funds to meet commitments associated with financial liabilities as
+ they fall due. The Company’s approach to managing liquidity is to ensure, as far as possible, that it will always
+ have sufficient liquidity to meet its liabilities when due, under both normal and stressed conditions, without
+ incurring unacceptable losses or risking damage to the Company's reputation. The Company ensures that it
+ has sufficient cash on demand to meet expected operational requirements. The Company also manages this
+ risk by investing in deposit accounts that can be readily encashed.
+
+ The table below summarises the maturity profile of the Company’s financial liabilities. The contractual maturities
+ of these liabilities at the year end have been determined on the basis of the remaining period at the reporting
+ date to the contractual maturity date. Financial liabilities not having a contractual maturity are assumed to
+ mature on the expected date on which these liabilities will be settled.
+
+
+
+
+120 Annual Report 2024
+----
+Statement of Financial Position
+As at December 31, 2024
+
+
+ Operator's Fund Participants' Takaful Fund
+ December 31, December 31, December 31, December 31,
+ 2024 2023 2024 2023
+ Note ------------------------------ (Rupees) ------------------------------
+Assets
+
+Investments
+ Equity securities / mutual funds 7 212,285,577 151,057,179 180,902,176 104,386,908
+Loans and other receivables 8 416,632 81,917 6,295,322 5,145,619
+Takaful / retakaful receivables 9 - - 151,038,492 66,982,420
+Retakaful recoveries against outstanding claims 18 - - 22,198,314 17,038,321
+Deferred commission expense / acquisition cost 21 12,575,073 7,833,163 - -
+Receivable from Participant Takaful Fund 13 66,618,025 49,848,274 - -
+Deferred wakala fee 20 - - 49,830,592 37,199,673
+Prepaid retakaful contribution ceded 17 - - 66,469,661 39,622,401
+Cash and bank 11 12,085,345 14,731,012 60,329,523 62,011,308
+Total Assets 303,980,652 223,551,545 537,064,080 332,386,650
+
+Funds and Liabilities
+
+Funds attributable to:
+
+ Operator's Fund
+ Statutory fund 50,000,000 50,000,000 - -
+ Reserves 5,311,952 3,354,466 - -
+ Accumulated gain 144,986,318 90,019,538 - -
+ Total Operator's Fund 200,298,270 143,374,004 - -
+
+ Participants' Takaful Fund
+ Ceded money - - 500,000 500,000
+ Accumulated surplus - - 97,749,510 66,773,237
+ Balance of Participants' Takaful Fund - - 98,249,510 67,273,237
+
+Liabilities
+PTF underwriting provisions
+ Outstanding claims including IBNR 18 - - 71,293,548 58,028,817
+ Unearned contribution reserves 17 - - 139,561,981 100,459,970
+ Unearned re-takaful rebate 19 - - 13,886,465 7,694,676
+ - - 224,741,994 166,183,463
+
+Unearned wakala fee 20 49,830,592 37,199,673 - -
+Payable to Operator's Fund 13 - - 66,618,025 49,848,274
+Deferred taxation 14 2,169,670 1,370,134 - -
+Contribution received in advance - - 3,167,120 2,064,425
+Takaful / Re-takaful payables 12 - - 139,288,853 45,118,514
+Other creditors and accruals 15 23,193,713 20,222,254 4,998,578 1,898,737
+Taxation - provision less payment 10 28,488,407 21,385,480 - -
+ 103,682,382 80,177,541 214,072,576 98,929,950
+
+Total Liabilities 103,682,382 80,177,541 438,814,570 265,113,413
+
+Total Funds and Liabilities 303,980,652 223,551,545 537,064,080 332,386,650
+
+Contingency and Commitment 16
+
+The annexed notes 1 to 38 form an integral part of these financial statements.
+
+
+
+
+Iqbal Ali Lakhani Amin Mohammed Lakhani Aftab Ahmad Mohammad Hussain Hirji Nawaid Jamal
+ Chairman Director Director Director & Chief Executive Chief Financial Officer
+
+ Century Insurance Company Limited 131
+----
+Number of units December 31, 2024 December 31, 2023
+ Carrying Carrying
+ 2024 2023 Cost Cost
+ value value
+7.1 Mutual Funds - OPF ----------------------------------------- (Rupees) -----------------------------------------
+
+ Open - end mutual funds
+
+ Related parties
+ Lakson Islamic Money Market Fund 453,113 294,952 47,617,110 49,263,933 29,806,296 29,822,667
+ 453,113 294,952 47,617,110 49,263,933 29,806,296 29,822,667
+
+ Other than related parties
+ ABL Islamic Cash Fund 2,338,128 2,025,083 23,359,933 23,388,291 20,250,829 20,250,828
+ ABL Islamic Income Fund 2,231,226 - 25,000,000 25,230,932 - -
+ Al Habib Islamic Income Fund 182,713 - 20,000,000 20,171,970 - -
+ Al Habib Islamic Savings Fund 84,247 267,042 8,424,724 9,185,611 26,704,223 26,732,449
+ Faysal Islamic Cash Fund 373,484 268,985 37,339,827 40,586,201 26,898,531 26,898,530
+ NBP Islamic Income Fund 1,172 - 12,908 12,911
+ NBP Islamic Money Market Fund 4,031,651 4,234,915 43,049,453 44,445,728 42,672,700 47,352,705
+ 9,242,621 6,796,025 157,186,845 163,021,644 116,526,283 121,234,512
+
+ 9,695,734 7,090,977 204,803,955 212,285,577 146,332,579 151,057,179
+
+ Number of units December 31, 2024 December 31, 2023
+ Carrying Carrying
+ 2024 2023 Cost Cost
+ value value
+ ----------------------------------------- (Rupees) -----------------------------------------
+7.2 Mutual Funds - PTF
+
+ Open - end mutual funds
+
+ Related parties
+ Lakson Islamic Money Market Fund 138,967 - 15,000,000 15,108,937 - -
+ 138,967 - 15,000,000 15,108,937 - -
+
+ Other than related parties
+ ABL Islamic Cash Fund 903,097 782,251 9,023,502 9,033,677 7,822,515 7,822,514
+ ABL Islamic Income Fund 1,338,736 - 15,000,000 15,138,559 - -
+ Al Ameen Islamic Cash Fund 192,772 - 19,471,897 21,143,810 - -
+ Al Ameen Islamic Income Fund 45,437 - 5,000,000 5,042,888 - -
+ Al Ameen Islamic Sovereign Fund - 159,659 - - 17,620,253 17,909,715
+ Al Habib Islamic Income Fund 45,678 5,000,000 5,042,993 - -
+ Al Habib Islamic Savings Fund 198,298 85,214 19,829,757 21,620,699 8,521,409 8,530,417
+ Faysal Halal Amdani Fund 93,112 78,871 9,402,289 10,242,913 7,963,180 8,839,260
+ Faysal Islamic Cash Fund 136,056 78,514 13,602,005 14,785,031 7,851,388 7,851,388
+ HBL Islamic Income fund 64,925 54,972 6,677,507 7,283,848 5,649,537 6,315,248
+ HBL Islamic Money Market Fund 149,952 137,733 15,171,296 16,428,434 13,935,038 13,935,037
+ Meezan Cash Fund 181,807 - 10,000,000 10,070,668 - -
+ Meezan Daily Income Fund (I) 50 - 127 2,491 - -
+ Meezan Islamic Income Fund 7 - - 418 - -
+ Meezan Rozana Amdani Fund 49 - 119 2,437 - -
+ Meezan Sovereign Fund - 282,045 - - 16,103,419 16,396,829
+ NBP Islamic Daily Dividend Fund 267 869,792 2,674 2,674 8,697,918 8,697,919
+ NBP Islamic Income Fund 873,536 724,881 8,819,404 9,626,021 7,276,637 8,088,581
+ NBP Islamic Money Market Fund 1,843,733 - 19,544,294 20,325,678 - -
+ 6,067,512 3,253,932 156,544,871 165,793,239 101,441,294 104,386,908
+
+ 6,206,479 3,253,932 171,544,871 180,902,176 101,441,294 104,386,908
+
+
+
+
+ Century Insurance Company Limited 147

@@ -1,0 +1,719 @@
+Label: N19-009
+Company: 786 Investments Limited
+Report year (YEAR): 2024
+
+STATEMENT OF FINANCIAL POSITION
+ AS AT JUNE 30, 2025
+ 2025 2024
+ASSETS Notes Rupees Rupees
+NON-CURRENT ASSETS
+Property and equipment 4 13,439,638 639,190
+Right-of-use asset 5 102,662 1,334,605
+Intangible asset 6 415,530 554,040
+Long-term security deposits and receivable 7 586,325 586,325
+ 14,544,155 3,114,160
+CURRENT ASSETS
+Trade receivables 8 10,472,584 10,014,665
+Investments 9 271,073,496 245,185,756
+Loans and advances 10 636,750 280,000
+Prepayments 11 332,122 630,505
+Accrued markup 12 719,128 801,042
+Bank balances 14 1,485,277 489,215
+ 284,719,357 257,401,183
+TOTAL ASSETS 299,263,512 260,515,343
+
+EQUITY AND LIABILITIES
+Share capital and reserves
+Authorized share capital
+20,000,000 (2024: 20,000,000) Ordinary shares of Rupees 10 each 200,000,000 200,000,000
+Issued, subscribed and paid-up share capital
+Ordinary shares 14,973,750 (30 June 2024: 14,973,750) of 15 149,737,500 149,737,500
+Rupees 10 each
+Capital reserves
+General reserve 33,630,264 33,630,264
+Subordinated loan from director 16 12,000,000 12,000,000
+Revenue reserve
+Un-appropriated profit 76,391,831 40,973,802
+TOTAL EQUITY 271,759,595 236,341,566
+
+LIABILITIES
+NON CURRENT LIABILITIES
+Deferred taxation 17 - -
+
+CURRENT LIABILITIES
+Accrued and other liabilities 18 25,556,822 22,979,182
+Provision for taxation and levy payable- net 13 948,353 195,853
+Unclaimed dividend 19 998,742 998,742
+ 27,503,917 24,173,777
+TOTAL LIABILITIES 27,503,917 24,173,777
+CONTINGENCIES AND COMMITMENTS 20
+TOTAL EQUITIES AND LIABILITIES 299,263,512 260,515,343
+
+The annexed notes from 1 to 40 form an integral part of these financial statements.
+
+ For 786 Investments Limited
+ (Management Company)
+ ----SD---- ----SD---- ----SD----
+ Chief Executive Officer Chief Financial Officer Director
+
+
+ 10
+ 32
+----
+CASH FLOW STATEMENT
+ FOR THE YEAR ENDED JUNE 30, 2025
+ 2025 2024
+ Note Rupees Rupees
+Profit before levy and income tax 38,951,439 10,939,958
+Adjustments for non-cash items:
+Depreciation on property and equipment 4 2,837,713 439,070
+Depreciation on right-of-use assets 5 1,231,943 1,154,422
+Amortization on intangible asset 6 138,510 138,510
+Financial charges 27 2,072,436 3,862,506
+Advance tax written off 29 - 1,198,731
+Revaluation (gain) / loss on investments at fair value through profit or loss 25 (2,866,112) 18,603,724
+Mark-up earned on savings accounts 28 (350,013) (445,672)
+Income on debt securities (18,289,552) (2,212,633)
+Gain on disposal of property and equipment 28 (432,797) -
+Dividend income (28,793) (248,382)
+Net realized gain on investments 23 (39,640,107) (42,922,832)
+Net cash used in operating activities before working capital changes (16,375,333) (9,492,598)
+WORKING CAPITAL CHANGES
+(Increase) / decrease in current assets:
+Loans and advances (356,750) (280,000)
+Prepayments 298,383 (71,688)
+Trade receivable (457,919) (327,071)
+Increase in current liabilities: (516,286) (678,759)
+Accrued and other liabilities 529,013 804,723
+Net cash used in operations (16,362,606) (9,366,634)
+Taxes paid (2,781,967) (1,510,699)
+Finance cost paid 27 (23,809) (13,491)
+Net cash used in operating activities (19,168,382) (10,890,824)
+CASH FLOWS FROM INVESTING ACTIVITIES
+Units of mutual fund redeemed 382,056,465 253,386,618
+Units of mutual fund purchased (377,666,452) (232,762,794)
+Receipt of principal amount of TFCs 12,497,500 -
+Receipt of mark-up on savings accounts 432,760 358,254
+Receipt of mark-up on debt securities 18,049,535 2,212,633
+Dividend received - 248,382
+Long term deposit and other receivable - (550,025)
+Proceeds from disposal of fixed assets 432,797 -
+Capital expenditure incurred 4 (15,638,161) (95,800)
+Net cash generated from investing activities 20,164,444 22,797,268
+CASH FLOWS FROM FINANCING ACTIVITIES
+Subordinated loan from director repaid - (10,000,000)
+Lease rental paid - (2,905,766)
+Net cash used in financing activities - (12,905,766)
+Net increase / (decrease) in cash and cash equivalents 996,062 (999,322)
+Cash and cash equivalents at beginning of the year 489,215 1,488,537
+Cash and cash equivalents at end of the year 14 1,485,277 489,215
+The annexed notes from 1 to 40 form an integral part of these financial statements.
+
+ For 786 Investments Limited
+ (Management Company)
+ ----SD---- ----SD---- ----SD----
+ Chief Executive Officer Chief Financial Officer Director
+
+
+ 10
+ 35
+----
+2.24 Contingent liabilities
+
+ Contingent liability is disclosed when the Company has a possible obligation as a result of past events whose existence will only be confirmed
+ by the occurrence or non-occurrence of one or more uncertain future events not wholly within the control of the Company. Contingent liabilities
+ are not recognized, only disclosed, unless the possibility of a future outflow of resources is considered remote. In the event that the outflow of
+ resources associated with a contingent liability is assessed as probable, and if the size of the outflow can be reliably estimated, a provision is
+ recognized in the financial statements.
+
+3. SUMMARY OF OTHER ACCOUNTING POLICIES
+
+3.1 Functional and presentation currency
+
+ Items included in the financial statements of the Company are measured using the currency of the primary economic environment in which the
+ Company operates (the functional currency). The financial statements are presented in Pak Rupees, which is the Company's functional and
+ presentation currency. Figures are rounded off to the nearest thousand of Pak Rupees.
+
+3.2 Offsetting of financial instruments
+
+ Financial assets and financial liabilities are set off and the net amount is reported in the financial statements when there is a legal enforceable
+ right to set off and the Company intends either to settle on a net basis or to realize the assets and to settle the liabilities simultaneously.
+
+3.3 Related party transactions
+
+ All related party transactions are made on terms equivalent to those that prevail in arm's length transactions.
+
+3.4 Contingent assets
+
+ Contingent assets are disclosed when the Company has a possible asset that arises from past events and whose existence will only be confirmed
+ by the occurrence or non-occurrence of one or more uncertain future events not wholly within the control of the Company. Contingent assets
+ are not recognized until their realization becomes certain.
+
+3.5 Share capital
+
+ Ordinary shares are classified as equity and are recognized at the face value. Incremental costs directly attributable to the issue of new shares or
+ options, net of any tax effects, are recognized as a deduction from equity.
+
+3.6 Earnings per share - basic and diluted
+
+ The Company presents basic and diluted earnings per share data for its ordinary shares. Basic earnings per share is calculated by dividing the
+ profit or loss attributable to ordinary shareholders of the Company by the weighted average number of ordinary shares outstanding during the
+ period. Diluted earnings per share is determined by adjusting the profit or loss attributable to ordinary shareholders and the weighted average
+ number of ordinary shares outstanding for the effect of all dilutive potential ordinary shares.
+
+3.7 Dividend distribution and other appropriation to reserves
+
+ Dividends declared and transfers between reserves subsequent to the reporting date, except for those mandated by law, are considered non-
+ adjusting events and are recognized in the financial statements in the year they are declared or made.
+
+4. PROPERTY AND EQUIPMENT
+ Furniture
+ Vehicles Office equipment Computers Total
+ and fixtures
+ Rupees Rupees Rupees Rupees Rupees
+ As at 01 July 2024
+ Cost 1,487,514 5,593,370 1,797,652 6,246,765 15,125,301
+ Accumulated depreciation (1,314,970) (5,593,365) (1,652,323) (5,925,453) (14,486,111)
+ Net book value 172,544 5 145,329 321,312 639,190
+
+ Year ended 30 June 2025
+ Opening net book value 172,544 5 145,329 321,312 639,190
+ Additions - at cost 100,000 14,728,500 - 809,661 15,638,161
+ Disposal:
+ Cost - 4,327,970 - - 4,327,970
+ Accumulated depreciation - (4,327,970) - - (4,327,970)
+ - - - - -
+ Depreciation charged (60,121) (2,300,067) (89,046) (388,479) (2,837,713)
+ Closing net book value 212,423 12,428,438 56,283 742,494 13,439,638
+
+
+ 45
+----
+8.1 Balance due from fund under management primarily represent receivable on account of management fee, Sindh Sales Tax on management fee
+ and allocated expenses chagred to the fund under management. This also includes Federal Excise Duty receivable from the fund under management
+ as more fully disclosed in Note 18.2 to these financial statements.
+
+8.2 This represents receivable on account of investment advisory services and Sindh Sales Tax on investment advisory services.
+
+8.3 The maximum aggregate amount receivable from related parties under this head at the end of any month during the year was as follows:
+
+ 2025 2024
+ Funds under management: Note Rupees Rupees
+ -786 Smart Fund 9,947,684 9,526,064
+ -786 Islamic Money Market Fund 98,237 -
+ 10,045,921 9,526,064
+
+ Dawood Family Takaful Limited - Common Directorship 1,200,000 1,500,000
+
+8.4 As at the reporting date, the aging analysis of these trade debts is as follows:
+
+ Not yet due 1,724,043 1,724,043
+ Upto 2 months 1,634,864 1,176,945
+ Upto 3 months 600,000 600,000
+ Upto 6 months - -
+ 6 months to 1 year - -
+ More than 1 year 6,513,677 6,513,677
+ 10,472,584 10,014,665
+9. INVESTMENTS
+ At fair value through profit or loss
+ Pakistan investment bond 9.1 19,090,145 16,271,898
+ Units of mutual funds- related party 9.2 251,983,351 228,913,858
+ Term finance certificates - unlisted 9.3 - -
+ 271,073,496 245,185,756
+9.1 This Government security - Pakistan investment bond having face value of Rupees 20 million (2024: 20 million) will mature by 19 September
+ 2029 and carries effective interest at rate of 12.15% (2024: 12.15%).
+
+9.2 Units of mutual funds- related party
+ 2025 2025 2024
+ 2025 2024 Fund under Carrying value Fair value Fair value
+ Units Units management Rupees Rupees Rupees
+
+ 1,451,985 2,739,190 786 Smart Fund 122,000,000 122,060,693 228,913,858
+ 786 Money Market
+ 1,294,047 - 134,829,874 129,922,658 -
+ Fund
+ 2,746,032 2,739,190 256,829,874 251,983,351 228,913,858
+
+
+9.3 Term Finance Certificates - Unlisted Note
+
+ Silk Bank Limited - cost 9.3.1 22,457,095 22,457,095
+ Fair value loss against investment 9.3.2 (9,959,595) (22,457,095)
+ Redemption during the year 9.3.1 (12,497,500) -
+ - -
+
+9.3.1 This represents investments in 5,000 (2024: 5,000) B rated, unsecured and subordinated Term Finance Certificates (TFCs) carrying profit equal
+ to 6 months KIBOR plus 1.85% (2024: 6 months KIBOR plus 1.85%) receivable half yearly in arrears and maturing in August 2025. The instrument
+ is structured to redeem 0.14% of the issue amount during the first 7 years and the remaining 99.86% in the last two (2) equal semi-annual
+ installments of 49.93%.
+
+
+ 48
+----
+15. ISSUED, SUBSCRIBED AND PAID-UP SHARE CAPITAL
+
+ 2025 2024 2025 2024
+ Number of shares Issued for cash Rupees Rupees
+ 10,000,000 10,000,000 Ordinary shares of Rupees 10 each fully
+ paid in cash 100,000,000 100,000,000
+ 4,973,750 4,973,750 Ordinary shares of Rupees 10 each fully
+ paid as bonus shares 49,737,500 49,737,500
+ 14,973,750 14,973,750 149,737,500 149,737,500
+
+15.1 All ordinary shares rank equally with regards to the Company's residual assets. Holders of these shares are entitled to dividends as declared from
+ time to time and are entitled to one vote per share at general meetings of the Company.
+
+15.2 Reconciliation of number of ordinary shares outstanding
+ Balance of the beginning of the year 14,973,750 14,973,750
+ Shares issued during the year - -
+ Balance at the end of the Year 14,973,750 14,973,750
+
+15.3 The following shares are held by the related parties with whom the Company has entered into transactions or has arrangements in place.
+
+ 2025 2024
+ Name of related parties ------Number of shares------
+
+ First Dawood Properties Limited 2,246,070 2,246,070
+ BRR Guardian Limited 1,935,505 1,935,505
+ Tara Uzra Dawood - Chief Executive Officer 2,769,485 2,769,485
+
+16. SUBORDINATED LOAN FROM DIRECTOR
+
+ The subordinated loan carries mark-up at the rate of 3-Month KIBOR plus 2% (2024: 3-Month KIBOR plus 2%). The repayment of this loan is
+ subject to the discretion of the Company and requires prior approval from the Securities and Exchange Commission of Pakistan (SECP).
+
+ In accordance with the NBFC Rules and ATR-32 issued by the Institute of Chartered Accountants of Pakistan (ICAP), this loan has been classified
+ as part of equity.
+
+17. DEFERRED TAXATION
+
+ Deferred tax asset comprises of:
+ (Deductible) temporary differences on:
+ Property and equipment (974,047) (472,009)
+ Investments (6,635,870) (4,598,806)
+ Unused tax losses (2,780,079) (2,035,057)
+ (10,389,995) (7,105,871)
+ Deferred tax liability comprises of:
+ Taxable temporary differences on:
+ Right-of-use asset 25,401 260,310
+ Intangible asset 102,813 108,063
+ 128,214 368,373
+ (10,261,781) (6,737,498)
+ Less: unrecognized deferred tax asset 10,261,781 6,737,498
+ - -
+
+17.1 Deferred tax asset as at 30 June 2025 of Rupees 10.262 million (2024: Rupees 6.737 million) has not been recognized in these financial statements
+ as the Company is uncertain about the timing and extent of future taxable profits against which such benefits can be utilized.
+
+
+
+
+ 50
+----
+2025 2024
+18. ACCRUED AND OTHER LIABILITIES Note Rupees Rupees
+
+ Accrued expenses 2,645,234 3,447,201
+ Accrued mark-up on director loan 16 14,181,846 12,133,219
+ Payable to fund under management 18.1 701,689 200,000
+ FED payable 18.2 6,513,677 6,513,677
+ Workers' Welfare Fund payable 1,294,373 495,506
+ Sales tax payable - 189,579
+ Withholding tax payable 220,003 -
+ 25,556,822 22,979,182
+
+18.1 This represents amount received from NCCPL being refund of tax amount with respect to funds under management. This amount will be disbursed
+ to unit holders of the fund under management.
+
+18.2 This represents amount payable against Federal Excise Duty (FED) on management fees received/receivable from the Fund under management.
+ The amount is being held for payment to Federal Board of Revenue on the basis of stay order of the Honorable High Court of Sindh dated 04
+ September 2013. The stay order was granted as a result of petition filed by asset management companies on the forum of MUFAP against the
+ amendment in Finance Act, 2013 which levied FED on the fees received by asset management companies from funds under management.
+
+ The Honorable Sindh High Court in its decision dated 16 July 2016 maintained the previous order passed against other constitutional petition
+ whereby levy of FED is declared to be Ultra Vires the Constitution. On 23 September 2016, the Federal Government has filed an appeal against
+ the said order in the Honorable Supreme Court of Pakistan (SCP) and thus, the previous balance of FED has not been reversed.
+
+ Further, the Federal Government vide Finance Act, 2016 has excluded asset management companies and other non-banking finance companies
+ from charge of FED on their services. Accordingly, no provision for FED is made from 01 July 2016 onwards.
+
+19. UNCLAIMED DIVIDEND
+
+ In compliance of section 244 of the Companies Act, 2017, the Company is in the process of opening a separate bank account for unclaimed
+ dividend.
+
+20. CONTINGENCIES AND COMMITMENTS
+
+ There are no contingencies and commitments as at reporting date (30 June 2024: Nil).
+
+21. REMUNERATION FROM FUNDS UNDER MANAGEMENT - NET
+
+ Management fee from collective investments schemes - related parties
+ 2025 2024
+ Note Rupees Rupees
+ 786 Smart Fund 21.1 22,207,354 21,253,262
+ Less: Sindh sales tax 21.2 (2,896,611) (2,445,061)
+ 19,310,743 18,808,201
+
+21.1 The management fee is charged by the Management Company on the average annual net assets of the respective funds, determined on a daily
+ basis, in accordance with the provisions of the Non-Banking Finance
+
+ Companies (Establishment and Regulation) Rules, 2003 (the NBFC Rules) and the Non-Banking Finance Companies and Notified Entities
+ Regulations, 2008 (the NBFC Regulations). The fee is charged at the rate of 1.5% (2024: 1.5%) per annum for 786 Smart Fund.
+
+ No management fee is charged from 786 Islamic Money Market Fund in order to ensure compliance with the prescribed expense ratio limits
+ under the NBFC Regulations.
+
+21.2 This pertains to Sindh Sales Tax levied by Provincial Government of Sindh at the rate of 15% (2024: 13%) through the Sindh Sales Tax on
+ Services Act, 2011.
+
+
+
+
+ 51
+----
+2025 2024
+22. ADVISORY FEE - NET Note Rupees Rupees
+ Advisory fee 1,307,191 1,200,000
+ Less: Sindh sales tax (196,079) (88,888)
+ 22.1 1,111,112 1,111,112
+
+22.1 This represents the advisory fee from the Dawood Family Takaful Fund, a related party, as agreed under an agreement dated 30 November 2018.
+
+23. NET REALIZED GAIN ON INVESTMENTS
+ Gain on redemption of units in mutual funds 27,142,607 42,922,832
+ Fair value gain on Term Finance Certificate -unlisted 9.3.1 12,497,500 -
+ 39,640,107 42,922,832
+24. INCOME ON DEBT SECURITIES
+ -TFCs 24.1 16,049,535 -
+ -PIBs 2,240,017 2,212,633
+ 18,289,552 2,212,633
+
+24.1 This represents mark-up recovered during the year from Term Finance Certificates (TFCs) of Silkbank Limited, as more fully disclosed in
+ Note 9.3.1 to these financial statements.
+25. NET UNREALIZED GAIN/(LOSS) ON REVALUATION OF INVESTMENTS AT FAIR VALUE THROUGH PROFIT OR LOSS
+ Debt investment
+ -TFCs - (20,211,385)
+ -PIBs 2,579,063 633,047
+ 2,579,063 (19,578,338)
+ Equity investment
+ -Units of mutual funds 287,049 974,614
+ 2,866,112 (18,603,724)
+
+ 2025 2024
+26. ADMINISTRATIVE AND OPERATING EXPENSES Note Rupees Rupees
+
+ Salaries and allowances 26.1 19,923,503 16,477,330
+ Rent, rates and taxes 63,000 52,634
+ Postage and telephones 248,143 423,784
+ Legal and professional charges 455,500 420,500
+ Printing and stationery 319,684 354,949
+ Travelling and conveyance 73,850 -
+ Vehicles running 3,828,312 3,290,882
+ Advertisement expense 132,000 68,000
+ Electricity 5,060,880 3,982,656
+ Repairs and maintenance 492,841 292,904
+ Auditors remuneration 26.2 639,960 558,000
+ Entertainment 371,834 254,353
+ Insurance 1,359,671 733,796
+ Depreciation 4,069,656 1,593,492
+ Amortization 138,510 138,510
+ Fee and subscriptions 3,955,043 3,897,857
+ Directors' meeting fee 300,700 326,000
+ Others expenses 203,456 203,766
+ 41,636,543 33,069,413
+ Less: Reimbursement of fees and expenses 26.3 (1,385,612) (1,253,889)
+ 40,250,931 31,815,524
+
+
+ 52
+----
+2025 2024
+31. INCOME TAX EXPENSE Rupees Rupees
+
+ Current tax 6,785,652 6,438,425
+ Prior year tax (4,203,445) (2,185,934)
+ Deferred tax - -
+ 2,582,207 4,252,491
+
+31.1 Relationship between tax expense and accounting profit
+
+ Profit before income tax 38,000,236 9,911,339
+ Applicable tax rate 29% 29%
+
+ Tax at the applicable rate 11,020,068 2,874,288
+ Effect of prior year charge (4,203,445) (2,185,934)
+ Effect of adjustments not allowed (4,231,038) 3,573,746
+ Others (3,378) (9,609)
+ 2,582,207 4,252,491
+
+31.2 The Company computes tax provisions based on the generally accepted interpretations of the tax laws to ensure that sufficient provisions for
+ the purpose of taxation is available. Accordingly, the management of the Company has assessed the sufficiency of the tax provisions and believes
+ that the tax provisions are sufficient to reflect the actual tax liability of the Company.
+
+32. EARNINGS PER SHARE - BASIC AND DILUTED
+
+ Profit for the year (Rupees) 35,418,029 5,658,848
+ Weighted average number of ordinary shares at year end (Number) 14,973,750 14,973,750
+ Earnings per share - basic and diluted (Rupees) 2.37 0.38
+
+
+32.1 Diluted earnings per share has not been presented as the Company does not have any potential dilutive instrument in issue as at 30 June 2025
+ (2024: Nil), which would have any effect on earnings per share.
+
+33. REMUNERATION OF CHIEF EXECUTIVE OFFICER, DIRECTORS AND EXECUTIVES
+
+ The aggregate amount charged in these financial statements for remuneration including all benefits to Chief Executive Officer, Directors and
+ Executives of the Company is as follows:
+ 2025 2024
+ Chief Executive Chief Executive
+ Directors Directors
+ Officer Officer
+ Rupees Rupees Rupees Rupees
+
+ Managerial remuneration 6,259,200 - 5,216,000 -
+ House rent 2,503,680 - 2,086,400 -
+ Medical 932,672 - 700,000 -
+ Utilities 625,920 - 521,600 -
+ Provident fund contribution 625,921 - 521,604 -
+ Bonus 782,400 - 652,000 -
+ Meeting Fee - 300,700 - 326,000
+ Total 11,729,793 300,700 9,697,604 326,000
+ No. of persons 1 6 1 6
+
+33.1 The Chief Executive Officer of the Company is also provided with Company maintained vehicles in accordance with the Company's policy.
+
+
+
+
+ 54
+----
+34. PROVIDENT FUND RELATED DISCLOSURES
+
+ The Company operates recognized contributory provident fund in the name of First Dawood Investment Bank Limited and Others - Employees
+ Provident Fund Trust which is continued for the benefits of the permanent employees of the Company and the employees of its associated
+ companies / undertakings at group level. Based upon the un-audited financial statements of the Fund as at 30 June 2025 and as per Trustees,
+ Investments out of Provident Fund have been made in accordance with the provisions of Section 218 of the Companies Act, 2017 and the Rules
+ formulated for this purpose. The details of the Fund are as below:
+ 2025 2024
+ Rupees Rupees
+ Size of the Fund - Rupees 497,160,645 364,800,789
+ Cost of investments made - Rupees 352,119,381 305,156,355
+ Percentage of investments made - (%) 70.83% 83.65%
+ Fair value of investments - Rupees 352,119,381 305,156,355
+
+ Breakup of Investments
+ Defence saving certificates 18,000,000 38,000,000
+ Term finance certificates 8,660,000 8,660,000
+ Sukuks 26,048,370 24,947,259
+ T-bills / Commercial papers 9,961,623 8,460,248
+ Pakistan investment bonds 4,791,247 4,731,975
+ Listed securities 187,631,144 110,255,018
+ Mutual funds 95,237,044 60,191,769
+ Bank balances 1,789,953 49,910,086
+ 352,119,381 305,156,355
+
+ 2025 2024
+ Breakup of Investments (Percentage as size of the Fund) Rupees Rupees
+ Defence saving certificates 5% 12%
+ Term finance certificates 2% 3%
+ Sukuks 7% 8%
+ T-bills / Commercial papers 3% 3%
+ Pakistan investment bonds 1% 2%
+ Listed securities 53% 36%
+ Mutual funds 27% 20%
+ Bank balances 1% 16%
+ 100% 100%
+35. TRANSACTIONS AND OUTSTANDING BALANCES WITH RELATED PARTIES
+
+ The related parties comprise of related group companies, directors, their close family members, senior executives, retirement benefit plans, major
+ shareholders of the Company and funds under management. Transactions with the related parties other then those disclosed elsewhere in these
+ financial statements during the year are as follows:
+ 2025 2024
+35.1 Transactions during the year Rupees Rupees
+ Subordinated loan from director
+ Repayment of loan - 10,000,000
+ Interest expense charged for subordinated loan 2,048,627 3,642,141
+
+ 786 Smart Fund - Fund under Management
+ Remuneration from funds under management - net 19,310,743 18,808,201
+ Accounting and operational charges 1,287,375 1,253,889
+ Investment of 1,463,422 (2024: 2,309,610) units 123,000,000 232,762,794
+ Redemption of 2,750,627 (2024: 2,528,378) units 252,390,021 253,386,618
+ Re-invest of Nil (2024: 2,533) units - 211,125
+ Refund of capital of Nil (2024: 477,998) Units - 39,833,361
+ Dividend income - 248,382
+
+
+ 55
+----
+2025 2024
+ 786 Islamic Money Market Fund - Fund under Management Rupees Rupees
+ Accounting and operational charges 98,237 -
+ Investment of 2,485,050 units 254,666,452 -
+ Redemption of 1,242,525 units 129,666,444 -
+ Re-invest of 215 units 21,595 -
+ Refund of capital of 51,306 Units 5,141,826 -
+ Dividend income 28,793 -
+ Other Related Parties
+ First Dawood Investment Bank Limited & Others Employees' Provident Fund
+ Provident fund contribution 993,675 838,069
+
+ B.R.R. Guardian Limited
+ Lease rentals paid - 2,905,766
+
+ Dawood Family Takaful Limited
+ Insurance expense 91,796 77,860
+ Advisory fee - net 1,111,112 1,111,112
+
+35.2 Balance outstanding with related parties
+
+ 786 Smart Fund - Fund under Management
+ Units Held: 786 Smart Fund 1,451,985 (2024: 2,739,190) Units 122,060,693 228,913,858
+
+ 786 Islamic Money Market Fund - Fund under Management
+ Units Held: 786 Smart Fund 1,294,047 Units 129,922,658 -
+
+ Receivable balances
+ Balance due from fund under management - 786 Smart Fund 9,774,347 9,414,665
+ Balance due from fund under management - 786 Islamic Money Market Fund 98,237 -
+ Receivable against preliminary expense - 786 Islamic Money Market Fund 550,025 550,025
+ Balance due against advisory services - Dawood Family Takaful Fund 600,000 600,000
+
+ Payable balances:
+ Chief Executive Officer
+ Subordinated loan:
+ Principal 12,000,000 12,000,000
+ Accrued Mark-up 14,181,846 12,133,219
+
+35.3 Following are the related parties with whom the Company had entered into transactions or have arrangements / agreements in place:
+
+ Name of related party Basis of relationship Percentage of shareholding (%)
+ 786 Smart Fund Fund under Management 8.06%
+ 786 Islamic Money Market Fund Fund under Management 29.71%
+ B.R.R. Guardian Limited Shareholding 12.93%
+ Dawood Family Takaful Limited Common directorship N/A
+
+ The Company has not entered into any transaction with director and executives other than those provided under the Company's policies and terms
+ of employment.
+
+36. OPERATING SEGMENTS
+
+ These financial statements have been prepared on the basis of single reportable segment as the Company's asset allocation decision are based
+ on single, integrated business strategy and the Company's business performance is evaluated on an overall basis.
+
+ Income derived from the management fee of open end collective investment scheme and that derived from investment advisory fee represents
+ 25% and 1% (2024: 29% and 2%) of the total income of the Company respectively.
+
+
+ 56
+----
+2024
+ Exposed to yield / interest rate risk
+ Not exposed to
+ Prof it rate risk Yield / ef f ective More than three
+ More than one yield/ prof it rate Total
+ interest rate Upto three month months and upto
+ year risk
+ one year
+
+ On-balance sheet f inancial instruments % Rupees Rupees Rupees Rupees Rupees
+
+ Financial liabilities
+ Accrued and other liabilities - - - 15,780,420 15,780,420
+ Unclaimed dividend - - - 998,742 998,742
+ Total financial liabilities - - - 16,779,162 16,779,162
+ On balance sheet gap 489,215 - 16,271,898 223,536,728 240,297,841
+
+c) Other price risk
+
+ Other price risk represents the risk that the fair value or future cash flows of a financial instrument will fluctuate because of changes in market
+ prices (other than those arising from interest rate risk or currency risk), whether those changes are caused by factors specific to the individual
+ financial instrument or its issuer, or factors affecting all similar financial instrument traded in the market. As at 30 June 2025, the Company is
+ exposed to the other price risk of changes in the fair value of investment in mutual funds as a result of changes in the levels of net asset value of
+ units held by the Company.
+
+ Sensitivity analysis
+
+ The analysis below summarizes the impact of increase / (decrease) in the rates determined by the Mutual Funds Association of Pakistan (MUFAP)
+ on the Company's equity. The analysis is based on the assumption that the rates on the MUFAP had increased / (decreased) by 5% with all other
+ variables held constant and the Company's equity instrument moved according to the historical correlation with the MUFAP:
+ 2025 2024
+ Increase Decrease Increase Decrease
+ Rupees Rupees Rupees Rupees
+ Other price sensitivity
+ - Units of mutual funds- related party Net effect 12,599,168 (12,599,168) 11,445,693 (11,445,693)
+ 12,599,168 (12,599,168) 11,445,693 (11,445,693)
+37.2 Credit risk
+
+ Credit risk arises from the inability of the issuers of the instruments, the relevant financial institutions or counter parties to fulfil their obligations.
+ There is a possibility of default of issuers of the instrument, financial institutions or counter parties.
+
+ Management of credit risk
+
+ The Companys policy is to enter into financial contracts with reputable counterparties in accordance with the internal risk management policies
+ and investment guidelines approved by the Board of Directors. The Investment Committee closely monitors the creditworthiness of the Companys
+ counterparties (e.g. issuer of the instruments, brokers, banks, etc.) by reviewing their credit ratings, financial statements and press releases on a
+ regular basis. In addition the credit risk is also minimized due to the fact that the Company only invests in liquid equity and money market based
+ collective investment schemes (CIS).
+
+ Credit risk and concentration of credit risk
+
+ 2025 2024
+ Financial Maximum
+ Financial Assets Maximum Exposure Assets Exposure
+ Rupees Rupees Rupees Rupees
+ Long-term security deposits and receivable 586,325 586,325 586,325 586,325
+ Trade receivables 10,472,584 10,472,584 10,014,665 10,014,665
+ Investments 293,530,591 271,073,496 267,642,851 245,185,756
+ Loans and advances 636,750 636,750 - -
+ Accrued markup 719,128 719,128 801,042 801,042
+ Bank balances 1,485,277 1,485,277 489,215 489,215
+ 307,430,655 284,973,560 279,534,098 257,077,003
+
+
+ 59
+----
+Pattern of Shareholding
+ As on June 30, 2025
+ Number of Share Holding Total Shares
+Share Holders From To Held
+
+ 338 1 - 100 7,241
+ 188 101 - 500 51,611
+ 170 501 - 1000 134,487
+ 122 1001 - 5000 329,684
+ 37 5001 - 10000 259,010
+ 10 10001 - 15000 125,017
+ 10 15001 - 20000 175,725
+ 2 20001 - 25000 44,500
+ 2 25001 - 30000 59,266
+ 3 30001 - 35000 96,100
+ 1 35001 - 40000 37,000
+ 1 40001 - 45000 41,991
+ 4 45001 - 50000 194,500
+ 1 50001 - 55000 53,500
+ 1 55001 - 60000 55,199
+ 2 60001 - 65000 122,048
+ 1 75001 - 80000 80,000
+ 1 95001 - 100000 100,000
+ 3 115001 - 120000 352,779
+ 1 180001 - 185000 184,253
+ 1 190001 - 195000 194,000
+ 1 200001 - 205000 204,762
+ 1 230001 - 235000 230,792
+ 1 270001 - 275000 273,500
+ 1 640001 - 645000 643,825
+ 1 645001 - 650000 648,845
+ 1 1075001 - 1080000 1,077,000
+ 1 1375001 - 1380000 1,376,006
+ 1 1390001 - 1395000 1,393,479
+ 1 1935001 - 1940000 1,935,505
+ 2 2245001 - 2250000 4,492,125
+
+ 910 14,973,750
+
+
+
+
+ 65

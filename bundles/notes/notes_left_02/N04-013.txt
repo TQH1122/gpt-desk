@@ -1,0 +1,674 @@
+Label: N04-013
+Company: Pakistan Stock Exchange Limited
+Report year (YEAR): 2026
+
+PSX Developments & Activities
+Key Achievements Organization Wide
+
+FY 2026 was a year of broad-based progress for Pakistan Stock Exchange (PSX), marked by record primary market activity,
+a deepening of the Shariah-compliant market, modernization of infrastructure and further strengthening of the regulatory
+framework across the pillars of Market Development, Operational Excellence and Governance.
+
+In coordination with the SECP, NCCPL, CDC and market participants, PSX migrated the equity market to a T+1 settlement
+cycle with effect from February 09, 2026, reducing counterparty and settlement risk and aligning Pakistan's post-trade
+infrastructure with leading global markets.
+
+The Exchange recorded its most active primary market year in last two decades, listing eleven (11) new companies with a
+total listed capital of PKR 27,617 million. PSX also revamped the Book Building System for equities, which allows multiple
+issues to run simultaneously and enables brokers, scheduled banks, development finance institutions and mutual funds to
+participate directly. The Exchange also introduced e-IPO facility for investors, reducing reliance on paperwork.
+
+Five (05) Privately Placed and one (01) Publicly Issued debt instruments were also listed, with a combined issue size of PKR
+12,450 million, including the Exchange's first-ever listed, short-term retail Islamic debt instrument and the first ever corporate
+green bond. To deepen the debt market, PSX initiated amendments to the PSX Rule Book that waives the annual listing fee
+on short-term instruments and the initial listing fee on long-term instruments, reduces the overall listing fees for the debt
+instruments to less than half of the existing fees, relax documentary and eligibility requirements, introduces shelf
+registration for privately placed debt to permit multi-tranche offerings under a single offering document and raises the
+maximum allocation to a single QIB from 20% to 30% of the issue size.
+
+Broadening the investor base remained a top priority. The investor base grew by 190,277 to 583,052 Unique Identification
+Numbers (UINs) as at June 30, 2026, the largest single-year increase on record. With NCCPL and CDC and under SECP's
+guidance, PSX issued guidelines for opening trading accounts for minors, while the Sahulat Account was enhanced to
+permit one account with each of multiple brokers, subject to a limit of PKR 3 million per account.
+
+Investor education expanded, with 136 awareness sessions across Karachi, Lahore and Islamabad reaching over 7,200
+participants, alongside 20 webinars, World Investor Week and PSX Battle of the Bulls competition. Fifteen (15) university
+MoUs on financial literacy were signed, the My Portfolio platform grew beyond 130,000 users and the Knowledge Center
+beyond 15,000 users. Quarterly and annual newsletters and the podcast series were launched, while social media following
+grew by 31% to 449,470, without any paid promotion.
+
+GoP Sukuk emerged as one of the defining growth areas. PSX facilitated auctions through which the Ministry of Finance
+raised PKR 3.52 trillion in FY 2026, up 1.6x from PKR 2.21 trillion raised in FY 2025. The Exchange supported Pakistan's first
+GoP Hybrid Sukuk, the first Bai' Muajjal auction and, with Meezan Bank Limited, the issuance of Short-Term Hybrid Sukuk.
+Secondary market turnover rose 1.9 times to PKR 972.74 billion, supported by a Delivery-Versus-Free (DVF) reporting
+mechanism, a dedicated GoP Sukuk portal and the onboarding of five (05) banks and one (01) asset management company
+as direct trading participants.
+
+The Securities Brokers (Licensing and Operations) Regulations, 2016 are being revised with SECP and capital market
+institutions to incorporate Shariah-compliant brokerage windows, with 33 brokers obtaining licenses during the year
+alongside capacity-building sessions for investors and brokers. The KMI Index Series was enhanced through revised
+screening criteria, including a reduction in the interest-bearing debt-to-total-assets threshold from 37% to 33%, a
+three-to-five-star compliance rating for KMI All Share Index constituents and an objection mechanism allowing companies
+to seek review. Requirements for separate Shariah disclosures were also introduced in the annual and half-yearly financial
+statements.
+
+A further milestone was the release of the Concept Paper on the PSX Sustainability Index (PSI). The PSI is a proposed
+total-return benchmark measuring the performance of listed companies that embed financially material environmental,
+social and governance risks and opportunities in their business models. The index launch is expected in FY 2027.
+
+ Pakistan Stock Exchange 14
+----
+Listing Of New Debt Instruments
+
+Publicly Issued PKR in million
+ Sr. No. Name of Securities Type of Issue Date of Listing Amount Listed
+ 1 K-Electric Limited Sukuk 15-Sep-2025 3,000
+ TOTAL 3,000
+
+Privately Placed PKR in million
+ Sr. No. Name of Securities Type of Issue Date of Listing Amount Listed
+ 1 Parwaaz Financial Services Limited –
+ Green Action Bond TFC 12-Sep-2025 1,000
+ 2 Burj Clean Energy Modaraba Sukuk 08-Oct-2025 700
+ 3 Loads Limited Sukuk 10-Dec-2025 750
+ 4 Mughal Iron & Steel Industries Limited Sukuk 07-Jan-2026 1,500
+ 5 Thatta Cement Company Limited Sukuk 12-Jan-2026 5,500
+ TOTAL 9,450
+
+Listing Of Open–end Mutual Fund PKR in million
+ Sr. No. Name of Fund Date of Listing Total Fund Size
+ 1 Pak Oman Micro Finance Fund 12-Jan-26 5,136
+ 2 ABL Islamic Fixed Term Fund 12-Jan-26 28,514
+ 3 ABL Optimal Asset Allocation Fund 12-Jan-26 732
+ 4 NBP Islamic Principal Protection Fund - I 26-Jan-26 1,141
+ 5 NBP Government Securities Fund - II 26-Jan-26 2,158
+ 6 Atlas Financial Sector Fund 19-Mar-26 153
+ 7 Atlas Dividend Yield Fund 19-Mar-26 358
+ 8 Atlas Islamic Building Materials Fund 08-May-26 101
+ 9 Atlas Islamic Energy Fund 08-May-26 101
+ TOTAL 38,394
+Delisting Of Companies PKR in million
+ Sr. No. Name of Company Date of De-Listing Paid up Capital
+ 1 Philip Morris (Pakistan) Limited 06-Oct-2025 616
+ 2 Jahangir Siddiqui & Co. Limited – “Class A”
+ Preference Shares 23-Feb-2026 1,832
+ 3 Gillette Pakistan Limited 19-May-2026 319
+ 4 Prudential Stock Fund Limited 10-Jun-2026 60
+Merger Of Companies PKR in million
+ Sr. No. Name of Company Merged with Date of Merger Paid up Capital
+ 1 DH Partners Limited Dawood Lawrencepur Limited 25-Mar-2026 4,813
+ 2 Cyan Limited Dawood Lawrencepur Limited 25-Mar-2026 616
+ 3 Supernet Limited (GEM) Supernet Technologies Limited 01-Apr-2026 1,358
+ 4 Reliance Cotton Spinning
+ Mills Limited Sapphire Fibres Limited 29-Jun-2026 107
+
+ Pakistan Stock Exchange 58
+----
+Sector-wise Capital Listed on the Exchange PKR in million
+ June 30, 2026
+Sector Name No. of Companies Paid up Capital
+Close-End Mutual Fund 4 5,826.250
+Modarabas 22 9,235.760
+Leasing Companies 7 2,430.800
+Inv. Banks / Inv. Cos / Securities Cos 35 122,287.520
+Commercial Banks 19 302,518.720
+Insurance 32 52,019.410
+Real Estate Investment Trust 6 47,372.680
+Textile Spinning 56 22,903.280
+Textile Weaving 9 3,600.620
+Textile Composite 47 52,489.100
+Woollen 1 95.060
+Synthetic & Rayon 9 10,870.660
+Jute 2 280.960
+Sugar & Allied Industries 28 11,877.640
+Cement 19 95,317.860
+Property 5 13,574.950
+Tobacco 2 2,624.160
+Refinery 4 63,100.310
+Power Generation & Distribution 15 145,237.170
+Oil & Gas Marketing Companies 10 37,018.530
+Oil & Gas Exploration Companies 4 85,063.740
+Engineering 16 37,889.020
+Automobile Assembler 10 10,588.360
+Automobile Parts & Accessories 12 34,445.640
+Cable & Electrical Goods 7 22,152.200
+Transport 6 26,156.690
+Technology & Communication 20 121,108.310
+Fertilizer 5 58,951.240
+Pharmaceuticals 14 20,321.760
+Chemical 25 48,609.130
+Paper, Board & Packaging 12 18,507.810
+Vanaspati & Allied Industries 3 143.790
+Leather & Tanneries 6 2,724.150
+Food & Personal Care Products 28 69,817.640
+Glass & Ceramics 9 23,797.190
+Apparel 3 7,288.730
+Miscellaneous 20 10,607.690
+Growth Enterprise Market (GEM) 5 3,583.137
+Exchange Traded Funds (ETFs) 9 6,992.563
+
+
+
+
+63 Annual Report 2026
+----
+PSX and Paklaunch Exclusive Meetup
+PSX and Paklaunch hosted an exclusive Meetup, bringing together leading founders, investors, policymakers, and
+ecosystem builders shaping Pakistan’s startup and investment landscape.
+
+The evening fostered meaningful conversations, valuable introductions, and stronger connections — from founders
+meeting potential partners to investors engaging with emerging startups, the event showcased the power of
+collaboration in driving innovation and entrepreneurship.
+
+
+
+
+Pillar 3 — Leading by Example
+ As an Exchange in one of the world’s most climate-exposed countries, our own resilience and footprint matter.
+
+The third pillar turns PSX’s sustainability commitments inward — to its environmental footprint, its climate resilience,
+its people and its communities. This section presents the Exchange’s operational environmental performance; the
+climate-related disclosures that follow in the section below address forward-looking climate risk on an IFRS S2 basis.
+
+Environmental Stewardship
+
+PSX is a service organization, and its direct environmental footprint is modest. The Exchange nonetheless measures
+and manages that footprint with rigor, disclosing energy, emissions and water performance across a four-year series.
+
+Greenhouse Gas Emissions
+PSX quantifies its greenhouse gas emissions in line with the GHG Protocol, using an operational-control boundary.
+• Scope 1 covers direct emissions from stationary and mobile fuel combustion.
+• Scope 2 covers indirect emissions from purchased electricity across the Exchange's premises.
+
+Consistent with a first-year climate-first application of IFRS S2, Scope 3 emissions are subject to transition relief this
+cycle and will be phased in later.
+
+ Emissions (tCO2e) FY2023 FY2024 FY2025 FY2026
+
+ Scope 1 — direct combustion 293 104 102 31
+
+ Scope 2 — purchased electricity 2,602 2,912 3,190 3,227
+
+ Total emissions 2,895 3,016 3,292 3,258
+
+Total emissions were broadly flat year-on-year at 3,258 tCO2e (FY2025: 3,292). Beneath this stable headline, the composition
+of PSX's footprint shifted materially: Scope 1 emissions fell 70% — from 102 to 31 tCO2e — driven by a sharp reduction in
+diesel consumption as reliance on backup generation declined and the Exchange drew more of its power from the grid. That
+shift moved emissions from direct combustion (Scope 1) into purchased electricity (Scope 2), which rose modestly to 3,227
+tCO2e and now accounts for the overwhelming majority of PSX's footprint. This concentration is the clearest signal of where
+the Exchange's decarbonisation opportunity lies, and it is the basis for PSX's intended transition toward renewable electricity.
+
+ Pakistan Stock Exchange 128
+----
+Investor participation also broadened. Registered Unique Identification Numbers increased by 48% to 583,052, with
+approximately 190,000 new accounts opened, the highest addition recorded in a single year, supported by the Sahulat
+Account, nationwide financial literacy activity and outreach to academic institutions.
+
+Primary market activity also strengthened considerably. Eleven companies were listed on the Main Board, raising
+approximately PKR 18.39 billion through IPOs/offerings.
+
+Six debt instruments with an aggregate issue size of PKR 12.45 billion were also listed, including a green bond and a
+retail Sukuk, further broadening the range of financing instruments available through the Exchange. In addition, nine
+open-end mutual funds with an aggregate fund size of approximately PKR 38.39 billion were listed during the year.
+
+PSX also relaunched its Cash-Settled Futures market in December 2025 and continued work towards the introduction
+of single-stock options. The Exchange further strengthened the GoP Sukuk market through the launch of Bai’ Muajjal
+auctions and the introduction of GoP Hybrid Sukuk.
+
+During FY26, PSX conducted 16 GoP Sukuk auctions through which approximately PKR 3.52 trillion was raised,
+compared with PKR 2.21 trillion in FY25. Secondary market trading in GoP Sukuk also increased significantly to
+approximately PKR 972.7 billion from PKR 513.4 billion in the previous year. Additional commercial banks and asset
+management companies were onboarded as direct participants, further supporting market liquidity.
+
+PSX also supported the strategic execution of the Pakistan Energy Sukuk transaction and continued to work with
+relevant stakeholders on the implementation of the Debt Management and Financial Analysis System (DMFAS).
+
+Financial Performance
+
+The Exchange recorded a pre-tax profit of PKR 2,808 million for the year ended June 30, 2026, against PKR 2,041
+million (restated) for the preceding year, an increase of 38%. The principal drivers were:
+
+• Trading fee income increased by 50% to PKR 1,076 million mainly due to the increase in average daily traded
+ value from PKR 39 billion in FY2025 to PKR 59 billion in FY2026. Trading fees accounted for approximately 37%
+ of operating revenue.
+
+• The Exchange also continued to diversify its revenue base. Revenue from non-trading facilities, principally the
+ data vending business, increased by 21% to PKR 338 million and contributing approximately 11% of operating
+ revenue.
+
+• Sukuk Auction Fees, introduced as a new revenue stream in FY2024, continued to grow during FY2026. Revenue
+ increased by 46% to PKR 133 million reflecting higher Sukuk issuance volumes and increased auction activity. The
+ segment contributed approximately 5% of the Exchange’s operating revenue during the year, further broadening the
+ Exchange’s non-trading revenue base. Looking ahead, the Exchange expects continued growth in this revenue stream,
+ supported by the introduction of short-term sukuk, asset light structure (hybrid) and increased auction activity. This
+ initiative is expected to support the continued diversification of the Exchange’s operating revenues over time.
+
+• Share of profit from associates increased by 33% to PKR 2,024 million and remained a significant contributor to overall
+ profitability.; and
+
+• The growth in revenue relative to operating expenses improved the operating margin from 16% in FY2025 to 26% in
+ FY2026.
+
+Post-tax profit was PKR 2,241 million against PKR 1,634 million (restated), also an increase of 37%.
+
+
+ Pakistan Stock Exchange 156
+----
+Unconsolidated Statement of Financial Position
+As at June 30, 2026
+ June 30 June 30 July 01
+ Note 2026 2025 2024
+ -------- (Rupees in '000) --------
+ASSETS (Restated) (Restated)
+NON-CURRENT ASSETS
+Property and equipment 5 4,202,139 4,167,016 4,284,524
+Intangible assets 6 904,249 1,043,912 1,127,027
+Investment property 7 649,876 649,876 596,086
+Long term investments 8 6,688,674 5,357,468 4,477,645
+Long term deposits 41,832 41,832 41,832
+Long term loans 9 7,744 13,151 17,940
+ 12,494,514 11,273,255 10,545,054
+CURRENT ASSETS
+Trade debts 10 313,601 225,798 448,628
+Loans and advances 11 59,181 63,914 68,867
+Prepayments 40,202 29,937 27,824
+Other receivables 12 130,103 101,118 95,915
+Short term investments 13 2,163,555 2,398,745 2,224,310
+Taxation – net 471,554 538,345 680,580
+Cash and bank balances 14 840,143 464,595 198,220
+ 4,018,339 3,822,452 3,744,344
+
+TOTAL ASSETS 16,512,853 15,095,707 14,289,398
+
+EQUITY AND LIABILITIES
+SHARE CAPITAL AND RESERVES
+
+Authorized share capital 15 10,000,000 10,000,000 10,000,000
+
+Issued, subscribed and paid capital 8,014,766 8,014,766 8,014,766
+Revenue reserves - unappropriated profit 4,292,097 3,393,225 2,707,933
+Capital reserves
+ Revaluation surplus on investments at FVOCI - net 21,144 21,144 20,311
+ Share of associates 166,213 (86,544) (86,634)
+ Revaluation surplus on property and equipment - net 16 844,085 871,330 900,796
+ 13,338,305 12,213,921 11,557,172
+NON-CURRENT LIABILITIES
+Dara F. Dastoor scholarship fund 2,005 2,005 2,005
+Deferred taxation - net 17 97,060 36,696 19,180
+ 99,065 38,701 21,185
+CURRENT LIABILITIES
+Unclaimed dividend 2,871 2,871 1,429
+Unpaid dividend 18 50,341 32,887 17,074
+Deposit from members 19 652,836 548,086 469,981
+Payable to Shenzhen Stock Exchange 20 157,461 160,598 157,601
+Trade and other payables 21 2,211,974 2,098,643 2,064,956
+ 3,075,483 2,843,085 2,711,041
+CONTINGENCIES AND COMMITMENTS 22
+
+TOTAL EQUITY AND LIABILITIES 16,512,853 15,095,707 14,289,398
+
+The annexed notes from 1 to 43 form an integral part of these unconsolidated financial statements.
+
+
+
+
+ Chief Financial Officer Chief Executive Officer Chairman
+
+181 Annual Report 2026
+----
+Notes to the Unconsolidated Financial Statements
+For the Year Ended June 30, 2026
+
+
+5.1.2 Cost of fully depreciated assets amounts to Rs.431.008 million (2025: Rs. 518.545 million).
+
+5.1.3 Had there been no revaluation, the book value of assets would have been Rs. 586.704 (2025: Rs. 612.079) million.
+
+5.1.4 The Forced Sales Value (FSV) of the Company's assets stated at revalued amounts are as follows:
+
+ Description of assets Rupees in '000'
+
+ Leasehold land 1,864,584
+ Building 1,936,097
+ Lift, generators and electric installation 50,808
+
+ The above forced sale value has been taken from desktop revaluation report of Iqbal A. Nanjee & Company (Private)
+ Limited.
+
+5.1.5 Fair value measurements under revaluation model for property and equipment
+
+ The fair value measurements of the Leasehold land, buildings and lift, generators and electric installation was last
+ done as at June 30, 2022 and were performed by Iqbal A. Nanjee & Company (Private) Limited, who are independent
+ valuers. The fair value of the land was determined based on enquiry from Estate Agents and Brokers, the current
+ market value as a land-mark property based on plots of a similar size. The fair value of the buildings was determined
+ in accordance with the commercial rates for sale of office space prevailing in the market for these buildings. The
+ area on long lease to members and non-members has been deducted from the total area, to arrive at the net area in
+ Company's possession. The common areas such as Corridors, Lobby, etc. have been proportionately allocated to
+ members and the Company on the total covered area.
+
+ The fair value of the Lift, generators and electric installations was determined by enquiring their present
+ replacement cost from the suppliers/ fabricators keeping in view the make, model capacity and specifications. The
+ suitable depreciation is applied to arrive at the present assessed value. A slight increase in the depreciation factor
+ would result in a significant decrease in the fair values of buildings and leasehold improvements, and a slight
+ increase in the estimated construction costs would result in a significant increase in the fair value of the buildings
+ and vice versa. There has been no change to the valuation technique during the year.
+
+ 2026 2025
+6 INTANGIBLE ASSETS ----- (Rupees in '000) -----
+
+ Operating intangibles 6.1 848,468 939,529
+ Intangibles under development (CWIP) 6.2 55,781 104,383
+ 904,249 1,043,912
+
+
+
+
+201 Annual Report 2026
+----
+8.3 At fair value through other comprehensive income: Note 2026 2025
+ ----- (Rupees in '000) -----
+ VIS Credit Rating Company Limited
+ 250,000 ordinary shares of Rs.10 each, representing,
+ 12.50% (2025: 12.50%) shareholding. 27,769 27,769
+
+9 LONG TERM LOANS
+
+ Considered good, secured - employees 9.1 18,180 26,176
+ Current portion of long term loans 11 (10,436) (13,025)
+ 7,744 13,151
+
+9.1 These personal loans are sanctioned for the purchase of motorcycles and other domestic purposes. These are
+ secured against the outstanding balances in the Employees’ Gratuity Fund. These are recoverable in monthly
+ instalments over a period, with original maturity between 3 and 5 years and are interest free. All outstanding long
+ term loans at the year end will mature within two to four years.
+
+10 TRADE DEBTS Note 2026 2025
+ ----- (Rupees in '000) -----
+ Unsecured
+ Considered good
+ Due from members 64,677 58,350
+ Due from companies
+ Related parties 10.1 10,646 7,854
+ Others 82,677 68,197
+ Others 155,601 91,397
+ 313,601 225,798
+
+ Considered doubtful
+ Due from companies 82,433 70,141
+ 396,034 295,939
+ Allowance for expected credit losses 10.2 (82,433) (70,141)
+ 313,601 225,798
+
+10.1 These represent balances due from related parties which are as follows:
+
+ National Clearing Company of Pakistan Limited 3,876 4,448
+ Crescent Steel & Allied Products Limited - 24
+ Central Depository Company of Pakistan Limited 6,770 3,382
+ 10,646 7,854
+
+ The ageing of the trade debts due from related parties as at the unconsolidated statement of financial position date
+ are as under:
+
+ Not past due 4,555 2,300
+ Past due from 1- 90 days 670 690
+ Past due from 90 days onward 5,421 4,864
+ 10,646 7,854
+
+ Pakistan Stock Exchange 206
+----
+Notes to the Unconsolidated Financial Statements
+For the Year Ended June 30, 2026
+
+
+ The maximum amount due from related parties at the end of any month during the year was Rs. 16.58 million (2025:
+ Rs. 19.68 million).
+
+10.2 Movement in allowance for expected credit losses: Note 2026 2025
+ ----- (Rupees in '000) -----
+
+ Opening balance 70,141 78,835
+ Provision for the year - net 26 24,804 25,300
+ Balances written off (12,512) (33,994)
+ Closing balance 82,433 70,141
+
+11 LOANS AND ADVANCES
+
+ Loans - secured, considered good
+ Current portion of long term loans 9 10,436 13,025
+
+ Advances, considered good
+ - Employees 11.1 48,078 50,516
+ - Suppliers 667 373
+ 48,745 50,889
+ 59,181 63,914
+
+11.1 This represents advances provided to employees against salaries.
+ Note 2026 2025
+12 OTHER RECEIVABLES ----- (Rupees in '000) -----
+
+ Due from Non-members
+ Related party 12.1 92 1,203
+ Other 49,539 48,189
+ Due from an ex-member 12.2 6,574 6,574
+ Rent receivable 6,738 10,722
+ Others
+ Related party 12.1 8,530 4,474
+ Other 58,630 29,956
+ 130,103 101,118
+
+12.1 These represents balance due from related parties as follows:
+
+ National Clearing Company of Pakistan Limited 2,200 776
+ Central Depository Company of Pakistan Limited 590 884
+ China Financial Future Exchange 5,138 2,290
+ Bank Islami Pakistan Limited - 1,150
+ Fauji Fertilizer Company Limited - 91
+ Institute of Financial Market of Pakistan 64 85
+ Arch Sons 28 -
+ Sui Northern Gas Company Limited 2 -
+ PSX Financial Center (Private) Limited 600 401
+ 8,622 5,677
+
+207 Annual Report 2026
+----
+The ageing of the other receivables due from related party as at the unconsolidated statement of financial position
+ date are as under:
+ 2026 2025
+ ----- (Rupees in '000) -----
+
+ Not past due 321 104
+ Past due from 1- 90 days 222 1,528
+ Past due from 90 days onward 8,079 4,045
+ 8,622 5,677
+
+ The maximum amount due from related parties at the end of any month during the year was Rs. 8.62 million (2025:
+ Rs. 9.20 million).
+
+12.2 This represents amount due from an ex-member upon the cancellation of his membership and declaration as a
+ defaulter. As a result thereof, certain shares of the ex-member were taken over by the Company in order to square
+ up the ex-member's position and are held pending the outcome of a law suit brought against the Company by him
+ in the Honorable High Court of Sindh. The market value of these shares (including bonus shares) as at reporting
+ date amounted to Rs. 56.785 million (2025: Rs. 55.764 million). Further, as disclosed in note 14.2, bank balances
+ include dividend and bank profit of Rs.20.894 million and Rs.37.638 million (2025: Rs. 19.403 million and Rs. 33.979
+ million) respectively.
+
+13 SHORT TERM INVESTMENTS Note 2026 2025
+ ----- (Rupees in '000) -----
+ At amortised cost
+ Market Treasury Bills 13.1 2,163,555 2,398,745
+
+13.1 These represent Market Treasury Bills having cost of Rs. 2,080.235 million (2025: Rs. 2,304.511 million) and
+ interest accrued thereon of Rs. 83.320 million (2025: Rs. 94.234 million). The effective rate of return is 11.24%
+ (2025: 11.95%) per annum. These will mature latest by June 24, 2027. These include Rs. 991.626 million (2025: Rs.
+ 807.366 million) from defaulter / expelled / suspended members (refer note 21.1) and Rs. 609.832 million (2025:
+ Rs. 519.644 million) pertaining to base minimum capital. The fair market value of these investment using PKRV
+ rates is 2,159.366 million (2025: 2,403.259 million).
+
+14 CASH AND BANK BALANCES Note 2026 2025
+ ----- (Rupees in '000) -----
+ With banks:
+ Current accounts 176 159
+ PLS accounts:
+ foreign currency 171,633 140,735
+ local currency 14.1 & 14.2 668,305 323,617
+ 839,938 464,352
+ 840,114 464,511
+ In hand 29 84
+ 840,143 464,595
+
+14.1 Rate of return on PLS accounts varies from 8.50% to 10.00% (2025: 8.00% to 19.00%) per annum. However, the
+ effective rate for the period is 9.25% (2025: 12.86%).
+
+
+ Pakistan Stock Exchange 208
+----
+Consolidated Statement of Financial Position
+As at June 30, 2026
+ June 30 June 30 July 01
+ Note 2026 2025 2024
+ -------- (Rupees in '000) --------
+ASSETS
+ (Restated) (Restated)
+NON-CURRENT ASSETS
+Property and equipment 5 4,202,139 4,167,016 4,284,524
+Intangible assets 6 904,249 1,043,912 1,127,027
+Investment property 7 649,876 649,876 596,086
+Long term investments 8 6,688,673 5,357,467 4,477,644
+Long term deposits 41,832 41,832 41,832
+Long term loans 9 7,744 13,151 17,940
+ 12,494,513 11,273,254 10,545,053
+CURRENT ASSETS
+Trade debts 10 313,601 225,798 448,628
+Loans and advances 11 59,181 63,914 68,867
+Prepayments 40,202 29,937 27,824
+Other receivables 12 129,503 100,717 95,699
+Short term investments 13 2,163,555 2,398,745 2,224,310
+Taxation – net 471,554 538,345 680,580
+Cash and bank balances 14 840,144 464,596 198,221
+ 4,017,740 3,822,052 3,744,129
+TOTAL ASSETS 16,512,253 15,095,306 14,289,182
+
+EQUITY AND LIABILITIES
+SHARE CAPITAL AND RESERVES
+
+Authorized share capital 15 10,000,000 10,000,000 10,000,000
+
+Issued, subscribed and paid capital 8,014,766 8,014,766 8,014,766
+Revenue reserves - unappropriated profit 4,291,284 3,392,646 2,707,539
+Capital reserves
+ Revaluation surplus on investments at FVOCI - net 21,144 21,144 20,311
+ Share of associates 166,213 (86,544) (86,634)
+ Revaluation surplus on property and equipment - net 16 844,085 871,330 900,796
+ 13,337,492 12,213,342 11,556,778
+NON-CURRENT LIABILITIES
+Dara F. Dastoor scholarship fund 2,005 2,005 2,005
+Deferred taxation - net 17 97,060 36,696 19,180
+ 99,065 38,701 21,185
+CURRENT LIABILITIES
+Unclaimed dividend 2,871 2,871 1,429
+Unpaid dividend 18 50,341 32,887 17,074
+Deposit from members 19 652,836 548,086 469,981
+Payable to Shenzhen Stock Exchange 20 157,461 160,598 157,601
+Trade and other payables 21 2,212,187 2,098,821 2,065,134
+ 3,075,696 2,843,263 2,711,219
+CONTINGENCIES AND COMMITMENTS 22
+
+TOTAL EQUITY AND LIABILITIES 16,512,253 15,095,306 14,289,182
+
+The annexed notes from 1 to 43 form an integral part of these consolidated financial statements.
+
+
+
+
+ Chief Financial Officer Chief Executive Officer Chairman
+
+241 Annual Report 2026
+----
+32 REMUNERATION OF CHIEF EXECUTIVE OFFICER, DIRECTORS AND EXECUTIVES
+ 2026
+ Chief
+ Executive Directors Executives Total
+ Officer
+ ------------------ (Rupees in '000) ------------------
+ Managerial Remuneration 75,338 - 678,064 753,402
+ Annual performance payout 6,000 - 43,322 49,322
+ Gratuity - - 47,555 47,555
+ Fees - 15,250 - 15,250
+ 81,338 15,250 768,941 865,529
+
+ 1 10 132
+ 2025
+ Chief
+ Executive Directors Executives Total
+ Officer
+ ------------------ (Rupees in '000) ------------------
+ Managerial Remuneration 64,463 - 549,854 614,317
+ Annual performance payout 3,699 - 40,468 44,167
+ Gratuity - - 40,237 40,237
+ Fees - 21,700 - 21,700
+ 68,162 21,700 630,559 720,421
+
+ Number 3 10 125
+
+32.1 The Chief Executive Officer of the Group has also been provided with the free use of Group owned and maintained
+ car.
+
+33 TRANSACTIONS AND BALANCES WITH RELATED PARTIES
+
+ The related parties comprise of associated companies, entities with common directors, major shareholders,
+ sponsors, key management personnel and staff gratuity fund. Amounts due from and to related parties are shown
+ under respective notes to the consolidated financial statements. All transactions involving related parties arising in
+ the normal course of business are conducted at agreed terms and conditions.
+
+33.1 The names of related parties with whom the Group has balances or entered into transactions or as at and for the
+ year ended are as follows:
+
+
+
+
+ Pakistan Stock Exchange 282
+----
+Categories of Shareholders
+As at June 30, 2026
+
+Categories of Shareholders No. of Shareholders Shares Held Percentage
+ /Folios
+Directors, Chief Executive Officer, their spouse(s)
+and minor children(s)
+Mr. Nihal Cassim 1 817,000 0.10%
+Mr. Ahmed Chinoy 1 1,500 0.00%
+Mr. Nadeem Naqvi 1 1,000 0.00%
+
+Associated Companies, Undertakings and Related Parties
+Pak China Investment Company Limited 1 40,073,830 5.00%
+Habib Bank Limited 1 40,073,830 5.00%
+Ubiquity Trading Limited 1 200,000 0.02%
+AKD REIT Management Company Limited 1 50,000 0.01%
+
+NIT and ICP - - -
+
+Banks, Development Financial Institutions, Non-Banking
+Financial Institutions 2 27,050,000 3.38%
+
+Insurance Companies 2 2,712,881 0.34%
+
+Modarabas and Mutual Funds 13 21,049,140 2.63%
+
+General Public
+Local 6486 156,328,759 19.50%
+Foreign - - -
+
+Others
+Joint Stock Companies & Trusts 169 163,995,738 20.46%
+Foreign Companies 17 349,122,922 43.56%
+
+Total 6696 801,476,600 100.00%
+
+Shareholders holding 10% or more
+China Financial Futures Exchange Company Limited 136,251,022 17.00%
+Total 136,251,022 17.00%
+
+
+
+
+ Pakistan Stock Exchange 294

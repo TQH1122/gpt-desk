@@ -1,0 +1,818 @@
+Label: N14-017
+Company: Siddiqsons Tin Plate Limited
+Report year (YEAR): 2025
+
+ANNUAL REPORT 2025
+
+
+CHAIRMAN'S REVIEW REPORT
+On behalf of the Board of Directors, it is my privilege to present to you the Annual Report 2025 and the review
+of performance of the Board of Directors of your Company.
+
+The FY 2024-25 was marked by significant challenges, which your Company faced with resilience and strategic
+foresight. Several adverse factors affected performance during the year, including a high discount rate, record
+inflation levels, increased prices of imported raw materials, and unprecedented interest costs. Throughout most
+of the year, the business environment remained uncertain, driven by political and economic instability as well
+as unfavorable government policies. One of the major policy challenges was the continuation of sales tax
+exemptions granted to businesses operating in the FATA/PATA regions. Additionally, the unconventional use of
+Galvalume sheets in food packaging created further market distortions, negatively impacting the Company. The
+situation was compounded by the unrestricted import of secondary tinplate at significantly lower prices, which
+severely affected the Company's competitiveness and market share. In response, the management took decisive
+actions, including initiating strong legal proceedings against the FATA/PATA sales tax exemptions and the use
+of Galvalume sheets in food packaging. Furthermore, an application for the imposition of anti-dumping duties
+has been filed with the National Tariff Commission (NTC) to safeguard the Company's interests.
+
+Notwithstanding these challenges, your Company demonstrated resilience and adaptability, effectively mitigating
+potential adverse impacts through prudent management practices and well-considered strategic initiatives.
+
+As a result of the factors outlined above, the Company reported a loss before tax of Rs. 229.8 million for the
+year. This includes interest expenses of Rs. 382 million, approximately 70% of which relate to the CRM Project
+borrowings. In addition, low capacity utilization during the year led to higher manufacturing costs per metric
+ton, further impacting profitability.
+
+An annual evaluation of the Board was conducted to assess its overall performance and effectiveness. The Board
+of Directors consistently upheld the principles of transparency, accountability, and integrity, ensuring the application
+of best governance practices throughout the year.
+
+Robust frameworks for risk management and internal controls were established and actively maintained, reflecting
+our continued commitment to regulatory compliance, ethical business conduct, and the reinforcement of
+stakeholder trust.
+
+I would like to place on record my sincere appreciation for the Board's dedicated performance in fulfilling their
+responsibilities with diligence and professionalism, and for their valuable guidance to the executive management
+on all key decisions concerning the affairs of your Company.
+
+In conclusion, I extend heartfelt gratitude to our shareholders, employees, and business partners for their
+continued support and commitment. Together, we shall focus on advancing our strategic goals and building a
+resilient, ethical, and forward-looking organization.
+
+
+
+
+Tariq Rafi
+Chairman
+
+Karachi, ?? ??, 2025
+
+
+
+
+20 A Siddiqsons Group Company
+----
+ANNUAL REPORT 2025
+
+
+ DIRECTORS REPORT
+
+Dear shareholders,
+
+The Directors of your company are pleased to present the annual report together with the audited financial
+statements for the financial year ended June 30, 2025.
+
+Global Business Scenario
+
+During FY 2024-25, the global steel industry faced a challenging environment marked by fluctuating demand,
+high input costs, and persistent trade distortions. Weak construction and manufacturing activity in several major
+economies continued to suppress global steel consumption. A significant development during the period was
+the imposition of extraordinary tariffs by the United States on steel imports from various countries, aimed at
+protecting domestic producers. These measures disrupted global trade flows, leading to price volatility and
+market imbalances across regions. In response, several affected countries considered or initiated countermeasures,
+further intensifying trade tensions. Additionally, the sector was impacted by elevated energy costs and oversupply
+in certain Asian markets, while environmental regulations and decarbonization commitments continued to
+reshape production dynamics. Despite these challenges, selective recovery was observed in infrastructure-led
+demand segments toward the end of the fiscal year, offering cautious optimism for gradual stabilization ahead.
+
+Pakistan's Economic Scenario
+
+During FY 2024-25, Pakistan's economy showed signs of modest recovery amid persistent structural challenges.
+The State Bank of Pakistan gradually reduced the policy interest rate from 20.5% to 11% as inflationary pressures
+began to ease. The exchange rate between the Pakistani Rupee (PKR) and the US Dollar remained stable,
+providing some relief to businesses dependent on imports and foreign transactions.
+
+The banking environment remained challenging for businesses, particularly in terms of accessing trade financing.
+Tight liquidity conditions, elevated interest rates, and cautious lending policies further constrained working capital
+availability and limited the ability of businesses to pursue expansion plans.
+
+Overall, while economic indicators hinted at gradual stabilization, sustained recovery will depend on continued
+fiscal discipline, structural reforms, and a more favorable global environment.
+
+Business Overview and Financial Highlights
+
+ ----PKR-----
+ 2025 2024 2023
+
+
+Net Sales 2,023,042,218 4,074,584,855 4,393,766,968
+Gross Margin 221,780,595 (55,470,034) 399,997,200
+Profit before taxation (229,828,432) (l,997,294,l65) 50,947,909
+Profit / Loss after taxation (255,116,460) (2,058,499,l35) 3,083,060
+Earnings/(Losses) per share (1.11) (8.98) 0.01
+
+
+
+
+22 A Siddiqsons Group Company
+----
+ANNUAL REPORT 2025
+
+
+
+Pattern of shareholding
+
+The total number of Company's shareholders as at June 30, 2025 were 5706. The pattern of shareholding as
+at June 30, 2025 along-with necessary disclosures as required under the Code of Corporate Governance is
+annexed with this report.
+
+Acknowledgement
+
+The Board of Directors expresses its sincere gratitude to the Securities and Exchange Commission of Pakistan,
+esteemed Shareholders, Business Partners, valued Customers, Government Authorities, Autonomous Bodies,
+and Financial Institutions for their continued support and cooperation.
+
+The Board also wishes to place on record its deep appreciation for the dedicated efforts and unwavering
+commitment of the Company's employees, whose contributions remain integral to its progress and success.
+
+
+
+
+Muhammad Naeem-ul-Hasnain Mirza Muhammad Tariq Rafi
+Chief Executive Officer Director
+
+
+Karachi, November 06, 2025
+
+
+
+
+ A Siddiqsons Group Company
+ 29
+----
+ANNUAL REPORT 2025
+
+STATEMENT OF FINANCIAL POSITION
+As at June 30, 2025
+ 2025 2024
+ASSETS Note Rupees Rupees
+NON-CURRENT ASSETS
+Property, plant and equipment 5 3,332,439,140 3,368,557,319
+Long term deposits 9,589,652 10,066,221
+Long term advance 6 - -
+Deferred taxation 19 - -
+ 3,342,028,792 3,378,623,540
+CURRENT ASSETS
+Stores, spares and loose tools 7 6,198,452 7,748,065
+Stock-in-trade 8 201,624,373 281,427,670
+Trade debts 9 194,012,378 38,163,245
+Advance income tax 10 305,583,994 221,151,176
+Loans and advances 11 31,679,743 5,951,499
+Trade deposits and prepayments 12 22,643,194 40,696,022
+Other financial assets 13 214,242,835 264,564,407
+Other receivables 14 4,145,436 10,841,059
+Sales tax adjustable 94,777,530 145,473,817
+Cash and bank balances 15 34,396,685 43,880,734
+ 1,109,304,620 1,059,897,694
+TOTAL ASSETS 4,451,333,412 4,438,521,234
+EQUITY AND LIABILITIES
+SHARE CAPITAL AND RESERVES
+Share capital 16 2,292,787,700 2,292,787,700
+Share premium 301,517,286 301,517,286
+Accumulated loss (1,686,843,905) (1,431,727,445)
+ 907,461,081 1,162,577,541
+NON-CURRENT LIABILITIES
+Long-term finances 17 45,618,659 142,200,968
+Lease liabilities 18 4,618,890 8,727,268
+ 50,237,549 150,928,236
+CURRENT LIABILITIES
+Trade and other payables 20 1,081,932,122 1,019,149,745
+Contract liabilities 2,455,547 30,021,205
+Due to director 21 - 352,000,000
+Due to associate 22 1,379,883,794 53,236,586
+Interest / mark-up accrued on borrowings 23 28,391,229 106,805,431
+Short-term borrowings 24 968,951,633 1,490,019,036
+Current portion of long term finances 17 26,117,414 68,720,629
+Current portion of lease liabilities 18 4,108,119 3,267,901
+Unclaimed dividend 1,794,924 1,794,924
+ 3,493,634,782 3,125,015,457
+TOTAL EQUITY AND LIABILITIES 4,451,333,412 4,438,521,234
+
+CONTINGENCIES AND COMMITMENTS 25
+
+The annexed notes from 1 to 47 form an integral part of these financial statements.
+
+
+
+ CHIEF EXECUTIVE OFFICER DIRECTOR CHIEF FINANCIAL OFFICER
+
+
+
+
+ A Siddiqsons Group Company
+ 49
+----
+ANNUAL REPORT 2025
+
+STATEMENT OF PROFIT OR LOSS
+AND OTHER COMPREHENSIVE INCOME
+For the year ended June 30, 2025
+ 2025 2024
+ Note Rupees Rupees
+
+
+Revenue from contract with customers - net 26 2,023,042,218 4,075,584,855
+
+Cost of goods sold 27 (1,801,261,623) (4,131,054,889)
+Gross profit / (loss) 221,780,595 (55,470,034)
+
+Distribution cost 28 (15,532,752) (19,142,370)
+
+Administrative expenses 29 (111,368,581) (137,442,941)
+
+Impairment loss 5.2.1 &
+ 5.2.3 - (306,131,883)
+
+Advances written off (963,815) -
+
+Provision for expected credit losses 9.1 (2,146,537) (68,249,940)
+
+Provision against contingency 25.2 - (820,968,027)
+
+Other expenses 30 (9,376,473) (47,454,275)
+
+Finance cost 31 (382,985,923) (596,185,739)
+
+Other income 32 70,765,054 53,751,044
+Loss before levies and taxation (229,828,432) (1,997,294,165)
+
+Levies 33 (25,288,028) (51,600,775)
+Loss before taxation (255,116,460) (2,048,894,940)
+
+Taxation 34 - (9,604,195)
+Loss for the year (255,116,460) (2,058,499,135)
+
+Other comprehensive income - -
+
+Total comprehensive loss for the year (255,116,460) (2,058,499,135)
+
+Loss per share - Basic and diluted 35 (1.11) (8.98)
+
+
+The annexed notes from 1 to 47 form an integral part of these financial statements.
+
+
+
+
+ CHIEF EXECUTIVE OFFICER DIRECTOR CHIEF FINANCIAL OFFICER
+
+
+
+
+50 A Siddiqsons Group Company
+----
+ANNUAL REPORT 2025
+
+
+
+
+ In response to the challenges outlined above, the Company has taken steps to financially stabilize by
+ concentrating its resources on operations rather than expansion and paying off its long-term and short
+ term financing liabilities substantially. The Company has re-opened its Tin Plate plant which was earlier
+ considered for closure. Tin Plate plant has resumed production and the Company is actively selling its
+ finished goods and the Canning plant has also remained in continuous operations. However, in the year
+ 2025, the Company has temporarily suspended the canning operations due to low demand caused by
+ introduction of plastic packaging in the market.The Company has launched a focused campaign to
+ discourage the use of Galvalume, promoting Tin Plate as a safer and more sustainable alternative.The
+ Company has also sold certain items from capital work in progress and the resources generated from
+ the sale has been utilized to settle outstanding liabilities which has resulted in a reduction in finance
+ cost.. Furthermore, the Company believes that the dispute with the Supplier, as disclosed in Note 25.2
+ to the financial statements, is likely to be resolved through the mediation and and the amount offered
+ in the financials has been provided for in the financials statements. Moreover, the Company is also
+ targeting to increase its exports in USA, European Union and other markets.
+
+ In Quarter 1 of FY 202526, Siddiqsons Tinplate Limited (STPL) achieved strong growth in production
+ and dispatch volumes, with a 36% rise in August and a 100% increase in September.The company also
+ exported 247 tons of tinplate to Italy in ctober.Siddiqsons Tinplate Limited plans to expand production
+ capacity and exports to strengthen its market position.Despite past support from the National Tariff
+ Commission (NTC), dumping practices persist, threatening local industry viability.Siddiqsons Tinplate
+ has urged the NTC to initiate an Anti-Dumping Investigation and impose provisional duties to protect
+ domestic producers.While the National Tariff Commission (NTC) has supported the company in the
+ past by taking action against dumping, the negative practices have continued unabated. These unfair
+ trade behaviors threaten the viability of domestic production and risk undoing the progress made through
+ significant local investment.In light of the above, the company requested the NTC to immediately initiate
+ an Anti-Dumping Investigation under the Anti-Dumping Duties Act (ADDA) on merit and, in the interim,
+ to impose a provisional anti-dumping duty to safeguard the local industry from further damage.
+
+ Based on the above and keeping in view the strong position of the group, the management of the
+ Company is confident that above mentioned steps, along with the business projections, provide sufficient
+ evidence of the Company's ability to continue as a going concern, therefore the financial statements
+ have been prepared on going concern basis.
+
+2. BASIS OF PREPARATION
+
+2.1 Statement of compliance
+
+ These financial statements have been prepared in accordance with the accounting and reporting standards
+ as applicable in Pakistan. The accounting and reporting standards applicable in Pakistan comprise of:
+
+ - International Financial Reporting Standards (IFRS) issued by the International Accounting Standards
+ Board (IASB) as notified under the Companies Act, 2017; and
+
+ - Provisions of and directives issued under the Companies Act, 2017.
+
+ Where provisions of and directives issued under the Companies Act, 2017 differ from the IFRS Standards,
+ the provisions of and directives issued under the Companies Act, 2017 have been followed.
+
+
+
+ A Siddiqsons Group Company
+ 55
+----
+ANNUAL REPORT 2025
+
+
+
+
+ 2025 2024
+5.2.1 Civil work Rupees Rupees
+
+ Opening balance 2,022,121,856 2,328,253,739
+ Additions - -
+ Impairment loss during the year (306,131,883)
+
+ Closing balance 2,022,121,856 2,022,121,856
+
+5.2.2 Machinery, electrical installations, furniture
+ and equipment
+
+ Opening balance 617,577,774 641,251,711
+ Additions - -
+ Adjustment against margin released from bank - (23,673,937)
+ Deletion (1,550,000) -
+ Closing balance 616,027,774 617,577,774
+
+
+
+5.2.3 The Company was establishing Tin Mill Black Plate (TMBP) project for manufacturing of Tin Mill Black
+ Plates with an annual production capacity of 200,000 MT per annum. On March 01, 2024 the Company
+ intimated to the exchange, in the matter of the dispute between STPL and New Metallurgy Hi-tech Group
+ Co Ltd (the Supplier) that an award was rendered by the Singapore International Arbitration Centre
+ (SIAC) in favour of the Supplier. Being dissatisfied with the award, STPL filed an applicaiton to set aside
+ the award before the High Court of Republic of Singapore (HCRS) which has given the decision in favour
+ of the Supplier . As disclosed in the note 25.2 to the financial statements, the Company filed an application
+ for appeal in the Supreme Court of Singapore and withdrawn its application after entering into an agreement
+ for mediation.
+
+ On October 01, 2024 the board decided to roll back the Tin Mill Black Plate (TMBP) project due to
+ challenging economic conditions, characterized by high inflation, increased markup rates, and significant
+ fluctuations in PKR to USD Parity.
+
+
+
+
+ A Siddiqsons Group Company
+ 69
+----
+ANNUAL REPORT 2025
+
+
+
+
+ 2025 2024
+ Note Rupees Rupees
+9.1 Provision for expected credit loss
+
+ At July 01 60,203,745 99,829,504
+ Provision made during the year 2,146,537 68,249,940
+ Write-off during the year - (107,875,699)
+ As at June 30 62,350,282 60,203,745
+
+9.2 Trade debts are non-interest bearing and are generally settled in 15 to 30 days terms.
+
+9.3 Aging of trade debts - Related Party
+
+ Not yet due - -
+ 1 - 90 days 8,229,000 -
+ Above 91 days - -
+ 8,229,000 -
+
+10. ADVANCE INCOME TAX
+
+ Advance tax 10.1 305,583,994 221,151,176
+
+10.1 Movement
+
+ Opening balance 221,151,176 246,092,941
+ Deducted / paid during the year 162,342,783 82,539,832
+ Prior year adjustment - (737,450)
+ Tax refund written off - (10,001,897)
+ Tax refunded (52,621,937) (45,878,925)
+ Levies for the year (25,288,028) (50,863,325)
+ 305,583,994 221,151,176
+
+11. LOANS AND ADVANCES
+
+ Considered good
+ Loan to employees 214,188 180,090
+
+ Advance
+ To suppliers 30,325,129 2,043,287
+ Against expenses 1,017,249 3,500,380
+ 31,342,377 5,543,667
+
+ Against letter of credits' fee and expenses 31,619,146 31,723,710
+ Less: Provision for advance against letter of credits'
+ fee and expenses 11.1 (31,495,968) (31,495,968)
+ 123,178 227,742
+ 31,679,743 5,951,499
+
+
+
+72 A Siddiqsons Group Company
+----
+ANNUAL REPORT 2025
+
+
+
+
+ 19.2 As disclosed in note 4.11.1, the effective tax rate for deferred tax has been used as per the guide.
+ Deferred tax asset with respect to minimum tax and unabsorbed tax carry forward losses amounting
+ Rs. 223.64 million has not been recognized owing to uncertainity regarding future profitability against
+ which deferred tax asset could be set off.
+
+ 19.3 Tax losses carried forward
+
+ Tax losses amounting to Rs. 483 million (2024: 489 million) are set to expire within 2 to 6 year (2024:
+ 2 to 6 year). Moreover, minimum tax amounting to Rs. 25.72 million (2024: 50.94 million) are set
+ to expire within 3 years (2024: 3 years).
+
+
+
+ 2025 2024
+ Note Rupees Rupees
+20. TRADE AND OTHER PAYABLES
+
+ Creditors 20.1 257,066,522 265,181,112
+ Infrastructure cess 20.2 216,092,443 215,251,031
+ Provision against contingency 20.3 412,567,680 412,567,680
+ Accrued liabilities 51,873,163 16,259,712
+ Advances Others 23,300,050 -
+ Staff provident fund 958,455 1,420,924
+ Workers' Profit Participation Fund 20.4 73,749,379 66,557,753
+ Workers' Welfare Fund 20.5 24,630,304 15,253,831
+ Retention money payable 10,937,568 14,937,568
+ Withholding tax 20.6 10,756,558 11,720,134
+ 1,081,932,122 1,019,149,745
+
+
+
+ 20.1 Trade payables are non-interest bearing and are normally settled on 30 days terms.
+
+ 20.2 This represents provision for Sindh Development and Infrastructure Fee and Duty which was levied
+ by the Excise and Taxation Department of Government of Sindh, on goods entering or leaving the
+ province of Sindh, through air or sea at prescribed rate, under the Sindh Finance Ordinance, 2001.
+ The imposition of the levy was initially challenged by the Company along with other affectees, in
+ the High Court of Sindh, and the Court was pleased to grant an interim injunction, vide Order dated
+ May 31, 2011, to the effect that for every consignment cleared after December 28, 2006, 50% of
+ the value of infrastructure fee should be paid in cash and a bank guarantee for the remaining amount
+ should be deposited with the Court until the final order is passed. However, as a matter of prudence,
+ in 2021 the Company has paid 50% of the value of infrastructure fee to the concerned department
+ and recorded liability for the remaining amount which is supported by a bank guarantee.
+
+
+
+
+78 A Siddiqsons Group Company
+----
+ANNUAL REPORT 2025
+
+
+
+
+ 2025 2024
+ Note Rupees Rupees
+24. SHORT-TERM BORROWINGS
+
+ From banking companies
+
+ Book overdraft 24.1 5,223,762 5,239,996
+ Finance against imports 24.2 356,205,669 890,812,632
+ Running finances under markup arrangements 24.3 607,522,202 593,966,408
+ 968,951,633 1,490,019,036
+
+
+
+ 24.1 This includes a cheque issued to Nazir High court against K-Electric.
+
+ 24.2 These are secured against hypothecation on fixed assets, stock-in-trade, trade debts and charge
+ on present and future current assets of the Company and lien on import documents. Loans were
+ subject to mark-up ranged between 13.13% to 22.6% (2024: 20.50% to 22% ) per annum. The
+ borrowing has been substantially paid subsequent to the year end.
+
+ 24.3 These are secured against charge on fixed assets, stock-in-trade, trade debts and present and future
+ current assets of the Company and are subject to the mark-up ranging between 13.14% to 23.24%
+ (2024: 23.98% to 26.15% ) per annum.
+
+ 24.4 The aggregate unavailed-short term borrowing facilities amounts to Rs. 1186 million (2024: Rs.
+ 708.22 million) as of the reporting date.
+
+25. CONTINGENCIES AND COMMITMENTS
+
+ Contingencies
+
+ 25.1 The Company imports Tin Mill Black Plate / CRC coils from different countries for producing Tin
+ Plate for exportation under manufacturing bond facility and local supply for home consumption
+ on payment of leviable duty and taxes. The imported materials are warehoused in the manufacturing
+ bond without payment of duty and taxes for in-house consumption for producing of exportable
+ products. The Company is availing the manufacturing bond facility since 2011, huge quantity of Tin
+ Plate produced by the Company was exported, adding considerable forex to the national exchequer.
+ However, to process the renewal of the manufacturing bond warehousing license, a team of
+ Regulatory Collectorate MCC-Gawadar, Camp office, Customs House, Gaddani, visited the bonded
+ warehouse for stock taking and reconciliation of imports vis-à-vis exports documentation and
+ records. Based on a allegedly reconciliation audit conducted by the regulatory Collectorate, a
+ purported shortage of 1055 MT of the imported materials i.e. CRC / Tin Mill Black Plate was
+ arbitrarily pointed out despite the fact that the aforesaid quantity was fully accounted for and earlier
+ custom annual audit reports didnot point out such discrepancy.
+
+
+
+
+ A Siddiqsons Group Company
+ 81
+----
+ANNUAL REPORT 2025
+
+
+
+
+ 2025 2024
+25.5 Commitments Note Rupees Rupees
+
+ Letters of credit for import of raw material 189,420,000 481,641,250
+ Bank guarantees in favour of Excise and taxation department
+ relating to anti-dumping and infrastructure cess 214,242,835 264,564,407
+
+26. REVENUE FROM CONTRACT WITH CUSTOMERS - NET
+
+ Local
+ Tin Plate 2,330,834,184 4,238,587,903
+ Cans 78,722,439 567,523,818
+ 2,409,556,623 4,806,111,721
+ Export
+ Tin Plate 26.1 7,253,313 32,594,313
+ 2,416,809,936 4,838,706,034
+
+ Less : Commission and discounts (22,816,370) (15,901,216)
+ Sales return (3,391,863) (7,137,152)
+ Sales tax (367,559,485) (740,082,811)
+ (393,767,718) (763,121,179)
+ 2,023,042,218 4,075,584,855
+
+26.1 Following are the details of export sales based on geographical region:
+
+ United Arab Emirates - 13,745,485
+ Afghanistan - 18,848,828
+ United States of America 7,253,313 -
+ 7,253,313 32,594,313
+
+ 26.2 Revenue recognized from amounts included in contract liabilities at the beginning of the year amounted
+ to Rs. 2,452,631 million (2024: Rs. 10,081,999 million).
+
+27. COST OF GOODS SOLD
+
+ Cost of goods manufactured - Tin Plate 27.1 1,657,008,951 3,743,272,545
+
+ Finished goods
+ Opening stock 208,777,927 564,876,307
+ Net purchases 36,554,495 31,683,964
+ 1,902,341,373 4,339,832,816
+ Closing stock (101,079,750) (208,777,927)
+ 1,801,261,623 4,131,054,889
+
+
+
+
+86 A Siddiqsons Group Company
+----
+ANNUAL REPORT 2025
+
+
+
+
+ 2025 2024
+ Rupees Rupees
+35. LOSS PER SHARE
+
+ Loss for the year (Rupees) (255,116,460) (2,058,499,135)
+
+ Weighted average number of ordinary shares outstanding
+ during the year (Numbers) 229,278,770 229,278,770
+
+ Loss per share - Basic and diluted (Rupees) (1.11) (8.98)
+
+ There is no dilutive effect of the basic earnings per share of the Company.
+
+36. TRANSACTIONS WITH RELATED PARTIES
+
+ The related parties comprise associated undertakings, other related group companies, directors of the
+ Company, key management personnel and post employment benefit plans. The Company in the normal
+ course of business carries out transactions with various related parties at agreed terms. Remuneration of
+ directors and key management personnel is disclosed in note 37. Other transactions with related parties
+ are as follows:
+
+Name of the Relationship % of holding Nature of 2025 2024
+related party Transactions Rupees Rupees
+
+Siddiqsons Limited Associated Company 15.64% Loan obtained 1,639,701,218 9,032,758
+ / Shareholder Loan repaid (434,433,236) (235,078,167)
+
+Muhammad Tariq Rafi Chairman / Director 25.13% Loan obtained 567,000,000 700,000,000
+ Loan repaid (919,000,000) (542,000,000)
+
+Provident Fund Staff provident fund - Expense charged 4,915,135 7,315,128
+
+Associated Company - Expense - 271,306
+
+Ocean Management Common
+Services Directorship Sale of Asset 8,229,000 -
+
+Balance with related party at reporting date is as follows:
+Balance as at Relationship % of holding Nature of
+June 30 Balance
+Siddiqsons Limited Associated Company 15.64% Payable to associate 1,205,267,982 53,236,586
+ / Shareholder
+
+Muhammad Tariq Rafi Chairman / Director 25.13% Payable to director - 352,000,000
+
+Provident Fund Staff provident fund - Payable to staff
+ provident fund 958,455 1,420,924
+
+Ocean Management Common Receivable against
+Services directorship - sale of asset 8,229,000 -
+
+
+
+
+90 A Siddiqsons Group Company
+----
+ANNUAL REPORT 2025
+
+
+
+
+37. REMUNERATION OF CHIEF EXECUTIVE, DIRECTORS AND EXECUTIVES
+
+ 2025 2024
+ Directors Directors
+ Chief Non- Chief Non-
+ Executive Executive Executive Executives Executive Executive Executive Executives
+ .. Rupees
+
+ Remuneration 4,185,209 - 21,351,261 3,940,751 4,401,057 - 23,886,154
+ House rent 1,674,084 - 8,540,504 1,379,263 3,335,943 - 7,962,051
+ Retirement benefits 418,500 - - 1,170,420 437,861 - - 1,687,612
+ Vehicles running 1,166,642 - - 6,483,501 744,364 - - 3,999,569
+ Utilities 418,521 - - 2,135,126 65,679 - - 379,143
+ Meeting fee 75,000 75,000 375,000 180,000
+ 7,862,956 - - 39,680,812 6,642,918 7,812,000 375,000 38,094,529
+
+ Number of persons 1 1 5 13 1 1 5 15
+
+ 37.1 The chief executive officer, directors and few executives are also provided free use of Company
+ maintained cars.
+
+
+38. RECONCILIATION OF LIABILITIES ARISING FROM FINANCING ACTIVITIES
+
+ The table below details changes in the Company's liabilities arising from the financing activities, including
+ both cash and non-cash changes, if any. Liabilities arising from financing activities are those for which cash
+ flows were, or future cash flows will be, classified in the Company's statement of cash flows as cash flows
+ from financing activities.
+
+
+ Cash flows
+ July 1, Obtained Repaid June 30,
+ 2024 2025
+ ----------------------- Rupees ------------------------------
+ Restated
+
+ Long-term finances 210,921,597 - (139,185,524) 71,736,073
+ Lease liabilities 11,995,169 - (3,268,160) 8,727,009
+ Finance against imports 890,812,632 - (491,209,133) 399,603,499
+ Book overdraft 5,239,996 - (16,233) 5,223,762
+ Due to director 352,000,000 567,000,000 (919,000,000) -
+ Due to associate 53,236,586 1,639,701,218 (434,433,236) 1,258,504,568
+ Unclaimed dividend 1,794,924 - - 1,794,924
+
+ 2025 Rupees 1,526,000,904 2,206,701,218 (1,987,112,286) 1,745,589,835
+
+
+
+
+ A Siddiqsons Group Company
+ 91
+----
+ANNUAL REPORT 2025
+
+
+
+
+43. CAPITAL RISK MANAGEMENT
+
+ The Company's objectives, policies and processes for managing capital are as follows:
+
+ - The Company is not subject to any externally imposed capital requirements.
+
+ - The Companys objectives when managing capital are to safeguard the Companys ability to continue
+ as a going concern in order to provide returns for shareholders and bene?ts for other stakeholders
+ and to maintain an optimal capital structure to reduce the cost of capital.
+
+ - Consistently with others in the industry, the Company monitors capital on the basis of the debt-to-
+ adjusted capital ratio. This ratio is calculated as net debt divided by adjusted capital. Net debt is
+ calculated as total debt (as shown in the balance sheet) less cash and bank balances. Adjusted capital
+ comprises of net debts and all components of equity (i.e. share capital and unappropriated profit).
+
+ - The debt-to-adjusted capital ratios at June 30, 2025 and June 30, 2024 were as follows:
+
+
+ 2025 2024
+ Rupees Rupees
+ Total debts 2,424,679,619 2,118,172,388
+ Less: Cash and bank balances (34,396,685) (43,880,734)
+
+ Net debt 2,390,282,934 2,074,291,654
+ Total equity 907,461,081 1,162,577,541
+
+ Adjusted capital 3,297,744,015 3,236,869,195
+
+ Debt-to-adjusted capital ratio 0.72 0.64
+
+
+44. PLANT CAPACITY AND ACTUAL PRODUCTION 2025 2024
+ (Metric tons)
+ Tin Plate
+
+ Installed capacity 120,000 120,000
+
+ Actual production 5,599 8,350
+
+
+ Cans (Number per annum)
+
+ Installed capacity of various sizes 4,015,000 4,015,000
+
+ Actual production of various sizes 262,235 1,838,039
+
+
+
+
+ A Siddiqsons Group Company
+ 99
+----
+ANNUAL REPORT 2025
+
+INFORMATION AS REQUIRED UNDER THE CODE OF
+CORPORATE GOVERNANCE
+as at June 30, 2025
+ Shareholders Category Number of
+ Shares held Percentage
+
+ Associated Companies, Undertaking and Related Parties
+
+ Siddiqsons Limited 35,864,101 15.64
+ Siddiqsons Denim Mills Ltd. Staff Provident Fund 29,199 0.01
+
+ NIT and ICP NIL
+
+ Directors, Sponsors, CEO and their spouse and minor children
+
+ Mr. Tariq Rafi (Chairman) 57,621,482 25.13
+ Mr. Ibrahim Shamsi 2,520,055 1.10
+ Ms. Alia Sajjad 9,060,429 4.63
+ Mrs. Nighat Tariq W/o. Mr. Tariq Rafi 10,735,359 10.00
+ Mrs. Rahma Ibrahim W/o. Mr. Ibrahim Shamsi 8,659,997 3.78
+ Mr. Abdul Wahab 115,000 0.05
+ Mr. Munir Qureshi 480,000 0.21
+ Mr. Sajjad Ahsan H/o Ms. Alia Sajjad 5,000 -
+
+
+ Insurance Companies NIL
+
+ Banks, DFI & NBFI 564,000 0.32
+
+ Executives NIL
+
+ Public sector Companies and Corporations NIL
+
+ Modarabas & Mutual Fund NIL
+
+ Shareholders holding ten percent or more
+
+ Mr. Tariq Rafi (Chairman) 57,621,482 25.13
+ Siddiqsons Limited 35,864,101 15.64
+ Mrs. Nighat Tariq W/o. Mr. Tariq Rafi 10,735,359 10.00
+
+ Trading in share by Directors, CEO, CFO & Company Secretary NIL
+
+
+
+
+104 A Siddiqsons Group Company

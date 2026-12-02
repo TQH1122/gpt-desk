@@ -1,0 +1,880 @@
+Label: N36-001
+Company: Grays Leasing Limited
+Report year (YEAR): 2025
+
+Annual R eport 2025
+
+
+
+
+ CONTENTS
+ Page No.
+
+ COMPANY INFORMATION 3
+
+ VISION AND MISSION STATEMENT 4
+
+
+ NOTICE OF THE MEETING 5-6
+
+ DIRECTORS’ REPORT’S 7-12
+
+ KEY OPERATING AND FINANCIAL DATA 13
+
+
+ GENDER PAY GAP STATEMENT 14
+
+ STATEMENT OF COMPLIANCE With LISTED COMPANIES
+ (CODE OF CORPORATE GOVERNANCE) REGULATION, 2019 15-16
+
+ CHAIRMAN’S REPORT 17
+
+ INDEPENDENT AUDITOR’S MODIFIED REVIEW REPORT 18
+
+ INDEPENDENT AUDITOR’S REPORT 19-22
+
+ STATEMENT OF FINANCIAL POSITION 23
+
+ STATEMENT OF PROFIT OR LOSS 24
+
+ STATEMENT OF COMPREHENSIVE INCOME 25
+
+
+ STATEMENT OF CHANGES IN EQUITY 26
+
+
+ STATEMENT OF CASH FLOWS 27
+
+ NOTES TO THE FINANCIAL STATEMENTS 28-56
+
+
+ PATTERN OF SHAREHOLDING 57-58
+
+ FORM OF PROXY 59
+
+ JAMA PUNJI 61
+
+
+
+02
+----
+Annual R eport 2025
+
+
+
+ VISION
+
+ To be one of the most progressive institutions in the financial sector by
+ providing quality service to our clientele in a superior manner, maintaining
+ high ethical and professional standards, striving for continuous improvements
+ and consistent growth to add value to our shareholders and our team of
+ conscientious employees and a fair contribution to the national economy.
+
+
+
+ MISSION
+
+ To develop a client base representing all segments of the economy;
+ Þ
+ emphasis being placed on financial support to medium and small
+ enterprises for their expansion, balancing and modernization
+ requirements.
+
+ To endeavor for a lasting relationship with clients and associates on the
+ Þ
+ principles of Mutualism.
+
+ To transform the company into a dynamic, profitable and growth oriented
+ Þ
+ institution through an efficient resource mobilization and the optimum
+ utilization thereof.
+
+ To provide healthy environment and corporate culture for good governance
+ Þ
+ of the company which ensures exceptional value for clients, personnel and
+ the investors above all.
+
+ To implement the best professional standards with due observance of
+ Þ
+ moral and ethical values in all respects of corporate life which will Insha
+ Allah bring social and economic parity and prosperity among Nation and
+ turn Pakistan into a Modern and Liberal Muslim Welfare State.
+
+
+
+
+04
+----
+STATEMENT OF FINANCIAL POSITION AS AT 30 JUNE 2025
+ 2025 2024
+ Note Rupees Rupees
+ASSETS
+Current assets
+Cash and bank balances 4 6,781,218 11,669,152
+Advances and prepayments 5 628,272 1,037,659
+Sales tax recoverable 6 574,775 493,424
+Current maturity of non-current assets 7 160,997,093 155,001,990
+Taxation - net 14 82,465 -
+ 169,063,823 168,202,225
+Non-current assets
+Net investment in lease finance 8 147,702,187 129,377,220
+Long term security deposit 9 2,500 2,500
+Fixed assets 10 570,704 534,699
+ 148,275,391 129,914,419
+TOTAL ASSETS 317,339,214 298,116,644
+
+LIABILITIES
+Current liabilities
+Loan from related party 11 39,000,000 27,000,000
+Accrued and other liabilities 12 5,774,295 5,250,959
+Current maturity of non-current liabilities 13 103,564,399 104,617,634
+Unclaimed dividend 777,785 777,785
+Taxation - net 14 - 5,698,384
+ 149,116,479 143,344,762
+Non-current liabilities
+Deposits on lease contracts 15 89,388,888 79,823,027
+Deferred income tax 16 - 1,970,440
+Employees' retirement benefit 17 2,250,417 1,825,412
+ 91,639,305 83,618,879
+TOTAL LIABILITIES 240,755,784 226,963,641
+NET ASSETS 76,583,430 71,153,003
+
+REPRESENTED BY:
+Authorized share capital
+35,000,000 (2024: 35,000,000) ordinary shares of Rupees 10 each 350,000,000 350,000,000
+Issued, subscribed and paid-up share capital
+21,500,000 (2024: 21,500,000) ordinary shares of Rupees 10 each 18 215,000,000 215,000,000
+Statutory reserve 19 59,256,615 59,256,615
+Accumulated loss (197,673,185) (203,103,612)
+Shareholders' equity 76,583,430 71,153,003
+Contingencies and commitments 20
+ 76,583,430 71,153,003
+
+The annexed notes form an integral part of these financial statements.
+
+
+
+
+ MUHAMMAD TAHIR BUTT KHURRAM ANWAR KHAWAJA MUHAMMAD FAISAL AZAM
+ CHIEF EXECUTIVE OFFICER CHIEF FINANCIAL OFFICER
+ 23
+----
+STATEMENT OF CASH FLOWS
+ FOR THE YEAR ENDED 30 JUNE 2025
+
+ 2025 2024
+ Rupees Rupees
+CASH FLOWS FROM OPERATING ACTIVITIES
+Profit before taxation 6,041,680 14,774,066
+Adjustments for non-cash charges and other items:
+Depreciation (Note 23) 110,930 133,313
+Provision for gratuity (Note 17.5) 440,158 448,914
+Financial and other charges (Note 24) 291,116 478,395
+Reversal of allowance for potential lease losses - net (Note 8.2) (323,168) (2,394,704)
+Profit on bank deposits (Note 22) (806,840) (667,407)
+ (287,804) (2,001,489)
+Operating profit before working capital changes 5,753,876 12,772,577
+Decrease in advances and prepayments 327,461 4,495
+Increase in sales tax recoverable (81,834) (72,701)
+Increase / (decrease) in accrued and other liabilities 355,935 (460,627)
+Cash generated from operations 6,355,438 12,243,744
+Financial charges paid (41,306) (30,871)
+Income tax paid (8,227,695) (3,755,816)
+Gratuity paid (150,000) -
+Profit on bank deposits received 806,840 667,407
+Net cash (used in) / from operating activities (1,256,723) 9,124,464
+CASH FLOWS FROM INVESTING ACTIVITIES
+Net investment in lease finance - net (23,996,902) (11,922,581)
+Fixed assets acquired (146,935) (12,500)
+Net cash used in investing activities (24,143,837) (11,935,081)
+CASH FLOWS FROM FINANCING ACTIVITIES
+Loan obtained from related party 24,000,000 15,000,000
+Repayment of loan to related party (12,000,000) (13,000,000)
+Deposits on lease contracts - net 8,512,626 (1,436,745)
+Net cash from financing activities 20,512,626 563,255
+Net decrease in cash and cash equivalents (4,887,934) (2,247,362)
+Cash and cash equivalents at the beginning of the year 11,669,152 13,916,514
+Cash and cash equivalents at the end of the year 6,781,218 11,669,152
+
+The annexed notes form an integral part of these financial statements.
+
+
+
+
+ MUHAMMAD TAHIR BUTT KHURRAM ANWAR KHAWAJA MUHAMMAD FAISAL AZAM
+ CHIEF EXECUTIVE OFFICER CHIEF FINANCIAL OFFICER
+ 27
+----
+8.1.1 There are no lease contract receivables over five years. The Company's implicit rate of return on leases ranges
+ from 4.58% to 19.22% per annum (2024: 4.58% to 19.22% per annum). In certain cases, in addition to leased
+ assets the leases are secured against post dated cheques, personal guarantees and charge on properties of
+ the lessees.
+
+8.1.2 Analysis of net investment in lease finance in respect of non-performing leases on which mark-up is being
+ suspended is given in Note 31.1(b). The non-performing leases are determined in accordance with the Non-
+ Banking Finance Companies and Notified Entities Regulations, 2008.
+
+
+ 2025 2024
+ Rupees Rupees
+
+
+8.2 ALLOWANCE FOR POTENTIAL LEASE LOSSES
+
+
+ Balance as at 01 July 134,948,842 154,448,285
+ Less: Reversal of allowance for potential lease losses during the year (323,168) (2,394,704)
+ Less: Written off against allowance for potential lease losses (708,571) (17,104,739)
+ Balance as at 30 June 133,917,103 134,948,842
+
+8.3 Net investment in lease finance includes receivables from following related parties. These are neither past due
+ nor impaired.
+ 2025 2024
+ Rupees Rupees
+
+ Mr. Faisal Azam - Chief financial officer 1,361,050 649,456
+ Mr. Muhammad Ashraf Butt - Director - 1,198,196
+ 1,361,050 1,847,652
+
+
+ The maximum aggregate amount receivable from related parties at the end of any month during the year was as
+ follows:
+
+
+ 2025 2024
+ Rupees Rupees
+
+ Mr. Faisal Azam - Chief financial officer 1,361,050 903,286
+ Mr. Muhammad Ashraf Butt - Director 1,152,001 1,665,328
+ 2,513,051 2,568,614
+
+
+ 2025 2024
+ Rupees Rupees
+
+9. LONG TERM SECURITY DEPOSIT
+
+ Security deposit 2,500 2,500
+
+ 37
+----
+2025 2024
+ Rupees Rupees
+11. LOAN FROM RELATED PARTY
+
+ Anwar Khawaja Industries (Private) Limited - holding company 39,000,000 27,000,000
+
+11.1. This unsecured loan is obtained from Anwar Khawaja Industries (Private) Limited - holding company for working capital
+ requirements. This form part of total credit facilities of Rupees 50 million (2024: Rupees 50 million). The loan is interest free and
+ is repayable till 30 June 2026.
+
+11.2. As on the reporting date, un-utilized credit facility from holding company comprise of Rupees 11 million (2024: Rupees 23
+
+ 2025 2024
+ Rupees Rupees
+12. ACCRUED AND OTHER LIABILITIES
+
+ Accrued liabilities 1,083,573 1,142,285
+ Income tax deducted at source 53,405 51,600
+ Workers' welfare fund (Note 12.1) 1,780,519 1,613,118
+ Insurance premium and claims payable 2,856,798 2,443,956
+ 5,774,295 5,250,959
+
+12.1. Workers' welfare fund
+
+ Balance as at 01 July 1,613,118 1,167,181
+ Add: Provision for the year (Note 24) 167,401 445,937
+ Balance as at 30 June 1,780,519 1,613,118
+
+ 2025 2024
+ Rupees Rupees
+13. CURRENT MATURITY OF NON-CURRENT LIABILITIES
+
+ Deposits on lease contracts (Note 15) 103,564,399 104,617,634
+
+ 2025 2024
+ Rupees Rupees
+14. TAXATION - NET
+
+ Provision for taxation 2,536,871 6,575,629
+ Less: Advance income tax (2,619,336) (877,245)
+ (82,465) 5,698,384
+
+ 2025 2024
+ Rupees Rupees
+15. DEPOSITS ON LEASE CONTRACTS
+
+ Balance as at 30 June 192,953,287 184,440,661
+ Less: Current maturity shown under current liabilities (Note 13) (103,564,399) (104,617,634)
+ 89,388,888 79,823,027
+
+15.1 These represent interest free security deposits received from lessees. These security deposits have been utilized for business
+ purpose and are refundable / adjustable at the expiry / termination of respective leases. These security deposits include
+ amount of Rupees 0.280 million (2024: Rupees 0.360 million) received from chief financial officer of the Company and amount of
+ Rupees Nil (2024: Rupees 0.664 million) received from director of the Company.
+ 39
+----
+19. STATUTORY RESERVE
+
+
+ This represents reserve fund created under Non-Banking Finance Companies and Notified Entities Regulations, 2008.
+
+
+
+20. CONTINGENCIES AND COMMITMENTS
+
+
+20.1 Contingencies
+
+
+ Subsequent to the reporting date, the Company has received orders from the Income Tax Department, issued by the Deputy
+ Commissioner Inland Revenue (DCIR), pertaining to the assessment years from 1999 to 2003. In these orders, additions have
+ been made in respect of the taxability of lease rentals on accrual basis instead of a receipt basis, along with certain
+ disallowances relating to depreciation and other expenses. As a result, an aggregate tax demand of Rupees 82.301 million has
+ been raised. The Company is in process to file an appeal against these orders before the Commissioner Inland Revenue
+ (Appeals). Based on the advice of its legal counsel, the Company expects a favorable outcome of the matters. Accordingly, no
+ provision has been made in these financial statements.
+
+20.2 Commitments
+
+
+ Commitment arising from lease of low value recognized on a straight-line basis as expense under the practical expedients
+ applied by the Company with respect to IFRS 16. The amount of future payments under these leases and the period in which
+ these payments will become due are as follows:
+
+
+ 2025 2024
+ Rupees Rupees
+ Not later than one year 300,000 200,000
+
+ Later than one year and not later than five years 500,000 -
+
+
+
+ 2025 2024
+ Rupees Rupees
+21. INCOME FROM LEASE OPERATIONS
+ Finance lease income 22,077,015 25,855,205
+ Documentation charges 240,000 177,000
+ Additional lease rentals 309,305 1,144,280
+ 22,626,320 27,176,485
+
+
+ 2025 2024
+ Rupees Rupees
+22. OTHER INCOME
+
+ Income from financial assets
+
+ Processing fee and other charges 971,060 2,670,875
+ Profit on bank deposits 806,840 667,407
+ 1,777,900 3,338,282
+
+ 43
+----
+2025 2024
+ Rupees Rupees
+25. TAXATION
+
+ Current:
+ For the year (Note 25.1) 2,427,310 6,466,074
+ Prior year 19,536 479,384
+
+ Deferred:
+ For the year (1,950,887) 66,524
+ 495,959 7,011,982
+25.1 The Company has carry forwardable unabsorbed depreciation of Rupees 237.310 million (2024: Rupees 244.941 million).
+ Provision for income tax in the current year is computed as per provisions of the Income Tax Ordinance, 2001. Further, there is
+ no levy payable or paid in advance during the current and comparative financial years.
+
+ 2025 2024
+ Rupees Rupees
+25.2 Reconciliation between tax expense and accounting profit
+
+ Accounting profit before tax 6,041,680 14,774,066
+
+ Applicable tax rate 29% 29%
+
+ Tax on accounting profit 1,752,087 4,284,479
+ Effect of inadmissible / admissible adjustments - net 2,868,549 8,454,120
+ Effect of change in prior year's tax 19,536 479,384
+ Effect arising as consequences of recognition of deferred tax (1,950,887) 66,524
+ Effect due to adjustment of unabsorbed tax depreciation (2,193,326) (6,272,525)
+ 495,959 7,011,982
+
+ 2025 2024
+ Rupees Rupees
+26. EARNINGS PER SHARE - BASIC AND DILUTED
+
+ Profit after taxation Rupees 5,545,721 7,762,084
+ Weighted average number of ordinary shares Number 21,500,000 21,500,000
+ Earnings per share - basic Rupees 0.258 0.361
+ There is no dilutive effect on the earnings per share of the Company.
+
+27. RECONCILIATION OF MOVEMENT OF LIABILITIES TO CASH FLOWS ARISING FROM FINANCING ACTIVITIES
+ 2025
+ Liabilities from financing activities
+ Deposits on TOTAL
+ Loan from related party
+ lease contracts
+ -------------------------------------- Rupees ---------------------------------------
+ Balance as at 01 July 27,000,000 184,440,661 211,440,661
+ Loan obtained 24,000,000 - 24,000,000
+ Repayment of loan (12,000,000) - (12,000,000)
+ Deposits on lease contracts:
+ On new lease contracts - Received - 32,131,351 32,131,351
+ Adjusted at the time of expiry / settlement of lease - (23,618,725) (23,618,725)
+ contracts
+
+ Balance as at 30 June 39,000,000 192,953,287 231,953,287
+
+
+
+ 45
+----
+Annual R eport 2025
+ 2024
+ Liabilities from financing activities
+ Deposits on TOTAL
+ Loan from related party
+ lease contracts
+ --------------------------------------- Rupees --------------------------------------
+ Balance as at 01 July 25,000,000 185,877,406 210,877,406
+ Loan obtained 15,000,000 - 15,000,000
+ Repayment of loan (13,000,000) - (13,000,000)
+ Deposits on lease contracts:
+ On new lease contracts - Received - 52,199,437 52,199,437
+ Adjusted at the time of expiry / settlement of lease
+ - (53,636,182) (53,636,182)
+ contracts
+ Balance as at 30 June 27,000,000 184,440,661 211,440,661
+28. TRANSACTIONS WITH RELATED PARTIES
+ The related parties comprise the holding company, associated undertakings, other related group companies, directors of the
+ Company, Chief Executive Officer of the Company and key management personnel. The Company in the normal course of
+ business carries out transactions with various related parties. Detail of transactions with related parties, other than those which
+ have been specifically disclosed elsewhere in these financial statements are as follows:
+ 2025 2024
+ Rupees Rupees
+i) Transactions
+ Holding company
+ Rent of office building 300,000 300,000
+ Loan obtained 24,000,000 15,000,000
+ Repayment of loan 12,000,000 13,000,000
+ Other Related Parties
+ Director
+ Lease rentals received against net investment in finance lease 650,478 731,790
+ Security deposit adjusted at the time of settlement of lease contract 664,200 -
+ Chief Financial Officer
+
+ Advance given 225,000 45,000
+ Deductions of advance against salary 332,500 135,000
+ Security deposit adjusted at the time of settlement of lease contract 360,000 -
+ Lease rentals received against net investment in finance lease 393,970 362,745
+ Lease sanctioned during the year 1,400,000 -
+ Remuneration 1,519,720 2,842,670
+ii) Period end balances
+ Holding company
+ Loan payable 39,000,000 27,000,000
+ Director
+ Net investment in lease finance - 1,198,196
+ Deposit against lease contract - 664,200
+ Chief Financial Officer
+ Advance against salary receivable 382,500 490,000
+ Net investment in lease finance 1,361,050 649,456
+ Deposit against lease contract 280,000 360,000
+
+
+
+46
+----
+28.1 Following are the related parties with whom the Company had entered into transactions or have arrangements / agreements in
+ place:
+
+ Transactions entered or
+ Percentage of
+ agreements and / or
+ Names of the holding company, associated shareholding
+ Basis of relationship arrangements in
+ companies and other related parties of the
+ place during the financial year
+ Company
+ 2025 2024
+
+ Anwar Khawaja Industries (Private) Limited Holding company Yes Yes None
+
+ GOC (PAK) Limited Common directorship No No None
+
+ Sialkot International Airport Limited Common directorship No No None
+
+ Port Services Limited Common directorship No No None
+
+ Derbystar Sportartikel GMBH Common directorship No No None
+
+ Mr. Muhammad Tahir Butt Chief executive officer No No None
+
+ Mr. Khawar Anwar Khawaja Chairman No No None
+
+ Mr. Muhammad Ashraf Butt Director Yes Yes None
+
+ Mr. Muhammad Arshad Director No No None
+
+ Mr. Khurram Anwar Khawaja Director No No None
+
+ Mr. Omer Khawar Khawaja Director No No None
+
+ Mrs. Nuzhat Khawar Khawaja Director No No None
+
+ Mr. Muhammad Faisal Azam Chief Financial Officer Yes Yes None
+
+
+29. REMUNERATION OF CHIEF EXECUTIVE OFFICER, DIRECTORS, EXECUTIVES AND OTHERS
+
+ The aggregate amount charged in the financial statements for remuneration including all benefits to executive and others of the
+ Company is as follows:
+
+ Executive Others
+ 2025 2024 2025 2024
+ Rupees Rupees
+
+ Managerial remuneration - 1,692,800 7,193,500 4,870,739
+ Allowances
+ House rent - 677,120 1,958,933 1,099,879
+ Utilities - 472,750 487,899 30,164
+ Medical - - 140,007 85,876
+ Leave encashment - - 305,362 356,649
+ - 2,842,670 10,085,701 6,443,307
+
+ Number of person - 1 12 11
+
+ No remuneration was paid to chief executive officer and directors of the Company.
+ 2025 2024
+30. NUMBER OF EMPLOYEES
+ Number of employees as at June 30 12 12
+
+ Average number of employees during the year 13 12
+
+ 47
+----
+i) Sector wise concentration of net investment in lease finance
+
+ 2025 2024
+ Lease portfolio
+ Rupees % Rupees %
+
+ Sectors
+
+ Chemical, fertilizer and pharmaceuticals 4,094,108 0.92 4,660,138 1.11
+ Construction 4,806,039 1.09 4,806,039 1.15
+ Energy, oil and gas 10,837,437 2.45 10,837,438 2.58
+ Food, tobacco and beverage 14,176,298 3.20 15,980,214 3.81
+ Leather, footwear and tanneries 55,052 0.01 55,052 0.01
+ Paper and board 4,249,685 0.96 5,743,105 1.37
+ Rubber and plastic 12,440,048 2.81 18,775,255 4.48
+ Services 13,125,481 2.97 14,658,768 3.50
+ Steel, engineering and automobiles 1,613,739 0.36 1,613,739 0.38
+ Surgical 1,137,688 0.26 1,434,775 0.34
+ Textile and allied 62,428,670 14.10 62,509,171 14.91
+ Trading 40,581,049 9.17 47,199,469 11.26
+ Transport and communication 72,970,491 16.49 71,689,541 17.10
+ Other sectors 22,071,279 4.99 29,190,617 6.96
+
+ Individuals 178,029,319 40.22 130,174,731 31.04
+ 442,616,383 100 419,328,052 100
+
+ Segment by public / private sector
+
+ Public / Government - - - -
+ Private 442,616,383 100.00 419,328,052 100.00
+
+ ii) Geographical concentration of net investment in lease finance
+
+
+ The Company only does business within Pakistan and geographical exposure is within the country.
+
+
+ iii) Concentration of net investment in lease finance by type of customers
+ 2025 2024
+ Rupees Rupees
+
+ Personal 178,029,319 130,174,731
+ Corporate 264,587,064 289,153,321
+ 442,616,383 419,328,052
+
+(d) Liquidity risk
+
+ Liquidity risk is the risk that an entity will encounter difficulty in meeting obligations associated with financial liabilities.
+
+ The Company manages liquidity risk by maintaining sufficient cash and the availability of funding through credit facilities from
+ related party. At the reporting date, the Company has Rupees 11 million (2024: 23 million Rupees) available borrowing limit from
+ holding company and Rupees 6.782 million (2024: Rupees 11.669 million) cash and bank balances. Management believes the
+ liquidity risk to be manageable. Following are the contractual maturities of financial liabilities, including interest payments. The
+ amount disclosed in the table are undiscounted cash flows:
+ 51
+----
+Annual R eport 2025
+ Contractual maturities of financial liabilities as at 30 June 2025
+
+ Carrying Contractual More than 2
+ 6 month or less 6-12 month 1-2 Year
+ amount cash flows Years
+ -------------------------------------------------------------Rupees-----------------------------------------------------------------
+ Non-derivative financial liabilities
+
+ Accrued and other liabilities 3,940,371 3,940,371 3,940,371 - - -
+ Unclaimed dividend 777,785 777,785 777,785 - - -
+ Loan from related party 39,000,000 39,000,000 39,000,000 - - -
+ 43,718,156 43,718,156 43,718,156 - - -
+
+ Contractual maturities of financial liabilities as at 30 June 2024
+
+ Carrying Contractual More than 2
+ 6 month or less 6-12 month 1-2 Year
+ amount cash flows Years
+ -------------------------------------------------------------Rupees-----------------------------------------------------------------
+ Non-derivative financial liabilities
+
+ Accrued and other liabilities 3,586,241 3,586,241 3,586,241 - - -
+ Unclaimed dividend 777,785 777,785 777,785 - - -
+ Loan from related party 27,000,000 27,000,000 27,000,000 - - -
+ 31,364,026 31,364,026 31,364,026 - - -
+
+ The contractual cash flows relating to the above financial liabilities have been determined on the basis of interest rates / mark up
+ rates effective as at 30 June.
+
+31.2 Financial instruments by categories
+ Amortized cost
+ Rupees
+ As at 30 June 2025
+
+ Financial assets as per statement of financial position
+
+ Cash and bank balances 6,781,218
+ Advances 453,500
+ Net investment in lease finance 308,699,280
+ Long term security deposit 2,500
+ 315,936,498
+
+ Amortized cost
+ Rupees
+ Financial liabilities as per statement of financial position
+
+ Accrued and other liabilities 3,940,371
+ Loan from related party 39,000,000
+ Unclaimed dividend 777,785
+ 43,718,156
+
+ Amortized cost
+ Rupees
+ As at 30 June 2024
+ Financial assets as per statement of financial position
+
+ Cash and bank balances 11,669,152
+ Advances 732,000
+ Net investment in lease finance 284,379,210
+ Long term security deposit 2,500
+ 296,782,862
+
+
+52
+----
+Amortized cost
+ Rupees
+ Financial liabilities as per statement of financial position
+ Accrued and other liabilities 3,586,241
+ Loans from related party 27,000,000
+ Unclaimed dividend 777,785
+ 31,364,026
+
+31.3 Reconciliation of financial assets and financial liabilities to the line items presented in the statement of financial position is as follows:
+ 2025
+ Assets as per
+ Financial Non-financial
+ statement of
+ assets assets
+ financial position
+
+ ------------------------Rupees----------------------
+
+ Cash and bank balances 6,781,218 - 6,781,218
+ Advances and prepayment 453,500 174,772 628,272
+ Net investment in lease finance 308,699,280 - 308,699,280
+ Long term security deposit 2,500 - 2,500
+ 315,936,498 174,772 316,111,270
+
+ 2025
+ Liabilities as per
+ Financial Non-financial
+ statement of
+ liabilities liabilities
+ financial position
+
+ ------------------------Rupees----------------------
+ Accrued and other liabilities 3,940,371 1,833,924 5,774,295
+ Loan from related party 39,000,000 - 39,000,000
+ Unclaimed dividend 777,785 - 777,785
+ 43,718,156 1,833,924 45,552,080
+
+ 2024
+ Assets as per
+ Financial Non-financial
+ statement of
+ assets assets
+ financial position
+ ------------------------Rupees----------------------
+
+ Cash and bank balances 11,669,152 - 11,669,152
+ Advances and prepayment 732,000 305,659 1,037,659
+ Net investment in lease finance 284,379,210 - 284,379,210
+ Long term security deposit 2,500 - 2,500
+
+ 296,782,862 305,659 297,088,521
+ 2024
+ Liabilities as per
+ Financial Non-financial
+ statement of
+ liabilities liabilities
+ financial position
+ ------------------------Rupees----------------------
+
+ Accrued and other liabilities 3,586,241 1,664,718 5,250,959
+ Loans from related party 27,000,000 - 27,000,000
+ Unclaimed dividend 777,785 - 777,785
+ 31,364,026 1,664,718 33,028,744
+
+ 53
+----
+Annual R eport 2025
+31.4 Offsetting financial assets and financial liabilities
+
+ As on reporting date, recognised financial assets and financial liabilities are not subject to off setting as there are no enforceable
+ master netting arrangements and similar agreements.
+
+32. CAPITAL RISK MANAGEMENT
+
+ The Company's objectives when managing capital are to safeguard the Company's ability to continue as a going concern in
+ order to provide returns for shareholders and benefits for other stakeholders and to maintain an optimal capital structure to
+ reduce the cost of capital. In order to maintain or adjust the capital structure, the Company may adjust the amount of dividends
+ paid to shareholders or sell assets to reduce debt. Consistent with others in the industry the Company monitors the capital
+ structure on the basis of gearing ratio.
+
+ The ratio is calculated as borrowings divided by total capital employed. Borrowings represent loans from related party. Total
+ capital employed includes shareholders' equity plus borrowings. The gearing ratio as at year ended 30 June 2025 and 30 June
+ 2024 is as follows:
+
+ 2025 2024
+
+ Borrowings Rupees 39,000,000 27,000,000
+ Total equity Rupees 76,583,430 71,153,003
+ Total capital employed Rupees 115,583,430 98,153,003
+
+ Gearing ratio Percentage 33.74 27.51
+
+33. Maturities of assets and liabilities
+
+ 2025
+ OVER ONE OVER ONE
+ UP TO ONE OVER FIVE NON-FIXED
+ TOTAL MONTH TO YEAR TO
+ MONTH YEAR MATURITIES
+ ONE YEAR FIVE YEAR
+ Rupees Rupees Rupees Rupees Rupees Rupees
+
+ Assets
+ Cash and bank balances 6,781,218 6,781,218 - - - -
+ Advances and prepayments 628,272 85,817 542,455 - - -
+ Sales tax recoverable 574,775 - 574,775 - - -
+ Net investment in finance
+ lease 308,699,280 87,328,521 73,668,571 147,702,188 - -
+ Long term security
+ 2,500 - - - - 2,500
+ deposit
+ Fixed assets 570,704 - - - - 570,704
+ Taxation - net 82,465 - 82,465 - - -
+ 317,339,214 94,195,556 74,868,266 147,702,188 - 573,204
+
+ Liabilities
+
+ Loan from related party 39,000,000 - 39,000,000 - - -
+ Accrued and other liabilities 5,774,295 3,982,032 1,792,263 - - -
+ Unclaimed dividend 777,785 777,785
+ Deposits on lease contracts 192,953,287 82,707,909 20,856,490 89,388,888 - -
+ Employees' retirement
+ benefit 2,250,417 - - - - 2,250,417
+ 240,755,784 87,467,726 61,648,753 89,388,888 - 2,250,417
+ Net balance 76,583,430 6,727,830 13,219,513 58,313,300 - (1,677,213)
+ Net assets 76,583,430
+54
+----
+2024
+ UP TO ONE OVER ONE OVER ONE OVER FIVE NON FIXED
+ TOTAL MONTH MONTH TO YEAR TO YEAR MATURITIES
+ ONE YEAR FIVE YEAR
+ Rupees Rupees Rupees Rupees Rupees Rupees
+ Assets
+ Cash and bank balances 11,669,152 11,669,152 - - - -
+ Advances and prepayments 1,037,659 301,319 736,340 - - -
+ Sales tax recoverable 493,424 - 493,424 - - -
+ Net investment in lease
+ finance 284,379,210 89,217,620 65,784,370 129,377,220 - -
+ Long term security 2,500 - - - - 2,500
+ Fixed assets 534,699 - - - - 534,699
+ 298,116,644 101,188,091 67,014,134 129,377,220 - 537,199
+ Liabilities
+ Loan from related party 27,000,000 - 27,000,000 - - -
+ Accrued and other liabilities 5,250,959 5,250,959 - - - -
+ Unclaimed dividend 777,785 777,785
+ Deposits on lease contracts 184,440,661 82,896,104 21,721,530 79,823,027 - -
+ Deferred income tax 1,970,440 - - - - 1,970,440
+ Employees' retirement
+ benefit 1,825,412 - - - - 1,825,412
+ Taxation - net 5,698,384 - 5,698,384 - - -
+ 226,963,641 88,924,848 54,419,914 79,823,027 - 3,795,852
+ Net balance 71,153,003 12,263,243 12,594,220 49,554,193 - (3,258,653)
+ Net assets 71,153,003
+
+34. RECOGNIZED FAIR VALUE MEASUREMENTS - FINANCIAL INSTRUMENTS
+
+ Fair value hierarchy
+
+ Certain financial assets and financial liabilities are not measured at fair value if the carrying amounts are a reasonable
+ approximation of fair value. Due to short term nature, carrying amounts of certain financial assets and financial liabilities are
+ considered to be the same as their fair value. For the majority of the non-current receivables, the fair values are also not
+ significantly different to their carrying amounts. Judgements and estimates are made in determining the fair values of the financial
+ instruments that are recognized and measured at fair value in these financial statements. To provide an indication about the
+ reliability of the inputs used in determining fair value, the Company classify its financial instruments into the following three
+ levels. However, as at the reporting date , the Company has no such type of financial instruments which are required to be
+
+ Level 1: The fair value of financial instruments traded in active markets (such as publicly traded derivatives, and trading and
+ equity securities) is based on quoted market prices at the end of the reporting period. The quoted market price used for
+ financial assets held by the Company is the current bid price. These instruments are included in level 1.
+
+ Level 2: The fair value of financial instruments that are not traded in an active market (for example, over-the-counter derivatives)
+ is determined using valuation techniques which maximize the use of observable market data and rely as little as possible on
+ entity-specific estimates. If all significant inputs required to fair value an instrument are observable, the instrument is included in
+ level 2.
+ Level 3: If one or more of the significant inputs is not based on observable market data, the instrument is included in level 3.
+ This is the case for unlisted equity securities.
+
+
+ 55
+----
+PATTERN OF SHAREHOLDING
+ AS ON JUNE 30, 2025
+Grays Leasing Limited As On: June 30, 2025
+2.3 Categories of Shareholder Folios Physical CDC Share held Percentage
+
+2.3.1 - Directors, CEO, Their Spouse and Minor Childern 12 1,300,989 3,176,975 4,477,964 20.83
+2.3.2 - Associated Companies, Undertakings & Related Parties 2 3,739,603 7,999,999 11,739,602 54.60
+2.3.8 - A. General Public (Local) 393 3,660,879 1,274,703 4,935,582 22.96
+2.3.8 - B. General Public (Foreigner) 3 26,736 4,000 30,736 0.14
+2.3.9 - A. Other Companies (Local) 5 111,111 205,005 316,116 1.47
+ 415 8,839,318 12,660,682 21,500,000 100.00
+
+Shareholders More Than 10.00%
+M/S. GOC (PAK) LIMITED 1 7,999,999 37.21
+M/s. Anwar Khawaja Industries (Pvt) Limited 1 3,739,603 17.39
+
+
+
+
+ 57

@@ -1,0 +1,734 @@
+Label: N04-023
+Company: Pakistan Oxygen Limited
+Report year (YEAR): 2025
+
+VALUE CHAIN
+
+
+
+
+ Manufacturing
+ •Air Separation Units (ASU)
+ capacity 533 TPD
+ •Electrode capacity 11 TPS
+ •N2O capacity 40 kg/hr
+ •Dissolved Acetylene (DA)
+ capacity 96 m3/hr
+ •LN Generator capacity
+ 1,200 m3/hr
+
+
+
+
+ Raw Material Finished Goods
+ Sourcing •Medical Oxygen
+ •Electricity •Industrial Oxygen
+ •Wire Rod •Nitrogen
+ •Welding Blend •Argon
+ •Rutile Sand •Electrode
+ •Ammonium Nitrate •Nitrus Oxide (N2O)
+ •Calcium Carbide •Dissolved Acetylene
+ •Specialty Gases
+
+
+
+
+22 | Pakistan Oxygen Annual Report 2025
+----
+Downstream
+ Consumer
+ Products
+ •Hospital
+ •Food & Beverage
+ •Refineries
+ •Manufacturing
+Warehousing •Steel
+Sufficient storage •Chemicals
+capacity to maintain •Energy
+uninterrupted •Ship Breaking
+product availability •Glass and others
+
+
+
+
+ Transportation
+ Strong nationwide
+ logistics network
+ ensuring safe and
+ timely delivery
+
+
+
+
+ Pakistan Oxygen Annual Report 2025 | 23
+----
+RELATED PARTY TRANSACTIONS
+The details of all related party transactions were placed periodically before the Audit Committee and upon its
+recommendation the same were reviewed and approved by the Board of Directors. The details of all related party
+transactions are disclosed in Note 45 annexed to the annual audited financial statements. All transactions with the
+Company’s related parties were carried out at an arm’s length price.
+
+DIRECTORS’ ORIENTATION PROGRAM
+In pursuance of the Regulations, the Company conducts a detailed orientation program for each of its newly elected or
+appointed directors to acquaint them with the Company’s vision, mission, code of ethics, business operations, strategy,
+financial projections, and policies enabling them to effectively govern affairs of the Company for and on behalf of the
+shareholders. Moreover, the Chairman, at the beginning of term of each director, issues letters to all newly
+elected/appointed directors setting out their roles, obligations, powers, and responsibilities in accordance with the Act and
+Company’s Articles of Association.
+
+DIRECTORS’ TRAINING PROGRAM (DTP)
+The majority of the Board members have completed their certification in DTP while one director was granted exemption by
+SECP based on prescribed qualification and experience. The Chief Executive Officer (a deemed director) and Company
+Secretary also acquired certification in DTP from a recognized local institution.
+
+PATTERN OF SHAREHOLDING
+Information with respect to pattern of shareholding along with categories of shareholders as at December 31, 2025 as
+required under section 227 of the Companies Act, 2017, is given in this report on pages 160 and 161.
+
+FUTURE OUTLOOK
+Pakistan’s economic outlook is cautiously optimistic, supported by easing inflation, gradual monetary easing, and improving
+macroeconomic stability. However, structural challenges and an uneven industrial recovery are expected to persist in the
+near term, requiring a measured and disciplined approach to growth.
+
+Against this backdrop, demand for Industrial Gases is anticipated to recover gradually, driven by activity in the Oil & Gas,
+Chemicals, and selected infrastructure sectors, while demand from traditional manufacturing segments may remain volatile.
+The Healthcare segment is expected to be the key growth driver, underpinned by sustained demand for Medical Gases, the
+expansion of healthcare infrastructure, and an increasing emphasis on quality and safety standards.
+
+Leveraging its strong market position, reliable production capabilities, and continued focus on operational excellence,
+innovation, sustainability initiatives, and digital transformation, the Company remains well positioned to navigate economic
+uncertainties and create long-term value for all stakeholders.
+
+ACKNOWLEDGEMENTS
+The Board sincerely appreciates the management and employees for their dedication in achieving strong results amid
+economic challenges. The Board also thanks customers, suppliers, contractors, and stakeholders for their continued trust
+and support, which are vital to the Company’s success.
+
+
+ On behalf of the Board
+
+
+
+
+ Matin Amjad Shahid Mehmood Umerani
+Chief Executive Officer Chairman
+
+Karachi
+February 27, 2026
+
+
+
+
+ 72 | Pakistan Oxygen Annual Report 2025
+----
+FORWARD-LOOKING STATEMENT
+OVERVIEW OF FY 2025
+Pakistan’s economy showed signs of gradual stabilization during FY2025. GDP growth was recorded at 2.7% following an
+extended period of macroeconomic stress. This turnaround was reinforced by disciplined fiscal consolidation and the
+lagged effects of tight monetary policy, which together contributed to stabilizing the exchange rate. December 2025 CPI
+was recorded at 6% as compared to 4% in December 2024. The State Bank of Pakistan cut 250 basis points in FY2025 to
+maintain policy rate at 10.5%. Despite these improvements, economic recovery is fragile and GDP growth is projected at
+3% for FY 2026.
+
+Pakistan Oxygen Limited (POL) maintained stable supply volumes, ensuring uninterrupted delivery through efficient
+planning, dedicated logistics, and inventory management. The Company also continued to expand applications across
+industrial and medical sectors, positioning itself for long-term growth.
+
+KEY PROJECTS AND DEVELOPMENTS
+In April 2025, the Company announced to invest ~PKR 1.3 billion to establish a state-of-the-art Hydrogen production facility
+at Port Qasim.
+
+This new facility will cater to the growing demand for Hydrogen from the Company's key strategic customers with whom the
+Company has signed long-term supply contracts.
+
+This investment reflects Pakistan Oxygen's continued commitment to enabling industrial growth through dependable and
+innovative gas solutions. The new plant is designed to meet the highest standards of efficiency and reliability, enhancing
+POL's Hydrogen production capabilities and reinforcing its leadership position in the Hydrogen market.
+
+The Company targets to commission plant within Q1 2027.
+
+OUTLOOK FOR FY 2026
+POL remains committed to maintaining an uninterrupted and reliable supply of industrial and medical gases to critical
+sectors of the economy, including Healthcare and industry. The Company emphasizes on preventive maintenance and
+efficient operational processes to enhance plant reliability and reduce the risk of unplanned outages.
+
+Pakistan’s economic outlook is cautiously optimistic, supported by easing inflation, gradual monetary easing, and improving
+macroeconomic stability. However, structural challenges and an uneven industrial recovery are expected to persist in the
+near term, requiring a measured and disciplined approach to growth.
+
+The evolving global geopolitical landscape, including ongoing war situations, continues to pose challenges through supply
+chain disruptions and volatility in energy prices. These factors may impact input costs, availability of critical equipment, and
+overall industrial activity. The Company is closely monitoring these developments and has taken prudent measures to
+mitigate associated risks through diversified sourcing, strategic planning, and effective cost management.
+
+Against this backdrop, demand for Industrial Gases is anticipated to recover gradually, driven by activity in the Oil & Gas,
+Chemicals, and selected infrastructure sectors, while demand from traditional manufacturing segments may remain volatile.
+The Healthcare segment is expected to be the key growth driver, underpinned by sustained demand for Medical Gases, the
+expansion of healthcare infrastructure, and an increasing emphasis on quality and safety standards.
+
+Leveraging its strong market position, reliable production capabilities, and continued focus on operational excellence,
+innovation, sustainability initiatives, and digital transformation, the Company remains well positioned to navigate economic
+uncertainties and create long-term value for all stakeholders.
+
+The Company recognizes Artificial Intelligence (AI) as a key enabler of future digital transformation and continues to explore
+its adoption to enhance automation, improve process efficiency, and support data-driven decision-making. AI capabilities
+are being progressively integrated within the Company’s digital platforms to simplify workflow development, improve user
+productivity, and strengthen operational agility.
+
+BASIS OF PROJECTIONS
+POL’s forecasts are based on macroeconomic data from the State Bank of Pakistan and Pakistan Bureau of Statistics, and
+primary market research, including customer engagement and site visits. Assumptions are regularly reviewed by senior
+management to ensure accuracy and relevance.
+
+
+
+
+ Pakistan Oxygen Annual Report 2025 | 93
+----
+STATEMENT OF FINANCIAL POSITION
+AS AT DECEMBER 31, 2025
+
+Rupees in ‘000 Note 2025 2024
+
+Assets
+Non - current assets
+ Property, plant and equipment 16 14,197,192 13,416,451
+ Intangible assets 18 23,661 14,380
+ Investment in subsidiary 10 10
+ Long term loans 19 29,252 3,956
+ Long term deposits 80,610 80,610
+ 14,330,725 13,515,407
+
+Current assets
+ Stores and spares 20 665,988 547,889
+ Stock-in-trade 21 804,126 797,098
+ Trade debts 22 2,197,305 1,795,432
+ Loans and advances 23 132,048 29,711
+ Deposits and prepayments 24 472,600 445,548
+ Other receivables 25 692,440 1,146,870
+ Taxation - net - 187,757
+ Cash and bank balances 26 1,300,642 562,660
+ 6,265,149 5,512,965
+
+Non current assets classified as held for sale 17 - 57,449
+Total assets 20,595,874 19,085,821
+
+Equity and liabilities
+Share capital and reserves
+ Share capital 27 871,243 871,243
+ Capital reserves
+ Share premium 28 595,092 595,092
+ Surplus on revaluation of property, plant and equipment 29 4,906,848 4,186,648
+ Revenue reserves
+ General reserves 3,693,204 2,985,666
+ Unappropriated profit 1,660,699 707,538
+ 11,727,086 9,346,187
+
+Non-current liabilities
+ Long term deposits 30 292,461 260,063
+ Long term financing 31 2,018,370 3,539,714
+ Lease liabilities 32 6,624 13,379
+ Deferred capital grant 33 248,768 345,768
+ Deferred liabilities 34 1,331,181 263,928
+ 3,897,404 4,422,852
+
+Current liabilities
+ Trade and other payables 35 2,678,985 2,737,951
+ Short term borrowings 36 1,631,775 1,987,007
+ Un-claimed dividend 17,870 18,045
+ Taxation - net 177,271 -
+ Current maturity of long term financing 31 363,751 460,608
+ Current portion of lease liabilities 32 5,121 2,623
+ Current portion of deferred capital grant 33 96,611 110,548
+ 4,971,384 5,316,782
+
+Total equity and liabilities 20,595,874 19,085,821
+Contingencies and commitments 37
+
+The annexed notes from 1 to 51 form an integral part of these financial statements.
+
+
+
+
+ Jamshed Azhar Matin Amjad Shahid Mehmood Umerani
+ Chief Financial Officer Chief Executive Officer Chairman
+
+
+
+ 118 | Pakistan Oxygen Annual Report 2025
+----
+22. Trade debts
+
+Rupees in ‘000 Note 2025 2024
+Unsecured
+ Considered good 2,197,305 1,795,432
+ Considered doubtful 119,726 200,812
+ 22.1 2,317,031 1,996,244
+Allowance for expected credit losses 22.3 (119,726) (200,812)
+ 2,197,305 1,795,432
+22.1 These include balances due from related parties as follows:
+
+Rupees in ‘000 2025 2024
+Fauji Foods Ltd 2,542 3,693
+Engro Fertilizer Limited 1,402 1,562
+Soorty Enterprises (Private) Limited 71 290
+ 4,015 5,545
+Past due considered doubtful as per Company's credit policy (1,433) (1,136)
+ 2,582 4,409
+
+The ageing of the trade debts due from related parties as at the statement of financial position date are as under:
+
+Not past due 1,964 2,390
+Past due from 1- 90 days 618 1,303
+Past due from 90 days onward 1,433 1,852
+ 4,015 5,545
+Past due considered doubtful as per Company's credit policy (1,433) (1,136)
+ 2,582 4,409
+
+22.2 The maximum amount due from related parties at the end of any month during the year was Rs. 4.744 million (2024: Rs. 3.708 million).
+
+22.3 Allowance for expected credit losses
+
+Rupees in ‘000 2025 2024
+Balance as at January 01 200,812 63,964
+(Reversal) / charge during the year (81,086) 136,848
+Balance at December 31 119,726 200,812
+
+23. Loans and advances
+
+Rupees in ‘000 Note 2025 2024
+Loans- considered good
+ Current maturity of long term loans to employees 19 9,439 2,392
+Advances- considered good
+ Employees 1,443 175
+ Suppliers 121,166 27,144
+ 132,048 29,711
+
+24. Deposits and prepayments
+
+Rupees in ‘000 2025 2024
+Security deposits 44,486 48,749
+Other deposits 421,834 392,082
+Prepayments 6,280 4,717
+ 472,600 445,548
+
+25. Other receivables
+
+Rupees in ‘000 Note 2025 2024
+Considered good
+ Receivable from defined benefit fund - pension 40.1 51,420 40,321
+ Receivable from defined contribution funds 3,485 3,490
+ Contract assets 25.1 185,984 660,350
+ Sales tax recoverable 399,237 394,788
+ Margin against letter of credit and bank guarantees 52,314 47,921
+ 692,440 1,146,870
+
+25.1 This represents work in progress for medical engineering contracts not yet billed.
+
+
+
+
+ 136 | Pakistan Oxygen Annual Report 2025
+----
+32. Lease liabilities
+
+Rupees in ‘000 Note 2025 2024
+Lease liabilities recognized as on January 01 16,002 17,338
+Additions during the year - 2,470
+Interest accrued 1,402 1,628
+Less: Repayment of lease liabilities (5,659) (5,434)
+ 32.1 11,745 16,002
+
+32.1 Break up of lease liabilities
+
+Rupees in ‘000 2025 2024
+Lease liabilities 11,745 16,002
+Less: Current portion (5,121) (2,623)
+ 6,624 13,379
+Maturity analysis-contractual undiscounted cash flow
+ Less than one year 6,063 5,659
+ One to five year 7,120 13,183
+Total undiscounted lease liability 13,183 18,842
+
+32.2 When measuring lease liabilities, the Company discounted lease payments using its incremental borrowing rate which was 10%-14% at the time of
+ initial recognition of the lease liabilities.
+
+33. Deferred capital grant
+
+Rupees in ‘000 Note 2025 2024
+Capital grant 33.1 345,379 456,316
+Current portion shown under current liability (96,611) (110,548)
+ 248,768 345,768
+
+33.1 The Company received term finance facility below-market interest rate as disclosed in note 31 to these financial statements amounting to Rs. 3,681
+ million from certain banks under "Islamic Temporary Economic Refinance Facility (ITERF)" introduced by the State Bank of Pakistan. Deferred
+ capital grant has been recorded in respect of this facility under IAS-20, Government grants.
+
+34. Deferred liabilities
+
+Rupees in ‘000 Note 2025 2024
+Deferred taxation 34.1 1,325,048 254,106
+Staff retirement benefit funds 40.1 6,133 9,822
+ 1,331,181 263,928
+
+34.1 Deferred taxation
+
+Rupees in ‘000 2025 2024
+Taxable temporary differences:
+ Accelerated tax depreciation 1,456,439 923,388
+ Remeasurement: actuarial gain on defined benefit plans - net 1,539 4,404
+Deductible temporary differences:
+ Minimum tax - (182,045)
+ Tax losses carried forward - (375,989)
+ Slow moving stores and spares and stock-in-trade (86,237) (49,185)
+ Allowance for expected credit losses and other provisions (46,693) (66,467)
+ 1,325,048 254,106
+
+35. Trade and other payables
+
+Rupees in ‘000 Note 2025 2024
+Creditors 35.1 585,281 603,780
+Accrued liabilities 1,639,335 1,425,467
+Advances against projects 90,069 352,337
+Advances from customers 59,609 56,868
+Payable to defined benefit fund - gratuity 40.1 21,638 -
+Payable to staff retirement contribution funds 5,094 3,976
+Workers' profits participation fund 22,345 9,091
+Workers' welfare fund 127,127 59,088
+Mark-up payable 83,713 170,078
+Other payables 44,774 57,266
+ 2,678,985 2,737,951
+
+35.1 This includes an amount of Rs. NIL (2024: Rs. 0.517 million) payable to a related party.
+
+
+
+
+ 138 | Pakistan Oxygen Annual Report 2025
+----
+36. Short term borrowings
+
+ Conventional facilities
+
+ The Company has arrangement for running finance facilities under mark-up arrangement with various banks amounting to Rs. 950.000 million (2024:
+ Rs. 1,100.000 million). The unutilized running finance facilities as at year end is Rs. 841.286 million (2024: Rs. 171.000 million).
+
+ The rate of mark-up on running finance facility is in the range of 1-3 months KIBOR + 0.15% to 0.50% (2024: 1 - 3 months KIBOR + 0.15%-0.50%)
+ per annum. The arrangements are secured by way of Joint Pari Passu charge against hypothecation of current assets and certain fixed assets (i.e.
+ VIEs and cylinders only).
+
+ The Company also has facilities for opening letters of credit and issuing bank guarantees as at December 31, 2025 amounting to Rs. 925.000 million
+ (2024: Rs. 775.000 million). The unutilized balance as at year ended is Rs. 604.017 million (2024: Rs. 552.290 million).
+
+ Islamic facilities
+
+ The Company has arrangements for running musharakah facilities from certain banks. The overall facilities under running musharakah amount to
+ Rs. 3,750.000 million (2024: Rs. 2,500.000 million). The unutilized running musharkah facilities as at year end amount to Rs. 2,155.000 million
+ (2024: Rs. 420.000 million).
+
+ The rate of profit on the running musharakah facilities ranges from 1-3 months KIBOR + 0.10% to 0.20% (2024: 1-3 Months KIBOR +
+ 0.05%-0.50%) per annum. The arrangements are secured by way of Joint Pari Passu charge against hypothecation of current assets and certain
+ fixed assets (i.e. VIEs and cylinders only).
+
+ The Company also has facilities for opening letters of credit and issuing bank guarantees as at December 31, 2025 amounting to Rs. 1,275.000
+ million (2024: Rs. 1,025.000 million). The unutilized balance as at year end is Rs. 773.320 million (2024: Rs. 579.322 million).
+
+37. Contingencies and commitments
+
+37.1 There were no contingencies as at December 31, 2025.
+
+37.2 Commitments
+
+37.2.1 Capital commitments outstanding as at December 31, 2025 amounted to Rs. 267.045 million (2024: Rs. 127.422 million).
+
+37.2.2 Commitments under letters of credit for inventory items as at December 31, 2025 amounted to Rs. 322.466 million (2024: Rs. 308.000 million).
+
+37.2.3 Commitments under letters of credit for fixed assets as at December 31, 2025 amounted to Rs. 973.093 million (2024: Rs. 1,510.000 million).
+
+37.2.4 Banks have provided guarantees to various parties on behalf of the Company in normal course of business. Guarantees outstanding as at
+ December 31, 2025 amounted to Rs. 500.196 million (2024: Rs. 361.000 million).
+
+38. Cash generated from operations
+
+Rupees in ‘000 Note 2025 2024
+Profit before taxation 3,640,489 1,144,600
+Adjustments for non-cash charges and other items:
+ Depreciation 16.6 868,491 772,146
+ Gain on disposal of property, plant and equipment 11 (16,008) (70,158)
+ Gain on disposal of non current assets held for sale 10 - (50,424)
+ Mark-up income on saving and deposit accounts 11 (3,600) (392)
+ Finance costs 12 483,159 999,099
+ Amortization 18.1 6,913 5,385
+ Post retirement medical benefits 40.1 1,138 1,730
+ Liabilities no longer payable written back 11 (6,910) (3,134)
+ Working capital changes 38.1 (182,084) 595,008
+ 4,791,588 3,393,860
+
+38.1 Working capital changes
+
+Rupees in ‘000 2025 2024
+(Increase)/decrease in current assets:
+ Stores and spares (118,099) (185,382)
+ Stock-in-trade (7,028) (146,095)
+ Trade debts (401,873) (457,882)
+ Loans and advances (102,337) 23,330
+ Deposits and prepayments (27,052) (117,320)
+ Other receivables 439,996 286,699
+ (216,393) (596,650)
+Increase in current liabilities:
+ Trade and other payables 34,309 1,191,658
+ (182,084) 595,008
+
+
+
+
+ Pakistan Oxygen Annual Report 2025 | 139
+----
+Amounts recognized in total comprehensive income
+
+The following amounts have been charged in respect of these benefits to statement of profit or loss and other comprehensive income:
+ 2025
+Rupees in ‘000 Pension Fund Gratuity Fund Medical Scheme Total
+Component of defined benefit costs recognized in
+statement of profit or loss account
+Current service cost - 8,758 - 8,758
+Net interest cost:
+ Interest cost on defined benefit obligation 8,494 24,911 1,136 34,541
+ Interest income on plan assets (12,834) (25,233) - (38,067)
+ (4,340) 8,436 1,136 5,232
+Component of defined benefit costs (re-measurement)
+recognized in other comprehensive income
+Re-measurements: Actuarial (gain) / loss on obligation
+ (Gain) / loss due to change in financial assumptions (108) 9,782 (1,691) 7,983
+ (Gain) / loss due to change in experience adjustments (5,652) 17,066 904 12,318
+ (5,760) 26,848 (787) 20,301
+Re-measurements: Net return on plan assets over interest income
+ Actual return on plan assets (16,616) (28,107) - (44,723)
+ Interest income on plan assets 12,835 25,233 - 38,068
+ (3,781) (2,874) - (6,655)
+Net re-measurement recognized in other comprehensive income (9,541) 23,974 (787) 13,646
+
+
+Total defined benefit cost recognized in statement of profit
+ or loss and other comprehensive income (13,881) 32,410 349 18,878
+Actual return on plan assets 16,616 28,107 - 44,723
+Expected contributions to funds in the following year (5,369) 12,739 640 8,010
+Expected benefit payments to retirees in the following year 5,956 12,541 643 19,140
+Re-measurements: Accumulated actuarial (gains) /
+losses recognised in equity (9,541) 23,974 (787) 13,646
+Weighted average duration of the defined benefit obligation (years) 6.89 6.51 9.53
+
+
+Analysis of present value of defined benefit obligation
+Type of Members:
+ Pensioners 69,206 - - 69,206
+ Beneficiaries - - 6,133 6,133
+ Officers - 198,428 - 198,428
+ Supervisors - 48,007 - 48,007
+ 69,206 246,435 6,133 321,774
+Vested / Non-Vested
+ Vested benefits 69,206 246,435 6,133 321,774
+ Non - vested benefits - - - -
+ 69,206 246,435 6,133 321,774
+Type of benefits
+ Accumulated obligations 69,206 126,256 6,133 201,595
+ Amounts attributed to future salary increase - 120,179 - 120,179
+ 69,206 246,435 6,133 321,774
+Disaggregation of fair value of plan assets
+The fair value of the plan assets at statement of financial position date
+for each category are as follows:
+ Cash and cash equivalents (comprising bank balances
+ as adjusted for current liabilities) 9,585 12,105 - 21,690
+Debt instruments (quoted / not quoted) - AAA 106,903 211,225 - 318,128
+Equity instruments (quoted) - Oil and gas sector 2,443 1,467 - 3,910
+Mutual Fund (quoted) - money market fund 1,695 - - 1,695
+ 120,626 224,797 - 345,423
+
+
+
+
+ Pakistan Oxygen Annual Report 2025 | 141
+----
+It does not include fair value information for financial assets and financial liabilities not measured at fair value, as the carrying amount is a reasonable
+ approximation of their fair values.
+
+ As of the reporting date, none of the financial instruments of the Company are carried at fair value.
+
+43. Capital management
+
+ The Company's objectives when managing capital is to safeguard the entity’s ability to continue as a going concern so that it can continue to
+ provide returns for shareholders and benefits for other stakeholders and to maintain an optimal capital structure to reduce the cost of capital.
+
+ The Company's policy is to maintain a strong capital base so as to maintain investors, creditors and market confidence and to sustain future
+ development of the business.
+
+ The Company manages its capital structure and makes adjustments to it in light of the changes in economic conditions. To maintain or adjust the
+ capital structure, the Company may adjust the dividend payment to shareholders or issue new shares. Consistent with others in the industry, the
+ Company also monitors capital on the basis of the gearing ratio.
+
+ The gearing ratio as at December 31, 2025 and December 31, 2024 is as follows:
+
+Rupees in ‘000 2025 2024
+Long term financing 2,727,500 4,456,638
+Short term borrowings 1,631,775 1,987,007
+Lease liabilities 11,745 16,002
+Less: Cash and bank balances (1,300,642) (562,660)
+Net Debt 3,070,378 5,896,987
+Total Equity 11,727,086 9,346,187
+Gearing ratio (Net debt / (Net debt + Equity) 20.75% 38.69%
+
+ The Company finances its operations through equity, borrowings, and management of working capital with a view to maintaining an appropriate mix
+ between various sources of finance to minimize the risk. The Company is not subject to externally imposed capital requirements.
+
+44. Disclosure requirement for shariah compliant companies
+
+ As per the requirements of the fourth schedule to the Companies Act, 2017, Shariah compliant companies and companies listed on the Islamic
+ Index shall disclose the following:
+
+ Conventional Shariah Total
+Rupees in ‘000 Compliant
+Statement of financial position
+Cash and bank 1,276,203 19,829 1,296,032
+Long term financing and deferred capital grant 1,273,500 1,454,000 2,727,500
+Short term borrowings 182,495 1,449,280 1,631,775
+
+
+Statement of profit or loss
+Mark-up income on saving and deposit accounts 634 2,966 3,600
+Finance cost 294,792 178,647 473,439
+
+45. Transactions and balances with related parties
+
+ The related parties comprise of associated companies, entities with common directors, major shareholders, key management personnel inclusive
+ of directors (disclosed in note 41) and post retirement benefit plans. Amounts due from and to related parties are shown under respective notes to
+ the financial statements. Transactions with related parties and associated undertakings other than those which have been disclosed elsewhere in
+ these financial statements are given below:
+
+45.1 Transactions with related parties are summarised as follows:
+Rupees in ‘000
+
+Related Party Nature of transactions 2025 2024
+Associated companies by virtue of Sale of goods 15,852 12,274
+common directorship Purchase of goods and receipt of service 575,077 776,369
+Directors Meeting fee 12,575 16,975
+ Charge in respect of staff retirement funds 67,923 56,041
+Staff retirement benefits Re-measurement: actuarial (loss) recognised
+ in other comprehensive income (13,645) (5,945)
+
+
+
+
+ Pakistan Oxygen Annual Report 2025 | 147
+----
+45.2 The names of related parties with whom the Company has entered into transactions during the year are as follows:
+
+Name of the related party Basis of relationship and percentage of shareholding (%)
+Soorty Enterprises (Private) Limited Holds 12.12% shares of the Company
+Captain PQ Chemical Industries (Pvt) Limited Associated company by virtue of common directorship
+Fauji Foods Limited (till August 05, 2025) Associated company by virtue of common directorship
+Hilton Pharma (Pvt) Limited Associated company by virtue of common directorship
+Staff Provident Fund Retirement Fund
+Management Staff Pension Fund Retirement Fund
+Pakistan Employees Gratuity Fund Retirement Fund
+Management Staff Pension Fund Retirement Fund
+Javed Kureishi (till August 05, 2025) Director
+Kamran Gul E Anwer (with effect from September 03, 2025) Director
+Mohammad Iqbal Puri Director
+Asad Said Jafar (with effect from February 27, 2025) Director
+Nadir Salar Qureshi Director, holds 0.000011% shares of the Company
+Shahid Mehmood Umerani Director, holds 7.27% shares of the Company
+Siraj Ahmed Dadabhoy Director, holds 0.0001% shares of the Company
+Syed Hassan Ali Bukhari Director, holds 0.0026% shares of the Company
+Tayyeb Afzal Director, holds 0.0017% shares of the Company
+Tushna D. Kandawalla Director, holds 0.000001% shares of the Company
+Waqar Ahmed Malik Director, holds 0.000001% shares of the Company
+Key Management Personnel Employees
+
+45.3 Sales, purchases and other transactions with related parties are carried out on commercial terms and conditions approved by the board.
+
+ There are no transactions with key management personnel (executives) other than under their terms of employment, as disclosed elsewhere in these
+ financial statements.
+
+46. Change in liabilities arising from financial activities
+
+ As at January Accrued Cash As at December
+Description 01, 2025 Additions markup Outflows 31, 2025
+Long term financing and deferred capital grant 4,456,638 - - (1,729,138) 2,727,500
+Lease liabilities 16,002 - 1,402 (5,659) 11,745
+Unclaimed dividend 18,045 - - (175) 17,870
+ 4,490,685 - 1,402 (1,734,972) 2,757,115
+
+ As at January Accrued Cash As at December
+Description 01, 2024 Additions markup Outflows 31, 2024
+Long term financing and deferred capital grant 4,979,406 - - (522,768) 4,456,638
+Lease liabilities 17,338 2,470 1,628 (5,434) 16,002
+Unclaimed dividend 18,495 - - (450) 18,045
+ 5,015,239 2,470 1,628 (528,652) 4,490,685
+
+47. Production capacity
+
+ Capacity Actual production
+ Unit of Number
+ quantity of shifts 2025 2024 2025 2024
+Oxygen / Nitrogen Cubic meters Triple shift 147,901,320 147,901,320 63,533,190 58,971,076
+Hydrogen Cubic meters Triple shift 3,400,056 3,400,056 1,874,731 2,793,044
+Dissolved acetylene Cubic meters Single shift 268,152 268,152 56,224 61,828
+Nitrous oxide Gallons Triple shift 39,422,000 39,422,000 22,670,837 26,106,546
+Carbon dioxide Metric tons Triple shift 19,178 19,178 107 6,125
+Electrodes Metric tons Single shift 4,783 4,783 2,377 2,087
+ 191,015,489 191,015,489 88,137,466 87,940,706
+
+
+
+
+ 148 | Pakistan Oxygen Annual Report 2025
+----
+CATEGORIES OF SHAREHOLDERS
+as at December 31, 2025
+
+ Categories of Shareholders No. of Shareholders Shares Held Percentage
+
+ Directors, Chief Executive Officer and their spouse(s) and minor children
+ Mr. Shahid Mehmood Umerani 2 6,340,272 7.28
+ Syed Hassan Ali Bukhari 1 2,230 0.00
+ Mr. Tayyeb Afzal 1 487 0.00
+ Mr. Siraj Ahmed Dadabhoy 1 104 0.00
+ Mr. Nadir Salar Qureshi 1 10 0.00
+ Ms. Tushna D Kandawalla 1 1 0.00
+ Mr. Asad Said Jafar 1 1 0.00
+ Mr. Waqar Ahmed Malik 1 1 0.00
+
+ Executives 2 27,435 0.03
+
+ Sponsors, Associated Companies, Undertakings and Related parties
+ M/s. Adira Capital Holdings (Private) Limited 3 29,233,970 33.55
+ M/s. Soorty Enterprises (Private) Limited 1 10,566,543 12.13
+ Ms. Saima Shahbaz Malik 1 7,044,362 8.09
+ Ms. Rushna Malik 1 7,044,362 8.09
+ Mr. Shahzain Shahbaz Malik 1 7,044,358 8.09
+ M/s. Paradigm Factors (Private) Limited 2 177,174 0.20
+ M/s. P.K Energy Limited 1 84,312 0.10
+
+ NIT and ICP 1 876 0.00
+
+ Banks Development Financial Institutions, Non-Banking Financial Institutions 2 426,741 0.49
+
+ Insurance Companies 2 74,394 0.09
+
+ Modarabas and Mutual Funds 1 682,544 0.78
+
+ General Public
+ a. Local 1844 12,781,010 14.67
+ b. Foreign 37 3,157,793 3.62
+ Foreign Companies 1 53,829 0.06
+ Others 44 2,381,419 2.73
+ Totals 1953 87,124,228 100.00
+ Shareholders Holding 10% or more Shares Held Percentage
+
+ M/s. Adira Capital Holdings (Private) Limited 29,233,970 33.55
+ M/s. Soorty Enterprises (Private) Limited 10,566,543 12.13
+
+
+
+
+ Pakistan Oxygen Annual Report 2025 | 161

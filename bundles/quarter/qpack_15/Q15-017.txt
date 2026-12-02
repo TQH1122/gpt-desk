@@ -1,0 +1,33 @@
+Label: Q15-017
+
+FILE r.pdf pages=151 ocr=False consolidated_statements=False
+===== PLS page 83 =====
+STATEMENT OF PROFIT OR LOSS AND
+OTHER COMPREHENSIVE INCOME
+FOR THE YEAR ENDED JUNE 30, 2026
+   Note   2026   2025
+   (Rupees ‘000)
+Revenue from contracts with customers   26   44,324,642   33,309,080
+Cost of sales   27   (32,231,789)   (25,336,268)
+Gross profit   12,092,853   7,972,812
+Distribution costs   28   (5,080,616)   (3,563,371)
+Administrative expenses   29   (1,121,237)   (988,317)
+Other expenses   30   (366,237)   (180,835)
+Other income   31   746,771   1,433,449
+Profit from operations   6,271,534   4,673,738
+Gain on disposal of associate   32   21,058   4,320
+Finance cost   33   (1,015,302)   (1,837,678)
+Share of net income of associate accounted for using the equity method   5   -   16,368
+Profit before income tax   5,277,290   2,856,748
+Income tax expense   34   (1,861,023)   (1,125,657)
+Profit for the year   3,416,267   1,731,091
+Other comprehensive income:
+Items that will not be reclassified subsequently to profit or loss
+Remeasurements of employment benefit obligations - net of tax   (47,563)   (197,147)
+Total comprehensive income for the year   3,368,704   1,533,944
+Basic and diluted earnings per share   35   Rs. 24.86   Rs. 12.60
+The annexed notes 1 to 48 form an integral part of these financial statements.
+   Muhammad Rehan   Omer Ashraf   Aamer Mahmud Malik
+   Chief Financial Officer   Chief Executive   Director
+   ATTOCK CEMENT PAKISTAN LIMITED   81
+

@@ -1,0 +1,694 @@
+Label: N08-020
+Company: Ghani Value Glass Limited
+Report year (YEAR): 2026
+
+CONTENTS
+
+ Corporate Information 2
+
+ Vision and Mission 3
+
+ Chairman’s Review 4
+
+ Directors' Report 5
+
+ Key Operating Data and Financial Ratios 10
+
+ Statement of Compliance 11
+
+ Review Report 13
+
+ Auditors’ Report to the Members 14
+
+ Statement of Financial Position 17
+
+ Statement of Profit or Loss 18
+
+ Statement of Comprehensive Income 19
+
+ Statement of Changes in Equity 20
+
+ Statement of Cash Flows 21
+
+ Notes to the Financial Statements 22
+
+ Notice of Annual General Meeting 52
+
+ Pattern of Shareholding 54
+
+ Directors’ Report (Urdu) 59
+
+ Chairman’s Review (Urdu) 60
+
+ Form of Proxy 61
+
+
+
+ 01 ANNUAL REPORT 2026
+----
+STATEMENT OF FINANCIAL POSITION
+AS AT JUNE 30, 2026
+
+ 2026 2025
+ Note Rupees Rupees
+ASSETS
+ NON CURRENT ASSETS
+ Property, plant and equipment 8 3,027,555,602 3,093,921,761
+ Intangible assets 9 12,393,457 11,528,372
+ Long term advances and deposits 10 78,578,694 12,297,457
+ 3,118,527,753 3,117,747,590
+ CURRENT ASSETS
+ Stores, spares and loose tools 11 513,065,899 475,607,069
+ Stock in trade 12 1,534,309,951 1,387,718,656
+ Trade receivables 13 1,035,291,254 817,728,583
+ Advances and other receivables 14 257,046,920 245,650,009
+ Tax refunds due from the Government 15 227,085,957 277,824,070
+ Contract asset 16 40,892,400 -
+ Cash and bank balances 17 265,037,831 60,540,748
+ 3,872,730,212 3,265,069,135
+ Assets held for sale 18 - 187,603,851
+TOTAL ASSETS 6,991,257,965 6,570,420,576
+EQUITY AND LIABILITIES
+ SHARE CAPITAL AND RESERVES
+ Authorized share capital 150,000,000 (2025:150,000,000)
+ shares of Rs. 10 each 1,500,000,000 1,500,000,000
+ Issued, subscribed and paid up capital 19 1,499,421,750 1,499,421,750
+ Revenue reserves
+ Unappropriated profits 2,797,543,214 1,961,894,686
+ General reserve 3,680,000 3,680,000
+ 2,801,223,214 1,965,574,686
+ Capital reserves
+ Share premium 171,854,674 171,854,674
+ Revaluation surplus on freehold land 20 691,544,706 691,544,706
+ Merger reserve 87,059,680 87,059,680
+ 950,459,060 950,459,060
+ 5,251,104,024 4,415,455,496
+ NON CURRENT LIABILITY
+ Deferred taxation 21 237,174,450 178,916,162
+ CURRENT LIABILITIES
+ Trade and other payables 22 1,163,390,108 1,764,856,173
+ Contract liabilities 23 332,436,514 204,476,565
+ Unclaimed dividend 7,152,869 6,716,180
+ 1,502,979,491 1,976,048,918
+TOTAL EQUITY AND LIABILITIES 6,991,257,965 6,570,420,576
+
+CONTINGENCIES AND COMMITMENTS 24
+
+The annexed notes from 1 to 46 form an integral part of these financial statements.
+
+
+
+
+_______________________ ____________________ _____________________________
+ CHIEF EXECUTIVE DIRECTOR CHIEF FINANCIAL OFFICER
+
+
+
+
+ 17 ANNUAL REPORT 2026
+----
+11.1 Stores and spares also include items which may result in capital expenditure but are not distinguishable at the time of
+ purchase. However, the stores and spares consumption resulting in capital expenditure are capitalized in cost of respective
+ assets.
+ 2026 2025
+12 STOCK IN TRADE Note Rupees Rupees
+ Raw materials 936,092,443 960,966,424
+ Finished goods 598,217,508 426,752,232
+ 1,534,309,951 1,387,718,656
+13 TRADE RECEIVABLES
+ Local:
+ Secured 37,635,683 55,778,688
+ Unsecured - Considered goods
+ Related party 13.1 168,387,621 138,853,140
+ Others 941,107,989 793,363,496
+ 13.2 1,147,131,293 987,995,324
+ Less: Allowance for expected credit losses 13.3 (111,840,039) (170,266,741)
+ 1,035,291,254 817,728,583
+13.1 This includes due from associated companies:
+ Ghani Glass Limited 165,741,049 137,167,614
+ Ghani Ceramics Limited 998,483 839,086
+ Ghani Metal and Rubber Industries (Private) Limited 846,440 846,440
+ Ghani Foundation 801,649 -
+ 168,387,621 138,853,140
+13.1.1 Maximum aggregate amount due from Ghani Glass Limited,Ghani Ceramics Limited and Ghani Metal, Rubber Industries
+ (Private) Limited and Ghani foundation at the end of any month in the year was Rs. 165.741 million (2025: Rs. 137.168), Rs.
+ 0.998 million (2025: Rs. 0.839 million), Rs. 0.846 million (2025: Rs.0.846 million) and Rs. 0.801 million (2025: Nil) respectively.
+13.2 Age analysis of these trade receivables and information about the credit exposures are disclosed in Note 37.1.1.
+13.3 Set out below is the movement of the allowance for expected credit loss of trade receivables:
+ Opening balance 170,266,741 119,273,526
+ Allowance for expected credit loss 47,139,122 50,993,215
+ Balance written off (105,565,824) -
+ Closing balance 111,840,039 170,266,741
+
+ 2026 2025
+14 ADVANCES AND OTHER RECEIVABLES Note Rupees Rupees
+
+ Unsecured
+ Considered good
+ Advances to suppliers 14.1 243,162,950 235,529,070
+ Advances to employees:
+ - against salaries 14.2 6,963,151 8,938,109
+ - against expenses 14.3 6,141,543 441,913
+ Profit accrued on savings accounts 779,276 740,917
+ 257,046,920 245,650,009
+14.1 This includes advance paid to related parties as under:
+ Ahmad Brothers Materials Limited 14.1.1 - 9,201,211
+14.1.1 Maximum aggregate amount due from Ahmad Brothers Materials Limited at the end of any month in the year was Rs. 9.201
+ million (2025: Rs. 9.201 million).
+14.2 These advances are deducted from employees' salaries and are interest free.
+14.3 These advances are provided for general purposes in accordance with the terms of their employment, which is not past due.
+ These advances are unsecured, interest free and payable on demand. This includes advances provided to employees to meet
+ business expenses and are settled as and when the expenses are incurred. These advances do not carry any interest or mark-
+ up.
+15 TAX REFUNDS DUE FROM GOVERNMENT
+ Income tax refundable 15.1 219,338,567 222,040,847
+ Sales tax - Net 15.2 7,747,390 55,783,223
+ 227,085,957 277,824,070
+15.1 This represents the amount of advance income tax recoverable from tax authorities net of current year's provision for taxation
+ amounting to Rs. 584.258 million (2025: Rs. 363.700 million).
+15.2 This amount includes net of sales tax payable amounting to Rs. 34.390 million relating to an asset held for sale that was
+ disposed of during the year.
+
+ 34 ANNUAL REPORT 2026
+----
+2026 2025
+ Note Rupees Rupees
+16 CONTRACT ASSET
+ Contract asset 16.1 51,443,543 -
+ Less: Allowance for expected credit losses 16.3 (10,551,143) -
+ 40,892,400 -
+16.1 Movement in this head is as follows:
+ Opening balance as at July 01, - -
+ Addition 51,443,543 -
+ Receivable recognized - -
+ Closing balance as at June 30, 51,443,543 -
+
+ 16.2 Contract asset represents the Company's right to consideration for work completed but not billed as at the reporting date,
+ recognized as per the requirements of IFRS-15 "Revenue from Contracts with Customers". The contract assets are transferred
+ to trade debts when the rights become unconditional. This usually occurs when the Company invoices the customers.
+
+ 16.3 Set out below is the movement of the allowance for expected credit loss of trade receivables:
+ 2026 2025
+ Note Rupees Rupees
+ Opening balance - -
+ Allowance for expected credit loss 10,551,143 -
+ Closing balance 10,551,143 -
+ 17 CASH AND BANK BALANCES
+ Balances with banks in:
+ Current accounts - shariah 51,743,528 21,585,488
+ Saving accounts - shariah 17.1 211,865,675 38,816,615
+ 263,609,203 60,402,103
+ Cash in hand 1,428,628 138,645
+ 265,037,831 60,540,748
+ 17.1 Rate of profit on savings accounts ranges from 9.5 % to 9.7 % (2025: 7.5 % to 9.5 %) per annum.
+
+ 18 ASSETS HELD FOR SALE
+ Transferred from operating fixed assets 18.1 - 187,603,851
+
+ 18.1 This represented a High Fuel Operating (HFO) generator located at 31-KM Sheikhupura Road, Nankana Sahib, which was
+ classified as held for sale in the prior year following management's decision to dispose of the asset. The management of the
+ Company has determined that the fair value less cost to sell of these items is not lower than their carrying amounts as at
+ the date of statement of financial position. Accordingly, no impairment loss has been recognized in statement of profit or loss.
+ During the current year, the asset has been disposed of to a related party, Ghani Glass Limited, at its NBV.
+
+ 19 SHARE CAPITAL 2026 2025
+ Rupees Rupees
+ 19.1 Authorized share capital
+ 2026 2025
+ No. of Shares
+ Ordinary shares of Rs. 10 each
+ 150,000,000 150,000,000 1,500,000,000 1,500,000,000
+ 19.2 Issued, subscribed and paid-up share capital
+ 2026 2025
+ No. of Shares
+ Ordinary shares of Rs. 10 each fully paid
+ 57,799,273 57,799,273 in cash 577,992,730 577,992,730
+ Ordinary shares of Rs. 10 each fully paid
+ 85,732,806 85,732,806 in bonus 857,328,060 857,328,060
+ Shares issued pursuant to merger at the
+ rate Rs. 10 per share
+ 6,410,096 6,410,096 64,100,960 64,100,960
+ 149,942,175 149,942,175 1,499,421,750 1,499,421,750
+
+ 19.2.1 The Company has only one class of shares which carry no right to fixed income.
+ 19.2.2 The holders of voting ordinary shares are entitled to receive dividends as declared (if any), and are entitled to one vote per
+ share at meetings of members of the Company.
+ 19.2.3 There is no movement in share capital accordingly reconciliation has not been prepared.
+ 19.2.4 There is no shareholder agreement for voting rights, Board’s election, rights of first refusal and block voting.
+
+ 35 ANNUAL REPORT 2026
+----
+2026 2025
+ Note Rupees Rupees
+20 SURPLUS ON REVALUATION ON FREEHOLD LAND
+ Opening balance 691,544,706 691,544,706
+ Surplus arising on revaluation 20.1 - -
+ Closing balance 691,544,706 691,544,706
+
+20.1 The surplus on revaluation on freehold land is not available for distribution to the shareholders in accordance with section 241
+ of the Companies Act, 2017.
+
+21 DEFERRED TAX LIABILITY
+ The net (assets) / liability for deferred taxation comprises temporary
+ differences relating to:
+
+ Accelerated tax depreciation 282,459,187 245,320,191
+ Allowance for expected credit loss (45,284,737) (66,404,029)
+ 21.1 237,174,450 178,916,162
+21.1 Reconciliation of deferred tax liabilities - Net
+ Opening balance as at July 01, 178,916,162 191,881,217
+ Recognized in statement of profit or loss 58,258,288 (12,965,055)
+ Recognized in statement of other comprehensive income
+ - -
+ Closing balance as at June 30, 237,174,450 178,916,162
+22 TRADE AND OTHER PAYABLES
+ Trade payables 22.1 612,635,430 1,242,201,077
+ Security deposits - dealers 22.2 55,778,688 55,778,688
+ Accrued liabilities 22.3 280,491,540 276,922,606
+ Payable to Employees’ Provident Fund 22.4 7,477,964 6,040,978
+ Workers' Welfare Fund 22.5 33,660,187 27,379,582
+ Workers' Profit Participation Fund 22.6 103,801,215 104,357,437
+ Withholding tax payable 24,377,145 24,509,359
+ Advances from employees' against vehicle 45,167,939 27,666,446
+ 1,163,390,108 1,764,856,173
+22.1 This includes payable to related parties:
+
+ Ghani Glass Limited 305,171,179 872,784,650
+
+22.1.1 Maximum aggregate amount due to Ghani Glass Limited at the end of any month in the year was Rs. 305.171 million (2025:
+ Rs. 872.785 million)
+
+22.2 This amount represents security deposits received from dealers as security against the credit allowed and are repayable on
+ demand. The Company has the right to use these deposits as per agreements with the dealers and the deposits carry no
+ interest. All the funds have been utilized for the purpose of the business. The Company has netting off arrangement in respect
+ of these deposits and in case of default, such deposits will be adjusted against the balance receivable from such customers.
+ This amount has not been held in a separate bank account.
+22.3 These include an amount of Rs. 25.550 million (2025: Rs. 16.525 million) payable to the Directors of the Company in respect
+ of reimbursement of expenses.
+
+22.4 The Company has contributory provident fund scheme for benefit of all its permanent employees under the title of "Ghani
+ Value Glass - Employees Provident Fund". The Fund is maintained by the Trustees and all decisions regarding investments
+ and distribution of income etc. are made by the Trustees independent of the Company.
+ The Trustees have intimated that the size of the Fund at year end was Rs. 136.269 million (2025: Rs. 145.514 million).
+
+ As intimated by the Trustees, the cost of the investments made at year end was Rs. 127.233 million (2025: Rs. 137.943
+ million) which is equal to 93.37% (2025: 94.80%) of the total fund size. The fair value of the investments was Rs. 128.291
+ million (2025: Rs. 138.997 million) at that date. The category wise break up of investment as per section 218 of the
+ Companies Act, 2017 is given below:
+ 2026 2025
+ Note Rupees Rupees
+ Unaudited Audited
+ Break up of fair value of investments out of provident fund is as follows:
+ Investment in listed equity securities 12,243,292 12,294,018
+ Bank balance 114,990,386 125,649,958
+ 127,233,678 137,943,976
+ According to the Trustees, investments out of provident fund have been made in accordance with the provisions of section
+ 218 of Companies Act, 2017 and the rules made thereunder.
+ These figures are based on the audited financial statements of the employees' provident fund.
+ 36 ANNUAL REPORT 2026
+----
+2026 2025
+ Note Rupees Rupees
+22.5 Workers' Welfare Fund Unaudited Audited
+
+ Opening balance 27,379,582 20,984,879
+ Charge for the year 29 33,660,187 31,147,114
+ Payments made during the year (27,379,582) (24,752,411)
+ Closing balance 33,660,187 27,379,582
+22.6 Workers' Profit Participation Fund
+ Opening balance 104,357,437 95,756,319
+ Charge for the year 29 88,579,440 77,867,786
+ Payments made during the year (89,135,662) (69,266,668)
+ Closing balance 103,801,215 104,357,437
+
+ 2026 2025
+ Note Rupees Rupees
+23 CONTRACT LIABILITIES
+ Opening balance as at July 01, 204,476,565 243,388,144
+ Advance received 284,997,983 135,407,453
+ Income recognized (157,038,034) (174,319,032)
+ Closing balance as at June 30, 332,436,514 204,476,565
+
+23.1 These represent advances from dealers against which the Company has performance obligation to provide goods and
+ services in future. The above performance obligations are expected to be recognized within one year.
+23.2 Revenue recognized in the reporting period that was included in the contract liabilities balance at the beginning of the period
+ amounts to Rs. 157.038 million (2025: Rs. 174.319 million).
+24 CONTINGENCIES AND COMMITMENTS
+24.1 Contingencies
+
+24.1.1 The Commissioner Inland Revenue (CIR), Zone-V, Large Taxpayers' Office (LTO), Lahore, issued a notice dated November 26,
+ 2015, intimating the Company regarding its selection for audit under Section 214C of the Income Tax Ordinance, 2001.
+ Subsequently, the Deputy Commissioner Inland Revenue (DCIR) issued an audit report followed by a show-cause notice
+ dated December 8, 2020, under Section 122(9) of the Ordinance.
+ The Company challenged the audit proceedings before the Honorable Lahore High Court (LHC) through a writ petition. The
+ LHC dismissed the petition vide order dated November 29, 2023. Being aggrieved, the Company filed an Intra Court Appeal
+ (ICA No. 2735/2023), which is pending adjudication.
+ Concurrently, the DCIR proceeded with the assessment and, after issuing a fresh show-cause notice dated May 21, 2024,
+ passed an order under Section 122(1) of the Ordinance on June 23, 2025, creating an income tax demand of Rs. 118.818
+ million. The Company has filed an appeal against this order before the Commissioner Inland Revenue (Appeals-V) [CIR(A)],
+ which is currently pending adjudication.
+24.1.2 The Deputy Commissioner Inland Revenue (DCIR), through orders dated April 14, 2025 and June 20, 2025, for the quarters
+ ended March 2025 and June 2025 respectively, has raised tax demands of Rs. 176.599 million and Rs. 147.471 million under
+ Section 147 of the Income Tax Ordinance, 2001, read with Section 205, for Tax Year 2025. The Company, being aggrieved by
+ these orders, has preferred legal remedies. An appeal against the demand of Rs. 176.599 million has been filed before the
+ Appellate Tribunal Inland Revenue(ATIR), whereas a revision application against the demand of Rs. 147.471 million has been
+ submitted before the Commissioner Inland Revenue (CIR). Both matters are currently pending adjudication.
+
+24.1.3 The Deputy Commissioner Inland Revenue (the "DCIR") issued notice dated January 12, 2023 under Section 4C of the
+ Ordinance requiring the Company to pay Super Tax amounting to Rs. 39.9 million. The Company made due compliance of
+ the above referred notice; however, the DCIR concluded the proceedings and issued the Order under Section 4C of the
+ Ordinance dated January 31, 2023 while creating the demand of Rs. 39.9 million. The Company filed an appeal against the
+ said Order before the CIR (A), who vide Order dated August 23, 2023, disposed of the appeal while confirming the Order
+ passed by the DCIR. Being aggrieved with the decision of CIR(A), the Company preferred an appeal before the ATIR against
+ the order of the CIR (A) which is pending adjudication. The Company expects a favorable outcome of the matter, hence, no
+ provision has been recorded in this regard.
+24.1.4 The Deputy Commissioner Inland Revenue (the "DCIR") issued a notice bearing barcode No. 100000246038974 dated July
+ 12, 2025 under section 160 of the Ordinance, requiring the Company to furnish an explanation regarding the alleged failure to
+ deposit withholding taxes within the prescribed time under section 160 of the Ordinance. Consequently, a default surcharge
+ amounting to Rs. 1.24 million has been charged under section 205 of the Ordinance. The Company has made due
+ compliance with the said notice. However, no order has been issued by the DCIR till date. The Company expects a favorable
+ outcome of the matter, hence, no provision has been recorded in this regard.
+
+
+
+
+ 37 ANNUAL REPORT 2026
+----
+2026 2025
+ Note Rupees Rupees
+28.2 Donations
+ Party wise breakup of donation paid during the year is as follows:
+ Ghani Foundation Trust 174,905,118 152,545,468
+
+28.2.1 The Directors of the Company who have interest in Ghani Foundation Trust (donee) are following:
+ Name of director Interest in donee Name and address of donee
+
+ Mr. Imtiaz Ahmad Khan Director
+ Mr. Anwaar Ahmad Khan Director
+ Ghani Foundation Trust, 40-L,
+ Mr. Aftab Ahmad Khan Director
+ Extension. Model Town, Lahore, Punjab.
+ Mr. Jubair Ghani Director
+ Mr. Ibrahim Ghani Director
+
+28.3 Auditors' remuneration
+ Audit fee 2,145,000 1,950,000
+ Review of half yearly financial statements 539,000 490,000
+ Certification fee 616,000 560,000
+ Out of pocket expense 330,000 250,000
+ 3,630,000 3,250,000
+29 OTHER EXPENSE
+ Workers' Profit Participation Fund (WPPF) 22.6 88,579,440 77,867,786
+ Workers' Welfare Fund (WWF) 22.5 33,660,187 31,147,114
+ Exchange loss - net - 9,040,304
+ 122,239,627 118,055,204
+30 OTHER INCOME
+
+ Profit on saving account - shariah 14,501,846 11,303,734
+ Scrap sales 85,905,577 95,281,169
+ Reimbursement of shared expenses 30.1 51,512,042 63,581,734
+ Other income 30.2 87,566,458 8,153,879
+ Gain on sale of asset 508,433 -
+ Exchange gain - net 19,422,306 -
+ 259,416,662 178,320,516
+
+30.1 This represents amount agreed by Ghani Glass Limited, a related party, for the use of warehouse space at the agreed terms
+ and conditions.
+30.2 Other income includes income amounting to Rs. 51.491 million recognized during the year in respect of sale of services
+ provided to the Pakistan Cricket Board (PCB), comprising the supply, fabrication and installation of tempered glass.
+31 LEVY
+ Levy 31.1 - -
+
+31.1 This represents final tax paid under section 154 (1) of Income Tax Ordinance, 2001("the Ordinance"), representing levy in terms
+ of requirements of IFRIC 21/IAS 37. 2026 2025
+ Note Rupees Rupees
+ 31.2 Current tax liability for the year as per the Ordinance 605,500,191 376,665,492
+ Portion of current tax liability as per tax laws,
+ representing income tax under IAS 12 (605,500,191) (376,665,492)
+ Portion of current tax computed as per tax
+ laws, representing levy in terms of - -
+
+ Difference - -
+ 32 TAXATION
+ Current tax
+ Current year 587,254,802 362,904,883
+ Prior year 32.4 (2,996,580) 13,760,609
+ Prior year super tax 32.2 21,241,969 -
+ 605,500,191 376,665,492
+ Deferred tax
+ Relating to the origination of temporary differences 21.1 58,258,288 (12,965,055)
+ 663,758,479 363,700,437
+
+
+ 41 ANNUAL REPORT 2026
+----
+2026 2025
+ Rupees Rupees
+
+34.1 Significant related party transactions entered into by the Company during the year are as follows:
+
+ Name of the related party Nature and description of related party
+ transactions
+
+
+ Ghani Glass Limited Purchase of raw materials 2,624,780,565 2,480,721,100
+ Cullet sales (101,368,582) (95,281,169)
+ Sale of store items (3,454,112) (14,923,380)
+ Sale of genset generator held for sale (187,603,851) -
+ Sale of laminated, mirror and tempered glass - (80,898,068)
+ Sale of reflective glass (143,609,866) -
+ Reimbursement of shared expense (50,230,484) (91,891,722)
+ Shared expense 22,885,607 18,592,751
+ Ghani Foundation Trust Donation ` 174,905,118 152,545,468
+ Ghani Ceramics Limited Sale of Tempering Glass 159,398 839,086
+ Ghani Metal and Rubber Industries
+ (Private) Limited Sale of Tempering Glass - 846,440
+ Staff retirement benefit Contribution during the year 86,616,236 71,418,400
+ Directors and their spouses Expense incurred on behalf of 21,000,000 21,000,000
+ the Company
+
+34.1.2 Outstanding balances of related parties are disclosed in their respective notes.
+
+35 REMUNERATION OF CHIEF EXECUTIVE, DIRECTORS AND EXECUTIVES
+
+ The aggregate amount charged in the financial statements for the year for remuneration, including all benefits, to the Chief
+ Executive, Directors and Executives of the Company are as follows:
+
+ 2026 2025 2026 2025 2026 2025
+
+ Chief Executive Directors Executives
+
+ --------------------------------------------------------------Rupees-----------------------------------------------------------
+
+ Managerial remuneration - - 191,628,288 138,003,516 104,284,296 93,610,980
+ Staff retirement benefits - - 15,969,024 11,500,293 8,690,358 7,800,915
+ Reimbursements 7,000,000 7,000,000 14,000,000 14,000,000 - -
+ Bonus - - 19,162,829 13,800,352 22,543,401 9,361,099
+ 7,000,000 7,000,000 240,760,141 177,304,161 135,518,055 110,772,994
+
+ Number of persons 1 1 3 3 10 10
+
+a) Chief Executive, Directors and Executives have been provided with Company's maintained vehicles.
+
+b) No remuneration has been paid to Non-Executive Directors.
+
+c) There are no transactions with key management personnel other than under the terms of employment or otherwise disclosed
+ elsewhere in these financial statements.
+
+
+
+
+ 43 ANNUAL REPORT 2026
+----
+2026 2025
+40 PLANT CAPACITY AND PRODUCTION
+ Mirror glass
+ Production capacity in square meter 8,557,910 8,557,910
+ Actual production in square meter 2,435,104 1,650,087
+ Utilization of production capacity 28% 19%
+ Tempered Glass
+ Production capacity in square meter 500,000 500,000
+ Actual production in square meter 453,996 439,868
+ Utilization of production capacity 91% 88%
+ Appliances
+
+ Production capacity in square meter 1,102,571 -
+
+ Actual production in square meter 605,668 -
+
+ Utilization of production capacity 54.9% -
+ Automotive
+ Production capacity in number of units 25,000 25,000
+ Actual production in number of units 62 43
+ Utilization of production capacity 0.2% 0.2%
+
+40.1 Under utilization in production capacity is due to low demand in the market.
+ 2026 2025
+ Number Number
+41 NUMBER OF EMPLOYEES
+ Number of employees at June 30,
+ Permanent
+ Head office 75 73
+ Factory 628 572
+ Average number of employees during the year
+ Permanent
+ Head office 74 72
+ Factory 600 554
+
+42 SHARIAH DISCLOSURE UNDER CLAUSE VII OF PART I OF SCHEDULE IV OF THE COMPANIES ACT, 2017
+ Following information has been disclosed with the reference to disclosure requirements of fourth schedule of the Companies
+ Act, 2017 relating to all shares Islamic Index:
+ Description 2026 2025
+ Note Rupees Rupees
+42.1 Disclosures required in relation to the Statement of Financial Position – Asset Side
+ Long-term and short-term Shariah compliant Investments Not applicable Not applicable
+ Shariah-compliant bank deposits, bank balances, and TDRs 17 263,609,203 60,402,103
+42.2 Disclosures required in relation to the Statement of Financial Position – Liability Side
+ Financing (long–term, short–term, or lease financing) obtained as per Islamic mode Not applicable Not applicable
+ Interest or mark-up accrued on any conventional loan or advance Not applicable Not applicable
+42.3 Disclosures Required in relation to the Statement of Comprehensive Income
+
+ Revenue earned from a Shariah-compliant business segment 25 6,971,882,805 6,062,241,273
+ Break-up of late payments or liquidated damages Not applicable Not applicable
+ Gain or loss or dividend earned on Shariah compliant investments or Not applicable Not applicable
+ share of profit from Shariah-compliant associates;
+ Profit earned from Shariah-compliant bank deposits, bank balances, 30 14,501,846 11,303,734
+ or TDRs
+ Exchange gain/ (loss) earned from actual currency 30 19,422,306 (9,040,304)
+ Exchange gains earned using conventional derivative financial instruments Not applicable Not applicable
+ Profit paid on Islamic mode of financing Not applicable Not applicable
+ Total Interest earned on any conventional loan or advance Not applicable Not applicable
+
+ 50 ANNUAL REPORT 2026
+----
+PATTERN OF SHAREHOLDING
+ OF SHARES HELD BY THE SHAREHOLDERS
+ OF GHANI VALUE GLASS LIMITED AS AT JUNE 30, 2026
+ ------Shareholdings------
+2.2 No. of Shareholders From To Total Shares Held
+ 571 1 100 14,315
+ 1,113 101 500 253,067
+ 255 501 1,000 186,950
+ 439 1,001 5,000 989,326
+ 93 5,001 10,000 694,717
+ 41 10,001 15,000 519,184
+ 25 15,001 20,000 423,169
+ 10 20,001 25,000 234,970
+ 9 25,001 30,000 250,533
+ 8 30,001 35,000 262,470
+ 5 35,001 40,000 191,395
+ 2 40,001 45,000 89,396
+ 5 45,001 50,000 242,188
+ 6 50,001 55,000 311,118
+ 3 55,001 60,000 177,042
+ 2 60,001 65,000 123,742
+ 3 65,001 70,000 205,708
+ 2 85,001 90,000 175,349
+ 1 90,001 95,000 94,801
+ 2 95,001 100,000 197,859
+ 2 100,001 105,000 204,131
+ 1 115,001 120,000 117,272
+ 2 125,001 130,000 252,714
+ 2 130,001 135,000 263,884
+ 1 135,001 140,000 138,444
+ 2 140,001 145,000 283,869
+ 1 160,001 165,000 162,876
+ 1 200,001 205,000 200,350
+ 1 205,001 210,000 208,984
+ 1 215,001 220,000 215,545
+ 1 220,001 225,000 225,000
+ 1 230,001 235,000 233,005
+ 1 275,001 280,000 275,159
+ 1 290,001 295,000 290,850
+ 1 325,001 330,000 329,725
+ 1 350,001 355,000 354,621
+ 1 395,001 400,000 400,000
+ 2 595,001 600,000 1,199,096
+ 1 600,001 605,000 600,673
+ 1 865,001 870,000 867,450
+ 1 880,001 885,000 880,693
+ 1 895,001 900,000 900,000
+ 1 1,095,001 1,100,000 1,100,000
+ 1 1,410,001 1,415,000 1,412,000
+ 1 2,460,001 2,465,000 2,464,244
+ 1 2,995,001 3,000,000 3,000,000
+ 1 3,600,001 3,605,000 3,604,788
+ 1 5,070,001 5,075,000 5,070,097
+ 1 3,970,001 3,975,000 3,974,174
+ 1 4,630,001 4,635,000 4,633,542
+ 1 4,640,001 4,645,000 4,642,489
+ 1 4,805,001 4,810,000 4,807,298
+ 1 4,815,001 4,820,000 4,816,677
+ 1 4,820,001 4,825,000 4,820,284
+ 1 21,770,001 21,775,000 21,771,867
+ 1 30,910,001 30,915,000 30,914,242
+ 1 38,665,001 38,670,000 38,668,833
+ 2,637 149,942,175
+2.3 Categories of Shareholders Shares Held Percentage
+2.3.1 Directors, Chief Executive Officer, and their spouse and minor children 115,898,607 77.2955%
+2.3.2 Associated Companies, Undertakings and Related Parties. (Parent Company) 0 0.0000%
+2.3.3 NIT and ICP 2,701 0.0018%
+2.3.4 Banks, Development Financial Institutions, Non Banking Financial Institutions. 116 0.0001%
+2.3.5 Insurance Companies 0 0.0000%
+2.3.6 Modarabas and Mutual Funds 0 0.0000%
+2.3.7 Shareholders holding 10% or more 92,018,857 61.3696%
+2.3.8 General Public
+ a. Local 28,320,540 18.8876%
+ b. Foreign 42 0.0000%
+2.3.9 Others (to be specified)
+- Joint Stock Companies 2,552,288 1.7022%
+- Others 3,167,881 2.1127%
+
+
+ 54 ANNUAL REPORT 2026
+----
+PATTERN OF SHAREHOLDING
+AS ON JUNE 30, 2026
+
+
+Sr. No. Name No. of Shares Held Percentage
+
+Associated Companies, Undertakings and Related Parties (Name Wise Detail): - -
+
+Mutual Funds (Name Wise Detail) - -
+
+Directors and their Spouse and Minor Children (Name Wise Detail):
+ 1 MR. IMTIAZ AHMED KHAN 30,941,051 20.6353
+ 2 MR. OBAID GHANI 4,643,135 3.0966
+ 3 MR. ANWAAR AHMAD KHAN 21,804,848 14.5422
+ 4 MR. AFTAB AHMED KHAN 39,272,958 26.1921
+ 5 MR. IBRAHIM GHANI 101,297 0.0676
+ 6 MR. JUBAIR GHANI 4,816,769 3.2124
+ 7 MR. AWAIS MEHMOOD 647 0.0004
+ 8 MR. UMAIR GHANI 4,816,824 3.2125
+ 9 MRS. MARYAM JUNAID 3,276 0.0022
+ 10 MR. MUHAMMAD MUSHTAQ 1,310 0.0009
+ 11 MR. TAHIR GHAFOOR KHAN 1,163 0.0008
+ 12 MR. MUHAMMAD AYUB 1,368 0.0009
+ 13 MRS. ROBINA IMTIAZ W/O IMTIAZ AHMAD KHAN (CDC) 87 0.0001
+ 14 MRS. AYESHA AFTAB W/O AFTAB AHMED KHAN 867,760 0.5787
+ 15 MRS. REEMA ANWAAR W/O ANWAAR AHMAD KHAN 3,974,321 2.6506
+ 16 MR. JUNAID GHANI H/O MARYAM JUNAID 4,642,694 3.0963
+ 17 MRS. JAVERIA OBAID W/O OBAID GHANI 8,952 0.0060
+ 18 MRS. MUSFIRA JUBAIR W/O JUBAIR GHANI 147 0.0001
+
+Executives: - -
+
+Public Sector Companies & Corporations: - -
+
+Banks, Development Finance Institutions, Non Banking Finance 116 0.0001
+Companies, Insurance Companies, Takaful, Modarabas and Pension Funds:
+
+Shareholders holding five percent or more voting interest in the listed Company (Name Wise)
+
+ 1 MR. IMTIAZ AHMED KHAN 30,941,051 20.6353
+ 2 MR. ANWAAR AHMAD KHAN 21,804,848 14.5422
+ 3 MR. AFTAB AHMED KHAN 39,272,958 26.1921
+
+Trading in the shares of the Company carried out by its Directors, Executives and Nil
+their spouses and minor children:
+
+
+
+
+ 55 ANNUAL REPORT 2026

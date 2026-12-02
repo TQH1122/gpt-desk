@@ -1,0 +1,14 @@
+These are 36 filings US companies made with the SEC (results releases, shareholder letters, statements to investors),
+each in its own file named by its label (like M03-007). Read each file yourself, with your own eyes on the text: never write
+or run code, and never search the web. Use only what is printed in that file, and never mix companies.
+
+For each file, list what management said that a long term investor must know (at most 8, most important first): guidance
+(figures given for a coming period), the outlook, what drove the results, promises or plans with a time, money back to owners
+(dividends, buybacks) or borrowing, and risks they named. Skip boilerplate (forward looking statement warnings, definitions of
+measures, conference call details).
+Each item: "kind" one of guidance|outlook|driver|promise|capital|risk; "what" one plain sentence in your own words, at most 35 words, keeping any number exactly as
+printed; "quote" the exact sentence from the text that states it, copied word for word.
+
+When all are done, give me ONE file to download named answers_m110.json: a JSON object whose keys are the labels and whose
+values are that file's answer, in exactly this shape: {"said": [{"kind": "...", "what": "...", "quote": "..."}]}
+If you must stop part way, give the file for the labels done so far (parts of at most 15 labels), then go on.

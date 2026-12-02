@@ -1,0 +1,685 @@
+Label: N37-012
+Company: Emco Industries Limited
+Report year (YEAR): 2025
+
+These results reflect the challenges faced by your Company in the period under review. A sluggish domestic
+demand for EMCO products on account of a sharp fiscal tightening in public sector spending severely impacted
+your Company's operations. However, your management team continued to aggressively pursue an ongoing
+transformation in EMCO's business strategy, including optimizing production capacity, a focus on exports,
+and product diversification-particularly the introduction of new High Voltage Switchgear offerings, and Metal
+Components and products for the Energy sector. Low demand in the domestic segment resulted in elevated
+finished goods inventory toward the end of the fiscal year. Encouragingly, a significant uptick in demand was
+witnessed in the audit period, which will result in offloading this stock.
+
+The Company's export strategy has yielded positive results, with export sales increasing by 174% compared
+to the previous fiscal year. This upward trajectory is expected to continue in the current year, with the US
+taking the lead as EMCO's largest market this year.
+
+Strategic expansion projects have positioned EMCO to enhance its competitiveness across both domestic
+and international markets. However, the second half of the year saw supply chain disruptions caused by
+rising global logistics costs and delays in transshipments. These issues led to Liquidated Damages (LDs) of
+Rs. 15.87 million, recorded against annual sales as of June 30, 2025. This LD was significantly lower than last
+year. Most of the financial impact from these disruptions has now been absorbed, and further LDs are
+expected to be significantly reduced moving forward.
+
+Persistent inflation and elevated borrowing costs on account of short term financing posed substantial
+challenges. Nevertheless, through prudent management and, by the grace of ALLAH Almighty, your Company
+achieved positive operational and financial outcomes. Import-related constraints prompted decisive action
+to localize components, reducing dependence on imported materials. These initiatives will provide long-
+term benefits, particularly in the face of ongoing PKR currency volatility. Moreover, the export drive is
+expected to mitigate future input cost fluctuations.
+
+Insulator production for the year stood at 3,224 tons, slightly lower than the 3,300 tons produced last year.
+The current rated production capacity is being restructured to accommodate the manufacture of new product
+lines, including Switchgear and Apparatus Insulators for High Voltage Substation applications, and new
+products for the export markets. Due to the significantly larger physical size and kiln processing requirements
+of these products, the overall rated capacity is reduced in this configuration.
+
+Domestic demand for Insulators and Switchgear products was adversely affected by fiscal constraints and
+spending cuts imposed by the interim federal government. However, the current government has signaled
+its commitment to rehabilitating and expanding the country's energy infrastructure, which is evident as new
+tenders were announced towards the end of the period under review. Management anticipates increased
+demand for EMCO's products in the upcoming fiscal year, with current orders already exceeding four months
+of production capacity.
+
+The Company's expansion into High Voltage Disconnect Switches and Instrument Transformers has also
+proven successful, supported by strong market demand.
+
+Direct export sales of your Company reached Rs. 462.79 million during the review period, with significant
+volumes delivered to markets including the United States, UAE, Turkey, Brazil, Taiwan, Egypt, and Colombia.
+With export revenue growing by 174% year-on-year, the management has already secured substantially
+larger export orders currently under execution. Your Company remains committed to expanding its export
+portfolio and expects significant year-on-year growth in this segment.
+
+CODE OF CORPORATE GOVERNANCE
+
+The requirements of the Code of Corporate Governance set out by the Pakistan Stock Exchange in its Listing
+Regulations, relevant for the year ended June 30, 2025, have been adopted by the Company and have been
+duly complied with. A statement to this effect is annexed with the report.
+
+In compliance with the provisions of the Code, the Board members are pleased to place the following
+statement on record:
+
+ The financial statements for the year ended June 30, 2025, present fairly its state of affairs, the results
+ of its operations, cash flow and changes in equity.
+
+ Proper books of accounts have been maintained.
+
+ ANNUAL REPORT 2025 13
+----
+STATEMENT OF FINANCIAL POSITION
+AS AT JUNE 30, 2025
+ 2025 2024
+ Note Rupees Rupees
+
+EQUITY AND LIABILITIES
+
+Share Capital and Reserves
+Authorized share capital
+120,000,000 (2024: 120,000,000) ordinary shares of Rs. 10 each 1,200,000,000 1,200,000,000
+
+Issued, subscribed and paid up capital
+35,000,000 (2024: 35,000,000) ordinary shares of Rs. 10 each 5 350,000,000 350,000,000
+Reserves 6 1,101,473,324 1,022,310,340
+Sponsors' loan 7 115,708,828 115,708,828
+Surplus on revaluation of property, plant and equipment 8 1,744,162,885 1,458,112,397
+
+ 3,311,345,037 2,946,131,565
+
+Non Current Liabilities
+Long term financing 9 464,340,306 550,558,968
+Lease liabilities 10 - 2,850,000
+Post employment benefits 11 189,175,068 163,701,914
+Deferred tax liability 12 252,935,381 277,958,286
+Long term security deposits 4,567,584 4,567,584
+
+ 911,018,339 999,636,752
+
+Current Liabilities
+Trade and other payables 13 442,914,232 514,373,092
+Unclaimed dividends 768,578 768,578
+Accrued finance cost 14 55,041,582 90,446,234
+Short term borrowings 15 1,196,499,836 1,054,965,902
+Current portion of non-current liabilities 16 176,088,051 162,669,833
+
+ 1,871,312,279 1,823,223,639
+
+Contingencies and Commitments 17 - -
+
+Total Equity and Liabilities 6,093,675,655 5,768,991,956
+
+ASSETS
+
+Non Current Assets
+Property, plant and equipment 18 3,192,525,667 2,897,920,987
+Investment properties 19 113,385,532 91,138,800
+Intangible assets 20 3,467,504 3,746,254
+Long term prepayments 21 57,562,935 58,156,456
+Long term loans 22 877,482 1,135,282
+Long term deposits 5,096,916 4,091,616
+
+ 3,372,916,036 3,056,189,395
+
+Current Assets
+Stores, spares and loose tools 23 91,903,355 106,992,488
+Stock in trade 24 1,656,546,020 1,175,579,958
+Trade receivables 25 562,234,255 1,242,405,524
+Advances, deposits, prepayments and other receivables 26 150,786,010 92,631,271
+Income tax refundable from the Government 215,298,095 85,113,389
+Cash and bank balances 27 43,991,884 10,079,931
+
+ 2,720,759,619 2,712,802,561
+
+Total Assets 6,093,675,655 5,768,991,956
+
+The annexed notes from 1 to 48 form an integral part of these financial statements.
+
+
+
+
+ CHIEF EXECUTIVE OFFICER DIRECTOR CHIEF FINANCIAL OFFICER
+
+
+36
+----
+8.1 This represents surplus over book value resulting from the revaluation of freehold land, buildings
+ on freehold land and plant and machinery adjusted by incremental depreciation arising on revaluation
+ of the above-mentioned assets and related deferred tax assets except freehold land which is presented
+ at revalued amount. Latest revaluation was carried out by an independent valuer as on June 30, 2025
+ using current market price / replacement cost methods; wherever applicable for the respective
+ assets, which resulted in further revaluation surplus of Rs. 331.576 million.
+
+8.2 Incremental depreciation charged on revalued property, plant and equipment has been transferred
+ to retained earnings to record realization of surplus to the extent of incremental depreciation.
+ Incremental depreciation represents the difference between depreciation based on revalued carrying
+ amount of the asset and equivalent depreciation based on the original carrying amount of the asset.
+
+8.3 The surplus on revaluation of property, plant and equipment is not available for distribution to
+ shareholders in accordance with Section 241 of the Companies Act, 2017.
+ 2025 2024
+9. LONG TERM FINANCING Note Rupees Rupees
+
+ Banking companies - secured
+ The Bank of Punjab 9.1 117,454,409 156,605,879
+ National Bank of Pakistan 9.2 77,731,248 -
+ Habib Bank Limited 9.3 199,982,102 249,977,628
+ Askari Bank Limited 9.4 137,715,400 172,144,252
+ Saudi Pak Industrial and Agricultural
+ Investment Company Limited 9.5 35,652,179 49,913,047
+ First Habib Modaraba - Diminishing Musharakah 9.6 & 9.9 61,158,316 65,124,486
+
+ 629,693,654 693,765,292
+
+ Loan from related parties - unsecured
+ EMCO Industries Limited Provident Fund
+ - Associated undertaking 9.7 7,951,117 17,129,818
+ Discounting / unwinding of discount 9.8 (1,153,286) (1,961,073)
+
+ 6,797,831 15,168,745
+
+ 636,491,485 708,934,037
+ Less: current portion 16 (172,151,179) (158,375,069)
+
+ 464,340,306 550,558,968
+
+9.1 This represents the utilized portion of a demand finance facility having limit of Rs. 200 million. The
+ facility is sanctioned to finance the import and inland purchase of plant and machinery and carries
+ markup @ 3 months KIBOR plus 2.5%. It is secured by joint pari passu charge amounting to Rs. 156.61
+ million on the present and future fixed assets of the Company. The repayment of loan is structured
+ in 20 quarterly installments commencing from July 2023.
+
+9.2 This represents the utilized portion of a demand finance facility having limit of Rs. 85 million. The
+ facility is sanctioned to finance the import of plant and machinery and carries markup @ 3 months
+ KIBOR + 3%. It is secured by joint pari passu charge amounting to Rs. 103.642 million on the present
+ and future fixed assets of the Company. The loan is repayable in 16 equal quarterly installments
+ commencing from December 2025.
+
+9.3 This represents the utilized portion of a term finance facility having limit of Rs. 250 million. The
+ facility is sanctioned to finance the import of plant and machinery and carries markup @ 3 months
+ KIBOR + 1.5%. This loan is secured by joint pari passu charge of Rs. 266.64 million on fixed assets
+ of the Company. The loan is repayable in 20 equal quarterly installments commencing from September
+ 2024.
+
+
+
+
+56
+----
+9.4 This represents the utilized portion of a term finance facility having limit of Rs. 210 million. The
+ facility is sanctioned to finance the import of plant and machinery and carries markup @ 6 months
+ KIBOR + 2%. This loan is secured by joint pari passu charge of Rs. 183.62 million on present and
+ future fixed assets of the Company. The loan is repayable in 20 equal quarterly installments commencing
+ from July 2024.
+
+9.5 This represents the utilized portion of long term finance for Renewable energy amounting to Rs. 82
+ million. The facility is sanctioned to finance supply and installation of 980-990 KWP Solar Power
+ Plant. It carries markup @ 3 months KIBOR + 2.75% per annum. This loan is secured by joint pari
+ passu charge on fixed assets of the Company. The loan is repayable in 23 quarterly installments
+ commenced from May 2022.
+
+9.6 The Company acquired certain vehicles under the diminishing musharakah financing arrangements
+ for a period of 60 months payable with post dated cheques. The effective rate of the diminishing
+ musharakah financing is 3 months KIBOR + 1.75 to 2% with floor and ceiling rates of 5% to 15%
+ respectively (2024: 13% to 21% respectively).
+
+9.7 This represents loan obtained from EMCO Industries Limited Provident Fund on July 01, 2000. Owing
+ to liquidity issues, this loan has been rescheduled a number of times. Latest rescheduling of the loan
+ was carried out on March 06, 2018 by the Trustees of the fund whereby the Company decided to
+ discontinue contributions to the Provident Fund and to discontinue the charging of markup on loan
+ obtained from the Fund on the basis of the following covenants:
+
+ - Amount of loan to be repaid through monthly installments of Rs. 2.0 million till complete settlement
+ of the loan. This loan is due to mature on July 31, 2027.
+ - The payment will represent the principal repayment and no markup will be charged on the
+ outstanding principal amount.
+ - Employees who are the members of the Fund, would be inducted in a new gratuity scheme of the
+ Company with effect from March 6, 2018.
+
+9.8 In accordance with the requirements of IFRS 9, amortisation and unwinding have been carried out
+ and the relevant difference is charged to profit or loss.
+
+9.9 This includes Shariah compliant borrowings utilized from First Habib Modaraba (Diminishing
+ Musharakah) amounting to Rs. 61.158 million (2024: Rs. 65.124 million).
+ 2025 2024
+10. LEASE LIABILITIES Note Rupees Rupees
+
+ Opening balance 7,144,764 10,139,889
+ Add: Reassessment of lease liability 72,978 -
+ Add: Interest expense 34 1,013,894 1,657,536
+ Less: Payments made (4,294,764) (4,652,661)
+
+ Total liability 3,936,872 7,144,764
+ Less: Current portion 16 (3,936,872) (4,294,764)
+
+ Closing balance - 2,850,000
+
+10.1 Nature of leasing activities
+
+ The Company's leases comprise space taken from a related party (M/s Imperial Electric Company
+ (Private) Limited) for office operations. Periodic rentals are fixed over the lease term. These neither
+ contain any variable lease payments nor any lease incentives. The Company is not committed to any
+ lease not yet commenced as at the reporting date.
+
+
+
+
+ ANNUAL REPORT 2025 57
+----
+Statement of Statement of
+12.3 Analysis of change in deferred tax Financial Position Comorehensive Income
+ 2025 2024 2025 2024
+ Rupees Rupees Rupees Rupees
+ Deferred tax Liability / (Asset)
+ Accelerated tax depreciation
+ and amortisation 92,457,134 83,334,219 9,122,914 34,789,750
+ Revaluation of property,
+ plant and equipment 305,844,175 298,676,604 (13,425,286) (7,925,642)
+ Provision for doubtful debts (21,332,061) (20,886,216) (445,845) (9,698,326)
+ Minimum tax (43,378,796) - (43,378,796) -
+ Provision for obsolete
+ stores and spares (4,201,168) (4,201,168) - (425,398)
+ Provision for obsolete stock (6,507,747) (6,507,747) - (658,956)
+ Provision for staff gratuity (66,211,274) (57,295,670) (8,102,492) (14,259,956)
+ Others (3,734,882) (15,161,736) 11,426,854 5,420,550
+
+ 252,935,381 277,958,286 (44,802,651) 7,242,022
+
+ 2025 2024
+13 TRADE AND OTHER PAYABLES Note Rupees Rupees
+
+ Trade creditors - unsecured 13.1 261,511,191 255,667,177
+ Accrued liabilities 129,943,284 131,358,806
+ Employees retirement benefit funds 7,495,117 1,547,573
+ Contract liabilities for goods - unsecured 13.2 21,752,356 34,441,651
+ Sales tax payable - 33,697,127
+ Withholding tax payable 12,116,879 17,767,199
+ Workers' (profit) participation fund 13.3 2,565,013 24,124,726
+ Workers' welfare fund 13.4 7,530,392 15,768,833
+
+ 442,914,232 514,373,092
+
+13.1 Trade creditors include Rs. 4,479,799 (2024: Rs. 4,179,323) due to related party M/s Imerial Electric
+ Company (Private) Limited.
+
+13.2 Contract liabilities are expected to be satisfied during year ending on June 30, 2026.
+ 2025 2024
+13.3 Workers' (Profit) Participation Fund Note Rupees Rupees
+
+ Opening balance 24,124,726 26,380,968
+ Expense recognised during the year 32 2,565,013 24,124,726
+ Interest on workers' (profit) participation fund 32 4,486,884 2,199,407
+
+ 31,176,623 52,705,101
+ Payments / adjustments made during the year (28,611,610) (28,580,375)
+
+ Closing balance 2,565,013 24,124,726
+
+13.4 Workers' welfare fund
+
+ Opening balance 15,768,833 32,630,211
+ Expense recognised during the year 32 884,967 9,123,408
+
+ 16,653,800 41,753,619
+ Payments made during the year (9,123,408) (25,984,786)
+
+ Closing balance 7,530,392 15,768,833
+
+ ANNUAL REPORT 2025 61
+----
+2025 2024
+14 ACCRUED FINANCE COST Rupees Rupees
+
+ Accrued finance cost on:
+ - Long term financing from banking companies 19,780,211 35,510,490
+ - Long term financing from related parties 6,391,541 8,734,867
+ - Short term borrowings from banking companies 22,760,226 40,415,049
+ - Short term borrowings from related parties 6,109,604 5,785,828
+
+ 55,041,582 90,446,234
+
+ 2025 2024
+15 SHORT TERM BORROWINGS Note Rupees Rupees
+
+ Interest bearing
+ From banking companies - secured:
+ - Running finance, local bills discounting and
+ export and import finances 15.1 1,080,455,691 994,610,943
+ From related parties and directors - unsecured:
+ - Directors and close relatives thereof 15.3 69,997,999 -
+ - ICC (Private) Limited 15.2 6,700,000 20,699,999
+
+ 1,157,153,690 1,015,310,942
+ Interest free
+ From related parties - unsecured:
+ - Directors and close relatives thereof 36,730,454 37,039,268
+ - The Imperial Electric Company (Private) Limited 2,615,692 2,615,692
+
+ 39,346,146 39,654,960
+
+ 1,196,499,836 1,054,965,902
+
+15.1 Terms and conditions of borrowings
+
+ Purpose
+ The Company has obtained short-term running finance, local bill discounting, and export and import
+ finance facilities from various commercial banks under mark-up arrangements amounting to
+ Rs. 1,106.30 million (2024: Rs. 994.610 million) to meet working capital requirements. The unutilized
+ portion of these facilities amounts to Rs. 25.84 million (2024: Rs. 2.34 million).
+
+ Markup
+ Mark-up on short-term borrowings is charged at rates ranging from 1 to 6 months KIBOR plus a
+ spread of up to 2% (2024: 1 to 6 months KIBOR plus spread of up to 2%) per annum, on the balance
+ outstanding.
+
+ Securities
+ These facilities are secured through a first joint pari passu charge and ranking charge on present and
+ future assets including hypothecation of stores, spares, loose tools, stock-in-trade, trade debts,
+ charge on property, plant and equipment of the Company, ranking charge over fixed assets and
+ current assets , lien over export LCs/contracts, personal guarantees of directors, and subordination
+ of sponsors’ loan.
+
+15.2 This borrowing is obtained from an associated company, to meet the working capital requirements
+ of the Company and carries mark-up @ 1 month KIBOR + 2% per annum on the balance outstanding.
+
+15.3 This represents loan obtained to meet the working capital requirements of the Company. The
+ Company has also utilised personal finance line of one of the directors as disclosed in note 40.1 to
+ the financial statements.
+
+
+62
+----
+15.4 Letters of credit and guarantee
+
+ The main facilities for opening letters of credit and guarantees aggregate to Rs. 1463.50 million (2024:
+ Rs. 1277.85 million). The amount utilized as at June 30, 2025, for letters of credit was Rs. 197.42
+ million (2024: Rs. 222.99 million) and for letters of guarantee was Rs. 734.75 million (2024: Rs. 738.59
+ million). The amounts unavailed as at the reporting date amount to Rs. 531.33 million (2024: Rs.
+ 316.27 million). The aggregate facilities for opening letters of credit and letters of guarantee are
+ secured by charge on present and future fixed assets and current assets of the Company, ranking
+ charge on fixed assets and current assets of the Company, lien over import documents, personal
+ guarantees, subordination of sponsors' loan and counter guarantees of the Company.
+ 2025 2024
+16 CURRENT PORTION OF NON-CURRENT LIABILITIES Note Rupees Rupees
+
+ Long term financing 9 172,151,179 158,375,069
+ Lease liabilities 10 3,936,872 4,294,764
+
+ 176,088,051 162,669,833
+
+17 Contingencies and Commitments
+
+ Contingencies
+17.1 The Company has indemnified the Trustees of EMCO Industries Limited Provident Fund and the
+ beneficiaries thereof, from any and all events wherein they or anyone suffers any loss and / or
+ damage for allowing the Company rescheduled time frame to repatriate the borrowed sum into the
+ fund.
+
+17.2 On February 28, 2020, the DCIR passed an order under Section 122(1)/(5) of the Income Tax Ordinance,
+ 2001, amending the assessment under Section 120 and creating a tax liability of Rs. 18,206,669
+ against the Company. The Company appealed, and on November 10, 2021, the Commissioner Inland
+ Revenue (Appeals-I), Lahore, annulled the order, directing the DCIR to issue a fresh assessment after
+ hearing the Company. Following re-assessment proceedings initiated on June 10, 2024, the DCIR
+ passed an order under Section 122(4) on June 30, 2024, reducing the Company’s losses to Rs.
+ 72,363,882. The Company filed an appeal against this order on July 26, 2024, which is currently
+ pending before the Commissioner Inland Revenue (Appeals-I), Lahore. The Company foresees that
+ no adverse outcome against the Company will be raised based on the opinion of external legal
+ advisor; therefore, no provision is recorded in these financial statements.
+
+17.3 The Company was selected for audit via Notice No. 6429 dated February 27, 2013, with information
+ requested on February 28, 2013. A pre-audit meeting was held on March 7, 2013, and an audit team
+ notice was issued on March 26, 2013. The Company sought adjournments and submitted required
+ details by May 27, 2013. A Show Cause Notice (No. 12019) under Section 72B of the STA, 1990, was
+ issued on June 25, 2013, and the Company replied after multiple adjournments. On August 23, 2013,
+ the DCIR passed Order No. 03/2013 under Section 11(2), creating a sales tax demand of Rs. 14,818,720,
+ along with penalty under section 33 and default surcharge under section 34. The Company appealed
+ (Appeal No. 618) on September 24, 2013, but the CIR-A upheld the order on December 16, 2013,
+ under section 45B of the Sales Tax Act, 1990. A second appeal was filed before the ATIR on February
+ 3, 2014, which remains pending. The Company foresees that no adverse outcome against the
+ Company will be raised based on the opinion of external legal advisor; therefore, no provision is
+ recorded in these financial statements.
+
+ Guarantees
+17.4 Bank guarantees amounting to Rs. 734.749 million (June 30, 2024: Rs. 738.587 million) have been
+ issued in favour of the following: 2025 2024
+ Rupees Rupees
+ Sui Northern Gas Pipeline Limited 50,406,000 50,406,000
+ NTDC / DISCOs 684,342,764 688,181,150
+
+ 734,748,764 738,587,150
+
+ ANNUAL REPORT 2025 63
+----
+18.8 Fair value measurements
+
+ Valuation techniques used to derive level 2 fair values Significant Range
+ Unobservable (weighted
+ Description Valuation Technique Inputs average)
+
+ Land Inquiries in the vicinity of land and also information Price per Reasonable fair
+ obtained from the estate dealers of the area. kanal value estimates
+
+ Building Physical inspection and checking of measurements Price per Reasonable fair
+ with the lay-out plan of the buildings provided. sq. ft. value estimates
+ Construction details, covered areas and quality of
+ construction were noted. Conditions of buildings
+ were noted and accordingly depreciated rate of the
+ construction was calculated which was applied to
+ arrive at fair depreciated market value.
+
+ Machinery All machinery and asset items across various sections Year of Reasonable fair
+ of the units have been physically inspected. Market manufacturing value estimates
+ inquiries were also conducted to determine the
+ prevailing replacement values of comparable local
+ and imported machinery. The production unit
+ comprises both local and imported machinery and
+ equipment. Depreciation due to usage has been
+ applied to all assets at 7.5% per annum on a written-
+ down value basis to arrive at their Fair Market Value.
+18.9 The property, plant and equipment of the Company are subject to first and joint pari passu charge
+ as security for certain financing by banks (refer Note to 9 and 15).
+ 2025 2024
+18.10 Right of use assets Note Rupees Rupees
+ Opening balance 6,472,850 9,709,274
+ Add: Additions during the year - -
+ Add: Reassessment during the year 72,978 -
+ Less: Depreciation charge for the year 30 (3,272,917) (3,236,424)
+
+ Closing balance 3,272,911 6,472,850
+
+ Lease Term (Years) 3 Years 3 Years
+
+ Remaining lease term (Years) 2 Years 3 Years
+
+ Right-of-use assets comprise office space taken from a related party for office operations. There are
+ no variable lease payments in the lease contracts. There were no leases with residual value guarantees
+ or leases not yet commenced to which the Company is committed.
+ 2025 2024
+18.11 Capital work in progress Rupees Rupees
+ Opening balance 2,051,502 187,997,134
+ Additions during the year - 151,899,566
+ Transfers during the year (2,051,502) (337,845,198)
+
+ Closing balance - 2,051,502
+
+ Capital work in progress represents letter of credit for the purchase of machinery.
+
+
+
+
+66
+----
+44. PLANT CAPACITY AND PRODUCTION
+ Capacity Total Production
+ 2025 2024 2025 2024
+
+ Insulators - tons 6,500 6,500 3,224 3,300
+
+44.1 The total capacity represents the rated capacity of plant. Actual production depends on various
+ factors like product mix and product type demanded.
+
+45 PROVIDENT FUND RELATED DISCLOSURES
+
+ The Company operated a recognized provident fund for all its permanent workers that was discontinued
+ effective from March 06, 2018 pursuant to a rescheduling agreement between the Company and
+ the Trustees of the fund as detailed in note 9.7. Owing to its working capital needs, the Company
+ has utilized funds of the Provident Fund (the Fund).
+
+ 2025 2024
+46 NUMBER OF EMPLOYEES Number Number
+ Number of employees as at June 30, 425 463
+
+ Average number of employees during the year 444 446
+
+
+47 AUTHORIZATION OF FINANCIAL STATEMENTS
+
+ These financial statements were approved and authorized by the Board of Directors of the Company
+ for issuance on September 18, 2025.
+
+48 GENERAL
+
+ Comparative figures are re-arranged / reclassified, wherever necessary, to facilitate comparison. No
+ such reclassifications / rearrangements have been made in these financial statements during the
+ year.
+
+
+
+
+ CHIEF EXECUTIVE OFFICER DIRECTOR CHIEF FINANCIAL OFFICER
+
+
+
+ ANNUAL REPORT 2025 85
+----
+PATTERN OF SHARE HOLDING
+AS ON JUNE 30, 2025
+No. of Shareholders Shareholding Total Shares Held
+ From To
+ 211 1 100 4,471
+ 287 101 500 69,511
+ 59 501 1,000 48,555
+ 112 1,001 5,000 274,353
+ 22 5,001 10,000 177,647
+ 11 10,001 15,000 137,614
+ 5 15,001 20,000 92,817
+ 5 20,001 25,000 106,959
+ 1 25,001 30,000 28,750
+ 1 35,001 40,000 40,000
+ 2 45,001 50,000 96,431
+ 2 55,001 60,000 120,000
+ 1 60,001 65,000 64,000
+ 2 65,001 70,000 135,215
+ 1 70,001 75,000 70,652
+ 1 85,001 90,000 89,761
+ 1 110,001 115,000 114,000
+ 1 125,001 130,000 125,811
+ 1 130,001 135,000 132,582
+ 2 140,001 145,000 285,278
+ 1 170,001 175,000 174,000
+ 1 175,001 180,000 177,125
+ 1 190,001 195,000 190,002
+ 2 235,001 240,000 477,664
+ 1 275,001 280,000 276,902
+ 1 360,001 365,000 364,528
+ 1 395,001 400,000 399,668
+ 1 435,001 440,000 436,046
+ 1 530,001 535,000 532,618
+ 2 590,001 595,000 1,184,915
+ 1 595,001 600,000 600,000
+ 2 615,001 620,000 1,234,730
+ 1 635,001 640,000 637,654
+ 1 660,001 665,000 660,492
+ 1 715,001 720,000 718,923
+ 2 755,001 760,000 1,513,422
+ 1 760,001 765,000 763,954
+ 1 790,001 795,000 791,641
+ 1 1,195,001 1,200,000 1,200,000
+ 1 1,225,001 1,230,000 1,227,830
+ 2 1,785,001 1,790,000 3,574,772
+ 1 1,815,001 1,820,000 1,819,810
+ 1 1,850,001 1,855,000 1,853,005
+ 1 1,995,001 2,000,000 2,000,000
+ 1 2,010,001 2,015,000 2,010,575
+ 1 2,370,001 2,375,000 2,375,000
+ 1 2,655,001 2,660,000 2,658,133
+ 1 2,930,001 2,935,000 2,932,184
+ 761 35,000,000
+
+
+ 2.3 Categories of Shareholders Shares Held Percentage
+
+ 2.3.1 Directors, Chief Executive Officer, and their spouse and minor children 10,378,029 29.6515%
+ 2.3.2 Associated Companies, undertakings and related parties. (Parent Company) 5,250,257 15.0007%
+ 2.3.3 NIT and ICP 1,057 0.0030%
+ 2.3.4 Banks Development Financial Institutions, Non Banking Financial Institutions. 20,921 0.0598%
+ 2.3.5 Insurance Companies 12,550 0.0359%
+ 2.3.6 Modarabas and Mutual Funds 8,883 0.0254%
+ 2.3.7 Shareholders holding 10% or more 0 0.0000%
+ 2.3.8 General Public
+ a. Local 19,089,731 54.5421%
+ b. Foreign 3,065 0.0088%
+ 2.3.9 Others (to be specified)
+ 1- Joint Stock Companies 85,066 0.2430%
+ 2- Pension Funds 148,019 0.4229%
+ 3- Others 2,422 0.0069%
+
+
+
+
+86
+----
+PATTERN OF SHARE HOLDING
+AS ON JUNE 30, 2025
+
+SR. # NAME No. of Shares Held Percentage
+Associated Companies, Undertakings and Related Parties (Name Wise Detail):
+1 ASSOCIATED ENGINEERS (PRIVATE) LIMITED (CDC) 2,010,575 5.7445
+2 ICC (PVT) LIMITED (CDC) 2,658,133 7.5947
+3 THE IMPERIAL ELECTRIC CO PVT LTD (CDC) 581,549 1.6616
+
+Mutual Funds (Name Wise Detail)
+1 CDC - TRUSTEE NBP ISLAMIC STOCK FUND (CDC) 8,883 0.0254
+
+Directors and their Spouse and Minor Children (Name Wise Detail):
+1 MR. TARIQ REHMAN - (CDC) 132,582 0.3788
+2 OSMAN HAMEED CHAUDHARY (CDC) 1,167 0.0033
+3 MR. SALEM REHMAN (CDC) 1,200,000 3.4286
+4 MR. PERVAIZ SHAFIQ SIDDIQI (CDC) 1,930,025 5.5144
+5 MR. JAVAID SHAFIQ SIDDIQI (CDC) 1,930,025 5.5144
+6 MR. USMAN HAQ (CDC) 1,819,810 5.1995
+7 MR. AHSAN SUHAIL MANNAN (CDC) 2,932,184 8.3777
+8 MR. SALMAN JAVAID SIDDIQI (CDC) 500 0.0014
+9 MR. UMAIR NOORANI (CDC) 20,500 0.0586
+10 CH. IMRAN ALI 500 0.0014
+11 SYED MUHAMMAD MOHSIN 500 0.0014
+12 MRS. AYESHA MUSSADAQUE HAMID 500 0.0014
+13 MRS. SHAHIMA REHMAN W/O TARIQ REHMAN (CDC) 399,668 1.1419
+14 MRS. FAUZIA JAVAID SIDDIQI W/O JAVAID S. SIDDIQI (CDC) 10,068 0.0288
+
+Public Sector Companies & Corporations: - -
+
+Banks, Development Finance Institutions, Non Banking Finance
+Companies, Insurance Companies, Takaful, Modarabas and Pension Funds: 181,490 0.5185
+
+Shareholders holding five percent or more voting intrest in the listed company (Name Wise Detail)
+1 ICC (PVT) LIMITED (CDC) 2,658,133 7.5947
+2 MR. AHSAN SUHAIL MANNAN (CDC) 2,932,184 8.3777
+3 MR. PERVAIZ SHAFIQ SIDDIQI (CDC) 1,930,025 5.5144
+4 MR. JAVAID SHAFIQ SIDDIQI (CDC) 1,930,025 5.5144
+5 AMINA WADALAWALA (CDC) 2,375,000 6.7857
+6 ASSOCIATED ENGINEERS (PRIVATE) LIMITED (CDC) 2,010,575 5.7445
+7 MR. MUHAMMAD ZULQARNAIN MAHMOOD KHAN (CDC) 2,000,000 5.7143
+8 MRS. AYESHA NOORANI (CDC) 1,853,005 5.2943
+9 MR. USMAN HAQ (CDC) 1,819,810 5.1995
+
+All trades in the shares of the listed company, carried out by its Directors, Executives and their spouses and minor
+children shall also be disclosed:
+
+S.No NAME SALE PURCHASE
+
+ Nill Nill
+
+
+
+
+ ANNUAL REPORT 2025 87

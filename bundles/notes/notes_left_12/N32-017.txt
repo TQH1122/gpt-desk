@@ -1,0 +1,919 @@
+Label: N32-017
+Company: Reliance Cotton Spinning Mills Limited
+Report year (YEAR): 2023
+
+Contents
+
+Company Information 2
+Directors’ Profile 4
+Vision and Mission 8
+Notice of Annual General Meeting 10
+Review Report by Chairman 17
+Directors’ Report 20
+Independent Auditor’s Review Report on Code of Corporate Governance 35
+Statement of Compliance with Code of Corporate Governance 36
+Six Years Growth at a Glance and Financial Analysis 39
+Unconsolidated Financial Statements 49
+Consolidated Financial Statements 97
+Pattern of Shareholding 148
+Jama Punji 152
+Forms of Proxy in Urdu & English 153
+
+
+
+
+ 1
+----
+Unconsolidated Statement of Financial Position
+ As at June 30, 2023
+
+
+
+ 2023 2022
+ Note
+ Rupees Rupees
+
+ Assets
+ Non current assets
+ Property, plant and equipment 4 3,591,288,186 3,240,429,126
+ Long term investments 5 518,127,246 91,569,645
+ Long term advances and deposits 8,987,690 9,087,690
+ 4,118,403,122 3,341,086,461
+ CURRENT ASSETS
+ Stores, spare parts and loose tools 6 74,977,863 67,383,004
+ Stock-in-trade 7 6,203,133,931 4,706,207,204
+ Trade debts 8 2,012,865,224 1,782,516,207
+ Loans and advances 9 32,906,723 115,133,605
+ Short term deposits and prepayments 10 4,559,315 1,048,065
+ Short term investments 11 14,088,516 53,461,960
+ Other receivables 12 149,220,766 178,868,742
+ Tax refunds due from Government 13 575,764,159 672,751,973
+ Cash and bank balances 14 197,752,154 27,494,124
+ 9,265,268,651 7,604,864,884
+ Total assets 13,383,671,773 10,945,951,345
+
+ EQUITY AND LIABILITIES
+ SHARE CAPITAL AND RESERVES
+ Authorized capital
+ 12,000,000 ordinary shares of Rs.10 each 120,000,000 120,000,000
+
+ Issued, subscribed and paid-up capital 15 102,920,000 102,920,000
+ Reserves 127,503,013 124,754,734
+ Unappropriated profit 6,803,308,914 6,059,364,729
+ Total equity 7,033,731,927 6,287,039,463
+ NON CURRENT LIABILITIES
+ Long term liabilities 16 1,640,499,005 1,633,494,492
+ Staff retirement benefit - gratuity 17 113,293,444 92,326,481
+ Deferred taxation 18 28,921,440 20,523,741
+ 1,782,713,889 1,746,344,714
+ CURRENT LIABILITIES
+ Trade and other payables 19 1,567,481,110 1,367,013,885
+ Contract liabilities 64,937,119 68,893,983
+ Accrued mark-up / interest 20 94,526,249 43,655,577
+ Short term borrowings 21 2,331,143,302 1,043,240,168
+ Current portion of long term liabilities 22 325,244,097 210,608,139
+ Unclaimed dividend 801,640 844,398
+ Provision for taxation 183,092,440 178,311,018
+ 4,567,225,957 2,912,567,168
+ Total liabilities 6,349,939,846 4,658,911,882
+ Contingencies and commitments 23
+ Total equity and liabilities 13,383,671,773 10,945,951,345
+
+
+ The annexed notes form an integral part of these unconsolidated financial statements.
+
+
+
+
+ Chief Executive Officer Director Chief Financial Officer
+
+54 Reliance Cotton Spinning Mills Limited
+----
+4.1 Operating fixed assets
+
+ Equipment
+ Residential Furniture and
+ Factory Total
+ Freehold buildings and Plant and Electric Computer fixtures
+ buildings on Office Electric Vehicles
+ land others on machinery installations hardware
+ freehold land
+ freehold land
+ Rupees
+ At July 1, 2021
+ Cost 65,109,754 132,914,353 857,960,609 2,720,251,181 167,104,495 5,588,279 408,950 3,899,712 86,965,878 3,024,347 4,043,227,558
+ Accumulated depreciation - 61,320,267 488,987,520 1,255,177,409 80,142,666 2,576,564 245,103 3,398,530 44,183,992 1,875,162 1,937,907,213
+ Net book value 65,109,754 71,594,086 368,973,089 1,465,073,772 86,961,829 3,011,715 163,847 501,182 42,781,886 1,149,185 2,105,320,345
+ Year ended June 30, 2022
+ Opening net book value 65,109,754 71,594,086 368,973,089 1,465,073,772 86,961,829 3,011,715 163,847 501,182 42,781,886 1,149,185 2,105,320,345
+ Additions - 14,708,434 4,940,697 575,248,430 - - - - 30,713,000 - 625,610,561
+ For the Year Ended June 30, 2023
+
+
+
+
+ Disposals:
+ - cost - - - 63,148,880 - - - 89,000 6,088,330 - 69,326,210
+ - accumulated depreciation - - - (55,708,477) - - - (66,963) (4,647,816) - (60,423,256)
+ - - - 7,440,403 - - - 22,037 1,440,514 - 8,902,954
+ Depreciation charge - 4,253,841 37,359,133 175,064,515 8,696,183 301,172 16,385 147,015 11,857,776 114,919 237,810,939
+ Closing net book value 65,109,754 82,048,679 336,554,653 1,857,817,284 78,265,646 2,710,543 147,462 332,130 60,196,596 1,034,266 2,484,217,013
+
+
+ At 30 June 2022
+ cost 65,109,754 147,622,787 862,901,306 3,232,350,731 167,104,495 5,588,279 408,950 3,810,712 111,590,548 3,024,347 4,599,511,909
+ Accumulated depreciation - 65,574,108 526,346,653 1,374,533,447 88,838,849 2,877,736 261,488 3,478,582 51,393,952 1,990,081 2,115,294,896
+ Net book value 65,109,754 82,048,679 336,554,653 1,857,817,284 78,265,646 2,710,543 147,462 332,130 60,196,596 1,034,266 2,484,217,013
+
+
+ Year ended June 30, 2023
+ Notes to the Unconsolidated Financial Statements
+
+
+
+
+ Opening net book value 65,109,754 82,048,679 336,554,653 1,857,817,284 78,265,646 2,710,543 147,462 332,130 60,196,596 1,034,266 2,484,217,013
+ Additions - 8,793,033 131,404,444 637,937,175 4,261,358 - - - 16,985,000 - 799,381,010
+ Disposals:
+ - cost - - - 13,639,152 - - - - 10,787,915 - 24,427,067
+ - accumulated depreciation - - - (10,277,127) - - - - (6,465,807) - (16,742,934)
+ - - - 3,362,025 - - - - 4,322,108 - 7,684,133
+ Depreciation charge - 4,259,772 38,379,810 220,441,132 8,146,167 271,054 14,746 99,639 13,908,494 103,427 285,624,241
+ Closing net book value 65,109,754 86,581,940 429,579,287 2,271,951,302 74,380,837 2,439,489 132,716 232,491 58,950,994 930,839 2,990,289,649
+
+
+ At June 30, 2023
+ Cost 65,109,754 156,415,820 994,305,750 3,856,648,754 171,365,853 5,588,279 408,950 3,810,712 117,787,633 3,024,347 5,374,465,852
+ Accumulated depreciation - 69,833,880 564,726,463 1,584,697,452 96,985,016 3,148,790 276,234 3,578,221 58,836,639 2,093,508 2,384,176,203
+ Net book value 65,109,754 86,581,940 429,579,287 2,271,951,302 74,380,837 2,439,489 132,716 232,491 58,950,994 930,839 2,990,289,649
+ Depreciation rate (% - per annum) 5 10 10 10 10 10 30 20 10
+
+ * This include Solar Power Solution costing Rs.46.637 million purchased from Ignite Power (Private) Limited (a related party), machinery costing Rs.23.545 million purchased from Sapphire Fibres Limited ( a related party) and
+
+
+
+
+Annual Report 2023
+ machinery costing Rs. 1.900 million purchased from Amer Cotton Mills (Private) Limited (a related party).
+
+
+
+
+67
+----
+Notes to the Unconsolidated Financial Statements
+ For the Year Ended June 30, 2023
+
+
+
+ 4.1.2 Particulars of immovable property in the name of Company are as follows:
+
+
+ Usage of immovable
+ Location Total area in square yards
+ property
+
+ Freehold Land
+ - Ferozewattoan, District Shiekhupura. Production plant 181,802
+
+
+
+ 4.2 Depreciation charge has been allocated as follows:
+
+ 2023 2022
+ Rupees Rupees
+
+ Cost of goods manufactured 280,375,260 231,992,757
+ Administrative expenses 5,248,981 5,818,182
+
+ 285,624,241 237,810,939
+
+
+
+
+ 2023 2022
+ Note
+ Rupees Rupees
+
+ 4.3 Capital work-in-progress
+ Buildings 138,643,918 81,893,953
+ Plant and machinery {including in transit aggregating
+ Rs.Nil (2022: Rs.96.860 million)} 4.3.1 446,319,619 552,706,333
+
+ Advance payments against:
+ - Factory / office building 16,035,000 22,505,003
+ - Plant and machinery - 93,241,824
+ - Vehicles - 5,865,000
+ 16,035,000 121,611,827
+ 600,998,537 756,212,113
+
+ 4.3.1 The Company during the year has capitalised borrowing cost of Rs.7.322 million charged at the rate ranging from
+ 3.5% to 4.0% per annum.
+
+
+
+
+ 4.3.2 Movement in the account of capital work in progress during the year is as follows:
+
+ Transferred
+ Additions
+ 1 July 2022 to operating 30 June 2023
+ during the year
+ fixed assets
+ Particulars Rupees
+
+ Building 81,893,953 174,442,441 117,692,476 138,643,918
+ Plant and Machinery 552,706,333 442,569,993 548,956,707 446,319,619
+ 634,600,286 617,012,434 666,649,183 584,963,537
+ Advance payments against:
+ Factory / office building 22,505,003 16,035,000 22,505,003 16,035,000
+ Plant and machinery 93,241,824 - 93,241,824 -
+ Vehicles 5,865,000 11,120,000 16,985,000 -
+ 121,611,827 27,155,000 132,731,827 16,035,000
+
+
+
+
+68 Reliance Cotton Spinning Mills Limited
+----
+Notes to the Unconsolidated Financial Statements
+For the Year Ended June 30, 2023
+
+
+
+7 STOCK-IN-TRADE
+
+ 2023 2022
+ Note
+ Rupees Rupees
+ Raw materials:
+ - at mills 3,982,794,123 3,560,945,774
+ - in transit 767,222,050 435,749,233
+ 7.1 4,750,016,173 3,996,695,007
+
+ Work-in-process 609,784,835 309,372,499
+ Finished goods
+ - at mills 7.2 782,193,926 345,981,922
+ - at third party premises - 34,555,013
+ 782,193,926 380,536,935
+ Waste 61,138,997 19,602,763
+ 6,203,133,931 4,706,207,204
+
+
+7.1 As at June 30, 2023, raw material costing Rs.2,842.465 million have been written down to Rs.2,187.171 million
+ to arrive at the net realisable value. The amount charged to cost of sales in respect of stocks written down to their
+ realizable value is Rs.655.294 million.
+7.2 As at June 30, 2023, finished goods at mills costing Rs.680.732 million have been written down to Rs.668.672
+ million to arrive at the net realisable value. The amount charged to cost of sales in respect of stocks written down to
+ their realizable value is Rs.12.060 million.
+
+8 TRADE DEBTS
+
+ 2023 2022
+ Note
+ Rupees Rupees
+ Considered good
+ Unsecured - local 8.1 1,856,307,118 1,316,235,087
+ Secured - foreign debts 171,088,039 528,025,448
+ 2,027,395,157 1,844,260,535
+
+ Less: provision for expected credit loss 8.4 14,529,933 61,744,328
+ 2,012,865,224 1,782,516,207
+
+8.1 These include the following amounts due from related parties:
+
+ 2023 2022
+ Rupees Rupees
+
+ Amer Cotton Mills (Pvt.) Limited 15,371,284 -
+ Diamond Fabrics Limited 11,251,470 212,663
+ Sapphire Fibers Limited 538,403,297 163,710,932
+ Sapphire Power Generation Limited 10,951 17,294
+ Sapphire Textile Mills Limited 1,924,002 9,720,062
+ 566,961,004 173,660,951
+
+
+
+
+ Annual Report 2023 71
+----
+Notes to the Unconsolidated Financial Statements
+ For the Year Ended June 30, 2023
+
+
+
+ 23 CONTINGENCIES AND COMMITMENTS
+
+ 23.1 Contingencies
+
+ 23.1.1 Outstanding bank guarantees
+
+ Guarantees aggregating Rs.386.662 million (2022: Rs.286.662 million) have been issued by banks of the Company
+ to various Government institutions and Sui Northern Gas Pipeline Limited.
+
+ 23.1.2 Post dated Cheques have been issued to Collector of Customs as an indemnity to adequately discharge the lia-
+ bilities for taxes and duties leviable on imports. As at June 30, 2023 the value of these cheques amounted to Rs
+ 5,343.701 million (2022: Rs.550.659 million).
+
+ 23.1.3 The Company has claimed an input tax credit of Rs.45.749 million (2022: Rs.38.068 million) which was disallowed
+ by FBR through its notice dated June 20, 2015. The Company has filed an appeal against the decision of FBR in the
+ Honorable Lahore High Court dated July 07, 2015. The management expects a favourable out come in this case.
+
+
+ 2023 2022
+ Rupees Rupees
+
+ 23.2 COMMITMENTS
+
+
+ Commitments in respect of :
+ - letters of credit for capital expenditure 571,789,427 653,562,710
+ - letters of credit for purchase of raw materials
+ and stores, spare parts & chemicals 308,063,329 203,360,516
+ - capital expenditure other than letters of credit 51,039,978 145,465,316
+ - foreign & local bills discounted 283,113,000 136,793,710
+
+
+ 24 SALES - NET
+ Segment wise disaggregation of revenue from contracts with respect to type of goods and services and geographical
+ market is presented below:
+
+ 2023 2022
+ Note
+ Rupees Rupees
+
+ Types of goods and services
+ Local sales
+ - yarn 2,566,235,017 2,229,678,993
+ - waste 154,957,553 151,506,318
+ - raw materials 40,394,396 62,584,359
+ - local steam income 13,142,730 11,697,894
+ - processing income 6,903,449 182,725
+ 2,781,633,145 2,455,650,289
+ Export Sales
+ - yarn 24.1 9,260,171,217 10,013,382,942
+ - waste 213,864,063 133,532,610
+ 9,474,035,280 10,146,915,552
+ 12,255,668,425 12,602,565,841
+ Less: sales tax 1,206,828,817 1,216,096,436
+ 11,048,839,608 11,386,469,405
+
+
+
+
+80 Reliance Cotton Spinning Mills Limited
+----
+Notes to the Unconsolidated Financial Statements
+ For the Year Ended June 30, 2023
+
+
+
+ 34 REMUNERATION OF CHIEF EXECUTIVE, DIRECTORS AND EXECUTIVES
+
+
+ Particulars Chief Executive Executives
+ 2023 2022 2023 2022
+ Rupees Rupees Rupees Rupees
+
+
+ Managerial remuneration 21,600,000 19,800,000 60,225,558 58,369,575
+ Contribution to provident fund trust - - 3,361,253 2,923,347
+ Medical - - 807,023 701,884
+ Leave encashment / bonus - - 19,161,065 9,512,252
+ 21,600,000 19,800,000 83,554,899 71,507,058
+ Number of persons 1 1 17 18
+
+ 34.1 Certain executives are provided with Company maintained vehicles.
+
+ 34.2 During the year, meeting fees of Rs.240 thousand (2022: Rs.256 thousand) was paid to two non-executive director.
+
+
+
+
+ 35 TRANSACTIONS WITH RELATED PARTIES
+ Related parties comprise of the Subsidiary Companies, Associated Companies, directors, major shareholders,
+ key management personnel and entities over which the directors are able to exercise significant influence on
+ financial and operating policy decisions and employees’ retirement funds. The Company in the normal course of
+ business carries out transactions with various related parties. Detail of related parties (with whom the Company
+ has transacted) along with relationship and transactions with related parties, other than those which have been
+ disclosed elsewhere in these financial statements, are as follows:
+
+
+ Basis of Percentage % of
+ Name of the related party
+ relationship shareholding
+
+ RCSM Company Private Limited Subsidiary Company 100%
+ Sapphire Textile Mills Limited Common directorship 0.462%
+ Sapphire Fibres Limited Common directorship 3.864%
+ Sapphire Electric Company Limited Common directorship -
+ Sapphire Finishing Mills Limited Common directorship 1.69%
+ Sapphire Holding Limited Common directorship 0.50%
+ SFL Limited Common directorship 1.998%
+ Amer Cotton Mills (Private) Limited Common directorship -
+ Diamond Fabrics Limited Common directorship -
+ Amer Tex (Private) Limited Common directorship -
+ Crystal Enterprises (Private) Limited Common directorship -
+ Galaxy Agencies (Private) Limited Common directorship -
+ Neelum Textile Mills (Private) Limited Common directorship -
+ Reliance Textile (Private) Limited Common directorship -
+ Salman Ismail (SMC-Private) Limited Common directorship -
+ Sapphire Agencies (Private) Limited Common directorship -
+ Four Strength (Private) Limited Common directorship -
+ Sapphire Power Generation Limited Common directorship 3.460%
+
+
+
+
+86 Reliance Cotton Spinning Mills Limited
+----
+Notes to the Unconsolidated Financial Statements
+For the Year Ended June 30, 2023
+
+
+
+ going concern but also to meet its requirements for expansion and enhancement of its business, maximize return
+ of shareholders and optimize benefits for other stakeholders to maintain an optimal capital structure and to reduce
+ the cost of capital.
+ In order to achieve the above objectives, the Company may adjust the amount of dividends paid to shareholders,
+ issue new shares through bonus or right issue or sell assets to reduce debts or raise debts, if required.
+ Consistent with others in the industry, the Company monitors capital on the basis of the gearing ratio. It is calculated
+ as net debt divided by total capital. Net debt is calculated as total borrowings (long term finances and short term
+ borrowings as shown in the statement of financial position) less cash and bank balances. Total equity includes all
+ capital and reserves of the Company that are managed as capital. Total capital is calculated as equity as shown in
+ the statement of financial position plus net debt.
+
+
+ 2023 2022
+ Rupees Rupees
+
+ Total borrowings 4,204,009,466 2,797,415,086
+ Less: cash and bank balances 197,752,154 27,494,124
+ Net debt 4,006,257,312 2,769,920,962
+ Total equity 7,033,731,927 6,287,039,463
+ Total capital 11,039,989,239 9,056,960,425
+ Gearing ratio 36% 31%
+
+
+
+36.4 Financial instruments by category
+ 30 June 2023 30 June 2022
+ At fair value At fair value
+ Amortised cost Total Amortised cost Total
+ through OCI through OCI
+ Rupees Rupees
+
+Financial assets as per statement of financial
+position
+Long term advances and deposits 8,987,690 - 8,987,690 9,087,690 - 9,087,690
+
+Trade debts 2,027,395,157 - 2,027,395,157 1,844,260,535 - 1,844,260,535
+
+Short term deposits 4,328,081 - 4,328,081 833,473 - 833,473
+
+Loans and advances 100,000 - 100,000 1,100,000 - 1,100,000
+
+Short term investments - 14,088,516 14,088,516 - 53,461,961 53,461,961
+
+Other receivables 7,537,566 - 7,537,566 7,300,242 - 7,300,242
+
+Cash and bank balances 197,752,154 - 197,752,154 27,494,124 - 27,494,124
+
+ 2,246,100,648 14,088,516 2,260,189,164 1,890,076,064 53,461,961 1,943,538,025
+
+
+
+ Financial liabilities measured at
+ amortised cost
+ 2023 2022
+
+ Rupees
+
+Financial liabilities as per statement of financial position
+Long term liabilities and accrued
+ 1,987,305,662 1,862,557,401
+mark-up
+Trade and other payables 1,169,420,218 1,127,553,774
+
+Unclaimed dividend 801,640 844,398
+
+Short term borrowings and accrued mark-up 2,404,106,991 1,068,440,975
+
+ 5,561,634,511 4,059,396,548
+
+
+
+
+ Annual Report 2023 93
+----
+Notes to the Unconsolidated Financial Statements
+ For the Year Ended June 30, 2023
+
+
+
+ 37. CAPACITY AND PRODUCTION
+ 37.1 Spinning units
+
+ 2023 2022
+
+ Number of spindles installed 57,600 57,600
+ Number of spindles worked 44,350 46,915
+ Number of shifts worked per day 3 3
+ Total number of days worked 365 365
+ Installed capacity after conversion into 20’s count Lbs. 35,405,073 36,500,000
+ Actual production after conversion into 20’s count Lbs. 26,479,413 31,134,134
+
+ 37.1.1 It is difficult to describe precisely the production capacity in textile industry since it fluctuate widely depending on
+ various factors such as count of yarn spun, spindles speed, twist per inch and raw material used, etc. It also varies
+ according to the pattern of production adopted. Difference of actual production with installed capacity is in normal
+ course of business.
+
+ 38 RECONCILIATION OF MOVEMENT OF LIABILITIES TO CASH FLOWS ARISING FROM FINANCING
+ ACTIVITIES
+
+ Liabilities
+ Long term Short term Accrued mark-
+ Divided
+ liabilities borrowings up/ interest
+ Rupees
+
+ Balance as at July 01, 2022 1,754,174,918 1,043,240,168 43,655,577 844,398
+
+
+ Changes from financing activities
+ Finances obtained 312,039,880 1,287,903,134 - -
+ Finances / finance cost repaid (193,348,634) - (297,122,499) -
+ Dividends paid - - - (77,232,758)
+ Dividend declared - - - 77,190,000
+ Total changes from financing cash flows 118,691,246 1,287,903,134 (297,122,499) (42,758)
+ Finance cost - - 347,993,171 -
+ Balance as at June 30, 2023 1,872,866,164 2,331,143,302 94,526,249 801,640
+
+
+ Liabilities
+ Long term Short term Accrued mark-
+ Divided
+ liabilities borrowings up/ interest
+ Rupees
+
+ Balance as at July 01, 2021 1,102,718,295 814,941,320 29,571,786 617,737
+
+
+ Changes from financing activities
+ Finances obtained 793,176,357 - - -
+ Finances / finance cost repaid (140,151,866) 228,298,848 (218,036,161) -
+ Dividends paid - - - (51,233,339)
+ Dividend declared - - - 51,460,000
+ Total changes from financing cash flows 653,024,491 228,298,848 (218,036,161) 226,661
+ Deferred grant (1,567,868) - - -
+ Finance cost - - 232,119,952 -
+ Balance as at June 30, 2022 1,754,174,918 1,043,240,168 43,655,577 844,398
+
+
+
+
+94 Reliance Cotton Spinning Mills Limited
+----
+Consolidated Statement of Financial Position
+ As at June 30, 2023
+
+
+
+ 2023 2022
+ Note
+ Rupees Rupees
+
+ ASSETS
+ NON-CURRENT ASSETS
+ Property, plant and equipment 4 3,591,288,186 3,240,429,126
+ Long term investments 5 2,446,709,699 1,320,571,480
+ Long term advances and deposits 8,987,690 9,087,690
+ 6,046,985,575 4,570,088,296
+ CURRENT ASSETS
+ Stores, spare parts and loose tools 6 74,977,863 67,383,004
+ Stock-in-trade 7 6,203,133,931 4,706,207,204
+ Trade debts 8 2,012,865,224 1,782,516,207
+ Loans and advances 9 32,906,723 115,133,605
+ Short term deposits and prepayments 10 4,559,315 1,048,065
+ Short term investments 11 16,937,774 55,954,543
+ Other receivables 12 149,220,766 178,868,742
+ Tax refunds due from Government 13 575,764,159 672,751,973
+ Cash and bank balances 14 197,801,997 27,546,250
+ 9,268,167,752 7,607,409,593
+
+ Total assets 15,315,153,327 12,177,497,889
+
+ EQUITY AND LIABILITIES
+ SHARE CAPITAL AND RESERVES
+ Authorized capital
+ 12,000,000 ordinary shares of Rs.10 each 120,000,000 120,000,000
+
+ Issued, subscribed and paid-up capital 15 102,920,000 102,920,000
+ Reserves 24,478,689 60,973,010
+ Unappropriated profit 8,619,232,451 7,214,445,036
+ Total equity 8,746,631,140 7,378,338,046
+ NON-CURRENT LIABILITIES
+ Long term liabilities 16 1,640,499,005 1,633,494,492
+ Staff retirement benefit - gratuity 17 113,293,444 92,326,481
+ Deferred taxation 18 247,350,781 160,651,702
+ 2,001,143,230 1,886,472,675
+
+ CURRENT LIABILITIES
+ Trade and other payables 19 1,567,634,110 1,367,133,885
+ Contract liabilities 64,937,119 68,893,983
+ Accrued mark-up / interest 20 94,526,249 43,655,577
+ Short term borrowings 21 2,331,143,302 1,043,240,168
+ Current portion of long term liabilities 22 325,244,097 210,608,139
+ Unclaimed dividend 801,640 844,398
+ Provision for taxation 183,092,440 178,311,018
+ 4,567,378,957 2,912,687,168
+ Total liabilities 6,568,522,187 4,799,159,843
+ Contingencies and commitments 23
+ Total equity and liabilities 15,315,153,327 12,177,497,889
+
+
+ The annexed notes form an integral part of these consolidated financial statements.
+
+
+
+
+ Chief Executive Officer Director Chief Financial Officer
+
+
+
+104 Reliance Cotton Spinning Mills Limited
+----
+Notes to the Consolidated Financial Statements
+ For the Year Ended June 30, 2023
+
+
+
+ 23 CONTINGENCIES AND COMMITMENTS
+
+ 23.1 Contingencies
+
+ 23.1.1 Outstanding bank guarantees
+
+ Guarantees aggregating Rs.386.662 million (2022: Rs.286.662 million) have been issued by banks of the Group to
+ various Government institutions and Sui Northern Gas Pipeline Limited.
+
+ 23.1.2 Post dated Cheques have been issued to Collector of Customs as an indemnity to adequately discharge the lia-
+ bilities for taxes and duties leviable on imports. As at June 30, 2023 the value of these cheques amounted to Rs
+ 5,343.701 million (2022: Rs.550.659 million).
+
+ 23.1.3 The Holding Company has claimed an input tax credit of Rs.45.749 million (2022: Rs.38.068 million) which was
+ disallowed by FBR through its notice dated June 20, 2015. The Holding Company has filed an appeal against the
+ decision of FBR in the Honourable Lahore High Court dated July 07, 2015. The management expects a favourable
+ out come in this case.
+
+ 2023 2022
+ Rupees Rupees
+
+ 23.2 COMMITMENTS
+
+
+ Commitments in respect of :
+ - letters of credit for capital expenditure 571,789,427 653,562,710
+ - letters of credit for purchase of raw materials
+ and stores, spare parts & chemicals 308,063,329 203,360,516
+ - capital expenditure other than letters of credit 51,039,978 145,465,316
+ - foreign & local bills discounted 283,113,000 136,793,710
+
+
+ 24 SALES - NET
+ Segment wise disaggregation of revenue from contracts with respect to type of goods and services and geograph-
+ ical market is presented below:
+
+ 2023 2022
+ Note
+ Rupees Rupees
+
+ Types of goods and services
+ Local sales
+ - yarn 2,566,235,017 2,229,678,993
+ - waste 154,957,553 151,506,318
+ - raw materials 40,394,396 62,584,359
+ - local steam income 13,142,730 11,697,894
+ - processing income 6,903,449 182,725
+ 2,781,633,145 2,455,650,289
+ Export Sales
+ - yarn 24.1 9,260,171,217 10,013,382,942
+ - waste 213,864,063 133,532,610
+ 9,474,035,280 10,146,915,552
+ 12,255,668,425 12,602,565,841
+ Less: sales tax 1,206,828,817 1,216,096,436
+ 11,048,839,608 11,386,469,405
+
+
+
+
+132 Reliance Cotton Spinning Mills Limited
+----
+Notes to the Consolidated Financial Statements
+ For the Year Ended June 30, 2023
+
+
+
+ 34 REMUNERATION OF CHIEF EXECUTIVE, DIRECTORS AND EXECUTIVES
+
+
+ Particulars Chief Executive Executives
+ 2023 2022 2023 2022
+ Rupees Rupees Rupees Rupees
+
+
+ Managerial remuneration 21,600,000 19,800,000 60,225,558 58,369,575
+ Contribution to provident fund trust - - 3,361,253 2,923,347
+ Medical - - 807,023 701,884
+ Leave encashment / bonus - - 19,161,065 9,512,252
+ 21,600,000 19,800,000 83,554,899 71,507,058
+ Number of persons 1 1 17 18
+
+ 34.1 Certain executives are provided with Group maintained vehicles.
+
+ 34.2 During the year, meeting fees of Rs.240 thousand (2022: Rs.256 thousand) was paid to two non-executive director.
+
+
+
+
+ 35 TRANSACTIONS WITH RELATED PARTIES
+ Related parties comprise of the Associated Companies, directors, major shareholders, key management personnel
+ and entities over which the directors are able to exercise significant influence on financial and operating policy
+ decisions and employees’ retirement funds. The Group in the normal course of business carries out transactions
+ with various related parties. Detail of related parties (with whom the Group has transacted) along with relationship
+ and transactions with related parties, other than those which have been disclosed elsewhere in these financial
+ statements, are as follows:
+
+
+ Basis of Percentage of
+ Name of the related party
+ relationship shareholding
+
+
+
+ Sapphire Textile Mills Limited Common directorship 0.462%
+ Sapphire Fibres Limited Common directorship 3.864%
+ Sapphire Electric Company Limited Common directorship -
+ Sapphire Finishing Mills Limited Common directorship 1.69%
+ Sapphire Holding Limited Common directorship 0.50%
+ SFL Limited Common directorship 1.998%
+ Amer Cotton Mills (Private) Limited Common directorship -
+ Diamond Fabrics Limited Common directorship -
+ Amer Tex (Private) Limited Common directorship -
+ Crystal Enterprises (Private) Limited Common directorship -
+ Galaxy Agencies (Private) Limited Common directorship -
+ Neelum Textile Mills (Private) Limited Common directorship -
+ Reliance Textile (Private) Limited Common directorship -
+ Salman Ismail (SMC-Private) Limited Common directorship -
+ Sapphire Agencies (Private) Limited Common directorship -
+ Four Strength (Private) Limited Common directorship -
+ Sapphire Power Generation Limited Common directorship 3.460%
+
+
+
+
+138 Reliance Cotton Spinning Mills Limited
+----
+Notes to the Consolidated Financial Statements
+ For the Year Ended June 30, 2023
+
+
+
+ 37 CAPACITY AND PRODUCTION
+ Spinning units
+
+ 2023 2022
+
+ Number of spindles installed 57,600 57,600
+ Number of spindles worked 44,350 46,915
+ Number of shifts worked per day 3 3
+ Total number of days worked 365 365
+ Installed capacity after conversion into 20’s count Lbs. 35,405,073 36,500,000
+ Actual production after conversion into 20’s count Lbs. 26,479,413 31,134,134
+
+ 37.1 It is difficult to describe precisely the production capacity in textile industry since it fluctuate widely depending on
+ various factors such as count of yarn spun, spindles speed, twist per inch and raw material used, etc. It also varies
+ according to the pattern of production adopted. Difference of actual production with installed capacity is in normal
+ course of business.
+
+ 38 RECONCILIATION OF MOVEMENT OF LIABILITIES TO CASH FLOWS ARISING FROM FINANCING
+ ACTIVITIES
+
+ Liabilities
+ Long term Short term Accrued mark-
+ Dividend
+ liabilities borrowings up / interest
+ Rupees
+
+
+ Balance as at July 01, 2022 1,754,174,918 1,043,240,168 43,655,577 844,398
+
+
+ Changes from financing activities
+ Finances obtained 312,039,880 1,287,903,134 - -
+ Finances / finance cost repaid (193,348,634) - (297,122,499) -
+ Dividends paid - - - (77,232,758)
+ Dividend declared - - - 77,190,000
+ Total changes from financing cash flows 118,691,246 1,287,903,134 (297,122,499) (42,758)
+ Finance cost - - 347,993,171 -
+ Balance as at June 30, 2023 1,872,866,164 2,331,143,302 94,526,249 801,640
+
+
+ Liabilities
+ Long term Short term Accrued mark-
+ Dividend
+ liabilities borrowings up / interest
+
+
+ Balance as at July 01, 2021 1,102,718,295 814,941,320 29,571,786 617,737
+
+
+ Changes from financing activities
+ Finances obtained 793,176,357 - - -
+ Finances / finance cost repaid (140,151,866) 228,298,848 (218,036,161) -
+ Dividends paid - - - (51,233,339)
+ Dividend declared - - - 51,460,000
+ Total changes from financing cash flows 653,024,491 228,298,848 (218,036,161) 226,661
+ Deferred grant (1,567,868) - - -
+ Finance cost - - 232,119,952 -
+ Balance as at June 30, 2022 1,754,174,918 1,043,240,168 43,655,577 844,398
+
+
+
+
+146 Reliance Cotton Spinning Mills Limited
+----
+CATEGORIES OF SHAREHOLDERS
+As at 30 June 2023
+
+
+ Particulars No. of Shares Held Percentage %
+
+
+ Director’s, CEO, Their Spouse and Minor Children 869,645 8.4497
+ Associated Companies, Undertakings and Related Parties 6,761,808 65.6997
+ NIT & ICP 465,638 4.5243
+ Banks, Development Finance Institutions,
+
+ Non- Banking Financial Institutions 325 0.0032
+ Insurance Companies 16,940 0.1646
+ Modarabas Companies & Mutual Funds 500 0.0049
+ General Public (Local) 2,126,693 20.6636
+ Joint Stock Companies 12,144 0.1180
+ Other Companies 38,307 0.3722
+ 10,292,000 100.0000
+
+
+
+
+ Annual Report 2023 149
+----
+PATTERN OF SHAREHOLDING
+ As at 30 June 2023
+
+
+ A) ASSOCIATED COMPANIES, UNDERTAKINGS AND RELATED PARTIES NO OF SHARES
+ Amer Cotton Mills (Private) Limited 18,100
+ ATMZ Company (Private) Limited 1,247,684
+ Channel Holdings (Private) Limited 1,247,684
+ Crystal Enterprises (Private) Limited 28,798
+ Resource Corporation (Private) Limited 1,247,684
+ Salman Ismail (SMC-PRIVATE) Limited 1,500
+ Sapphire Fibers Limited 153,668
+ Sapphire Holding Limited 636,156
+ Sapphire Power Generation Limited 20,539
+ Sapphire Textile Mills Limited 315,963
+ SFL Corporation (Pvt) Limited 4,488
+ SFL Limited 557,621
+ STM Corporation (Pvt) Limited 3,219
+ Synergy Holdings (Private) Limited 1,247,681
+ Yousuf Agencies (Private) Limited 31,023
+
+
+ B) NIT & ICP
+ CDC - Trustee National Investment (Unit) Trust 465,638
+
+
+ C) DIRECTORS, CHIEF EXECUTIVE OFFICER, THEIR SPOUSE
+ AND MINOR CHILDREN
+
+
+ DIRECTORS & THEIR SPOUSES
+ Mr. Shahid Abdullah 117,777
+ Mr. Yousuf Abdullah 248,710
+ Mr. Amer Abdullah 38,950
+ Mr. Nabeel Abdullah 570
+ Mr. Anjum Saleem 58
+ Mrs. Shireen Shahid 98,506
+ Mrs. Ambareen Amer 116,233
+ Mrs. Usma Yousuf 28,013
+ Mrs. Madiha Saeed Nagra 100
+
+
+ CHIEF EXECUTIVE OFFICER & HIS SPOUSE
+ Mr. Shayan Abdullah 220,728
+
+
+
+
+150 Reliance Cotton Spinning Mills Limited

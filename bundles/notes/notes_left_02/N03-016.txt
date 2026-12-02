@@ -1,0 +1,475 @@
+Label: N03-016
+Company: Packages Limited
+Report year (YEAR): 2025
+
+Unconsolidated Statement of Financial Position
+ as at December 31, 2025
+ Note 2025 2024 Note 2025 2024
+ EQUITY AND LIABILITIES (Rupees in thousand) ASSETS (Rupees in thousand)
+
+
+ SHARE CAPITAL AND RESERVES NON-CURRENT ASSETS
+ Authorized share capital Property, plant and equipment 17 738,009 604,130
+ - 150,000,000 (2024: 150,000,000) ordinary shares of Rs 10 each 1,500,000 1,500,000 Investment properties 18 1,966,329 1,919,924
+ - 22,000,000 (2024: 22,000,000) 10% non-voting preference Intangible assets 19 199,705 929
+ shares / convertible stock of Rs 190 each 4,180,000 4,180,000 Long term investments 20 70,981,240 59,630,418
+ 5,680,000 5,680,000 Long term loans to subsidiaries 21 1,250,000 1,000,000
+ Issued, subscribed and paid up share capital Long term security deposits 3,713 3,713
+ - 89,379,504 (2024: 89,379,504) ordinary shares of Rs 10 each 5 893,795 893,795 Deferred tax assets 9 - 29,714
+ - 8,186,842 (2024: 8,186,842) 10% non-voting preference shares / 75,138,996 63,188,828
+ convertible stock of Rs 190 each 7.1 606,222 606,222 
+ Other reserves 6 49,131,366 51,407,032 
+ Revenue reserve: Un-appropriated profits 5,808,785 2,311,494 
+ Total equity 56,440,168 55,218,543 
+ 
+ NON-CURRENT LIABILITIES 
+ Long term finances from financial institutions 7 16,126,400 6,938,900 
+ Long term advances 8 86,137 43,501 
+ Deferred tax liabilities 9 2,292,385 - 
+ Employee benefit obligations 10 1,401,592 1,227,074 
+ Accumulating compensated absences 11 154,362 122,073 
+ 20,060,876 8,331,548 
+ 
+ 
+ 
+ 
+ 
+ CURRENT LIABILITIES CURRENT ASSETS 
+ Current portion of non - current liability 12 1,712,500 1,312,500 Advances, deposits, prepayments and 
+ Short term borrowings from financial institutions - secured 13 394,758 1,000,000 other receivables 22 2,070,127 1,385,742
+ Trade and other payables 14 1,071,714 830,951 Income tax receivable 23 2,576,613 2,294,994
+ Unclaimed dividend 108,357 100,268 Short term investments 24 110,000 110,000
+ Accrued finance cost 15 339,878 345,428 Cash and bank balances 25 232,515 159,674
+ 3,627,207 3,589,147 4,989,255 3,950,410
+ 
+ CONTINGENCIES AND COMMITMENTS 16
+ 80,128,251 67,139,238 80,128,251 67,139,238
+
+ The annexed notes 1 to 48 form an integral part of these unconsolidated financial statements.
+
+
+
+
+ Chief Executive Officer Director Chief Financial Officer
+
+
+
+108 PACKAGES LIMITED ANNUAL REPORT 2025 109
+----
+new policy of the GoPb is not to lease state land but to sell it through open auction. Consequently, the 16.2 Commitments: 
+ Company was directed to deposit Rs 500 million with the BoR as security to the payment of outstanding 
+ amount of rent to be determined, with such amount being adjustable against final amount of rent. (i) As of December 31, 2025, the Company has no commitments (2024: Nil).
+ The Company deposited such amount in compliance with the direction on January 10, 2019. The
+ Court further directed Additional Advocate General, Punjab on January 16, 2019 that subject to the Note 2025 2024
+ Court’s approval, two surveyors be appointed for determination of rent based on industrial usage of 17. Property, plant and equipment 
+ (Rupees in thousand)
+ the land for the period from December 2015 till date. The surveyors were appointed, who submitted 
+ their independent valuation reports to BoR and the Court. The matter is pending for further action as of Operating fixed assets 17.1 734,418 593,261
+ the date of the authorization for issue of unconsolidated financial statements. Moreover, the Court has Capital work-in-progress 17.2 3,591 10,869
+ further decided that the land shall be sold through an open auction with the Company getting the first 738,009 604,130
+ right of refusal. 
+ 17.1 Operating fixed assets
+ The management has, on the basis of assessment of fair value of the said portion of land by independent
+ 2025
+ valuers, as appointed by the Court, and its understanding of the prevalent market terms relating to rent of Depreciation Accumulated
+ such properties in the vicinity of the said portion of land, recognised an expense of Rs 186 million (2024: Accumulated Book value
+ Cost as at Cost as at charge / depreciation
+ Additions / depreciation as at
+ Rs 150 million) in respect of rent for the year ended December 31, 2025. The management is confident January December as at January (deletions) as at
+ (deletions) December
+ 1, 2025 31, 2025 for the year December
+ that the final amount of rent will be in congruence with the provision made in these unconsolidated 1, 2025 31, 2025
+ - note 17.1.2 31, 2025
+ financial statements, inter alia based on the fair value determined by the independent valuers and the (Rupees in thousand)
+ relevant facts and circumstances. Leasehold land - note 17.1.1 1,392 - 1,392 424 15 439 953
+ 
+ Furthermore, the management also intends to acquire the title of the said portion of land when the open Buildings on freehold land 120,478 1,738 122,216 12,912 7,218 20,130 102,086
+ auction takes place and is confident that it will be able to meet the highest bid. 
+ Buildings on leasehold land 4,154 - 4,154 4,154 - 4,154 -
+ 
+ 14.4 This represents interest free amounts received from suppliers and truckers as per the respective Other equipment (computers and 
+ agreements and kept in separate bank account maintained for that purpose as required under Section other office equipment) 80,314 33,479 109,633 35,148 17,578 50,089 59,544
+ 217(2) of the Act and are repayable on demand. These deposits have not been utilized by the Company. (4,160) (2,637)
+
+ Furniture and fixtures 688 1,923 2,611 208 690 898 1,713
+ 15. Accrued finance cost -
+ Note 2025 2024 Vehicles 517,963 330,883 676,273 78,882 55,362 106,151 570,122
+ Accrued mark-up/interest on: (172,573) (28,093)
+ (Rupees in thousand) 
+ 724,989 368,023 916,279 131,728 80,863 181,861 734,418
+ - Long term loans from financial institutions - secured 158,361 165,291 (176,733) (30,730)
+ - Preference shares/convertible stock - unsecured 7.1 155,550 155,550
+ - Short term borrowings from financial institutions - secured 25,967 24,587 2024
+ Depreciation Accumulated
+ 339,878 345,428 Cost as at Cost as at Accumulated
+ charge / depreciation Book value
+ Additions / depreciation as at
+ January (deletions) December as at January (deletions) as at December
+ 1, 2024 31, 2024 for the year December
+ 16. Contingencies and commitments 1, 2024
+ - note 17.1.2 31, 2024 31, 2024
+ (Rupees in thousand)
+ 16.1 Contingencies: Leasehold land - note 17.1.1 1,392 - 1,392 410 14 424 968
+ 
+ (i) Claims against the Company by ex-employees not acknowledged as liabilities amounting to Rs 13 Buildings on freehold land 43,946 76,532 120,478 8,705 4,207 12,912 107,566
+ million (2024: Rs 13 million). 
+ Buildings on leasehold land 4,154 - 4,154 4,154 - 4,154 -
+ 
+ (ii) Guarantees issued to the following parties: Other equipment (computers and 
+ other office equipment) 54,664 28,249 80,314 23,966 12,991 35,148 45,166
+ - Pakistan State Oil Company Limited against fuel cards issued to employees amounting to Rs (2,599) (1,809)
+ 13 million (2024: Rs 13 million). Furniture and fixtures 290 398 688 78 130 208 480
+ 
+
+ - Sui Northern Gas Pipelines Limited against supply of gas amounting to Rs 7.5 million (2024: Rs Vehicles 319,654 257,729 517,963 42,906 43,960 78,882 439,081
+ 7.5 million). (59,420) (7,984)
+ 
+
+ - Lahore Electricity Supply Company Limited against supply of electricity amounting to Rs 35.600 424,100 362,908 724,989 80,219 61,302 131,728 593,261
+ million (2024: Rs 35.600 million). (62,019) (9,793)
+ 
+
+ - Director of Excise and Taxation Department in respect of petition pending in Sindh High Court 17.1.1 Leasehold land comprises lands situated in Karachi and Haripur which were obtained by the Company
+ regarding Infrastructure Development Cess amounting to Rs 54 million (2024: Rs 54 million). on lease and are being amortized over the term of 36.5 years and 73 years respectively. The title
+ 
+
+ - Nazir High Court of Sindh against order passed by Customs Appellate Tribunal amounting to Rs of lands remains with the lessor at the end of the lease term. However, leasehold lands have been
+ 12.580 million (2024: Rs 12.580 million). included in property, plant and equipment in accordance with the clarification issued by the Institute of
+ Chartered Accountants of Pakistan through selected opinion.
+ (iv) For contingencies relating to sales tax and income tax, refer notes 22.4 and 23 r
+----
+20.2.2 On April 28, 2025, Systems Limited approved a share split of its ordinary shares at a ratio of 5 shares for Additionally, during the current year, the Company entered into an unsecured, interest‑bearing long‑term
+ 1 share, in its annual general meeting. The share split came into effect on June 2, 2025, following which loan facility of Rs 1,250 million with SPL to support SPL’s fixed capital expenditure. This facility carries
+ the number of shares held by the Company increased from 46,050 to 230,250, with a proportionate an interest rate of six‑month KIBOR plus a spread of 0.15% per annum and is to be repaid in ten
+ reduction in the value per share. There was no change in the Company’s percentage ownership and no equal semi‑annual instalments, following a two‑year grace period, with repayments commencing in
+ cash consideration was involved. November 2027.
+
+ 20.2.3 This represents investment in the ordinary shares of Coca-Cola Beverages Pakistan Limited (‘CCBPL’) 21.2 Bulleh Shah Packaging (Private) Limited
+ that is principally engaged in the production, distribution and sale of sparkling and still beverages. CCBPL
+ is currently classified as a Level 3 financial asset and is measured at fair value on the reporting date During the year, the Company entered into two unsecured, interest‑bearing long‑term loan facility
+ using income approach. Fair value of investment in the ordinary shares of CCBPL has been determined agreements, subordinated to the Company’s external long‑term lenders, amounting to Rs 4,000 million
+ at the reporting date, however, the fair value change was not recorded in these unconsolidated financial and Rs 800 million respectively, with its wholly owned subsidiary, Bulleh Shah Packaging (Private)
+ statements as the impact was immaterial. Limited (“BSPPL”), to optimize the capital structure of BSPPL. Both facilities carried an interest rate of
+ Note 2025 2024 six‑month KIBOR plus a spread of 0.15% per annum.
+ 20.3 Reconciliation of carrying amount (Rupees in thousand)
+ The Rs 4,000 million loan and the Rs 800 million loan were each scheduled to be repaid in ten equal
+ Balance as at beginning of the year 59,630,418 61,516,912 semi‑annual instalments following a two‑year grace period, with repayments commencing in November
+ Investments made during the year 20.1.3 & 20.1.4 3,700,000 602,277 2027 and February 2028 respectively.
+ Fair value gain/(loss) recognised in other
+ comprehensive income 1,844,912 (2,738,771) The Company had the right, at any time during the tenure of the loans and before their maturity dates, to
+ Reversal of impairment 5,910 - convert all or any portion of the outstanding principal amounts into fully paid, non‑assessable ordinary
+ Long term loans to subsidiaries converted shares of BSPPL at a conversion price and on terms to be mutually agreed upon by the parties after
+ to share deposit money 21.1 & 21.2 5,800,000 250,000 settlement of any accrued and unpaid interest.
+ Balance as at end of the year 70,981,240 59,630,418
+ On December 18, 2025, the Company’s Board of Directors decided to convert both loans into an
+ 20.4 Impairment assessment of investments in subsidiaries investment in the equity securities of BSPPL, as disclosed in note 20.3 as share deposit money.
+
+ In respect of the Company’s investments in its three subsidiaries - Tri-Pack Films Limited (TPFL), 21.3 Reconciliation of carrying amount
+ Bulleh Shah Packaging (Private) Limited (BSPPL), and StarchPack (Private) Limited (SPL), certain Note 2025 2024
+ impairment indicators were observed that triggered management to carry out an impairment test of The reconciliation of the carrying amount is as follows:
+ (Rupees in thousand)
+ these investments at the reporting date.
+ Balance as at beginning of the year 1,000,000 250,000
+ Management assessed the recoverable amount of these investments as required by International Disbursement made during the year 6,050,000 1,000,000
+ Accounting Standard 36 - Impairment of Assets, determining it to be higher than the carrying amount. Conversion to share deposit money 20.3 (5,800,000) (250,000)
+ The recoverable amount was determined as the higher of its value in use and fair value less costs of Balance as at end of the year 1,250,000 1,000,000
+ disposal. Hence, the investments are un-impaired as of the reporting date.
+ 22. Advances, deposits, prepayments and other receivables
+ 21. Long term loans to subsidiaries Note 2025 2024
+ (Rupees in thousand) Advances
+ - To employees 8,083 -
+ StarchPack (Private) Limited 21.1 1,250,000 1,000,000 - To suppliers 7,419 1,343
+ Bulleh Shah Packaging (Private) Limited 21.2 - - 15,502 1,343
+ 1,250,000 1,000,000 Due from related parties 22.1 1,101,466 747,865
+ Dividend receivable from subsidiaries 22.2 250,374 300,000
+ 21.1 StarchPack (Private) Limited Profit receivable on bank deposits 1,371 1,736
+ Profit receivable on loan to subsidiary 21 361,179 742
+ In 2024, the Company entered into an unsecured, interest‑bearing long‑term loan facility of Rs 1,000 Trade deposits 4,472 4,472
+ million with its wholly owned subsidiary, StarchPack (Private) Limited (“SPL”), to finance SPL’s fixed Prepayments 22.3 60,968 52,680
+ capital expenditure. The facility carried an interest rate of six‑month KIBOR plus a spread of 0.15% per Balances with statutory authorities:
+ annum and was to be repaid in five equal semi‑annual instalments, following a two‑year grace period, - Customs duty paid in advance 3,189 2,892
+ with repayments commencing in June 2027. - Sales tax receivable 55,905 55,905
+ - Sales tax recoverable 22.4 352,270 352,008
+ On September 1, 2025, the Company and SPL executed an addendum to the facility agreement, 411,364 410,805
+ granting the Company the right, but not the obligation, to convert all or any portion of the outstanding
+ principal amount of the loan into fully paid, non‑assessable ordinary shares of SPL at a conversion price Other receivables 19,041 38,192
+ and on terms mutually agreed by the parties, after settlement o
+----
+28.3 Professional services Note 2025 2024 31.1 This represents the interest cost charged by a subsidiary, Packages Trading FZCO, in respect of
+ (Rupees in thousand) payments it made on behalf of Packages Limited.
+ The charges for professional services include the following
+ in respect of auditors’ remuneration (excluding sales tax) for: Note 2025 2024
+ - Statutory audits 4,778 4,343 32. Taxation (Rupees in thousand)
+ - Half-yearly review 1,116 966
+ - Tax services 4,184 2,500 Final taxes - levy 32.1 182,036 93,540
+ - Advisory services 5,750 - 
+ - Workers’ profit participation fund audit, management Current income tax: 
+ staff employees gratuity funds audits and certifications - For the year 298,395 238,842
+ required under various regulations 3,095 1,517 - Prior years - 2,384
+ - Other assurance services 2,820 2,280 298,395 241,226
+ Out of pocket expenses 1,185 1,384 Deferred income tax 9.1 (4,489) 2,066
+ 22,928 12,990 32.2 293,906 243,292
+ 29. Other expenses 
+ 32.1 This represents final taxes paid under section 150 and section 154 of Income Tax Ordinance, 2001 (ITO
+ Donations 29.1 25,626 1,226 2001), representing levy in terms of requirements of IFRIC 21/IAS 37. 
+ Loss on disposal of operating fixed assets 324 - 
+ Advances written off 107 - 32.2 As explained in note 4.1, the Company’s provision for taxation is based on the consolidated results of
+ 26,057 1,226 the taxation Group.
+ 29.1 This represents donation to:
+ 32.3 Tax charge reconciliation 2025 2024
+ Packages Foundation 29.1.1 22,626 1,226 % age
+ National Management Foundation 29.1.1 3,000 - Numerical reconciliation between the average effective tax rate 
+ 25,626 1,226 and the applicable tax rate 
+ Applicable tax rate as per Income Tax Ordinance, 2001 29.00 29.00
+ 29.1.1 Following is the interest of the Directors of the Company in the donees: Tax effect of: 
+ - Amounts that are not deductible for tax purposes 0.67 -
+ Name of donee Directors/key management Interest in donee - Amounts that are not chargeable to tax - (0.60)
+ personnel of the Company - Amounts that are allowed for tax purposes (1.36) (1.98)
+ Packages Foundation Syed Hyder Ali (Chief Executive) Trustee - Amounts that are chargeable to tax at different rates (13.88) (14.78)
+ Hasan Askari Trustee - Inter-corporate dividend exempt from tax (15.61) (23.85)
+ Syed Aslam Mehdi Trustee - Group taxation as explained in note 4.1 14.86 27.08
+ - Change in prior years’ tax (0.20) 0.11
+ National Management Foundation Syed Hyder Ali (Chief Executive) Trustee (15.52) (14.02)
+ Khurram Raza Bakhtayari Trustee Average effective tax rate charged to
+ (Chief Financial Officer) unconsolidated statement of profit or loss 13.48 14.98
+ No other directors or their spouses had any interest in any of the donees during the year.
+ 33. Remuneration of Chief Executive, Directors and Executives
+ Note 2025 2024
+ 30. Other income (Rupees in thousand) 33.1 The aggregate amount charged in the financial statements for the year for remuneration, including
+ certain benefits, to the Chief Executive, Executive and Non-Executive Directors and Executives of the
+ Income on bank deposits 10,344 23,692 Company are as follows:
+ Gain on disposal of property, plant and equipment - 1,996
+ Chief Executive Executive Director Non-Executive Directors Executives-Note 33.4
+ Gain on disposal of investment properties 58,500 -
+ 2025 2024 2025 2024 2025 2024 2025 2024
+ Technical fee from Packages Lanka (Private) Limited 73,219 80,899 (Rupees in thousand)
+ Short term employee benefits
+ Liabilities no longer payable written back 14,488 9,599 Managerial remuneration 23,043 20,902 1,661 1,159 - - 94,944 67,962
+ Profit on long term loans to subsidiary companies 460,169 52,108 Housing 13,608 12,523 403 275 - - 22,757 17,045
+ Exchange gain - net 8,724 20,730 Utilities 3,163 5,085 90 61 - - 7,243 2,842
+ Others 31,682 31,374 Bonus and incentives 6,269 5,545 - - - - 3,099 3,878
+ Leave passage 1,791 1,584 - - - - 3,547 1,197
+ 657,126 220,398 Reimbursement of medical expenses 14,783 14,378 12 4 - - 4,175 1,973
+ 31. Finance cost Directors’ meeting fees - - - - 19,125 25,075 - -
+ Other allowances and expenses - - 104 269 - - - -
+ Interest and mark-up including commitment charges on: Other perquisites and benefits 29,677 25,466 - - - - 20,063 19,496
+ 92,334 85,483 2,270 1,768 19,125 25,075 155,828 114,393
+ - Long term finances from financial institutions 1,227,754 1,264,316 
+ - Short term borrowings from financial institutions - secured 124,336 165,049 Post employment benefits 
+ Return on preference shares/convertible stock 7.1 155,550 155,550 Contribution to provident, 
+ Bank charges 808 1,172 gratuity and pension funds 7,397 6,525 - - - - 11,107 5,250
+ 99,731 92,008 2,270 1,768 19,125 25,075 166,935 119,643
+ Unwinding of discount on long term advances 8 26,648 2,400
+ Interest on amount due to related parties 31.1 725 - Number of persons 1 1 1 1 8 8 17 15
+ 1,535,821 1,588,487
+ 
+160 PACKAGES LIMITED ANNUAL REPORT 2025 161
+----
+33.2 The Company also provides the Chief Executive and some of the directors and executives with 34.2 This represents remuneration of the Chief Executive, executive and non-executive directors and some
+ Company maintained cars, fuel and utilities, amounting to Rs 17.27 million that represents depreciation of the executives that are included in the remuneration disclosed in note 33 to these unconsolidated
+ of such cars and the cash value of fuel and utilities. financial statements.
+ 33.3 Premium charged in the financial statements in respect of directors’ indemnity insurance policy, 34.3 All transactions with related parties have been carried out on mutually agreed terms and conditions.
+ purchased by the Company during the year, amounted to Rs 0.666 million (2024: Rs 0.847 million).
+ 33.4 The Chief Executive and certain executives of the Company are providing services to group companies 34.4 The related parties with whom the Company had entered into transactions or had arrangements/
+ and hence, their proportionate remuneration is accordingly charged to such companies. agreements in place during the year have been disclosed below along with their basis of relationship:
+
+ 34. Transactions with related parties
+ % age of shareholding in
+ Name Relationship
+ The related parties includes subsidiaries, joint venture, associates, related parties on the basis of the Company
+ common directorship, group companies, key management personnel including directors and post- Packages Lanka (Private) Limited Subsidiary None
+ employment staff retirement plans. Key management personnel are those persons having authority Bulleh Shah Packaging (Private) Limited Subsidiary None
+ and responsibility for planning, directing and controlling the activities of the company, directly or Tri-Pack Films Limited Subsidiary None
+ indirectly, including any director (whether executive or otherwise) of that Company. The Company in Packages Real Estate (Private) Limited Subsidiary None
+ the normal course of business carries out transactions with various related parties. Amounts due from Chantler Packages Inc. Subsidiary None
+ Packages Convertors Limited Subsidiary None
+ and to related parties are shown under receivables and payables. Related party transactions carried
+ Packages Investments Limited Subsidiary None
+ out during the year are as follows: Packages Power (Private) Limited Subsidiary None
+ Anemone Holdings Limited Subsidiary None
+ Relationship with 2025 2024
+ Nature of transactions Note DIC Pakistan Limited Subsidiary None
+ the Company (Rupees in thousand) StarchPack (Private) Limited Subsidiary None
+ i. Subsidiary companies Reimbursement of expenses Hoechst Pakistan Limited Subsidiary None
+ charged to Company 65,526 6,591 IGI Life Insurance Limited Associate None
+ Reimbursement of expenses IGI Holdings Limited Associate 6.04%
+ charged by Company 21,637 13,178 IGI Finex Securities Limited Associate 0.00%
+ Investment in equity instruments 9,500,000 852,277 IGI FSI (Private) Limited Associate None
+ Long term loans given to IGI General Insurance Limited Associate None
+ subsidiary companies 1,250,000 1,000,000 IGI Investment (Private) Limited Associate 29.88%
+ Reimbursement of salaries to Company 1,343,553 969,427 OmyaPack (Private) Limited Joint Venture None
+ Reimbursement of salaries by Company 41,221 75,739 Packages Foundation Common Director/Governor None
+ Rental income 735,318 647,773 Packages Limited Employees
+ Management & technical fee 73,219 80,899 Gratuity Fund Post Employment Benefit Plan 0.12%
+ Dividend income 3,592,100 3,277,076 Packages Limited Management Staff
+ Profit on long term loan to Pension Fund Post Employment Benefit Plan 0.74%
+ subsidiary company 460,169 52,108 Packages Limited Employees
+ Provident Fund Post Employment Contribution Plan 2.31%
+ ii. Associates Insurance premium expense 121,311 93,650 S.C. Johnson & Sons of Pakistan
+ Dividend paid 481,558 734,448 (Private) Limited Common directorship None
+ Reimbursement of salaries to Company 216,587 157,684 Babar Ali Foundation Common director/Trustee 11.30%
+ Reimbursement of salaries by Company - 2,200 Gurmani Foundation Common director/Trustee 1.34%
+ Dividend income 97,715 90,198 Syed Maratib Ali Trust Common director/Trustee None
+ Rental and other income 7,325 6,000 Syed Hyder Ali Chief Executive Officer 5.55%
+ iii. Joint Venture Reimbursement of salaries to Company 27,614 22,075 Towfiq Habib Chinoy Director 0.04%
+ Dividend income 200,000 75,000 Tariq Iqbal Khan Director 0.01%
+ Rental and other income 2,746 2,497 Syed Shahid Ali Director 0.14%
+ iv. Retirement funds Expense charged in respect Josef Meinrad Mueller Director None
+ of retirement plans 34.1 292,066 290,244 Hasan Askari Director 0.00%
+ Dividend paid 42,486 97,516 Saba Kamal Director 0.00%
+ Atif Aslam Bajwa Director None
+ v. Key management personnel Salaries and other employee benefits 34.2 178,513 153,748 Osman Khalid Waheed Director 0.00%
+ Dividend paid 76,896 141,594 Syed Aslam Mehdi Director 0.01%
+ vi. Other related parties Donation expense 22,626 1,226 Khurram Raza Bakhtayari Key Management Personnel None
+ Reimbursement of salaries to Company 6,520 5,313 Muhammad Faizan Mehmood Khan Key Management Personnel None
+ Syed Babar Ali Key Management Personnel None
+ 34.1 Employees’ provident and management staff pension fund related disclosure Jawad Gillani Key Management Personnel None
+ Soban Waqar Key Management Personnel None
+ Muhammad Ali Sheikh Key Management Personnel None
+ All investments in collective investment schemes, listed equity, and listed debt securities out of provident
+ Waqas Munir Key Management Personnel None
+ fund and management staff pension fund (defined contribution plan) have been made in accordance Iqra Sajjad Key Management Personnel None
+ with the provisions of Section 218 of the Act and the conditions specified thereunder as applicable at Muhammad Faisal Haneef Key Management Personnel None
+ the time of making such investments. All fresh investments are now being 
+----
+23.
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+
+
+ 
+ 
+ 
+
+
+
+
+232 PACKAGES LIMITED
+ Operating fixed assets
+ Capital work-in-progress
+ Property, plant and equipment (‘PPE’)
+
+
+
+
+ Major spare parts and stand-by equipment
+ There are no commitments with related parties.
+ 22. Contingencies and commitments 
+
+
+
+
+ 17,201.48 million). 
+ million). 
+ 22.2 Commitments 
+ 5,832.384 million). 
+ 105.690 million (2024: Rs 105.690 million). 
+ 22.1 Contingencies other than disclosed elsewhere, in respect of: 
+
+
+
+
+ 
+ 23.3
+ 23.2
+ 23.1
+ Note 2025
+
+
+ 98,485,836
+
+
+ 108,303,840
+ 1,072,449
+ 8,745,555
+ (Rupees in thousand)
+ 2024
+ (iii) For contingencies relating to sales tax and income tax, refer to notes 34 and 35 respectively.
+
+
+
+
+ 95,935,854
+
+
+ 107,469,125
+ 923,058
+ 10,610,213
+ (ii) Letters of credit and contracts other than for capital expenditure Rs 12,171.01 million (2024: Rs
+ (i) Letters of credit and contracts for capital expenditure Rs 2,020.239 million (2024: Rs 4,328.995
+ (ii) Letters of guarantee issued to various parties aggregating to Rs 8,923.342 million (2024: Rs
+ (i) Claims against the Group by ex-employees not acknowledged as liabilities amounting to Rs
+
+
+
+
+ 23.1 Operating fixed assets 2025
+ Accumulated
+ Accumulated Depreciation Book value
+ Cost as at Cost as at depreciation
+ Exchange Additions/ depreciation Exchange charge / as at
+ January December and impairment
+ differences (deletions) as at January differences (deletions) December
+ 1, 2025 31, 2025 as at December
+ 1, 2025 for the year 31, 2025
+ 31, 2025
+ (Rupees in thousand)
+ Freehold land - note 23.1.1 and 23.1.2 1,096,829 (28,144) - 1,068,685 - - - - 1,068,685
+ Leasehold land - note 23.1.3 12,955,416 - - 12,955,416 414,010 - 100,090 514,100 12,441,316
+ *Buildings on freehold land 12,878,541 (8,807) 931,111 13,800,845 2,202,688 (714) 498,053 2,700,027 11,100,818
+
+ Buildings on leasehold land - note 23.1.3 3,787,573 382 692,189 4,480,144 565,570 221 346,593 912,384 3,567,760
+ Plant and machinery 87,726,985 (46,189) 5,990,784 93,082,156 26,774,366 (35,972) 6,439,628 32,661,440 60,420,716
+ (589,424) (516,582)
+ Other equipment (computers, lab
+ equipment and other office equipment) 6,718,513 (22,309) 2,421,905 9,083,873 2,723,708 (13,388) 737,991 3,422,212 5,661,661
+ (34,236) (26,099)
+ Furniture and fixtures 371,224 (1,741) 51,515 418,026 213,516 (1,372) 31,760 243,089 174,937
+ (2,972) (815)
+ Vehicles 3,993,157 (392) 1,729,129 5,068,840 698,526 1,187 413,989 1,018,897 4,049,943
+ (653,054) (94,805)
+ 129,528,238 (107,200) 11,816,633 139,957,985 33,592,384 (50,038) 8,568,104 41,472,149 98,485,836
+ (1,279,686) (638,301)
+
+ *Additions during the year includes an amount of Rs 782.199 million which is transferred in from investment property.
+
+
+
+ 2024
+ Accumulated
+ Accumulated Depreciation Book value
+ Cost as at Cost as at depreciation
+ Exchange Additions/ depreciation Exchange charge / as at
+ January December and impairment
+ differences (deletions) as at January differences (deletions) December
+ 1, 2024 31, 2024 as at December
+ 1, 2024 for the year 31, 2024
+ 31, 2024
+ (Rupees in thousand)
+ Freehold land - note 23.1.1 and 23.1.2 1,012,753 47,596 36,480 1,096,829 - - - - 1,096,829
+ Leasehold land - note 23.1.3 12,955,416 - - 12,955,416 290,472 - 123,538 414,010 12,541,406
+ Buildings on freehold land 9,457,726 13,762 3,420,953 12,878,541 1,730,116 222 472,628 2,202,688 10,675,853
+ (13,900) (278)
+ Buildings on leasehold land - note 23.1.3 395,368 (645) 3,392,850 3,787,573 312,144 (284) 253,710 565,570 3,222,003
+
+ Plant and machinery 64,255,594 74,177 23,818,434 87,726,985 21,440,263 57,197 5,643,882 26,774,366 60,952,619
+ (421,220) (366,976)
+ Other equipment (computers, lab
+ equipment and other office equipment) 4,730,909 23,047 2,039,240 6,718,513 2,113,745 19,850 651,299 2,723,708 3,994,805
+ (74,683) (61,186)
+ Furniture and fixtures 312,611 2,623 56,741 371,224 183,035 2,137 28,800 213,516 157,708
+ (751) (456)
+ Vehicles 2,760,585 825 1,733,680 3,993,157 457,876 789 350,657 698,526 3,294,631
+ (501,933) (110,796)
+ 95,880,962 161,385 34,498,378 129,528,238 26,527,651 79,911 7,524,514 33,592,384 95,935,854
+ (1,012,487) (539,692)
+ANNUAL REPORT 2025 233

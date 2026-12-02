@@ -1,0 +1,648 @@
+Label: N32-021
+Company: Premium Textile Mills Limited
+Report year (YEAR): 2025
+
+STRENGTHS ,WEAKNESSES ,OPPORTUNITIES
+ AND THREAT ANALYSIS (SWOT)
+ STRENGTHS: OPPORTUNITIES:
+1. Wide range of customers – loyal customer base 1. Expansion possibilities in socks operations
+2. Consists of two segments –spinning and socks 2. Possibility of wind power generation due to suitable
+3. Indirect exports through local customers location in Nooriabad
+4. Constant investment in BMR. 3. Possibility of hiring staff on basis of specific experience
+5. Certification of various types obtained from agencies and achievements
+6. Investment in new technology every three years 4. Marketing strategy for exploring export market for socks
+7. Captive power plant in the form of gas generators, solar in various regions worldwide.
+ energy & wind energy (tentatively by Aug 2026) 5. Notable and famous brands for socks exports
+9. Emphasis for recycled yarn to save the environment 6. Skilled management team with proven track record
+
+
+
+
+ WEAKNESSES:
+ THREATS:
+1. A leveraged company. Dependance on long term finance
+ 1. Increase in fuel costs.
+ for BMR and short-term finance for running day to day
+ 2. Imposition of new taxes and duties
+ affairs of the company.
+ 3. Technological investments dependent on loans
+2. Severe competition in both spinning and socks.
+ 4. Increased competition for socks business
+3. Dependance on cotton crop production. Prices not
+ 5. Political uncertainty
+ completely elastic because of local crop conditions
+ 6. Uncertain economic conditions of the country
+4. Direct exports limited to few customers.
+ 7. Fluctuation in Kibor rates
+5. High costs due to inflationary pressure on Fuel & Energy.
+ 8. Increase in foreign exchange rates
+6. Labor intensive company
+ 9. Unpredictable policies of the Govt
+----
+LIFE BELOW WATER
+
+OUR COMMITMENT TO
+SUSTAINABLE DEVELOPMENT
+(GOALS)
+ - Obtaining another ETP for water
+ treatment
+
+ - Re using treated water for chiller,
+As part of our commitment we are actively contributing to multiple global boiler and cooling tower
+
+goals through innovation, community engagement, and environmental - Preserving natural resources by
+ recycling waste
+responsibility. Below is a summary of our key initiatives aligned with each
+goal:
+
+
+
+ CLIMATE ACTION INDUSTRY INNOVATIONS LIFE ON LAND
+ AND INFRASTRUCTURE
+
+
+
+
+ - Miyawaki forest under process - Nautilus system for on line - Desertification to be avoided
+ monitoring of machines & at all costs
+ - Reduction in greenhouse gas production
+ emission in dyeing plant - Reduction of land filled waste
+ - Fulfilling new certification
+ - Transition to Renewable energy requirements - Reversal of land degradation
+ (both solar and wind power) because of arid and dry conditions
+ - Industry 4 machines to be
+ equipped with regenerated motors.
+
+
+
+
+ GENDER EQUALITY DECENT WORK AND RENEWABLE AND
+ ECONOMIC GROWTH CLEAN ENERGY
+
+
+
+ - Hiring of women in all departments - Employment of local residents. Also
+ in the head office provide decent accommodation to those - Solar PV capacity to increase
+ live in far off areas. to 19.8 MW in the coming year
+ - Ensure equal opportunities for - Employment of individuals with disability
+ all employees - Erection of wind turbines
+ - Collaboration with the Citizen of 7.5 MW
+ - Providing leadership roles to Foundation (TCF ) to provide education
+ women and training - Energy efficient motors IE 3
+ and IE 4
+ - Parks and Green spaces for workers
+ and their families.
+
+
+
+
+ RESPONSIBLE PARTNERSHIPS TO IT IMPLEMENTATIONS
+ CONSUMPTION ACHIEVE THE GOALS
+ & PRODUCTION
+
+
+ - AI-Driven Transformation
+ - Diverse range of fibers suited to
+ the environment - Partnership with WWF for regenerative
+ agricultural farming practices in Sindh
+ - Machine Learning Integration
+
+ - Specialized fiber blends from pre - Employment of 1021 farmers with - SAP S/4HANA Migration
+ consumer waste 8023 acres of cotton area
+ - SAP B1/HANA Stability
+ - New technology to be adopted for - Benefits of Green Kapaas will be
+ obtained. (Organic Cotton)
+ this purpose - Next-Gen Network Infrastructure
+
+ - Improve in house recycling program - Smart Machine Automation
+----
+Principal Activity: Water Risk Management:
+ Our Effluent Treatment Plant (ETP) treats up to
+ The principal activity of the Company is
+ 750m³ of water daily, ensuring that water used
+ manufacturing of yarn and socks.
+ in the dyeing process is treated to prevent
+ Principal Risks: environmental contamination. This also helps
+ The principal risks impacting the company’s us comply with regulatory requirements and
+ business are as follows: supports water conservation efforts.
+
+ Increase in production costs due to rising
+ Sustainable Agriculture and Community
+ inflation.
+ Development:
+ Increase/Decrease in foreign currency
+ In collaboration with WWF Pakistan, we have
+ exchange rates due to the devaluation of the
+ launched a 5-year plan for an
+ Pakistani Rupee.
+ organic/regenerative cotton project covering
+ Possibility of inventory losses leading to a
+ 8,000 acres in Pacca Chang, South Eastern
+ reduction in profit.
+ Pakistan. The project aims to produce 5,800
+ Levy of additional taxes on imported items
+ metric tons of seed cotton and 2,030 metric
+ and other levies on power and gas tariffs.
+ tons of lint cotton annually.
+ Geopolitical and Trade Policy Uncertainty
+
+ Sustainability-Related Risks This initiative supports sustainable/organic
+ agricultural practices, reduces reliance on
+ Management: chemical fertilizers and pesticides, and brings
+ At Premium Textile Mills, we actively identify, positive environmental and social changes to
+ assess, and manage sustainability-related risks local communities.
+ that could impact our operations and long-term
+ growth. Our comprehensive risk management Product Innovation and Circular Economy:
+ framework includes the following strategies: By developing sustainable materials like
+1. Risk Identification and Assessment: regenerated yarn and Luna yarn, and utilizing
+ recycling machines whereby used fabric is
+ We continuously monitor and identify
+ re-converted into fabric and re-spun into yarn,
+ potential sustainability-related risks across
+ we reduce reliance on virgin resources and
+ environmental, social, and governance
+ promote a circular economy. This strategy
+ domains. This involves evaluating risks such as
+ mitigates risks associated with resource
+ climate change, resource scarcity, regulatory
+ depletion and aligns with consumer demand
+ changes, and evolving consumer expectations
+ for environmentally friendly products.
+ for sustainable products.
+2. Risk Mitigation Strategies: Regulatory Compliance and Preparedness:
+ To address these risks, we have implemented the We stay ahead of regulatory changes by
+ following measures: maintaining proactive engagement with
+ Climate Risk Mitigation: policymakers and industry stakeholders.
+ We have invested in renewable energy sources Regular audits and compliance checks ensure
+ by expanding our solar capacity from 5.2 MW adherence to environmental, social, and
+ to 20 MW in the last 2 years, reflecting a 14.8 governance regulations, reducing the risk of
+ MW increase, which represents a 285% non-compliance penalties.
+ growth. In addition to above, we are installing a
+ 7.5 MW wind power project. These initiatives Stakeholder Engagement and Transparency:
+ will diversify our renewable energy portfolio, We maintain open communication with
+ reduce reliance on fossil fuels, and enhance stakeholders, including investors, customers,
+ energy security. By combining both solar and and communities, to understand their
+ wind sources, we aim to stabilize clean energy concerns and expectations. Transparent
+ generation throughout the year, thereby reporting on our sustainability performance
+ lowering greenhouse gas emissions and builds trust and helps us identify emerging
+ reinforcing our long-term commitment to risks early.
+ carbon neutrality.
+----
+KEY
+FINANCIAL DATA Six Year Overview
+ 2025 2024 2023 2022 2021 2020
+ OPERATING DATA (Rupees)
+
+ Sales (net) 29,012,414,814 27,075,690,885 22,828,702,999 19,976,813,131 11,484,466,704 8,771,413,766
+
+ Cost of Goods sold 25,131,382,554 23,253,194,298 18,889,278,788 14,394,726,682 9,030,179,730 7,546,976,748
+
+ Gross profit 3,881,032,257 3,822,496,587 3,939,424,211 5,582,086,449 2,454,286,974 1,224,437,018
+
+ Operating profit 2,800,259,921 2,842,295,784 3,113,048,051 4,956,172,338 2,069,720,237 923,344,117
+
+ Financial charges and others 2,109,797,080 2,945,632,966 1,615,375,328 346,662,750 565,788,183 653,176,821
+
+ Profit/(Loss) before Taxation 690,462,841 (103,337,182) 1,497,672,723 4,609,509,588 1,503,932,054 270,167,296
+
+ Profit/(Loss) After Taxation 190,915,249 (452,130,304) 1,042,643,340 4,310,377,380 1,386,258,794 181,451,855
+
+
+ FINANCIAL DATA
+
+ Shareholders equity 8,748,343,837 8,515,123,447 9,093,090,668 8,308,047,637 3,372,572,329 2,050,330,119
+
+ Long Term Liabilities 6,327,153,557 7,286,238,600 5,903,407,449 4,743,782,747 4,309,884,273 2,366,168,168
+
+ Deferred liabilities 1,447,773,413 1,644,520,885 1,380,233,924 1,074,679,814 976,906,148 311,423,425
+
+ Current Liabilities 12,940,852,287 13,093,874,219 11,672,170,767 6,815,944,038 4,596,957,050 4,827,264,420
+
+ 29,464,123,094 30,539,757,151 28,048,902,808 20,942,454,236 13,256,319,800 9,555,186,132
+
+ Fixed Assets 14,559,207,565 14,995,899,581 12,170,206,485 10,011,202,510 6,788,402,075 4,207,779,137
+
+ Intangible Assets - - 18,221,220 - - -
+
+ Long term advances & deposits 34,927,847 24,774,864 31,937,719 19,323,290 2,768,255 2,149,100
+
+ Current assets 14,869,987,682 15,519,082,706 15,828,537,384 10,911,928,436 6,465,149,470 5,345,257,895
+
+ 29,464,123,094 30,539,757,151 28,048,902,808 20,942,454,236 13,256,319,800 9,555,186,132
+
+
+ KEY RATIOS
+
+ Gross Profit 13.37% 14.12% 17.26% 27.94% 21.37% 13.96%
+
+ Operating margin 9.65% 10.49% 13.64% 24.81% 18.02% 10.53%
+
+ Net Profit / (Loss) 0.65% (1.66) 4.57% 21.58% 12.07% 2.07%
+
+ Current Ratio 1.14 1.18 1.36 1.63 1.41 1.11
+
+ Earnings / (Loss) per share (Rupees) 30.98 (73.36) 169.18 699.40 224.93 29.44
+
+ Break up value of shares (Rupees) 1419.49 1,381.65 1,475.43 1,348.05 547.23 332.68
+
+ Cash dividend % 20% - 250% 1000% 500% 80%
+
+
+ STATISTICS
+
+ Spindles Installed 93,471 93,471 91,455 91,782 85,538 81,660
+
+ Spindles worked 79,547 84,851 79,440 87,742 81,348 69,778
+
+ Production capacity 20/s in kgs 36,921,351 36,060,227 34,590,153 42,257,781 33,349,596 33,620,034
+
+ Actual Production 31,455,421 33,565,980 30,537,955 39,968,903 31,432,443 28,728,098
+ Conversion 20/s kgs
+
+ No. of Knitting Machines installed 272 264 208 - - -
+
+ No of Kniiting Machines operated 272 264 208 - - -
+
+ Installed capacity of socks in Dozen 2,965,418 2,302,560 2,160,000 - - -
+
+ Actual production of socks in Dozen 2,586,707 1,863,088 719,221 - - -
+----
+Premium Textile Mills Limited
+
+Statement of Financial Position
+As at June 30, 2025 (Restated) (Restated)
+ 2025 2024 2023
+ Note –––––––––––––––––––Rupees –––––––––––––––––––
+ASSETS
+
+Non- current assets
+Property, plant and equipment 4 14,559,207,565 14,995,899,581 12,170,206,485
+Intangible assets - - 18,221,220
+Long term loan, advances and deposits 5 34,927,847 24,774,864 31,937,719
+ 14,594,135,412 15,020,674,445 12,220,365,424
+Current assets
+Stores and spares 6 759,667,410 756,085,951 569,409,130
+Stock in trade 7 6,375,813,009 6,419,117,631 8,973,797,538
+Trade debts - net 8 6,722,387,168 7,275,865,808 4,606,616,224
+Tax refunds due from Government 9 646,403,919 363,458,252 81,050,422
+Loan, advances, deposits, prepayments and other receivables 10 175,693,278 240,966,179 885,466,213
+Cash and bank balances 11 190,022,898 463,588,885 712,197,857
+ 14,869,987,682 15,519,082,706 15,828,537,384
+Total assets 29,464,123,094 30,539,757,151 28,048,902,808
+
+EQUITY AND LIABILITIES
+
+Share capital and reserves
+Authorized capital
+7,000,000 (June 30, 2024: 7,000,000) ordinary shares
+ of Rs. 10/- each 70,000,000 70,000,000 70,000,000
+
+Issued, subscribed and paid-up capital 12 61,630,000 61,630,000 61,630,000
+Capital reserve
+Surplus on revaluation of plant and electrical instruments
+ - net of deferred tax 13 926,387,771 1,030,764,869 1,166,090,174
+Revenue reserve
+Unappropriated profits 7,760,326,066 7,422,728,578 7,865,370,494
+Total equity 8,748,343,837 8,515,123,447 9,093,090,668
+
+LIABILITIES
+
+Non-current liabilities
+Long term financing - secured 14 6,327,153,557 7,286,238,600 5,903,407,449
+Deferred liabilities 15 1,447,773,413 1,644,520,885 1,380,233,924
+ 7,774,926,970 8,930,759,485 7,283,641,373
+Current liabilities
+Trade and other payables 16 1,894,845,666 2,259,553,858 2,133,599,183
+Accrued markup 17 273,027,631 512,826,194 505,719,136
+Short term borrowings - secured 18 9,051,289,516 9,079,025,121 8,136,883,241
+Unclaimed dividend 10,443,087 10,448,093 9,770,976
+Current maturity of government grant 198,022,091 192,068,879 149,417,152
+Current maturity of Gas Infrastructure Development Cess 211,438,954 101,122,978 -
+Current maturity of long term financing 14 1,301,785,342 938,829,096 736,781,079
+ 12,940,852,287 13,093,874,219 11,672,170,767
+Contingencies and commitments 19
+Total equity and liabilities 29,464,123,094 30,539,757,151 28,048,902,808
+
+The annexed notes from 1 to 39 form an integral part of these financial statements.
+
+
+
+
+ Chief Executive Officer Director Chief Financial Officer
+----
+ddeferred
+ f d governmentt grantt iin th
+ the statement
+ t t t off fi
+ financial
+ i l position.
+ iti S Subsequently,
+ b tl a portion
+ ti off thi
+ this ddeferred
+ f d grantt iis recognized
+ i d
+ as income in profit or loss in proportion to the recognition of interest cost on the outstanding loan balance (based on the
+ effective interest rate method).
+
+ 2025 2024
+ –––––––––– Rupees ––––––––––
+14.3 Financing Scheme for Renewable Energy - secured
+
+ Opening carrying amount - net of deferred grant 295,141,190 152,166,846
+
+ Funds borrowed during the year:
+ Loan proceeds received from the bank - 349,162,000
+ Less: Element of government grant recognized
+ as deferred income - (218,267,251)
+ - 130,894,749
+ Interest recognized on unwinding of the liability 48,641,391 17,887,183
+ Loan installments paid during the year (38,031,922) (5,807,588)
+
+ Closing carrying amount - net of deferred grant 305,750,659 295,141,190
+
+ Current maturity shown under current liabilities 59,246,039 ` 39,484,817
+ Non-current maturity shown under non-current liabilities 246,504,620 255,656,373
+
+ 305,750,659 295,141,190
+
+14.3.1 The Company has obtained a long term financing facility from M/s. Bank Al Habib Limited under the State Bank of
+ Pakistan's (SBP) Financing Scheme for Renewable Energy (REFF) notified vide IH & SMEFD Circular No. 10 of 2019
+ dated July 26, 2019. As at the reporting date, the facility available to the Company under the scheme amounted to Rs. 531.5
+ million (2024:Rs. 531.5 million) and the draw down amount is Rs. 546.6 million (2024: Rs. 592 million).
+
+ The principal terms and conditions of the facility are as follows:
+
+ (a) The applicable markup rate is 4% per annum (2024: 4%);
+
+ (b) The tenor of the facility is 10 to 12 years (including 2 years moratorium period, commencing from the date of
+ disbursement of the funds); and
+
+ (c) Each tranche of the loan is to be repaid in 39 equal quarterly instalments.
+
+ (d) The facility is secured against First Equitable charge over fixed assets of the company for Rs.3,542 million (2024:Rs.
+ 3,542 million) , registered hypothecation charge over the procured machinery imported / to be imported under this
+ facility.
+
+ Since the facility carries an interest rate which is well below the market interest rate prevailing as on the date of
+ disbursement of funds, the financing is considered to contain an element of government grant as per the IAS 20 'Accounting
+ for Government Grants and Disclosure of Government Assistance'. Accordingly, the Company measures the loan liability at
+ its fair value (determined on a present value basis) and recognizes at initial recognition, the difference between the
+ disbursement proceeds received from the bank and the said fair value as deferred income in the statement of financial
+ position. Subsequently, this deferred income is recognized as other income in profit or loss in proportion to the recognition
+ of interest cost on the outstanding loan balance (based on the effective interest rate method).
+
+
+14.4 This term finance facility has been sanctioned by Bank Al-Habib Limited amounting to Rs. 3,300 million specifically for
+ retirement of LCs opened for enhancement in the production capacity through the additions in Property, Plants and
+ Equipment. The Company has utilized Rs. 2,321. 8 million against sanctioned limit of the facility. The tenor of the loan is
+ ten years inclusive of 2 years grace period and are repayable in equal quarterly installments commencing from the date of
+----
+2025 2024
+14.12 Financing Scheme for Renewable Energy - secured –––––––––– Rupees ––––––––––
+
+ Opening carrying amount - net of deferred grant 83,041,511 -
+
+ Funds borrowed during the year:
+ Loan proceeds received from the bank - 159,995,480
+ Less: Element of government grant recognized
+ as deferred income - (78,889,171)
+ - 81,106,309
+ Interest recognized on unwinding of the liability 20,480,216 2,671,640
+ Loan installments paid during the year (17,493,032) (736,438)
+
+ Closing carrying amount - net of deferred grant 86,028,695 83,041,511
+
+ Current maturity shown under current liabilities 20,121,004 14,217,484
+ Non-current maturity shown under non-current liabilities 65,907,691 68,824,027
+ 86,028,695 83,041,511
+
+14.12.1 During the year ended June 30, 2024, the Company has obtained a long term financing facility amounting to Rs. 159.9
+ million from M/s. Meezan bank limited under the State Bank of Pakistan's (SBP) Financing Scheme for Renewable Energy
+ (REFF) notified vide IH & SMEFD Circular No. 10 of 2019 dated July 26, 2019. As at the reporting date, the facility
+ available to the Company under the scheme amounted to Rs.160 million (2024: 160 million) and the drawn down amount is
+ Rs. 151.6 million (2024: 160 million).
+
+ The principal terms and conditions of the facility are as follows:
+
+ (a) The applicable markup rate is 5% per annum (2024: 5%);
+
+ (b) The tenor of the facility is 10.5 years (including 6 months moratorium period, commencing from the date of
+ disbursement of the funds); and
+
+ (c) Each tranche of the loan is to be repaid in 38 equal quarterly instalments.
+
+ (d) The facility is secured against First exclusive charge over solar power project of 4.02 megawatt with 25 % margin, to
+ be imported under this facility .
+
+ Since the facility carries an interest rate which is well below the market interest rate prevailing as on the date of
+ disbursement of funds, the financing is considered to contain an element of government grant as per the IAS 20 'Accounting
+ for Government Grants and Disclosure of Government Assistance'. Accordingly, the Company measures the loan liability at
+ its fair value (determined on a present value basis) and recognizes at initial recognition, the difference between the
+ disbursement proceeds received from the bank and the said fair value as deferred income in the statement of financial
+ position. Subsequently, this deferred income is recognized as other income in profit or loss in proportion to the recognition
+ of interest cost on the outstanding loan balance (based on the effective interest rate method).
+
+14.13 This represents long term finance facility (LTFF), under LTFF scheme of the State Bank of Pakistan, for import of
+ machineries, to be repaid within 10 years, starting subsequent to the 2 year moratorium, and expiring in January 2032. The
+ loan is secured against 1st exclusive charge over specific imported machinery of Rs. 1,334 million (2024: Rs. 1,334
+ million) with 25% margin . The rate of mark-up is SBP refinance rate plus 1% (2024: SBR refinance rate plus 1%) per
+ annum.
+
+14.14 This term finance facility has been sanctioned by Habib Metropolitan Bank Limited amounting to Rs. 789 million
+ specifically for retirement of LCs opened for enhancement in the production capacity through the additions in Property,
+ Plants and Equipment. The Company has utilized Rs. 579 million against sanctioned limit of the facility. The tenor of the
+ loan is ten years inclusive of 2 years grace period and are repayable in equal quarterly installments commencing from the
+ date of first disbursement. This term loan is secured by way of first exclusive charge over specific imported machinery of
+ Rs. 1,334 million with 25% margin. The rate of markup is equal to 3M KIBOR plus 1% (2024: 3M KIBOR plus 1%). The
+ facility is expiring in May 2033.
+
+14.15 This represents long term finance facility (LTFF), under LTFF scheme of State Bank of Pakistan, for the import of
+ machineries and financing for a period of 10 years against the purpose of retiring the import LC's of machinery. The loan
+ amount is to be repaid in 10 years including 2 years grace period expiring in January 2032, the loan is secured against first
+ parri passu charge over present and future fixed assets of the company along with 25% margin. Markup rate is SBP
+ refinance rate with spread of 1% per annum.
+----
+However, the Company filed an appeal against SHC’s decision in the Supreme Court (SC), which, vide its order announced
+ in September 19, 2021, granted interim relief, based on its opinion that the law, prima facie, suffers from constitutional and
+ legal defects including competence of provincial legislature to legislate on the subject, and directed that till further orders,
+ operation of the impugned judgement of SHC dated June 04, 2021 and recovery of impugned levy shall remain suspended.
+ Further, the petitioners shall keep the bank guarantees already submitted by them pursuant to the orders of SHC valid,
+ operative and enforceable, and shall furnish fresh bank guarantees equivalent to the amount of levy claimed by the
+ respondents, against release of future consignments of imported goods.
+
+
+ In view of the Supreme Court's above order, since July 2019 no provision for the infrastructure cess payable, amounting to
+ Rs. 556 million (2024: Rs.406 million) has been recognized in these financial statements.
+
+19.1.2 The Company has not recognized the additional amount of cess in respect of GIDC amounting to Rs. 295.6 million (being
+ the difference of Rs. 441 million recognized in books as mentioned in note 15.2.1, and Rs. 736.8 million as notified to the
+ Company through monthly gas bills upto July 2020).
+19.1.3 The Company has not recorded the provision of Super tax under section 4C of Income Tax Ordinance, 2001 for the tax year
+ 2024 amounting to Rs. 89 million in accordance with the opinion of its legal counsel which states that the super tax under
+ Section 4C does not apply to the income of the Company which is subject to the Full and Final Taxation Regime.
+ According to the opinion, the imposition of super tax on income that is not recognized under normal tax principles would
+ contravene the provisions of the Ordinance. Moreover, the matter is currently pending with Islamabad High Court for a
+ final judgement and ultimate outcome is expected to be in favor of the Company.
+
+19.1.4 During the year, the Off the Grid (Captive Power Plants) Levy Ordinance, 2025 was promulgated by the President on 31
+ January 2025 and, within 120 days, was approved by Parliament on 10 June 2025. Under this Act, every captive power
+ plant is required to pay a levy to the Federal Government on the consumption of natural gas or RLNG at the rate prescribed
+ under Section 4 of the Act, as notified by the Federal Government from time to time. However, notifications have so far
+ been issued only for the months of February and March 2025. For the months of April, May, and June 2025, no rate has yet
+ been notified; therefore, due to the uncertainty of the amount, no provision has been recognized for these periods.
+
+ 2025 2024
+19.2 Commitments Note –––––––– Rupees –––––––––––
+
+ Commitments in respect of capital expenditure 168,278,899 61,344,392
+ Commitments in respect of Organic cotton project 53,973,263 157,449,670
+ Letter of credit to Sui Southern Gas Company Limited 628,074,500 358,519,000
+ Letters of guarantee against:
+ - Sindh Infrastructure Development Cess 635,000,000 485,000,000
+ - Electric connection 15,942,340 15,942,340
+ - Employees' fuel card 2,300,000 2,200,000
+ - Off the Grid (Captive Power Plants) Levy 58,361,680 -
+ - Super tax in respect of tax year 2022 18,862,461 18,862,461
+ Letters of credit issued in respect of purchase of raw material and store items 174,575,076 885,062,246
+
+20. SALES - net
+
+ Local sales 20.1 993,172,690 1,194,708,704
+ Export sales - indirect 20.2 21,479,341,239 20,660,311,409
+ Export sales - direct 20.3 6,662,766,787 5,395,717,106
+ Wastage sales 20.4 25,919,432 26,541,790
+ Raw material sales 20.5 53,663,194 15,396,111
+ 29,214,863,342 27,292,675,120
+ Less:
+ Commission and brokerage (202,255,946) (216,550,451)
+ Discount and claims (192,585) (433,784)
+ (202,448,531) (216,984,235)
+ 29,012,414,811 27,075,690,885
+----
+28.1.1 In respect of the year ended June 30, 2024, the numerical reconciliation between tax expense and the product of accounting
+ profit multiplied by the applicable tax rate as required by IAS 12 'Income Taxes' has not been presented in these financial
+ statements since the Company has suffered an accounting loss before tax in that year and its income subject to taxation
+ under the final tax regime has attracted the provisions of section 113 of the Income Tax Ordinance, 2001 (Minimum tax).
+
+ (Restated)
+ 2025 2024
+29. EARNINGS / (LOSS) PER SHARE - BASIC AND DILUTED –––––––––– Rupees ––––––––––
+
+29.1 Basic earnings / (loss) per share
+ Profit / (loss) after taxation 190,915,249 (452,130,304)
+
+ –––––––––– Number ––––––––––
+
+ Weighted average number of ordinary shares outstanding 6,163,000 6,163,000
+
+ Earnings / (loss) per share - basic and diluted 30.98 (73.36)
+
+
+
+
+29.2 Diluted earnings per share
+
+ There is no dilutive effect on the basic earnings per share of the Company, since there were no potential outstanding
+ convertible instruments in issue as at June 30, 2025 and June 30, 2024.
+
+30. CASH AND CASH EQUIVALENTS
+
+ Cash and cash equivalents at the end of the reporting period as shown in the statement of cash flows are reconciled to the
+ related items in the statement of financial position as follows:
+ 2025 2024
+ Note –––––––– Rupees ––––––––
+
+ Cash and bank balances 11 190,022,898 463,588,885
+ Short term borrowings - running finance (2,135,075,891) (3,825,969,630)
+ (1,945,052,993) (3,362,380,745)
+
+31. REMUNERATION OF THE CHIEF EXECUTIVE, DIRECTORS AND EXECUTIVES
+
+
+
+
+31.1 The Chief Executive, Director and total 61 executives (2024: 45 executives) have also been provided with free use of the
+ Company maintained cars.
+----
+2025 2024
+32. PLANT CAPACITY AND ACTUAL PRODUCTION –––––––––– Number ––––––––––
+
+32.1 Spinning Division
+
+ Number of spindles / rotors installed 93,471 93,471
+ Number of spindles / rotors operated 79,547 84,851
+ Installed capacity in Kgs. after conversion
+ into 20 single count 36,961,351 36,060,227
+ Actual production of yarn in Kgs. after conversion
+ into 20 single count 31,455,421 33,565,980
+
+32.2 Sock Division
+
+ Number of Knitting Machines installed 272 264
+ Number of Knitting Machines operated 272 264
+ Installed capacity of socks in Dozen 2,965,419 2,302,560
+ Actual production of socks in Dozen 2,586,707 1,863,088
+
+32.3 Actual production is less than the installed capacity due to planned maintenance shut down and gap between market
+ demand and supply.
+33. FINANCIAL INSTRUMENTS
+
+33.1 Financial risk management
+
+ The Board of Directors of the Company has overall responsibility for the establishment and oversight of the Company's risk
+ management framework. The Company has exposure to the following risks from its use of financial instruments:
+
+ - Credit risk
+ - Liquidity risk
+ - Market risk
+
+33.1.1 Credit risk
+
+ Credit risk is the risk that one party to a financial instrument will cause a financial loss for the other party by failing to
+ discharge an obligation.
+
+ A financial asset is regarded as credit impaired as and when it falls under the definition of a 'defaulted' financial asset. For
+ the Company’s internal credit management purposes, a financial asset is considered as defaulted when it is past due for 90
+ days or more.
+
+ The Company writes off a defaulted financial asset when there remains no reasonable probability of recovering the carrying
+ amount of the asset through available means.
+
+ Maximum exposure to credit risk
+ The maximum exposure to credit risk at the reporting date is as follows:
+----
+35. CAPITAL MANAGEMENT
+
+ The Company's policy is to maintain a strong capital base so as to maintain investor, creditor and market confidence and to
+ sustain future development of the business. The management closely monitors the return on capital along with the level of
+ distributions to ordinary shareholders.
+
+ The management seeks to maintain a balance between higher returns that might be possible with higher levels of
+ borrowings and the advantages and security afforded by a sound capital position.
+
+ Following is the quantitative analysis of what the Company manages as capital: (Restated)
+ 2025 2024
+ Borrowings: –––––––––– Rupees ––––––––––
+
+ Long term financing 7,628,938,899 8,225,067,696
+
+
+ Shareholders' equity:
+
+ - Issued, subscribed and paid up capital 61,630,000 61,630,000
+ - Unappropriated profit 7,760,326,066 7,422,728,578
+ 7,821,956,066 7,484,358,578
+ Total capital managed by the Company 15,450,894,965 15,709,426,274
+
+
+36. RELATED PARTY TRANSACTIONS AND BALANCES
+
+ Related party comprise of associated company, key management personnel of the Company (including directors) and their
+ close family members. Remuneration of the Chief Executive and Directors is disclosed in note 31 to these financial
+ statements. Transactions entered into and balances held, with related party during the year, is as follows:
+
+
+
+
+37. OPERATING SEGMENT RESULTS

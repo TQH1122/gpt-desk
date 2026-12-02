@@ -1,0 +1,846 @@
+Label: N29-015
+Company: Fazal Cloth Mills Limited
+Report year (YEAR): 2025
+
+ANNUAL REPORT 2025
+
+
+ Statement Of Financial Position
+ As at June 30, 2025
+ 2025 2024
+ Note ----Rupees----
+Assets
+Non current assets
+Property, plant and equipment 6 52,167,363,593 52,090,033,687
+Long term investments 7 10,248,129,438 7,639,002,089
+Long term advances and mark-up accrued 8 - -
+Long term deposits 25,733,193 110,640,293
+ 62,441,226,224 59,839,676,069
+Current assets
+Stores, spare parts and loose tools 9 2,310,844,034 2,046,801,806
+Stock-in-trade 10 33,661,545,599 23,730,084,196
+Trade debts 11 12,266,998,305 12,079,342,689
+Advances and other receivables 12 324,107,024 217,229,996
+Deposits, prepayments and other receivables 13 642,810,677 269,417,471
+Mark-up accrued 14 19,085,522 4,281,883
+Short term investment 15 608,389,200 315,914,400
+Sales tax refundable and adjustable 2,056,456,838 565,170,561
+Cash and bank balances 16 1,122,291,188 713,418,102
+ 53,012,528,387 39,941,661,104
+Total assets 115,453,754,611 99,781,337,173
+Equity and Liabilities
+Share capital and reserves
+Authorised capital 1,700,000,000 1,700,000,000
+30,000,000 ordinary shares of Rs.10 each
+Issued, subscribed and paid-up capital 17 300,000,000 300,000,000
+Other capital reserves 18 19,616,563,165 2,009,381,395
+Revaluation surplus on property, plant
+ and equipment 19 17,970,136,770 18,554,848,169
+Unappropriated proﬁt - revenue reserves 9,048,716,202 23,457,160,434
+Total equity 46,935,416,137 44,321,389,998
+Non current liabilities
+Long term ﬁnancing - secured 20 11,168,050,617 12,715,332,537
+Long term musharika - secured 21 7,956,146,606 2,509,641,813
+Lease liability - unsecured 22 66,442,445 70,677,725
+Deferred liabilities:
+ -Staﬀ retirement beneﬁt 23 604,292,806 576,427,439
+ -Deferred taxation 23 9,501,841,903 9,234,269,159
+ 29,296,774,377 25,106,348,673
+Current liabilities
+Current portion of non-current liabilities 24 4,311,481,264 3,835,167,740
+Short term borrowings - secured 25 23,537,764,673 17,717,675,277
+Contract liabilities 26 1,294,316,323 438,053,016
+Trade and other payables 27 8,996,266,832 6,387,042,998
+Unclaimed dividend 21,977,192 22,002,980
+Accrued mark-up 28 882,273,218 1,320,363,612
+Provision for income tax and levies - net 177,484,595 633,292,879
+ 39,221,564,097 30,353,598,502
+Total liabilities 68,518,338,474 55,459,947,175
+Contingencies and commitments 29
+Total equity and liabilities 115,453,754,611 99,781,337,173
+The annexed notes form an integral part of these ﬁnancial statements.
+
+
+
+
+ 64
+----
+Statement Of Changes In Equity
+ For the Year Ended June 30, 2025
+
+
+
+
+67
+ Capital reserves Revenue reserve
+
+
+ Revaluation
+ Reserve
+ Share surplus on
+ Fair value against Sub- Total
+ capital Share Redemption property, plant Unappropriated
+ reserve - net capacity total
+ premium reserve and equipment - proﬁt
+ of tax expansion
+ net of tax
+
+ ------------------------R u p e e s------------------------
+ Balance as at July 01, 2023 300,000,000 77,616,000 175,000,000 823,129,157 22,130,639,044 - 23,206,384,201 21,140,136,577 44,646,520,778
+
+ Total comprehensive income for the
+ year ended June 30, 2024
+ Proﬁt for the year - - - - - - - 1,785,287,555 1,785,287,555
+ Other comprehensive income / (loss) - - - 933,636,238 - - 933,636,238 (80,631,210) 853,005,028
+ - - - 933,636,238 - - 933,636,238 1,704,656,345 2,638,292,583
+ Change in eﬀective tax rate - - - - (2,963,423,363) - (2,963,423,363) - (2,963,423,363)
+ Surplus transferred to un-appropriated proﬁt on
+ account of incremental depreciation charged
+ during the year - net of tax - - - - (589,643,452) - (589,643,452) 589,643,452 -
+ Transfer from surplus on revaluation of ﬁxed assets
+ on disposal - net of tax - - - - (22,724,060) - (22,724,060) 22,724,060 -
+ Balance as at June 30, 2024 300,000,000 77,616,000 175,000,000 1,756,765,395 18,554,848,169 - 20,564,229,564 23,457,160,434 44,321,389,998
+
+
+ Total comprehensive income for the
+ year ended June 30, 2025
+ Proﬁt for the year - - - - - - - 117,137,459 117,137,459
+ Other comprehensive income / (loss) - - - 2,607,181,770 - - 2,607,181,770 (110,293,090) 2,496,888,680
+ - - - 2,607,181,770 - - 2,607,181,770 6,844,369 2,614,026,139
+ Surplus transferred to un-appropriated proﬁt on
+ account of incremental depreciation charged
+ during the year - net of tax - - - - (557,497,107) - (557,497,107) 557,497,107 -
+ Transfer from surplus on revaluation of ﬁxed assets
+ on disposal - net of tax - - - - (27,214,292) - (27,214,292) 27,214,292 -
+ Transfer of reserves - - - - 15,000,000,000 15,000,000,000 (15,000,000,000) -
+ Balance as at June 30, 2025 300,000,000 77,616,000 175,000,000 4,363,947,165 17,970,136,770 15,000,000,000 37,586,699,935 9,048,716,202 46,935,416,137
+ The annexed notes form an integral part of these ﬁnancial statements.
+ ANNUAL REPORT 2025
+----
+6.2 The following assets were disposed of during the year
+
+
+
+
+92
+ Sale
+ Cost/
+ Particulars of Net book proceeds/ Particulars of
+ revalued Accumulated Gain/ (loss) Mode of disposal Relationship
+ assets value Insurance purchaser
+ amount depreciation
+ claim
+
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - Rupees - -- - - - - - - - - - - - - - - - - - - - - - - - - - -
+ Assets having net book value
+ exceeding Rs.500,000 each
+ Plant and machinery
+ M/s.Ahmed Fine
+ Ring Machine 30,393,079 20,722,549 9,670,530 5,340,000 (4,330,530) Negotiation Textile Mills Ltd Related party
+ M/s.Ahmed Fine
+ Cards 35,556,493 22,644,810 12,911,683 8,600,000 (4,311,683) Negotiation Textile Mills Ltd Related party
+ M/s.Ahmed Fine
+ Drawing Frames Rieter 6,954,559 4,036,406 2,918,153 1,272,000 (1,646,153) Negotiation Textile Mills Ltd Related party
+ M/s.Ahmed Fine
+ Murata Mach Coner 15,302,208 9,704,843 5,597,365 1,400,000 (4,197,365) Negotiation Textile Mills Ltd Related party
+ Mr. Muhammad
+ Murata Mach Coner 20,833,813 13,822,445 7,011,368 932,377 (6,078,991) Negotiation Hafeez Third party
+ Ring Frames Zinser spindles
+ / Machine Auto Doﬀer Zinser 53,496,921 31,363,399 22,133,522 6,557,377 (15,576,145) Negotiation Mr. Shoukat Ali Third party
+ Automatic Cone Winder
+ Orion Savio 18,321,750 12,289,292 6,032,458 963,115 (5,069,343) Negotiation Mr. Sanwal Third party
+ Efu General
+ Solar plates 1,609,427 287,695 1,321,732 335,000 (986,732) Insurance Claim Insurance Co. Ltd Third party
+ Vehicles
+
+ Hundai Sonata 7,507,240 3,616,821 3,890,419 5,000,000 1,109,581 Negotiation M/s Multan PackagesThird party
+ Shehzore Pickup 2,073,254 1,483,151 590,103 610,000 19,897 Negotiation Mr. Aurag Zaib Third party
+ Various assets having net book
+ value up to Rs. 500,000 each 5,984,747 4,448,610 1,536,137 5,748,262 4,212,125 Negotiation Various parties Third parties
+
+ 198,033,491 124,420,021 73,613,470 36,758,131 (36,855,339)
+
+ 2025 198,033,491 124,420,021 73,613,470 36,758,131 (36,855,339)
+
+ 2024 155,533,808 98,320,475 57,213,333 41,710,000 (15,503,332)
+ ANNUAL REPORT 2025
+----
+ANNUAL REPORT 2025
+
+
+ 2025 2024
+ Note ---Rupees---
+ Associated companies - at equity method
+ Fatima Transmission Company Limited - unquoted
+ - Ordinary shares - unquoted 7.5 - -
+ Fatima Electric Company Limited - unquoted
+ - Ordinary shares - unquoted 7.5 - -
+ At fair value through P&L
+ Term ﬁnance certiﬁcates 7.7 40,000,000 40,000,000
+ 10,248,129,438 7,639,002,089
+
+7.1 At fair value through OCI
+ Market value Percentage
+ Shares Market value
+ per share of holding
+ 2025 2024 2025 2024 2025 2024 2025 2024
+ Note
+ ------------------Number------------------ ------------------Rupees------------------
+
+ Fatima Fertilizer Company Limited
+ - related party, quoted 7.1.1 62,994,031 62,994,031 6,262,236,622 3,251,751,880 99.41 51.62 3.00% 3.00%
+
+
+
+7.1.1 The investments in Fatima Fertilizer Company Limited '(FFCL)' has been designated as fair
+ value through OCI under IFRS 9. FFCL is an associated undertaking of the Company as
+ per the Companies Act 2017, however, for the purpose of measurement it has been
+ classiﬁed as investment at fair value through OCI. The Company does not have signiﬁcant
+ inﬂuence on FFCL. These shares are pledged as security with commercial bank as
+ referred in note 25.
+ Percentage of
+ Shares Fair value
+7.2 holding
+ 2025 2024 2025 2024 2025 2024
+ Fatima Energy Limited Note ------------------Number------------------
+ ------------------Rupees------------------
+ - related party, unquoted
+
+ Ordinary Shares - unquoted 108,300,000 108,300,000 696,369,000 776,511,000 19.00% 19.00%
+ Non voting, non cumulative, redeemable,
+ convertible Preference Shares - 7.2.1 439,260,066 439,260,066 2,824,442,224 3,149,494,673 36.86% 36.86%
+ 547,560,066 547,560,066 3,520,811,224 3,926,005,673
+
+
+
+
+7.2.1 The Company holds 36.86% preference shares in FEL, however the Company believes
+ that it does not have signiﬁcant inﬂuence in the investee company. This investment in FEL
+ (ordinary shares and preference shares) has been designated at fair value through OCI
+ under IFRS 9. The fair value at reporting date has been determined by an independent
+ valuer and has been designated at Level 3 as mentioned in note 39.
+
+
+
+
+ 94
+----
+ANNUAL REPORT 2025
+
+
+ 2025 2024
+ Note ---Rupees---
+ 9.1 Provision for slow moving items
+ Balance as at July 01, 3,215,560 3,215,560
+ Provision made during the year 6,372,038 -
+
+ Balance as at June 30, 9,587,598 3,215,560
+
+10. STOCK IN TRADE
+
+ Raw material [In-transit: Rs. 4,954.033 million
+ (2024: Rs. 4,598.66 million)] 10.1 19,128,039,516 11,590,822,784
+ Work-in-process 1,090,597,209 1,170,146,399
+ Finished goods [In-transit: Rs. 91.606 million
+ (2024: Rs. 56.21 million)]
+ Yarn 10.1 11,464,519,087 8,696,511,663
+ Fabric 1,021,542,292 1,391,550,050
+ Waste 956,847,495 881,053,300
+ 13,442,908,874 10,969,115,013
+
+ 33,661,545,599 23,730,084,196
+ 10.1 It includes stock amounting to Rs. 4.753 billion (2024: Rs. 7.077 billion) pledged as security
+ against borrowings from banking companies.
+11. TRADE DEBTS 2025 2024
+ Note ---Rupees---
+ Export debtors - secured against
+ letters of credit:
+ Considered good 2,248,569,443 2,375,451,933
+
+ Local debtors - unsecured
+ Related Parties - considered good 11.1 & 11.2 1,478,389,088 1,542,290,156
+ Others - considered good 8,540,039,774 8,161,600,600
+ Others - considered doubtful 44,665,120 96,600,225
+ 10,063,093,982 9,800,490,981
+
+ Loss allowance against trade debts 11.4 (44,665,120) (96,600,225)
+
+ 12,266,998,305 12,079,342,689
+
+
+
+
+ 100
+----
+ANNUAL REPORT 2025
+
+
+11.1 Trade debts due from following related parties on account of trading activities.
+
+ 2025 2024
+ ---Rupees---
+ Ahmad Fine Textile Mills Limited 1,413,863,233 1,479,547,608
+
+ Reliance Weaving Mills Limited 64,276,346 62,742,548
+
+ Fatima Fertilizer Company Limited 249,509 -
+
+ 1,478,389,088 1,542,290,156
+
+11.2 Maximum outstanding balance with reference to month end balances:
+
+ 2025 2024 2025 2024
+ Month Month Rupees Rupees
+
+ Ahmad Fine Textile Mills Limited Sep-24 Apr-24 2,873,919,549 2,577,860,801
+ Reliance Weaving Mills Limited Nov-24 Sep-23 137,861,396 102,639,850
+ Fatima Fertilizer Company Limited Nov-24 338,919 -
+
+11.3 The ageing analysis of trade debts from related parties is as follows:
+
+ 2025 2024
+ Note ---Rupees---
+
+ Not yet due 1,110,603,620 1,529,876,741
+
+ 1 to 90 days 359,976,935 12,385,037
+
+ 91 to 180 days 446,682 -
+
+ 181 to 270 days 7,361,851 -
+
+ 270 days and above - 28,378
+
+ 1,478,389,088 1,542,290,156
+
+11.4 The movement in loss allowance against trade
+ debts is as follows:
+ Balance as at July 01, 96,600,225 52,304,917
+ (Reversal) / loss allowance for the year (51,935,105) 44,295,308
+ Balance as at June 30, 44,665,120 96,600,225
+
+
+
+
+101
+----
+ANNUAL REPORT 2025
+
+
+17. ISSUED, SUBSCRIBED AND PAID-UP CAPITAL
+ 2025 2024 2025 2024
+ - - - - (Number of shares) - - - - - - - - - - - (Rupees) - - - - - - -
+ Ordinary shares of Rs. 10 1,000,000 1,000,000 10,000,000 10,000,000
+ each fully paid in cash
+ Ordinary shares of Rs. 10 9,187,200 9,187,200 91,872,000 91,872,000
+ each fully paid as right
+ shares
+ Ordinary shares of Rs. 10 19,812,800 19,812,800 198,128,000 198,128,000
+ each issued as fully paid
+ bonus shares
+ 30,000,000 30,000,000 300,000,000 300,000,000
+
+ 17.1 As at the statement of ﬁnancial position date, ordinary shares held by associated
+ companies, undertakings and related parties are as follows:
+ 2025 2024 2025 2024
+ --(Number of shares)- ---(Percentage of holding)---
+ Fazal Holdings (Private) Ltd. 7,352,041 7,352,041 24.51 24.51
+
+ Mr. Rehman Naseem 3,101,320 3,101,320 10.34 10.34
+
+ Mr. Fawad Ahmed Mukhtar 2,415,422 2,415,422 8.05 8.05
+
+ Mr. Fazal Ahmed Sheikh 2,041,611 2,041,611 6.81 6.81
+
+ Mr. Faisal Ahmed 2,039,865 2,039,865 6.80 6.80
+
+ Mr. Muhammad Yousaf Amir
+ S/O Amir Naseem Sheikh 1,421,643 1,421,643 4.74 4.74
+
+ Mr. Abdullah Amir Fazal
+ S/O Amir Naseem Sheikh 1,414,139 1,414,139 4.71 4.71
+
+ Mr. Asad Muhammad Sheikh
+ S/O Fazal Ahmed Sheikh 1,012,970 1,012,970 3.38 3.38
+
+ Mr. Muhammad Mukhtar Sheikh
+ S/O Fazal Ahmed Sheikh 1,012,969 1,012,969 3.38 3.38
+
+ Mr. Muhammad Fazeel Mukhtar
+ S/O Faisal Ahmed 675,895 675,895 2.25 2.25
+
+ Mr. Ibrahim Mukhtar
+ S/O Faisal Ahmed 675,895 675,895 2.25 2.25
+
+ Mr. Mohid Muhammad Ahmed
+ S/O Faisal Ahmed 675,895 675,895 2.25 2.25
+ Mr. Fahd Mukhtar 579,715 579,715 1.93 1.93
+
+
+ 104
+----
+ANNUAL REPORT 2025
+
+
+18.1 This reserve can be utilized by the Company only for the purposes speciﬁed in section
+ 81(2) of the Companies Act, 2017.
+18.2 This represents capital redemption reserve created for the purpose of redemption of
+ preference shares, and is not available for distribution to the shareholders.
+18.3 This represents fair value adjustment on investments classiﬁed as fair value through OCI
+ and is not available for distribution to the shareholders.
+18.4 This represents revenue reserves transferred out of unappropriated proﬁts for the purpose
+ of capacity expansion, and is not available for distribution to the shareholders.
+
+19. REVALUATION SURPLUS ON PROPERTY, PLANT
+ AND EQUIPMENT 2025 2024
+ ---Rupees---
+
+ Gross surplus
+ Balance at July 01, 25,630,012,233 26,633,893,401
+
+ Eﬀect of disposal of operating ﬁxed assets
+ during the year - net of deferred tax (27,214,292) (22,724,060)
+ Related deferred tax liability (17,399,301) (14,528,498)
+ (44,613,593) (37,252,558)
+
+ Transferred to unappropriated proﬁts
+ in respect of incremental depreciation
+ charge for the year - net of deferred tax (557,497,107) (589,643,452)
+ Related deferred tax liability (356,432,577) (376,985,158)
+ (913,929,684) (966,628,610)
+ Balance at June 30, 24,671,468,956 25,630,012,233
+
+ Deferred tax liability on revaluation surplus
+
+ Balance at July 01, 7,075,164,064 4,503,254,357
+ Related deferred tax liability:
+ - Eﬀect of disposal of operating ﬁxed assets
+ during the year - net of deferred tax (17,399,301) (14,528,498)
+ - Transferred to unappropriated proﬁts
+ in respect of incremental depreciation
+ charge for the year - net of deferred tax (356,432,577) (376,985,158)
+ (373,831,878) (391,513,656)
+ Eﬀect of change in proration rate - 2,963,423,363
+ Balance at June 30, 6,701,332,186 7,075,164,064
+ Revaluation surplus on
+ property, plant and equipment - net of tax 17,970,136,770 18,554,848,169
+
+
+106
+----
+ANNUAL REPORT 2025
+
+
+20.3 The above ﬁnancing facilities have been obtained to meet capital expenditure including
+ balancing, modernization and replacement of manufacturing facilities, balance sheet
+ reproﬁling and long term working capital requirements of the Company.
+
+21. LONG TERM MUSHARIKA - SECURED 2025 2024
+ Note ---Rupees---
+ Islamic mode of ﬁnancing
+ Long term musharika - banking companies 21.1 8,999,190,673 3,406,852,548
+ Accrued mark-up 21.1 180,723,636 150,333,209
+ Total long term ﬁnancing including accrued mark-up 9,179,914,309 3,557,185,757
+ Less:
+ Current portion of long term musharika 24 (1,043,044,067) (897,210,735)
+ Accrued mark-up presented separately in
+ the ﬁnancial statements 28 (180,723,636) (150,333,209)
+ 7,956,146,606 2,509,641,813
+
+
+
+
+ 114
+----
+ANNUAL REPORT 2025
+
+
+21.2 The above ﬁnancing facilities have been obtained to meet capital expenditure including
+ balancing, modernization and replacement of manufacturing facilities, balance sheet
+ reproﬁling and long term working capital requirements of the Company.
+
+22. LEASE LIABILITY - UNSECURED 2025 2024
+ Note ---Rupees---
+
+ Lease liability against right of use asset 70,677,725 73,111,590
+
+ Current portion of lease liability 24 (4,235,280) (2,433,865)
+
+ 22.1 66,442,445 70,677,725
+
+ 2025
+
+ Present
+ Minimum value of
+ Finance
+ lease minimum
+ charge
+ payments lease
+ payments
+ Lease liability - unsecured ---------------------- (Rupees) -----------------------
+
+ Not later than one year 14,147,686 9,912,406 4,235,280
+ Later than one year and not later than ﬁve years 72,225,353 27,353,752 44,871,601
+ Above ﬁve years 22,784,990 1,214,146 21,570,844
+ 109,158,029 38,480,304 70,677,725
+
+ 2024
+ Present
+ Minimum value of
+ Finance
+ lease minimum
+ charge
+ payments lease
+ payments
+ ---------------------- (Rupees) -----------------------
+ Lease liability - unsecured
+
+ Not later than one year 12,861,533 10,427,668 2,433,865
+ Later than one year and not later than ﬁve years 65,659,411 33,189,035 32,470,376
+ Above ﬁve years 43,498,618 5,291,269 38,207,349
+ 122,019,562 48,907,972 73,111,590
+
+
+
+
+ 117
+----
+ANNUAL REPORT 2025
+
+
+29.2 Commitments 2025 2024
+ ---Rupees---
+29.2.1 Guarantees issued by various commercial banks, in
+ respect of ﬁnancial and operational obligations of the
+ Company, to various institutions and corporate bodies. 3,915,715,954 3,064,875,034
+29.2.2 Commitments against irrevocable letters of credit:
+ - capital expenditures 346,393,440 -
+ - raw material and stores and spares 5,141,588,662 3,138,309,936
+29.2.3 Commitments against foreign bills discounting 410,563,243 568,788,269
+29.2.4 Commitments in respect of Fatima Energy limited (FEL):
+ The Company through sponsors support agreement commits to lenders of FEL, in case of
+ default by FEL, to pay amount outstanding up to Rs. 6,000 million (2024: Rs 6,000 million),
+ This commitment was already approved by the shareholders under section 199 of the
+ Companies Act, 2017 in annual general meeting dated November 26, 2020.
+29.2.5 Commitments in respect of Fatima Transmission Company Limited (FTCL):
+ The Company through sponsors support agreement commits to MCB Bank Limited, in case
+ of default by FTCL,to pay amount outstandingup to Rs. 250 million (2024: Rs. 250 million).
+ This commitment was already approved by the shareholders under section 199 of the
+ Companies Act, 2017 in extra ordinary general meeting held on March 25, 2017.
+
+
+30. REVENUE FROM CONTRACTS WITH CUSTOMERS - NET
+ 2025 2024
+ ---Rupees---
+ Local:
+ Yarn 73,308,621,296 55,190,129,423
+ Fabric 14,140,400,146 13,538,155,589
+ Waste 742,446,368 1,132,303,234
+ Comber noil 372,594,877 827,334,469
+ 88,564,062,687 70,687,922,715
+ Cotton and other products 650,761,062 204,481,443
+ 89,214,823,749 70,892,404,158
+ Less:
+ Sales return (376,851,114) (326,965,687)
+ Sales tax (13,652,971,307) (10,987,045,435)
+ (14,029,822,421) (11,314,011,122)
+ Net local sales 75,185,001,328 59,578,393,036
+
+
+
+
+ 131
+----
+ANNUAL REPORT 2025
+
+
+43. REMUNERATION OF CHIEF EXECUTIVE OFFICER, DIRECTORS AND EXECUTIVES
+ The aggregate amounts charged in the ﬁnancial statements for the year for remuneration,
+ including all beneﬁts to the Chief Executive Oﬃcer and Directors and Executives of the
+ Company are as follows:
+ 2025 Chief 2024
+ Chief Directors Executives Total Executive Directors Executives Total
+ Executive Oﬃcer
+ - - - - - - - - - - - - - - - - - - - - - - - - Rupees - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - Rupees - - - - - - - - - - - - - - - -
+
+ Managerial remuneration 15,180,000 30,360,000 167,636,924 213,176,924 13,800,000 27,600,000 157,437,092 198,837,092
+ House rent and utilities 5,636,027 - 31,764,500 37,400,527 5,233,392 - 25,945,222 31,178,614
+ Medical 265,815 - 18,809,206 19,075,021 259,297 - 15,363,995 15,623,292
+ Bonus paid - - 14,265,168 14,265,168 - - - -
+ 21,081,842 30,360,000 232,475,798 283,917,640 19,292,689 27,600,000 198,746,309 245,638,998
+
+ Numbers 1 2 72 75 1 2 60 69
+
+
+
+ 43.1 In addition to above, two non-executive / independent directors were paid Rs.1.47 million
+ (2024: Rs. 0.94 million) as meeting fee.
+ 43.2 Chief Executive Oﬃcer, directors and some of the executives are also provided with
+ Company maintained cars and telephones at their residences for the Company business
+ purposes.
+
+ 43.3 The contribution of employer towards the Gratuity for executive employee amounts to Rs.
+ 45.613 million (2024: Rs. 28.551 million).
+ 44. NUMBER OF EMPLOYEES 2025 2024
+ - - - Number- - -
+ Total number of employees as at June 30, 6,048 6,538
+ Average number of employees during the year 6,293 6,733
+ 45. RELATED PARTY TRANSACTIONS AND BALANCES
+ The related parties comprise of entities of same group, directors of the Company, key
+ management personnel and post employment retirement plan. Amount due from and due to
+ related parties are shown under respective notes. Other signiﬁcant transactions and
+ balances with related parties except those disclosed elsewhere are as follows:
+
+
+
+
+ 159
+----
+ANNUAL REPORT 2025
+
+
+ 2025 2024
+ Note ---Rupees---
+
+ Bangladesh 1,028,856,513 293,833,972
+ Singapore 30,931,100 54,465,477
+ Switzerland - 2,080,183
+ Colombia 213,004,464 33,747,589
+ Tunisia 119,268,444 62,485,258
+ Kenya - 43,818,236
+ Belgium - 63,789,206
+ Malaysia 107,000,791 43,658,503
+ Others 353,813,765 224,447,974
+ Indirect exports 30.1 4,739,600,065 20,360,527,108
+ 14,817,391,521 37,582,482,462
+
+47.1.1 All export sales during the year other than indirect are secured against letter of credit.
+
+48. CAPACITY AND PRODUCTION
+ 2025 2024
+ Spinning:
+
+ Number of spindles installed 276,300 277,980
+ Number of rotors and MVS spindles installed 10,572 10,572
+ Number of shifts worked 1,094 1,097
+ Number of spindles - shifts worked 302,272,200 304,944,060
+ Capacity at 20's count Kgs. 137,923,004 138,574,902
+ Actual production of all counts Kgs. 114,165,331 109,711,127
+ Actual production converted
+ into 20's count Kgs. 135,050,860 140,766,137
+
+ Capacity disclosed is estimated in 20's count however it is diﬃcult to describe precisely the
+ production capacity in spinning mills since it ﬂuctuates widely depending on various factors
+ such as count of yarn spun, spindles speed, twist and raw materials used etc. It also varies
+ according to the pattern of production adopted in a particular year.
+
+
+
+
+ 165
+----
+ANNUAL REPORT 2025
+
+
+ Weaving: 2025 2024
+ Number of looms installed 224 224
+ Number of looms worked 224 224
+ Number of shifts worked 1,094 1,094
+ Standard cloth production Mtr. 47,517,734 45,747,513
+ Actual cloth production Mtr. 44,029,933 42,389,646
+
+ Capacity of weaving has not been disclosed as it is diﬃcult to describe precisely the
+ production capacity in weaving mills since it ﬂuctuates widely depending on various factors
+ such as count of yarn weaved, loom speed, reed change and raw materials used etc. It also
+ varies according to the pattern of production adopted in a particular year.
+
+49. SHARIAH SCREENING DISCLOSURE
+ 2025 2024
+ Shariah Shariah
+ Conventional Conventional
+ Compliant Compliant
+ ----------------------------------------- Rupees --------------------------------------
+
+ Long Term Finances 14,432,252,534 8,999,190,673 15,650,855,677 3,406,843,353
+ Short term borrowings 18,428,349,864 5,109,414,809 14,299,059,646 3,418,615,631
+ Running ﬁnances under
+ mark-up arrangements 80,960,087 26,751,960 86,038,602 36,193,188
+ Accrued mark-up 231,505,270 25,852,495 375,673,358 118,247,174
+ Bank balances 256,032,494 102,752,574 476,829,697 112,632,416
+ Other income
+ a) Proﬁt on bank deposits 13,272,441 - 19,522,791 -
+ b) Dividend Income - 483,798,217 - 311,013,140
+ c) Exchange (loss) / gain on
+ actual currency (145,164,734) (7,719,341) 449,059,817 (13,326,295)
+ Mark-up on running ﬁnances
+ under mark-up arrangements 305,005,404 173,892,039 1,409,259,378 273,005,155
+ Mark-up on short term ﬁnances 1,624,193,224 140,780,530 2,931,072,521 648,540,749
+ Mark-up on long term ﬁnances 1,951,173,833 958,796,126 2,078,307,819 833,241,903
+
+ The Company have banking relation with the following shariah-compliant ﬁnancial institutions:
+ a) Meezan Bank Limited
+ b) Bank Islami Pakistan Limited
+ c) Dubai Islamic Pakistan Limited
+ d) Faysal Bank Limited
+ e) Bank Makramah Limited
+ Conventional banks that oﬀer both conventional and Islamic ﬁnancing
+ a) National Bank of Pakistan
+ b) United Bank Limited
+ c) Habib Bank Limited
+
+
+
+ 166
+----
+ANNUAL REPORT 2025
+
+
+Pattern of Shareholdings
+As on:- June 30, 2025
+ %age of
+ Number of Total Number
+ Shareholdings Total
+ Shareholders of Share Held
+ Capital
+ 813 Shareholdings from 1 to 100 17,131 0.06
+ 360 Shareholdings from 101 to 500 99,411 0.33
+ 127 Shareholdings from 501 to 1000 96,768 0.32
+ 133 Shareholdings from 1001 to 5000 300,939 1.00
+ 20 Shareholdings from 5001 to 10000 135,330 0.45
+ 4 Shareholdings from 10001 to 15000 48,687 0.16
+ 4 Shareholdings from 15001 to 20000 68,072 0.23
+ 1 Shareholdings from 20001 to 25000 21,384 0.07
+ 3 Shareholdings from 40001 to 45000 132,368 0.44
+ 1 Shareholdings from 45001 to 50000 48,208 0.16
+ 1 Shareholdings from 55001 to 60000 59,804 0.20
+ 1 Shareholdings from 80001 to 85000 82,828 0.28
+ 1 Shareholdings from 130001 to 135000 132,191 0.44
+ 1 Shareholdings from 160001 to 165000 161,680 0.54
+ 1 Shareholdings from 295001 to 300000 300,000 1.00
+ 3 Shareholdings from 390001 to 395000 1,176,847 3.92
+ 3 Shareholdings from 535001 to 540000 1,605,037 5.35
+ 3 Shareholdings from 670001 to 675000 2,024,102 6.75
+ 2 Shareholdings from 1010001 to 1015000 2,022,355 6.74
+ 1 Shareholdings from 1310001 to 1315000 1,312,476 4.37
+ 1 Shareholdings from 1410001 to 1415000 1,414,139 4.71
+ 1 Shareholdings from 1420001 to 1425000 1,421,638 4.74
+ 1 Shareholdings from 1765001 to 1770000 1,768,488 5.89
+ 2 Shareholdings from 1995001 to 2000000 3,993,810 13.31
+ 1 Shareholdings from 2415001 to 2420000 2,415,422 8.05
+ 1 Shareholdings from 3100001 to 3105000 3,101,320 10.34
+ 1 Shareholdings from 6035001 to 6040000 6,039,565 20.13
+ 1,491 30,000,000 100.00
+
+
+
+ No Of Share
+ Categories of Share Holders Shares Held
+ Holders
+Directors, Chief Executive, Spouses & Minor Children 14 6,798,958
+Associated Companies, Undertakings and Related Parties 26 19,978,785
+NIT & ICP 2 1,768,951
+Banks, Development Financial Institutions, Non-Banking Finance Companies 8 173,822
+Mutual Funds 3 18,006
+Individuals 1,426 1,193,690
+Joint Stock Companies 12 67,788
+Grand Total 1,491 30,000,000
+
+
+
+
+ Azher Iqbal, ACA
+ (Company Secretary)
+
+
+
+ 168
+----
+ANNUAL REPORT 2025
+
+
+Pattern Of Shareholding (POSH)
+As at June 30, 2025
+Categories of shareholders Number of Shares Percentage
+DIRECTORS, CHIEF EXECUTIVE, SPOUSES & MINOR CHILDREN
+ Sheikh Naseem Ahmad 8,820 0.03%
+ Mr. Amir Naseem Sheikh 82,828 0.28%
+ Mrs. Mahnaz Amir Sheikh (Spouse) 4,447 0.01%
+ Mr. Rehman Naseem 3,101,320 10.34%
+ Mr. Faisal Ahmed Mukhtar 2,039,865 6.80%
+ Mr. Muhammad Mukhtar Sheikh 1,012,969 3.38%
+ Mr. Abbas Mukhtar 536,206 1.79%
+ Ms. Parveen Akhter Malik 7,501 0.03%
+ Mr. Masood Karim Sheikh 2,501 0.01%
+ Mr. Babar Ali 2,501 0.01%
+ 6,798,958 22.66%
+ASSOCIATED COMPANIES, UNDERTAKINGS AND RELATED PARTIES
+ Mr. Fazal Ahmed Sheikh 2,041,611 6.81%
+ Mr. Fawad Ahmed Mukhtar 2,415,422 8.05%
+ Mr. Abdullah Amir Fazal 1,414,139 4.71%
+ Mr. Muhammad Yousaf Amir 1,421,643 4.74%
+ Mr. Asad Muhammad Sheikh 1,012,970 3.38%
+ Mr. Fahd Mukhtar 579,715 1.93%
+ Mr. Ali Mukhtar 536,207 1.79%
+ Mr. Ibrahim Mukhtar 675,895 2.25%
+ Mr. Mohid Mohammad Ahmed 675,895 2.25%
+ Mr. Muhammad Fazeel Mukhtar 675,895 2.25%
+ Fazal Holdings (Pvt.) Limited 7,352,041 24.51%
+ Farrukh Trading Company Limited 392,282 1.31%
+ Fatima Holding Limited 5 0.00%
+ Fatima Management Company Limited 392,282 1.31%
+ Fatima Trading Company (Pvt.) Limited 392,283 1.31%
+ Reliance Commodities (Pvt) Ltd 500 0.00%
+ 19,978,785 66.60%
+NIT & ICP
+ CDC - Trustee National Investment (Unit) Trust 1,768,488 5.90%
+ IDBL (ICP Unit) 463 0.00%
+ 1,768,951 5.90%
+BANKS, DEVELOPMENT FINANCIAL INSTITUTIONS, NON-BANKING FINANCE COMPANIES
+ Industrial Development Bank Limited 613 0.00%
+ United Bank Limited 788 0.00%
+ Escorts Investment Bank Limited 196 0.00%
+ National Bank Of Pakistan 993 0.00%
+ Trustee National Bank Of Pakistan Employees Pension Fund 161,680 0.54%
+ The Trustee, Ghulaman-E-Abbas Educational & Medical Trust 379 0.00%
+ NCC - Pre Settlement Delivery Account 3,500 0.01%
+ Trustee National Bank Of Pakistan Emp Benevolent Fund Trust 5,673 0.02%
+ 173,822 0.58%
+MUTUAL FUNDS
+ CDC - Trustee AKD Opportunity Fund 600 0.00%
+ CDC - Trustee Golden Arrow Stock Fund 12,406 0.04%
+ Raﬁ Scurities (Private Limited) - MF 5,000 0.02%
+ 18,006 0.06%
+INDIVIDUALS
+ Local 1,193,690 3.98%
+ Foreign 0 0.00%
+ 1,193,690 3.98%
+JOINT STOCK COMPANIES
+ Freedom Enterprises (Pvt) Ltd 6,309 0.02%
+ Fazal Vegetable Ghee Mills Ltd 7,689 0.03%
+ Fateh Textile Mills Limited 258 0.00%
+ Molasses Trading & Export Co. Ltd. 135 0.00%
+ Khoja (Pirhai) Shia Isna Ashari Jamat 2,602 0.01%
+ Naeems Securities (Pvt) Ltd 763 0.00%
+ Sarfraz Mahmood (Private) Ltd 100 0.00%
+ H M Investments (Pvt) Limited 45 0.00%
+ Akram Cotton Mills Limited 10 0.00%
+ Deputy Administrator Abandoned Properties Organization 48,208 0.16%
+ Maple Leaf Capital Limited 1 0.00%
+ Fikrees (Private) Limited 1,668 0.01%
+ 67,788 0.23%
+ 30,000,000 100.00%
+SHAREHOLDERS HOLDING 10 % OR MORE
+Fazal Holdings Pvt Ltd (Associated Company) 7,352,041 24.51%
+Mr. Rehman Naseem 3,101,320 10.34%
+ 10,453,361 34.85%
+
+*During the yearMs. ParveenAkhtarMalik, an independentdirector purchased5,000 shares of the Company.The
+requisitereturnsin this respectwereﬁled with the regulatoryauthoritiesin additionto informingthe BoardandPakistan
+StockExchange of the saidtransactionasrequiredunderthe CCG. Otherthan these,the directors,CEO,C FO, Company
+Secretary and their spousesand minor childrendid not carryout anytransactionin the sharesof the Companyduring
+the ﬁnancial year.
+
+
+
+
+ 169

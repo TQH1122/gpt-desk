@@ -1,0 +1,750 @@
+Label: N32-007
+Company: Loads Limited
+Report year (YEAR): 2025
+
+AUTOMOTIVE SECTOR OVERVIEW
+
+According to the Pakistan Automotive Manufacturers Association (PAMA):
+
+• Passenger Cars/LCVs/SUVs sales increased by 42%, from 103,829 to 147,837 units. Sales by Suzuki, Toyota, and Honda
+ rose by 34%, 61%, and 38% respectively.
+• Heavy Commercial Vehicles sales surged by 98% from 2,641 to 5,232 units.
+• Tractor sales dropped by 36% from 45,911 to 29,192 units, with Millat and Al-Ghazi declining 39% and 31%, respectively.
+
+COMPANY’S SALES PERFORMANCE
+
+Given below are the segmented sales of Loads group for the year ended June 30, 2025:
+
+ Sales (Rs. in millions)
+Products
+ 2025 2024 (+/-)%
+
+Exhaust Systems 3,705 2,647 40%
+Sheet Metal Components 2,096 1,713 22%
+Radiators 231 130 78%
+Total 6,033 4,490 34%
+MATERIAL CHANGES OR COMMITMENTS
+
+No material changes and commitments affecting the financial position of the Company have occurred between the end of
+the financial year of the Company to which the balance sheet relates and the date of the report.
+
+RISK MANAGEMENT
+
+The Company continues to monitor and mitigate risks across strategic, financial, operational, and legal domains. Key risks
+include ﬂuctuating customer demand, foreign exchange volatility, and macroeconomic uncertainty. The Company’s robust
+planning and risk governance help minimize adverse impacts.
+
+GOVERNANCE AND COMPLIANCE
+
+The Board remains committed to strong governance practices. Corporate decisions are guided by integrity, transparency,
+and regulatory compliance. Directors are compliant with the training and experience requirements as stipulated by
+applicable regulations.
+
+INFORMATION TECHNOLOGY AND ERP INITIATIVE
+
+Recognizing IT as a critical enabler, the Company is upgrading its digital infrastructure with a new ERP system. This initiative,
+expected to go live by March 2026, will enhance data-driven decision-making, operational control, and value creation.
+
+INTERNAL CONTROLS AND AUDIT
+
+The Company has implemented robust internal controls and maintains an independent internal audit function reporting
+directly to the Audit Committee. The audit team evaluates accounting, operational, and risk processes to ensure eﬃciency,
+compliance, and value protection.
+
+INSIDER TRADING
+
+The Company has a policy on insider trading. Closed periods are announced by the Company prior to the announcement
+of financial results. Directors and Executives are only allowed to trade in Company securities outside the closed periods.
+
+
+
+
+ Annual Report 2025 15
+----
+OUR PEOPLE
+ Gender Pay Gap
+
+ Loads Limited is committed to being an equal opportunity employer and values gender diversity and inclusivity. Our
+ employees represent different areas, genders, religions, and ethnic backgrounds, collaborates to achieve organizational
+ goals. Our policies and procedures ensure that all decisions regarding hiring, promotions, transfers, training, and
+ performance evaluations are based solely on merit. We are dedicated to preventing discrimination based on race,
+ nationality, ethnicity, religion, political beliefs, age, gender, marital status, or disability.
+
+ The Company has established pay scales for both executive and subordinate positions, which are approved by the
+ management. We guarantee that no discrimination occurs among employees regarding gender, region, religion, or ethnicity
+ in service matters. While remuneration may vary based on performance and length of service, gender does not inﬂuence
+ compensation decisions.
+
+ At present gender pay gap (male to female) based on salary of fulltime employees in the Company is:
+
+ i. Mean Gender Pay Gap: 58.84%
+ ii. Median Gender Pay Gap: 38.42%
+
+ The overall gender pay gap across all cadres is significant because it encompasses both white-collar and blue-collar roles.
+ The larger gap is mainly due to the predominance of male employees in blue-collar or field roles, as female employees are
+ generally not engaged in these areas.
+
+ Employee Training and Development
+
+ As part of our commitment to continuous learning and professional growth, the Company provided an average of 8 hours
+ training to executive employees during the year. These programs covered a diverse range of areas, including technical skill
+ enhancement, workplace safety protocols, and leadership development. By investing in training, we aim to strengthen the
+ competencies of our workforce, foster a culture of safety and responsibility, and build leadership capacity for the future.
+
+ The technical training sessions ensure that employees remain equipped with the latest knowledge and practices relevant
+ to the automobile parts and accessories industry, while safety training reinforces our zero-harm culture by minimizing
+ workplace risks. Leadership training is designed to prepare employees for greater responsibilities, promoting
+ empowerment and succession planning within the organization.
+
+ Implementation of new Enterprise Resource Planning System
+
+ In pursuit of digital transformation and improved governance, the Board has approved implementation of a new Enterprise
+ Resource Planning (ERP) system. This strategic initiative is aligned with the Company’s commitment to operational
+ excellence, transparency, and long-term sustainability.
+
+ The upgraded ERP system integrates core business functions—such as costing, finance, procurement, production,
+ inventory, human resources, and compliance—into a unified digital platform. It is expected to deliver the following benefits:
+
+ • Enhanced Operational Efficiency: Automation and process standardization will significantly reduce manual
+ intervention, errors, and redundancy across departments.
+
+ • Data-Driven Decision-Making: Real-time access to accurate and consolidated data will empower management with
+ actionable insights, improving agility and responsiveness.
+
+ • Strengthened Internal Controls and Compliance: The ERP system embeds controls that support regulatory
+ compliance, including those related to financial reporting, cybersecurity, and audit trails.
+
+ • Scalability and Business Continuity: The ERP system is cloud-ready and modular, enabling seamless expansion and
+ ensuring business continuity through disaster recovery and data backup protocols.
+
+ The Board recognizes the implementation of ERP as a critical enabler of sustainable growth, risk mitigation, and improved
+ stakeholder confidence. As part of the governance oversight function, the Board will continue to monitor system
+ performance, user adoption, cybersecurity risks, and integration with sustainability reporting frameworks.
+
+
+
+30 Loads Limited
+----
+Unconsolidated Statement of Financial Position
+As at 30 June 2025
+
+ 2025 2024
+ASSETS Note (Rupees)
+
+Non-current assets
+Property, plant and equipment 6 458,873,904 518,114,811
+Intangible assets 7 - 129,105
+Long-term investments 8 300,000,000 300,000,000
+Long-term loans 11 8,287,872 7,996,902
+Deferred tax assets 20 1,607,878,106 1,412,616,912
+ 2,375,039,882 2,238,857,730
+
+Current assets
+Stores, spares and loose tools 27.2 43,626,668 51,327,421
+Stock-in-trade 9 799,237,882 967,692,659
+Trade debts - net 10.1 737,830,359 771,620,583
+Loans and advances 12 294,920,397 200,102,158
+Deposits, prepayments and other receivables 13 163,558,605 191,388,870
+Due from related parties 24 2,871,657,831 2,386,000,706
+Taxation - net 14 256,924,856 349,534,206
+Short-term investments 15 13,082,415 11,952,884
+Cash and bank balances 16 13,665,108 55,453,025
+ 5,194,504,121 4,985,072,512
+Total assets 7,569,544,003 7,223,930,242
+
+EQUITY AND LIABILITIES
+
+Share capital and reserves
+
+Authorised capital
+400,000,000 ordinary shares of Rs.10 each 4,000,000,000 4,000,000,000
+
+
+Issued, subscribed and paid-up capital 18 2,512,500,000 2,512,500,000
+Share premium 1,070,065,433 1,070,065,433
+Fair value reserve 28,641 20,851
+Unappropriated profit 734,713,137 246,800,854
+ 4,317,307,211 3,829,387,138
+
+LIABILITIES
+Non-current liabilities
+Long-term loans 22 25,548,465 63,915,275
+Lease liabilities 19.1 4,136,435 17,634,377
+Defined benefit obligation - net 21 35,187,339 36,204,835
+ 64,872,239 117,754,487
+
+Current liabilities
+Current maturity of lease liabilities 19.1 8,438,725 9,836,492
+Current portion of long-term loans 22 80,720,323 164,590,950
+Short-term borrowings 23 774,944,178 978,706,943
+Due to related parties 24 964,479,954 804,866,924
+Trade and other payables 25 1,317,622,471 1,257,280,948
+Unclaimed dividend 3,509,772 3,514,025
+Accrued mark-up and profit 37,649,130 57,992,335
+ 3,187,364,553 3,276,788,617
+
+Total equity and liabilities 7,569,544,003 7,223,930,242
+
+CONTINGENCIES AND COMMITMENTS 17
+
+The annexed notes from 1 to 44 form an integral part of these unconsolidated financial statements.
+
+
+
+
+ Chief Financial Officer Chief Executive Director
+
+
+ Annual Report 2025 39
+----
+Unconsolidated Statement of Cash Flows
+For the year ended 30 June 2025
+
+ 2025 2024
+ Note (Rupees)
+CASH FLOWS FROM OPERATING ACTIVITIES
+Profit before income taxes 796,968,149 256,700,217
+
+Adjustments for
+Depreciation 6.1 45,231,815 62,685,924
+Amortisation 7 129,105 1,375,200
+(Reversal) / Provision for obsolescence and slow moving stock - net 9.1 (26,279,328) 5,749,728
+Finance costs 31 359,617,384 593,563,981
+Finance lease charges 31 3,673,965 6,705,758
+ECL against loan & markup to subsidiary - HAWL 536,020,211 1,519,581,734
+Current service costs 21.2.3 6,120,098 5,863,622
+Gain on disposal of property, plant and equipment 30 (156,627,145) (1,057,193,955)
+Dividend income 30 (75,930) (1,317,244)
+Mark-up income on loan to employees 30 (1,072,272) (336,637)
+Mark-up income on loan to subsidiaries 30 (604,025,696) (724,758,492)
+Unrealized gain on re-measurement of investment classified as at FVTPL 30 & 15.1 (1,116,761) (1,616,801)
+ 958,563,595 667,003,035
+Working capital changes
+
+(Increase) / decrease in current assets
+Stores, spares and loose tools 7,700,753 (3,839,288)
+Stock-in-trade 194,734,105 80,860,298
+Trade debts - net 33,790,224 (346,967,199)
+Loans and advances (95,109,209) (122,991,981)
+Due from related parties (291,329,573) 13,268,759
+Deposits, prepayments and other receivables 27,830,265 (59,408,700)
+ (122,383,435) (439,078,111)
+Increase in current liabilities
+Trade and other payables 75,670,593 446,246,342
+Cash generated from operating activities 911,850,753 674,171,266
+
+Contributions paid to defined benefit plan (14,050,000) (2,855,323)
+Mark-up received from loans to employees 1,072,272 336,637
+Workers profit participation fund paid (15,329,070) -
+Income tax paid - net (404,800,284) (232,384,883)
+Net cash generated from operating activities 478,743,671 439,267,697
+
+CASH FLOWS FROM INVESTING ACTIVITIES
+Payments for acquisition of property, plant and equipment and intangibles (50,315,020) (26,601,463)
+Proceeds from disposal of property, plant and equipment 220,951,257 1,314,043,627
+Purchase of investment in mutual funds - (9,550,000)
+Purchase of investment in Treet - (67,674,594)
+Proceed from disposal of Treet investment - 180,845,861
+Dividend income received 75,930 81,084
+Net cash generated from investing activities 170,712,167 1,391,144,515
+
+CASH FLOWS FROM FINANCING ACTIVITIES
+Rental payments against lease liabilities 19 (18,569,674) (14,934,154)
+Dividend reversed (4,253) (13,756)
+Long term loans paid during the year - net (122,237,437) (172,979,578)
+Finance costs paid (253,347,559) (501,574,321)
+Loan from director - net 33,000,000 414,000,000
+Loan recovered from subsidiaries 34,384,294 36,401,000
+Loans to subsidiary companies (160,706,361) (650,167,350)
+Short term borrowing paid during the year (62,457,174) (229,885,963)
+Net cash used in ﬁnancing activities (549,938,164) (1,119,154,122)
+
+Net increase in cash and cash equivalents 99,517,674 711,258,090
+Cash and cash equivalents at beginning of the year (392,842,961) (1,104,101,051)
+
+Cash and cash equivalents at end of the year 16.1 (293,325,287) (392,842,961)
+
+The annexed notes from 1 to 44 form an integral part of these unconsolidated financial statements.
+
+
+
+
+ Chief Financial Officer Chief Executive Director
+
+
+ Annual Report 2025 43
+----
+Notes to the Unconsolidated Financial Statements
+For the year ended 30 June 2025
+
+
+12.1.1 This represents loans provided to executive staff having maturity of one to two years. These loans carry mark-up at the rate
+ of 13% (2024: 13%) per annum.
+
+12.2 This represents loans provided to workers for personal expenses having maturity of twelve months. These loans carry
+ mark-up at the rate of 13% (2024 : 13%) per annum.
+
+ 2025 2024
+13. DEPOSITS, PREPAYMENTS AND Note (Rupees)
+ OTHER RECEIVABLES
+
+ Margin deposits 13.1 120,650,520 163,014,123
+ Receivable from Provident fund 29,366,540 23,527,349
+ Trade and other deposits 1,840,000 1,840,000
+ Prepayments 6,173,568 1,432,692
+ Other receivables 5,527,977 1,574,706
+ 163,558,605 191,388,870
+
+13.1 This represents margin deposits with banks against various letters of credit issued by banks on behalf of the Company.
+
+
+ 2025 2024
+14. TAXATION - NET Note (Rupees)
+
+
+
+ Opening advance tax 349,534,206 360,391,679
+ Advance tax paid during the year 404,800,284 232,384,883
+ Provision for taxation 32 (497,409,634) (243,242,356)
+ Closing advance tax 256,924,856 349,534,206
+
+15. SHORT-TERM INVESTMENTS
+
+ Fair value through profit or loss (FVTPL)
+ Equity securities 15.1 1,264,164 1,277,857
+ Mutual fund 15.2 11,765,969 10,635,515
+ 13,030,133 11,913,372
+ Fair value through other comprehensive income (FVOCI)
+ Equity securities 15.3 52,282 39,512
+ 13,082,415 11,952,884
+
+
+
+
+ Annual Report 2025 57
+----
+Notes to the Unconsolidated Financial Statements
+For the year ended 30 June 2025
+
+
+ 2025 2024
+ (Rupees)
+15.3.1 Equity securities - at FVOCI
+ - net change in fair value investments
+
+ Market value of investments 52,282 39,512
+ Less : cost of investments (5,330) (5,330)
+ 46,952 34,182
+ Less: unrealized gain on re-measurement of
+ investments at beginning of the year (34,182) (40,270)
+ Unrealized gain / (loss) on re-measurement of investments for the year 12,770 (6,088)
+
+16. CASH AND BANK BALANCES
+
+ Cash in hand 415,659 1,133,214
+
+ Cash at banks
+ - in current accounts 651,159 43,098,611
+ - in saving accounts 16.2 12,598,290 11,221,200
+ 13,665,108 55,453,025
+
+16.1 Cash and cash equivalents
+
+ Cash and bank balances 16 13,665,108 55,453,025
+ Short term borrowings 23 (306,990,395) (448,295,986)
+ (293,325,287) (392,842,961)
+
+16.2 These carry markup at the rate ranging from 11% - 20% (2024: 12.25% - 20%) per annum.
+
+17. CONTINGENCIES AND COMMITMENTS
+
+
+17.1 Contingencies
+
+
+ For certain tax matters, refer to note 32.3 2025 2024
+ (Rupees)
+17.2 Commitments
+
+17.2.1 Guarantees issued by banks on behalf of the Company 260,000 260,000
+
+17.2.2 Letters of credit issued by various banks on behalf of the
+ Company in ordinary course of the business (outstanding at year end) 350,071,951 361,576,291
+
+17.2.3 The company has issued Corporate guarantees, on behalf of its subsidiary company namely Hi-tech Alloy Wheels Limited,
+ amounting to Rs.1,180 million (current outstanding: Rs. 1,180 million) to Bank of Punjab, MCB bank Limited and JS Bank Limited.
+
+17.2.4 The Company has issued post dated cheques to Atlas Insurance Company Limited as security deposits amounting to Rs.
+ 3.69 million (2024: 1.125 million) respectively.
+
+18. SHARE CAPITAL
+
+18.1 Authorised share capital
+
+ Authorised share capital comprises of 400,000,000 (2024: 400,000,000) ordinary shares of Rs. 10 each.
+
+
+
+
+ Annual Report 2025 59
+----
+Notes to the Unconsolidated Financial Statements
+ For the year ended 30 June 2025
+
+
+ Bank Name Rating Agency Short term 2024
+ rating (Rupees) (%)
+
+ Bank AL Habib Limited PACRA A-1+ 44,659,227 82.2%
+ Meezan Bank Limited VIS A-1+ 2,754,646 5.1%
+ National Bank of Pakistan PACRA A-1+ 187,376 0.3%
+ Allied Bank Limited PACRA A-1+ - 0.0%
+ Bank Alfalah Limited VIS A-1+ 12,147 0.0%
+ MCB Islamic Bank VIS A-1+ 332,027 0.6%
+ Habib Bank Limited VIS A-1+ 129,190 0.2%
+ Al Baraka Bank (Pakistan) Limited VIS A-1 1,403,395 2.6%
+ BankIslami Pakistan Limited PACRA A-1 4,841,803 8.9%
+ 54,319,811 100%
+ Concentration of credit risk
+
+ Concentration of credit risk arise when a number of counterparties are engaged in similar business activities or have similar
+ economic features that would cause their ability to meet contractual obligations to be similarly affected by changes in economic,
+ political or other conditions. Concentration of credit risk indicate the relative sensitivity of the company's performance to developments
+ affecting a particular industry. All of the Company's receivables are from distributors of automotive industries. Trade debts pertaining
+ to four major customers of the Company aggregates to 96% as at June 30, 2025 (2024: 95%).
+
+ Based on management assessment, no ECL was required in trade receivables due to low credit risk. For due from related party
+ receivable respective ECL has been recorded the financial statements.
+
+ Impairment losses and past due balances
+
+ The ageing of trade debtors at reporting date was as follows:
+ 2025 2024
+ Gross Impairment Net Gross Impairment Net
+ -----------------------------------------------------------------------------
+ ----------------------------------------------------------------------------- (Rupees) (Rupees) ---------------------------------------------------
+ -----------------------------------------------------------------------------------
+
+ Less than or equal to 30 days 698,765,627 - 698,765,627 705,809,937 - 705,809,937
+ More than 30 days but not more
+ than 90 days 14,212,820 - 14,212,820 36,305,830 - 36,305,830
+ More than 90 days but not more
+ than 180 days 5,050,838 - 5,050,838 14,431,376 - 14,431,376
+ More than 180 Days 19,801,074 - 19,801,074 15,073,435 - 15,073,435
+ 737,830,359 - 737,830,359 771,620,578 - 771,620,578
+
+ Based on the past experience, consideration of financial position, past track records and recoveries, the Company believes
+ that no impairment allowance is necessary, except mentioned above if any. In respect of trade debts past due there are
+ reasonable grounds to believe that the amounts will be recovered in short period of time.
+
+ 36.3 Liquidity risk
+
+ Liquidity risk is the risk that the Company will encounter difficulty in meeting its financial obligations as they fall due. Liquidity
+ risk arises because of the possibility that the Company could be required to pay its liabilities earlier than expected or difficulty
+ in raising funds to meet commitments associated with financial liabilities as they fall due. The Company's approach to
+ managing liquidity is to ensure, as far as possible, that it will always have sufficient liquidity to meet its liabilities when due,
+ under both normal and stressed conditions, without incurring unacceptable losses or risking damage to the Company's
+ reputation.
+
+
+
+
+78 Loads Limited
+----
+Consolidated Statement of Financial Position
+As at 30 June 2025
+ 2025 2024
+ASSETS Note (Rupees)
+
+Non-current assets
+Property, plant and equipment 6 3,849,729,748 3,917,993,084
+Intangible assets 7 - 129,105
+Deferred tax assets 8 19,457,921 23,243,390
+Long-term loans 9 8,287,872 7,996,902
+ 3,877,475,541 3,949,362,481
+Current assets
+Stores, spares and loose tools 27.2 51,202,267 55,261,065
+Stock-in-trade 10 799,237,882 967,692,659
+Trade debts - net 11 737,830,359 771,620,582
+Loans and advances 12 300,757,140 210,752,150
+Due from related party 34 1,150,380 1,150,380
+Deposits, prepayments and other receivables 13 170,196,435 196,746,077
+Taxation - net 14 348,042,217 392,180,952
+Short-term investments 15 13,082,415 11,952,884
+Cash and bank balances 16 38,611,411 81,274,041
+ 2,460,110,506 2,688,630,790
+
+Total assets 6,337,586,047 6,637,993,271
+
+EQUITY AND LIABILITIES
+
+Share capital and reserves
+
+Authorised capital
+400,000,000 ordinary shares of Rs.10 each 4,000,000,000 4,000,000,000
+
+Issued, subscribed and paid up capital 18 2,512,500,000 2,512,500,000
+Share premium 1,070,065,433 1,070,065,433
+Fair value reserve 28,641 20,851
+Accumulated loss (119,405,619) (376,653,393)
+Equity attributable to owners of the Parent Company 3,463,188,455 3,205,932,891
+
+Non controlling Interests - (NCI) 19 (934,298,584) (753,004,100)
+ 2,528,889,871 2,452,928,791
+LIABILITIES
+
+Non-current liabilities
+Lease liabilities 20 4,136,435 17,634,377
+Defined benefit obligation - net 21 35,187,339 36,204,835
+Long term loans 22 25,548,465 494,627,969
+ 64,872,239 548,467,181
+Current liabilities
+Current maturity of lease liabilities 20.1 8,438,725 9,836,492
+Current portion of long-term loans 22 511,433,017 378,264,826
+Short-term borrowings 23 774,944,178 978,706,943
+Trade and other payables 24 1,406,536,904 1,347,323,700
+Due to related party 25.1 22,048,871 22,048,871
+Loan from director 25.2 964,479,954 806,866,924
+Unclaimed dividend 3,509,772 3,514,025
+Accrued mark-up on short-term financing 52,432,516 90,035,518
+ 3,743,823,937 3,636,597,299
+
+Total equity and liabilities 6,337,586,047 6,637,993,271
+
+CONTINGENCIES AND COMMITMENTS 17
+
+
+The annexed notes from 1 to 44 form an integral part of these consolidated financial statements.
+
+
+
+
+ Chief Financial Officer Chief Executive Director
+
+
+ Annual Report 2025 91
+----
+Notes to the Consolidated Financial Statements
+ For the year ended 30 June 2025
+
+
+ 2025 2024
+ 15.3.1 Equity securities at FVOCI - net change in fair value investments Note (Rupees)
+
+ Market value of investments 52,282 39,512
+ Less : cost of investments (5,330) (5,330)
+ 46,952 34,182
+ Less: unrealised gain on re-measurement of
+ investments at beginning of the year (34,182) (40,270)
+
+ Unrealised gain / (loss)on re-measurement of
+ equity investments at OCI for the year 12,770 (6,088)
+
+ 16. CASH AND BANK BALANCES
+
+ Cash in hand 654,634 1,608,688
+
+ With banks
+ - in current accounts 2,804,844 46,145,237
+ - in savings accounts 16.1 35,151,933 33,520,116
+ 37,956,777 79,665,353
+ 38,611,411 81,274,041
+
+ 16.1 These carry markup at the rate ranging from 11% - 20% (2024: 12.25% - 20%) per annum.
+
+ 2025 2024
+ Note (Rupees)
+ 16.2 CASH AND CASH EQUIVALENTS
+
+ Cash and cash equivalents comprise of:
+
+ Cash and bank balances 16 38,611,411 81,274,041
+ Short term borrowings 23 (306,990,395) (448,295,986)
+ (268,378,984) (367,021,945)
+
+ 17. CONTINGENCIES AND COMMITMENTS
+
+ 17.1 Contingencies
+
+ For certain tax matters, refer to note 32.4.
+
+ 17.2 Commitments
+
+ 2025 2024
+ 17.2.1 Guarantees Note (Rupees)
+
+
+ Guarantees issued by banks on behalf of the Group 260,000 260,000
+
+ 17.2.2 Letters of credit
+
+ Letters of credit issued by various banks on behalf of the Group in
+ ordinary course of the business (outstanding at year end) 350,071,951 361,576,291
+
+ 17.2.3 The Parent Company has issued Corporate Guarantees, on behalf of HAWL, amounting to Rs. 1,180 million (current outstanding:
+ Rs. 1,180 million) to Bank of Punjab, MCB Bank Limited and JS Bank Limited.
+
+
+
+114 Loads Limited
+----
+Notes to the Consolidated Financial Statements
+For the year ended 30 June 2025
+
+ Concentration of credit risk
+
+ Concentration of credit risk arise when a number of counterparties are engaged in similar business activities or have similar
+ economic features that would cause their ability to meet contractual obligations to be similarly affected by changes in
+ economic, political or other conditions. Concentration of credit risk indicate the relative sensitivity of the Group's performance
+ to developments affecting a particular industry. All of the Group's receivables are from distributors of automotive industries.
+ Trade debts pertaining to three major customers of the Group aggregates to 96% as at 30 June 2025 (2024: 95%).
+
+ Based on management assessment, no ECL was required, except trade receivables, since the Group’s financial assets at
+ amortized cost are held related parties or with counterparties with low credit risk.
+
+ Expected credit loss and past due balances
+
+ The ageing of trade debtors at reporting date was as follows:
+
+ 2025 2024
+ Gross Impairment Net Gross Impairment Net
+ ------------------------------------------------------------------------- (Rupees) --------------------------------------------------------------------------------
+
+ Less than or equal to 30 days 698,765,627 - 698,765,627 705,809,940 - 705,809,940
+ More than 30 days but not more than 90 days 14,212,820 - 14,212,820 36,305,830 - 36,305,830
+ More than 90 days but not more than 360 days 5,050,838 - 5,050,838 14,431,376 - 14,431,376
+ More than 360 days 19,801,074 - 19,801,074 15,073,436 - 5,684,225
+ 737,830,359 - 737,830,359 771,620,582 - 762,231,371
+
+
+ Based on the past experience, consideration of financial position, past track records and recoveries, the Group believes that
+ no impairment allowance is necessary, except mentioned above (if any). In respect of trade debts past due there are reasonable
+ grounds to believe that the amounts will be recovered in short period of time.
+
+36.3 Liquidity risk
+
+ Liquidity risk is the risk that the Group will encounter difficulty in meeting its financial obligations as they fall due. Liquidity
+ risk arises because of the possibility that the Group could be required to pay its liabilities earlier than expected or difficulty
+ in raising funds to meet commitments associated with financial liabilities as they fall due. The Group's approach to managing
+ liquidity is to ensure, as far as possible, that it will always have sufficient liquidity to meet its liabilities when due, under both
+ normal and stressed conditions, without incurring unacceptable losses or risking damage to the Group's reputation.
+
+ Maturity analysis of ﬁnancial liabilities
+
+ The table below analyses the Group's financial liabilities into relevant maturity groupings based on the remaining period at
+ the consolidated balance sheet date to the contractual maturity date. The amounts in the table are the contractual undiscounted
+ cash flows:
+
+
+
+
+ Annual Report 2025 133
+----
+Notes to the Consolidated Financial Statements
+ For the year ended 30 June 2025
+
+ 39. REMUNERATION OF CHIEF EXECUTIVE, DIRECTORS AND EXECUTIVES
+
+ The aggregate amounts charged in the financial statements for the remuneration, including all benefits, to the Chief Executive,
+ Directors and Executives of the Group were as follows:
+ 2025 2024
+ Chief Director Non - Executives Total Chief Directors Non-Executive Executives Total
+ Executive Executive Executive Director
+ Director
+ ----------------------------------------------------- (Rupees) ----------------------------------------------------- ----------------------------------------------------- (Rupees) -----------------------------------------------------
+
+ Managerial remuneration 28,255,506 6,781,320 - 20,299,398 55,336,224 11,365,440 5,568,300 - 23,541,299 40,475,039
+ Housing and utilities 18,364,494 7,346,430 - 29,039,913 54,750,837 12,312,560 6,032,325 - 32,098,443 50,443,328
+ Bonus 2,035,000 3,702,282 - 13,867,341 19,604,623 - - - 4,366,667 4,366,667
+ Medical 247,551 310,381 - 978,241 1,536,173 2,156,642 240,016 - 1,991,980 4,388,638
+ Group's Contribution to
+ retirement benefits funds 2,825,550 182,294 - 1,144,169 4,152,013 - 556,830 - 1,616,410 2,173,240
+ Meeting fee - - - - - - - 860,000 - 860,000
+ 51,728,101 18,322,707 - 65,329,062 135,379,870 25,834,642 12,397,471 860,000 63,614,799 102,706,912
+
+
+ Number of persons 1 1 5 11 18 1 1 5 11 18
+
+
+ 39.1 Details of cost of cars to Chief Executives, Directors and certain Executives. The Chief Executive, Directors and certain
+ Executives are provided with free use of group maintained cars in accordance with their entitlements. The approximate
+ aggregate value of this benefit is Rs. 58.4 million (2024: Rs. 72.6 million).
+
+ 40. PROVIDENT FUND
+
+ The following information is based on latest unaudited financial statements of the fund:
+
+ 2025 2024
+ (Un-audited) (Audited)
+ (Rupees)
+
+ Size of the Fund 59,349,146 51,689,360
+ Costs of investments made 52,861,864 51,580,560
+ Amortised cost of investments 54,882,404 51,580,560
+ Percentage of investments made - based on fair value / amortised cost 92.47% 100.00%
+
+ Break-up of investments in terms of amount and percentage of the size of provident fund are as follows:
+
+ 2025 2024 2025 2024
+ (Un-audited) (audited) (Un-audited) (audited)
+ (Rupees) (% of the size of the fund)
+
+
+ Mutual fund units 52,061,354 49,752,644 94.86% 96.46%
+ Equity securities 2,821,050 1,827,916 5.14% 3.54%
+ 54,882,404 51,580,560 100.00% 100.00%
+
+ The above investments out of provident fund have been made in accordance with the requirement of section 218 of the
+ Companies Act, 2017 and the rules formulated for this purpose.
+
+
+
+
+140 Loads Limited
+----
+PATTERN OF SHAREHOLDING
+AS OF JUNE 30, 2025
+Categories of Shareholders Shareholders Shares Held Percentage
+
+Directors and their spouse(s) and minor children & Sponsors
+Syed Shahid Ali 1 94,651,139 37.67
+Syed Sheharyar Ali 1 308,795 0.12
+Muhammad Mohtashim Aftab 1 42,360 0.02
+Choudhry Ehsan ul Haq 1 1,200 0.00
+Muhammad Zindah Moin Mohajir 1 831 0.00
+Dr. Rozina Muzammil 1 831 0.00
+Shamim Ahmed Siddiqui 1 993 0.00
+
+Associated Companies, undertakings and related parties 2 31,529,876 12.55
+
+
+NIT and ICP - - -
+
+Banks Development Financial Institutions, Non-Banking
+ Financial Institutions 1 1,500,000 0.60
+
+Insurance Companies 1 500,000 0.20
+
+Modarabas and Mutual Funds 2 178,317 0.07
+
+
+General Public
+a. Local 8118 96,297,092 38.33
+b. Foreign 76 2,151,781 0.86
+Foreign Companies - - -
+Others 66 24,086,785 9.58
+
+Totals 8273 251,250,000 100.00
+
+
+
+
+Shareholders’ holding 10% or more Shares Held Percentage
+
+Syed Shahid Ali 94,651,139 37.67
+Treet Corporation Limited 31,387,657 12.49
+
+
+
+
+ Annual Report 2025 153

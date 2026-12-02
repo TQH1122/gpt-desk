@@ -1,0 +1,870 @@
+Label: N167-001
+Company: PACE
+Report year (YEAR): 2006
+
+FIRST CAPITAL SECURITIES CORPORATION LIMITED
+
+ C O N T E N T S
+
+
+Company Information 04
+
+Notice of Annual General Meeting 05
+
+Chairman’s Review 11
+
+Director’s Report to the Members 13
+
+Key Financial Data 18
+
+Pattern of Shareholding 19
+
+Statement of Compliance with the best practices on Transfer Pricing 22
+
+Statement of Compliance with Code of Corporate Governance 23
+
+Auditor’s Review Report on Statement of Compliance 26
+with Code of Corporate Governance
+
+
+Auditor’s Report to the Members 27
+
+Balance Sheet 28
+
+Profit and Loss Account 29
+
+Cash Flow Statement 30
+
+Statement of Changes in Equity 31
+
+Notes to the Accounts 32
+
+Consolidated Financial Statements 57
+
+Form of Proxy 103
+
+
+
+
+ 02
+----
+FIRST CAPITAL SECURITIES CORPORATION LIMITED
+
+ PATTERN OF SHAREHOLDING AS PER LISTING REGULATIONS
+ AS AT 30 JUNE 2006
+
+
+Shareholders' Category Number of
+ Shares held
+Associated Companies, undertaking and related parties
+
+Worldcall Telecom Limited 1,264,847
+
+NIT and ICP
+
+National Bank of Pakistan, Trustee Deptt 2,585,630
+Investment Corporation of Pakistan 4,768
+
+Directors, CEO and their Spouse and Minor Children
+
+Salmaan Taseer (CEO/Director) 898,264
+
+Aamna Taseer (Director) 517,123
+
+Mr. Shaan Taseer (Retired)* 500
+
+Syed Kashan Kazmi (Director) 1,069
+
+Mr. Jamal Said Al-Ojaili (Director) 587
+
+Sulieman Ahmad Said Al-Hoqani (Director) 42,079,313
+
+Khawaja Khalil Shah (Nominee Director of Faysal Bank Limited) -
+
+*Sardar Ali Wattoo was elected as director in place of Mr. Shaan Taseer subsequent to year-end.
+
+Executives
+
+Mr. Kamil Aziz 1,840
+
+Public Sector Companies and Corporations 1,760,340
+
+Banks Development Financial Institutions, Non-Banking Finance Institutions,
+Insurance Companies, Modaraba and Mutual Fund etc. 25,782
+
+Shareholders holding 10% or more voting interest in the Company
+
+Amythest Limited 40,879,188
+Sulieman Ahmad Said Al-Hoqani 42,079,313
+
+
+
+
+ 19
+----
+FIRST CAPITAL SECURITIES CORPORATION LIMITED
+ PATTERN OF SHAREHOLDING
+ AS AT 30 JUNE 2006
+ INCORPORATION NUMBER: L-07023 OF 1993-94
+ SHAREHOLDINGS SHARES
+ NO. OF
+ HELD
+SHAREHOLDERS
+ FROM TO
+
+ 372 1 - 100 16,195
+ 813 101 - 500 223,029
+ 366 501 - 1000 262,224
+ 553 1001 - 5000 1,106,439
+ 35 5001 - 10000 228,149
+ 10 10001 - 15000 129,494
+ 10 15001 - 20000 171,207
+ 5 20001 - 25000 111,083
+ 1 30001 - 35000 30,815
+ 3 35001 - 40000 111,110
+ 2 40001 - 45000 85,317
+ 1 45001 - 50000 50,000
+ 4 50001 - 55000 204,058
+ 1 55001 - 60000 55,400
+ 2 60001 - 65000 129,270
+ 1 80001 - 85000 84,825
+ 1 100001 - 105000 103,422
+ 1 170001 - 175000 170,089
+ 1 250001 - 255000 251,687
+ 1 295001 - 300000 299,879
+ 1 340001 - 345000 345,000
+ 1 355001 - 360000 358,351
+ 1 425001 - 430000 428,318
+ 1 495001 - 500000 500,000
+ 1 515001 - 520000 517,123
+ 1 545001 - 550000 547,708
+ 1 875001 - 880000 875,642
+ 1 950001 - 955000 950,113
+ 1 990001 - 995000 994,952
+ 1 1260001 - 1265000 1,264,847
+ 1 2120001 - 2125000 2,120,101
+ 1 2585001 - 2590000 2,585,630
+ 1 3150001 - 3155000 3,155,000
+ 1 6375001 - 6380000 6,376,015
+ 1 8630001 - 8635000 8,632,158
+ 1 8730001 - 8735000 8,730,305
+ 1 11355001 - 11360000 11,357,276
+ 1 14610001 - 14615000 14,611,427
+ 1 32144001 - 32150000 32,148,883
+ 2202 100,322,541
+ 20
+----
+FIRST CAPITAL SECURITIES CORPORATION LIMITED
+
+ PATTERN OF SHAREHOLDING
+ AS AT 30 JUNE 2006
+
+Categories of Shareholders Shares held Percentage
+
+Directors, Chief Executive Officer, 43,496,856 43.357
+and their spouse and minor children
+
+Associated Companies, undertakings 1,264,847 1.261
+and related parties.
+
+NIT and ICP 2,590,398 2.582
+
+Banks, Development Financial Institutions, 12,400 0.012
+Non Banking Financial Institutions
+
+Modarabas and Mutual Funds 13,382 0.013
+
+Share holders holding 10% or more 82,958,501 82.692
+
+General Public
+ a) Local 10,305,130 10.272
+ b) Foreign 42,079,313 41.944
+
+Others:
+ - Joint Stock Companies 765,388 0.763
+ - Foreign Companies 41,874,140 41.740
+
+Note: Some of the shareholders are reflected in more than one category
+
+
+
+
+ 21
+----
+FIRST CAPITAL SECURITIES CORPORATION LIMITED
+ BALANCE SHEET
+ AS AT 30 JUNE 2006
+ Note 2006 2005
+ Rupees Rupees
+Non current assets Restated
+ Property and equipment 4 2,965,831 3,547,410
+ Long term loans 5 11,966,905 9,292,595
+ Long term investments 6 832,322,101 708,633,791
+ Long term deposits 7 122,000 926,050
+ 847,376,837 722,399,846
+Current assets
+ Trade debts 8 7,995,559 19,132,399
+ Current portion of long term loans 5 9,292,595 -
+ Loans and advances 9 205,535 3,791,143
+ Short term prepayments 150,580 88,116
+ Taxation recoverable 15,412,502 13,040,490
+ Other receivables 11 986,944 386,504
+ Short term investments 12 1,681,354,352 1,266,594,470
+ Cash and bank balances 13 8,978,128 5,137,377
+ 1,724,376,195 1,308,170,499
+Current liabilities
+ Trade and other payables 14 4,749,448 5,097,606
+ Mark up accrued 2,672,329 4,084,608
+ Short term borrowings - secured 15 210,000,000 126,877,485
+ Current portion of liabilities against
+ assets subject to finance lease 16 1,275,728 970,086
+ 218,697,505 137,029,785
+Net current assets 1,505,678,690 1,171,140,714
+Net Assets 2,353,055,527 1,893,540,560
+
+Non current liabilities
+ Liabilities against assets subject to finance lease 16 154,068 1,429,742
+ Staff retirement benefits 17 4,257,797 3,320,061
+ 4,411,865 4,749,803
+Contingencies and commitments 19
+Net capital employed 2,348,643,662 1,888,790,757
+
+Represented by:
+ Share capital and reserves
+ Issued, subscribed and paid-up capital 18 1,003,225,410 853,808,870
+ Capital reserves 612,996,894 529,508,584
+ Unappropriated profit 732,421,358 505,473,303
+ 2,348,643,662 1,888,790,757
+The annexed notes 1 to 34 form an integral part of these accounts.
+ ______________________________ _______
+Lahore: Chairman & Chief Executive Officer Director
+ 28
+----
+FIRST CAPITAL SECURITIES CORPORATION LIMITED
+5 Long term loans - unsecured considered Note 2006 2005
+ good - related parties Rupees Rupees
+
+
+ Pace Super Mall (Private) Limited 5.1 10,879,500 9,292,595
+ Less: Current maturity (9,292,595) -
+ 1,586,905 9,292,595
+ Pace Gujrat (Private) Limited 5.2 10,380,000 -
+ 5.3 11,966,905 9,292,595
+
+ 5.1 This represents loan to the associated company and carries minimum mark up rate of 14% or
+ higher as per existing borrowing cost of the Company, subject to the provisions of section 208 of
+ the Companies Ordinance 1984. The total outstanding loan amount (including principal and any
+ markup added in the same) shall be repaid after completion of four years from the date of
+ disbursement which is 30 June 2003.
+ 5.2 This represents loan to the associated company and carries minimum mark up rate of 15% or
+ higher as per existing borrowing cost of the Company, subject to the provisions of section 208 of
+ the Companies Ordinance 1984. The total outstanding loan amount (including principal and any
+ markup added in the same) shall be repaid after completion of four years from the date of
+ disbursement which is 24 May 2006.
+ 5.3 The maximum aggregate amount of loan outstanding during the year was Rs. 10,879,500 (2005:
+ Rs. 9,292,595) with respect to Pace Super Mall (Private) Limited and Rs. 10,380,000 (2005: NIL)
+ with respect to Pace Gujrat (Private) Limited.
+
+ Note 2006 2005
+6 Long term investments available for sale
+ Rupees Rupees
+ Restated
+ Subsidiary company - Listed
+
+ First Capital Equities Limited
+ 9,998,600 (2005: 9,998,600) fully paid
+ ordinary shares of Rs.10/- each
+ Equity held 41.65% (2005: 41.65%) 589,917,400 589,917,400
+ Fair value adjustment 83,488,310 -
+ 12.4&6.1 673,405,710 589,917,400
+ Subsidiary companies - Unlisted
+ First Capital Associates (Private)
+ Limited - wholly owned
+ 100,000 fully paid ordinary shares
+ of Rs 10 each 1,000,000 1,000,000
+ First Capital Investments Limited
+ 2,500,000 (2005: 2,500,000) fully paid
+ ordinary shares of Rs10 each
+ Equity held: 65.79% (2005: 65.79%) 25,000,000 25,000,000
+ C/F 699,405,710 615,917,400
+
+ 39
+----
+FIRST CAPITAL SECURITIES CORPORATION LIMITED
+ FCEL together with ABN AMRO have initiated cases against certain clients. The eventual
+ outcome of these cases or counter claims is uncertain at this stage. However, the management is
+ confident regarding a favourable outcome of these claims or counter claims. Furthermore, FCEL
+ being a limited liability company, the management is of the view that the Company has no
+ exposure beyond its investment in FCEL.
+
+ 6.2 All subsidiaries and associated companies have been incorporated in Pakistan except Lanka
+ Securities (Private) Limited which is incorporated in Sri Lanka.
+7 Long term deposits Note 2006 2005
+ Rupees Rupees
+ Deposits with leasing companies 888,550 1,189,550
+ Less: Current maturity (804,050) (301,000)
+ 84,500 888,550
+ Deposits with others 37,500 37,500
+ 122,000 926,050
+8 Trade debts
+
+ Money market receivables
+ Unsecured, considered good 1,331,642 1,247,002
+ Unsecured, considered doubtful 314,107 314,107
+ 1,645,749 1,561,109
+ Less: Provision for doubtful debts 8.1 314,107 314,107
+ 1,331,642 1,247,002
+ Receivable against purchase of shares from
+ clients - unsecured, considered doubtful 23,702,007 23,702,007
+ Less: Provision for doubtful debts 8.2 23,702,007 23,702,007
+ - -
+ Receivable against professional services rendered
+ to related parties - unsecured, considered good
+
+ Associated companies
+ Worldcall Telecom Limited 8.3 1,750,000 16,850,000
+ Pace Barka Properties Limited 2,950,000 -
+ Pace (Pakistan) Limited 1,928,520 -
+ Subsidiary company
+ World Press (Private) Limited - 1,000,000
+ 6,628,520 17,850,000
+ Others - unsecured, considered good 35,397 35,397
+ 7,995,559 19,132,399
+ 8.1 Provision against money market
+ receivables
+ Opening provision for doubtful debts 314,107 292,280
+ Charge for the year - 21,827
+ Closing provision for doubtful debts 314,107 314,107
+
+ 41
+----
+FIRST CAPITAL SECURITIES CORPORATION LIMITED
+ 2006 2005
+ 8.2 Provision against purchase of Rupees Rupees
+ shares from clients
+
+ Opening provision for doubtful debts 23,702,007 19,752,657
+ Charge for the year - 3,949,350
+ Closing provision for doubtful debts 23,702,007 23,702,007
+
+ 8.3 The comparative figure includes fee receivable Rs.2,250,000 and Rs.1,000,000 from former
+ Worldcall Broadband Limited and former Worldcall Multimedia Limited respectively, which have
+ been merged into Worldcall Telecom Limited.
+
+9 Loans and advances Note 2006 2005
+ Rupees Rupees
+ Unsecured, considered good
+ Advance to employees for expenses
+ Executives - 250,000
+ Others 205,535 52,895
+ 9.1 205,535 302,895
+ Due from related parties
+ First Capital Associates (Private) Limited - 666,742
+ Worldcall Telecom Limited 9.2 & 9.3 - 1,337,275
+ Pace (Pakistan) Limited - 8,722
+ World Press (Private) Limited 9.3 - 1,475,509
+ - 3,488,248
+ Unsecured, considered doubtful
+ Others 571,267 571,267
+ Due from related parties
+ First Capital Associates (Private) Limited - 4,495,661
+ 571,267 5,066,928
+ Less: Provision for doubtful debts 9.4 (571,267) (5,066,928)
+ - -
+ 205,535 3,791,143
+
+
+ 9.1 Advances given to employees for expenses are in accordance with the Company's policy. Such
+ advances are unsecured, interest free and are adjusted against salary/expense claims.
+
+ 9.2 The comparative figure comprises Rs.1,172,601 and Rs.164,674 due from former Worldcall
+ Broadband Limited and former Worldcall Multimedia Limited respectively, which have been
+ merged into Worldcall Telecom Limited.
+
+ 9.3 These were unsecured advances which carry mark up at the rate of 16% (2005:13.5-16%) per
+ annum.
+
+ 42
+----
+FIRST CAPITAL SECURITIES CORPORATION LIMITED
+
+12 Short term investments - at fair value through profit and loss
+ Note 2006 2005
+ Carrying cost Fair value Carrying cost Fair value
+ Rupees Rupees
+ Restated
+ These are made up as under:
+ Held for trading
+ Related parties 12.1 522,196 3,008,975 4,535,352 3,873,947
+ Others 12.2 55,224,891 55,708,275 5,000,000 5,000,000
+ Others-related parties 12.3 1,327,845,313 1,622,637,102 1,324,656,525 1,257,720,523
+ 1,383,592,400 1,681,354,352 1,334,191,877 1,266,594,470
+ Add: Unrealised gain/(loss) on account
+ of remeasurement to fair value. 297,761,952 - (67,597,407) -
+ 1,681,354,352 1,681,354,352 1,266,594,470 1,266,594,470
+
+ Note Number of shares 2006 2005
+ 2006 2005 Carrying Fair Carrying Fair
+ restated cost value cost value
+ 12.1 Held for trading - related
+ Rupees Rupees
+ parties
+
+ Shaheen Insurance
+ Company Limited 31,841 188,973 522,196 3,008,975 4,535,352 3,873,947
+ Equity held 0.32%
+
+ 522,196 3,008,975 4,535,352 3,873,947
+ 12.2 Held for trading - others
+
+ Cement
+ Lucky Cement Limited 31,000 - 3,090,991 3,210,050 - -
+ Cable and Electrical goods
+ Pak Elektron Limited 495,500 - 52,133,900 52,498,225 - -
+ Funds
+ 1st Dawood Mutual Fund
+ Limited - 500,000 - - 5,000,000 5,000,000
+ 55,224,891 55,708,275 5,000,000 5,000,000
+
+ 12.3 Others-related parties
+
+ First Capital Equities Limited 6,181,000 6,181,000 364,679,000 416,290,350 364,679,000 364,679,000
+ Equity held 25.75% 12.4
+ Worldcall Telecom Limited 78,538,838 29,250,000 597,555,120 702,922,600 292,500,000 292,500,000
+ Equity held 12.01%
+ Worldcall Broadband Limited 12.4&12.5 - 1,500,000 - - 18,450,000 14,850,000
+ Worldcall Communications
+ Limited 12.4&12.5 - 30,328,560 - - 430,665,552 303,285,600
+ Pace (Pakistan) Limited 12.6 35,958,868 19,010,597 365,611,193 503,424,152 218,361,973 282,405,923
+ Equity held 34.55%
+ 1,327,845,313 1,622,637,102 1,324,656,525 1,257,720,523
+
+ 12.4 As permitted in the transitional provisions to IAS- 39 "Financial Instruments: Recognition and Measurement" the Company has redesignated its entire
+ holding in Worldcall Telecom Limited and Pace (Pakistan) Limited and three million shares in First Capital Equities Limited to "Financial Assets at fair
+ value through profit and loss". Comparatives have also been restated as per the requirements of the said IAS.
+
+ 12.5 The share holders of Worldcall Telecom Limited (WTL) in their meetings held on 18 February 2006 and 15 April 2006 had approved the scheme of merger
+ ("the Scheme") of the Company with former Worldcall Multimedia Limited ("WML"), former Worldcall Broadband Limited ("WBL") and former
+ Worldcall Communication Limited ("WCL"). The Scheme was subsequently sanctioned by the Honourable Lahore High Court through its order dated 24
+ April 2006. The effective date of the Scheme was 01 July 2005 ("Effective Date").
+
+ Consequently , each member of WCL, WBL and WML holding ordinary shares on 9 June 2006 are entitled to receive fully paid ordinary shares of Rs.10
+ each, at par, in WTL in accordance with the swap ratios approved by Honourable Lahore High Court.
+ In pursuance of the Scheme the Company has received shares of WTL in exchange for its investment in WCL shares.
+ This includes 2.9 million shares held under lien as security by National Accountability Bureau. Refer to note 29.1.
+
+ 12.6 Market value of Pace (Pakistan) Limited represents value guaranteed by underwriters in Initial Public Offer.
+ 12.7 Face value of each share is Rs 10 each.
+
+
+
+
+ 44
+----
+FIRST CAPITAL SECURITIES CORPORATION LIMITED
+
+ 2006 2005
+ Note Rupees Rupees
+13 Cash and bank balances
+ Cash in hand 17,877 18,631
+ At bank
+ Current accounts 907,867 875,623
+ Deposit accounts 13.1 8,052,384 4,243,123
+ 8,960,251 5,118,746
+ 8,978,128 5,137,377
+
+ 13.1 The balance in deposit accounts bear mark up which ranges from 1.5% to 3.5% (2005: 1.5 - 2.5%)
+ per annum .
+ Note 2006 2005
+14 Trade and other payables Rupees Rupees
+
+
+ Bills payable 193,962 553,803
+ Accrued liabilities 1,537,614 1,458,846
+ Withholding tax 52,305 14,860
+ Unclaimed dividend 1,882,872 1,891,835
+ Other liabilities 1,082,695 1,178,262
+ 4,749,448 5,097,606
+15 Short term borrowings - secured
+
+
+ Due to related parties
+ Worldcall Communications Limited 15.1 - 8,942,377
+ Securities sold under repurchase agreements
+ Salman Services (Private) Limited - 92,935,108
+ First Capital Equities Limited 210,000,000 25,000,000
+ 15.2 210,000,000 117,935,108
+ 210,000,000 126,877,485
+
+
+ 15.1 This was unsecured which carry mark up at the rate of 14% (2005: 14%) per annum.
+
+ 15.2 Represents the sale price of certain listed equity securities sold under the contracts whereby the
+ securities would be repurchased by the Company at a fixed price.
+
+ The difference between the sale price and the purchase price is accrued over the period of the
+ contract in the books of account as cost on repo transactions. The market value of securities
+ pledged amounts to Rs. 348 million (2005: Rs. 285 million).
+
+
+ 45
+----
+FIRST CAPITAL SECURITIES CORPORATION LIMITED
+
+ Number of shares 2006 2005
+ Issued, subscribed and 2006 2005 Rupees Rupees
+ and paid-up capital
+
+ Ordinary shares of Rs 10
+ each fully paid in cash 38,165,030 38,165,030 381,650,300 381,650,300
+ Ordinary shares of Rs 10
+ each issued as bonus shares 62,157,511 47,215,857 621,575,110 472,158,570
+ 100,322,541 85,380,887 1,003,225,410 853,808,870
+
+ 18.1 Worldcall Telecom Limited held 1,264,847 shares ( 2005:1,893,487 shares) with a percentage
+ holding of 1.26% (2005: 2.22%).
+ Number of shares
+ 18.2 Movement of Number of shares 2006 2005
+
+
+ Shares outstanding as on 01 July 85,380,887 46,912,576
+ Right issue - 18,765,030
+ Bonus issue 14,941,654 19,703,281
+ Share out standing as on 30 June 100,322,541 85,380,887
+
+
+ Note 2006 2005
+19 Money market brokerage
+ Rupees Rupees
+
+ Money market income - local currency 5,712,440 4,634,950
+ Forex operations - foreign currency 5,629,900 2,578,210
+ 11,342,340 7,213,160
+20 Dividend income
+
+ Dividend from un-listed subsidiary company - 675,188
+ Dividend from foreign subsidiary company 6,285,275 -
+ 6,285,275 675,188
+
+21 Net rental income from investment property
+
+ Gross rental income - 1,886,578
+ Less: Service charges paid to mall operators
+ [Pace (Pakistan) Limited] related party - (552,300)
+ - 1,334,278
+
+
+
+ 48
+----
+FIRST CAPITAL SECURITIES CORPORATION LIMITED
+
+
+27 Remuneration of Chief Executive, Director and Executives
+
+
+ The aggregate amount charged in the accounts for remuneration, including certain benefits, to the Chief Executive, Director and Executives of the Company is as
+ follows:
+
+
+ Chief Executive Director Executives
+ 2006 2005 2006 2005 2006 2005
+ Rupees Rupees Rupees Rupees Rupees Rupees
+
+
+ Managerial remuneration - - 507,000 542,500 7,144,145 5,846,120
+
+
+ Medical - - 41,813 38,145 508,235 550,337
+ Utilities 1,022,880 829,021 - - - -
+ Provision for gratuity - - 96,029 197,153 807,073 395,273
+ Others - - - - 400,797 593,286
+ 1,022,880 829,021 644,842 777,798 8,860,250 7,385,016
+
+
+ Number of persons 1 1 1 1 5 6
+
+
+ The Company has also provided few executives with company maintained cars. No fees were paid to any director for attending Board and Audit Committee meetings.
+
+
+
+
+ 53
+----
+FIRST CAPITAL SECURITIES CORPORATION LIMITED
+
+ 2006 2005
+ Restated
+28 Earnings per share - basic and diluted
+
+ Net profit for the year Rupees 376,364,595 (61,986,766)
+
+ Weighted average number of ordinary shares
+
+ Issued ordinary shares as at 30 June Numbers 85,380,887 85,380,887
+
+ Effect of bonus shares issued
+ in November 2005 Numbers 14,941,654 14,941,654
+
+ Weighted average number of
+ ordinary shares as at 30 June Numbers 100,322,541 100,322,541
+
+ Earnings per share Rupees 3.75 (0.62)
+
+
+ For the purpose of computing earnings per share, the number of shares of the previous year have been
+ adjusted for the effect of bonus shares issued during the year.
+
+29 Contingencies and commitments
+
+ 29.1 During 2002 the senior management of the Company was contacted by National Accountability
+ Bureau in respect of certain transactions in FIBs carried out by the Company related to Workers
+ Welfare Fund ("WWF") during the year 1999. On review of related records and information and
+ discussions with the senior management, National Accountability Bureau's investigation
+ concluded that two employees of the Company had colluded with workers welfare fund officials to
+ defraud Workers Welfare Fund.
+
+ On the basis of these investigations, National Accountability Bureau required the Company to pay
+ and or guarantee to pay on account of WWF a sum of Rs. 46 million. Keeping in view that public
+ funds were involved and based on legal advise that it was the Companys vicarious liability, the
+ Company had paid National Accountability Bureau an amount of Rs. 13.8 million and had
+ provided adequate security against the balance amount recovered from the parties involved.
+
+ National Accountability Bureau recovered Rs 12.127 million from various parties involved and
+ informed that Company’s liability stands reduced by the said amount. The Company had also paid
+ an additional amount of Rs 10 million as full and final settlement during the financial year ended
+ 30 June 2004. Thus a sum of Rs 23.8 million as discussed above has so far been written off in the
+ Company’s accounts. However, National Accountability Bureau has again raised a demand of Rs
+ 10 million from the Company, which remains un-recovered from various parties involved. The
+ Company has informed National Accountability Bureau that the said amount is not payable. The
+ Company has also lodged a counter claim for sums paid to National Accountability Bureau, which
+ were actually siphoned by the employees of WWF and other parties involved.
+
+
+ 54
+----
+FIRST CAPITAL SECURITIES CORPORATION LIMITED
+ CONSOLIDATED BALANCE SHEET
+ AS AT 30 JUNE 2006
+ Note 2006 2005
+ Rupees Rupees
+Non current assets
+ Property, plant and equipment 4 86,326,300 65,200,481
+ Intangible assets 5 (30,193,675) (12,431,283)
+ Long term loans 6 22,156,905 9,292,595
+ Investment in associates 7 1,378,216,591 1,024,502,437
+ Long term deposits and advances 8 11,513,521 9,115,253
+ Deferred cost 9 6,028 9,041
+ 1,468,025,670 1,095,688,524
+Current assets
+
+ Inventories 1,595,700 1,194,011
+ Trade debts 10 751,846,531 388,817,595
+ Current portion of long term loans 6 9,292,595 -
+ Loans and advances 11 129,318,059 43,852,468
+ Short term prepayments 2,053,015 1,852,579
+ Taxation recoverable 35,779,159 36,700,378
+ Other receivables 13 13,367,210 11,261,107
+ Placements 14 467,641,520 200,000,000
+ Interest receivable 6,832,897 2,140,383
+ Short term investments 15 303,258,296 120,409,297
+ Cash and bank balances 16 308,453,860 163,281,840
+ 2,029,438,842 969,509,658
+Current liabilities
+ Trade and other payables 17 748,278,732 222,096,915
+ Mark up accrued 7,914,252 9,347,165
+ Liability against repurchase agreement 18 515,000,000 100,000,000
+ Short term borrowings 19 206,939,829 297,647,495
+ Current portion of liabilities against assets subject to finance lease 20 6,975,990 4,337,137
+ Current portion of long term finance 21 5,040,000 -
+ 1,490,148,803 633,428,712
+Net current assets 539,290,039 336,080,946
+Net assets 2,007,315,709 1,431,769,470
+Non current liabilities
+ Liabilities against assets subject to finance lease 20 3,678,196 5,727,842
+ Long term finance 21 8,280,000 -
+ Deferred tax liability 22 1,815,240 502,362
+ Staff retirement benefits 23 17,467,854 12,120,923
+ 31,241,290 18,351,127
+Contingencies and commitments 24
+Net capital employed 1,976,074,419 1,413,418,343
+Represented by:
+ Share capital and reserves
+ Issued, subscribed and paid up capital 25 1,003,225,410 853,808,870
+ Exchange translation reserve (173,170) 688,290
+ Revaluation reserve of an associated company 32,557,138 32,557,138
+ Unappropriated profit 670,009,966 339,825,833
+ Capital and reserves attributable to equity holders of the parent 1,705,619,344 1,226,880,131
+ Minority interest 270,455,075 186,538,212
+ 1,976,074,419 1,413,418,343
+The annexed notes 1 to 41 form an integral part of these accounts.
+
+
+ ______________________________ _______
+Lahore: Chairman & Chief Executive Officer Director
+ 60
+----
+FIRST CAPITAL SECURITIES CORPORATION LIMITED
+ Note 2006 2005
+ Rupees Rupees
+
+10.1 Provision against money market receivables
+
+ Opening provision for doubtful debts 314,107 314,107
+ Charge for the year - -
+ Closing provision for doubtful debts 314,107 314,107
+
+10.2 It includes an amount of Rs. 140,849,871 (2005: Rs.79,450,956) receivable from related party,
+ Mr.Sulieman Ahmad Said Al-Hoqani.
+ Note 2006 2005
+ Rupees Rupees
+10.3 Provision against purchase of
+ shares by clients
+
+ Opening provision for doubtful debts 30,654,025 28,457,797
+ Charge for the year 316,579 2,196,228
+ Provision written back (1,905,963) -
+ Closing provision for doubtful debts 29,064,641 30,654,025
+
+10.4 Receivable against professional
+ services-related parties
+
+ Worldcall Telecom Limited 10.4.1 1,750,000 19,541,234
+ First Capital Mutual Fund Limited 3,877,917 2,677,462
+ First Capital Investments Limited - 4,140
+ Pace (Pakistan) Limited 1,928,520 199,983
+ Pace Barka (Private) Limited 2,950,000 -
+ 10,506,437 22,422,819
+
+ 10.4.1 The comparative figure includes fee receivable of Rs.2,372,806, Rs.1,341,595 and
+ Rs.1,357,039 from former Worldcall Broadband Limited, former Worldcall Multimedia
+ Limited and former Worldcall Communications Limited respectively, which have been
+ merged into Worldcall Telecom Limited.
+
+ 2006 2005
+ Rupees Rupees
+10.5 Provision against others
+ Opening provision for doubtful debts 52,177,966 37,432,010
+ Charge for the year 15,664,671 14,745,956
+ Provision written back (2,009,758) -
+ Closing provision for doubtful debts 65,832,879 52,177,966
+
+
+ 80
+----
+FIRST CAPITAL SECURITIES CORPORATION LIMITED
+15 Short term investments - at fair value through profit and loss
+
+ Note 2006 2005
+ Carrying Carrying
+ cost Fair value cost Fair value
+ Rupees Rupees
+
+ These are made up as under:
+
+ Held for trading
+ Others 15.1 74,797,807 73,882,747 10,780,715 11,961,960
+ Related parties 15.2 82,043,331 229,375,549 139,325,602 108,447,337
+ 156,841,138 303,258,296 150,106,317 120,409,297
+ Add: Unrealized gain/(loss) on account
+ of remeasurement to fair value 146,417,158 - (29,697,020) -
+ 303,258,296 303,258,296 120,409,297 120,409,297
+
+
+ 15.1 Held for trading - others
+ 2006 2005
+ Number of shares/ Carrying Carrying
+ certificates cost Fair value cost Fair value
+ 2006 2005 Rupees Rupees
+ Listed securities
+ Mutual funds
+ First Dawood Mutual Fund Limited - 500,000 - - 5,000,000 5,000,000
+ PICIC Growth Mutual Fund Limited 218,200 4,000 7,683,800 6,895,120 196,000 214,800
+ Unit UTP Fund of Funds 60,000 - 3,000,000 3,241,800 - -
+ Unit Trust of Pakistan Units 162 142 1,153,608 1,508,965 - -
+ First Capital Mutual Fund 454,500 - 3,908,700 3,181,500 - -
+ 15,746,108 14,827,385 5,196,000 5,214,800
+ Insurance companies
+ Pak Guarantee Insurance
+ Company Limited 474 474 1,351 2,370 948 1,351
+ Adamjee Insurance Company Limited 50 - 7,315 6,125 - -
+ 8,666 8,495 948 1,351
+ Leasing company
+ Saudipak Leasing Company Limited 330 - 3,911 3,960 - -
+
+ Investment companies/banks
+ My Bank Limited 10,800 8,000 137,600 215,460 124,500 109,600
+ (formerly Bolan Bank Limited)
+ MCB Bank Limited 2,010 5,500 373,100 422,703 350,164 436,150
+ 510,700 638,163 474,664 545,750
+ Textile
+ Nishat Chunian Limited 1,616,700 832,150 763,200 1,616,700
+
+ Cement
+ Lucky Cement Company Limited 31,000 - 3,090,991 3,210,050 - -
+ Maple Leaf Cement factory Limited 7 77 140 179 3,005 1,679
+ Al Abbas Cement Industries Limited 212 - 3,180 4,834 - -
+ 3,094,311 3,215,063 3,005 1,679
+
+ C/F 20,980,396 19,525,216 6,437,817 7,380,280
+
+
+ 84
+----
+FIRST CAPITAL SECURITIES CORPORATION LIMITED
+ A Claim of Rs. 176,594,240 by the above mentioned members of the Karachi Stock
+ Exchange Guarantee Limited (KSE) was also filed with the KSE Advisory and Arbitration
+ Committee and the same was not entertained by the committee as it was not in their legal
+ jurisdiction. The claimant then filed a civil suit before the Honourable Sindh High Court in
+ the year 2000, which is pending. The management is of the opinion that the likelihood of an
+ un-favourable decision is remote.
+
+ 24.1.7 The Income Tax Authorities finalized the assessment for the assessment years 2000-2001 and
+ 2001-2002 in previous years by allocating expenditures against capital gains and determined
+ a demand of Rs. 8,485,909 and refund of Rs. 362,513 respectively. The company filed the
+ appeal before the Commissioner Income Tax CIT (Appeals) who set aside the order of
+ assessing officer on issue of capital gain. The company filed the appeal before the
+ Honourable Income Tax Appellate Tribunal against the order of CIT (Appeals) who has
+ directed the assessing officer to allocate expenses as were wholly and exclusively incurred in
+ connection with the transfer of shares. In the light of direction given by the Honourable
+ Income Tax Appellate Tribunal, the management is confident that no such demand will exist
+ after issuance of appeal effect.
+
+ 24.1.8 Mr. Assad Ullah Sajid has filed petition with Securities and Exchange Commission of
+ Pakistan against the Company for refund of deposit worth of Rs. 590,740/- (2005 :
+ Rs.590,740) deposited for purchase of shares on his behalf.
+
+ 24.2 Commitments
+ First Capital Equities Limited (FCEL)
+
+ a) Commitments include Rs 52,500,000 against underwriting of right issue of First Capital
+ Mutual Fund Limited for 5,250,000 shares.
+
+
+ b) FCEL has agreed to pay a further sum of Rs 42,804,000 on account of property to be
+ acquired as explained in Note 8.1 to the financial statements.
+
+ c) Commitment includes giving delivery of shares of various listed companies having fair value
+ of Rs. 7,641,520 against placements under Continuous Funding System as disclosed in note
+ 14 to the financial statements.
+
+ First Capital Investments Limited (FCIL)
+
+ FCIL has entered into an underwriting agreement with First Capital Mutual Fund Limited (FCMF) to
+ underwrite FCMF's right issue to the extent of Rs.15 million i.e. 10% of right issue. The last date for
+ subscription was 24 June 2006. The underwriting fee of 1% on the amount of right offerings underwritten
+ by FCIL has been received before the balance sheet date. Subsequent to the balance sheet date, FCIL has
+ made payment of Rs.14,983,800 to FCMF to subscribe against the shares actually subscribed by the FCIL
+ by virtue of their underwriting commitment.
+
+ 2006 2005
+ Rupees Rupees
+25 Share capital
+
+ Authorized
+ 130,000,000 (2005: 100,000,000) ordinary
+ shares of Rs 10 each 1,300,000,000 1,000,000,000
+
+
+ 91

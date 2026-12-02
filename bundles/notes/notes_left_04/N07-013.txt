@@ -1,0 +1,799 @@
+Label: N07-013
+Company: Habib Sugar Mills Limited
+Report year (YEAR): 2025
+
+The Comparative statistics of the division’s operations are given below:
+
+ 2024-25 2023-24 Variance
+ Ethanol
+ Days of operation 324 346 (22)
+ Molasses processed M.Tons 137,034 154,723 (17,689)
+ Average recovery (%) 18.91 18.50 0.41
+ Ethanol production M.Tons 25,914 28,618 (2,704)
+ Liquified Carbon Dioxide (CO2)
+ Days of operation 308 303 5
+ Liquified Carbon Dioxide (CO2) production M. Tons 9,877 10,102 (225)
+
+Textile Division
+
+During the year under review, the division earned an operating profit of Rs. 3 million (2024: Rs. 15 million).
+The decrease in profit was mainly attributable to depressed selling prices and lower sales volume.
+
+The comparative statistics of the division’s operations are given below:
+ 2024-25 2023-24 Variance
+
+ Days of operation 296 320 (24 )
+ Yarn consumed Kgs 430,629 545,045 (114,416 )
+ Finished goods production Kgs 370,075 473,426 (103,351 )
+
+Future Prospects
+The Pakistan Sugar Mills Association has requested the Federal Government to fully de-regulate the sugar
+sector so that the industry can operate under free market mechanism and also compete internationally
+through open exports. As a first step towards de-regulation, the Provincial Governments did not notify
+minimum support prices of sugarcane for the crushing season 2024-25 leaving sugarcane prices to be
+determined by market forces. Further, the Federal Government has recently constituted a committee for
+complete de-regulation of the sugar industry and we are hopeful for a favorable decision in this regard.
+There has been a consistent upward trend in PSX-100 Index while interest rates have declined significantly
+over the last couple of years. In view of this scenario, the Company is focusing on optimal utilization of its
+surplus liquid funds as evident from substantial increase in the realized and unrealized gain on the investments
+of the Company in the shares of listed companies and the units of mutual funds.
+Sugar Division
+The sugar division commenced crushing operations on November 30, 2025, and up to December 16, 2025,
+the division crushed 112,513 M. Tons of sugarcane with an average sucrose recovery of 9.48% and sugar
+production of 10,667 M. Tons.
+Distillery Division
+During the current year up to December 16, 2025, the distillery division produced 3,424 M. Tons of ethanol
+and 1,364 M. Tons of Liquified Carbon Dioxide.
+Textile Division
+Efforts are being made to explore additional export markets to achieve higher sales volume and profitability.
+Board and Management Committees
+Audit Committee
+The Company has established an Audit Committee as required under the Code of Corporate Governance.
+The Audit Committee comprises three members, all of them are independent non-executive directors. During
+the year, four meetings of the Audit Committee were held and the attendance at the meetings was as follows:
+
+
+ 17
+----
+Statement of Financial Position
+as at September 30, 2025
+ Note 2025 2024
+ (Rupees in thousands)
+Assets
+Non-Current Assets
+ Property, plant and equipment 6 2,125,198 2,092,699
+ Right-of-use assets 11,056 14,849
+ Long-term investments 7 6,832,921 3,542,201
+ Long-term loans 8,213 15,259
+ Long-term deposits 3,972 3,972
+ 8,981,360 5,668,980
+Current Assets
+ Stores and spare parts 8 424,519 353,120
+ Stock-in-trade 9 2,057,067 5,389,802
+ Trade debts 10 753,387 859,516
+ Loans and advances 11 1,274,506 774,407
+ Trade deposits and short-term prepayments 35,591 43,537
+ Accrued Profit 678 534
+ Other receivables 44,133 18,315
+ Short-term investments 12 7,374,109 5,780,392
+ Cash and bank balances 13 2,557,066 1,101,319
+ 14,521,056 14,320,942
+Total Assets 23,502,416 19,989,922
+Equity and Liabilities
+Share Capital and Reserves
+
+ Authorised Share Capital
+ 150,000,000 Ordinary shares of Rs. 5/- each 750,000 750,000
+
+ Issued, subscribed and paid-up capital 14 675,000 675,000
+ Reserves 15 16,768,423 12,498,094
+ Total Equity 17,443,423 13,173,094
+Non-Current Liabilities
+ Deferred taxation 16 593,800 328,500
+ Lease Liability –00 10,798
+ 593,800 339,298
+Current Liabilities
+ Trade and other payables 17 2,885,963 3,092,874
+ Contract liability 18 1,013,026 2,115,996
+ Short term borrowings 19 615,497 906,732
+ Unclaimed dividends 427,920 272,090
+ Accured mark-up –00 1,917
+ Taxation - net 506,852 79,911
+ Current portion of lease Liability 15,935 8,010
+ 5,465,193 6,477,530
+Total Equity and Liabilities 23,502,416 19,989,922
+
+Contingencies and Commitments 20
+The annexed notes 1 to 39 form an integral part of these financial statements.
+
+
+
+ Amir Bashir Ahmed Khursheed A. Jamal Murtaza H. Habib
+ Chief Financial Officer Chief Executive Director
+ 28
+----
+6.1.1 Plant and machinery of distillery division include storage tanks of the CO2 unit having written down value of Rs.7.34 (2024:
+ Rs. 8.16) million installed at Coca Cola Beverages Pakistan Limited and Pakistan Beverages Limited premises for storage of
+ Liquidified Carbondioxide.
+
+ 2025 2024
+ Note (Rupees in thousands)
+
+6.2 Allocation of depreciation charge for the year
+
+ Cost of sales
+ Sugar division 22 138,282 149,067
+ Distillery division 22 42,908 46,931
+ Textile division 22 2,658 2,952
+ 183,848 198,950
+
+ Administrative expenses
+
+ Sugar division 24 4,685 3,294
+ Distillery division 24 401 584
+ Textile division 24 260 346
+ 5,346 4,224
+ 189,194 203,174
+
+6.3 Particulars of immovable property are as follows:
+
+ Particulars Location Total Area
+
+ Land Nawabshah, District Shaheed Benazirabad 345.95 Acre
+ Land D-140/B-1, Mangopir Road, S.I.T.E. Karachi 1.12 Acre
+ Land 60/1-B Oil Installation Area, Keamari, Karachi 4000 Sqm
+
+ 2025 2024
+ Note (Rupees in thousands)
+
+7. LONG TERM INVESTMENTS - at FVOCI
+
+ Investments in related parties - Quoted 7.1 4,989,511 2,414,474
+ Investments in related parties - Un-Quoted 7.2 6,137 13,125
+ Investments in other companies - Quoted 7.3 1,837,273 1,114,602
+ 6,832,921 3,542,201
+
+
+
+
+ 44
+----
+Number of shares Face 2025 2024
+ value Note (Rupees in thousands)
+ 2025 2024 Rs. Name of the Company
+7.1 Investments in related parties - Quoted
+ 24,136,691 24,136,691 10 Bank AL Habib Limited 4,919,782 2,382,291
+ 5,363,772 5,363,772 5 Habib Insurance Company Limited 69,729 32,183
+ 4,989,511 2,414,474
+7.2 Investments in related parties - Unquoted
+ 1,249,999 1,249,999 10 UniEnergy Limited 7.3.1 6,137 13,125
+7.3 Investments in other companies - Quoted
+ 10,000 –00 10 Abbott Laboratories (Pakistan) Limited 12,628 –00
+ –00 257,500 10 Agha Steels Limited –00 2,902
+ –00 340,000 10 Amreli Steels Limited –00 6,174
+ 254,629 127,000 10 Bank Alfalah Limited 27,841 7,703
+ 120,000 453,730 10 Cherat Cement Company Limited 44,231 82,316
+ –00 43,890 10 Cherat Packaging Limited –00 4,367
+ –00 375,400 10 D.G. Khan Cement Company Limited –00 27,592
+ –00 26,478 10 Dawood Lawrencepur Limited –00 5,349
+ 152,597 68,000 10 Engro Corporation Limited 39,571 20,653
+ 228,700 243,700 10 Engro Fertilizer Limited 50,698 46,366
+ –00 186,098 10 Engro Polymer & Chemical Limited –00 6,216
+ 143,148 90,600 10 Faran Sugar Mills Limited 7,846 3,986
+ 415,000 415,000 10 Fauji Cement Company Limited 25,336 10,491
+ –00 200,000 10 Fauji Fertilizer Bin Qasim Limited –00 10,024
+ 80,000 100,885 10 Fauji Fertilizer Company Limited 37,027 22,442
+ –00 157,759 10 Fauji Foods Limited –00 1,333
+ 12,100 12,100 10 GlaxoSmithKline Pakistan Limited 5,403 2,327
+ –00 54,000 10 Gul Ahmed Textile Mills Limited –00 1,021
+ 590,213 421,213 10 Habib Bank Limited 172,460 53,511
+ 1,089,467 882,500 10 Habib Metropolitan Bank Limited 126,694 59,295
+ 13,630 3,630 10 Haleon Pakistan Limited 12,296 1,994
+ 205,627 –00 10 HBL Growth Fund 3,969 –00
+ 12,350 12,350 10 Indus Motors Company Limited 27,877 21,411
+ 76,100 76,100 10 International Industries Limited 17,516 10,436
+ 507,676 824,676 10 International Steels Limited 64,439 51,732
+ 149,460 384,500 10 Javedan Corporation Limited 13,157 16,103
+ 2,910,000 2,910,000 3.5 K-Electric Limited 20,225 10,942
+ 615,600 95,120 2/10 Lucky Cement Limited 292,958 84,090
+ 565,000 440,000 10 Maple Leaf Cement Factory Limited 61,930 14,274
+ 146,837 171,837 10 MCB Bank Limited 52,418 41,310
+ 42,500 –00 10 Meezan Bank Limited 18,529 –00
+ 423,506 423,506 10 Mehran Sugar Mills Limited 29,815 17,821
+ 270,768 270,768 10 Mirpurkhas Sugar Mills Limited 10,154 7,587
+ –00 28,467 5 National Food Limited –00 4,896
+ 29,009 –00 10 Nishat Power 1,050 –00
+ 280,000 315,000 10 Oil and Gas Development Company Limited 77,624 45,180
+ 25,000 25,000 10 Packages Limited 17,581 12,420
+ 204,000 144,000 10 Pak Petroleum Limited 42,346 15,382
+ –00 15,000 10 Pakistan Aluminium Beverage Cans Limited –00 1,152
+ –00 200,000 10 Pakistan International Bulk Terminal Limited –00 1,124
+ 33,000 30,000 10 Pakistan Oil Fields Limited 24,408 18,748
+ –00 5,000 10 Pioneer Cement Limited –00 906
+ 200,000 230,000 10 Power Cement Limited 3,796 1,155
+ 20,000 –00 10 Shifa International Hospitals Limited 10,878 –00
+ 34,000 –00 2 Systems Limited 5,143 –00
+ 711,503 711,503 5 Thal Limited 409,121 291,802
+ 60,000 300,458 10 The Hub Power Company Limited 14,359 35,857
+ 65,736 125,736 10 The Searle Company Limited 7,692 7,161
+ –00 81,083 10 TPL Insurance Limited –00 825
+ 125,000 90,000 5/10 United Bank Limited 48,258 26,228
+ 1,837,273 1,114,602
+ 6,832,921 3,542,201
+
+
+
+ 45
+----
+Note 2025 2024
+ (Rupees in thousands)
+12. SHORT-TERM INVESTMENTS
+ At FVOCI 12.1 2,051,745 5,780,392
+ At FVPL 12.2 5,322,364 –000
+ 7,374,109 5,780,392
+
+
+
+12.1 At FVOCI
+ ABL Cash Fund 976,042 1,033,123
+ AL Habib Cash Fund –000 2,043,522
+ AL Habib Fixed Return Fund –000 287,769
+ Alfalah GHP Sovereign Fund 558,736 1,102,564
+ MCB - Pakistan Income Enhancement Fund –000 529,018
+ MCB - Pakistan Sovereign Fund 516,967 784,396
+ 2,051,745 5,780,392
+
+12.2 At FVPL
+ AL Habib Government Securities Fund 2,118,077 –000
+ AL Habib Money Market Fund 1,342,405 –000
+ Alfalah Financial Sector Income Plan 1 145,598 –000
+ Alfalah GHP Income Fund 154,386 –000
+ Alfalah GHP Income Multiplier Fund 117,076 –000
+ Alfalah GHP Stock Fund 96,194 –000
+ Alfalah MTS Fund 100,401 –000
+ MCB Cash Management Optimizer 34,068 –000
+ MCB Government Securities Plan 1 509,018 –000
+ MCB Investment Saving Plan 1 705,141 –000
+ 5,322,364 –000
+
+12.3 The aggregate cost of the units of mutual funds is Rs. 7,227.95 (2024: Rs. 5,539.38) million.
+
+ Note 2025 2024
+ (Rupees in thousands)
+13. CASH AND BANK BALANCES
+
+ Cash in hand 353 470
+ Balances with banks in:
+ Current accounts 148,694 78,375
+ Treasury call accounts 13.1 2,360,019 974,474
+ Term deposit receipts 13.2 48,000 48,000
+ 13.3 2,556,713 1,100,849
+ 2,557,066 1,101,319
+
+
+ 47
+----
+13.1 Profit rates on treasury call accounts ranged between 8.00% to 14.00% (2024: 14.00% to 20.60%)
+ per annum.
+
+13.2 Profit rates on term deposit receipts ranged between 8.00% to 13.00% (2024: 13.00 to 19.50%) per
+ annum. Maturity of these term deposit receipts is one month.
+
+13.3 This includes Rs. 2,397.29 (2024: Rs.886.29 ) million kept with Bank AL Habib Limited - a related
+ party.
+ 2025 2024
+ (Rupees in thousands)
+14. ISSUED, SUBSCRIBED AND PAID-UP CAPITAL
+ 2025 2024
+ Number of shares
+ 10,136,700 10,136,700 Ordinary shares of Rs. 5/- each
+ fully paid in cash 50,684 50,684
+ 139,863,000 139,863,300 Ordinary shares of Rs. 5/- each
+ issued as bonus shares 699,316 699,316
+ 750,000 750,000
+ Cancellation of own
+ (15,000,000) (15,000,000) shares purchased (75,000 ) (75,000 )
+ 135,000,000 135,000,000 675,000 675,000
+14.1 Issued, subscribed and paid-up capital of the Company includes 14,896,001 ordinary shares of Rs.5/-
+ each held by related parties at the end of the year.
+14.2 Voting rights, Board Selection, right of first refusal and block voting are in proportion to the
+ shareholding.
+ Note 2025 2024
+ (Rupees in thousands)
+15. RESERVES
+ Capital:
+ Share premium 34,000 34,000
+ Revenue:
+ General Reserve 8,581,045 7,581,045
+ Unappropriated profit 2,492,932 2,057,586
+ Unrealised gain on re-measurement of investments at FVOCI 5,660,446 2,825,463
+ 16,734,423 12,464,094
+ 16,768,423 12,498,094
+
+16. DEFERRED TAXATION
+ Deferred tax liability on taxable temporary differences:
+ - accelerated tax depreciation 316,000 330,500
+ - re-measurement of investments 352,800 73,000
+ 668,800 403,500
+ Deferred tax asset on deductible temporary differences:
+ - provisions (69,000 ) (67,500)
+ - others (6,000 ) (7,500)
+ (75,000 ) (75,000)
+ 593,800 328,500
+
+
+ 48
+----
+18 CONTRACT LIABILITY
+ Revenue recognised during the year from amounts included in contract liability at beginning of the
+ year amounting to Rs. 2,104.19 million (2024: 1,567.31 million).
+19 SHORT-TERM BORROWINGS - secured
+ The aggregate financing facility available from commercial banks amounted to Rs.17,346 million
+ (2024: Rs.13,846 million). These financing facilities are secured by way of registered charge against
+ hypothecation of stock-in-trade, stores and spares, assignment of trade debts and other receivables.
+ The rate of mark-up charged during the year was 2.00% to 12.50% (2024: 2.00% to 22.54%) per
+ annum.
+20 CONTINGENCIES AND COMMITMENTS
+20.1 The Competition Commission of Pakistan (CCP) passed an order in 2021 whereby penalties had
+ been levied on 84 sugar mills including a penalty of Rs. 493.66 million on the Company equivalent to
+ 5% of the total turnover of Rs. 9,873.13 million as per the audited financial statements for the year
+ ended 30 September 2019 on account of alleged ‘anti-competitive activities in the sugar industry’.
+ Uptill the last year ended on September 30, 2024 the matter was pending before the Competition
+ Appellate Tribunal and the High Court.
+ During the year, the CCP Tribunal vide order dated May 21, 2025 held that the Chairperson had no
+ right to exercise a casting vote in quasi-judicial proceedings and remanded back the case to the CCP.
+ As per the lawyer's advice, the sugar mills filed an appeal before the Supreme Court against the CCP
+ Tribunal's order.
+ The Supreme Court vide order dated September 18, 2025 had also confirmed that the Chairperson
+ had no right to exercise the casting vote in quasi-judicial proceedings. The Supreme Court had also
+ set-aside the portion of the decision of the CCP Tribunal whereby the matter was remanded back to
+ the CCP , instead, the Supreme Court had remanded back the matter to the CCP Tribunal.
+ The CCP Tribunal in its order dated 28 October 2025 held that in light of setting-aside of the casting
+ vote by the CCP Tribunal and the Supreme Court, the CCP's penalty order is not enforceable. The
+ appeal of the sugar mills was accordingly allowed to be withdrawn by the CCP Tribunal. The CCP has
+ now filed a review application before the Supreme Court against the Supreme Court's order dated 18
+ September 2025, which is currently pending. The Company, in view of legal advice, expects a favourable
+ outcome, accordingly, no provision has been made in these financial statements.
+20.2 The Company has provided counter guarantees to Bank AL Habib Limited, a related party, amounting
+ to Rs: 1,100 million (2024: Rs. 600 million) against agriculture finance facilities to the growers supplying
+ sugarcane to the mills and guarantees of Rs. 3,137.61 million (2024: Rs. 2,691.93 million) issued by
+ the banks in favour of third parties on behalf of the Company. These guarantees are secured by way
+ of registered charge against hypothecation of stores and spares, stock-in-trade, assignment of trade
+ debts and other receivables.
+20.3 Lease rentals under Ijarah agreements in respect of vehicles, payable over the following next four
+ years, are as follows:
+ 2025 2024
+ (Rupees in thousands)
+
+ Year ending September 30
+ 2026 73,989 47,639
+ 2027 66,447 40,097
+ 2028 39,524 13,175
+ 2029 14,472 –00
+ 194,432 100,911
+ 50
+----
+26.1 Dividend income includes dividend received from the following related parties:
+ 2025 2024
+ (Rupees in thousands)
+ Bank AL Habib Limited 410,324 398,255
+ Habib Insurance Company Limited 5,364 3,352
+ 415,688 401,607
+27. Finance income / (cost) - net
+ Profit on treasury call accounts 211,639 375,874
+ Profit on term deposits receipts 5,902 8,942
+ Interest on Government Securities –00 14,396
+ Interest on loan to employees 1,151 1,451
+ 218,692 400,663
+ Less:
+ Mark-up / interest on:
+ Short-term borrowings (143,246) (379,365)
+ Workers’ Profit Participation Fund (3,961) (5,359)
+ Lease Liability (5,460) (4,030)
+ Bank charges (31,492) (44,321)
+ (184,159) (433,075)
+ 34,533 (32,412)
+28. Taxation
+ current 1,173,375 455,752
+ Deferred tax 5,500 62,000
+ 28.1 1,178,875 517,752
+
+28.1 Reconciliation of tax charge for the year
+ Profit before income tax 2,734,647 2,478,225
+
+ Corporate tax rate 29% 29%
+
+ Tax on accounting profit at applicable rate 793,047 718,685
+
+ Tax effect of timing differences 5,500 62,000
+ Tax effect of lower tax rates (57,766) (503,252)
+ Tax effect of tax credits / income exempt from tax
+ and unused tax losses (45,322) (17,180)
+ Tax effect of Super Tax 378,500 218,000
+ Tax effect of inadmissible expenses 104,916 39,499
+ 385,828 (200,933)
+ 1,178,875 517,752
+
+28.2 The income tax return for the Tax year 2025 (financial year ended 30 September 2024) has been filed.
+
+
+ 56
+----
+31. REMUNERATION OF CHIEF EXECUTIVE, DIRECTORS AND EXECUTIVES
+ 2025 2024
+ Chief Chief
+ Execu- Direc- Execu- Total Execu- Direc- Execu- Total
+ tive tors tives tive tors tives
+ (Rupees in thousands)
+ Managerial
+ remuneration 30,000 14,880 148,951 193,831 30,000 14,060 147,002 191,062
+ Perquisites:
+ Bonus 1,612 – 20,727 22,339 3,226 – 24,315 27,541
+ Retirement benefits 2,010 1,066 10,117 13,193 1,977 990 10,234 13,201
+ Others 661 1,909 2,567 5,137 700 2,343 3,213 6,256
+ 34,283 17,855 182,362 234,500 35,903 17,393 184,764 238,060
+ Number of persons 1 1 35 37 615,497 1 35 615,533
+
+31.1 The Chief Executive Officer (CEO), directors and certain executives of the Company have also been
+ provided with the free use of Company owned and maintained cars.
+31.2 Six non-executive directors have been paid fees of Rs. 1.24 (2024: Rs. 0.68 million) for attending Board
+ and other meetings.
+32. FINANCIAL RISK MANAGEMENT
+ The Company is exposed to the following risks:
+32.1 Credit risk
+ Credit risk is the risk which arises with the possibility that one party to a financial instrument will fail
+ to discharge its obligation and cause the other party to incur a financial loss. The Company attempts
+ to control credit risk by monitoring credit exposures, limiting transactions with specific counter parties
+ and continually assessing the credit worthiness of counter parties.
+ Concentrations of credit risk arise when a number of counter parties are engaged in similar business
+ activities or have similar economic features that would cause their ability to meet contractual obligations
+ to be similarly affected by changes in economic, political or other conditions. Concentrations of credit
+ risk indicate the relative sensitivity of the Company’s performance to developments affecting a particular
+ industry.
+ The Company seeks to minimize the credit risk exposure through having exposures only to customers
+ considered credit worthy and obtaining securities where applicable. The maximum exposure to credit
+ risk at the reporting date is as follows:
+
+ 2025 2024
+ (Rupees in thousands)
+
+ Trade debts 753,387 859,516
+ Other receivables 44,133 18,315
+ Investments 14,207,030 9,322,592
+ Cash and bank balances 2,557,066 1,101,319
+ 17,561,616 11,301,742
+
+
+
+
+ 58
+----
+32.4 Capital risk management
+ The company finances its investments portfolio through management of its working capital and equity with a view
+ to maintaining an appropriate mix between various sources of finance to minimise risk. The primary objective of the
+ Company's capital management is to ensure ample availability of finance for its existing and potential investment
+ projects, to maximise shareholder value and reduce the cost of capital.
+ 2025 2024
+ (Rupees in thousands)
+32.5 FINANCIAL INSTRUMENTS BY CATEGORY
+32.5.1 Financial assets
+ At FVPL
+ - Investments in units of mutual funds 5,322,364 –00
+ At FVOCI
+ - Investments in related parties 4,995,648 2,427,599
+ - Investments in other companies 1,837,273 1,114,602
+ - Investments in units of mutual funds 2,051,745 5,780,392
+ 8,884,666 9,322,592
+ At amortised cost
+ - Loans and advances 1,274,506 774,407
+ - Deposits 4,623 4,823
+ - Trade debts 753,387 859,516
+ - Profit accrued 678 534
+ - Other receivables 44,133 18,315
+ - Cash and bank balance 2,557,066 1,101,319
+ 4,634,393 2,758,914
+ 13,519,059 12,081,507
+
+32.5.2 Financial liabilities
+ At amortised cost
+ - Trade and other payables 2,885,963 3,092,874
+ - Unclaimed dividend 427,921 272,090
+ 3,313,884 3,364,964
+32.5.3 Fair value of financial instruments
+
+ Fair value is the amount for which an asset could be exchanged, or a liability settled, between
+ knowledgeable willing parties in an arm’s length transaction.
+ Financial assets which are tradeable in an open market are revalued at the market prices prevailing
+ on the date of the statement of financial position. The estimated fair value of all other financial assets
+ and liabilities is considered not significantly different from book value.
+ The Company uses the following hierarchy for disclosure of the fair value of financial instruments by
+ valuation techniques:
+
+ Level 1: Quoted prices in active markets for identical assets.
+ Level 2: inputs other than quoted prices included in Level 1 that are observable for the asset either
+ directly or indirectly.
+ Level 3: inputs for the asset that are not based on observable market data.
+
+ 61
+----
+2025
+ Level 1 Level 2 Level 3 Total
+ (Rupees in thousands)
+ Long-term investments 6,826,784 – 6,137 6,832,921
+ Short-term investments – 7,374,109 – 7,374,109
+ 6,826,784 7,374,109 6,137 14,207,030
+
+ 2024
+ Level 1 Level 2 Level 3 Total
+ (Rupees in thousands)
+ Long-term investments 3,529,076 – 13,125 3,542,201
+ Short-term investments – 5,780,392 – 5,780,392
+
+ 3,529,076 5,780,392 13,125 9,335,717
+
+ During the year, there were no transfers between levels.
+33. Capacity and production
+ 2025 2024
+ Working Working
+ Quantity days Quantity days
+33.1 Sugar division
+ Crushing capacity 11,000 M.Tons Per Day 11,000 M. Tons Per Day
+ Crushing based on actual working days 1,166,000 M. Tons 106 1,210,000 M. Tons 110
+ Actual crushing 839,005 M. Tons 106 1,065,705 M. Tons 110
+ Sucrose recovery 9.92 % 10.63 %
+ Sugar production 83,198 M. Tons 113,286 M. Tons
+
+ Sugar unit operated below capacity due to lesser availability of sugarcane.
+
+33.2 Distillery division
+ a) Ethanol
+ Capacity 34,000 M. Tons 300 34,000 M. Tons 300
+ Actual production 25,914 M. Tons 324 28,618 M. Tons 346
+
+ During the year, plant operated below capacity due to lower availability of Molasses.
+
+ b) Liquidified carbon dioxide (CO2)
+ Capacity 18,000 M. Tons 300 18,000 M. Tons 300
+ Actual production 9,877 M. Tons 308 10,102 M. Tons 303
+
+ During the year, CO2 plants operated below capacity due to lower availability of of raw gas.
+
+33.3 Textile division
+ Capacity 560,000 Kgs. 300 560,000 Kgs. 300
+ Actual production 370,075 Kgs. 296 473,426 Kgs. 320
+
+ The actual production of the textile division is lower due to selective orders and depressed market sentiment.
+
+
+
+
+62
+----
+2025 2024
+ (Number)
+34. NUMBER OF EMPLOYEES
+ Number of employees including contractual employees at 30 September 599 584
+ Average number of employees including contractual employees during the year 595 581
+35. STATMENT OF GENDER PAY GAP
+ IN COMPLIANCE WITH SECP’S CIRCULAR NO. 10 OF 2024
+
+ Mean Gender Gap (A-B) x 100 461-399 x 100 13.45% 27.12%
+ A 461
+
+ Where A: The mean hourly rate of pay of all male full pay relevant employees
+ Where B: The mean hourly rate of pay of all femmale full pay relevant employees
+
+ Median Gender Gap (C-D) x 100 (253-285) x 100 (12.65%) 14.03%
+ C 253
+
+ Where C: The Median hourly rate of pay of all male full pay relevant employees
+ Where D: The Median hourly rate of pay of all femmale full pay relevant employees
+36. TRANSACTIONS WITH RELATED PARTIES
+ Related parties comprise of associated entities, group companies, entities with common directorship,
+ retirement benefit funds, directors and key management personnel. Material transactions with related
+ parties during the year other than those which have been disclosed elsewhere in these financial
+ statements, are as follows:
+ 2025 2024
+ Name of related parties Nature of transactions (Rupees in thousands)
+
+
+ Bank Al Habib Limited Profit on Treasury call account 187,986 370,145
+ Dividend received 410,324 398,255
+ Dividend paid 56,492 56,492
+ Bank charges 23 246
+ Al Habib Assets Management Purchase of units 6,148,904 2,188,054
+ Dividend received 22,617 220,550
+ Sale of units 5,255,980 2,986,214
+ Capital gain 251,306 19,171
+ Habib Insurance Company Limited Insurance premium paid 51,307 55,355
+ Insurance claim received 44,615 3,428
+ Dividend received 5,364 3,352
+ Dividend paid 26,693 26,693
+ Habib Mercantile Company Limited Dividend paid 3,064 3,064
+
+
+ Habib & Sons (Pvt.) Limited Dividend paid 3,128 3,128
+
+
+ Retirement benefit funds Contribution to retirement funds 25,156 24,100
+
+ Transactions with related parties are carried out under normal commercial terms and conditions.
+
+ 63
+----
+Pattern of Shareholding as at September 30, 2025
+ Number of Size of Shareholding Total Number of
+Shareholders From To Shares held
+ 1504 1 100 34,261
+ 790 101 500 219,187
+ 424 501 1,000 320,155
+ 1124 1,001 5,000 2,553,229
+ 206 5,001 10,000 1,486,812
+ 95 10,001 15,000 1,174,623
+ 54 15,001 20,000 952,980
+ 46 20,001 25,000 1,033,842
+ 27 25,001 30,000 749,163
+ 17 30,001 35,000 554,595
+ 15 35,001 40,000 571,288
+ 14 40,001 45,000 601,080
+ 8 45,001 50,000 388,099
+ 9 50,001 55,000 478,564
+ 7 55,001 60,000 405,993
+ 7 60,001 65,000 443,704
+ 3 65,001 70,000 198,766
+ 8 70,001 75,000 574,143
+ 4 75,001 80,000 316,158
+ 8 85,001 90,000 699,973
+ 4 90,001 95,000 366,769
+ 3 95,001 100,000 300,000
+ 2 100,001 105,000 200,413
+ 3 105,001 110,000 325,410
+ 3 110,001 115,000 338,302
+ 1 115,001 120,000 119,900
+ 2 120,001 125,000 248,132
+ 1 125,001 130,000 125,757
+ 2 130,001 135,000 264,664
+ 2 140,001 145,000 283,590
+ 2 145,001 150,000 297,020
+ 1 150,001 155,000 154,671
+ 1 155,001 160,000 159,720
+ 1 160,001 165,000 165,000
+ 2 170,001 175,000 343,745
+ 4 175,001 180,000 713,572
+ 1 185,001 190,000 185,779
+ 3 200,001 205,000 602,347
+ 2 205,001 210,000 411,584
+ 1 215,001 220,000 215,862
+ 2 245,001 250,000 495,078
+ 1 285,001 290,000 289,337
+ 1 290,001 295,000 291,658
+ 2 295,001 300,000 596,472
+ 1 300,001 305,000 302,687
+ 2 305,001 310,000 616,536
+ 2 320,001 325,000 641,765
+ 2 325,001 330,000 657,539
+ 1 340,001 345,000 340,630
+ 2 390,001 395,000 783,658
+ 2 395,001 400,000 797,377
+ 2 420,001 425,000 843,564
+ 1 435,001 440,000 437,166
+ 1 445,001 450,000 445,536
+ 1 450,001 455,000 453,980
+ 4 465,001 470,000 1,872,556
+ 1 510,001 515,000 510,668
+ 3 520,001 525,000 1,567,933
+ 1 530,001 535,000 533,647
+ 1 555,001 560,000 557,127
+ 1 570,001 575,000 572,918
+ 1 580,001 585,000 584,000
+ 1 585,001 590,000 588,605
+ 1 595,001 600,000 597,032
+ 1 650,001 655,000 654,552
+ 1 780,001 785,000 780,825
+ 3 865,001 870,000 2,598,556
+ 1 950,001 955,000 952,368
+ 1 970,001 975,000 970,127
+ 2 1,030,001 1,035,000 2,064,634
+
+
+
+
+ 65
+----
+Pattern of Shareholding as at September 30, 2025
+ Number of Size of Shareholding Total Number of
+ Shareholders From To Shares held
+
+ 1 1,035,001 1,040,000 1,039,263
+ 1 1,080,001 1,085,000 1,080,889
+ 2 1,180,001 1,185,000 2,364,087
+ 1 1,185,001 1,190,000 1,189,501
+ 1 1,265,001 1,270,000 1,266,939
+ 2 1,285,001 1,290,000 2,577,784
+ 1 1,415,001 1,420,000 1,418,565
+ 1 1,430,001 1,435,000 1,430,064
+ 2 1,455,001 1,460,000 2,916,402
+ 1 1,595,001 1,600,000 1,600,000
+ 1 1,730,001 1,735,000 1,734,994
+ 1 1,865,001 1,870,000 1,866,906
+ 1 2,945,001 2,950,000 2,949,500
+ 1 2,950,001 2,955,000 2,950,500
+ 1 3,110,001 3,115,000 3,111,000
+ 1 3,540,001 3,545,000 3,541,018
+ 1 3,740,001 3,745,000 3,741,357
+ 1 4,445,001 4,450,000 4,448,758
+ 1 6,545,001 6,550,000 6,546,806
+ 1 8,315,001 8,320,000 8,319,847
+ 1 9,415,001 9,420,000 9,415,312
+ 1 26,510,001 26,515,000 26,513,125
+
+ 4,482 135,000,000
+
+ Number of Number of
+ Shareholders' Category Shareholders Shares held Percentage
+
+ General Public (Local) 4,294 53,617,984 39.72
+ General Public (Forigen) 125 8,064,470 5.97
+ Insurance Companies 2 4,448,928 3.30
+ Joint Stock Companies 38 38,401,168 28.44
+ Financial Institutions 7 16,044,526 11.88
+ Modaraba Companies 1 10,400 0.01
+ Charitable Trusts 12 14,402,547 10.67
+ Societies 2 9,976 0.01
+ Corporate Law Authority 1 1 0.00
+
+ 4,482 135,000,000 100.00
+
+
+
+
+66
+----
+Pattern of Shareholding as at September 30, 2025
+ Additional Information
+Shareholders' Category Number of Number of
+ Shareholders Shares Held
+
+ Associated companies, undertakings and related parties
+ Habib Mercantile Co. (Pvt.) Ltd. 1 510,668
+ Habib & Sons (Pvt.) Ltd. 1 521,263
+ Bank AL Habib Ltd. 1 9,415,312
+ Habib Insurance Co. Ltd. 1 4,448,758
+
+ NIT and ICP
+ National Investment (Unit) Trust (NIT) 1 739
+ Investment Corporation of Pakistan 1 731
+
+ Directors, CEO and their spouses and minor children
+ Asghar D. Habib Chairman 1 3,821,357
+ Murtaza Habib " 1 3,581,018
+ Hasnain Habib " 1 5,000
+ Farouq Habib Rahimtoola " 1 5,000
+ Sohail Hussain Haji " 1 5,000
+ Muhammad Salman Husain Chawala " - –0
+ Tyaba Muslim Habib " 1 10,000
+ Khursheed A. Jamal Chief Executive 1 1,000
+ Mrs. Tahira Asghar D. Habib W/o Mr. Asghar D. Habib 1 3,558,671
+ Executives 1 49
+
+ Public Sector Companies and Corporations 36 37,369,237
+ Banks, Development Finance Institutions,
+ Non Banking Financial Institutions.
+ Insurance Companies, Takaful, Modarabas
+ and Pension Funds 6 6,638,314
+ General Public
+ a). Local 4,285 42,630,889
+ b). Foreign 125 8,064,470
+ Others
+ Charitable & Other Trusts 12 14,402,547
+ Societies 2 9,976
+ Government Institution 1 1
+ 4,482 135,000,000
+ Shareholders holding 10% or more voting rights
+ ICOM Industrie Und Handels, Schaan Principality of
+ Liechtenstein 26,513,125
+
+
+
+
+ 67

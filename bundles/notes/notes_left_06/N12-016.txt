@@ -1,0 +1,873 @@
+Label: N12-016
+Company: Clover Pakistan Limited
+Report year (YEAR): 2025
+
+Clover Pakistan Limited Annual Report | 2025
+
+
+
+
+DIRECTORS' REPORT
+The Directors present the Annual Report together with the Company's Financial Statements and the
+Auditor’s Report for the year ended June 30, 2025.
+
+Financial Results
+
+The Company delivered a strong financial performance during the year, achieving a net revenue of
+PKR 3.678 billion, a 103% increase over the previous year (FY 2024: PKR 1.812 billion). This
+growth was primarily driven by increased sales volumes and improved operational efficiencies.
+Key financial highlights are as follows:
+
+
+ Particulars 2025 2024
+ ----- Rupees'000 -----
+
+ Net Revenue 3,677,864 1,812,302
+ Gross Profit 414,978 248,266
+ Profit Before tax 214,665 185,675
+ Profit After tax 253,398 192,326
+ ----- -Rupees -----
+ Earning per share – basic and diluted 6.51 4.94
+
+The Company also issued bonus shares at the rate of 1 for every 4 shares held, increasing the
+paid-up capital to PKR 389.28 million.
+
+Appropriations and movement in reserves have been disclosed in the Statement of Changes in Equity
+of the Annual Report.
+
+The Board of Directors of Clover Pakistan Limited is pleased to present the Director's Report for the
+year ended June 30, 2025. During the year, the Company successfully transitioned its principal line of
+business from Food Products to Petroleum Products, marking a pivotal strategic shift that significantly
+contributed to the Company's financial turnaround and growth trajectory.
+
+As a result of this transformation, Clover Pakistan achieved a net revenue of PKR 3.678 billion, more
+than double the revenue reported in the previous year (FY 2024: PKR 1.812 billion). This surge in
+revenue is primarily attributable to the expansion in petroleum product sales, enhanced operational
+capacity.
+
+Despite a competitive and volatile market environment, the Company delivered a net profit of PKR
+253.398 million for the year ended June 30, 2025, compared to PKR 192.326 million in the prior year.
+This performance reflects the effectiveness of our strategic realignment and operational discipline.
+
+Earnings per share (EPS) rose to PKR 6.51, up from PKR 4.94 in FY 2024, further reinforcing the
+Company’s commitment to delivering shareholder value.
+
+These results underscore the success of our business transformation and the dedication of our team in
+executing the Company’s strategic vision. We remain focused on sustaining this momentum and
+capitalizing on emerging opportunities in the petroleum sector.
+
+ 21
+----
+Clover Pakistan Limited Annual Report | 2025
+
+ CLOVER PAKISTAN LIMITED
+ STATEMENT OF FINANCIAL POSITION
+ AS AT JUNE 30, 2025
+
+ 2025 2024
+
+ Note - - - - Rupees in '000' - - - -
+ASSETS
+
+Non-current assets
+ Property and equipment 7 33,582 6,919
+ Long term investments 8 30 26
+ Deffered tax asset 9 85,911 39,609
+Total non-current assets 119,523 46,554
+
+Current assets
+ Stock-in-trade 10 288,100 57,948
+ Trade debts 11 16,559 16,913
+ Loans and advances 12 168,064 184,363
+ Other receivables 13 21,334 21,334
+ Tax refund due from Government 14 - -
+ Cash and bank balances 15 40,052 1,325
+Total current assets 534,109 281,883
+Total assets 653,632 328,437
+
+EQUITY AND LIABILITIES
+
+Shareholders' equity
+ Authorized share capital
+ 100,000,000 (2024: 40,000,000) ordinary shares of Rs. 10 each 1,000,000 400,000
+
+ Issued, subscribed and paid-up share capital 16 389,283 311,431
+ Reserves 17 142,628 (32,918)
+Total shareholders' equity 531,911 278,513
+
+Current liabilities
+ Trade and other payables 18 63,121 30,034
+ Advance from customers - unsecured 167 6,497
+ Sales tax payable- net 7,655 7,644
+ Income tax Payable 14 46,842 1,813
+ Unclaimed dividend 19 3,936 3,936
+Total current liabilities 121,721 49,924
+Contingencies and commitments 20
+Total Equity and Liabilities 653,632 328,437
+
+The annexed notes from 1 to 42 form an integral part of these financial statements.
+
+
+
+ ______________________ ______________________ ______________________
+
+ Chief Executive Officer Director Chief Financial Officer
+
+
+
+
+ 45
+----
+Clover Pakistan Limited Annual Report | 2025
+
+
+ CLOVER PAKISTAN LIMITED
+ NOTES TO THE FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED JUNE 30, 2025
+ 2025 2024
+ - - - - Rupees in '000' - - - -
+8 LONG TERM INVESTMENTS
+
+ Mutual funds 30 26
+
+ 8.1 Investments in mutual funds are classified as financial assets at fair value through profit or loss (FVTPL)
+ and are measured at the Net Asset Value (NAV) notified by the Mutual Funds Association of Pakistan
+ (MUFAP) at the reporting date. Changes in fair value are recognized in the statement of profit or loss.
+
+
+ 2025 2024
+9 DEFERRED TAX ASSET - - - - Rupees in '000' - - - -
+
+ Relating to taxable / (deductible) temporary difference
+ Tax depreciation (1,759) (4,734)
+ Alternate corporate tax (31,565) (31,565)
+ Minimum tax (48,066) (2,093)
+ Trade debts-provision for doubtful debts (3,679) (376)
+ Provision for stock-in-trade (842) (841)
+ Tax losses (44,767) (51,628)
+ Deferred tax asset (130,678) (91,237)
+ Deferred tax asset not recognized 44,767 51,628
+ (85,911) (39,609)
+
+ Deferred tax asset recognised aggregating to Rs 85.91 (2024 : Rs. 39.609) million. The management of
+ the Company believes based on the continuing growth in revenue and profitablity, it would be able to
+ realise the deferred tax asset. However, on prudent basis, deferred tax on previous tax losses are not
+ recognised and uncertainty is attached with the realization of recognized deferred tax asset.
+
+
+ 2025 2024
+ Note - - - - Rupees in '000' - - - -
+10 STOCK-IN-TRADE
+
+ Stock-in-trade 10.3 261,026 48,362
+ Stock in transit 29,975 12,487
+ Provision for stock-in-trade 10.1 (2,901) (2,901)
+ Stock-in-trade - net 288,100 57,948
+
+ 10.1 Movement of provision for stock-in-trade
+
+ Opening 2,901 1,842
+ Provision for the year 24 - 1,059
+ Closing 2,901 2,901
+
+ 10.2 No provision has been recorded against slow-moving items during the year as management determined
+ that such items remained usable. Subsequent to year end, a portion of these items was consumed in the
+ Company’s operations, confirming that no impairment provision was required.
+
+ 10.3 This includes stock of raw material placed at holding company's - Fossil Energy (Private) Limited,
+ warehouse amounting to Rs. 172.76 (2024: Rs. Nil) Million.
+
+
+
+
+ 62
+----
+Clover Pakistan Limited Annual Report | 2025
+
+CLOVER PAKISTAN LIMITED
+NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2025
+
+ 2025 2024
+ 11 TRADE DEBTS Note - - - - Rupees in '000' - - - -
+
+ Considered good
+ - Trade debt 16,559 7,414
+ Considered doubtful
+ - Trade debt 12,687 22,186
+ 29,246 29,600
+ Considered doubtful
+ Allowance for expected credit loss - opening balance (12,687) (11,392)
+ Charge for the year 11.2 - (1,295)
+ Allowance for expected credit loss - closing balance (12,687) (12,687)
+ Trade debts - net 16,559 16,913
+ 11.1 Age analysis
+
+ Not more than 3 months 11,379 4,932
+ More than 3 months but not more than 6 months 129 2,482
+ More than 6 months but not more than 1 year 5,051 -
+ More than 1 year 12,687 22,186
+ 29,246 29,600
+
+ 11.2 Expected credit losses have not been charged for the year as the outstanding amounts, other than those
+ already provided for, were either subsequently recovered after the year end or based on past practice will
+ be received.
+
+ 2025 2024
+ 12 LOANS AND ADVANCES Note - - - - Rupees in '000' - - - -
+ Advances - unsecured
+ Considered doubtful
+ - Suppliers - Other parties 12.1 2,367 9,297
+ Writeoff - (5,815)
+ 2,367 3,482
+ Considered good
+ - Suppliers - Related Party 12.2 20,420 180,881
+ - Suppliers - Others 145,277 -
+ 168,064 184,363
+ 12.1 These represents advances to suppliers that are adjustable and are non-refundable in accordance with the
+ contract with suppliers.
+ 12.2 The maximum amount outstanding from Fossil Energy (Private) Limited at any time during the year
+ calculated with reference to month end balances is Rs. 404.31 (2024: Rs. 190 million).
+ 2025 2024
+ 13 OTHER RECEIVABLES Note - - - - Rupees in '000' - - - -
+ Duty refundable due from government 13.1 20,998 20,998
+ Others - other receivables 336 336
+ 21,334 21,334
+ 13.1 In the year 2009, the Federal Government issued SRO 787(1)/2008 dated July 26, 2008 under Section 19
+ of Customs Act, 1969 (the Act) whereby, the customs duty on import of crystalline sugar was brought
+ down to zero, as against 25% given in First Schedule to the Act. The Company had imported crystalline
+ sugar from July 26, 2008 to October 15, 2008 and paid custom duty of Rs. 17.012 million and Rs. 3.986
+ million without availing the benefit of subject SRO. Thereafter, the refund claims were filed by the
+ Company with the Custom Authorities and recognized the same in books of account during the year
+ ended June 30, 2009 The refund claims were rejected by the Additional Collectorate on the ground that
+ the incidence of duty and taxes has been passed on to the end consumers by incorporating it in the cost of
+ the product.
+
+ 63
+----
+Clover Pakistan Limited Annual Report | 2025
+
+CLOVER PAKISTAN LIMITED
+NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2025
+
+ - Saving accounts
+ - conventional 15.1 483 2
+ - Islamic 15.2 1 3
+ 484 5
+ 40,052 1,325
+ 15.1 This carries mark-up ranging from 11.5% to 19.5% (2024: 19% to 21% ) per annum.
+ 15.2 This carries mark-up ranging from 7.5% to 8% (2024: 7.5% to 9% ) per annum.
+
+16 SHARE CAPITAL
+
+ 16.1 Authorized Share Capital
+
+ Number of Shares
+
+ 2025 2024 2025 2024
+ - - - Number in '000' - - - - - - - Rupees in '000' - - - -
+ 100,000 40,000 Ordinary Shares of Rs.10 each 1,000,000 400,000
+ 16.1.1 The Company increased its authorized share capital from Rs. 400 million to Rs. 1 billion on January 8,
+ 2025.
+ 16.2 Issued Subscribed and paid-up Capital
+
+ 2025 2024 2025 2024
+ - - - Number of Shares in
+ Ordinary shares of Rs.10 each: - - - - Rupees in '000' - - - -
+ '000' - - -
+ 3,900 3,900 - fully paid for consideration paid in cash 39,000 39,000
+ 19,548 11,763 - issued as bonus shares 195,487 117,635
+ 15,480 15,480 - issued as fully paid for consideration
+ other than cash against share under
+ scheme of amalgamation 154,796 154,796
+ 38,928 31,143 389,283 311,431
+ 16.2.1 Fossil Energy (Private) Limited (related party) holds 9,251,401 (2024: 14,401,121) shares of the
+ Company.
+
+ 16.2.2 Reconciliation of number of outstanding shares
+ 2025 2024 2025 2024
+ - - - Number in '000' - - - Note - - - - Rupees in '000' - - - -
+ 31,143 31,143 Ordinary shares of Rs 10 each
+ At the beginning of the year 311,431 311431
+ 7,785 - Issued during the year
+ as fully paid bonus shares 77,852 -
+ 38,928 31,143 At the end of the year 389,283 311,431
+
+17 RESERVES
+ Capital Reserve
+ - Share premium 388,169 388,169
+ Revenue Reserve
+ - General Reserve 64,600 64,600
+ - Accumulated Profit / (losses) (310,141) (485,687)
+ 142,628 (32,918)
+
+
+
+
+ 65
+----
+Clover Pakistan Limited Annual Report | 2025
+
+
+CLOVER PAKISTAN LIMITED
+NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2025
+18 TRADE AND OTHER PAYABLES
+ Trade creditors 32,052 4,489
+ Accrued liabilities 1,456 5,111
+ Payable to provident fund 2,619 2,536
+ Workers profit participation fund 18.1 13,999 10,076
+ Workers welfare fund 18.2 9,199 3,879
+ Other liabilities 3,796 3,943
+ 63,121 30,034
+ 2025 2024
+ - - - - Rupees in '000' - - - -
+ 18.1 Workers' Profit Participation Fund Payable
+
+ Opening balance 10,076 -
+ Provision made during the year 13,999 10,076
+ Add: interest for the year - -
+ 24,075 10,076
+ Payment made during the year 10,076 -
+ Closing balance 34,151 10,076
+
+ 18.2 Workers' Welfare Fund Payable
+ Opening balance 3,879 -
+ Provision made during the year 5,320 3,879
+ 9,199 3,879
+ Payment made during the year - -
+ Closing balance 9,199 3,879
+
+19 UNCLAIMED DIVIDEND
+
+ During the year, the notice has been issued in compliance with the section 244 of the Companies Act, 2017.
+ However no response has been received to date. Company is also unable to deposit such amount in
+ governement treasury as account details are not provided.
+
+20 CONTINGENCIES AND COMMITMENTS
+
+ 20.1 Contingencies
+
+ 20.1.1 Suit for recovery of Rs. 40.243 million instituted by Trust Investment Bank limited (the Bank) stood
+ dismissed by the banking court.
+
+ A set off claim to the tune of Rs. 3.543 million claimed by the Company as being excess amount
+ recovered by the Bank stood decreed in favor of the Company and against the Bank and the Bank has
+ been ordered to pay the said set off amount passing decree in favor of the Company.
+
+ That thereafter the Bank has assailed the said judgement dated November 30, 2021 before the
+ Honourable Lahore High Court by preferring the regular first appeal preferring wherein the division
+ bench of Honourable Lahore High Court have ordered to the bank for furnishing the bank guarantee equal
+ to the setoff decretal amount before the Registrar Judicial of Honourable Lahore High Court for
+ suspension of the judgement passed by the Honorable Banking Court no I, Lahore.
+
+ That now the said regular first appeal preferred by the bank is pending adjudication before the
+ Honourable Lahore High Court, Lahore and administrative office of Honourable Lahore High Court,
+ Lahore have been directed to fix the case for hearing.
+
+ 20.2 Commitments
+
+ There are no commitments at the year end (2024 : Nil).
+
+ 66
+----
+Clover Pakistan Limited Annual Report | 2025
+
+
+ CLOVER PAKISTAN LIMITED
+ NOTES TO THE FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED JUNE 30, 2025
+
+ 2025 2024
+ Note - - - - Rupees in '000' - - - -
+24 ADMINISTRATIVE EXPENSES
+
+ Salaries, wages, allowances and other benefits 24.1 6,519 2,430
+ Travelling 373 377
+ Directors' remuneration 3,850 3,750
+ Office expenses 1,627 869
+ Bad debt expense - 1,295
+ Communication 545 401
+ Rent, rates and taxes 14,400 14,400
+ Legal and professional charges 9,890 4,525
+ Insurance - 192
+ Repairs and maintenance 8 22
+ Depreciation 7.2 709 687
+ License Fee & Other Charges 260 100
+ Advance written off - 13,489
+ Provision for stock-in-trade - 1,059
+ Miscellaneous-Admin 1,821 1,964
+ 40,002 45,560
+
+ 24.1 The total amount recognized during the year in respect of provident fund expense amounting to Rs.
+ 41,320 (2024: Nil)
+
+
+ 2025 2024
+ Note - - - - Rupees in '000' - - - -
+25 OTHER OPERATING EXPENSES
+
+ Auditor's remuneration 25.1 2,063 1,893
+ Fines and Penalties 500 80
+ Workers profit participation fund 13,999 10,076
+ Worker Welfare fund 5,320 3,879
+ 21,882 15,928
+ 25.1 Auditor's remuneration
+
+ Annual audit 1,269 1,153
+ Half yearly review 594 540
+ Review of code of corporate governance 195 195
+ Out of pocket 5 5
+ 2,063 1,893
+
+26 OTHER INCOME
+
+ Income from financial assets
+ Mark up on PLS Account 138 6
+
+ Income from non-financial assets
+ Recovery from sale of scrap - 1,567
+ Dividend income 26.1 4 5
+ 142 1,578
+
+ 26.1 This represents dividend income earned from mutual funds which are stated at fair value through Profit
+ and loss and having NAV of Rs.50 per unit (2024: Rs. 50 per unit).
+
+
+
+ 68
+----
+Clover Pakistan Limited Annual Report | 2025
+
+ CLOVER PAKISTAN LIMITED
+ NOTES TO THE FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED JUNE 30, 2025
+ Liabilities
+ Unclaimed Dividend
+31 RECONCILIATION OF MOVEMENT OF LIABILITIES TO 2025 2024
+ CASH FLOWS ARISING FROM FINANCING ACTIVITIES - - - - Rupees in '000' - - - -
+
+ Balance as at July 01 3,936 3,936
+ Payment of unclaimed dividend - -
+ Balance as at June 30 3,936 3,936
+
+32 REMUNERATION OF THE CHIEF EXECUTIVE OFFICER, DIRECTORS AND EXECUTIVES
+ 2025 2024
+ Chief Chief
+ Executive Directors Executives Executive Director Executives
+ Officer Officer
+ - - - - - - - - - - - - - - - - Rupees in '000' - - - - - - - - - - - - - - - -
+
+ Managerial remuneration 1,200 - - 100 - -
+ Provident fund - - - - - -
+ Directors' fee - 3,850 - - 3,750 -
+ 1,200 3,850 - 100 3,750 -
+ Number of Persons 1 7 - 1 7 -
+
+ 32.1 In addition to the above, Company maintained cars are provided to the chief executive officer, directors
+ and executives.
+
+33 OPERATING SEGMENTS
+
+ The financial statements are prepared on the basis of single reporting segment consistent with the information
+ reviewed by chief operating decision maker.
+
+ The company is domiciled in Pakistan. All of the company's assets are located in Pakistan as at reporting date.
+
+ 33.1 The major customer of the Company which constituted 5 percent or more of the Company's revenue is
+ mentioned below.
+
+ 2025 2024
+ - - - - Rupees in '000' - - - -
+ Name of Customer
+ Well Petroleum 766,764 -
+ Al-Rafay Filing Station 279,506 4,176
+ Al-Madina Filling Station 124,834 206,752
+ 1,171,104 210,928
+
+34 FINANCIAL RISK MANAGEMENT OBJECTIVES AND POLICIES
+
+ The Company's activities expose it to a variety of financial risks: market risk (including foreign exchange risk,
+ interest rate risk and price risk), credit risk and liquidity risk. Overall, risks arising from the Company’s
+ financial assets and liabilities are limited. The Company manages its exposure to financial risk in following
+ manner:
+
+
+ 34.1 Market risk
+
+ Market risk refers to fluctuation in value of financial instruments as a result of changes in market prices.
+ The Company manages market risk as follows:
+
+
+
+ 71
+----
+Clover Pakistan Limited Annual Report | 2025
+
+
+ CLOVER PAKISTAN LIMITED
+ NOTES TO THE FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED JUNE 30, 2025
+ 34.1.1 Foreign currency risk
+
+ Foreign exchange risk represents the risk that the fair value of future cash flows of a financial instrument
+ will fluctuate because of changes in foreign exchange rates. It arises mainly where payables exist due to
+ transactions entered into foreign currencies.
+
+ Exposure to Foreign currency risk
+ The Company is not exposed to foreign exchange risk arising from currency value fluctuations as at
+ reporting date.
+
+ 34.1.2 Price risk
+
+ Price risk represents the risk that the fair value of future cash flows of a financial instrument will
+ fluctuate because of changes in market prices (other than those arising from interest or currency rate
+ risk), whether those changes are caused by factors specified to the individual financial instrument or its
+ issuer, or factors affecting all similar financial instruments traded in the market. At June 30, 2025, if
+ interest rates on long term financing had been 1% higher / lower with all other variables held constant,
+ pre tax profit for the year would have been Rs. Nil (2024: Rs. Nil ) higher / lower.
+
+ 34.1.3 Interest / Mark-up rate risk
+
+ Interest rate risk is the risk that the fair value or future cash flows of the financial instruments will
+ fluctuate because of changes in market interest rates. The Company has no long term or short term
+ finance.
+ 2025
+ Mark-up / profit bearing Non mark-
+ Less than One year to Over five up / profit Total
+ one year Five years years bearing
+ Financial assets Note - - - - - - - - - - - - - - - - Rupees in '000' - - - - - - - - - - - - - - - -
+ At amortized cost
+ Trade debts 11 - - - 16,559 16,559
+ Other receivables 13 - - - 21,334 21,334
+ Cash and bank balances 15 - - - 40,052 40,052
+ - - - 77,945 77,945
+ Financial liabilities
+ At amortized cost
+ Trade and other payables 18 - - - 63,121 63,121
+ Unclaimed dividend - - - 3,936 3,936
+ - - - 67,057 67,057
+ On statement of financial position gap - - - 10,888 10,888
+ Off statement of financial position gap
+ Commitments 20.2 - - - - -
+
+
+ 2024
+ Mark-up / profit bearing Non mark-
+ Less than One year to Over five up / profit Total
+ one year Five years years bearing
+ Financial assets Note - - - - - - - - - - - - - - - - Rupees in '000' - - - - - - - - - - - - - - - -
+ At amortized cost
+ Trade debts 11 - - - 16,913 16,913
+ Other receivables 13 - - - 21,334 21,334
+ Cash and bank balances 15 - - - 1,325 1,325
+ - - 39,572 39,572
+ Financial liabilities
+ At amortized cost
+ Trade and other payables 18 - - - 30,034 25,890
+ Unclaimed dividend - - - 3,936 3,936
+ - - - 33,970 29,826
+ On statement of financial position gap - - - 5,602 9,746
+
+ Off statement of financial position gap
+ Commitments 20.2 - - - - -
+
+
+
+
+ 72
+----
+Clover Pakistan Limited Annual Report | 2025
+ CLOVER PAKISTAN LIMITED
+ NOTES TO THE FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED JUNE 30, 2025
+ Bank balances
+ The Company limits its exposure to credit risk by investing in liquid securities and maintaining bank
+ accounts only with counter-parties that have stable credit rating. Given these high credit ratings,
+ management does not expect that any counter party will fail to meet their obligations.
+
+ The bank balances along with the credit Rating Short-term 2025 2024
+ ratings are tabulated below: Company Ratings - - - - Rupees in '000' - - - -
+
+ Allied Bank Limited PACRA A1+ 18,026 2
+ Bank Al Habib Limited PACRA A1+ - -
+ Bank Al Falah Limited PACRA A1+ 4 4
+ Bank Islamic Pakistan Limited - Islamic PACRA A1 47 49
+ Habib Bank Limited VIS A1+ 9,952 2
+ Habib Metropolitan Bank Limited PACRA A1+ 267 267
+ MCB Bank Limited PACRA A1+ 2,702 6
+ Meezan Bank Limited VIS A1+ 29 536
+ National Bank of Pakistan PACRA A1+ 14 14
+ Bank Al Makramah (formerly Summit
+ VIS BBB- 345 345
+ Bank Limited)
+ Askari Bank Limited PACRA A1+ 1 1
+ 31,387 1,226
+
+ 34.3 Liquidity risk
+
+ Liquidity risk reflects the Company's inability in raising funds to meet commitments. Prudent liquidity
+ risk management implies maintaining sufficient cash and marketable securities, the availability of
+ funding to an adequate amount of committed credit facilities and the ability to close out market positions
+ due to the dynamic nature of the business. The Company's gross maximum exposure to liquidity risk at
+ reporting date is as follows:
+
+ 2025 2024
+ Financial liabilities - - - - Rupees in '000' - - - -
+
+ Trade and other payables 63,121 30,034
+ Unclaimed dividend 3,936 3,936
+ 67,057 33,970
+
+ 34.4 Fair value of financial instruments
+
+ Fair value is an amount for which an asset could be exchanged, or a liability settled, between
+ knowledgeable willing parties in an arm's length transaction. Consequently, differences may arise
+ between the carrying values and the fair value estimates.
+
+ The Company classifies fair value measurements using a fair value hierarchy that reflects the significance
+ of the inputs used in making the measurements. The fair value hierarchy has the:
+
+ a) Quoted prices (unadjusted) in active markets for identical assets or liabilities (level 1).
+
+ b) Inputs other than quoted prices included within level 1 that are observable for the asset or liability,
+ either directly (that is, as prices) or indirectly (that is, derived from prices) (level 2).
+
+ c) Inputs for the asset or liability that are not based on observable market data (that is, unobservable
+ inputs) (level 3).
+
+ The Company recognizes transfers between levels of the fair value hierarchy at the end of the reporting
+ period during which the transfer has occurred.
+
+
+
+
+ 74
+----
+Clover Pakistan Limited Annual Report | 2025
+
+ CLOVER PAKISTAN LIMITED
+ NOTES TO THE FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED JUNE 30, 2025
+ The Company’s policy for determining when transfers between levels in the hierarchy have occurred
+ includes monitoring of the following factors:
+
+ - changes in market and trading activity (e.g.. significant increases / decreases in activity)
+
+ - changes in inputs used in valuation techniques (e.g. inputs becoming / ceasing to be observable in the
+ market)
+
+ There were no transfers between level 1, 2 or 3 of the fair value hierarchy during the year.
+
+ The valuation techniques used are as follows:
+ Level 1: Quoted prices (unadjusted) in active markets
+ The fair value of financial instruments traded in active markets is based on market value of shares at the
+ reporting date. A market is regarded as active when it is a market in which transactions for the asset or
+ liability take place with sufficient frequency and volume to provide pricing information on an ongoing
+ basis.
+
+ The Company has no financial assets fall under the fair value hierarchy measured at fair value at June 30,
+ 2025.
+
+ 2025 2024
+ 34.5 Financial instruments by category Note - - - - Rupees in '000' - - - -
+
+ Financial assets
+ At amortized cost
+ Trade debts - unsecured 11 16,559 16,913
+ Other receivables 13 21,334 21,334
+ Cash and bank balances 15 40,052 1,325
+ Total financial assets 77,945 39,572
+
+
+ Financial liabilities
+ At amortized cost
+ Trade and other 18 39,923 16,079
+ Unclaimed dividend 3,936 3,936
+ Total financial liabilities 43,859 20,015
+
+35 CAPITAL MANAGEMENT OBJECTIVES, POLICIES AND PROCEDURES
+
+ The objective of the Company when managing capital is to safeguard its ability to continue as a going concern
+ so that it can continue to provide returns for shareholders and benefits for other stakeholders and to maintain a
+ strong capital base to support the sustained development of its businesses.
+
+ The Company manages its capital structure by monitoring return on net assets and makes adjustments to it in
+ the light of changes in economic conditions. In order to maintain or adjust the capital structure, the Company
+ may adjust the amount of dividend paid to the shareholders or issue shares or sell assets to reduce debt.
+
+ The Company’s capital includes share capital and reserves. As at reporting date the capital of the Company is as
+ follows:
+
+ 2025 2024
+ Note - - - - Rupees in '000' - - - -
+
+ Share capital 16 389,283 311,431
+ Reserves 17 142,628 (32,918)
+ 531,911 278,513
+
+
+
+
+ 75
+----
+Clover Pakistan Limited Annual Report | 2025
+
+
+ CLOVER PAKISTAN LIMITED
+ NOTES TO THE FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED JUNE 30, 2025
+
+ 35.1 The Company manages its capital risk by monitoring its debt level and liquid assets and keeping in view
+ future investment requirements and expectations of the shareholders. The gearing ratio as at June 30,
+ 2025 is Nil (2024: Nil).
+
+36 DISCLOSURES FOR ALL SHARES ISLAMIC INDEX
+
+ Following information has been disclosed as required under paragraph 10 of Part 1 of the Fourth to Schedule to
+ the Companies Act, 2017 relating to "All Shares Islamic Index".
+
+ Description Explanation
+
+ As at June 30, 2025
+ 1) Bank balances - Independent parties On bank deposits-disclosed in note 15
+
+ For the year ended June 30, 2025
+ 2) Income on bank deposits On bank deposits-disclosed in note 26
+
+ Disclosures other than above are not applicable to the Company
+
+37 TRANSACTIONS AND BALANCES WITH RELATED PARTIES
+
+ Related parties comprise associated undertakings, directors of the Company and key management personnel.
+ The Company continues to have a policy whereby all transactions with related parties are entered into at
+ commercial terms and conditions.
+
+ Details of transactions with related parties, other than those which have been specifically disclosed elsewhere in
+ these financial statements are as follows:
+
+ Key management personnel (KMP) as at 30 June 2025
+
+ Name Direct shareholding %
+
+ Mr. Shahzad Mohsin Nil
+ Mr. David Cyril Paul Nil
+ Mr. Nausherwan Butt Nil
+ Ms. Koshak Irum Fazali Nil
+ Mr. Javaid Iqbal 0.0036%
+ Ms. Shaista Khan Nil
+ Mr. Owais Ali Khan Nil
+ Mr. Amir Ozari 0.0032%
+ Salim Chamdia Nil
+
+
+ Percentage 2025 2024
+ Transactions for the year:
+ of holding - - - - Rupees in '000' - - - -
+
+ Holding Company - Fossil Energy (Private) Limited 23.76%
+ - Sale of goods 22,553 -
+ - Purchase of goods 2,702,224 1,429,981
+ - Shared Expenses 14,400 14,400
+ - Payments made on behalf of CPL 157,146 145,504
+ - Receipt on behalf of CPL 2,690,753 1,770,768
+
+ Balances:
+ Holding Company - Fossil Energy (Private) Limited 23.76%
+ - Advance to supplier 20,420 180,881
+
+
+
+ 76
+----
+Clover Pakistan Limited Annual Report | 2025
+
+ CLOVER PAKISTAN LIMITED
+ PATTERN OF SHAREHOLDING
+ AS AT JUNE 30, 2025
+ NO. OF SHARESHOLDINGS
+ NO OF
+ SHAREHOLDERS FROM TO Total Shares
+ 978 1 100 21,676
+ 685 101 500 200,794
+ 495 501 1,000 389,837
+ 997 1,001 5,000 2,417,669
+ 247 5,001 10,000 1,860,711
+ 81 10,001 15,000 985,181
+ 37 15,001 20,000 638,685
+ 24 20,001 25,000 553,772
+ 15 25,001 30,000 409,119
+ 11 30,001 35,000 352,831
+ 8 35,001 40,000 301,481
+ 6 40,001 45,000 261,626
+ 8 45,001 50,000 397,340
+ 6 50,001 55,000 311,512
+ 3 55,001 60,000 175,111
+ 3 60,001 65,000 189,328
+ 4 65,001 70,000 272,890
+ 1 70,001 75,000 71,250
+ 2 75,001 80,000 156,625
+ 2 80,001 85,000 162,473
+ 2 85,001 90,000 175,578
+ 1 90,001 95,000 91,780
+ 2 100,001 105,000 203,734
+ 1 110,001 115,000 111,015
+ 4 120,001 125,000 492,500
+ 2 130,001 135,000 266,024
+ 1 140,001 145,000 142,187
+ 2 145,001 150,000 294,156
+ 1 155,001 160,000 155,087
+ 1 170,001 175,000 173,578
+ 1 180,001 185,000 184,062
+ 4 195,001 200,000 797,837
+ 1 200,001 205,000 204,375
+ 1 230,001 235,000 230,002
+ 1 265,001 270,000 267,051
+ 1 295,001 300,000 300,000
+ 1 465,001 470,000 468,750
+ 2 495,001 500,000 997,500
+ 1 550,001 555,000 551,250
+ 2 745,001 750,000 1,500,000
+ 1 810,001 815,000 812,531
+ 1 875,001 880,000 875,062
+ 1 935,001 940,000 938,437
+ 1 3,745,001 3,750,000 3,750,000
+ 1 5,500,001 5,505,000 5,501,401
+ 1 9,315,001 9,320,000 9,315,016
+
+ 3,651 38,928,824
+
+ 78
+----
+Clover Pakistan Limited Annual Report | 2025
+
+
+
+
+CLOVER PAKISTAN LIMITED
+CATEGORIES OF SHAREHOLDING
+AS AT JUNE 30, 2025
+SNO. Shareholders Category No. of
+ No. of Shares Percentage
+ Shareholder
+ 1 Directors, Chief Executive Officer, and their 1 1,225 0.00
+ spouse and minor children (to be confirm by
+ 2 Associated Companies, Undertakings and related 2 9,251,401 23.76
+ Parties (to be confirm by Company)
+ 3 NIT and ICP
+ 4 Banks, Development Financial Institutions, Non 1 9,315,016 23.93
+ Banking Financial Institutions
+ 5 Insurance Companies 1 25,000 0.06
+ 6 Modarabas and Mutual Funds
+ 7 Share holders holding 10% 2 14,816,417 38.06
+ 8 General Public :
+ a. local 3,623 18,908,956 48.57
+ b .Foreign - - -
+ 9 Others 23 1,427,226 3.67
+ Total (excluding : share holders holding 10%) 3,651 38,928,824 100.00
+
+
+
+
+ 79

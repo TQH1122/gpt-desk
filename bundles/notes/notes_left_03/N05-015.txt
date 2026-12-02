@@ -1,0 +1,806 @@
+Label: N05-015
+Company: JS Bank Limited
+Report year (YEAR): 2025
+
+Unconsolidated Statement of Financial Position
+As at December 31, 2025
+
+
+
+
+ 2025 2024 2025 2024
+ ----------- USD in '000 ----------- Note --------- Rupees in '000 ---------
+
+ ASSETS
+
+ 145,284 153,711 Cash and balances with treasury banks 5 40,697,301 43,058,132
+ 18,553 12,913 Balances with other banks 6 5,197,190 3,617,293
+ 70,822 7,139 Lendings to financial institutions 7 19,838,794 1,999,730
+ 992,522 1,079,656 Investments 8 278,028,312 302,436,602
+ 891,666 805,115 Advances 9 249,776,370 225,531,300
+ 45,673 43,149 Property and equipment 10 12,793,947 12,086,893
+ 10,973 9,318 Right-of-use assets 11 3,073,822 2,610,093
+ 23,310 24,297 Intangible assets 12 6,529,662 6,806,276
+ - - Deferred tax assets - -
+ 141,726 135,515 Other assets 13 39,700,933 37,960,949
+ 2,340,529 2,270,813 Total Assets 655,636,331 636,107,268
+
+ LIABILITIES
+
+ 27,985 29,008 Bills payable 14 7,839,367 8,125,841
+ 93,274 102,450 Borrowings 15 26,128,080 28,698,505
+ 1,940,226 1,874,656 Deposits and other accounts 16 543,502,051 525,134,376
+ 11,400 9,954 Lease liabilities 17 3,193,531 2,788,429
+ 30,322 30,329 Subordinated debt 18 8,493,900 8,495,833
+ 2,479 2,396 Deferred tax liabilities 19 694,409 671,138
+ 68,271 65,994 Other liabilities 20 19,124,285 18,486,512
+ 2,173,957 2,114,787 Total Liabilities 608,975,623 592,400,634
+
+ 166,572 156,026 NET ASSETS 46,660,708 43,706,634
+
+ REPRESENTED BY
+
+ 73,206 73,206 Share capital 21 20,506,625 20,506,625
+ 27,419 25,395 Reserves 7,680,779 7,113,683
+ 10,981 12,058 Surplus on revaluation of assets 22 3,076,042 3,377,860
+ 54,966 45,367 Unappropriated profit 15,397,262 12,708,466
+ 166,572 156,026 46,660,708 43,706,634
+
+ CONTINGENCIES AND COMMITMENTS 23
+
+The annexed notes 1 to 49 and annexures I and II form an integral part of these unconsolidated financial statements.
+
+
+
+
+__________________ ___________________ ___________ ___________ ___________
+ President and Chief Financial Officer Director Director Director
+Chief Executive Officer
+
+
+
+
+ 58
+----
+Annual Report 2025
+
+
+Notes to the Unconsolidated Financial Statements
+For the year ended December 31, 2025
+
+
+
+
+ 2025 2024
+23. CONTINGENCIES AND COMMITMENTS Note ---------- Rupees in ‘000 ----------
+
+ Guarantees 23.1 114,322,261 96,146,041
+ Commitments 23.2 108,452,698 119,260,187
+ Other contingent liabilities 23.3 1,204,016 506,904
+ 223,978,975 215,913,132
+
+23.1 Guarantees:
+
+ Financial guarantees 22,275,534 10,328,381
+ Performance guarantees 51,690,524 45,337,554
+ Other guarantees 40,356,203 40,480,106
+ 114,322,261 96,146,041
+
+23.2 Commitments:
+
+ Documentary credits and short-term trade-related transactions
+ - Letters of credit 40,537,796 39,432,208
+
+ Commitments in respect of:
+ - forward foreign exchange contracts 23.2.1 67,437,910 64,279,790
+ - forward government securities transactions 23.2.2 - 14,991,654
+ - forward lending 23.2.3 52,000 51,495
+
+ Commitments for acquisition of:
+ - property and equipment 23.2.3.2 337,483 453,678
+ - intangible assets 23.2.3.2 87,509 51,362
+ 108,452,698 119,260,187
+
+23.2.1 Commitments in respect of forward foreign exchange contracts
+
+ Purchase 40,462,368 46,997,123
+ Sale 26,975,542 17,282,667
+ 67,437,910 64,279,790
+
+23.2.1.1 The Bank utilises foreign exchange instruments to meet the needs of its customers and as part of its asset
+ and liability management activity to hedge its own exposure to currency risk. At year end, all foreign exchange
+ contracts have a remaining maturity of less than one year.
+
+ 2025 2024
+ Note ---------- Rupees in ‘000 ----------
+23.2.2 Commitments in respect of forward
+ government securities transaction
+
+ Purchase - 14,991,654
+
+23.2.3 Commitments in respect of forward lending
+
+ Undrawn formal standby facilities, credit lines
+ and other commitments to lend 23.2.3.1 52,000 51,495
+
+
+
+
+ 117
+----
+Annual Report 2025
+
+
+Notes to the Unconsolidated Financial Statements
+For the year ended December 31, 2025
+
+
+
+
+42. SEGMENT INFORMATION
+
+42.1 Segment details with respect to business activities:
+
+ 2025
+ Investment,
+ Corporate / International
+ Retail
+ Commercial Treasury and Zindigi Others Total
+ Banking
+ Banking Institutional
+ Banking
+ ------------------------------------------------ Rupees in '000 ------------------------------------------------
+ Profit and Loss
+
+ Net mark-up / return / profit (12,122,192) 2,896,920 35,953,300 1,410,689 (142,030) (847,573) 27,149,114
+ Inter segment revenue - net 29,397,433 2,505,905 (29,882,607) 539,415 600,714 (3,160,860) -
+ Non mark-up / return / income 2,615,612 1,788,285 4,251,864 847,446 651,111 3,009,506 13,163,824
+ Total income / (loss) 19,890,853 7,191,110 10,322,557 2,797,550 1,109,795 (998,927) 40,312,938
+
+ Segment direct expenses 14,003,148 735,863 282,395 1,742,588 5,036,162 8,736,509 30,536,665
+ Inter segment expense allocation 3,843,568 1,213,787 267,213 385,808 793,675 (6,504,051) -
+ Total expenses 17,846,716 1,949,650 549,608 2,128,396 5,829,837 2,232,458 30,536,665
+
+ Credit loss allowance and write offs - net 1,214,022 (191,824) 2,888 (339,392) 30,602 2,869,414 3,585,710
+ Profit / (loss) before tax 830,115 5,433,284 9,770,061 1,008,546 (4,750,644) (6,100,799) 6,190,563
+
+
+ Balance sheet
+
+ Cash and bank balances 12,644,273 322,712 28,235,095 3,620,660 1,071,751 - 45,894,491
+ Investments 620,383 - 229,440,755 24,198,917 - 23,768,257
+ 278,028,312
+ Net inter segment lending 303,747,371 14,631,581 - - 6,777,709 - 325,156,661
+ Lendings to financial institutions - - 19,838,794 - - - 19,838,794
+ Advances - performing 88,326,523 102,967,350 - 48,473,939 40,830 4,694,413 244,503,055
+ Advances - non-performing 3,228,590 1,952,665 - 1,240 2,446 88,374 5,273,315
+ Others - - - 792,000 - 61,306,364 62,098,364
+ Total Assets 408,567,140 119,874,308 277,514,644 77,086,756 7,892,736 89,857,408 980,792,992
+
+ Borrowings 14,280,581 8,445,908 3,401,591 - - - 26,128,080
+ Subordinated debt - - - - - 8,493,900 8,493,900
+ Deposits and other accounts 382,000,537 - 42,497,791 7,892,736 -
+ 111,110,987 543,502,051
+ Net inter segment borrowing - - 274,113,053 31,566,405 - 19,477,203
+ 325,156,661
+ Others 12,286,022 317,413 - 3,022,560 - 15,225,597 30,851,592
+ Total liabilities 408,567,140 119,874,308 277,514,644 77,086,756 7,892,736 43,196,700 934,132,284
+ Equity - - - - - 46,660,708 46,660,708
+ Total Equity and liabilities 408,567,140 119,874,308 277,514,644 77,086,756 7,892,736 89,857,408 980,792,992
+
+ Contingencies and Commitments 28,599,261 111,535,314 67,437,910 14,777,482 - 1,629,008 223,978,975
+
+
+
+
+ 139
+----
+Notes to the Unconsolidated Financial Statements
+For the year ended December 31, 2025
+
+
+
+
+ 2024
+ Investment,
+ Corporate / International
+ Retail Banking Commercial Treasury and Zindigi Others Total
+ Banking Institutional
+ Banking
+ ------------------------------------------------- Rupees in '000 -------------------------------------------------
+ Profit and Loss
+
+ Net mark-up / return / interest / (expense) (25,224,686) (3,791,516) 56,358,032 1,223,352 (98,233) (1,116,364) 27,350,585
+ Inter segment revenue - net 43,896,776 8,106,564 (51,070,186) 1,236,421 521,310 (2,690,885) -
+ Non mark-up / return / income 2,185,152 1,947,002 3,772,807 1,086,274 335,187 1,966,526 11,292,948
+ Total income / (loss) 20,857,242 6,262,050 9,060,653 3,546,047 758,264 (1,840,723) 38,643,533
+
+ Segment direct expenses 12,958,635 743,864 226,182 1,446,439 3,945,674 8,253,552 27,574,346
+ Inter segment expense allocation 4,335,714 1,052,214 231,565 257,223 596,484 (6,473,200) -
+ Total expenses 17,294,349 1,796,078 457,747 1,703,662 4,542,158 1,780,352 27,574,346
+
+ Credit loss allowance and write offs - net 2,439,971 1,708,071 6,209 488,169 38,869 21,821 4,703,110
+ Profit / (loss) before tax 1,122,922 2,757,901 8,596,697 1,354,216 (3,822,763) (3,642,896) 6,366,077
+
+ Balance sheet
+
+ Cash and bank balances 12,044,527 421,951 32,972,488 1,199,620 36,839 - 46,675,425
+ Investments - - 260,209,051 17,803,843 - 24,423,708 302,436,602
+ Net inter segment lending 269,135,658 64,452,654 - - 6,666,406 - 340,254,718
+ Lendings to financial institutions - - 1,999,730 - - - 1,999,730
+ Advances - performing 66,514,103 100,980,505 - 48,229,715 12,584 3,550,124 219,287,031
+ Advances - non-performing 2,943,758 3,218,190 - 630 25,914 55,777 6,244,269
+ Others - - - 464,920 - 58,999,291 59,464,211
+ Total Assets 350,638,046 169,073,300 295,181,269 67,698,728 6,741,743 87,028,900 976,361,986
+
+ Borrowings 10,160,671 17,074,664 1,463,170 - - - 28,698,505
+ Subordinated debt - - - - 8,495,833 8,495,833
+ Deposits and other accounts 331,341,960 151,596,312 - 35,454,361 6,741,743 - 525,134,376
+ Net inter segment borrowing - - 293,718,099 30,133,918 - 16,402,701 340,254,718
+ Others 9,135,415 402,324 - 2,110,449 - 18,423,732 30,071,920
+ Total liabilities 350,638,046 169,073,300 295,181,269 67,698,728 6,741,743 43,322,266 932,655,352
+ Equity - - - - - 43,706,634 43,706,634
+ Total Equity and liabilities 350,638,046 169,073,300 295,181,269 67,698,728 6,741,743 87,028,900 976,361,986
+
+ Contingencies and Commitments 21,531,623 104,827,389 78,520,444 9,970,239 - 1,063,437 215,913,132
+
+
+
+
+ 140
+----
+Annual Report 2025
+
+
+Notes to the Unconsolidated Financial Statements
+For the year ended December 31, 2025
+
+
+
+
+42.2 Segment details with respect to geographical locations
+
+ Geographical segment analysis 2025
+ Pakistan Bahrain Total
+ --------------------- Rupees in '000 ---------------------
+ Profit and loss
+ Net mark-up / return / profit 26,960,792 188,322 27,149,114
+ Inter segment revenue - net (470,474) 470,474 -
+ Non mark-up / return / interest income 12,962,942 200,882 13,163,824
+ Total Income 39,453,260 859,678 40,312,938
+
+ Segment direct expenses 30,129,465 407,200 30,536,665
+ Inter segment expense allocation (82,998) 82,998 -
+ Total expenses 30,046,467 490,198 30,536,665
+ Credit loss allowance and write offs - net 3,976,681 (390,971) 3,585,710
+ Profit before tax 5,430,112 760,451 6,190,563
+
+ Balance Sheet
+ Cash and bank balances 42,391,998 3,502,493 45,894,491
+ Lendings to financial institutions 19,838,794 - 19,838,794
+ Investments 254,983,890 23,044,422 278,028,312
+ Net inter segment lendings 3,087,687 - 3,087,687
+ Advances - performing 240,928,727 3,574,328 244,503,055
+ Advances - non-performing 5,273,315 - 5,273,315
+ Others 61,733,695 364,669 62,098,364
+ Total Assets 628,238,106 30,485,912 658,724,018
+
+ Borrowings 26,128,080 - 26,128,080
+ Deposits and other accounts 516,491,330 27,010,721 543,502,051
+ Subordinated debts 8,493,900 - 8,493,900
+ Net inter segment borrowing - 3,087,687 3,087,687
+ Others 30,464,088 387,504 30,851,592
+ Total liabilities 581,577,398 30,485,912 612,063,310
+ Equity 46,660,708 - 46,660,708
+ Total Equity and liabilities 628,238,106 30,485,912 658,724,018
+
+ Contingencies and Commitments 204,339,091 19,639,884 223,978,975
+
+
+
+
+ 141
+----
+Notes to the Unconsolidated Financial Statements
+For the year ended December 31, 2025
+
+
+
+
+ 2024
+ Pakistan Bahrain Total
+ --------------------- Rupees in '000 ---------------------
+ Profit and Loss
+ Net mark-up / return / profit 27,175,096 175,489 27,350,585
+ Inter segment revenue - net (676,776) 676,776 -
+ Non mark-up / return / interest income 11,183,229 109,719 11,292,948
+ Total Income 37,681,549 961,984 38,643,533
+
+ Segment direct expenses 27,142,418 431,928 27,574,346
+ Inter segment expense allocation (59,428) 59,428 -
+ Total expenses 27,082,990 491,356 27,574,346
+ Credit loss allowance and write offs - net 4,632,742 70,368 4,703,110
+ Profit before tax 5,965,817 400,260 6,366,077
+
+ Balance Sheet
+ Cash and bank balances 45,726,752 948,673 46,675,425
+ Investments 285,958,494 16,478,108 302,436,602
+ Net inter segment lending 2,465,044 - 2,465,044
+ Lendings to financial institutions 1,999,730 - 1,999,730
+ Advances - performing 215,245,230 4,041,801 219,287,031
+ Advances - non-performing 6,244,269 - 6,244,269
+ Others 59,217,308 246,903 59,464,211
+ Total Assets 616,856,827 21,715,485 638,572,312
+
+ Borrowings 28,698,505 - 28,698,505
+ Subordinated debts 8,495,833 - 8,495,833
+ Deposits and other accounts 506,044,586 19,089,790 525,134,376
+ Net inter segment borrowing - 2,465,044 2,465,044
+ Others 29,911,269 160,651 30,071,920
+ Total liabilities 573,150,193 21,715,485 594,865,678
+ Equity 43,706,634 - 43,706,634
+ Total Equity and liabilities 616,856,827 21,715,485 638,572,312
+
+ Contingencies and Commitments 206,865,107 9,048,025 215,913,132
+
+
+
+
+ 142
+----
+Details of transactions with related parties during the year are as follows:
+
+ 2025 2024
+ Key Key
+ Other related Other related
+ Parent Directors management Subsidiaries Associates Parent Directors management Subsidiaries Associates
+ parties parties
+ personnel personnel
+
+
+
+
+144
+ ------------------------------------------------------------------------------------------------ Rupees in '000 ------------------------------------------------------------------------------------------------
+ Lendings to financial institutions
+ Opening balance - - - 2,000,000 - - - - - - - -
+ Addition during the year - - - 50,000,000 - - - - - 141,000,000 - -
+ Repaid during the year - - - (52,000,000) - - - - - (139,000,000) - -
+ Transfer in / (out) - net - - - - - - - - - - - -
+ Closing balance - - - - - - - - - 2,000,000 - -
+
+ Investments
+ Opening balance - - - 20,887,275 269,800 2,573,385 - - - 20,887,275 269,800 2,637,210
+ Investment made during the year - - - - - 1,350,000 - - - - - 1,986,306
+ Investment redeemed / disposed off during the year - - - - - (1,350,000) - - - - - (1,600,000)
+ Surplus / (Deficit) on Investments - - - - - 67,616 - - - - - (450,131)
+ Transfer in / (out) - net - - - - - - - - - - - -
+ Closing balance - - - 20,887,275 269,800 2,641,001 - - - 20,887,275 269,800 2,573,385
+ For the year ended December 31, 2025
+
+
+
+
+ Credit loss allowance for diminution in value of investments - - - - 134,200 - - - - - 89,800 -
+
+ Advances
+ Opening balance - - 635,459 664,841 185,733 2,557,962 - 247 482,029 - 185,733 1,922,929
+ Addition during the year - 520 418,151 815,475 - 10,097,574 - 2,204 448,993 664,841 - 10,981,246
+ Repaid during the year - (395) (418,131) (682,101) (22,185) (9,616,003) - (1,885) (178,653) - - (10,142,668)
+ Transfer in / (out) - net - - 54,660 - - 150 - (566) (116,910) - - (203,545)
+ Closing balance - 125 690,139 798,215 163,548 3,039,683 - - 635,459 664,841 185,733 2,557,962
+
+ Credit loss allowance held against advances - 10 3,621 - 163,548 1,964 - 15 462 143 185,733 3,468
+
+ Other Assets
+ Interest mark-up accrued - - 902 26,798 - 37,028 - - 670 1,024 - 23,168
+ Receivable against bancassurance - - - - - 2,069 - - - - - 9,430
+ Prepaid insurance - - - - - 187,786 - - - - - 58,277
+ Receivable from subsidiaries - - - 459,000 - - - - - - - -
+ Advance against investment in securities - - - - - 792,000 - - - - - 792,000
+ Mark to market gain on forward foreign exchange contracts - - - - - - - - - 3,417 - -
+
+ Credit loss allowance against other assets - - 6 62 - 8,830 - - - - - 26
+
+ Deposits and other accounts
+ Opening balance 112,836 9,446 56,248 2,482,318 20,592 5,268,164 80,689 369 41,934 1,004,208 16,895 5,868,930
+ Received during the year 8,332,480 43,869 1,357,201 305,606,943 325,648 325,465,583 11,025,819 20,298 871,091 314,043,171 445,341 213,787,099
+ Withdrawn during the year (8,386,650) (26,259) (1,264,754) (305,048,603) (329,283) (323,221,466) (10,993,672) (11,221) (844,243) (312,565,061) (441,644) (214,469,948)
+ Transfer in / (out) - net - - (27,660) - - 50,499 - - (12,534) - - 82,083
+ Closing balance 58,666 27,056 121,035 3,040,658 16,957 7,562,780 112,836 9,446 56,248 2,482,318 20,592 5,268,164
+
+ Subordinated debt
+ Opening balance - - - - - 109,976 - - - - - 20,000
+ Purchased / Issued during the period / year - - - - - - - - - - - 90,000
+ Redemption / sold during the year - - - - - (30) - - - - - (24)
+ Transfer in / (out) - net - - - - - - - - - - - -
+ Closing balance - - - - - 109,946 - - - - - 109,976
+
+ Other Liabilities
+ Interest / return / mark-up payable on deposits - - 579 - - 1,025 - - - - - 1,795
+ Interest / return / mark-up payable on subordinated loans - - - - - 1,074 - - - - - 1,173
+ Payable to defined benefit plan - - - - - 124,732 - - - - - 270,154
+ Mark to market loss on forward foreign exchange contracts - - - - - 470 - - - 54 - -
+ Others Payable - - - 1,050 - - - - - - - -
+ Notes to the Unconsolidated Financial Statements
+
+
+
+
+ Contingencies and Commitments
+ Letter of Guarantee - - - - - 88,170 - - - - - 15,369
+ Letter of Credit - - - - - 441,360 - - - - - 79,352
+ Commitment in respect of forward foreign exchange contracts - - - - - 160,911 - - - 3,217,123 - -
+----
+Annual Report 2025
+
+
+Notes to the Unconsolidated Financial Statements
+For the year ended December 31, 2025
+
+
+
+
+46.1.6 Contingencies and commitments
+ 2025 2024
+ ---------- Rupees in '000 ----------
+ Credit risk by industry sector
+ Agriculture, forestry, hunting and fishing 5,262,834 8,824,219
+ Chemical and pharmaceuticals 6,791,619 5,452,540
+ Construction 79,645,971 67,383,615
+ Education and medical 163,891 80,948
+ Electronics and electrical appliances 1,057,726 785,658
+ Financial 62,847,248 72,396,415
+ Food, tobacco and beverages 8,694,652 13,861,170
+ Hotel and tourism 4,652 6,673
+ Individuals 1,281,543 1,226,205
+ Information and communication 1,779,220 6,845,273
+ Leather and related products 239,016 20,246
+ Metal and allied industries 4,937,185 5,690,568
+ Oil and Allied 1,487,412 2,470,440
+ Paper and Allied 741,911 655,800
+ Power (electricity), gas, water, sanitary 3,744,947 82,883
+ Real estate activities 10,746,232 3,473,370
+ Textile 11,517,183 13,882,265
+ Transport, storage and communication 1,045 2,319,857
+ Wholesale and retail trade 20,719,044 8,478,413
+ Others 2,315,644 1,976,574
+ 223,978,975 215,913,132
+
+ Credit risk by public / private sector
+ Public / Government 15,853,046 14,461,819
+ Private 208,125,929 201,451,313
+ 223,978,975 215,913,132
+
+46.1.7 Concentration of Advances
+
+ The Bank's top 10 exposures on the basis of total (funded and non-funded exposures) aggregated to
+ Rs. 112,702.860 million (2024: Rs. 111,459.037 million) are as following:
+
+ 2025 2024
+ ---------- Rupees in '000 ----------
+
+ Funded 71,673,932 75,066,413
+ Non Funded 41,028,928 36,392,624
+ Total Exposure 112,702,860 111,459,037
+
+46.1.7.1 The sanctioned limits against these top 10 exposures aggregated to Rs. 125,020.838 million (2024: Rs. 71,999.525
+ million).
+
+ Total funded classified therein 2025 2024
+ Credit loss Credit loss
+ Amount allowance Amount allowance
+ held held
+ ----------------------- Rupees in '000 -----------------------
+
+ OAEM - - - -
+ Substandard - - - -
+ Doubtful - - - -
+ Loss - - - -
+ Total - - - -
+
+
+
+
+ 153
+----
+Consolidated Statement of Financial Position
+As at December 31, 2025
+
+
+
+ 2025 2024 2025 2024
+ --------------- USD in '000 --------------- Note ------------ Rupees in '000 ------------
+ ASSETS
+
+ 401,676 300,412 Cash and balances with treasury banks 5 112,518,691 84,152,368
+ 24,452 18,120 Balances with other banks 6 6,849,702 5,075,835
+ 138,649 15,200 Lendings to financial institutions 7 38,838,746 4,257,928
+ 2,075,725 2,247,106 Investments 8 581,458,618 629,466,174
+ 1,936,084 1,860,869 Advances 9 542,341,772 521,272,420
+ 140,091 100,582 Property and equipment 10 39,242,673 28,175,404
+ 32,017 25,270 Right-of-use assets 11 8,968,662 7,078,577
+ 44,501 43,766 Intangible assets 12 12,465,883 12,259,952
+ 11,983 - Deferred tax assets 13 3,356,645 -
+ 248,399 240,267 Other assets 14 69,582,312 67,304,470
+ 5,053,577 4,851,592 Total Assets 1,415,623,704 1,359,043,128
+
+ LIABILITIES
+
+ 63,310 78,178 Bills payable 15 17,734,525 21,899,370
+ 145,440 408,251 Borrowings 16 40,741,188 114,360,666
+ 4,281,802 3,861,967 Deposits and other accounts 17 1,199,431,741 1,081,826,269
+ 35,895 28,006 Lease liabilities 18 10,055,035 7,845,190
+ 41,021 41,027 Subordinated debt 19 11,490,890 11,492,708
+ - 8,754 Deferred tax liabilities 13 - 2,452,165
+ 196,509 151,256 Other liabilities 20 55,046,690 42,370,206
+ 4,763,977 4,577,439 Total Liabilities 1,334,500,069 1,282,246,574
+
+ 289,600 274,153 NET ASSETS 81,123,635 76,796,554
+
+ REPRESENTED BY
+
+ 73,206 73,206 Share capital 21 20,506,625 20,506,625
+ 39,580 34,336 Reserves 11,087,154 9,618,250
+ 19,740 29,039 Surplus on revaluation of assets 22 5,529,752 8,134,496
+ 111,691 93,249 Unappropriated profit 31,287,298 26,121,333
+ 244,217 229,830 68,410,829 64,380,704
+
+ 45,383 44,323 Non-controlling interest 12,712,806 12,415,850
+
+ 289,600 274,153 81,123,635 76,796,554
+
+ CONTINGENCIES AND COMMITMENTS 23
+
+The annexed notes 1 to 50 and annexures I and II form an integral part of these consolidated financial statements.
+
+
+
+
+__________________ ___________________ ___________ ___________ ___________
+ President and Chief Financial Officer Director Director Director
+Chief Executive Officer
+
+
+
+ 182
+----
+Notes to the Consolidated Financial Statements
+For the year ended December 31, 2025
+
+
+
+ 2025 2024
+ Note ------- Rupees in '000 -------
+22.2 Surplus on revaluation of non-banking assets
+ acquired in satisfaction of claims
+
+ Surplus on revaluation as at January 01 552,355 521,290
+ Recognised during the year 64,131 33,182
+ Realised on disposal during the year - net of deferred tax (37,301) -
+ Transferred to unappropriated profit in respect of incremental
+ depreciation charged during the year (3,469) (2,117)
+ Related deferred tax liability - -
+ Surplus on revaluation as at December 31 575,716 552,355
+
+ Less: Related deferred tax liability on:
+ - revaluation as at January 01 (24,079) (23,015)
+ - revaluation recognised during the year (215,446) (17,292)
+ - deferred tax liability derecognized during the year (4,765) 18,505
+ - Effect of change in tax rate - (3,383)
+ - Incremental depreciation charged during the year 1,805 1,106
+ (242,485) (24,079)
+
+ 333,231 528,276
+
+23. CONTINGENCIES AND COMMITMENTS
+
+ Guarantees 23.1 147,627,979 112,329,055
+ Commitments 23.2 311,548,829 598,559,028
+ Other contingent liabilities 23.3 3,009,282 508,708
+ 462,186,090 711,396,791
+
+23.1 Guarantees:
+
+ Financial guarantees 22,275,534 10,328,381
+ Performance guarantees 70,245,027 55,460,190
+ Other guarantees 55,107,418 46,540,484
+ 147,627,979 112,329,055
+
+
+
+
+ 256
+----
+Notes to the Consolidated Financial Statements
+For the year ended December 31, 2025
+
+
+
+ 2025
+ Investment,
+ Corporate / International
+ Retail Islamic Asset
+ Commercial Treasury and Zindigi Brokerage Others Total
+ Banking Banking Management
+ Banking Institutional
+ Banking
+ Balance Sheet ---------------------------------------------------------------------------------------- Rupees in ‘000 ----------------------------------------------------------------------------------------
+
+ Cash and bank balances 9,603,614 322,712 28,235,095 3,620,660 1,071,751 75,929,228 581,955 3,378 - 119,368,393
+ Lendings to financial institutions - - 19,838,794 - - 18,999,952 - - - 38,838,746
+ Investments 620,383 - 229,440,755 24,198,917 - 322,887,104 403,437 2,230,145 1,677,877 581,458,618
+ Net inter segment lending 371,390,754 8,935,091 - - 6,777,709 - - - 53,334,650 440,438,204
+ Advances - performing 88,326,522 102,967,350 - 47,854,061 40,830 289,954,486 2,211,347 20,891 4,602,997 535,978,484
+ Advances - non-performing 3,228,590 1,952,665 - 1,240 2,446 1,089,973 - - 88,374 6,363,288
+ Others - - - 792,000 - 64,756,915 6,136,242 1,097,154 60,833,864 133,616,175
+ Total Assets 473,169,863 114,177,818 277,514,644 76,466,878 7,892,736 773,617,658 9,332,981 3,351,568 120,537,762 1,856,061,908
+
+ Borrowings 14,280,581 8,445,908 3,401,591 - - 14,613,108 - - - 40,741,188
+ Deposits and other accounts 390,375,641 99,695,224 - 42,497,791 7,892,736 658,970,349 - - - 1,199,431,741
+ Subordinated debt - - - - - 2,996,990 - - 8,493,900 11,490,890
+ Net inter segment borrowing 56,227,618 5,719,273 274,113,053 30,946,527 - 52,574,054 1,870,829 2,567,277 16,419,573 440,438,204
+ Others 12,286,023 317,413 - 3,022,560 - 44,463,157 7,462,152 784,291 14,500,654 82,836,250
+ Total Liabilities 473,169,863 114,177,818 277,514,644 76,466,878 7,892,736 773,617,658 9,332,981 3,351,568 39,414,127 1,774,938,273
+ Equity - - - - - - - - 68,410,829 68,410,829
+ Non-controlling interest - - - - - - - - 12,712,806 12,712,806
+ Total Equity and Liabilities 473,169,863 114,177,818 277,514,644 76,466,878 7,892,736 773,617,658 9,332,981 3,351,568 120,537,762 1,856,061,908
+
+ Contingencies and Commitments 28,599,261 111,535,314 67,437,910 14,777,482 - 237,662,353 544,762 - 1,629,008 462,186,090
+
+
+ 2024
+ Investment,
+ Corporate / International
+ Islamic Asset
+ Retail Banking Commercial Treasury and Zindigi Brokerage Others Total
+ Banking Management
+ Banking Institutional
+ Banking
+ Balance Sheet ---------------------------------------------------------------------------------------- Rupees in ‘000 ----------------------------------------------------------------------------------------
+
+ Cash and bank balances 12,044,528 421,951 32,972,487 1,199,620 36,839 42,076,616 448,996 27,166 - 89,228,203
+ Lendings to financial institutions - - - - - 4,257,928 - - - 4,257,928
+ Investments - - 260,209,051 17,803,843 - 345,051,553 174,665 2,689,425 3,537,637 629,466,174
+ Net inter segment lending 269,135,658 64,452,654 1,999,730 675,328 6,666,406 - - - 53,960,991 396,890,767
+ Advances - performing 66,514,103 100,980,505 - 47,554,387 12,584 292,763,117 1,532,724 8,800 3,641,685 513,007,905
+ Advances - non-performing 2,943,758 3,218,190 - 630 25,914 2,020,246 - - 55,777 8,264,515
+ Others - - - 464,920 - 50,276,290 4,508,931 649,670 58,918,592 114,818,403
+ Total Assets 350,638,047 169,073,300 295,181,268 67,698,728 6,741,743 736,445,750 6,665,316 3,375,061 120,114,682 1,755,933,895
+
+ Borrowings 10,160,671 17,074,664 1,463,170 - - 85,662,161 - - - 114,360,666
+ Deposits and other accounts 328,859,641 151,596,312 - 35,454,361 6,741,743 559,174,212 - - - 1,081,826,269
+ Subordinated debt - - - - - 2,996,875 - - 8,495,833 11,492,708
+ Net inter segment borrowing 2,482,319 - 293,718,098 30,133,918 - 49,721,240 1,474,989 2,957,503 16,402,700 396,890,767
+ Others 9,135,416 402,324 - 2,110,449 - 38,891,262 5,190,327 417,558 18,419,595 74,566,931
+ Total Liabilities 350,638,047 169,073,300 295,181,268 67,698,728 6,741,743 736,445,750 6,665,316 3,375,061 43,318,128 1,679,137,341
+ Equity - - - - - - - - 64,380,704 64,380,704
+ Non-controlling interest - - - - - - - - 12,415,850 12,415,850
+ Total Equity and Liabilities 350,638,047 169,073,300 295,181,268 67,698,728 6,741,743 736,445,750 6,665,316 3,375,061 120,114,682 1,755,933,895
+
+ Contingencies and Commitments 21,531,623 104,827,389 78,520,444 9,970,239 - 495,441,474 42,185 - 1,063,437 711,396,791
+
+
+
+
+ 286
+----
+Annual Report 2025
+
+
+Notes to the Consolidated Financial Statements
+For the year ended December 31, 2025
+
+
+
+47.1.6 Contingencies and commitments
+ 2025 2024
+ Credit risk by industry sector ----------- Rupees in '000 -----------
+
+ Agriculture, forestry, hunting and fishing 12,944,735 21,986,941
+ Chemical and pharmaceuticals 16,245,808 10,733,131
+ Construction 92,300,908 72,445,947
+ Education and medical 165,911 212,729
+ Electronics and electrical appliances 6,647,578 3,625,297
+ Financial 168,028,899 236,100,781
+ Food, tobacco and beverages 14,673,818 20,943,368
+ Hotel and tourism 4,652 6,673
+ Individuals 2,134,135 3,594,299
+ Information and communication 1,779,220 6,845,273
+ Leather and related products 939,446 970,443
+ Metal and allied industries 6,678,104 5,690,568
+ Oil and Allied 1,487,412 2,470,440
+ Paper and allied 5,840,428 4,157,439
+ Power (electricity), gas, water, sanitary 5,012,568 6,536,887
+ Real estate activities 10,746,232 3,473,370
+ Textile 58,949,401 108,378,410
+ Transport, storage and communication 3,021,753 13,703,631
+ Wholesale and retail trade 24,545,643 18,440,502
+ Mining and Quarrying - 4,452
+ Cement - 1,026,046
+ Sugar - 40,339,390
+ Production and transmission of energy - 1,503,641
+ Exports / Imports - 77,630,302
+ Services - 16,085,211
+ Manufacturing - 17,796,055
+ Others 30,039,439 16,695,565
+ 462,186,090 711,396,791
+
+ Credit risk by public / private sector
+
+ Public / Government 29,337,850 92,578,734
+ Private 432,848,240 618,818,057
+ 462,186,090 711,396,791
+
+47.1.7 Concentration of Advances
+
+ The Bank's top 10 exposures on the basis of total (funded and non-funded exposures) aggregated to Rs.
+ 218,411.085 million (2024: Rs. 111,459.037 million) are as following:
+
+
+
+ 2025 2024
+ Note ------------ Rupees in '000 ------------
+
+ Funded 47.1.7.1 157,990,396 75,066,413
+ Non Funded 47.1.7.2 60,420,689 36,392,624
+ Total Exposure 218,411,085 111,459,037
+
+47.1.7.1 None of the exposure against these are classified.
+
+47.1.7.2 The sanctioned limits against these top 10 exposures aggregated to Rs. 261,778.84 million (2024: Rs.
+ 71,999.525 million).
+
+
+
+
+ 303
+----
+Annual Report 2025
+
+
+
+PATTERN OF SHAREHOLDING
+As on December 31, 2025
+
+Categories of Shareholders Shares Held Percentage
+
+Directors, Chief Executive Officer, and their
+ spouse(s) and minor children
+ Mr. Khalilullah Shaikh 500 0.00
+ Mrs. Hafsa Shamsie 1,132,320 0.06
+ Mr. Saad Ali Bhimjee 5,000 0.00
+ Mr. Adil Matcheswala 264,000 0.01
+ Mr. Qaiser Noor 1 0.00
+ Mr. Usman Yousaf Mobin 1 0.00
+ Mr. Basir Shamsie 1 0.00
+ Lt Gen (R.) Sadiq Ali 1 0.00
+ Ms. Nargis Ali Akber Ghaloo 1 0.00
+
+Associated companies, undertakings and related parties
+ Mr. Jahangir Siddiqui 2,248,519 0.11
+ Jahangir Siddiqui & Co. Limited 1,460,232,712 71.21
+ Mr. Shabir Ahmed Randeree 144,831,051 7.06
+ Mr. Ahmed Goolam Mahomed Randeree 99,559,050 4.85
+
+NIT & ICP 972 0.00
+
+Banks, development finance institutions, non-banking
+ finance companies 172,451 0.01
+
+Insurance Companies 5,000 0.00
+
+Modarabas and Mutual Funds 11,563,327 0.56
+
+General Public
+ a. Local 267,284,951 13.03
+ b. Foreign 6,088,467 0.30
+Foreign Companies 5,104 0.00
+Others 57,269,112 2.79
+
+Totals 2,050,662,541 100.00
+
+
+
+
+ 321

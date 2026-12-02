@@ -1,0 +1,641 @@
+Label: N28-014
+Company: Ferozsons Laboratories Limited
+Report year (YEAR): 2025
+
+Ferozsons Laboratories Limited
+ Unconsolidated Statement of Financial Position
+ As at 30 June 2025
+ 2025 2024 2025 2024
+ EQUITY AND LIABILITIES Note Rupees Rupees ASSETS Note Rupees Rupees
+
+ Share capital and reserves Non current assets
+ Authorized share capital Property, plant and equipment 17 6,322,793,986 6,632,002,621
+ 150,000,000 (2024: 150,000,000) ordinary Intangible assets 18 23,644,069 40,485,226
+ shares of Rs. 10 each 1,500,000,000 1,500,000,000 Long term investments - related parties 19 428,536,102 401,063,555
+ Long term deposits 30,987,166 9,777,325
+
+
+
+
+82 | Annual Report 2025
+ 6,805,961,323 7,083,328,727
+ Issued, subscribed and paid up capital 5 434,690,520 434,690,520
+ Capital reserve 6 321,843 321,843
+ Revaluation surplus on property,
+ plant and equipment 7 3,043,578,504 3,212,263,581 Current assets
+ Accumulated profit 5,886,718,190 5,320,197,432
+ 9,365,309,057 8,967,473,376 Stores, spare parts and loose tools 20 110,979,476 81,711,595
+ Stock in trade 21 4,925,439,120 3,972,815,154
+ Non current liabilities Trade debts 22 2,097,262,852 2,199,853,473
+ Loans and advances 23 158,050,821 168,870,294
+ Long term loans - secured 8 113,085,333 108,927,783 Deposits and prepayments 24 194,490,091 179,210,782
+ Long term musharaka - secured 9 167,505,671 143,830,767 Other receivables 25 238,552,201 233,838,302
+ Deferred grant 10 33,181,577 44,310,185 Advance income tax - net 398,675,869 451,860,597
+ Deferred taxation 11 978,568,188 1,116,002,712 Short term investments 26 402,631,388 375,541,979
+ 1,292,340,769 1,413,071,447 Cash and bank balances 27 345,584,088 268,898,922
+ 8,871,665,906 7,932,601,098
+ Current liabilities
+ Current portion of:
+ - Long term loans - secured 8 20,649,201 15,465,090
+ - Long term musharaka - secured 9 47,046,072 24,886,380
+ - Deferred grant 10 14,381,958 12,761,867
+ Trade and other payables 12 2,224,133,875 1,599,172,831
+ Contract liabilities 13 319,467,819 306,617,234
+ Short term borrowings - secured 14 2,218,996,474 2,407,658,889
+ Unclaimed dividend 99,116,101 96,507,363
+ Accrued mark-up 15 76,185,903 172,315,348
+ 5,019,977,403 4,635,385,002
+
+ Contingencies and commitments 16
+ 15,677,627,229 15,015,929,825 15,677,627,229 15,015,929,825
+
+ The annexed notes from 1 to 48 form an integral part of these unconsolidated financial statements.
+
+
+
+
+ _____________________ _____________________ ______________
+ Chief Executive Officer Chief Financial Officer Director
+----
+Actual production
+ 2025 2024
+41 Plant capacity and production ---------Packs--------
+
+ Tablets And Capsules 50,749,855 47,152,098
+ Ointments 4,401,874 5,437,477
+ Liquid And Others 5,330,305 5,579,028
+ 60,482,034 58,168,603
+
+ The production capacity of the Company's plant cannot be determined, as it is a multi-product production facility with varying
+ manufacturing processes.
+
+ Total employees
+42 Number of employees 2025 2024
+
+ Total number of employees as at 30 June 1556 1485
+
+ Average number of employees during the year 1521 1437
+
+43 Reconciliation of movement of liabilities to cash flows arising from financing activities
+
+ 2025
+ Liabilities
+
+ Unclaimed Accrued mark Long term loans Total
+ dividend up and musharaka
+ ---------------------- (Rupees) -------------------
+
+Balance as at 01 July 2024 96,507,363 172,315,348 350,182,072 619,004,783
+
+Changes from financing cash flows
+Long term loan received - - 32,374,000 32,374,000
+Long term loans repaid - - (32,540,856) (32,540,856)
+Musharaka received - - 90,002,620 90,002,620
+Musharaka paid - - (44,168,024) (44,168,024)
+Finance cost paid - (548,947,175) - (548,947,175)
+Dividends paid (127,798,418) - - (127,798,418)
+Total changes from financing cash flows (127,798,418) (548,947,175) 45,667,740 (631,077,853)
+
+Non-cash changes
+
+Dividend approved 130,407,156 - - -
+Interest / markup expense - 452,817,730 - 452,817,730
+
+Total non-cash changes 130,407,156 452,817,730 - 452,817,730
+Closing as at 30 June 2025 99,116,101 76,185,903 395,849,812 440,744,660
+
+ 2024
+ Liabilities
+ Unclaimed Long term loans Total
+ Accrued mark up
+ dividend and musharaka
+ ---------------------- (Rupees) -------------------
+
+Balance as at 01 July 2023 97,332,707 42,140,456 128,925,926 268,399,089
+
+Changes from financing cash flows
+
+Long term loan received - - 75,539,000 75,539,000
+Long term loan repaid - - (23,000,001) (23,000,001)
+Musharaka received - - 197,618,200 197,618,200
+Musharaka paid - - (28,901,053) (28,901,053)
+Finance cost paid - (397,147,949) - (397,147,949)
+Dividends paid (825,344) - - (825,344)
+
+Total changes from financing cash flows (825,344) (397,147,949) 221,256,146 (176,717,147)
+
+Non-cash changes
+
+Dividend approved - - - -
+Interest / markup expense - 527,322,841 - 527,322,841
+Total non-cash changes - 527,322,841 - 527,322,841
+
+Closing as at 30 June 2024 96,507,363 172,315,348 350,182,072 619,004,783
+
+
+
+
+130 | Annual Report 2025
+----
+46.3.3 Other price risk
+
+ Other price risk is the risk that the fair value or future cash flows of a financial instrument will fluctuate because of changes in market prices
+ (other than those arising from interest rate risk or currency risk), whether those changes are caused by factors specific to the individual financial
+ instrument or its issuer, or factors affecting all similar financial instruments traded in the market. To manage its price risk arising from
+ investments in equity securities, the Company diversifies its portfolio within the eligible stocks in accordance with the risk investment guidelines
+ approved by the higher management. The Company is exposed to price risk arising from its investment in mutual funds that are classified as fair
+ value through profit or loss. The Company has no investments in equity instruments traded in the market at the reporting date. The Company is
+ also not exposed to commodity price risk since it does not hold any financial instrument based on commodity prices.
+
+ Sensitivity analysis
+
+ The table below summarizes the Company’s money market price risk as of 30 June 2025 and 2024 and shows the effects of a hypothetical 10%
+ increase and a 10% decrease in market prices as at the year end. The selected hypothetical change does not reflect what could be considered to
+ be the best or worst case scenarios. However, money market investments are considered risk free.
+
+ Hypothetical
+ Estimated fair
+ increase
+ Fair Hypothetical price value after
+ (decrease) in
+ value change hypothetical
+ profit / (loss)
+ change in prices
+ before tax
+ 2025 -----------------------------------------------Rupees-----------------------------------------------
+
+ Short term investments
+ 10% increase 442,894,527 40,263,139
+ Investments at fair value through profit or loss 402,631,388 10% decrease 362,368,249 (40,263,139)
+
+ Hypothetical
+ Estimated fair
+ increase
+ Fair Hypothetical price value after
+ (decrease) in
+ value change hypothetical
+ profit / (loss)
+ change in prices
+ before tax
+ 2024 --------------------------------------------------Rupees-------------------------------------------------
+
+ Short term investments
+ 10% increase 413,096,177 37,554,198
+ Investments at fair value through profit or loss 375,541,979 10% decrease 337,987,781 (37,554,198)
+
+ 46.4 Fair value of financial instruments
+
+ The price that would be received to sell an asset or paid to transfer a liability in an orderly transaction between market participants at the
+ measurement date. The carrying value of all financial assets and liabilities on the statement of financial position approximate to their fair value.
+
+
+ Underlying the definition of fair value is the presumption that the Company is a going concern without any intention or requirement to curtail
+ materially the scale of its operations or to undertake a transaction on adverse terms.
+
+ The fair value of financial assets and liabilities traded in active markets i.e. listed equity shares are based on the quoted market prices at the close
+ of trading on the period end date. The quoted market prices used for financial assets held by the Company is current bid price.
+
+ A financial instrument is regarded as quoted in an active market if quoted prices are readily and regularly available from an exchange dealer,
+ broker, industry group, pricing service, or regulatory agency, and those prices represent actual and regularly occurring market transactions on an
+ arm's length basis.
+
+ 46.4.1 Valuation of financial instruments
+
+ IFRS 13 'Fair Value Measurement' requires the company to classify fair value measurements and fair value hierarchy that reflects the
+ significance of the inputs used in making the measurements of fair value hierarchy has the following levels:
+
+ Level 1: Quoted market price (unadjusted) in an active market.
+
+ Level 2: Valuation techniques based on observable inputs.
+
+ Level 3: Valuation techniques using significant unobservable inputs. This category includes all instruments where the valuation technique
+ includes inputs not based on observable data.
+
+ Fair values of financial assets that are traded in active markets are based on quoted market prices. For all other financial instruments the
+ Company determines fair values using valuation techniques.
+ Valuation techniques used by the Company include discounted cash flow model. Assumptions and inputs used in valuation techniques include
+ risk-free rates, bond and equity prices, foreign currency exchange rates, equity and equity index prices. The objective of valuation techniques is
+ to arrive at a fair value determination that reflects the price of the financial instrument at the reporting date that would have been determined by
+ market participants acting at arm’s length.
+
+ Valuation models for valuing securities for which there is no active market requires significant unobservable inputs and a higher degree of
+ management judgement and estimation in the determination of fair value. Management judgement and estimation are usually required for
+ selection of the appropriate valuation model to be used, determination of expected future cash flows on the financial instrument being valued and
+ selection of appropriate discount rates, etc.
+
+ The fair value of financial instruments traded in active markets is based on Net Asset Values (NAVs) of the units of the mutual funds at the
+ reporting date. A market is regarded as active when it is a market in which transactions for the asset or liability take place with sufficient
+ frequency and volume to provide pricing information on an on going basis.
+
+
+
+138 | Annual Report 2025
+----
+Ferozsons Laboratories Limited
+ Consolidated Statement of Financial Position
+ As at 30 June 2025
+ 2025 2024 2025 2024
+ EQUITY AND LIABILITIES Note Rupees Rupees ASSETS Note Rupees Rupees
+
+ Share capital and reserves Non current assets
+ Authorized share capital Property, plant and equipment 18 11,556,822,174 11,828,402,182
+ 150,000,000 (2024: 150,000,000) ordinary Intangible assets 19 27,627,559 41,038,671
+ shares of Rs. 10 each 1,500,000,000 1,500,000,000 Investment property 20 79,371,992 79,371,992
+ Long term deposits 42,835,216 17,604,325
+
+
+
+
+148 | Annual Report 2025
+ 11,706,656,941 11,966,417,170
+ Issued, subscribed and paid up capital 6 434,690,520 434,690,520
+ Capital reserve 7 321,843 321,843
+ Revaluation surplus on property, plant and equipment 8 3,543,841,204 3,753,246,119 Current assets
+ Accumulated profits 8,396,342,572 7,040,048,601
+ Equity attributable to owners of the Company 12,375,196,139 11,228,307,083 Stores, spare parts and loose tools 21 205,910,578 196,313,491
+ Stock in trade 22 6,600,503,373 4,781,368,229
+ Non-controlling interests 2,091,492,320 591,877,248 Trade debts 23 2,301,227,364 2,416,614,379
+ 14,466,688,459 11,820,184,331 Loans and advances - considered good 24 255,608,821 211,128,888
+ Deposits and prepayments 25 284,042,284 333,433,703
+ Non current liabilities Other receivables - considered good 26 285,309,001 283,807,115
+ Advance income tax - net 612,129,972 512,978,990
+ Long term loans - secured 9 1,418,820,425 1,699,776,488 Short term investments 27 1,661,032,001 496,495,295
+ Long term musharaka - secured 10 229,111,824 143,830,767 Cash and bank balances 28 692,527,117 551,064,343
+ Deferred grant 11 351,552,962 476,905,461 12,898,290,511 9,783,204,433
+ Deferred taxation 12 1,486,659,972 1,523,995,187
+ 3,486,145,183 3,844,507,903
+ Current liabilities
+
+ Trade and other payables 13 3,346,868,600 2,235,066,200
+ Current portion of:
+ - Long term loans - secured 9 334,669,603 308,184,628
+ - Long term musharaka - secured 10 61,075,146 24,886,380
+ - Deferred grant 11 128,490,379 138,213,359
+ Contract liabilities 14 340,839,485 333,057,621
+ Short term borrowings - secured 15 2,248,359,022 2,743,034,136
+ Unclaimed dividend 99,116,101 96,507,363
+ Accrued mark-up 16 92,695,474 205,979,682
+ 6,652,113,810 6,084,929,369
+ Contingencies and commitments 17
+ 24,604,947,452 21,749,621,603 24,604,947,452 21,749,621,603
+
+
+
+ The annexed notes from 1 to 53 form an integral part of these consolidated financial statements.
+
+
+
+
+ _____________________ ___________________________ ________________
+ Chief Executive Officer Chief Financial Officer Director
+----
+9.2 Other financial institutions
+
+
+ First Pari Passu charge over all present and future current and fixed assets
+ 20 equal quarterly installments starting from of Company for the total amount of the facility with 10% (2024: 10%)
+ Karandaaz Pakistan - Convertible loan 9.2.1 835,000,000 459,250,000 626,250,000
+ 30 June 2023. margin i.e. Rs. 928 million (2024: Rs. 928 million). Alongside, cross-
+ corporate guarantee of Ferozsons Laboratories Ltd.
+
+
+ Add: Unwinding of loan 139,489,788 110,598,553
+ Less: Adjustment of loan as equity component (177,896,871) (177,896,871)
+
+ 420,842,917 558,951,682
+
+ Current portion of long term loan (167,000,000) (167,000,000)
+
+ Non current portion 253,842,917 391,951,682
+
+ 9.1.1 TERF loan facilities obtained from MCB Bank Limited and Habib Bank Limited have been utilized by the Subsidiary Company for the purpose of installing a second production line in its existing facility to manufacture the biological and non-biological medicines.
+ These loans are recognized at fair value using the market interest rate of 3 month KIBOR plus 1.50% (2024: 3 month KIBOR plus 1.50%) and the difference between fair values and net disbursement amounts is recognized as deferred grant.
+
+ 9.1.2 This represents term finance facility obtained under "SBP Islamic Renewable Energy Finance Scheme" introduced by Government of Pakistan in order to Finance installation of Solar Power Plant of 1MW. This loan carries the (SBP's IFRE rate + bank's spread 4.00%
+ per annum). The difference between fair value of loan and loan proceeds has been recognized as deferred grant as per requirements of IAS 20. Moreover, during the year Holding Company made repayment of 13.28 million. Additionally, the loan is repayable in
+ tranches within seven years from date of issue, with next tranche due in January 2026.
+
+ 9.1.3 Term finance facility under "SBP finance scheme for renewable energy" introduced by Government of Pakistan in order to finance the installation/ commissioning of solar power systems to promote the use of renewable energy in the country. This loan carries the fixed
+ markup rate of 6% (SBP rate of 2% + bank's spread 4% per annum). The difference between fair value of loan and loan proceeds has been recognized as deferred grant as per requirements of IAS 20. Moreover, during the year Holding Company made repayment of
+ 19.25 million. Additionally, the loan is repayable in tranches within seven years from date of issue, with next tranche due in September 2025.
+
+ 9.2.1 Loan facility obtained from Karandaaz Pakistan has been utilized by the Subsidiary Company to expand its production capacity by installing a second line of production in its existing facility. Furthermore, it had a conversion option (equivalent to 50% of the outstanding
+ principal amount) subject to the fact that all the conditions decided between the parties have been met/ fulfilled/ satisfied or waived. The loan is recognized at fair value using the market interest rate of 3 month KIBOR plus 1.50% (2024: 3 month KIBOR plus 1.50%)
+ and the difference between fair value and disbursement amount has been recognized as equity component. During the year 2023, the lender had forfeited its right for conversion of loan to equity.
+
+
+
+ 9.3 Covenants Disclosure - Long term loans - Secured
+
+ In accordance with the terms of the loan agreements, the Company is obligated to comply with certain covenants. As at 30 June 2025, the Company is in compliance with the covenants as required under the loan agreements.
+
+ 10 Long term musharaka - secured
+
+
+ Lender Note Sanctioned Limit 2025 2024 Tenor and basis of principal repayments Security
+
+
+
+ 60 monthly installments in arrears starting Hypothecation charge over the assets (.i.e. vehicles), provided to the
+ First Habib Modaraba - Financial Institution 10.1 400,000,000 290,186,970 168,717,147
+ from the date of inception of each contract. Holding Company under this contract.
+
+
+
+ Current portion of long term musharaka (61,075,146) (24,886,380)
+
+ Non current portion 229,111,824 143,830,767
+
+ 10.1 This represents financing facility obtained under "Diminishing Musharaka" from First Habib Modaraba for the purpose of purchase of vehicles. This loan carries markup at the rate of 3 month KIBOR plus 0.9%.
+
+
+
+
+Annual Report 2025 | 175
+----
+These facilities are secured by either joint pari passu charge over present and future current
+ assets of the Company with 25% margin over plant and machinery, lien on investments of the
+ Company placed with HBL mutual funds or lien over the import documents (2024: joint pari
+ passu charge over present and future current assets of the Company with 25% margin over
+ plant and machinery, lien on investments placed with HBL mutual funds and lien over the
+ import documents).
+
+17.2.1.1.2 Under Shariah compliant arrangements
+
+ The Company have facilities i.e. letters of credit of Rs. 2,500 million (2024: Rs. 1,850
+ million) available from Islamic banks. The amount utilized as at 30 June 2025 for capital
+ expenditure was Rs. Nil (2024: Rs. Nil) and for other than capital expenditure was Rs. 290.13
+ million (2024: Rs. 157.45 million). These facilities are secured by either joint pari passu
+ charge over all present and future current assets and plant and machinery of the Company
+ with 25% margin, or lien over import documents (2024:joint pari passu charge over present
+ and future current assets of the Company with 25% margin over plant and machinery and lien
+ over import documents).
+
+
+17.2.1.2 Guarantees issued by banks on behalf of the Company
+
+17.2.1.2.1 Under Mark up arrangements
+
+ Out of the aggregate facility of Rs. 1,200 million (2024: Rs. 1,200 million) for letter of
+ guarantees (which is the sublimit of running finance and letter of credits), the amount utilized
+ as at 30 June 2025 was Rs. 575.72 million (2024: Rs. 380.57 million).
+
+17.2.1.2.2 Under Shariah compliant arrangements
+
+ The Company has facility i.e. letter of guarantee of Rs. 275 million (2024: Rs. 175 million)
+ available from Islamic bank, the amount utilized at 30 June 2025 was Rs. 4.49 million (2024:
+ Rs. 14.57 million).
+
+17.2.1.3 Guarantees issued by the Holding Company on behalf of the Subsidiary
+
+ The Holding Company has approved cross corporate guarantees in favor of lenders / financial
+ institutions of the subsidiary company up to Rs. 3,500 million (2024: Rs. 3,500 million) for a
+ tenor of 10 years. Out of this approved limit, corporate guarantees amounting to Rs. 2,925
+ million (2024: Rs. 2,925 million) for a tenor of 10 years have been provided to banks /
+ financial institutions till date.
+
+17.2.1.4 Under Shariah compliant arrangements – Ijarah Commitments
+
+ The Company has entered into Ijarah arrangements for vehicles with Meezan bank. Aggregate
+ commitments for these Ijarah arrangements as at 30 June 2025, are as follows:
+
+ 2025 2024
+ Rupees Rupees
+
+ Future payments under Ijarah:
+
+ Not later than one year 55,128,345 -
+ Later than one year but not later than five years 216,086,563 -
+ Later than five years - -
+ 271,214,908 -
+
+
+ Annual Report 2025 | 183
+----
+39 Earnings per share - Basic and diluted 2025 2024
+
+ Profit for the year after taxation attributable
+ to equity holders of the Holding Company Rupees 776,541,200 683,146,147
+ Weighted average number of ordinary shares Numbers 43,469,052 43,469,052
+
+
+ Basic and diluted earnings per share Rupees 17.86 15.72
+
+ 39.1 There is no dilutive effect on the basic earnings per share as the Holding Company has no commitment for
+ such potentially issuable shares which has any dilutive effect.
+
+40 Remuneration of Chief Executive, Directors and Executives
+ 2025
+ Chief Non-Executive Executives
+ Executive Directors
+ ---------------------Rupees---------------------
+ Managerial remuneration 29,125,161 - 411,754,617
+ Utilities and house rent 16,018,843 - 278,063,288
+ Medical / Travelling reimbursements 829,881 87,000 75,096,597
+ Leave fare assistance - - 39,026,735
+ Bonus 9,405,000 - 119,167,306
+ Contribution to provident fund 2,912,516 - 39,153,859
+ Meeting Fee 810,000 6,000,000 3,350,000
+ 59,101,401 6,087,000 965,612,402
+
+ Numbers 2 12 165
+
+ 2024
+ Chief Non-Executive Executives
+ Executive Directors
+ ---------------------Rupees---------------------
+ Managerial remuneration 24,270,968 - 355,323,760
+ Utilities and house rent 13,349,037 - 244,673,766
+ Medical reimbursements 185,950 - 42,614,997
+ Leave fare assistance 6,270,000 - 35,379,287
+ Bonus 4,125,000 - 59,549,078
+ Contribution to provident fund 2,427,097 - 34,001,350
+ Meeting Fee 50,000 390,000 -
+ 50,678,052 390,000 771,542,238
+
+ Numbers 2 6 141
+
+ In addition, the Chief Executive of the Holding Company and Subsidiary Company and some executives are
+ allowed free use of the Group's vehicles.
+
+ The Holding Company has 6 (2024: 6) non executive directors. Non executive directors are not paid any
+ remuneration or benefits other than the meeting fee. One of the non executive director of the Holding Company is
+ also the Chief Executive Officer of the Subsidiary Company. Furthermore, the Group has paid Rs. 6 million (2024:
+ Rs. 0.39 million) in lieu of meeting fee and Rs. 0.087 million (2024: Nil) against reimbursement of expenses.
+
+
+
+
+ Annual Report 2025 | 197
+----
+Actual production
+ 2025 2024
+42 Plant capacity and production ---------Packs--------
+
+ Tablets And Capsules 50,749,855 47,152,098
+ Ointments 4,401,874 5,437,477
+ Liquid And Others 8,364,311 8,041,243
+ 63,516,040 60,630,818
+
+ The production capacities of plants of the Holding Company and subsidiary company cannot be determined, as they are multi-product production
+ facilities with varying manufacturing processes.
+43 Number of employees 2025 2024
+
+ Total number of employees as at 30 June 2115 1896
+ Average number of employees during the year 2006 1787
+
+44 Reconciliation of movement of liabilities to cash flows arising from financing activities
+
+ 2025
+ Liabilities
+ Subscription Long term loans
+ Unclaimed Accrued Total
+ money received and musharaka-
+ dividend mark-up
+ against IPO secured
+ ------------------------------------------------------ Rupees -----------------------------------------------------------
+
+ Balance as at 01 July 2024 96,507,363 - 205,979,682 2,791,797,083 3,094,284,128
+ Changes from financing cash flows
+
+ Long term loan received - - - 32,374,000 32,374,000
+ Long term loan repaid - - - (421,920,567) (421,920,567)
+ Musharaka received - - - 165,198,983 165,198,983
+ Musharaka paid - - - (43,729,160) (43,729,160)
+ Finance cost paid - - (687,564,389) - (687,564,389)
+ Dividend paid (127,798,418) - - - (127,798,418)
+ Subscription money received against IPO - 1,855,198,135 - - 1,855,198,135
+
+ Total changes from financing cash flows (127,798,418) 1,855,198,135 (687,564,389) (268,076,744) 771,758,584
+
+ Non-cash changes
+ Dividend approved 130,407,156 - - - 130,407,156
+ Interest / markup expense - - 574,280,181 - 574,280,181
+
+ Total non-cash changes 130,407,156 - 574,280,181 - 704,687,337
+
+ Closing as at 30 June 2025 99,116,101 1,855,198,135 92,695,474 2,523,720,339 4,570,730,049
+
+ 2024
+ Liabilities
+ Subscription Long term loans
+ Unclaimed Accrued Total
+ money received and musharaka-
+ dividend mark-up
+ against IPO secured
+ --------------------------------------------------------- Rupees --------------------------------------------------------------
+
+ Balance as at 01 July 2023 97,332,707 - 85,967,950 2,891,898,383 3,075,199,040
+ Changes from financing cash flows
+
+ Long term loan received - - - 75,539,000 75,539,000
+ Long term loan repaid - - - (344,357,447) (344,357,447)
+ Musharaka received - - - 197,618,200 197,618,200
+ Musharaka paid - - - (28,901,053) (28,901,053)
+ Finance cost paid - - (552,438,263) - (552,438,263)
+ Dividend paid (825,344) - - - (825,344)
+
+ Total changes from financing cash flows (825,344) - (552,438,263) (100,101,300) (653,364,907)
+ Non-cash changes
+ Dividend approved - - - - -
+ Interest / markup expense - - 672,449,995 - 672,449,995
+ Total non-cash changes - - 672,449,995 - 672,449,995
+
+ Closing as at 30 June 2024 96,507,363 - 205,979,682 2,791,797,083 3,094,284,128
+
+
+
+ Annual Report 2025 | 199
+----
+Sensitivity analysis
+
+ The table below summarizes the Group’s equity price risk as of 30 June 2025 and 2024 and shows the effects of a hypothetical 10% increase and
+ a 10% decrease in market prices as at the year end. The selected hypothetical change does not reflect what could be considered to be the best or
+ worst case scenarios. Indeed, results could be worse because of the nature of equity markets and the aforementioned concentrations existing in the
+ Group’s equity investment portfolio.
+
+ Hypothetical
+ Estimated fair
+ increase
+ Fair Hypothetical value after
+ (decrease) in
+ value price change hypothetical
+ profit / (loss)
+ change in prices
+ before tax
+ 2025 ----------------------------------------------Rupees----------------------------------------------
+
+ Short term investments
+
+ Investments at fair value through 10% increase 1,827,135,201 166,103,200
+ 1,661,032,001
+ profit or loss 10% decrease 1,494,928,801 (166,103,200)
+
+
+ Hypothetical
+ Estimated fair
+ increase
+ Fair Hypothetical price value after
+ (decrease) in
+ value change hypothetical
+ profit / (loss)
+ change in prices
+ before tax
+ 2024 -------------------------------------------------Rupees-------------------------------------------------
+
+ Short term investments
+
+ Investments at fair value through 10% increase 546,144,825 49,649,530
+ 496,495,295
+ profit or loss 10% decrease 446,845,766 (49,649,530)
+
+ 47.4 Fair value of financial instruments
+
+ The price that would be received to sell an asset or paid to transfer a liability in an orderly transaction between market participants at the
+ measurement date. The carrying value of all financial assets and liabilities on the balance sheet approximate to their fair value.
+
+ 47.4.1 Fair values versus carrying amounts
+
+ Underlying the definition of fair value is the presumption that the Group is a going concern without any intention or requirement to curtail
+ materially the scale of its operations or to undertake a transaction on adverse terms.
+
+ The fair value of financial assets and liabilities traded in active markets i.e. listed equity shares are based on the quoted market prices at the close
+ of trading on the period end date. The quoted market prices used for financial assets held by the Group is current bid price.
+
+ A financial instrument is regarded as quoted in an active market if quoted prices are readily and regularly available from an exchange dealer,
+ broker, industry group, pricing service, or regulatory agency, and those prices represent actual and regularly occurring market transactions on an
+ arm's length basis.
+
+ 47.4.2 Valuation of financial instruments
+
+ IFRS 13 'Fair Value Measurement' requires the Group to classify fair value measurements and fair value hierarchy that reflects the significance of
+ the inputs used in making the measurements of fair value hierarchy has the following levels:
+
+ Level 1: Quoted market price (unadjusted) in an active market.
+
+ Level 2: Valuation techniques based on observable inputs.
+
+ Level 3: Valuation techniques using significant unobservable inputs. This category includes all instruments where the valuation technique includes
+ inputs not based on observable data
+
+ Fair values of financial assets that are traded in active markets are based on quoted market prices. For all other financial instruments the Group
+ determines fair values using valuation techniques.
+
+ Valuation techniques used by the Group include discounted cash flow model. Assumptions and inputs used in valuation techniques include risk-
+ free rates, bond and equity prices, foreign currency exchange rates, equity and equity index prices. The objective of valuation techniques is to
+ arrive at a fair value determination that reflects the price of the financial instrument at the reporting date that would have been determined by
+ market participants acting at arm’s length.
+
+ Valuation models for valuing securities for which there is no active market requires significant unobservable inputs and a higher degree of
+ management judgement and estimation in the determination of fair value. Management judgement and estimation are usually required for
+ selection of the appropriate valuation model to be used, determination of expected future cash flows on the financial instrument being valued and
+ selection of appropriate discount rates, etc.
+
+ The fair value of financial instruments traded in active markets is based on Net Asset Values (NAVs) of the units of the mutual funds at the
+ reporting date. A market is regarded as active when it is a market in which transactions for the asset or liability take place with sufficient
+ frequency and volume to provide pricing information on an on going basis.
+
+
+
+
+206 | Annual Report 2025

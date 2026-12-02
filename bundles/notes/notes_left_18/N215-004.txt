@@ -1,0 +1,854 @@
+Label: N215-004
+Company: LSEFSL
+Report year (YEAR): 2022
+
+DIRECTORS'
+REPORT
+Strategic Investments
+Your Company has made following strategic investment during the year.
+
+ Type of Investment Amount
+ No. of Shares
+ Investment in Rs. 000
+
+Pakistan General Insurance Limited Equity Investment 59,210 4,860,000
+Digital Custodian Company Limited Equity Investment 60,000 1,110,000
+LSE Proptech Limited Equity Investment 56,613 5,000,000
+
+Moreover, your Company has intended to increase its equity stake to 51%, in the Pakistan Mercantile Exchange Limited
+(PMEX).
+
+Company/ Current Holding Total No. of %holding Intended holding to
+Undertaking No. of Shares Shares Current Increase up to (%)
+
+PMEX 2,272,727 31,355,162 7.25% 51%
+
+Pattern of Shareholding and Notice of Annual General Meeting
+The pattern of shareholding of your Company as on June 30, 2022 is annexed with this Report. Notice of Annual General
+Meeting along with Statement of Information/ Facts under Section 281(1)(A) / 134(3) of The Companies Act, 2017 and the
+Scheme of Merger/Demerger/Amalgamation is attached with the report.
+
+Acknowledgement
+Your Directors would like to express their sincere appreciation, for the assistance and cooperation received from SECP ,all
+the government authorities, banks, associates, member and all the counterparts, during the period under review. Further, the
+directors, would, also like to place on record their deep appreciation, for the committed services by the Company’s executives,
+staff and workers.
+
+
+
+For and on behalf of the Board
+
+
+
+
+Amir Zia Dated: August 25, 2022
+Chief Executive Officer Place: Lahore
+
+
+
+
+ Financial Services Limited 27
+----
+STATEMENT OF
+ FINANCIAL POSITION
+ As at 30 June 2022
+
+ Note 2022 2021
+ (Rupees in thousand)
+
+ ASSETS
+ Non-current assets
+ Property, plant and equipment 5 1,278,432 1,266,706
+ Intangible assets - capital work in progress 331 -
+ Investment property 6 378,431 378,431
+ Investments accounted for using the equity method 7 1,146,981 1,115,605
+ Net investment in finance lease 8 4,280 4,281
+ Long term deposits 9 3,974 1,474
+ 2,812,429 2,766,497
+
+ Current assets
+ Inventory 1,314 1,765
+ Short term investments 10 895,157 507,136
+ Trade and other receivables 11 15,431 9,473
+ Advances and prepayments 12 7,529 2,471
+ Tax refunds due from the Government - net 13 41,886 39,770
+ Cash and bank balances 14 94,891 79,824
+ 1,056,208 640,439
+ 3,868,637 3,406,936
+
+ EQUITY AND LIABILITIES
+ SHARE CAPITAL AND RESERVES
+ AUTHORIZED SHARE CAPITAL
+ 200,000,000 (2021: 200,000,000) ordinary shares of Rs. 10 each 2,000,000 2,000,000
+
+ Issued, subscribed and paid-up share capital 15 1,795,979 1,282,842
+ Surplus on reserve of property, plant and equipment 16 774,569 776,227
+
+ REVENUE RESERVES:
+ - Building reserve fund 17 3,829 1,425
+ - Unappropriated profit 917,101 1,060,658
+ 920,930 1,062,083
+ Total Equity 3,491,478 3,121,152
+ 1,060,658
+ Non-Current Liabilities 1,062,083
+ Long term financing 18 5,870 6,157
+ Deferred tax 19 148,497 127,697
+ 154,367 133,854
+
+ Current liabilities
+ Trade and other payables 20 103,300 99,646
+ Current portion of long term financing 18 1,924 1,539
+ Unpaid dividend 93,202 26,460
+ Unclaimed dividend 10,233 7,917
+ 208,659 135,562
+
+ Deposits payable related to discontinued operations 21 14,133 16,368
+ Contingencies and commitments 22 - -
+
+ 3,868,637 3,406,936
+
+ The annexed notes from 1 to 38 form an integral part of these financial statements.
+
+
+
+
+ CHIEF EXECUTIVE OFFICER CHIEF FINANCIAL OFFICER DIRECTOR
+
+32 Annual Report 2022
+----
+NOTES TO AND FORMING PART OF THE
+ FINANCIAL STATEMENTS
+ For the year ended June 30, 2022
+
+ 2022 2021
+ Note (Rupees in thousand)
+
+ 8 NET INVESTMENT IN FINANCE LEASE
+
+ Opening balance 4,281 4,282
+ Add: Finance income for the year 343 344
+ Less: Rental received during the year (344) (345)
+ Closing balance 8.2 4,280 4,281
+
+ 8.1 The following table sets out a maturity analysis of lease payments, showing the undiscounted lease
+ payments to be received after the reporting date.
+
+ Forced sale value and assessed value of these fixed assets
+ as at the date of revaluation (i.e. June 30, 2019) was as under:
+
+ Upto one year 344 343
+ Two to five years 1,376 1,374
+ Above five years 26,424 26,722
+ 28,144 28,439
+ Less: Discounting (23,864) (24,158)
+ Closing balance 4,280 4,281
+
+ 8.2 The Company has entered into lease arrangements for lease of office spaces i.e. 106,199 square feet in
+ North and South Towers for a lease period of 99 years. Interest rate implicit @ 8% (2021: 8%) in the lease is
+ used as a discount factor to determine the present value of minimum lease payments.
+
+ 9 LONG TERM DEPOSITS
+
+ These represent security deposits given to companies against provision of utilities and services amounting to Rs.
+ 1.224 million (2021: Rs. 1.224 million), security deposit for MTS Trading system amounting to Rs. 0.250 million (2021: Rs.
+ 0.250 million) and deposit for regular trade of shares amounting Rs. 2.50 million as per schedule of charges (2021: nil).
+
+ 10 SHORT TERM INVESTMENTS
+
+ At amortised cost
+ Investment in Margin Trading System of NCCPL 10.1 444,989 462,518
+ Government treasury bills 10.2 267,044 25,532
+
+ Fair value through profit or loss
+ Listed - at market value
+ Pakistan General Insurance Company Limited (PKGI) 10.3 53,120 -
+
+ Unlisted - at cost
+
+ Pakistan Mercantile Exchange Limited (PMEX) 10.4 19,086 19,086
+ Digital Clearing Company Limited (DCCL) [related party] 10.5 60,000 -
+ Investments in unlisted securities 10.6 918 -
+ Investment in subsidiary - LSE Proptech Limited 10.7 50,000 -
+ 895,157 507,136
+
+
+56 Annual Report 2022
+----
+NOTES TO AND FORMING PART OF THE
+FINANCIAL STATEMENTS
+For the year ended June 30, 2022
+
+
+
+ 10.1 Investment on margin Trading Systen of NCCPL is an undisclosed market of financees and financiers with
+ a participation ratio of 85 to 15 carrying markup of KIBOR with spread of maximum upto 8%. (2021: 3.5%)
+
+ 10.2 This represents investment in treasury bills having maturity upto six months carrying mark-up at 14.75%
+ p.a. (2021: 7.60% p.a.). Lien of Rs. 26.5 million has been marked against bank guarantee issued in favour of
+ NCCPL as margin exposure for Margin Trading System by MCB Bank Limited.
+
+ 10.3 The Company has aquired 4,860,000 equity shares of Pakistan General Insurance Limited (PKGI),
+ representing 10.47% equity, a Company listed on Pakistan Stock Exchange.
+
+ 10.4 The Company holds 2,272,727 (2021: 2,272,727) equity shares of Pakistan Mercantile Exchange Limited.
+
+ 10.5 The Company has acquired 1,110,000 equity shares of Digital Clearing Company Limited a related party,
+ which is public unlisted entity. These shares are acquired at Rs. 54.05.
+
+ 10.6 The Company holds 656 shares in Reckitt Benckiser Pakistan Limited and 176 share of RB Hyginene Home
+ Pakistan Limited. Value of these shares cannot be determined (2021: same) with certainity.
+
+ 10.7 This represents subscription money for LSE Proptech Limited (a wholly owned subsidiary)
+
+ 2022 2021
+ Note (Rupees in thousand)
+
+11 TRADE AND OTHER RECIEVABLES - CONSIDERED GOOD
+
+ Receivables from ex-members 11.1 4,015 3,606
+ Other receivables:
+ -From related parties - secured 11.2 2,007 1,947
+ -Accrued mark-up 5,746 2,774
+ -Tenants 11.3 3,663 1,146
+ Closing balance 15,431 9,473
+
+ 11.1 Receivables from ex - members
+
+ Considered good 4,015 3,606
+ Considered doubtful 16,462 16,131
+ 20,477 19,737
+ Less: Allowance for impairment 11.1.1 (16,462) (16,131)
+ 4,015 3,606
+
+ 11.1.1 Allowance for impairment
+
+ Opening balance 16,131 15,042
+ Impairment loss recognised 331 7,732
+ Reversal of impairement loss during the year - (6,643)
+ Closing balance 16,462 16,131
+
+
+
+
+ Financial Services Limited 57
+----
+NOTES TO AND FORMING PART OF THE
+ FINANCIAL STATEMENTS
+ For the year ended June 30, 2022
+
+ 11.1.2 Age analysis of trade receivables from ex - members
+
+ Past due
+ Total
+ Description Year End Current 0-30 31-60 61-90 91-365 Above 365
+ Gross
+ Days Days Days Days days
+ ------------------------------------------Rupees in thousands------------------------------------------
+
+ Trade Receivable June 30,2022 - 1,906 1,162 947 3,116 13,346 20,477
+
+ Trade Receivable June 30,2021 - 1,635 530 343 6,608 10,621 19,737
+
+
+ 2022 2021
+ Note (Rupees in thousand)
+
+ 11.2 Other receivables from related parties
+
+ MCF Trust Fund 231 232
+ IPF Trust Fund 690 683
+ TCF Trust Fund 1,086 1,032
+
+ National Clearing Company of Pakistan Limited - 144
+ Less: Allowance for impairment - (144)
+ - -
+ Central Depository Company of Pakistan Limited - 122
+ Less: Allowance for impairment - (122)
+ Less: Allowance for impairment - -
+ 2,007 1,947
+
+ 11.2.1 This represents unsecured receivable in respect of fund management services. The maximum aggregate
+ amount outstanding at any time during the year from MCF Trust Fund, IPF Trust Fund and TCF Trust Fund
+ was Rs. 0.464 million (2021: Rs. 0.445 million), Rs. 1.366 million (2021: Rs. 1.321 million) and Rs. 2.149 million
+ (2021: Rs. 1.993 million) respectively at the end of a month.
+
+
+ 11.3 Tenants
+
+ Considered good 3,663 1,146
+ Considered doubtful 311 1,559
+ 3,974 2,705
+ Less: Allowance for impairment 11.3.1 (311) (1,559)
+ 3,663 1,146
+
+ 11.3.1 Allowance for impairment
+
+ Opening balance 1,559 2,178
+ Impairment loss recognised - -
+ Reversal of impairement loss during the year (1,248) (619)
+ Closing balance 311 1,559
+
+
+
+
+58 Annual Report 2022
+----
+NOTES TO AND FORMING PART OF THE
+FINANCIAL STATEMENTS
+For the year ended June 30, 2022
+
+ 11.3.2 Age analysis of other receivables from related parties:
+
+ Past due
+ Total
+ Description Year End Current 0-30 31-60 61-90 91-365 Above 365
+ Gross
+ Days Days Days Days days
+ ------------------------------------------Rupees in thousands------------------------------------------
+
+ Trade Receivable June 30,2022 521 1,756 1,055 331 311 - 3,974
+
+ Trade Receivable June 30,2021 - 1,695 32 27 203 748 2,705
+
+
+ 2022 2021
+ Note (Rupees in thousand)
+
+12 ADVANCES AND PREPAYMENTS
+
+ Unsecured - Considered good
+ Advances to employees against expenses 104 100
+ Advances to employees against salaries 223 300
+ Prepayments 7,202 1,411
+ Others - 660
+ 7,529 2,471
+
+13 TAX REFUNDS DUE FROM THE GOVERNMENT - NET
+
+ Income tax 13.1 41,857 38,265
+ Sales tax 29 1,505
+ 41,886 39,770
+
+ 13.1 Income tax
+
+ Wealth tax paid: 13.3 10,063 10,063
+ - under protest 461 461
+ - with returns 10,524 10,524
+ 3,728 3,728
+ Less: provision for wealth tax 6,796 6,796
+ 75,418 66,664
+ Income tax deducted at source - net (40,357) (35,195)
+ Less: Provision of income tax for the year 41,857 38,265
+
+ 13.2 The Income Tax Appellate Tribunal, vide its order dated June 03, 2003, for the Assessment years 1992-93
+ to 2000-01 accepted the contention that the Company qualifies for exemption under section 5(1)(i)/clause
+ 22 of the Second Schedule to the Wealth Tax Act, 1963.
+
+ 13.3 The Department has filed a writen petition before the Lahore High Court, Lahore against the aforesaid order
+ of the Income Tax Appellate Tribunal. The petition is pending adjudication.
+
+
+
+
+ Financial Services Limited 59
+----
+NOTES TO AND FORMING PART OF THE
+ FINANCIAL STATEMENTS
+ For the year ended June 30, 2022
+
+ 2022 2021
+ Note (Rupees in thousand)
+
+ 27 FINANCE COST
+
+ Mark-up on long term financing 369 -
+ Bank charges 89 96
+ 458 96
+
+ 28 TAXATION
+
+ Current 40,357 34,819
+ Prior year (4,335) 376
+ Deferred 19.2 20,799 7,964
+ 56,821 43,159
+
+ 28.1 Income tax return has been filed to the income tax authorities upto and including tax year 2021 under the
+ provisions of the Income Tax Ordinance, 2001.
+
+ 28.2 Numerical reconciliation between average effective tax rate and the applicable tax rate is not practicable
+ due to application of normal income rate tax and minimum tax rate on services under section 153 (1) (b) of
+ the Income Tax Ordinance, 2001.
+
+ 2022 2021
+
+ 29 EARNINGS PER SHARE - BASIC AND DILUTED
+
+ Net profit for the year attributable to ordinary shareholders (Rupees in thousands) 157,271 235,982
+ Weighted average number of ordinary shares (Restated 2021) (Number of shares in
+ thousands) 150,470 147,489
+ Earnings per share - Basic and diluted (Restated 2021) (Rupees) 1.05 1.60
+
+ 29.1 There is no dilutive effect on the basic earnings per share of the Company as the Company has no such
+ commitments that would result in dilution of earnings of the Company.
+
+
+
+
+66 Annual Report 2022
+----
+NOTES TO AND FORMING PART OF THE
+FINANCIAL STATEMENTS
+For the year ended June 30, 2022
+
+ Cash flow sensitivity analysis for variable rate instruments
+
+ As at June 30, 2022, if interest rates get 1% higher / lower with all other variables held constant, profit before
+ tax for the year would have been higher / lower by Rs. 5.397 million (2021: Rs. 5.419 million), mainly as a result
+ of yield on floating investment based financial assets.
+
+ Price risk
+
+ Price risk represents the risk that the fair value or future cash flows of a financial instrument will fluctuate
+ because of changes in market prices (other than those arising from interest rate risk or currency risk),
+ whether those changes are caused by factors specific to individual financial instrument or its issuer or
+ factors affecting all similar financial instrument traded in the market. The Company is exposed to equity price
+ risk in respect of certain investments amounting to Rs. 53.120 million (2021: Nil)
+
+ A change of 1% in the value of investments at fair value through profit or loss would have increased /
+ decreased profitability of the Company by Rs. 0.531 million (2021: Nil) on the basis that all other variables
+ remain constant.
+
+ 31.2 Credit risk
+
+ Credit risk is the risk that a counterparty will not meet its obligations under a financial instrument or customer
+ contract, leading to a financial loss. The Company is exposed to credit risk from its operating activities
+ (primarily trade receivables) and from its financing activities, including deposits with banks and financial
+ institutions, and other financial instruments.
+
+ The management assesses the credit quality of the customers, taking into account their financial position,
+ past experience and other factors. The utilization of credit limits is regularly monitored. For banks and
+ financial institutions, only independently rated parties with a strong credit rating are accepted.
+
+ The Company monitors the credit quality of its financial assets with reference to historical performance of
+ such assets and available external credit ratings, if any. As at the reporting date, the maximum exposure to
+ credit risk is equal to the carrying amount of the financial assets as detailed below:
+
+ 2022 2021
+ Note (Rupees in thousand)
+
+ Investments accounted for using the equity method 7 1,146,981 1,115,605
+ Net investment in finance lease 8 4,280 4,281
+ Long term deposits 9 3,974 1,474
+ Short term investments 10 895,157 507,136
+ Trade and other receivables 11 15,431 9,473
+ Bank balances 14 94,791 79,724
+ 2,160,614 1,717,693
+
+ The aging of trade debts and related impairment loss as at the reporting date is presented in note 11.
+
+
+
+
+ Financial Services Limited 69
+----
+NOTES TO AND FORMING PART OF THE
+ FINANCIAL STATEMENTS
+ For the year ended June 30, 2022
+
+ Related parties include associated entities, directors and their close family members and other key management
+ personnel. Balances with related parties are disclosed in respective notes. Details of transactions with related parties
+ during the year, other than those which have been disclosed elsewhere in these financial statements, are as follows:
+
+ Names of Related Parties 2022 2021
+ Rupees in thousands
+
+ National Clearing Company of Pakistan Limited Dividend received 101,329 35,122
+ Annual fee paid (550) (250)
+ Bills receivable - billing 237 288
+ Reimbursement of facilities - receipts 2,154 2,001
+
+ Trading charges paid (4,326) (3,852)
+
+ Central Depositary Company of Pakistan Limited Dividend received 45,750 33,728
+ Bills Receivable - billing 581 122
+ Reimbursement of facilities - receipts 3,851 3,991
+
+ Pakistan Credit Rating Agency Limited Dividend received 29,514 55,002
+
+ Modaraba Al Mali Dividend paid (24,635) -
+ Bills Receivable - billing 30 -
+ Reimbursement of facilities - receipts 30 -
+
+ Transactions with key management personnel
+
+ Chief executive Remuneration (3,375) (4,055)
+ Contribution to provident fund (338) (258)
+ Travelling reimbursement - paid (3,289) -
+
+ Lahore Stock Exchange Limited - Employees' Contribution for the year 1,645 1,392
+ Provident Fund Trust
+
+ MCF Trust Fund Fund and operational management fee 2,162 2,162
+ received
+
+ IPF Trust Fund Fund and operational management fee 6,365 6,365
+ received
+
+ TCF Trust Fund Fund and operational management fee 10,022 10,022
+ received
+
+ Directors Utilities 1,719 1,245
+ Directors Dividend paid (1,107) (2,363)
+ Directors Travelling reimbursement - paid (541) -
+ Directors Meeting fees (5,959) (7,720)
+
+
+
+
+74 Annual Report 2022
+----
+NOTES TO AND FORMING PART OF THE
+FINANCIAL STATEMENTS
+For the year ended June 30, 2022
+
+34 MANAGERIAL REMUNERATION OF CHIEF EXECUTIVE OFFICER, DIRECTORS AND EXECUTIVES
+
+
+ The aggregate amount charged in these accounts for the year for remuneration, including benefits to chief executive of the
+ company is as follows:
+
+
+ Chief Executive
+ Directors Executives Total
+ Officer
+ 2022 2021 2022 2021 2022 2021 2022 2021
+ -------------------------------Rupees in Thousand-------------------------------
+
+ Managerial remuneration 3,375 2,580 - - 2,790 - 6,165 2,580
+ Company’s contribution to
+ the provident fund trust 338 258 - - 279 - 617 258
+ Housing and utilities 1,688 1,290 - - 1,395 - 3,083 1,290
+ Others 1,601 185 5,959 7,720 1,460 - 9,020 7,905
+ 7,002 4,313 5,959 7,720 5,924 - 18,885 12,033
+
+ Number of persons 1 1 15 7 1 - 17 8
+
+ 34.1 Chief Executive is provided with the Company’s maintained vehicle.
+
+ 34.2 An executive is defined as an employee, other than the chief executive officer and directors, whose basic salary exceeds
+ Rs. 1.2 million in a financial year.
+
+ 2022 2021
+
+35 STAFF STRENGTH
+
+ Total number of employees at the year end 54 44
+
+ Average number of employees during the year 49 45
+
+36 PROVIDENT FUND TRUST - RELATED PARTY
+
+ All investments out of provident fund have been made in accordance with the provisions of section 218 of the Companies Act, 2017
+ and the conditions specified thereunder.
+
+37 AUTHORIZATION FOR ISSUE
+
+ These financial statements have been authorized for issue by the Board of Directors of the Company in its meeting held on
+ 25-08-2022..
+
+
+
+
+ Financial Services Limited 75
+----
+Scheme of Demerger
+ ARTICLE – 2 – SHARE CAPITAL and MANAGEMENT
+
+I. LSE FINANCIAL SERVICES LIMITED
+
+The authorized share capital of the Company is Rs. 2,000,000,000 divided into 200,000,000 of ordinary shares of Rs. 10/-
+each, out of which 179,597,880 ordinary shares are fully paid and issued as follows:
+
+ No. of Shares Issued Issued for/Against Rs.
+ 51,313,680 Cash 513,136,800
+ 128,284,200 Consideration other than Cash 1,282,842,000
+ - Bonus Shares -
+ 179,597,880 1,795,978,800
+
+The list of the shareholders is attached as Schedule – 3 (List of Shareholders)
+
+2) Total number of shareholders of LSEFSL, as of the Effective Date is 262.
+
+3) The Share Capital of the LSEFSL will not be changed for Ordinary Shares under the Scheme as described in Article-3
+ (IV). However, the pattern of shareholding can be changed till the Sanction Date.
+
+4) The Board of Directors of the Company (LSEFSL) before the Scheme is as follows:
+
+ Name of Director Position
+ 1. Mr. Zahid Latif Khan Chairman / Independent Director
+ 2. Mr. Asif Baig Mirza Non-Executive Director
+ 3. Mr. Ammar-ul-Haq Non-Executive Director
+ 4. Mr. Aftab Ahmad Chaudhry Executive Director
+ 5. Mr. Rizwan Ejaz Independent Director
+ 6. Ms. Huma Ijaz Independent Director
+ 7. Mr. Shahnawaz Mahmood Independent Director
+ 8. Mr. Muhammad Iqbal Non-Executive Director
+ 9. Mr. Khalid Waheed Non-Executive Director
+ 10. Mr. Salman Majeed Non-Executive Director
+ 11. Mr. Yasir Manzoor* Non-Executive Director
+ 12. Mr. Amir Zia Chief Executive Officer / Non-Director
+
+*subject to the approval from SECP
+
+Impact of the Scheme: -
+
+5) The Share Capital of LSEFSL shall be SWAPPED under the Scheme with the shares of LVL as per the SWAP ratio
+ determined in the Scheme. Each shareholder of LSEFSL shall get the shares of LVL as per the SWAP Ratio and
+ shareholders of LSEFSL shall also get the shares of LPL (70% of share capital of LPL) as per the SWAP ratio determined
+ in the Scheme.
+
+ Financial Services Limited 97
+----
+Scheme of Demerger
+ 6) After the de-merger under the Scheme, the authorized share capital and issued share capital of LSEFSL shall be the
+ following:
+
+ Authorized Capital - Rs. 520,000,000 divided into 52,000,000 ordinary shares of Rs.10/- each
+
+ Issued, Subscribed and Paid-up Capital - Rs. 100,000,000 divided into 10,000,000 ordinary shares of Rs. 10/- each
+
+ 1) The existing Board of Directors of LSEFSL shall continue to serve as directors of the Company after the de-merger/
+ split/arrangement, duly complying with the limitation prescribed under the Companies Act, 2017, and complete their
+ remaining period. Next election of directors to elect the Board under Section 159 and 166 of the Companies Act, 2017
+ shall due on February 28, 2025.
+
+ 2) LVL shall hold the entire shareholding of LSEFSL. The directors of LSEFSL shall hold at-least one share each being the
+ nominee directors of LVL.
+
+ 3) LSEFSL’s equity investment in LPL and LVL shall stand cancelled as described in Article – 3. Neither goodwill nor any
+ capital reserve shall arise for LSEFSL under the Scheme (except as mentioned in Article – 4).
+
+ 4) LSEFSL shall continue under the ambit of NBFC Rules and Regulations, and shall continue to hold the license of investment
+ finance services (IFS). Moreover, LSEFSL shall continue to comply within the restrictions and requisite requirements
+ placed by Integration Order 1/2016 by the Commission under Stock Exchange (Corporatization, Demutualization and
+ Integration) Act, 2012.
+
+ II. LSE PROPTECH LIMITED
+
+ The authorized share capital of the Company is Rs. 1,500,000,000 divided into 150,000,000 ordinary shares of Rs. 10/- each
+ out of which Rs. 50,000,000 ordinary shares are fully paid and issued as follows:
+
+ No. of Shares Issued Issued for/Against Rs.
+ 5,000,000 Cash 50,000,000
+ - Bonus Issue -
+ 5,000,000 50,000,000
+
+ (a) Pattern of Shareholding of the Shares held by the Shareholders as of Effective Date is as follows:
+
+ No. of Shares %
+ 1. LSE Financial Services Limited 4,999,993 100%
+ 2. Khalid Waheed 1 0%
+ 3. Muhammad Iqbal 1 0%
+ 4. Habib Ur Rehman Gilani 1 0%
+ 5. Maleeha Humayun Bangash 1 0%
+ 6. Imran Amjad Khan 1 0%
+ 7. Asif Baig Mirza 1 0%
+ 8. Muzaffar Ahmad Virk 1 0%
+ 5,000,000
+
+
+
+98 Annual Report 2022
+----
+Scheme of Demerger
+(b) The total number of shareholders of LPL, as of the Effective Date is 8. LSEFSL owns 100% shares of LPL. However, the
+ rest of the directors hold one share each being the nominees of LSEFSL.
+
+(c) The Share Capital of the LPL will not be changed for Ordinary Shares under the Scheme as described in Article-3 (IV).
+ However, the pattern of shareholding can be changed till the Sanction Date.
+
+(d) The Board of Directors of the Company (LPL) before the Scheme is as follows:
+
+ Name of Director Position
+ 1. Mr. Habib Ur Rehman Gilani Chairman / Director
+ 2. Mr. Asif Baig Mirza Non-Executive Director
+ 3. Mr. Khalid Waheed Non-Executive Director
+ 4. Mr. Kashif Shabbir Independent Director
+ 5. Ms. Maleeha Humayun Bangash Independent Director
+ 6. Mr. Aftab Ahmad Chaudhry Non-Executive Director
+ 7. Mr. Imran Amjad Khan Chief Executive Officer / Executive Director
+
+(e) The Board of Directors of the Company (LPL) after the Scheme shall be nominated by LSEFSL (immediately on Sanction
+ Date before LSEFSL becomes the subsidiary of LPL) duly complying with the limitation prescribed under the Companies
+ Act, 2017.
+
+Impact of the Scheme:-
+
+(f) LPL shall become an associated company of LSE Ventures Limited (LVL). LVL shall hold 30% shares of LPL and
+ remaining 70% shares will be held by the shareholders of LSEFSL (and by the shareholders of DATM) at the outset of
+ Scheme.
+(g) The directors of LPL shall hold at-least one share each being the nominee directors of LVL.
+(h) After the de-merger under the Scheme, authorized share capital and issued share capital of LPL shall be the following:
+
+Authorized Capital - Rs. 1,500,000,000 divided into 150,000,000 ordinary shares of Rs.10/- each
+Issued, Subscribed and Paid-up Capital - Rs. 900,907,320 divided into 90,090,732 ordinary shares of Rs. 10/- each
+
+(i) The Property (land & building), equipment, investment property of LSEFSL shall be transferred to LPL from LSEFSL
+ (as defined in Schedule – 1). Corresponding, revaluation surplus on fixed assets shall also be transferred to LPL from
+ LSEFSL. The Undertaking and Business of DATM shall be transferred to LPL as per Schedule – 6.
+
+(j) The shares issued to LSEFSL by LPL shall stand cancelled and new shares shall be issued to LVL and to the shareholders
+ of LSEFSL and to the shareholders of DATM under the Scheme.
+
+No. of Shares after Implementation of the Scheme 90,090,732
+
+Shares to be held by:
+LSE Ventures Limited 26,952,897
+Shareholders of DATM 247,740
+Shareholders of LSEFSL 62,890,094
+
+(k) Neither goodwill nor capital reserves are arisen for LPL under the Scheme (except as mentioned in Article – 4).
+
+(l) After the Scheme, LPL shall operate as a public listed entity.
+
+ Financial Services Limited 99
+----
+Scheme of Demerger
+ III. LSE VENTURES LIMITED
+
+ The authorized share capital of the Company is Rs. 400,000,000 divided into 40,000,000 ordinary shares of Rs. 10/- each
+ out of which Rs. 10,000,000 ordinary shares are fully paid and issued as follows:
+
+ No. of Shares Issued Issued for/Against Rs.
+ 1,000,000 Cash 10,000,000
+ - Bonus Issue -
+ 1,000,000 10,000,000
+
+ (a) Pattern of Shareholding of the Shares held by the Shareholders as of Effective Date is as follows:
+
+ No. of Shares %
+ 1. LSE Financial Services Limited 999,992 100%
+ 2. Shahnawaz Mahmood 1 0%
+ 3. Ammar Ul Haq 1 0%
+ 4. Ghulam Mustafa 1 0%
+ 5. Inam Ullah 1 0%
+ 6. Muhammad Sajjad Hyder 1 0%
+ 7. Muhammad Usman 1 0%
+ 8. Amir Zia 1 0%
+ 1,000,000
+
+ (b) The total number of shareholders of LVL, as of the Effective Date is 08. LSEFSL owns 100% shares of LVL. However, the
+ directors hold one share each being the nominees of LSEFSL.
+
+ (c) The Share Capital of the LVL will not be changed for Ordinary Shares under the Scheme as described in Article-3 (IV).
+ However, the pattern of shareholding can be changed till the Sanction Date.
+
+ (d) The Board of Directors of the Company (LVL) before the Scheme is as follows:
+
+ Name of Director Position
+ 1. Mr. Muhammad Iqbal Chairman / Non-Executive Director
+ 2. Mr. Ammar Ul Haq Non-Executive Director
+ 3. M/s Minahil Ali Independent Director
+ 4. Mr. Shahnawaz Mahmood Non-Executive Director
+ 5. Mr. Tabassum Munir Independent Director
+ 6. Mr. Amir Zia Non-Executive Director
+ 7. Aftab Ahmad Chaudhry Chief Executive Officer / Executive Director
+
+
+
+
+100 Annual Report 2022
+----
+Scheme of Demerger
+ (m) Neither goodwill nor capital reserves shall arise for LVL under the Scheme (except as mentioned in Article – 4).
+
+ (n) The shares issued to LSEFSL by LVL shall stand cancelled.
+
+ (m) LVL shall operate as a publicly listed company only.
+
+ IV. DATA TEXTILES LIMITED
+
+ The authorized share capital of the Company is Rs. 120,000,000 divided into 12,000,000 of ordinary shares of Rs. 10 each out
+ of which 9,909,616 ordinary shares are fully paid and issued as follows:
+
+ No. of Shares Issued Issued for/Against Rs.
+ 9,909,616 Cash 99,096,160
+ - Consideration other than Cash -
+ - Bonus Shares -
+ 9,909,616 99,096,160
+
+ (a) The Pattern of Shareholding of the Shares held by the Shareholders as of Effective Date is as follows:
+
+ Shareholders No of Shares % Held
+ Sponsors 6,575,416 66.36%
+ NBP (Trustee) NI(U)T Fund 618,595 6.24%
+ Public & Others 2,715,605 27.40%
+ Total 9,909,616 100.00%
+
+ Note: Some share transfer requests have been pending at the end of the Company/Share Registrar, which shall be subject to
+ transfer upon the removal of suspension of the Company under PSX Rulebook.
+
+ (b) The total number of shareholders of DATM, as of the Effective Date is 897.
+
+ (c) The Share Capital of the Company (DATM) will not be changed for Ordinary Shares under the Scheme as described in
+ Article-3 (IV). However, any other class of shares can be issued, redeemed, or converted, if provided in the Memorandum
+ and Articles of Association and conversion ratio will be adjusted according to SWAP ratio determined under the Scheme
+ if conversion takes place after the Sanction Date. However, SWAP ratio will not be changed if conversion occurs before
+ the Sanction Date. Moreover, pattern of shareholding can be changed till the Sanction Date.
+
+ (d) As of now, no Board of Directors of the Company (DATM) exists due to the appointment of an Official Liquidator by the
+ Honorable Lahore High Court. The functions and the role of the Board of the Company are performed by the Official
+ Liquidator.
+
+ Impact of the Scheme:-
+
+ (e) On the completion of merger / amalgamation and after the issuance of shares of LPL and LVL to the registered members
+ of DATM, DATM will be dissolved by the order of the Honorable Lahore High Court, without winding up.
+
+
+
+
+102 Annual Report 2022
+----
+Pattern of Shareholdings
+
+
+
+ from to No. of Shareholders No. of Shares
+
+
+ 1 500 27 1,300
+ 501 1,000 6 5,928
+ 1,001 5,000 7 14,355
+ 5,001 100,000 7 227,583
+ 100,001 300,000 8 1,634,758
+ 300,001 500,000 83 29,863,164
+ 500,001 800,000 85 46,118,906
+ 800,001 1,000,000 27 22,932,337
+ 1,000,001 1,500,000 6 7,090,788
+ 1,500,001 3,000,000 3 8,207,489
+ 9,000,001 10,000,000 1 10,000,000
+ 20,000,001 30,000,000 1 20,178,780
+ 30,000,001 40,000,000 1 33,322,492
+
+
+ *Based on no. of CDC accounts 262 179,597,880
+
+ 
+
+ Modaraba Al-Mali 46,695,467
+ Humera Muhammad Iqbal 20,178,780
+ Iqbal Usman 2,207,489
+ Acme Mills (Private) Limited 3,000,000
+ Icon Management Limited 3,000,000
+ Joint Stock Companies 85,763,087
+ Individuals 18,751,908
+ Executives 2
+ Directors, Spouse and Dependent Children 1,147
+ 179,597,880
+ *Based on no. of CDC accounts and transfers received.
+
+
+
+
+124 Annual Report 2022

@@ -1,0 +1,530 @@
+Label: N07-025
+Company: Hum Network Limited
+Report year (YEAR): 2071
+
+Annual Report 2021
+ Six Years At A Glance
+ Key Financial Data
+ OPERATING DATA
+ 2016 2017 2018 2019 2020 2021
+ Revenue-Net 3,042,824,460 4,643,648,317 4,609,478,886 3,979,009,138 3,679,468,088 4,327,326,066
+ Cost of production (2,313,660,029) (2,660,283,288) (2,853,147,800) (3,495,240,846) (2,756,142,547) (2,614,343,566)
+ Transmission Cost (86,465,867) (86,925,178) (177,878,025) (193,223,194) (139,069,102) (90,436,188)
+ Gross profit 1,542,698,564 1,887,439,851 1,578,453,061 290,635,098 784,256,439 1,622,546,312
+ PROFIT AFTER TAXATION
+ (Loss/Profit before taxation 773,237,201 1,095,402,036 812,155.067 (454,725,557) (136,120,065) 1,107,143,492
+ Taxation (236,301,365) (80,019,958) (82,661,579) (81,157,536) 22,881,574 (92,746,807)
+ Profit after taxation 536,935,926 1,015,382,978 729,493,488 (535,883,093) (113,238,491) 1,014,396,685
+ Financial Ratios
+ 2016 2017 2018 2019 2020 2021
+ Current Ratios 1.80 5.07 4.68 2.25 2.85 3.40
+ Quick ratio 1.80 5.06 4.65 2.24 2.83 3.38
+ Debt Equity Ratio 0.26 0.01 0.31 0.53 0.44 0.18
+ Cash flow per share- Rs. 0.01 0.40 0.18 0.16 0.15 0.38
+ Return on equity % 26.29 33.20 19.75 (16.97) (3.71) 24.96
+ Share Price per share Rs 10.28 11.74 8.09 3.17 12.55 8.02
+ Break-up value per share Rs. 2.16 3.24 3.91 3.34 3.23 4.30
+ Gross Profit/ (Loss) to Sales % 39.13 40.65 34.24 7.30 21.31 37.50
+ Cost of Production To Sales- % 58.68 57.48 61.00 87.84 74.91 60.41
+ Administrative Expenses to Sales % 11.04 12.02 11.50 12.54 12.91 15.33
+ Net profit / (Loss) to Sales % 13.62 21.87 15.83 (13.47) (3.08) 23.44
+ Interest Cover number of times 21.25 58.30 28.38 (2.27) 0.43 12.03
+ Debtors Tumover (number of days) 117 127 138 161 173 155
+ Price eaming ratio 18.09 10.93 10.48 (6.59) (104.73) 7.47
+ Turn Over to Total Asset Ratio 1.24 1.33 0.86 0.71 0.77 0.82
+ Earnings/(Loss) per share Rs. 0.57 1.07 0.77 (0.57) (0.12) 1.07
+ HUM NETWORK LIMITED
+ 20
+----
+Annual Report 2021
+ UNCONSOLIDATED STATEMENT OF FINANCIAL POSITION
+ AS AT JUNE 30, 2021
+ 2021 2020
+ Note Rupees
+ ASSETS
+ NON-CURRENT. ASSETS
+ Property, plant and equipment 4 1,263,816,621 1,365,363,429
+ Intangible assets 5 20,007,542 32,107,487
+ Long term investments 6 188,898,481 328,898,481
+ Long term deposits and prepayments 7 31,120,555 27,917,160
+ Television program costs 8 352,064,012 360,737,951
+ Deferred tax asset 9 121,432,046 144,885,503
+ 1,977,339,257 2,259,910,011
+ CURRENT ASSETS
+ Inventories 16,660,901 16,984,145
+ Current portion of television program costs 8 100,385,799 105,385,799
+ Trade debts 10 1,956,785,375 1,716,753,677
+ Short term investments 11 502,415,157 241.505,092
+ Advances 12 129,006,777 90,637,954
+ Trade deposits and short-term prepayments 13 21,102,013 19,119,741
+ Other receivables 14 144,616,512 129,893,353
+ Taxation - net 211,788,308 182,756,633
+ Cash and bank balances 15 355,827,585 141,629,483
+ 3,438,588,427 2,644,665,877
+ Non-current asset held for sale 16 16,507,087
+ TOTAL ASSETS 5,415,927,684 4,921,082,975
+ EQUITY AND LIABILITIES
+ SHARE CAPITAL AND RESERVES
+ Authorised capital
+ 1,500,000,000 (2020: 1,500,000,000) Ordinary shares of Re.1- each 1,500,000,000 1,500,000,000
+ Issued, subscribed and paid-up capital 17 945,000,000 945,000,000
+ Unappropriated profit 3,118,470,793 2,104,074,108
+ 4,063,470,793 3,049,074,108
+ NON-CURRENT LIABILITIES
+ Long term lease llabilities 18 92,051,392 103,701,273
+ Long term financing 19 248,521,449 837,839,369
+ Deferred Income - Government grant 20 560,658
+ 341,133,499 941,540,642
+ CURRENT LIABILITIES
+ Trade and other payables 21 581,944,377 492,872,413
+ Advance from customers 28,593,206 13,629,128
+ Accrued mark-up 8,092,693 2,860,434
+ Short term borrowings 22 189,067.264
+ Unclaimed dividend 5,948,490 5,948,490
+ Unpaid dividend 205,159 205,159
+ Current portion of deferred income Government grant 20 4,495,607
+ Current portion of long term lease liabilities 18 29,564,860 29,573.737
+ Current portion of long term financing 19 352,479,000 196,311,600
+ 1,011,323,392 930,468,225
+ CONTINGENCIES AND COMMITMENTS 23
+ TOTAL EQUITY AND LIABILITIES 5,415,927,684 4,921,082,975
+ The annexed notes from 1 to 41 form an integral part of these unconsolidated financial statements,
+ DURAID QURESHI MAZHAR-UL-HAQ SIDDIQUI MUHAMMAD ABBAS HUSSAIN
+ Chief Executive Chairman Chief Financial Officer
+ HUM NETWORK LIMITED
+ 56
+----
+Annual Report 2021
+ UNCONSOLIDATED STATEMENT OF PROFIT OR LOSS
+ FOR THE YEAR ENDED JUNE 30, 2021
+ 2021 2020
+ Note Rupees
+ Revenue 24 4,327,326,066 3,679,468,088
+ Cost of production 25 (2,614,343,566) (2,756,142,547)
+ Transmission cost (90,436,188) (139,069,102)
+ (2,704,779,754) (2,895,211,649)
+ Gross profit 1,622,546,312 784,256,439
+ Distribution costs 26 (235,410,544) (279,841.775)
+ Administrative expenses 27 (663,205,199) (475,129,826)
+ Other income 28 160,572,097 173,651,157
+ Gain on sale of non-current asset held for sale 16 476,832,913
+ Other expenses 29 (153,826,920) (97,605,189)
+ Operating profit 1,207,508,659 105,330,806
+ Finance costs 30 (100,365,167) (241,450,871)
+ Profit / (loss) before taxation 1,107,143,492 (136,120.065)
+ Taxation 31 (92,746,807) 22,881,574
+ Profit 1 (loss) for the year 1,014,396,685 (113,238,491)
+ Earnings / (loss) per share = basic and diluted (Rupee) 32 1.07 (0.12)
+ The annexed notes from 1 to 41 form an integral part of these unconsolidated financial statements.
+ DURAID QURESHI MAZHAR-UL-HAQ SIDDIQUI MUHAMMAD ABBAS HUSSAIN
+ Chief Executive Chairman Chief Financial Officer
+ HUM NETWORK LIMITED
+ 57
+----
+Annual Report 2021
+ 3.25 Foreign currency transactions and translations
+ Foreign currency transactions are translated into Pakistani Rupees using the exchange rates ruling at the dates of the
+ transactions. Monetary assets and liabilities in foreign currencies are translated into Pakistani Rupees using the exchange
+ rate at the statement of financial position date. Non-monetary assets and liabilities are translated using exchange rate that
+ existed when the values were determined. Foreign exchange gains and losses resulting from the settlement of such
+ transactions and from the translations at the year-end exchange rates of monetary assets and liabilities denominated in
+ foreign currencies are taken to unconsolidated statement of profit or loss currently.
+ 3.26 Borrowing costs
+ Borrowing costs that are directly attributable to the acquisition and construction of assets and incurred during the period in
+ connection with the activities necessary to prepare the asset for its intended use are capitalized as a part of the cost of
+ related asset.
+ All other borrowing costs are recognised as an expense in the period in which they are incurred.
+ 3.27 Dividend and appropriation to reserves
+ Dividend and appropriation to reserves are recognized in the financial statements in the period in which these are
+ approved.
+ 3.28 Contingencies
+ Contingencies are disclosed when the Company has a possible obligation that arises from past events and whose
+ existence will be confirmed only by the occurrence or non-occurrence of one or more uncertain future events not wholly
+ within the control of the entity or a present obligation that arises from past events but is not recognised because it is not
+ probable that an outflow of resources embodying economic benefits will be required to settle the obligation or the amount
+ of the obligation cannot be measured with sufficient reliability.
+ 3.29 Earnings per share
+ The Company presents basic and diluted earnings per share (EPS) data for its ordinary shares. EPS is calculated by
+ dividing the profit or loss attributable to ordinary shareholders of the Company by the weighted average number of
+ ordinary shares outstanding during the period.
+ 3.30 Functional and presentation currency
+ These financial statements are presented in Pakistani Rupees, which is the Company's functional and presentation
+ 3.31 Segment Reporting
+ Segement reporting is based on the reporting operating (business) segments of the Company. An operating segment is a
+ component of the Company that engages in bussiness activities from which it may ear revenue and incur expenses. An
+ operating segment's operating results are reviewed regularly by the senior management of the Company to make
+ decisions about resources to be allocated to the segment and assess its performance, and for which discrete financial
+ information is available.
+ Note June 30, June 30,
+ 4 PROPERTY, PLANT AND EQUIPMENT 2021 2020
+ Rupees
+ Operating fixed assets 4.1 1,067,367,531 1,219,674,736
+ Right of use assets 4.5 109,028,621 129,754,816
+ Capital work-in-progress 4.6 87,420,469 15,933,877
+ 1,263,816,621 1,365,363,429
+ HUM NETWORK LIMITED
+ 72
+----
+Annual Report 2021
+ 2021 2020
+ Note Rupees
+ 8 TELEVISION PROGRAM COSTS
+ Unreleased / released less amortisation 430,167,561 427.380,500
+ In production 22,282,250 38,743,250
+ 452,449,811 466,123,750
+ Less: Current portion (100,385,799) (105,385,799)
+ 352,064,012 360,737,951
+ 9 DEFERRED TAX ASSET
+ Taxable temporary differences arising in respect of:
+ Unrealised loss on short term investments net (14,003,897)
+ Deductible temporary differences arising in respect of:
+ Unused tax credits on subscription income 89,558,636
+ Provisions 98,532,348 46,431,207
+ Unrealised loss on short term investments net 1,388,007
+ Long term lease liabilities - net 3,512,963 830,469
+ Accelarated tax depreciation and amortisation 33,390,632 6,677,184
+ 135,435,943 144,885.503
+ 121,432,046 144,885,503
+ 10 TRADE DEBTS - unsecured
+ Considered good 10.4 & 10.5 2,017,639,207 1,763,780,589
+ Less: Allowance for ECL 10.1 (60,853,832) (47,026,912)
+ 1,956,785,375 1,716,753,677
+ 10.1 Allowance for ECL
+ Balance at the beginning of the year 47,026,912 47,026,912
+ Provision recognised during the year 13,826,920
+ Balance at the end of the year 60,853,832 47,026,912
+ 10.2 Particulars of receivable from foreign jurisdictions:
+ United Arab Emirates 75,895,667 94,599,792
+ United Kingdom 87,464,218 100,932,674
+ United States of America 133,164,533 97,452,537
+ 296,524,418 292,985,003
+ These receivables are on contract basis and there are no defaulting parties as of June 30, 2021 and June 30, 2020:
+ 2021 2020
+ Note Rupees
+ 10.3 Include amount receivable from the following related parties:
+ HUM TV Inc. 73,597,309 73,370,300
+ HUM Network UK Limited 87,464,218 100,932,674
+ 161,061,527 174,302,974
+ 10.4 The aging of trade debts from other than related parties is as follows:
+ Neither past due nor impaired 1,422,280,594 900,247,483
+ Past due but not impaired
+ 01 to 30 days 208,088,877 351,056,402
+ 311 to 60 days 164,747,058 279,454,564
+ Over 60 days 61,461,151 53,719,166
+ 1.856,577,680 1,584.477,615
+ 10.5 The aging of trade debts from related parties is as follows:
+ Neither past due nor impaired
+ Past due but not impaired
+ - 01 to 30 days
+ 31 to 60 days
+ Over 60 days 161,061,527 174.302,974
+ 10.6 161,061,527 174,302.974
+ HUM NETWORK LIMITED
+ 78
+----
+Annual Report 2021
+ 2021 2020
+ Note Rupees
+ 22 SHORT TERM BORROWINGS - secured
+ Short-term running finance- conventional banks 22.1 189,067.264
+ 22.1 The Company has short-term running finance facilities from various conventional banks amounting lo Rs. 425,000,000 (June
+ 2020: Rs. 425,000,000) which remained unutilised at year end (June 2020: Rs. 235,932,736). These facilities carrying markup
+ ranging from 1 month to 3 month KIBOR + 0.75% to 1%. (June 2020: 1 month to 3 month KIBOR + 0.75% to 1%). These
+ facilities are secured by way of pari passu charge and first hypothecation charge on all current assets of the Company.
+ 22.2 The Company has local bill discounting facilities amounting to Rs. 175,000,000 (June 2020: Rs. 175,000,000) which remain
+ unutilized at the year end. These facilities carrying mark-up rates ranging from 3 months KIBOR + 0.9% to 1% (June 2020: 3
+ months KIBOR - 0.9% to 1%). These facilities secured by way of pari passu charge and first hypothecation charge on all
+ current assets of the Company.
+ 22.3 The Company has facility against letters of credit aggregating to Rs. 50,000,000 (June 2020: Rs. 50,000,000) which remain
+ unutilized at the year end. These facilities secured by way of lien over import documents.
+ 23 CONTINGENCIES AND COMMITMENTS
+ 23.1 Contingencies
+ For the tax year 2013, the Additional Commissioner Inland Revenue (ACIR) passed an order under section 122(1) of the Income Tax
+ Ordinance, 2001 wherein certain disallowances / addbacks were made to the taxable income of the Company. The Company filed
+ an appeal before the Commissioner Inland Revenue (Appeals) against the aforesaid order who decided the case against the Company.
+ The Company challenged the aforesaid order of the CIR (A) before the Appellate Tribunal Inland Revenue (ATIR). Pursuant to the
+ above appeal, the ATIRI has now passed an appellate order whereby the order passed by the ACIR has been remanded back on the
+ ground that proper opportunity of being heard was not provided to the company. No notice has yet been issued for fresh proceedings.
+ The tax authorities passed an order under section 122 (5A) of the Income Tax Ordinance, 2001 for the tax year 2014 whereby
+ a lax demand of Rs. 168,166,692 was created. The Company has filed appeal before the Commissioner Inland Revenue
+ (Appeals) (CIR (A)) in respect of the aforesaid order, which is pending adjudication.
+ Furthermore, the Company has obtained stay from recovery of tax in respect oft the above tax demand from the Sindh High
+ Court (the Court). till the decision of appeal. The management, based on the legal and tax advice, is confident that the ultimate
+ outcome will be in favor of the Company and accordingly, no provision has been made in this respect in these financial
+ statements.
+ 23.1.1 For tax related matters, refer note 31 to these unconsolidated financial statements.
+ 23.2 Commitments
+ 23.2.1 Purchase of television programs commitments with M.D Production (Private) Limited a related party as at June 30, 2021
+ amounted to Rs. 175,514,000 (June 30 2020: Rs. 155,579,500). Commitment for purchase of television programs with other
+ than related parties as at June 30, 2021 amounted to Rs. 71,736,000 (June 30, 2020: Rs. 84,222.500).
+ HUM NETWORK LIMITED
+ 83
+----
+Annual Report 2021
+ 35 TRANSACTIONS WITH RELATED PARTIES
+ Retated parties of the Company comprise subsidiaries. associaled companes, retirement funds, directors and key management personnel. Details ol transactiors with related
+ parties during the poriod, other than those which have been. disclosed elsmahere in these financial stalements are BS follows
+ 2021 2020
+ Relationship Nature of transactions Rupees
+ Subsidiaries Expenses paid on bchalf of tho Company 23,426,727 26.402.224
+ Expenses paid on behalf of the subsidiary 5.478.982 7.127,514
+ Payment reccived ont benall of subsidiary 45,212.355 27,923.25D
+ Payment received cn benat ofine Company 15,045,173 2.245,612
+ Maragement fee 4,782,000 4.810.500
+ Payment made during the year 3,618,408 146,709,246
+ Prolessional or promational services acqured 3,335,000 54,527,947
+ Subscription income 47.474,620 46,985,174
+ Purchases of goods 3.618,408 6,709,345
+ Associated Companies Purcheses of television programs rights 1,263,466,397 1.142964.102
+ Expenses paid on benalf of the associate 22,443,060 18,238,705
+ Payment made during the nerod 1,321,362,543 1.337.379.268
+ Others Contribution to the provident fund 33,702.061 36.523,999
+ A transactions with related parties are entered into at agreed terms duy approved by the Board of Drectors of the Company, The autstanding receivable and payable balances ol
+ the related parties are disclosed inthar respective notes tot these unconsolidated fnancials statemants
+ 35.1 Following are the related perties with whom the Company had entered into transactions orl have arrangement/ agreement in place:
+ Aggregate %
+ S.No. Company Name Basis of association of
+ sharcholding
+ Skvline Publications (Private)Limited Subsidiary 100%
+ HUM TVI Inc. Subsidiary 100%
+ HUMI Network FZ LLC Subsidiary 100%
+ HUM Network UK Limited Subsidiary 100%
+ HUMI Mart (Private) Limitad Subsidiary 70%
+ MD Productions (Privetel Limited Associated company (36.1.1)
+ Momina & Duraid Films (Privatel Limited Associoted company (36.1.1)
+ Momina and Duraid Foundation Associated company (36.1.1)
+ HUMNetwork Limited- Employees' Provident Fund Retirement Fund
+ Ms. Sultana Siddiqui Director 0.02%
+ Mr Mazhar ull Hag Siddiqui Director
+ Mr. Duraid Qureshi Director 24.30%
+ Mr. Shunaid Qureshi Director 5.38%
+ Mrs. Mahtab Akbar Rashdi Director
+ LiGen (R) Asif Yasin Malik Director
+ Mr Muhammod Ayub Younus Adhi Director
+ Mr. Schal Ansar Director
+ Ms. Nabigha Nassser Mascod Director
+ 19 Mr. Muhammod Abbas Hussain Key management Personnel
+ 20 Mr. Mohsin Naeem Key management Personnel
+ 35.1.1 These entites are associated companies undertakings of the Company under Companies Act, 2017.
+ 35.2 Subsidiaries incorporated outside Pakistan:
+ Namo Country of Incorporation
+ HUM TV, Inc, United States of America
+ HUM Network FZ LLC United Arab Emirates
+ HUM Network UK Limiled United Kingdom
+ 35.3 None of the key management personnel had any arrangements with the Company othert than the employment contract.
+ HUM NETWORK LIMITED
+ 88
+----
+Annual Report 2021
+ CONSOLIDATED STATEMENT OF FINANCIAL POSITION
+ AS AT JUNE 30, 2021 2021 2020
+ Note Rupees
+ ASSETS
+ NON-CURRENT ASSETS
+ Property, plant and equipment 4 1,272,025,049 1,399,715,699
+ intangible assets 5 74,994,373 110,838,386
+ Long term investments 6 73,387,086
+ Long term deposits 7 31,443,434 45,865,076
+ Television program costs 8 352,064,012 360,737,951
+ Deferred tax asset 9 134,673,585 161,689,721
+ 1,865,200,453 2,152,233,919
+ CURRENT ASSETS
+ Inventories 16,660,901 44,130,860
+ Current portion of television program costs 8 100,385,799 105,385,799
+ Trade debts 10 2,231,476,846 2,089,810,853
+ Short term investments 11 502,415,157 241,505,092
+ Advances 12 129,283,397 106,122,200
+ Trade deposits and short-term prepayments 13 23,582,975 23,663.213
+ Other receivables 14 111,845,411 110,529,571
+ Taxation = net 210,879,875 180,574,832
+ Cash and bank balances 15 437,693,527 268,697,823
+ 3,764,223,888 3,170,420,243
+ Non-current asset held for sale 16 16,507,087
+ TOTAL ASSETS 5,629,424,341 5,339,161,249
+ EQUITY AND LIABILITIES
+ SHARE CAPITAL AND RESERVES
+ Authorised capital
+ 1,500,000,000 (2020: 1,500,000,000) Ordinary shares of Re.1/- each 1,500,000,000 1,500.000,000
+ Issued, subscribed and paid-up capital 17 945,000,000 945,000,000
+ Revenue Reserves 3,098,190,358 2,096,403,506
+ Attributable to owners of the Holding Company 4,043,190,358 3,041,403.506
+ Non-controlling interest (32,505,864) 1,064,284
+ 4,010,684,494 3,042,467,790
+ NON-CURRENT LIABILITIES
+ Long term lease liabilities 18 92,051,392 104,833,723
+ Long term financing 19 269,229,311 B37.839,369
+ Deferred income Government grant 20 560,658
+ Staff retirement benefits 33,255,893 28.453, 198
+ 395,097,254 971.126,290
+ CURRENT LIABILITIES
+ Trade and other payables 21 683,186,088 657,637,341
+ Advance from customers 136,766,203 238,044,221
+ Accrued mark-up 9,907,299 3,210,149
+ Short term borrowings 22 189,067,264
+ Unclaimed dividend 5,948,490 5.948,490
+ Unpaid dividend 205,159 205,159
+ Current portion of deferred income Goverment grant 20 4,495,607
+ Current portion of long term lease liabilities 18 29,564,860 35,142,945
+ Current portion of long term financing 19 353,568,887 196.311.600
+ 1,223,642,593 1,325,567,169
+ CONTINGENCIES AND COMMITMENTS 23
+ TOTAL EQUITY AND LIABILITIES 5,629,424,341 5.339.161,249
+ The annexed notes from 1 to 41 form an integral part of these consolidated financial statements.
+ DURAID QURESHI MAZHAR-UL-HAQ SIDDIQUI MUHAMMAD ABBAS HUSSAIN
+ Chief Executive Chairman Chief Financial Officer
+ HUM NETWORK LIMITED
+ 99
+----
+Annual Report 2021
+ 19.3 Represents foreign currency loan amounting to £100,000 obtained by the Group from Barclays Bank UK PLC at the rate of
+ 2.5% per annum. The loan is repayable in 60 equal installments commencing after a grace period of 13 months from the
+ date of disbursement During the first 12 months, the UK government will pay interest due on this loan as Business
+ Interruption payment. The loan is supported by the Bounce Bank Loan Scheme (BBLS) managed by the Bristish Business
+ Bank on bahif of the Secretary of State for Business Energy and Industrial Strategy.
+ 19.4 Represents long term-financing from an islamic bank obtalned during the period of Rs. 200 million under the refinance
+ scheme for payment of wages and salaries by State Bank of Pakistan (SBP). The loan carry markup rate at the rate of SBP
+ rate + 3% however, the loan have been recognised at the present value. The loan is repayable in 8 equal quarterly
+ installments commencing from January 2021 discounted at effective rate of interest. The differential markup has been
+ recognised as goverment grant which will be amortised to interest income over the period of loan. The facility is secured by
+ way of registered equitable mortgage over land and property with 30% margin.
+ 2021 2020
+ 20 Deferred Income Government grant Note Rupees
+ Opening balance
+ Received during the year 13,459,991
+ Released to the statement of profit or loss 29 (8,403,726)
+ Closing balance 20.1 5,056,265
+ Current portion (4,495,607)
+ Non-current portion 560,658
+ 20.1 Government grant has been recorded pursuant to a salary refinance scheme introduced by the State Bank of Pakistan
+ (IH&SMEFD Circular Nos. 07 &14) to provide loan to businesses at concessional rates to finance salary expense during the
+ COVID-19 outbreak. The grant has been provided to the Company as a reimbursement of average wages and salaries' bill
+ for the months of April, May and June 2020 subject to Company's undertaking that no employees have been laid off,
+ duelowing to cash flow limitations, for a period of three months between April 01, 2020 to June 30, 2020.
+ 2021 2020
+ Note Rupees
+ 21 TRADE AND OTHER PAYABLES
+ Creditors 21.1 307,877,604 415,305,683
+ Accrued liabilities 329,903,855 103,445,339
+ Payable against investment in an associate 59,704,281
+ Withholding tax payable 19,946,085 42,230,593
+ Payable to provident fund 21.2 1,371,103 1,273,701
+ Others 24,087,441 35,677,744
+ 683,186,088 657,637,341
+ 21.1 Include amount payable to following related party:
+ M.D Production (Private) Limited 1,669,008 95,940,684
+ Digitial Entertainment World (Private) Limited 45,002,945
+ 1,669,008 140,943,629
+ 21.2 Investments out of provident fund havel been made in accordance with the provisions of section 218 of the Act and the rules
+ formulated for this purpose.
+ 2021 2020
+ Note Rupees
+ 22 SHORT TERM BORROWINGS - secured
+ Short-term running finance- conventional banks 22.1 189,067,264
+ 22.1 The Holding Company has short-term running finance facilities from various conventional banks amounting to Rs.
+ 425,000,000 (June 2020: Rs. 425,000,000) which remained unutilised at year end (June 2020: Rs. 235,932,736). These
+ facilities carrying markup ranging from 1 month to 3 month KIBOR + 0.75% to 1%. (June 2020: 1 month to 3 month KIBOR
+ + 0.75% to 1%). These facilities are secured by way of pari passu charge and first hypothecation charge on all current
+ assets of the Holding Company.
+ HUM NETWORK LIMITED
+ 126
+----
+Annual Report 2021
+ 22.2 The Holding Company has local bill discounting facilities amounting to Rs. 175,000,000 (June 2020: Rs. 175,000,000) which
+ remain unutilized at the year end. These facilities carrying mark-up rates ranging from 3 months KIBOR + 0.9% to 1% (June
+ 2020: 3 months KIBOR + 0.9% to 1%). These facilities secured by way of pari passu charge and first hypothecation charge
+ on all current assets of the Holding Company.
+ 22.3 The Holding Company has facility against letters of credit aggregating to Rs. 50,000,000 (June 2020: Rs. 50,000,000) which
+ remain unutilized at the period end. These facilities secured by way of lien over import documents.
+ 23 CONTINGENCIES AND COMMITMENTS
+ 23.1 Contingencies
+ For the tax year 2013, lhe Additional Commissioner Inland Revenue (ACIR) passed an order under section 122(1) of the Income
+ Tax Ordinance, 2001 wherein certain disallowances / addbacks were made to the taxable income of the Company. The Company
+ filed an appeal before the Commissioner Inland Revenue (Appeals) against the aforesaid order who decided the case against
+ the Company: The Company challenged the aforesaid order of the CIR (A) before the Appellate Tribunal Inland Revenue (ATIR),
+ Pursuant to the above appeal, the ATIR has now passed an appellate order whereby the order passed by the ACIR has been
+ remanded back on the ground that proper opportunity of being heard was not provided to the company. No notice has yet been
+ issued for fresh proceedings.
+ The tax authorities passed an order under section 122 (5A) of the Income Tax Ordinance, 2001 for the tax year 2014
+ whereby a lax demand of Rs. 168,166,692 was created. The Halding Company has filled appeal before the Commissioner
+ Inland Revenue (Appeals) (CIR (A)) in respect of the aforesaid order, which is pending adjudication.
+ Furthermore, the Holding Company has obtained stay from recovery of tax in respect of the above tax demand from the
+ Sindh High Court (the Court), till the decision of appeal. The management, based on the legal and tax advice, is confident
+ that the ultimate outcome will be in favor of the Holding Company and accordingly, no provision has been made in this
+ respect in these consolidated financial statements.
+ 23.1.1 For tax related matters, refer note 31 to these consolidated financial statements.
+ 23.2 Commitments
+ 23.2.1 Purchase of television programs commitments with M.D Production (Private) Limited - a related party as at June 30, 2021
+ amounted to Rs. 175,514,000 (June 30 2020: Rs. 155,579,500). Commitment for purchase of television programs with other
+ than related parties as at June 30, 2021 amounted to Rs. 71,736,000 (June 30, 2020: Rs. 84,222,500).
+ 2021 2020
+ Note Rupees
+ 24 REVENUE - net
+ Advertisement revenue 4,057,299,047 3,504,290,142
+ Production revenue 67,299,884 51,495,210
+ Digital revenue 47,036,575 110,414,145
+ Subscription income 657,492,801 636,811,833
+ Film distribution revenue 715,601 40,630.585
+ Sale of goods 162,708,076 298,509.962
+ Sale of megazines 1,177,052 3,173.910
+ 24.1/24.2 4,993,729,036 4,645,325,787
+ HUM NETWORK LIMITED
+ 127
+----
+Annual Report 2021
+ 35 TRANSACTIONS WITH RELATED PARTIES
+ Reiated partios of the Group comprise associated undertaking. resirement benefits fund and key management personnel Details of transactions with related parties during the
+ vear, other than those which have been discosed elseahere in these consolidated fnancial statements are 85 follows
+ 2021 2020
+ Relationship Nature of transactions Rupees
+ Associates Purchases of television program rights 1,263,466,397 1,142,964,102
+ Expenses paid on behalf of the associate 22,443,060 18,238.705
+ Payment made during the perod 1,321,362,543 1,337.379.266
+ Others Contribution: to1 the provicent fund 33,702,061 36,523999
+ Alltransactions with related parties are entered into at agreed torms duly approved by the Board of Directors oft the Group. The outstanding receivable and payable balances ofthe
+ related partes are discosedint thei respective notes to these consolidated fnancials statements
+ 35.1 Folowang are the related partes with whom the Company had entered into vansactons or have arrangement agreement in place:
+ S.No Company Name Basis of association Aggregate % of
+ shareholding
+ MDI Productions (Private) Linted Associated company (35.1.1)
+ Momina & Duraid Flims (Private) Limited Associated company (35.1.1)
+ Momina and Curaid Foundation Associated company (35.1.3)
+ HUMNetwork Limited- Employees Provident Fund Retirement Fund
+ Ms Sultana Siddiqui Director 0.02%
+ Mr. Mazhar uth Hac Siddiqui Director
+ Mr. Durald Cureshi Drector 24.30%
+ Mr Shunaid Oureshi Director 5.38%
+ Mrs. Mahtab Akoar Rashdi Dirocior
+ LIGen (RIAsI Yasin Maik Drecior
+ Mr. Muhammad Avub Younus Adhi Director
+ 12 Mr Schall Ansar Director
+ 13 Ma Nabiana Nassser Masood Director
+ 14 Mr. Muhammad Abbas Hussain Key menagement Personnel
+ 15 Mr, Mohsin Naeom Key manngement Personnel
+ 35.1.1 These entities are associated companies rundertakings oft the Company under Corcanies Act. 2017.
+ 35.2 None afthe key management; personnel had any arrangements with the Company other man the employment contract.
+ 2021 2020
+ Note Rupees
+ 36 FINANCIAL INSTRUMENTS BY CATEGORY
+ 36.1 Financial assets as per statement of financial position
+ Financial assets at amortised cost
+ Lona torm deposits 7 31,443,434 45,865,076
+ Trade debls 10 2,231,476,846 2,089,810,853
+ Trade deposits 13 711,430 19,497,190
+ Other receivables 14 891,099 110,529,571
+ Cash and bank balancos 15 437,693,527 268.697,823
+ 2.702.216,336 2.534.400,513
+ Financial assets att fair value through profit or loes
+ Short tom investments 11 502,415,157 241.505.092
+ 36.2 Financial liabilities as per statement of financial position
+ Financial liabilities at amortised cost
+ Lona term financino 19 269,229,311 837,839,369
+ Deferred income govemment crant 20 560,658
+ Trade and other payables 21 663,240,003 615.406,748
+ Acorued maroup 9,907,299 3.210,149
+ Shoit tem borownas 22 189.067,264
+ Current portian of lona torm financina 10 353,568,887 196,311,600
+ Uncaimed dividend 5,948,490 5,948,490
+ Unpaid dividend 205,159 205,159
+ 1,302,659,807 1.847,988,779
+ HUM NETWORK LIMITED
+ 132

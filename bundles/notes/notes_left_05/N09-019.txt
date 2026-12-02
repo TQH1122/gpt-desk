@@ -1,0 +1,738 @@
+Label: N09-019
+Company: Descon Oxychem Limited
+Report year (YEAR): 2026
+
+ANNUAL REPORT 2026
+
+
+Contents
+88 Consolidated Statement of Profit or Loss
+
+89 Consolidated Statement of Comprehensive Income
+
+90 Consolidated Statement of Changes in Equity
+
+91 Consolidated Statement of Cash Flows
+
+92 Consolidated Notes to the Financial Statements
+
+133 Pattern of Shareholding
+
+136 Categories of Shareholders
+
+140 Notice of Annual General Meeting
+
+146 Form of Proxy
+
+
+
+
+ 03
+----
+DESCON OXYCHEM LIMITED
+
+ DIRECTORS' REPORT TO THE SHAREHOLDERS
+ For the year ended June 30, 2026
+
+ Economic Review:
+
+ The economy accelerated its growth momentum in FY 2026 and recorded a GDP growth of 3.70%, its strongest performance in
+ four years. Fiscal deficit narrowed and foreign exchange reserves increased. However underlying economic structure remains
+ fragile with trade deficit widened and inflation re-emerged due to significant increase in oil prices.
+
+ The global outlook weakened in early 2026 following the outbreak of conflict in the Middle East. Disruptions in energy supply
+ routes and damage to critical production facilities increased uncertainty in global energy markets, hence caused significant
+ increase in Petrochem and RLNG prices, major input cost elements to produce Hydrogen peroxide.
+
+ Business Results:
+
+ Your company's focus on Continuous Improvement enabled us to strengthen operational efficiencies, optimize costs and
+ maintain profitability despite a challenging business environment.
+
+ While geopolitical developments in the Middle East resulted in substantial increases in energy and raw material costs, they also
+ created opportunities for the Company to strengthen its market position and sustain improved pricing in the domestic market.
+
+ The manufacturing facility operated at full capacity throughout the year, except for the scheduled annual maintenance
+ shutdown. The Company successfully converted production output into cash through effective sales execution and disciplined
+ working capital management. However, profitability was impacted by intense pricing pressure during the first half of the year
+ and significantly elevated input costs during the latter half.
+
+ To support working capital requirements arising from higher input prices for the required volume, the Company utilized short-
+ term financing facilities, resulting in finance costs of PKR 65 million compared to PKR 10 million in FY2025.
+
+ The summarized financial performance is as follows:
+
+ 2026 2025 2024 %age
+ Consolidated Financial Numbers
+ Rupees in thousands 2026 vs 2025
+ Sales 5,113,970 5,998,848 5,738,033 -15%
+ Gross profit 983,261 1,778,748 1,154,113 -45%
+ Profit from operation 474,362 1,334,004 770,104 -64%
+ Finance cost (65,218) (10,031) (23,837) 550%
+ Profit before levy & taxation 455,604 1,308,996 854,256 -65%
+ Profit after tax 393,620 860,162 507,014 -54%
+ EPS 2.25 4.91 2.90
+
+ Despite a decline in sales revenue and significant reduction in margin, the Company remained profitable, reflecting the
+ resilience of its business model, operational discipline and ability to respond effectively to changing market conditions
+
+ Cash Flow Management:
+
+ During FY 2026, the Company effectively managed its liquidity requirements in a demanding business environment while
+ continuing to support its operational and strategic objectives. Increased working capital needs were met through optimized
+ utilization of running finance facilities. Management remains focused on improving operating cash flows through disciplined
+ working capital management, efficient resource allocation, and continuous operational improvements to further strengthen the
+ Company's financial position.
+
+
+
+
+ 08
+----
+ANNUAL REPORT 2026
+
+The Human Resource and Remuneration Committee met 4 times in total.
+ HRRC ATTENDANCE
+ Name of Member Meetings Attended
+ Mr. Farooq Nazir 4/4
+ Mr. Faisal Dawood 4/4
+ Mr. Muhammad Memosh Asghar Khawaja 2/2
+ Mr. Muhammad Zahir 1/2
+
+Enterprise Risk Management Committee:
+
+The Risk Management Committee was constituted to assist the Audit Committee of the Board of Directors in overseeing and
+reviewing information regarding the enterprise risk management framework, and practices employed to manage all risks
+affecting the company. The Enterprise Risk Management Committee comprises four (04) members, as follows:
+Mr. Yasir Siddique Sheikh (Executive Director) – Chairman
+Ms. Rabia Shoaib (Chief Financial Officer) – Member
+Mr. Mushfiq Hussain (Works Manager) – Member
+Mr. Ammad Ahmed Tahir (Head Shared Services) – Member
+
+Related Party Transactions
+
+The Audit Committee reviewed and recommended all the related party transactions to the Board and the Board approved them.
+All related party transactions were carried out in the normal course of business and on an arm's length basis. The company
+maintains a complete record of all the related party transactions as prescribed in the Companies (Related Party Transactions
+and Maintenance of Related Records) Regulations, 2018. The company has made a detailed disclosure of the related party
+transactions in the financial statements annexed with this annual report. Such disclosure is in line with the requirements of the
+4th Schedule of the Act and applicable International Financial Reporting Standards.
+
+Social Investment:
+
+Descon Oxychem Limited (DOL) has successfully commissioned three community drinking water facilities in underserved
+areas of Kasur, delivering reliable access to safe, clean drinking water for more than 450 households.
+
+This initiative advances DOL's CSR agenda & it directly supports UN Sustainable Development Goal6- Clean Water & Sanitation.
+
+Environment, Social, and Governance
+
+The company continued to build on its sustainability initiatives in line with the United Nations Sustainable Development Goals.
+Some of the key updates are,
+ · Completed and commissioned the 2 MW Solar project; solar energy now accounts for approximately 11% of the
+ company's power consumption
+ · Achieved EcoVadis Bronze Medal, ranking in the top 35% globally in Sustainability Rating (March 2026)
+ · Won the 15th Fire Safety Award by the National Forum for Environment & Health (NFEH)
+ · Received the Supplier Sustainability Award 2025 from Packages Group for the plastic waste recycling project
+ · Safe completion of annual Turnaround with zero TRIR
+
+During the reporting year, the company achieved a total production output of 41,083 metric tons (MT), underscoring strong
+operational discipline, consistent capacity utilization, and optimized plant throughput across all active product lines.
+
+In parallel with robust output volumes, targeted cost conservation initiatives were deployed to minimize resource intensity and
+curb operational costs, with a sharp focus on two critical cost drivers:
+
+ · Energy Conservation: Strategic process audits, variable frequency drive (VFD) retrofits, and optimized heat recovery
+ cycles lowered specific electricity and thermal energy consumption per ton of finished product.
+
+
+ 13
+----
+DESCON OXYCHEM LIMITED
+
+ UNCONSOLIDATED STATEMENT OF FINANCIAL POSITION
+ as at June 30, 2026
+
+
+ 2026 2025
+ Note ---- Rupees in Thousands ----
+
+ EQUITY AND LIABILITIES
+
+ Share Capital and Reserves
+
+ Authorized share capital
+ 300,000,000 (2025: 300,000,000) Ordinary
+ shares of Rs. 10 each 3,000,000 3,000,000
+
+ Issued, subscribed and paid up share capital 5 1,750,311 1,750,311
+ Share premium 6 3,022 3,022
+ Unappropriated profit 1,120,382 1,517,162
+
+ 2,873,715 3,270,495
+ Non Current Liabilities
+
+ Long term financing 7 42,930 66,099
+ Deferred grant 8 2,488 6,218
+ Deferred tax liability 9 102,076 131,652
+
+ 147,494 203,969
+
+ Current Liabilities
+
+ Trade and other payables 10 772,109 851,614
+ Accrued finance costs 11 22,165 990
+ Finances under mark up arrangements - secured 12 704,801 114,257
+ Current portion of non current liabilities 13 26,899 26,899
+ Dividend payable 21,201 18,966
+ Income tax payable 14 - 83,488
+
+ 1,547,175 1,096,214
+
+ Contingencies and Commitments 15 - -
+
+ Total Equity and Liabilities 4,568,384 4,570,678
+
+ The annexed notes from 1 to 48 form an integral part of these unconsolidated financial statements.
+
+
+
+
+ 34
+----
+ANNUAL REPORT 2026
+
+ 2026 2025
+7. Long Term Financing Note ---- Rupees in Thousands ----
+
+ Allied Bank Limited 7.1 72,317 99,216
+ Less: Deferred grant (5,965) (10,821)
+ 66,352 88,395
+ Less: Current portion shown under current liabilities 13 (23,422) (22,296)
+ 42,930 66,099
+
+7.1 Temporary Economic Refinance Facility (TERF)
+
+ This represents the outstanding balance of the SBP's Temporary Economic Refinance Facility (TERF) obtained from
+ Allied Bank Limited for capacity expansion of the Company's existing Hydrogen Peroxide plant. Out of the available
+ limit of Rs. 487 million, the Company had utilized Rs. 174.84 million. The recognized portion as at the reporting date is
+ net of Rs. 5.965 million (2025: Rs. 10.821 million) which is treated as deferred grant. This loan is secured against first
+ pari passu charge over all present and future fixed assets (plant and machinery) of the Company amounting to Rs. 880
+ million and ranking charge over present and future fixed assets (plant and machinery) of the Company amounting to
+ Rs. 22 million.
+
+ Terms of markup
+
+ The facility carries markup at SBP rate plus 1% per annum (2025: SBP rate plus 1% per annum) payable quarterly in
+ arrears.
+
+ Terms of repayment
+
+ Temporary Economic Refinance Facility (TERF) is repayable in twenty equal quarterly installments till May 16, 2029.
+
+ 2026 2025
+8. Deferred Grant Note ---- Rupees in Thousands ----
+
+ Deferred grant 8.1 5,965 10,821
+ Less: Current portion (3,477) (4,603)
+ 2,488 6,218
+8.1 This represents the value of benefit of below market interest rate which has been accounted for as government grant
+ under IAS 20, 'Accounting for Government Grant and Disclosure for Government Assistance'.
+
+8.2 The grant is amortized in line with the terms of long term financing. During the year, deferred grant of Rs. 4.856 million
+ (2025: Rs. 6.123 million) has been amortized and netted off against the finance cost (refer to Note 32).
+
+
+
+
+ 53
+----
+DESCON OXYCHEM LIMITED
+
+ NOTES TO AND FORMING PART OF THE UNCONSOLIDATED FINANCIAL STATEMENTS (Continued)
+
+ 12.1 Terms and conditions of borrowings
+
+ Purpose
+
+ The Company has obtained various funded and unfunded financial facilities from different banks for a total sanctioned
+ limit of Rs. 2,775 million (2025: Rs. 3,075 million) including running finance facilities amounting to Rs. 1,650 million
+ (2025: Rs. 1,650 million), to meet the working capital requirements, retirement of local and foreign LCs, discounting
+ local bills / receivables, issue guarantee and loan against trust receipts etc. The unutilized funded and non-funded
+ facilities amounted to Rs. 1,494 million (2025: Rs. 2,428 million).
+
+ Markup
+
+ Mark-up on these facilities is charged using 1 to 3 months KIBOR + spread of 0.25% to 1% (2025: 1 to 3 months
+ KIBOR + spread of 0.25% to 1%) per annum, payable on monthly / quarterly basis in arrears.
+
+ Securities
+
+ These facilities are secured by way of joint pari passu charge, ranking hypothecation charge over present and future
+ current assets of the Company, lien over import documents, trust receipts, master counter guarantee, accepted bills of
+ exchange and cash margins.
+ 2026 2025
+ 13. Current Portion of Non Current Liabilities Note ---- Rupees in Thousands ----
+
+ Long term financing 7 23,422 22,296
+ Deferred grant 8 3,477 4,603
+ 26,899 26,899
+
+ 14. Income Tax Payable / (Tax Refund Due from Government)
+ Opening balance 83,488 (127,530)
+ Add: Charge for the year 34 95,079 557,640
+ Add: Prior year adjustment 34 (9,608) (38,660)
+ 168,959 391,450
+ Less: Payment / adjustments (414,153) (307,962)
+ (Tax refund due from the Government) / Income tax payable (245,194) 83,488
+
+ 14.1 The provision for current year tax represents corporate tax at 29% (2025: 29%) and super tax at the rate of 3.5% (2025:
+ 10%) as per the Income Tax Ordinance, 2001.
+
+ 14.2 Income tax assessments are deemed finalized by the management up to the Tax Year 2025 as tax returns were filed
+ under the self assessment scheme.
+
+ 15 Contingencies and Commitments
+
+ 15.1 Contingencies
+
+ 15.1.1 The Honorable Supreme Court of Pakistan ('HSCP') in its decision dated August 13, 2020 held that Gas Infrastructure
+ Development Cess (GIDC), as initially levied through Gas Infrastructure Development Cess Act, 2011 and modified via
+ different notifications issued from time to time and thereafter re-levied through the Gas Infrastructure Development
+ Cess Ordinance, 2014, stands payable to Sui Northern Gas Pipelines Limited ('SNGPL') in twenty four (24) equal
+ monthly installments with immediate effect.
+
+
+ 56
+----
+DESCON OXYCHEM LIMITED
+
+ NOTES TO AND FORMING PART OF THE UNCONSOLIDATED FINANCIAL STATEMENTS (Continued)
+
+ 37. Liabilities Arising from Financing Activities
+ As at June 30, Non-cash Cash flows As at June 30,
+ Note
+ 2025 changes (Net) 2026
+ ---- Rupees in Thousands ----
+
+ Long term financing 7 88,395 4,856 (26,899) 66,352
+ Deferred grant 8 10,821 (4,856) - 5,965
+ Dividend payable 18,966 700,124 (697,889) 21,201
+ Finances under mark up arrangements - secured 12 114,257 - 590,544 704,801
+ Total liabilities from financing activities 232,439 700,124 (134,244) 798,319
+
+ As at June 30, Non-cash Cash flows As at June 30,
+ 2024 changes (Net) 2025
+ ---- Rupees in Thousands ----
+
+ Long term financing 7 109,171 6,123 (26,899) 88,395
+ Defered grant 8 16,944 (6,123) - 10,821
+ Dividend payable 11,243 700,124 (692,401) 18,966
+ Finances under mark up arrangements - secured 12 - - 114,257 114,257
+ Total liabilities from financing activities 137,358 700,124 (605,043) 232,439
+
+ 38. Remuneration of Chief Executive Officer, Directors and Executives
+ The aggregate amounts charged in the unconsolidated financial statements for the year as remuneration and benefits
+ paid to the chief executive officer, directors and executives of the Company are as follows:
+
+ Chief Executive Officer Non-Executive Directors Executives Total
+ 2026 2025 2026 2025 2026 2025 2026 2025
+ ---- Rupees in Thousands ----
+
+ Remuneration 31,366 25,537 - - 74,376 84,926 105,742 110,463
+ Meeting fee - - 1,760 1,313 - - 1,760 1,313
+ Contribution to provident fund 1,928 1,581 - - 4,704 4,253 6,632 5,834
+ Car allowance 1,809 1,164 - - 13,412 15,171 15,221 16,335
+ Medical facility - 578 - - - 1,821 - 2,399
+ Bonus - 1,884 - - 12,190 5,654 12,190 7,538
+ Special allowance 491 - - - 200 - 691 -
+ 35,594 30,744 1,760 1,313 104,882 111,825 142,236 143,882
+
+ Number of persons 1 1 7 7 11 19
+
+ 38.1 An Executive is defined as an employee, other than the chief executive officer and directors, whose basic salary
+ exceeds Rs. 1.2 million in a financial year.
+
+ 39. Balances and Transaction with Related Parties
+
+ Related parties comprise the holding company, associated companies due to common directorship, staff retirement
+ funds, directors and key management personnel. The Company in the normal course of business carries out
+ transactions with various related parties. The Company enters into transactions with related parties on the basis of
+ mutually agreed terms. Outstanding balances as at the reporting date are unsecured and interest free and settlement
+ occurs in cash. There have been no guarantees provided or received for any related party's receivable or payable
+ balances. Significant balances and transactions with related parties are as follows:
+
+ 70
+----
+ANNUAL REPORT 2026
+
+
+ 2026 2025
+ Transactions during the period Note ---- Rupees in Thousands ----
+
+ Revenue earned from a shariah compliant business segments 27 4,992,624 5,916,317
+ Late payments and any liquidated charges - -
+ Gain / loss or dividend earned from shariah compliant investments - -
+ Profit earned from shariah compliant bank deposits / bank balances - -
+ Exchange (loss) / gain from actual currency 31 & 33 (4,233) 14,230
+ Exchange gains earned using conventional derivative financial instruments - -
+ Profit paid on Islamic mode of financing 8,844 -
+ Interest earned on any conventional loan or advance 4,728 10,550
+ Shariah compliant miscellaneous income - -
+ Names of the Company's shariah compliant financial institutions Relationship
+ Meezan Bank Limited Short term borrowing & bank balance
+ Production Capacity Actual Production
+44. Plant Capacity and Production 2026 2025 2026 2025
+
+ Equivalent production of hydrogen Metric tonnes 21,000 21,000 20,542 21,210
+ peroxide (on 100% concentration
+ and based on 365 working days)
+
+ Production of packing material Number 1,080,000 1,080,000 959,077 974,096
+ (based on 365 working days)
+
+
+
+44.1 Production of goods relates to the sales orders received from customers and the Company produces goods to meet
+ those orders.
+
+
+
+45. Number of Employees
+ 2026 2025
+ Number Number
+ Number of employees as at June 30,
+ - Permanent 95 105
+ - Contractual 13 12
+
+ Average number of employees during the year
+ - Permanent 98 105
+ - Contractual 12 6
+
+
+
+
+ 79
+----
+DESCON OXYCHEM LIMITED
+
+ CONSOLIDATED STATEMENT OF FINANCIAL POSITION
+ as at June 30, 2026
+
+ 2026 2025
+ Note ---- Rupees in Thousands ----
+
+ EQUITY AND LIABILITIES
+
+ Share Capital and Reserves
+
+ Authorized share capital
+ 300,000,000 (2025: 300,000,000) Ordinary
+ shares of Rs. 10 each 3,000,000 3,000,000
+
+ Issued, subscribed and paid up share capital 5 1,750,311 1,750,311
+ Share premium 6 3,022 3,022
+ Unappropriated profit 1,316,394 1,622,898
+ Translation reserve (2,816) (11)
+
+ 3,066,911 3,376,220
+ Non Current Liabilities
+
+ Long term financing 7 42,930 66,099
+ Deferred grant 8 2,488 6,218
+ Deferred tax liability 9 102,076 131,652
+
+ 147,494 203,969
+
+ Current Liabilities
+
+ Trade and other payables 10 773,614 852,594
+ Accrued finance costs 11 22,165 990
+ Finances under mark up arrangements - secured 12 704,801 114,257
+ Current portion of non current liabilities 13 26,899 26,899
+ Dividend payable 21,201 18,966
+ Income tax payable 14 - 87,405
+
+ 1,548,680 1,101,111
+
+ Contingencies and Commitments 15 - -
+
+ Total Equity and Liabilities 4,763,085 4,681,300
+
+ The annexed notes from 1 to 47 form an integral part of these consolidated financial statements.
+
+
+
+
+ 86
+----
+DESCON OXYCHEM LIMITED
+
+ NOTES TO AND FORMING PART OF THE CONSOLIDATED FINANCIAL STATEMENTS (Continued)
+
+ 2026 2025
+ 7. Long Term Financing Note ---- Rupees in Thousands ----
+
+ Allied Bank Limited 7.1 72,317 99,216
+ Less: Deferred grant (5,965) (10,821)
+ 66,352 88,395
+ Less: Current portion shown under current liabilities 13 (23,422) (22,296)
+ 42,930 66,099
+
+ 7.1 Temporary Economic Refinance Facility (TERF)
+
+ This represents the outstanding balance of the SBP's Temporary Economic Refinance Facility (TERF) obtained from
+ Allied Bank Limited for capacity expansion of the Holding Company's existing Hydrogen Peroxide plant. Out of the
+ available limit of Rs. 487 million, the Holding Company had utilized Rs. 174.84 million. The recognized portion as at
+ the reporting date is exclusive of grant of Rs. 5.965 million (2025: Rs. 10.821 million). This loan is secured against
+ first pari passu charge over all present and future fixed assets (plant and machinery) of the Holding Company
+ amounting to Rs. 880 million and ranking charge over present and future fixed assets (plant and machiner y) of the
+ Holding Company amounting to Rs. 22 million.
+
+ Terms of markup
+
+ The facility carries markup at SBP rate plus 1% per annum (2025: SBP rate plus 1% per annum) payable quarterly in
+ arrears.
+
+ Terms of repayment
+
+ Temporary Economic Refinance Facility (TERF) is repayable in twenty equal quarterly installments till May 16, 2029.
+ 2026 2025
+ 8. Deferred Grant Note ---- Rupees in Thousands ----
+
+ Deferred grant 8.1 5,965 10,821
+ Less: Current portion (3,477) (4,603)
+ 2,488 6,218
+
+ 8.1 This represents the value of benefit of below market interest rate which has been accounted for as government grant
+ under IAS 20, ''Accounting for Government Grant and Disclosure for Government Assistance''.
+
+ 8.2 The grant is amortized in line with the terms of long term financing. During the year, deferred grant of Rs. 4.856 million
+ (2025: Rs. 6.123 million) has been amortized and netted off against the finance cost (refer to Note 31).
+
+ 2026 2025
+ 9. Deferred Tax Liability Note ---- Rupees in Thousands ----
+ Taxable temporary differences
+
+ Accelerated tax depreciation 132,146 149,173
+ Unrealized gain on short term investments 280 240
+ 132,426 149,413
+
+
+
+
+ 106
+----
+ANNUAL REPORT 2026
+
+
+12.1 Terms and conditions of borrowings
+
+ Purpose
+
+ The Holding Company has obtained various funded and unfunded financial facilities from different banks for a total
+ sanctioned limit of Rs. 2,775 million (2025: Rs. 3,075 million) including running finance facilities amounting to Rs.
+ 1,650 million (2025: Rs. 1,650 million), to meet the working capital requirements, retirement of local and foreign LCs,
+ discounting local bills / receivables, issue guarantee and loan against trust receipts etc. The unutilized funded and non-
+ funded facilities amounted to Rs. 1,494 million (2025: Rs. 2,428 million).
+
+ Markup
+
+ Mark-up on these facilities is charged using 1 to 3 months KIBOR + spread of 0.25% to 1% (2025: 1 to 3 months
+ KIBOR + spread of 0.25% to 1%) per annum, payable on monthly / quarterly basis in arrears.
+
+ Securities
+
+ These facilities are secured by way of joint pari passu charge, ranking hypothecation charge over present and future
+ current assets of the Holding Company, lien over import documents, trust receipts, counter guarantee of the company,
+ accepted bills of exchange and cash margins.
+ 2026 2025
+13. Current Portion of Non Current Liabilities Note ---- Rupees in Thousands ----
+ Long term financing 7 23,422 22,296
+ Deferred grant 8 3,477 4,603
+ 26,899 26,899
+
+14. Income Tax Payable / (Tax Refund Due from Government)
+ Opening balance 87,405 (125,904)
+ Add: Charge for the year 33 101,167 559,914
+ Add: Prior year adjustment 33 (9,607) (38,660)
+ 178,965 395,350
+ Less: Payment / adjustments (418,126) (307,945)
+ Income tax payable / (Tax refund due from the government) (239,161) 87,405
+
+
+14.1 The provision for current year tax represents corporate tax at 29% (2025: 29%) and super tax at the rate of 3.5% (2025:
+ 10%) as per the Income Tax Ordinance, 2001.
+
+14.2 Income tax assessments are deemed finalized by the management up to the Tax Year 2025 as tax returns were filed
+ under the self assessment scheme.
+
+15. Contingencies and Commitments
+
+15.1 Holding Company
+
+15.1.1 Contingencies
+
+ The Honorable Supreme Court of Pakistan ('HSCP') in its decision dated August 13, 2020 held that Gas Infrastructure
+ Development Cess (GIDC), as initially levied through Gas Infrastructure Development Cess Act, 2011 and modified via
+ different notifications issued from time to time and thereafter re-levied through the Gas Infrastructure Development
+ Cess Ordinance, 2014, stands payable to SNGPL in twenty four (24) equal monthly installments with immediate effect.
+
+ 109
+----
+DESCON OXYCHEM LIMITED
+
+ NOTES TO AND FORMING PART OF THE CONSOLIDATED FINANCIAL STATEMENTS (Continued)
+
+ Pursuant to the order of the HSCP, Sui Northern Gas Pipelines Limited ('SNGPL') raised a demand for the collection of
+ the GIDC arrears. The Group filed a writ petition under article 199 of the Constitution of Islamic Republic of Pakistan,
+ 1973 in the Honorable Lahore High Court ('HLHC') against the demand raised, pleading that demanding arrears of
+ GIDC are illegal, unlawful and ultra vires to the first proviso to section 8 (2) of the Gas Infrastructure Development Cess
+ Act, 2015. The writ petition was decided in favor of the Group by HLHC vide its order dated June 17, 2021. SNGPL filed
+ an intra court appeal in HLHC which was decided against SNGPL vide order of HLHC dated September 21, 2022.
+
+ The Holding Company's legal advisor is of the opinion that the judgement does not apply to arrears under the Gas
+ Infrastructure Development Cess Act, 2011 and Gas Infrastructure Development Ordinance 2014 that are, in terms of
+ first proviso of section 8 (2) of the Gas Infrastructure Development Cess Act, 2015, not to be collected. The
+ applicability of first provision of section 8 (2) is subject to the determination by High Level Committee ('Committee') of
+ SNGPL. The decision has not been made by the Committee on its applicability and the amount to be paid by the Group.
+ Accordingly, the Holding Company has not recognized the estimated provision of Rs. 55.32 million (2025: Rs. 55.32
+ million) in these consolidated financial statements. However, the Holding Company has provided guarantee of Rs.
+ 55.32 million (2025: Rs. 55.32 million) to SNGPL.
+
+ 15.1.2 In September 2025, the Holding Company filed a petition before the Honorable Lahore High Court ('HLHC') challenging
+ notifications issued by Oil and Gas Regulatory Authority ('OGRA') dated March 28, 2025, through which a
+ retrospective RLNG tariff adjustment of Rs. 119 million was imposed by Sui Northern Gas Pipelines Limited ('SNGPL')
+ and included in the Holding Company’s gas bill for the month of July 2025. Subsequently, during the pendency of
+ proceedings before the HLHC, OGRA issued fresh notifications on November 28, 2025, superseding the earlier
+ notifications, as a result of which the original petition became infructuous.
+
+ Consequently, the Holding Company challenged the notifications dated November 28, 2025 before the HLHC, which
+ admitted the petition for regular hearing and granted interim relief. The Holding Company is hopeful for a favorable
+ outcome of the case.
+
+
+ 15.2 Guarantees
+ The Group has issued guarantees to the following parties:
+ 2026 2025
+ ---- Rupees in Thousands ----
+ Against performance of contracts:
+
+ Sui Northern Gas Pipelines Limited 151,286 151,286
+ Pakistan State Oil Holding Company Limited 3,500 3,500
+ Al-Technique Corporation of Pakistan 28,407 28,407
+ 183,193 183,193
+
+ Post dated cheques issued in favor of National Tariff Commission of Pakistan, Collector of Customs and Sui Northern
+ Gas Pipelines Limited aggregate to Rs. 43.488 million (2025: Rs. 42.14 million).
+
+
+ 15.3 Commitments
+ The Group has the following commitments in respect of:
+
+ Letters of credits 337,309 293,983
+ 15.4 Subsidiary
+ There are no contingencies or commitments of Descon Oxychem FZE as at the reporting date.
+
+
+
+
+ 110
+----
+ANNUAL REPORT 2026
+
+ Names of the Group's shariah compliant financial institutions Relationship
+ Meezan Bank Limited Short term borrowing & bank balance
+43 Plant Capacity and Production Production Capacity Actual Production
+ 2026 2025 2026 2025
+
+ Equivalent production of hydrogen Metric tonnes 21,000 21,000 20,542 21,210
+ peroxide (on 100% concentration
+ and based on 365 working days)
+
+ Production of packing material Number 1,080,000 1,080,000 959,077 974,096
+ (based on 365 working days)
+43.1 Production of goods relates to the sales orders received from customers and the Group produces goods to meet those
+ orders.
+ 2026 2025
+44. Number of Employees Number Number
+ Number of employees as at June 30,
+ - Permanent 95 105
+ - Contractual 13 12
+
+ Average number of employees during the year
+ - Permanent 98 105
+ - Contractual 12 6
+
+45. Authorization of Consolidated Financial Statements
+
+ These consolidated financial statements were approved and authorized by the Board of Directors of the Holding
+ Company for issuance on 03 Sep. 2026.
+
+46. Subsequent Events
+
+ The Board of Directors of the Company has proposed a final cash dividend of Rs. 2 per share (2025: Rs. 2 per share)
+ for the year ended June 30, 2026 at their meeting held on September 03, 2026 for the approval of members at the
+ Annual General Meeting to be held on October 20, 2026. These consolidated financial statements do not include the
+ effect of these appropriations which will be accounted for in the period in which they are approved.
+
+47 General
+
+ Corresponding figures are re-arranged / reclassified, wherever necessary, to facilitate comparison. Following
+ rearrangements / reclassifications have been made in these consolidated financial statements:
+
+
+
+
+ 131
+----
+ANNUAL REPORT 2026
+
+Categories of Shareholding required under Code of
+Corporate Governance (CCG)
+As on June 30, 2026
+ No. of Shares
+Sr. No. Name Percentage
+ Held
+Associated Companies, Undertakings and Related Parties (Name Wise Detail):
+ 1 DESCON CORPORATION (PVT.) LIMITED (CDC) 10,051,697 5.7428
+ 2 DEL CHEMICALS (PRIVATE) LIMITED (CDC) 60,358,918 34.4847
+ 3 DESCON ENGINEERING LIMITED (CDC) 56,711,084 32.4006
+
+Mutual Funds (Name Wise Detail) 629,465 0.3596
+
+Directors and their Spouse and Minor Children (Name Wise Detail):
+ 1 MR. YASIR SIDDIQUE SHEIKH (CEO) 0 0.0000
+ 2 MR. TAIMUR DAWOOD (CDC) 192,560 0.1100
+ 3 MR. FAISAL DAWOOD (CDC) 116,580 0.0666
+ 4 MR. FAROOQ NAZIR (CDC) 580 0.0003
+ 5 MRS. MEHREEN DAWOOD (CDC) 580 0.0003
+ 6 MR. ASIF QADIR 580 0.0003
+ 7 MR. IMRAN ANWER 580 0.0003
+ 8 MR. MUHAMMAD MEMOSH ASGHAR KHAWAJA 580 0.0003
+ 9 MRS. HUMYRA DAWOOD W/O TAIMUR DAWOOD 69600 0.0398
+
+Executives: - -
+
+Public Sector Companies & Corporations: - -
+
+Banks, Development Finance Institutions, Non Banking Finance 2,630,500 1.5029
+Companies, Insurance Companies, Takaful, Modarabas and Pension Funds:
+
+Shareholders holding five percent or more voting intrest in the listed company (Name Wise Detail)
+
+ 1 DEL CHEMICALS (PRIVATE) LIMITED (CDC) 60,358,918 34.4847
+ 2 DESCON ENGINEERING LIMITED (CDC) 56,711,084 32.4006
+ 3 DESCON CORPORATION (PVT.) LIMITED (CDC) 10,051,697 5.7428
+
+All trades in the shares of the listed company, carried out by its Directors, Executives and their
+spouses and minor children shall also be disclosed:
+
+Sr. No. Name Sale Purchase
+ 1 MR. IMRAN ANWER - 580
+ 2 MR. MUHAMMAD MEMOSH ASGHAR KHAWAJA - 580
+
+
+
+
+ 139

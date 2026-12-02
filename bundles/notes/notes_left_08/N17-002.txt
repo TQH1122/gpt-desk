@@ -1,0 +1,640 @@
+Label: N17-002
+Company: Crescent Star Insurance Limited
+Report year (YEAR): 2025
+
+Financial Highlights
+
+The Company has reported a net profit, reflecting its continued commitment to maintaining financial
+stability while delivering value to its customers.
+
+During the period under review, the Company’s net premium decreased by 56% compared to the
+previous year, primarily due to the discontinuation of the Afghan transit business. However, the
+overall performance was significantly supported by strong investment income, which increased by
+131% year-on-year. This growth is attributable to prudent investment decisions, which have
+contributed positively to the Company’s profitability.
+
+Operational details of last three years are tabulated below. Further, key financial data for the last
+ten years is annexed.
+
+
+Financial Position at a Glance (Amount in Rs)
+ 2025 2024 2023
+
+Gross Premium 79,287,687 79,725,407 359,258,112
+
+Net Premium 97,785,688 224,369,263 277,821,497
+
+Profit Before Tax 34,273,656 94,793,053 39,741,574
+
+Profit After Tax 20,935,771 87,158,719 68,103,151
+
+Paid-up Capital 1,076,950,410 1,076,950,410 1,076,950,410
+
+Total Assets 1,638,373,959 1,522,523,739 1,588,442,027
+
+Break-up Value per Share 12.42 11.78 10.99
+
+Earnings Per Share (EPS) 0.19 0.81 0.63
+
+Future Outlook
+
+The Company intends to expand the core business and has taken steps to enter the more developing
+individual client market. The management expects to make the Investment Portfolio active for
+earnings after the expected merger of its subsidiary Crescent Star Foods (Pvt) Ltd with and into PICIC
+Insurance Limited, which is still pending before the Honorable Sindh High Court for approval of the
+SCHEME OF ARRANGEMENT, which once approved will benefit your Company in the investment
+side.
+
+Earnings per Share
+
+The EPS of the Company stands at Rs. 0.19.
+----
+CRESCENT STAR INSURANCE LIMITED
+UNCONSOLIDATED STATEMENT OF FINANCIAL POSITION
+AS AT DECEMBER 31, 2025
+
+ 2025 2024
+ Note -------------- Rupees --------------
+
+ASSETS
+
+Property and equipment 5 32,893,568 17,018,213
+Investments in subsidiaries 6 213,071,700 213,071,700
+Investments in equity securities 7 261,811,828 192,600,406
+Loans and other receivables 8 985,312,720 896,083,416
+Insurance / reinsurance receivables 9 141,120,224 173,693,950
+Deferred commission expense / acquisition cost 20 1,477,533 3,335,750
+Deferred taxation 10 - -
+Cash and bank balances 11 2,686,386 26,720,305
+Total Assets 1,638,373,959 1,522,523,740
+
+EQUITY AND LIABILITIES
+
+Capital and Reserves Attributable to the
+Company's Equityholders
+Ordinary share capital 12 1,076,950,410 1,076,950,410
+Discount on issue of right shares 13 (199,650,000) (199,650,000)
+Reserves 14 460,380,540 391,862,675
+Total Equity 1,337,680,950 1,269,163,085
+Liabilities
+Underwriting provisions
+ Outstanding claims including IBNR 51,957,318 57,702,853
+ Unearned premium reserves 13,470,304 31,968,305
+ Premium deficiency reserves 4,951,529 6,861,318
+Premium received in advance 1,870,463 3,203,907
+Other creditors and accruals 15 220,527,561 151,616,602
+Provision for taxation 16 7,915,834 2,007,670
+Total Liabilities 300,693,009 253,360,655
+Total Equity and Liabilities 1,638,373,959 1,522,523,740
+
+CONTINGENCIES AND COMMITMENTS 17
+
+The annexed notes form an integral part of these unconsolidated financial statements.
+
+
+
+
+Chief Executive/Principal Officer Director Director Director Chief Financial Officer
+----
+CRESCENT STAR INSURANCE LIMITED
+ NOTES TO THE UNCONSOLIDATED FINANCIAL STATEMENTS
+ 2025 2024
+ -------------- Rupees --------------
+6 INVESTMENTS IN SUBSIDIARIES
+ Holding% Shares Investment (At cost)
+ Crescent Star Foods (Private) Limited 71% 21,305,176 213,051,760 213,051,760
+ Crescent Star Technologies (Private) Limited 99% 997 9,970 9,970
+ Crescent Star Luxury (Private) Limited 99% 997 9,970 9,970
+ 21,307,170 213,071,700 213,071,700
+6.1 The management assessed the recoverable amount of investment in Crescent Star Foods (Private) Limited at the reporting date and
+ determined the recoverable amount based on the Value in Use methodology which exceeds the carrying value of the investment. Hence, no
+ impairment loss is required to be recognized in the financial statements as at the reporting date.
+ 2025 2024
+7 INVESTMENTS IN EQUITY SECURITIES Note -------------- Rupees --------------
+
+ Fair value through other comprehensive income - FVTOCI:
+ Listed Shares - Related Parties
+ Cost 25,681,177 9,839,752
+ Unrealized gain / (loss) on revaluation of investments 3,293,758 471,247
+ Provision for impairment - -
+ Carrying / Fair value 28,974,935 10,310,999
+ Listed Shares - Others
+ Cost 41,587,679 40,781,429
+ Unrealized gain / (loss) on revaluation of investments 48,301,917 (5,042,237)
+ Provision for impairment - -
+ Carrying / Fair value 89,889,596 35,739,192
+ 7.1 118,864,531 46,050,191
+ Mutual Funds - Others
+ Cost 132,574,237 127,592,585
+ Unrealized gain on revaluation of investment 10,373,059 18,957,630
+ Provision for impairment - -
+ Carrying / Fair value 7.2 142,947,297 146,550,215
+ 261,811,828 192,600,406
+7.1 Breakup of Investment in Listed Shares
+ 2025 2024 2025 2024 Sector and name of investee 2025 2024
+ Number of shares Market value per share companies -------------- Rupees --------------
+ Engineering
+ 472,228 84,890 7.37 6.79 Dost Steel Limited 3,480,320 576,403
+ Chemical
+ 571,500 256,241 44.61 37.99 Bawany Air Products Limited 25,494,615 9,734,596
+ Power Generation & Distribution
+ Southern Electric Power Company
+ 2,000 2,000 2.21 2.21 4,420 4,420
+ Limited
+ 3,076,057 2,071,919 14.76 5.72 Tri-Star Power Limited 45,402,600 11,851,377
+ 1,339,857 1,690,379 33.04 9.94 S.G. Power Limited 44,268,875 16,802,367
+ Textile Weaving
+ 158 158 4.50 8.58 G3 Technologies Limited 711 1,356
+ - 106,000 - 18.90 Quetta Textile Mills Limited - 2,003,400
+ Insurance
+ 200 200 12.45 8.50 Habib Insurance Company Limited 2,490 1,700
+ 117 117 10.43 5.43 Premier Insurance Limited 1,220 635
+ - 2,538,000 5.57 1.95 PICIC Insurance Limited - 4,949,100
+ 18 18 253.56 174.21 IGI Holdings Limited 4,564 3,136
+ Commercial Banks
+ 309 309 38.56 10.81 The Bank of Punjab 11,915 3,340
+ 3 3 379.38 281.30 MCB Bank Limited 1,138 844
+ Financial Services
+ 33,246.00 15,688.00 5.19 6.45 LSE Capital Limited 172,548 101,189
+ 787.00 1,040.00 24.29 15.70 LSE Financial Service Limited 19,115 16,328
+ 5,496,480 6,766,962 118,864,531 46,050,191
+----
+CRESCENT STAR INSURANCE LIMITED
+ NOTES TO THE UNCONSOLIDATED FINANCIAL STATEMENTS
+
+
+7.1.1 The investments in Dost Steels Limited amounting to Rs. 3,480,320 (2024: Rs. 576,403) and Bawany Air Products Limited amounting to Rs.
+ 25,494,615 (2024: Rs. 9,734,596) represent investments in listed shares of related parties.
+
+7.2 Mutual Funds - Others
+ 2025 2024 2025 2024 2025 2024
+ Name of funds
+ Number of Units Unit Price -------------- Rupees --------------
+ 3,820.00 3,820.00 34.69 30.67 HBL Energy Fund 132,516 117,177
+ 2,174,623.14 2,270,594.66 57.95 60.87 Pakistan Income Fund 126,009,842 138,212,686
+ 73.44 64.99 61.16 59.25 Alfalah GHP Income Multiplier 4,491 3,851
+ 77.03 68.27 105.66 108.50 Alfalah AFSIP Plan-I 8,139 7,407
+ 2.37 2.40 113.45 119.02 Alfalah GHP Sovereign Fund 269 286
+ 0.05 - 528.89 - Alfalah GHP Cash Fund 29 -
+ 49,857.74 - 104.01 - Alfalah GHP Money Market Fund 5,185,844 -
+ 177,869.21 245,268.91 10.05 10.37 NBP Islamic Saving Fund 1,787,070 2,544,027
+ 328,012.24 - 11.24 - NBP Financial Sector Income Fund 3,687,546 -
+ 56,980.32 50,877.53 107.58 111.34 Al Habib Income Fund 6,129,754 5,664,781
+ 16.63 - 108.06 104.70 Faysal Islamic Cash Fund 1,797 -
+ 8,323,870 9,356,411 142,947,297 146,550,215
+7.2.1 Total of 1,927,964 (2024: 1,927,964) units of Pakistan Income Fund are placed with State Bank of Pakistan as statutory deposit in accordance
+ with the requirement of clause (a) of sub section 2 of section 29 of the Insurance Ordinance, 2000.
+ 2025 2024
+ 8 LOANS AND OTHER RECEIVABLES Note -------------- Rupees --------------
+ (Considered good - unsecured)
+
+ Security deposits 5,127,562 5,143,438
+ Loan to employees 105,000 88,000
+ Advance to supplier 260,000 260,000
+ Accrued interest on advance against issuance of shares 8.1 330,235,136 330,235,136
+ Advance against issuance of shares 8.2 305,499,508 303,095,679
+ Advance againt vehicle 9,349,112 -
+ Receiveable from group of investors 8.3 161,511,316 211,511,066
+ Receiveable against sale of shares 8.4 105,106,028 -
+ Other receivable 8.5 68,119,058 45,750,097
+ 985,312,720 896,083,416
+8.1 This represents accrued interest on advance against issue of shares, given to Dost Steels Limited.
+ 2025 2024
+8.1.1 Movement in accrued interest on advance against issuance of shares -------------- Rupees --------------
+ Balance as at beginning of the year 330,235,136 330,235,136
+ Interest accrued - -
+ Balance as at the end of the year 330,235,136 330,235,136
+8.2 This represents advances against issue of shares given to the following parties:
+ Crescent Star Foods (Private) Limited - Subsidiary 217,447,290 216,720,805
+ Crescent Star Luxury (Private) Limited - Subsidiary 79,715,647 78,662,460
+ Crescent Star Technology (Private) Limited - Subsidiary 8,336,571 7,712,414
+ 305,499,508 303,095,679
+8.3 In prior years, the Company paid an advance to Dost Steel Limited (DSL) against the proposed issuance of shares. Subsequently, pursuant to
+ a settlement agreement between the Company, Din Corporation Limited, and DSL, the advance for the issuance of shares was assigned to a
+ group of investors and is now receivable from those investors.
+8.4 During the year, the Company entered into Negotiable Direct Market Agreements (NDMA) with six different counterparties for the sale of
+ shares of SG Power Limited (listed company) through the Negotiated Deal Market (NDM). The aggregate value of the transactions executed
+ under these agreements during the year amounted to Rs. 105.106 million. The transactions were undertaken at mutually agreed prices
+ between the respective counterparties and were reported to the exchange in accordance with the applicable regulatory framework and
+ were subsequently cleared and settled through the National Clearing and Settlement System (NCSS) in January, 2026.
+8.5 This includes an amount of Rs. 56.922 million (2024: Rs. 32.468 million) receivable from PICIC Insurance Limited. The amount was provided
+ to meet working capital requirements and carries markup at KIBOR plus 3% per annum. It is receivable on mutual consent of both parties.
+ The maximum amount outstanding during the year was Rs. 39.874 million in December (2024: Rs. 32.468 million in December).
+----
+CRESCENT STAR INSURANCE LIMITED
+ NOTES TO THE UNCONSOLIDATED FINANCIAL STATEMENTS
+
+
+ 2025 2024
+ 14 RESERVES Note -------------- Rupees --------------
+
+ Capital reserves
+ Reserve for exceptional losses 14.1 1,767,568 1,767,568
+ Surplus on remeasurement of available for sale investments 61,968,734 14,386,640
+ Revenue reserves
+ General reserve 24,497,265 24,497,265
+ Unappropriated profit 372,146,973 351,211,202
+ 460,380,540 391,862,675
+14.1 The reserve for exceptional losses was created prior to 1979 and was charged to income in accordance with the provisions of the repealed
+ Income Tax Act, 1922 and has been so retained to date.
+
+ 15 OTHER CREDITORS AND ACCRUALS
+
+ Federal insurance fees 5,747,251 5,011,527
+ Excise duty - net of sales tax 75,081,954 67,672,268
+ Contribution payable to staff provident fund 270,352 299,424
+ Leave encashment payable 727,812 1,231,906
+ Withholding tax 65,908,722 58,865,524
+ Accrued expenses 14,366,519 11,801,392
+ Auditors' remuneration payable 1,100,000 1,306,086
+ Workers' welfare fund payable 2,634,014 1,934,552
+ Unclaimed dividend 418,209 418,209
+ Payable to related parties 15.1 24,425,555 -
+ Others 29,847,173 3,075,714
+ 220,527,561 151,616,602
+15.1 This includes an amount of Rs. 22.056 million (2024: Nil) payable to Weavers Pakistan (Private) Limited, a related party. The amount was
+ obtained to meet working capital requirements and carries markup at KIBOR plus 3% per annum. The amount is repayable on mutual
+ consent of both parties. The maximum outstanding balance during the year was Rs. 24.979 million in March (2024: Rs. 30.798 million
+ receivable in September).
+
+ 16 PROVISION FOR TAXATION
+
+ Balance at beginning of the year 2,007,670 2,708,111
+ Current tax expense 13,337,885 7,634,334
+ Advance tax paid during the year (7,429,721) (8,334,776)
+ 7,915,834 2,007,670
+
+ 17 CONTINGENCIES AND COMMITMENTS
+17.1 Contingencies
+17.1.1 The Company filed a petition No. 1027/2022 against Federal Board of Revenue (FBR) in respect of notice of encashment of guarantee given
+ for the duties and taxes under Afghan Transit Rules amounting to Rs. 26 million. The Custom authorities claim that there was pilferage and
+ the goods did not cross Afghan border. The company stand is that the primary responsibility for pilferage is on the bonded carrier. The High
+ Court has granted stay against the notice of encashment.
+17.1.2 Phillip Morris (Pakistan) Limited has filed suit 33/2021 against the Company for encashment of performance bond given amounting to Rs.
+ 100 million. The party on whose behalf the bond was given has obtained stay order against encashment of guarantee. Further the company
+ is secured by counter guarantee and cheque in respect of the bond amount.
+17.1.3 Suit No. 6/2022 has been filed by the legal heirs of insured Farzana Akhlaq in relation to travel policy claims amounting to Rs. 11 million. The
+ suit was filed against Company’s repudiation of the travel claim on the grounds of pre-existing condition. As per terms of policy pre-existing
+ conditions were not covered.
+17.1.4 Suit No. 1036/2019 was filed by Pakistan Reinsurance Company Limited for recovery of outstanding amount against CSIL amounting to Rs. 75
+ million. The amount claimed by Pakistan Reinsurance is disputed by the Company.
+17.1.5 The Sindh Revenue Board (SRB) order has served a demand for Rs. 19,485,132 including penalty amount being Sales Tax on Reinsurance
+ ceded. The matter is disputed and several companies have filed petitions in Supreme Court and have obtained stay against the demand. The
+ management has filed an appeal on the same grounds to Appelliante Bench of SRB.
+17.1.6 Suit No. 11119/2025 has been filed by Eduljee Dinshaw (Private) Limited against the Company seeking recovery of an amount of Rs.
+ 12,475,257 being the outstanding rent toward Eduljee Dinshaw as per the tenancy agreement executed between the parties. The matter is
+ disputed and pending before the Civil Court, Karachi.
+17.1.7 Suit No. 5/2025 filed by Abdul Fateh against the Company before the Insurance Tribunal Karachi whereby the Applicant is seeking recovery
+ of an amount of 50,000 USD along with two million in compensation under the travel insurance policy. CSIL had repudiated the claim for
+ failure to disclose his pre-existing medical condition which vitiated the issuance of policy. The matter remains pending before the Insurance
+17.1.8 The Assistant/Deputy Commissioner Inland Revenue issued tax demand for Rs. 27,530,283. The company filed an appeal before the
+ Appellate Tribunal against the order. As per the order of the Appellate Tribunal Inland Revenue, the case has been remanded back to
+ Commissioner Inland Revenue Appeals which is pending adjudication.
+----
+CRESCENT STAR INSURANCE LIMITED
+ NOTES TO THE UNCONSOLIDATED FINANCIAL STATEMENTS
+
+
+26 EARNINGS PER SHARE - BASIC AND DILLUTED 2025 2024
+
+ Profit for the year (Rupees) 20,935,771 87,158,720
+ Weighted average number of ordinary shares (Numbers) 107,695,041 107,695,041
+ Earnings per share - basic and diluted (Rupee) 0.19 0.81
+
+
+27 COMPENSATION OF DIRECTORS AND EXECUTIVES
+
+ Chief Executive Directors Executives
+ Description
+ 2025 2024 2025 2024 2025 2024
+ ---------------------------------- (Rupees) ----------------------------------
+ Managerial remuneration 7,935,000 7,935,000 1,987,476 1,649,688 10,415,452 10,225,944
+ Retirement benefits - - 25,926 - 809,394 819,348
+ House rent 3,795,000 3,795,000 1,324,992 1,099,794 6,943,642 6,817,296
+ Utilities / Others 5,070,000 5,070,000 105,000 - 2,661,935 2,760,000
+ Total 16,800,000 16,800,000 3,443,394 2,749,482 20,830,423 20,622,588
+ Number of persons 1 1 2 2 4 3
+
+27.1 Non-Executive Directors were paid Rs. 0.175 million (2024: Rs. 0.175 million) for attending Board of Directors meetings during the year.
+27.2 Chief Executive and other executives were also provided with the Company maintained cars in accordance with their entitlements.
+27.3 Directors and other executives are also provided provident fund facility in which contribution of both employer and employee is at a rate of
+ 10%.
+
+28 RELATED PARTY DISCLOSURES
+
+ Related parties comprise of group companies, directors and their close family members its staff retirement funds, key management
+ personnel and major shareholders of the Company. The associated companies are associated either based on its holding in equity or due to
+ the same management and/or common directors. All transactions involving related parties arising in the normal course of business are
+ conducted at agreed terms and conditions at arms lenght.
+28.1 Following are the particulars of the related parties other than employee retirement benefit plans, key management personnel and
+ Directors of the Company at the reporting date.
+ Aggregate % of
+ Name of related parties Basis of relationship
+ Shareholding
+ Crescent Star Foods (Private) Limited Subsidiary Company 71.00%
+ Crescent Star Luxury (Private) Limited Subsidiary Company 99.00%
+ Crescent Star Technology (Private) Limited Subsidiary Company 99.00%
+ Dost Steels Limited Common Directorship 0.11%
+ Bawany Air Products Limited Common Directorship 7.62%
+ Weavers Pakistan (Private) Limited Director being ultimate beneficial owner Nil
+ Elahi Noor Enterprises (Private) Limited Director being ultimate beneficial owner Nil
+ KM Enterprises (Private) Limited Director being ultimate beneficial owner Nil
+
+28.2 Transactions with the related parties (Amount in Rupees)
+ Name of related parties Nature of transaction 2025 2024
+ Crescent Star Foods (Private) Limited Paid for advance against shares 726,485 1,002,650
+ Crescent Star Luxury (Private) Limited Paid for advance against shares 1,053,187 3,180,264
+ Crescent Star Technology (Private) Limited Paid for advance against shares 624,157 726,704
+ Repayment of loan (87,121,014) (39,848,000)
+ Weavers Pakistan (Private) Limited Loan disbursed 65,064,459 39,848,000
+ Interest on loan - net 3,186,149 -
+ Remuneration 41,073,817 40,172,070
+ Key Management Personnel
+ Premium underwritten 4,459,523 -
+ Contribution to staff provident fund 1,748,610 1,947,826
+ Staff Provident Fund
+ Contribution paid 1,777,682 2,146,392
+----
+CRESCENT STAR INSURANCE LIMITED
+CONSOLIDATED STATEMENT OF FINANCIAL POSITION
+AS AT DECEMBER 31, 2025
+
+ 2025 2024
+ Note -------------- Rupees --------------
+
+ASSETS
+
+Property and equipment 5 37,856,918 22,890,828
+Intangible assets 6 28,742,850 28,742,850
+Investments in equity securities 7 261,811,828 192,600,406
+Loans and other receivables 8 741,388,623 654,563,148
+Insurance / reinsurance receivables 9 141,120,224 173,693,950
+Deferred commission expense / acquisition cost 20 1,477,533 3,335,750
+Stock-in-trade 8,183,247 8,183,247
+Deferred taxation 10 8,551,133 10,278,332
+Cash and bank balances 11 3,121,445 27,155,364
+Total Assets 1,232,253,801 1,121,443,875
+
+EQUITY AND LIABILITIES
+
+Capital and Reserves Attributable to the
+Company's Equityholders
+Ordinary share capital 12 1,076,950,410 1,076,950,410
+Discount on issue of right shares 13 (199,650,000) (199,650,000)
+Reserves 14 95,573,082 30,696,058
+Equity attributable to equity holders of the Parent 972,873,492 907,996,468
+Non-controlling interest (136,493,051) (135,836,492)
+Total shareholders' equity 836,380,441 772,159,976
+Liabilities
+Underwriting provisions
+ Outstanding claims including IBNR 51,957,318 57,702,853
+ Unearned premium reserves 13,470,304 31,968,305
+ Premium deficiency reserves 4,951,529 6,861,318
+Premium received in advance 1,870,463 3,203,907
+Other creditors and accruals 15 316,568,294 248,400,229
+Provision for taxation 16 7,055,452 1,147,287
+Total Liabilities 395,873,360 349,283,899
+Total Equity and Liabilities 1,232,253,801 1,121,443,875
+
+CONTINGENCIES AND COMMITMENTS 17
+
+The annexed notes form an integral part of these consolidated financial statements.
+
+
+
+
+Chief Executive/Principal Officer Director Director Director Chief Financial Officer
+----
+CRESCENT STAR INSURANCE LIMITED
+ NOTES TO THE CONSOLIDATED FINANCIAL STATEMENTS
+ 2025 2024
+ Note -------------- Rupees --------------
+ 6 INTANGIBLE ASSETS
+
+ Goodwill 6.1 28,742,850 28,742,850
+ Franchise - -
+ 6.1 & 6.2
+ Computer software - -
+ 28,742,850 28,742,850
+6.1 Breakup of Intangibles
+ Cost 6.1.1 28,742,850 28,742,850
+ Accumulated amortization 6.1.2 - -
+ Net book value 28,742,850 28,742,850
+6.1.1 Cost
+ As at January 01, 28,742,850 61,982,651
+ Additions/(Disposals) during the year - -
+ Written-off (Franchise) - (23,349,852)
+ 6.2
+ Written-off (Computer Software) - (9,889,949)
+ As at December 31, 28,742,850 28,742,850
+6.1.2 Less: Accumulated amortization - franchise and computer software
+ As at January 01, - 22,665,647
+ Charged during the year - 1,806,375
+ Reversal on written-off (Franchise) - (15,180,776)
+ 6.2
+ Reversal on written-off (Computer Software) (9,291,246)
+ As at December 31, - -
+ Net Book Value 28,742,850 28,742,850
+6.2 The Company recognized an impairment loss on franchise and computer software in accordance with IAS 36, as management assessed that
+ the recoverable amount of these assets was lower than their carrying amount due to reduced expected future economic benefits and
+ technological obsolescence. Accordingly, the assets were written down to their recoverable amounts and fully written-off with an impairment
+ loss of Rs. Nil (2024: Rs. 8.676 million) was recognized in profit or loss.
+
+ 7 INVESTMENTS IN EQUITY SECURITIES
+
+ Fair value through other comprehensive income - FVTOCI:
+
+ Listed Shares - Related Parties
+ Cost 25,681,177 9,839,752
+ Unrealized gain / (loss) on revaluation of investments 3,293,758 471,247
+ Provision for impairment - -
+ Carrying / Fair value 28,974,935 10,310,999
+ Listed Shares - Others
+ Cost 41,587,679 40,781,429
+ Unrealized gain / (loss) on revaluation of investments 48,301,917 (5,042,237)
+ Provision for impairment - -
+ Carrying / Fair value 89,889,596 35,739,192
+ 7.1 118,864,531 46,050,191
+ Mutual Funds - Others
+ Cost 132,574,237 127,592,585
+ Unrealized gain on revaluation of investment 10,373,059 18,957,630
+ Provision for impairment - -
+ Carrying / Fair value 7.2 142,947,297 146,550,215
+ 261,811,828 192,600,406
+----
+CRESCENT STAR INSURANCE LIMITED
+ NOTES TO THE CONSOLIDATED FINANCIAL STATEMENTS
+
+
+7.1 Breakup of Investment in Listed Shares
+ 2025 2024 2025 2024 Sector and name of investee 2025 2024
+ Number of shares Market value per share companies -------------- Rupees --------------
+ Engineering
+ 472,228 84,890 7.37 6.79 Dost Steel Limited 3,480,320 576,403
+ Chemical
+ 571,500 256,241 44.61 37.99 Bawany Air Products Limited 25,494,615 9,734,596
+ Power Generation & Distribution
+ Southern Electric Power Company
+ 2,000 2,000 2.21 2.21 4,420 4,420
+ Limited
+ 3,076,057 2,071,919 14.76 5.72 Tri-Star Power Limited 45,402,600 11,851,377
+ 1,339,857 1,690,379 33.04 9.94 S.G. Power Limited 44,268,875 16,802,367
+ Textile Weaving
+ 158 158 4.50 8.58 G3 Technologies Limited 711 1,356
+ - 106,000 - 18.90 Quetta Textile Mills Limited - 2,003,400
+ Insurance
+ 200 200 12.45 8.50 Habib Insurance Company Limited 2,490 1,700
+ 117 117 10.43 5.43 Premier Insurance Limited 1,220 635
+ - 2,538,000 5.57 1.95 PICIC Insurance Limited - 4,949,100
+ 18 18 253.56 174.21 IGI holdings Limited 4,564 3,136
+ Commercial Banks
+ 309 309 38.56 10.81 The Bank of Punjab 11,915 3,340
+ 3 3 379.38 281.30 MCB Bank Limited 1,138 844
+ Financial Services
+ 33,246.00 15,688.00 5.19 6.45 LSE Capital Limited 172,548 101,189
+ 787.00 1,040.00 24.29 15.70 LSE Financial Service Limited 19,115 16,328
+ 5,496,480 6,766,962 118,864,531 46,050,191
+7.1.1 The investments in Dost Steels Limited amounting to Rs. 3,480,320 (2024: Rs. 576,403) and Bawany Air Products Limited amounting to Rs.
+ 25,494,615 (2024: Rs. 9,734,596) represent investments in listed shares of related parties.
+
+7.2 Mutual Funds - Others
+ 2025 2024 2025 2024 2025 2024
+ Name of funds
+ Number of Units Unit Price -------------- Rupees --------------
+ 3,820.00 3,820.00 34.69 30.67 HBL Energy Fund 132,516 117,177
+ 2,174,623.14 2,270,594.66 57.95 60.87 Pakistan Income Fund 126,009,842 138,212,686
+ 73.44 64.99 61.16 59.25 Alfalah GHP Income Multiplier 4,491 3,851
+ 77.03 68.27 105.66 108.50 Alfalah AFSIP Plan-I 8,139 7,407
+ 2.37 2.40 113.45 119.02 Alfalah GHP Sovereign Fund 269 286
+ 0.05 - 528.89 - Alfalah GHP Cash Fund 29 -
+ 49,857.74 - 104.01 - Alfalah GHP Money Market Fund 5,185,844 -
+ 177,869.21 245,268.91 10.05 10.37 NBP Islamic Saving Fund 1,787,070 2,544,027
+ 328,012.24 - 11.24 - NBP Financial Sector Income Fund 3,687,546 -
+ 56,980.32 50,877.53 107.58 111.34 Al Habib Income Fund 6,129,754 5,664,781
+ 16.63 - 108.06 104.70 Faysal Islamic Cash Fund 1,797 -
+ 8,323,870 9,356,411 142,947,297 146,550,215
+7.2.1 Total of 2,173,331 (2024: 1,926,845) units of Pakistan Income Fund are placed with State Bank of Pakistan as statutory deposit in accordance
+ with the requirement of clause (a) of sub section 2 of section 29 of the Insurance Ordinance, 2000.
+ 2025 2024
+ 8 LOANS AND OTHER RECEIVABLES Note -------------- Rupees --------------
+ (Considered good - unsecured)
+
+ Security deposits 10,067,769 10,083,645
+ Loan to employees 105,000 88,000
+ Advance to supplier 53,644,903 53,644,903
+ Accrued interest on advance against issuance of shares 8.1 330,235,136 330,235,136
+ Advance againt vehicle 9,349,112 -
+ Receiveable from group of investors 8.2 161,511,316 211,511,066
+ Receiveable against sale of shares 8.3 105,106,028 -
+ Other receivable 8.4 71,369,359 49,000,398
+ 741,388,623 654,563,148
+----
+CRESCENT STAR INSURANCE LIMITED
+ PATTERN OF SHAREHOLDINGS AS AT DECEMBER 31, 2025 Categories of Shareholders Shareholders Shares Held Percentage
+ Number of Shareholding Number of Directors, CEO & their Spouses and Minor Children
+ Sharehoders From To Shares Held Mr. Naim Anwar 1 390,500 0.36%
+ 612 1 100 15,343 Mr. Shaikh Waqar Ahmed 1 2,000 0.00%
+ 350 101 500 124,602 Mr. Rashid Malik 1 2,000 0.00%
+ 298 501 1000 268,923 Mr. Suhail Elahi 1 2,000 0.00%
+ 656 1001 5000 1,955,838 Ms. Naveeda Mahmud 1 2,000 0.00%
+ 277 5001 10000 2,312,841 Ms. Rabia Omer Hassan 1 3,000 0.00%
+ 117 10001 15000 1,510,475 Ms. Huma Javaid 1 2,000 0.00%
+ 81 15001 20000 1,516,038 Ms. Komal Sajid Lodhi 1 2,000 0.00%
+ 58 20001 25000 1,360,279
+ 31 25001 30000 893,562 Associate Companies, Undertakings & Related Parties
+ 29 30001 35000 947,824 Weavers Pakistan (Private) Limited 1 7,121,477 6.61%
+ 24 35001 40000 932,151 Elahi Noor Enterprises (Private) Limited 1 349,697 0.32%
+ 13 40001 45000 555,193 KM Enterprises (Private) Limited 1 234,966 0.22%
+ 28 45001 50000 1,395,500
+ 13 50001 55000 696,510 NIT and ICP - - 0.00%
+ 14 55001 60000 821,240
+ 3 60001 65000 192,790 Banks, DFIs and NBFIs - - 0.00%
+ 7 65001 70000 476,935
+ 11 70001 75000 809,837 Public Sector Companies and Corporations - - 0.00%
+ 11 75001 80000 868,587
+ 1 80001 85000 82,000 Insurance Companies - -
+ 3 85001 90000 263,762 GHAF Limited 1 9,224 0.01%
+ 7 90001 95000 661,118
+ 25 95001 100000 2,499,550 Modaraba - - 0.00%
+ 5 100001 105000 516,000
+ 3 105001 110000 325,701 Mutual Funds - - 0.00%
+ 2 110001 115000 230,000
+ 4 115001 120000 475,000 General Public
+ 3 120001 125000 368,000 Local (Individuals) 2,763 82,480,671 76.59%
+ 2 125001 130000 257,646 Foreign Companies / Organizations / Individuals 1 1,500 0.00%
+ 3 130001 135000 402,785
+ 4 135001 140000 560,000 Others
+ 2 140001 145000 286,700 Joint Stock Companies 24 15,815,894 14.69%
+ 13 145001 150000 1,941,816 Pension Fund, Provident Fund, Trusts 3 1,276,112 1.18%
+ 1 155001 160000 156,000 2,803 107,695,041 100.00%
+ 1 165001 170000 170,000
+ 4 170001 175000 695,437
+ 1 175001 180000 176,000 Shareholders Holding 5% or More Voting Interest
+ 3 180001 185000 547,603 Weavers Pakistan (Private) Limited 7,121,477 6.61%
+ 10 195001 200000 1,996,000
+ 1 205001 210000 210,000
+ 1 215001 220000 215,544
+ 1 220001 225000 225,000
+ 1 225001 230000 228,028
+ 3 230001 235000 701,769
+ 3 245001 250000 750,000
+ 2 270001 275000 543,672
+ 2 285001 290000 577,000
+ 5 295001 300000 1,500,000
+ 1 310001 315000 311,000
+ 1 330001 335000 335,000
+ 1 335001 340000 337,500
+ 1 350001 355000 352,773
+ 1 360001 365000 365,000
+ 1 365001 370000 369,300
+ 1 405001 410000 408,603
+ 1 440001 445000 445,000
+ 1 445001 450000 450,000
+ 1 485001 490000 490,000
+ 3 495001 500000 1,500,000
+ 1 525001 530000 528,000
+ 1 575001 580000 578,500
+ 1 590001 595000 592,079
+ 2 595001 600000 1,200,000
+ 1 600001 605000 602,500
+ 1 625001 630000 627,000
+ 1 660001 665000 662,500
+ 1 695001 700000 700,000
+ 1 735001 740000 739,000
+ 3 745001 750000 2,243,332
+ 1 780001 785000 780,254
+ 2 795001 800000 1,600,000
+ 1 875001 880000 877,000
+ 2 895001 900000 1,797,500
+ 1 930001 935000 931,000
+ 2 995001 1000000 2,000,000
+ 1 1025001 1030000 1,028,789
+ 1 1245001 1250000 1,245,254
+ 1 1255001 1260000 1,260,000
+ 1 1395001 1400000 1,400,000
+ 1 1480001 1485000 1,480,624
+ 1 1575001 1580000 1,578,500
+ 1 1720001 1725000 1,725,000
+ 1 1910001 1915000 1,911,111
+ 1 1995001 2000000 2,000,000
+ 1 2200001 2205000 2,201,250
+ 1 2595001 2600000 2,600,000
+ 1 2665001 2670000 2,666,868
+ 1 2995001 3000000 3,000,000
+ 3 3495001 3500000 10,500,000
+ 1 3660001 3665000 3,664,605
+ 1 3890001 3895000 3,893,600
+ 1 8495001 8500000 8,500,000
+ 2803 107,695,041
+
+
+
+
+ CATEGORIES OF SHAREHOLDERS
+ Particulars No. of Shareholders No. of Shares Percentage
+Individuals 2,772 82,887,671 76.97%
+Insurance Companies 1 9,224 0.01%
+Public Sector Companies and Corporations 3 7,706,140 7.16%
+Joint Stock Companies 24 15,815,894 14.69%
+Pension Fund, Provident Fund, Trust and others 3 1,276,112 1.18%
+ 2,803 107,695,041 100%

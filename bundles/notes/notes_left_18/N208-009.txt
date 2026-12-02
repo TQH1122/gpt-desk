@@ -1,0 +1,1023 @@
+Label: N208-009
+Company: FCSC
+Report year (YEAR): 2007
+
+Pace (Pakistan) Limited
+
+BALANCE SHEET
+AS AT JUNE 30, 2007
+ Note 2007 2006
+ (Rupees in thousand)
+
+EQUITY AND LIABILITIES
+
+CAPITAL AND RESERVES
+
+Authorised capital
+ 230,000,000 (2006: 115,000,000) ordinary
+ shares of Rs 10 each 2,300,000 1,150,000
+
+Issued, subscribed and paid up capital
+ 220,464,951 (2006: 104,083,558) ordinary
+ shares of Rs 10 each 5 2,204,650 1,040,836
+Share deposit money 1,260 -
+Reserves 138,162 118,129
+Unappropriated profit 830,944 330,801
+ 3,175,016 1,489,766
+
+NON-CURRENT LIABILITIES
+
+Long term loans - secured 6 48,750 94,500
+Liabilities against assets subject to finance lease 7 6,044 8,100
+Deferred liabilities 8 59,239 7,238
+Advances against sale of property 9 278,343 231,071
+ 392,376 340,909
+CURRENT LIABILITIES
+
+Current portion of long term loans - secured 6 105,750 121,500
+Current portion of liabilities against assets
+ subject to finance lease 7 3,518 3,276
+Finances under mark up arrangements - secured 10 - 528,780
+Creditors, accrued and other liabilities 11 127,427 152,103
+Provision for taxation 1,472 2,555
+ 238,167 808,214
+CONTINGENCIES AND COMMITMENTS 12 - -
+ 3,805,559 2,638,889
+
+
+
+
+ Aamna Taseer
+ Director
+
+
+ Annual Report 2007
+ 20
+----
+Pace (Pakistan) Limited
+
+
+
+ Note 2007 2006
+ (Rupees in thousand)
+
+
+ASSETS
+
+NON-CURRENT ASSETS
+
+Property, plant and equipment 13 245,759 271,835
+Intangible assets 14 1,282 1,424
+Assets subject to finance lease 15 10,647 12,208
+Investment property 16 1,418,047 776,534
+Investments 17 333,282 314,251
+Long term deposits and deferred costs 18 1,932 5,536
+Long term loans - unsecured 19 182,119 246,554
+Deferred taxation 20 - 2,000
+ 2,193,068 1,630,342
+
+
+
+
+CURRENT ASSETS
+
+Stock-in-trade 21 751,408 507,271
+Trade debts - unsecured 22 310,506 71,430
+Due from related parties - unsecured 23 85,076 318,234
+Advance against purchase of
+ property - unsecured 24 41,600 15,000
+Advances, deposits, prepayments and
+ other receivables 25 115,958 71,615
+Cash and bank balances 26 307,943 24,997
+ 1,612,491 1,008,547
+
+ 3,805,559 2,638,889
+
+
+The annexed notes from 1 to 44 form an integral part of these financial statements.
+
+Statement under section 241 (2) of the Companies Ordinance, 1984
+In the absence of Mr. Salman Taseer, the Chief Executive Officer of the company who is for the time being not in
+Pakistan, the balance sheet, profit and loss account, cash flow statement, statement of changes in equity and notes
+forming part thereof have been signed by the following Directors.
+
+
+ Sardar Ali Wattoo
+ Director
+
+
+ Annual Report 2007
+ 21
+----
+Pace (Pakistan) Limited
+
+CASH FLOW STATEMENT
+FOR THE YEAR ENDED JUNE 30, 2007
+
+ Note 2007 2006
+ (Rupees in thousand)
+
+Cash flow from operating activities
+
+Cash used in operations 36 (368,077) (101,168)
+Net increase in advances against sale of property 47,272 31,700
+Finance costs paid (95,355) (29,955)
+Gratuity and leave encashment paid (618) -
+Taxes paid (4,898) (660)
+
+Net cash outflow from operating activities (421,676) (100,083)
+
+Cash flow from investing activities
+
+Purchase of property, plant and equipment (21,051) (10,055)
+Additions in investment property (43,260) -
+Investments made - (312,156)
+Proceeds from sale of property, plant and equipment - 45
+Net decrease/(increase) in long term deposits 3,604 (1,942)
+Loans advanced to related parties (7,297) (119,501)
+Repayment of loans by related parties 71,732 -
+Mark up received 126,890 1,579
+
+Net cash inflow/(outflow) from investing activities 130,618 (442,030)
+
+Cash flow from financing activities
+
+Receipt of share deposit money 1,170,907 -
+Proceeds from long term loans 85,000 68,000
+Repayment of long term loans (146,500) (49,500)
+Repayment of finance lease liability (6,623) (5,015)
+
+Net cash inflow from financing activities 1,102,784 13,485
+
+Net increase/(decrease) in cash and cash equivalents 811,726 (528,628)
+Cash and cash equivalents at the beginning of the year (503,783) 24,845
+Cash and cash equivalents at the end of the year 37 307,943 (503,783)
+
+
+The annexed notes from 1 to 44 form an integral part of these financial statements.
+
+Statement under section 241 (2) of the Companies Ordinance, 1984
+In the absence of Mr. Salmaan Taseer, the Chief Executive Officer of the company who is for the time being not in
+Pakistan, the balance sheet, profit and loss account, cash flow statement, statement of changes in equity and notes
+forming part thereof have been signed by the following Directors.
+
+
+
+Aamna Taseer Sardar Ali Wattoo
+Director Director
+
+ Annual Report 2007
+ 23
+----
+Pace (Pakistan) Limited
+ Note 2007 2006
+ (Rupees in thousand)
+7. Liabilities against assets subject to finance lease
+
+ Present value of minimum lease payments 9,562 11,376
+ Less: Current portion shown under current liabilities 3,518 3,276
+ 6,044 8,100
+
+ The minimum lease payments have been discounted at an implicit interest rate ranging from 9.6% to 13.95% to
+ arrive at their present value. The lessee has the option to purchase the assets after the expiry of the lease term. Taxes,
+ repairs and insurance costs are to be borne by the lessee. The liability is partly secured by a deposit of Rs 1.931
+ million (2006: Rs 2.496 million). Commitments in respect of lease arrangements executed by the company are as
+ follows:
+ (Rupees in thousand)
+
+ Minimum Finance Present value of lease
+ lease charge liability
+ payments not due 2007 2006
+
+ Not later than one year 4,317 799 3,518 3,276
+ Later than one year and not later than five years 6,498 454 6,044 8,100
+ 10,815 1,253 9,562 11,376
+
+
+ Note 2007 2006
+ (Rupees in thousand)
+8. Deferred liabilities
+
+ These are composed of :
+
+ Deferred taxation 8.1 45,000 -
+ Staff gratuity 8.2 13,210 6,526
+ Leave encashment 8.3 1,029 712
+
+ 59,239 7,238
+ 8.1 Deferred taxation
+
+ The liability for deferred taxation comprises temporary differences relating to:
+
+ Accelerated tax depreciation 95,826 -
+ Employee retirement benefits (4,984) -
+ Deferred cost (921) -
+ Unused tax losses and minimum tax (44,921) -
+
+ 45,000 -
+ 8.2 Staff gratuity
+
+ The amounts recognised in the balance sheet are as follows:
+
+ Present value of defined benefit obligation 14,919 7,193
+ Unrecognised experience losses (1,709) (667)
+
+ Liability as at June 30 13,210 6,526
+
+
+ Annual Report 2007
+ 33
+----
+Pace (Pakistan) Limited
+ Note 2007 2006
+ (Rupees in thousand)
+10. Finances under mark up arrangements - secured
+
+ Running finance - 53,880
+ Short term loan 10.1 - 467,200
+ Morabaha financing 10.2 - 7,700
+
+ - 528,780
+
+ 10.1 The loan has been repaid during the year.
+
+ 10.2 Morabaha financing
+
+ The company has obtained morabaha financing facility from Faysal Bank Limited for an amount of Rs 60 million
+ (2006: Rs 30 million). The rate of mark up is Re 0.3907 per thousand per diem. The facility is secured by first charge
+ on land and buildings in Pace Towers, 27 H Gulberg II, Lahore amounting to Rs 300 million as referred to in note 6.3.
+
+ Note 2007 2006
+ (Rupees in thousand)
+
+11. Creditors, accrued and other liabilities
+
+ Trade creditors 8,927 13,578
+ Licensees/concessionaires payable 4,036 3,809
+ Accrued liabilities 11,416 11,341
+ Interest accrued on finances under mark up arrangements - secured 3,923 6,742
+ Licensee security deposits 5,889 5,911
+ Payable to contractors 11.1 68,310 81,410
+ Due to associated undertakings 4,500 1,678
+ Retention money 15,558 18,479
+ Others 4,868 9,155
+
+ 127,427 152,103
+
+ 11.1 Payable to contractors include Rs 43.306 million (2006: Rs 52.899 million) due to an associated undertaking.
+
+12. Contingencies and commitments
+
+ 12.1 Contingencies
+
+ (i) Claims against the company not acknowledged as debts Rs 21.644 million (2006: Rs 21.644 million).
+ (ii) Bank guarantee amounting to Rs 60 million (2006: Rs Nil) in favour of Karachi Port Trust against the bid of
+ Port Shopping District in Karachi.
+ (iii) Corporate guarantee on behalf of Pace Barka Properties Limited, an associated undertaking, in favour of
+ The Bank of Punjab, amounting to Rs 900 million (2006: Rs Nil) as per the approval of shareholders through
+ the special resolution dated July 29, 2006.
+
+ 12.2 Commitments
+
+ (i) Letters of credit other than capital expenditure amounting to Rs 5.757 million (2006: Rs Nil).
+ (ii) Letters of credit for capital expenditure amounting to Rs 1.43 million (2006: Rs Nil).
+ (iii) The company has entered into an agreement to purchase a piece of land measuring 52 Kanals situated at
+ Mouza Bhubtian, Raiwind Road Lahore, for an aggregate amount of Rs 286 million out of which Rs 15
+ million have been paid in advance.
+
+ Annual Report 2007
+ 35
+----
+Pace (Pakistan) Limited
+
+ 17.3 This represents 1,800,912 (2006: 1,566,012) fully paid ordinary shares of Rs 10 each of Worldcall Telecom
+ Limited, an associated undertaking under the Companies Ordinance, 1984. However, for the purpose of
+ measurement, it has been classified as available for sale investment as the company does not have significant
+ influence over its operations.
+
+ 17.4 An advance of Rs 299.99 million was given to Pace Barka Properties Limited, an associated undertaking, for
+ issue of ordinary shares against which the company has received 29.999 million ordinary shares of Rs 10
+ each during the year.
+
+ Note 2007 2006
+ (Rupees in thousand)
+
+
+18. Long term deposits and deferred costs
+
+ Security deposits 1,932 2,496
+ Deferred costs - 3,040
+ 1,932 5,536
+
+19. Long term loans - unsecured
+
+ These represent loans given to the following related parties:
+
+ Subsidiaries
+ Pace Woodlands (Private) Limited 100,900 100,900
+ Pace Super Mall (Private) Limited - 25,973
+ Pace Gujrat (Private) Limited 40,116 81,364
+ 141,016 208,237
+
+ Associated undertaking
+ Media Times (Private) Limited 41,103 38,317
+ 182,119 246,554
+
+ 19.1 These loans carry mark up at the rate ranging from 14.44% to 15.40% per annum.
+
+20. Deferred taxation
+
+ Deferred tax comprises temporary differences relating to:
+ Accelerated tax depreciation - (52,937)
+ Deferred liabilities - 1,439
+ Deferred cost - 2,533
+ Unused tax losses and minimum tax - 50,965
+ - 2,000
+
+21. Stock-in-trade
+
+ Commercial buildings and shops
+
+ Work in process 21.1 682,305 413,649
+ Shops 68,281 93,264
+ 750,586 506,913
+ Restaurant and stores inventory 822 358
+ 751,408 507,271
+
+
+ Annual Report 2007
+ 39
+----
+Pace (Pakistan) Limited
+ 21.1 Included in work in process are borrowing costs of Rs 27.117 million (2006: Rs 18.681 million)
+
+ 22. These are unsecured and are considered good
+
+ Note 2007 2006
+ (Rupees in thousand)
+
+23. Due from related parties - unsecured
+
+ Subsidiaries
+ Pace Woodlands (Private) Limited 72,727 47,783
+ Pace Super Mall (Private) Limited - 9,940
+ Pace Gujrat (Private) Limited 11,786 3,116
+ Pace Barka Properties Limited - 255,677
+ 84,513 316,516
+ Associated Undertakings
+ Pace Barka Properties Limited 563 -
+ World Press (Private) Limited - 383
+ Media Times (Private) Limited - 1,335
+ 563 1,718
+ 85,076 318,234
+
+ 23.1 These advances are considered good and carry mark up at the rate ranging from 14.44% to 15.40% per annum
+
+ Note 2007 2006
+ (Rupees in ‘000)
+24. Advance against purchase of property - unsecured
+
+ Related parties 24.1 26,600 15,000
+ Others 15,000 -
+ 41,600 15,000
+ 24.1 Related parties
+
+ Subsidiaries
+ Pace Woodlands (Private) Limited 5,000 5,000
+ Pace Super Mall (Private) Limited - 10,000
+ 5,000 15,000
+ Associated Undertaking
+ Pace Super Mall (Private) Limited 21,600 -
+ 26,600 15,000
+ These relate to normal business of the company and are interest free.
+
+25. Advances, deposits, prepayments and other receivables
+
+ Advances - considered good
+ - to employees 9,581 3,287
+ - to suppliers 25.1 10,522 3,584
+ Security deposits 3,176 2,274
+ Prepayments 3,497 2,835
+ Advances to contractors 25.2 65,316 50,561
+ Others - considered good 23,866 9,074
+ 115,958 71,615
+
+
+ Annual Report 2007
+ 40
+----
+Pace (Pakistan) Limited
+ Note 2007 2006
+ (Rupees in thousand)
+ 30.2 Auditors' remuneration
+
+ The charges for auditors' remuneration includes the following
+ in respect of auditors' services for:
+
+ Statutory audit 550 350
+ Certification and sundry services 75 480
+ Half yearly review 175 -
+
+ 800 830
+31. Other operating income
+
+ Income from financial assets
+
+ Mark up on bank accounts 18,909 1,579
+ Mark up on balances with related parties 130,097 35,818
+ Others 563 -
+ Income for non-financial assets
+ Amortisation of deferred income - 34
+
+ 149,569 37,431
+
+32. Finance costs
+
+ Mark up on finances under mark up arrangements - secured 91,322 307
+ Mark up on finance lease 817 781
+ Bank charges 397 141
+
+ 92,536 1,229
+
+33. Other charges
+
+ Loss on derecognition of investments classified as
+ 'available for sale’ - 3,850
+ Loss on sale of property, plant and equipment - 8
+ Donations 33.1 148 1,246
+ Expenses incurred in respect of:
+ - issue of term finance certificates - issued
+ subsequent to the balance sheet date 43 7,984 -
+ - initial public offering and listing of ordinary shares 55,775 -
+ Others 1,500 -
+
+ 65,407 5,104
+
+ 33.1 None of the directors and their spouses had any interest in any of the donees during the year.
+
+
+
+
+ Annual Report 2007
+ 43
+----
+Pace (Pakistan) Limited
+ 2007 2006
+ (Rupees in thousand)
+34. Taxation
+
+ For the year
+ - Current 3,815 3,055
+ - Deferred 46,252 42,093
+ 50,067 45,148
+ Prior years - Deferred 748 (27,093)
+
+ 50,815 18,055
+
+ In view of the available tax losses, the current tax provision represents the minimum tax on turnover for the year due
+ under section 113 of the Income Tax Ordinance, 2001. For the purposes of current taxation, the tax losses available
+ for carry forward as at June 30, 2007 are estimated at approximately Rs 101.948 million (2006: Rs 141.168 million) .
+
+ 34.1 Tax charge reconciliation
+
+ Numerical reconciliation between the average effective tax rate and the applicable tax rate.
+
+ 2007 2006
+ % %
+ Applicable tax rate 35.00 37.00
+ Tax effect of amounts that are:
+ - Not chargeable to tax (26.32) (24.59)
+ - Not deductible for tax purposes - 0.86
+ Effect of change in prior years' tax 0.13 (7.84)
+ Effect of change in tax rate - (0.06)
+ Effect of rounding off 0.41 (0.13)
+ (25.78) (31.76)
+ Average effective tax rate charged to profit and loss account 9.22 5.24
+
+35. Remuneration of Chief Executive, Directors and Executives
+
+ The aggregate amount charged in the financial statements for the year for remuneration to chief executive and
+ directors is Rs Nil (2006: Rs Nil).
+
+ The aggregate amount charged in the financial statements for the year for remuneration, including certain benefits,
+ to the executives of the company are as follows:
+ Executives
+ 2007 2006
+ (Rupees in thousand)
+ Short term employee benefits
+
+ Managerial remuneration 6,230 1,842
+ Housing 2,492 737
+ Utilities 1,043 328
+ Bonus 223 -
+ Medical expenses 186 108
+ Fuel expenses 1,711 670
+
+ Post employment benefits 2,875 545
+
+ 14,760 4,230
+
+ Annual Report 2007
+ 44
+----
+Pace (Pakistan) Limited
+
+
+
+ Chief Executive Directors Executives
+ 2007 2006 2007 2006 2007 2006
+
+Number of persons 1 1 8 7 10 3
+
+The company also provides its executives and one director with free transport.
+
+ Note 2007 2006
+ (Rupees in thousand)
+
+36. Cash generated from operations
+
+ Profit before tax 550,958 345,023
+
+ Add/(less) adjustment for non-cash charges and other items:
+ Depreciation on:
+ - property, plant and equipment 13.1 10,687 12,826
+ - assets subject to finance 15.1 2,309 1,087
+ Amortisation on:
+ - deferred income - (34)
+ - intangible assets 14.1 142 158
+ Loss on disposal of property, plant and equipment - 8
+ Provision for retirement benefits 7,619 3,017
+ Mark up income (149,569) (37,397)
+ Change in fair value of investment property (405,499) (225,322)
+ Cost transferred to investment property - (3,677)
+ Finance costs 92,536 1,229
+ Advances written off 1,711 1,242
+
+ Profit before working capital changes 110,894 98,160
+ Effect on cash flow due to working capital changes:
+ Increase in stock-in-trade (396,390) (11,549)
+ Increase in debtors (239,076) (3,260)
+ Decrease/(increase) in due from related parties 255,837 (249,353)
+ (Increase)/decrease in advance against purchase of property (26,600) 16,500
+ Increase in advances, deposits, prepayments
+ and other receivables (46,054) (39,081)
+ (Decrease)/increase in creditors, accrued and other liabilities (26,688) 87,415
+ (478,971) (199,328)
+
+ (368,077) (101,168)
+37. Cash and cash equivalents
+
+ Cash and bank balances 26 307,943 24,997
+ Finances under mark up arrangements 10 - (528,780)
+
+
+ 307,943 (503,783)
+
+
+
+
+ Annual Report 2007
+ 45
+----
+38. Segment information
+ (Rupees in thousand)
+
+ Real estate sales Investment properties Others Total
+ 2007 2006 2007 2006 2007 2006 2007 2006
+
+
+ Segment revenue 570,934 536,391 31,807 30,475 9,910 6,810 612,651 573,676
+ Segment expenses
+ - Cost of sales (349,373) (418,779) - - (1,460) (573) (350,833) (419,352)
+ - Stores operating expenses - - (30,318) (27,580) - - (30,318) (27,580)
+ Gross profit 221,561 117,612 1,489 2,895 8,450 6,237 231,500 126,744
+ - Changes in fair value of investment property - - 405,499 225,322 - - 405,499 225,322
+ Segment results 221,561 117,612 406,988 228,217 8,450 6,237 636,999 352,066
+
+
+ Administration and selling expenses (77,667) (38,141)
+ Other operating income 149,569 37,431
+ Finance costs (92,536) (1,229)
+ Other charges (65,407) (5,104)
+ Profit before taxation 550,958 345,023
+
+
+
+
+46
+ Taxation (50,815) (18,055)
+ Profit for the year 500,143 326,968
+
+
+ 38.1 Segment assets 1,168,830 644,262 1,422,542 776,534 - - 2,591,372 1,420,796
+
+
+
+
+ Annual Report 2007
+ Unallocated assets 1,214,187 1,218,093
+ 3,805,559 2,638,889
+ Pace (Pakistan) Limited
+
+
+
+
+ 38.2 Segment liabilities 362,211 330,960 5,889 5,911 - - 368,100 336,871
+ Unallocated liabilities 262,443 812,252
+ 630,543 1,149,123
+ 38.3 Capital expenditure - - - - - - - -
+ Unallocated 90,681 68,912
+ 90,681 68,912
+ 38.4 Depreciation/Amortization - - - - - - - -
+ Unallocated 13,138 14,071
+ 13,138 14,071
+----
+39. Financial assets and liabilities
+ (Rupees in thousand)
+
+ Interest / mark up bearing Non interest/mark up bearing Total Credit Risk
+ Maturity Maturity Maturity Maturity
+ upto after upto after
+ one year one years Sub total one year one year Sub total 2007 2006 2007 2006
+ Financial assets
+
+ On balance sheet
+
+ Investmemtns - available for sale - - - - 33,047 33,047 33,047 14,016 33,047 14,016
+ Long term deposits - - - - 1,932 1,932 1,932 5,536 1,932 5,536
+ Long term loan - 182,119 182,119 - - - 182,119 246,554 182,119 246,554
+ Trade debts - - - 310,506 - 310,506 310,506 71,430 310,506 71,430
+ Due from related parties 85,076 - 85,076 - - - 85,076 318,234 85,076 318,234
+ Advances, deposits and prepayments
+ - Advances to employees - - - 9,581 - 9,581 9,581 3,287 9,581 3,287
+ - Security deposits - - - 3,176 - 3,176 3,176 2,274 3,176 2,274
+ - Others - - - 23,866 - 23,866 23,866 9,074 23,866 9,074
+ Cash and bank balances 279,687 - 279,687 28,256 - 28,256 307,943 24,997 307,809 24,611
+ 364,763 182,119 546,882 375,385 34,979 410,364 957,246 695,402 957,112 695,016
+ Off balance sheet - - - - - - - - - -
+
+ Total 364,763 182,119 546,882 375,385 34,979 410,364 957,246 695,402 957,112 695,016
+
+ Financial liabilities
+
+
+
+
+47
+ On balance sheet
+
+ Long term loans 105,750 48,750 154,500 - - - 154,500 216,000
+ Liabilities against assets subject to finance lease 3,518 6,044 9,562 - - - 9,562 11,376
+ Finances under mark up arrangements - - - - - - - 528,780
+ Creditors, accrued and other liabilities - - - 127,427 - 127,427 127,427 152,103
+
+
+
+
+ Annual Report 2007
+ 109,268 54,794 164,062 127,427 - 127,427 291,489 908,259
+ Pace (Pakistan) Limited
+
+
+
+
+ Off balance sheet
+ Guarantees - - - 960,000 - 960,000 960,000 -
+ Letters of credit other than for capital expenditure - - - 5,757 - 5,757 5,757 -
+ Letters of credit for capital expenditure - - - 1,430 - 1,430 1,430 -
+ Commitment for purchase of land - - - 271,000 - 271,000 271,000 -
+ - - - 1,238,187 - 1,238,187 1,238,187 -
+
+ Total 109,268 54,794 164,062 1,365,614 - 1,365,614 1,529,676 908,259
+
+
+ On balance sheet gap 255,495 127,325 382,820 247,958 34,979 282,937 665,757 (212,857)
+
+
+ Off balance sheet gap - - - (1,238,187) - (1,238,187) (1,238,187) -
+
+ The effective interest/mark-up rates for the monetary financial assets and liabilities are mentioned in respective notes to the financial statements.
+----
+Pace (Pakistan) Limited
+
+ 40.2 Diluted earnings per share
+
+ There is no dilution effect on the basic earnings per share of the company as the company has no such
+ commitments.
+
+41. Transactions with related parties
+
+ The company carries out transactions with subsidiaries and associated undertakings in the normal course of
+ business. Amounts due from and due to related parties are shown under receivables and payables. Other significant
+ transactions with related parties are as follows:
+
+ 2007 2006
+ (Rupees in thousand)
+
+
+ Relationship with the company Nature of transactions
+
+ i. Subsidiaries Investment - 35
+ Loan repayments received 41,247 -
+ Loans disbursed 11,823 81,364
+ Short term advances 2,802 267,291
+ Mark up income 35,140 31,018
+ Advance against purchase of shares - 299,990
+ Advance against purchase of property - 15,000
+
+ ii. Associates Purchase of goods & services 218,331 99,376
+ Purchase of property, plant and equipment - 232
+ Loan repayments received 719,724 -
+ Loans disbursed 438,682 38,200
+ Mark up income 94,957 4,800
+ Guarantee commission 563 -
+ Advance against purchase of property 11,600 -
+
+ iii. Key management personnel Short term employee benefits 5,904 4,143
+
+All transactions with related parties have been carried out on commercial terms and conditions.
+
+42. Date of authorisation
+
+ These financial statements were authorised for issue on October 06, 2007 by the board of directors of the company.
+
+43. Events after the balance sheet date
+
+ Subsequent to June 30, 2007, the company has received subscription money towards 225,000 term finance
+ certificates of Rs 5,000 each, to be issued to private investors.
+
+
+
+
+ Annual Report 2007
+ 49
+----
+Pace (Pakistan) Group
+
+CONSOLIDATED BALANCE SHEET
+AS AT JUNE 30, 2007
+ Note 2007 2006
+ (Rupees in thousand)
+
+EQUITY AND LIABILITIES
+
+CAPITAL AND RESERVES
+
+Authorised capital
+ 230,000,000 (2006: 115,000,000) ordinary
+ shares of Rs 10 each 2,300,000 1,150,000
+
+Issued, subscribed and paid up capital
+ 220,464,951 (2006: 104,083,558) ordinary
+ shares of Rs 10 each 6 2,204,650 1,040,836
+Share deposit money 1,260 280,245
+Reserves 138,162 118,129
+Unappropriated profit 738,337 289,702
+ 3,082,409 1,728,912
+
+MINORITY INTEREST 27 295
+
+ 3,082,436 1,729,207
+NON-CURRENT LIABILITIES
+
+Long term loans
+- secured 7 108,750 94,500
+- unsecured 8 173,580 184,643
+Liabilities against assets subject to finance lease 9 6,044 8,100
+Deferred liabilities 10 59,239 7,238
+Advances against sale of property 11 293,220 232,071
+ 640,833 526,552
+CURRENT LIABILITIES
+
+Current portion of long term loans - secured 7 105,750 121,500
+Current portion of liabilities against assets
+ subject to finance lease 9 3,518 3,276
+Finances under mark up arrangements - secured 12 29,998 528,780
+Creditors, accrued and other liabilities 13 160,866 190,684
+Provision for taxation 1,472 2,555
+ 301,604 846,795
+CONTINGENCIES AND COMMITMENTS 14 - -
+
+ 4,024,873 3,102,554
+
+
+ Aamna Taseer
+ Director
+
+ Annual Report 2007
+ 58
+----
+41. Financial assets and liabilities(Rupees in thousand)
+
+ Interest / mark up bearing Non interest/mark up bearing Total Credit Risk
+ Maturity Maturity Maturity Maturity
+ upto after upto after
+ one year one years Sub total one year one year Sub total 2007 2006 2007 2006
+ Financial assets
+
+ On balance sheet
+
+ Investmemtns - available for sale - - - - 333,047 333,047 333,047 - 333,047 -
+ Long term deposits - - - - 1,932 1,932 1,932 6,176 1,932 6,176
+ Long term loan - 80,074 80,074 - - - 80,074 38,319 80,074 38,319
+ Trade debts - - - 310,506 - 310,506 310,506 71,430 310,506 71,430
+ Due from related parties 742 - 742 - - - 742 1,718 742 1,718
+ Advances, deposits and prepayments
+ - Advances to employees - - - 10,661 - 10,661 10,661 3,987 10,661 3,987
+ - Security deposits - - - 3,193 - 3,193 3,193 2,291 3,193 2,291
+ - Others - - - 23,894 - 23,894 23,894 9,339 23,894 9,339
+ Cash and bank balances 279,912 - 279,912 28,271 - 28,271 308,183 89,464 308,049 89,057
+ 280,654 80,074 360,728 376,525 334,979 711,504 1,072,232 222,724 1,072,098 222,317
+ Off balance sheet - - - - - - - - - -
+
+ Total 280,654 80,074 360,728 376,525 334,979 711,504 1,072,232 222,724 1,072,098 222,317
+
+ Financial liabilities
+
+
+
+
+87
+ On balance sheet
+ Long term loans 105,750 282,330 388,080 - - - 388,080 216,000
+ Liabilities against assets subject to finance lease 3,518 6,044 9,562 - - - 9,562 11,376
+ Finances under mark up arrangements 29,998 - 29,998 - - - 29,998 528,780
+ Creditors, accrued and other liabilities - - - 160,866 - 160,866 160,866 190,684
+
+ 139,266 288,374 427,640 160,866 - 160,866 588,506 946,840
+
+
+
+
+ Annual Report 2007
+ Pace (Pakistan) Group
+
+
+
+
+ Off balance sheet
+ Guarantees - - - 960,000 - 960,000 960,000 -
+ Letters of credit other than for capital expenditure - - - 5,757 - 5,757 5,757 -
+ Letters of credit for capital expenditure - - - 1,430 - 1,430 1,430 -
+ Commitment for purchase of land - - - 271,000 - 271,000 271,000 -
+
+ - - - 1,238,187 - 1,238,187 1,238,187 -
+
+ Total 139,266 288,374 427,640 1,399,053 - 1,399,053 1,826,693 946,840
+
+
+ On balance sheet gap 141,388 (208,300) (66,912) 215,659 334,979 550,638 483,726 (724,116)
+
+
+ Off balance sheet gap - - - (1,238,187) - (1,238,187) (1,238,187) -
+
+ The effective interest/mark-up rates for the monetary financial assets and liabilities are mentioned in respective notes to the financial statements.
+----
+Pace (Pakistan) Group
+
+ 42.2 Diluted earnings per share
+
+ There is no dilution effect on the basic earnings per share of the Group as the Group has no such commitments.
+
+43. Transactions with related parties
+
+ The related parties comprise associated undertakings, other related Group companies, directors of the parent
+ company and key management personnel. The Group in the normal course of business carries out transactions with
+ various related parties. Amounts due from and due to related parties are shown under receivables and payables.
+ Other significant transactions with related parties are as follows:
+
+ 2007 2006
+ (Rupees in thousand)
+
+ Relationship with the Group Nature of transactions
+
+ i. Associates Purchase of goods & services 218,331 99,376
+ Purchase of property, plant and equipment - 232
+ Loans received 121,870 20,470
+ Loan repayments received 719,724 -
+ Loans disbursed 477,653 38,200
+ Mark up income 95,136 2,848
+ Mark up expense 3,208 18,335
+ Guarantee commission 563 -
+ Advance against purchase of property 11,600 -
+ Share deposit money - 179,995
+
+ ii. Key management personnel Short term employee benefits 5,904 4,143
+
+All transactions with related parties have been carried out on commercial terms and conditions.
+
+44. Detail of subsidiaries
+
+ Name of the subsidiaries Accounting Percentage Country of
+ year end of holding incorporation
+
+ Pace Woodlands (Private) Limited 30-Jun-07 52% Pakistan
+ Pace Gujrat (Private) Limited 30-Jun-07 100% Pakistan
+
+
+ The Group relinquished its control over the financial and operating policies of Pace Super Mall (Private) Limited
+ (PSML) and Pace Barka Properties Limited (PBPL) at June 30, 2007. However, the Group has classified
+ investments in equity instruments of PSML and PBPL as investments in associates as the Group retains significant
+ influence over the financial and operating policies of the said entities. Hence, the Group has consolidated the results
+ of the operations of the PSML and PBPL uptil the date of relinquishment of control, however, assets and liabilities
+ have not been consolidated in the Group financial statements as the Group had no control as at June 30, 2007. The
+ detail of net assets of PSML and PBPL at the time of relinquishment of control, is as follows:
+
+
+
+
+ Annual Report 2007
+ 89
+----
+Pace (Pakistan) Limited
+
+
+
+ PATTERN OF SHAREHOLDING
+ AS AT JUNE 30, 2007
+
+
+Categories of Shareholders Shares held Percentage
+
+Directors, Chief Executive Officer, 34,594,130 15.691
+and their spouse and minor children
+
+Associated Companies, undertakings 39,809,197 18.057
+and related parties.
+
+NIT and ICP 500,000 0.227
+
+Banks, Development Financial Institutions, 10,722,505 4.864
+Non Banking Finance Companies
+
+Modarabas and Mutual Funds 10,108,500 4.585
+
+Share holders holding 10% or more 114,470,523 51.922
+
+General Public
+ a) Local 16,857,049 7.646
+ b) Foreign 13,244,463 6.008
+
+Others:
+ - Joint Stock Companies 3,408,900 1.546
+ - Foreign Companies 91,220,207 41.376
+
+Note: Some of the shareholders are reflected in more than one category.
+
+
+
+
+ Annual Report 2007
+ 93
+----
+Pace (Pakistan) Limited
+
+
+
+ PATTERN OF SHAREHOLDING AS PER LISTING REGULATIONS
+ AS AT JUNE 30, 2007
+Shareholders’ Category Number of
+ Shares held
+Associated Companies, undertaking and related parties
+
+First Capital Securities Corporation Limited 32,849,907
+Worldcall Telecom Limited 6,959,290
+
+NIT and ICP
+
+National Bank of Pakistan 500,000
+
+Directors, CEO and their Spouse and Minor Children
+
+Salmaan Taseer (CEO/Director) 587
+
+Aamna Taseer (Director) 587
+
+Imran Saeed Chaudhry (Director) 5,124,952
+
+Sulieman Ahmed Said Al-Hoqani (Director) 29,465,656
+
+Jamal Said Al-Ojaili (Director) 587
+
+Sardar Ali Wattoo (Director) 587
+
+Abid Raza (Director) 587
+
+Mahmood Ali Athar (Director) 587
+
+Public Sector Companies and Corporations 3,408,900
+
+Banks, Development Financial Institutions, Non-Banking Finance
+Companies, Insurance Companies, Modaraba and Mutual Fund etc. 20,831,005
+
+Shareholders holding 10% or more voting interest in the Company
+
+Sulieman Ahmed Said Al-Hoqani 29,465,656
+Millennium Global High Yield Fund Limited 52,154,960
+First Capital Securities Corporation Limited 32,849,907
+
+
+
+
+ Annual Report 2007
+ 94

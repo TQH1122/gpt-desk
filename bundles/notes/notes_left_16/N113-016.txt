@@ -1,0 +1,765 @@
+Label: N113-016
+Company: MUGHAL
+Report year (YEAR): 2013
+
+36 Mughal Iron & Steel Industries Limited
+
+
+
+
+ BALANCE SHEET
+ as at June 30, 2014
+
+ Note 2014 2013 2012
+ Rupees Restated Restated
+
+
+ ASSETS
+ NON - CURRENT ASSETS 
+ Property, plant & equipment 4 2,865,374,803 2,423,557,366 1,834,918,045
+ Long-term investments 5 – 431,000 200,000
+ Long-term deposits & loans 6 19,007,848 17,423,312 16,566,790
+ Deferred tax asset 7 – 3,095,976 –
+ Total non current assets 2,884,382,651 2,444,507,654 1,851,684,835
+
+ CURRENT ASSETS
+ Stores, spare parts & loose tools 189,241,050 140,461,702 335,687,028
+ Stock-in-trade 8 2,683,315,636 472,975,469 433,629,823
+ Trade debts 9 321,049,463 230,560,623 563,403,354
+ Advances 10 294,549,694 73,039,104 192,034,139
+ Short term prepayments & other receivables 11 13,939,045 13,460,039 157,660,258
+ Refunds due from the Government 12 569,897,941 490,060,059 457,656,834
+ Short term investments – – 22,406,535
+ Cash and bank balances 13 117,345,747 103,953,771 19,791,071
+ Total Current Assets 4,189,338,576 1,524,510,767 2,182,269,042
+ TOTAL ASSETS 7,073,721,227 3,969,018,421 4,033,953,877
+
+ EQUITY AND LIABILITIES
+ SHARE CAPITAL & RESERVES
+ Share capital 14 820,411,530 820,411,530 586,395,530
+ (Deficit) on remeasurement of available 
+ for sale investments to fair value 15 – (569,000) (800,000)
+ Revenue reserve 16 505,906,156 128,667,062 148,598,974
+ Shareholders’ Equity 1,326,317,686 948,509,592 734,194,504
+
+ NON - CURRENT LIABILITIES
+ Long term financing - banking companies 17 254,645,565 162,396,104 248,556,812
+ Long term loans from related parties 18 1,834,464,178 1,322,254,092 916,957,858
+ Deferred liabilities 19 39,968,644 15,579,684 10,411,112
+ Total non current liabilities 2,129,078,387 1,500,229,880 1,175,925,782
+
+ CURRENT LIABILITIES
+ Trade and other payables 20 586,300,571 265,530,404 646,514,432
+ Mark-up accrued on secured loans 21 40,512,933 28,062,301 40,118,603
+ Short term borrowings 22 2,802,741,491 1,070,950,036 1,322,906,915
+ Current maturity of long term financing 17 188,770,159 155,736,208 114,293,641
+ Total current liabilities 3,618,325,154 1,520,278,949 2,123,833,591
+ Total liabilities 5,747,403,541 3,020,508,829 3,299,759,373
+ 
+ CONTINGENCIES AND COMMITMENTS 23 – – –
+
+ TOTAL EQUITY & LIABILITIES 7,073,721,227 3,969,018,421 4,033,953,877
+
+ The annexed notes form an integral part of these financial statements.
+
+
+
+
+ Chief Executive Director
+----
+Annual Report for the year ended June 30, 2014 39
+
+
+CASH FLOW STATEMENT
+for the year ended June 30, 2014
+
+ Note 2014 2013
+Rupees Re-stated
+
+
+CASH FLOWS FROM OPERATING ACTIVITIES
+Profit before taxation 397,630,248 124,564,985
+Adjustments for non cash items: 
+Depreciation 76,873,432 51,443,556
+Finance costs 217,599,894 152,270,740
+Loss on de-recognition of available for sale investments 561,600 –
+Retirement benefit charge 6,215,282 4,174,599
+Provision for workers’ profit participation fund 20,927,908 6,161,494
+ 322,178,116 214,050,389
+Profit before working capital changes 719,808,364 338,615,374
+Working capital changes
+(Increase) / Decrease In Current Assets
+Stores, spare parts & loose tools (48,779,348) 195,225,326
+Stock in trade (2,210,340,167) (39,345,646)
+Trade debts (90,488,841) 332,842,731
+Advances (221,510,590) 118,995,035
+Short term prepayments & other receivables 139,174 –
+Refunds due from the Government 36,578,612 175,609,181
+ (2,534,401,160) 783,326,627
+Increase / (Decrease) In Current Liabilities
+Trade and other payables 306,003,753 (381,065,940)
+Cash (utilized) / generated from operations (1,508,589,042) 740,876,061
+
+Finance cost paid (205,149,263) (164,327,042)
+Workers’ profit participation fund paid (6,161,494) (6,079,581)
+Retirement benefits paid (383,544) –
+Long term security deposits 560,530 (856,523)
+Income tax paid (116,416,494) (63,812,187)
+ (327,550,265) (235,075,333)
+Net cash (utilized) / generated from operating activities (1,836,139,308) 505,800,728
+
+CASH FLOWS FROM INVESTING ACTIVITIES
+Payments for capital work in progress (300,345,525) (503,895,949)
+Sale proceeds from disposal of short term investments – 22,406,535
+Sale proceeds from disposal of available for sale investments 438,400 –
+Payments for capital expenditure in property, plant & equipment (218,345,344) (136,186,928)
+Net cash (out flow) from investing activities (518,252,469) (617,676,342)
+
+CASH FLOWS FROM FINANCING ACTIVITIES
+Long term financing - net 125,283,412 (44,718,141)
+Long term loans from related parties - net 512,210,086 405,296,234
+Share issue costs (1,501,200) 87,417,100
+Net cash inflow from financing activities 635,992,298 447,995,193
+
+NET (DECREASE) / INCREASE IN CASH AND CASH EQUIVALENTS (1,718,399,479) 336,119,579
+CASH AND CASH EQUIVALENTS AT THE BEGINNING OF THE YEAR (966,996,265) (1,303,115,844)
+CASH AND CASH EQUIVALENTS AT THE END OF THE YEAR 32 (2,685,395,744) (966,996,265)
+
+The annexed notes form an integral part of these financial statements.
+
+
+
+
+Chief Executive Director
+----
+42 Mughal Iron & Steel Industries Limited
+
+
+
+
+ NOTES TO AND FORMING PART OF THE
+ FINANCIAL STATEMENTS
+ for the year ended June 30, 2014
+ 2.5 Revised standards and amendments/interpretations/improvements to existing standards that are effective
+ in the current period
+ The Company has adopted the following revised standards and amendments/interpretations/improvements to
+ approved accounting standards as applicable in Pakistan, which became effective for the current year:
+
+ (i) “IFRS - 7 - Disclosures — Offsetting Financial Assets and Financial Liabilities”. Amends the
+ disclosure requirements in IFRS 7 Financial Instruments: Disclosures to require information about
+ all recognized financial instruments that are set off in accordance with paragraph 42 of IAS 32
+ Financial Instruments: Presentation. The amendments also require disclosure of information about
+ recognized financial instruments subject to enforceable master netting arrangements and similar
+ agreements even if they are not set off under IAS 32. The IASB believes that these disclosures will
+ allow financial statement users to evaluate the effect or potential effect of netting arrangements,
+ including rights of set-off associated with an entity’s recognized financial assets and recognized
+ financial liabilities, on the entity’s financial position.
+
+ (ii) IAS 19 (revised) ‘Employee Benefits’ has eliminated the corridor approach and requires to calculate
+ finance cost on net funding bases. The Company has applied this change in accounting policy
+ retrospectively in accordance with IAS 8 ‘Accounting Policies, Changes in Accounting Estimates and
+ Errors’ and recorded unrecognized actuarial losses net of taxes associated with retirement benefit
+ plan by adjusting the opening balance of unappropriated profit and retirement benefit for the prior
+ years presented.
+
+ (iii) Annual Improvements 2009-2011 Cycle
+ i) IAS 1 — Clarification of the requirements for comparative information
+ ii) IAS 16 — Classification of servicing equipment
+ iii) IFRIC 20 Stripping Costs in the Production Phase of a Surface Mine
+ iv) IAS 32 — Clarify that tax effect of a distribution to holders of equity instruments should be
+ accounted for in accordance with IAS 12 Income Taxes
+ v) IAS 34 — Clarify interim reporting of segment information for total assets in order to
+ enhance consistency with the requirements in IFRS 8 Operating Segments
+
+ The adoption of the above amendments, revisions, improvements to approved accounting standards
+ as applicable in Pakistan did not have any effect on the financial statements except for IAS-19
+ employee Benefits (Revised) which has been disclosed in Note. 3.23 to these financial statements.
+
+ 2.6 Amendments/interpretations to existing approved accounting standards that have been published but not
+ yet effective
+ The following amendments / interpretations with respect to the approved accounting standards as applicable in
+ Pakistan would be effective from the dates mentioned below against the respective standards / interpretations.
+
+ (i) “IFRS 32 Offsetting financial assets and financial liabilities “ - (effective for periods beginning on or
+ after January 1, 2014). These amendments address inconsistencies in current practice when applying
+ the offsetting criteria in IAS-32 Financial Instruments: Presentation. These amendments clarify the
+ meaning of ‘currently has a legally enforceable right of set-off’: and that some gross settlement
+ systems may be considered equivalent to net settlement.
+
+ (ii) “IAS-36 Impairments of assets - recoverable amount disclosures for non-financial assets “ - (effective
+ for periods beginning on or after January 1, 2014). These narrow-scope amendments address the
+ disclosure of information about the recoverable amount of impaired assets if that amount is based
+ on fair value less cost of disposal.
+----
+52 Mughal Iron & Steel Industries Limited
+
+
+
+
+ NOTES TO AND FORMING PART OF THE
+ FINANCIAL STATEMENTS
+ for the year ended June 30, 2014
+ Rupees Note 2014 2013
+
+
+ 6.LONG TERM DEPOSITS & LOANS
+ (Considered good)
+ Long term deposits
+ Related parties
+ - Al-Bashir Steel Industries (Private) Limited 500,000 500,000
+ Others
+ - Lesco 12,852,000 12,852,000
+ - Others 4,831,313 4,071,313
+ 18,183,313 17,423,313
+ Long term loan to related parties
+ - Employees – (secured) 6.1 1,442,715 –
+ Less: Current maturity (618,180) –
+ 824,535 –
+ 19,007,848 17,423,313
+
+ 6.1 This represents interest free vehicle loan to employees. These are secured against post dated security cheques.
+
+ Rupees Note 2014 2013
+
+
+ 7. DEFERRED TAX ASSET
+ Deferred tax asset
+ Deferred taxation - net 19.2 – 3,095,976
+ – 3,095,976
+
+ 8. STOCK IN TRADE
+ Raw material 1,082,698,119 410,248,164
+ Finished goods 547,927,209 53,662,217
+ 1,630,625,328 463,910,381
+ Stock in transit 1,052,690,308 9,065,088
+ 2,683,315,636 472,975,469
+
+ 9.TRADE DEBTS
+ Considered good - unsecured
+ Related parties
+ - Mughal Steel Metallurgies Corporation Limited 141,686,862 1,393,499
+ Others 179,362,601 229,167,124
+ 321,049,463 230,560,623
+
+ 9.1 As of June 30, aging analysis of trade debts is as follow:
+
+ - Not yet due 42,367,593 229,398,274
+ - Past due 1-30 days 67,360,679 –
+ - Past due 31-90 days 207,331,575 –
+ - Over 90 days 3,989,616 1,162,349
+ 321,049,463 230,560,623
+----
+Annual Report for the year ended June 30, 2014 53
+
+
+
+
+9.2 The maximum aggregate amount of balance outstanding in respect of related parties at the end of any month
+ during the year was Rs. 166.586 million. (2013: Rs.7.056 million). Balance amounting to Rs. 2.827 million in
+ respect of related party is past due 90 days.
+
+Rupees Note 2014 2013
+
+
+10.ADVANCES
+ (Considered good)
+ Related party
+ - Employees - secured
+ - Executives 10.1 1,858,641 1,541,600
+ - Others 6,141,217 4,953,425
+ 7,999,858 6,495,025
+ - Advances against expenses 190,245 –
+ 8,190,103 6,495,025
+ Others
+ - Suppliers 286,359,591 66,544,079
+ 294,549,694 73,039,104
+
+10.1 These are provided to employees under their terms of employment. These are secured against gratuity.
+
+10.1.1 Reconciliation of carrying amount of advances from employees
+
+Rupees Note 2014 2013
+Opening balance 6,495,025 3,083,046
+Add: Disbursements 7,968,122 9,435,298
+ 14,463,147 12,518,344
+Less: Repayments (6,463,289) (6,023,319)
+Closing balance 7,999,858 6,495,025
+
+11.
+ SHORT TERM PREPAYMENTS & OTHER RECEIVABLES
+ (Considered good)
+ Prepayments 687,650 799,706
+ Letters of credit 8,144,419 10,151,530
+ Other receivables
+ - Related parties
+ - Employees 618,180 –
+ - Mughal Steel Metallurgies Corporation Limited 2,400,000 –
+ - Other 2,088,796 2,508,803
+ 5,106,976 2,508,803
+ 13,939,045 13,460,039
+
+12.
+ REFUNDS DUE FROM THE GOVERNMENT
+ Advance income tax 297,273,252 180,856,758
+ Export regulatory duty refundable 12.1 54,148,408 54,148,408
+ Sales tax refundable 218,476,281 255,054,893
+ 569,897,941 490,060,059
+
+12.1 Government of Pakistan (GoP) imposed regulatory duty on export of scrap and steel products with the objective
+ to protect the local steel industry. This duty was not applicable in respect of goods manufactured and exported
+----
+Annual Report for the year ended June 30, 2014 55
+
+
+
+
+Rupees Note 2014 2013
+
+
+15. (DEFICIT) ON REMEASUREMENT OF AVAILABLE FOR
+ SALE INVESTMENTS TO FAIR VALUE
+ Un-realized (loss) on available for sale investments
+ Opening balance (569,000) (800,000)
+ Un-realized gain on re-measurement of investments to fair value – 231,000
+ Loss realized on de-recognition of available for sale investments 569,000 –
+ Closing balance – (569,000)
+
+16.
+ REVENUE RESERVE
+ Un-appropriated profit
+ Opening balance 128,667,062 148,598,974
+ Profit after taxation for the year 390,859,859 127,660,961
+ Share issue costs (1,501,200) –
+ Actuarial (loss) on defined benefit plan (12,119,565) (993,973)
+ Bonus shares issued (Refer Note. 14) – (146,598,900)
+ 505,906,156 128,667,062
+
+17.
+ LONG TERM FINANCING - BANKING COMPANIES
+ (Secured)
+ Bank Alfalah Limited (BAFL) 17.1 350,788,250 217,167,500
+ MCB Bank Limited (MCB) 17.2 92,627,474 100,964,812
+ 443,415,724 318,132,312
+ Less: Current maturity shown under current liabilities (188,770,159) (155,736,208)
+ Long term portion 254,645,565 162,396,104
+
+17.1 Terms & conditions of borrowings from Bank Alfalah Limited are as follows:
+ Loan outstanding 130.300 million 220.487 million
+ Nature of facility LTFF (P&M)-I Term Finance / LTFF-II
+ Sanctioned limit 153.000 million 250.000 million
+ Markup Rate SBP rate +1.50 % p.a. 6MK+2% p.a.
+ Total installments 12 quarterly 12 quarterly
+ No. of installments outstanding 6 quarterly 12 quarterly
+ Date of final repayment October 05, 2015 October 04, 2017
+
+ Purpose:
+ New plant of new re-rolling mill
+ Import of new melting furnace & ancillary components
+
+ Security/collateral:
+ - 1st exclusive charge of Rs. 100.000 million on land, building & steel structure of new re-rolling
+ mill section.
+ - 1st hypothecation charge of Rs. 650.000 Million on plant & machinery of new re-rolling mill.
+ - Exclusive charge of Rs. 250.000 million on Plant & machinery of new Electric Furnace, CCM, Load
+ Management System and auxiliary components.
+ - Personnel guarantees of all directors and Chief Executive Officer
+----
+56 Mughal Iron & Steel Industries Limited
+
+
+
+
+ NOTES TO AND FORMING PART OF THE
+ FINANCIAL STATEMENTS
+ for the year ended June 30, 2014
+ 17.2 Terms & conditions of borrowings from MCB Bank Limited are as follows:
+ Loan outstanding 36.000 million 56.627 million
+ Nature of facility DF LF I&II
+ Sanctioned limit 40.000 million 142.050 million
+ Markup Rate 3MK+1.5% 3MK+1.5%
+ Total installments 10 quarterly 13-14 quarterly
+ No. of installments outstanding 9 quarterly 3-7 quarterly
+ Date of final repayment July 01, 2016 January 12, 2016
+
+ Purpose:
+ To finance cost of construction of building / civil works, electric panel / wires and errection of induction
+ furnace.
+
+ To finance two brand new induction furnaces and parts of related accessories, electrical equipment and
+ associated costs for grid station purchased directly from LESCO against their demand notices
+
+ Security/collateral:
+ - 1st specific charge of Rs. 876.000 million over specific fixed assets of the company
+ - 1st pari passu charge of Rs. 507.000 million, 2nd charge of Rs. 310.000 million and 5th charge of
+ Rs. 100.000 million over current assets of the company,
+ - Personnel guarantees of all directors and Chief Executive Officer
+
+ Rupees Note 2014 2013
+
+
+ 18.
+ LONG TERM LOANS FROM RELATED PARTIES
+ (Unsecured and Interest free)
+ Loan from:
+ - Mughal steel 18.1 964,004,469 1,322,254,092
+ - Directors & Sponsors 18.2 870,459,709 –
+ 1,834,464,178 1,322,254,092
+
+ 18.1 This represents interest free and unsecured loan from Mughal Steel, an unincorporated entity. The loan is
+ not repayable within the next twelve months. There is no fixed tenure for repayment of this liability and in the
+ absence of the availability of a defined repayment schedule, the fair value of the loan is not determinable and
+ hence it has been stated at cost.
+
+ 18.2 This represent interest free and unsecured loan from the directors of the Company. The loan is not repayable
+ within the next twelve months. There is no fixed tenure for repayment of these liabilities and in the absence of
+ the availability of a defined repayment schedule, the fair value of these loans is not determinable and hence
+ they have been stated at cost.
+----
+60 Mughal Iron & Steel Industries Limited
+
+
+
+
+ NOTES TO AND FORMING PART OF THE
+ FINANCIAL STATEMENTS
+ for the year ended June 30, 2014
+ Rupees Note 2014 2013
+
+
+ 21.
+ MARK-UP ACCRUED ON SECURED LOANS
+ From banking companies in respect of:
+ Long term financing 11,612,591 9,321,785
+ Short term borrowing 28,900,342 18,740,516
+ 40,512,933 28,062,301
+
+ 22.SHORT TERM BORROWINGS
+ (Secured)
+ From banking companies
+ Cash finance 563,501,952 320,786,640
+ Running finance 266,174,717 200,000,000
+ Other financing facilities 1,973,064,822 542,274,395
+ 22.1 2,802,741,491 1,063,061,035
+ Temporary overdraft 22.2 – 7,889,001
+ 2,802,741,491 1,070,950,036
+
+ 22.1 These finances are obtained against a total facility of Rs. 4,864.000 million (2013: 2,815.000 million) and carry
+ markup ranging from 3 months Kibor or SBP rate plus 1 % to 2.25%. These are secured against pledge of
+ stocks, 1st pari passu charge of Rs.1,974.000 million, second charge of Rs. 310.00 million and 5th charge of Rs.
+ 100.00 million over the present & future current assets of the company. ranking charge of Rs. 333.00 million
+ over the present and future current assets of the company, Lien on import documents, Duly executed trust
+ receipts, Lien on export documents, Shipping guarantees & personal guarantees of directors.
+
+ 22.2 This represented un-presented cheques to be met with subsequent deposits.
+
+ Rupees Note 2014 2013
+
+
+ 23.
+ CONTINGENCIES AND COMMITMENTS
+ Contingencies
+ Guarantees issued by banks 124,400,000 29,533,000
+
+ Commitments
+ Non capital expenditure
+ Raw material 1,045,055,729 1,969,738,124
+ Stores & spares 43,422,522 –
+ Capital expenditure
+ Capital expenditure 8,254,250 66,899,812
+----
+62 Mughal Iron & Steel Industries Limited
+
+
+
+
+ NOTES TO AND FORMING PART OF THE
+ FINANCIAL STATEMENTS
+ for the year ended June 30, 2014
+ Rupees Note 2014 2013
+
+
+ 27.
+ ADMINISTRATIVE EXPENSES
+ Directors’ remuneration 9,000,000 9,000,000
+ Salaries and benefits 27.1 32,577,753 23,622,973
+ Traveling and conveyance 3,872,234 3,647,978
+ Postage, telegram and telephone 597,663 542,531
+ Printing, stationery & office supplies 399,316 122,581
+ Legal and professional charges 3,424,018 4,647,640
+ Auditors’ remuneration 27.2 905,000 420,000
+ Entertainment 723,170 1,944,300
+ Fee & subscription 1,095,170 2,783,045
+ Rent, rates & taxes 1,581,000 1,663,518
+ Repair and maintenance 231,190 968,264
+ Computer expenses 216,500 789,200
+ Vehicle running & maintenance 2,471,734 2,555,796
+ Utilities 10,019,659 10,746,658
+ Insurance 1,963,365 390,333
+ Charity & Donations 27.3 3,384,094 1,367,606
+ Miscellaneous expenses – 207,503
+ Balances written off – 2,562,413
+ Depreciation 4.2 9,186,931 9,693,050
+ 81,648,797 77,675,389
+
+
+ 27.1 This includes Rs.2.001 million (June 30,2013 (Restated): Rs.1.343 million) on account of retiremnet benefit
+ charge.
+
+ 27.2
+ Auditors’ remuneration
+ Audit fee 885,000 400,000
+ Out of pocket 20,000 20,000
+ 905,000 420,000
+
+ 27.3 The directors or their spouse had no interest in the donee’s fund.
+
+ Rupees Note 2014 2013
+
+
+ 28.
+ OTHER INCOME
+ Income from financial assets
+ Interest / profit on deposit with banks 183,214 1,297,761
+ Profit on short term investment – 572,575
+
+ Income from non - financial assets
+ Other income – 1,019,079
+
+ Income from related parties
+ Lease rental Income 3,480,000 2,640,000
+ 3,663,214 5,529,415
+----
+Annual Report for the year ended June 30, 2014 65
+
+
+
+
+ Pending Before Appeal against O-in-Original/ Remarks 
+ O-in-Appeal No. & date.
+
+ President of Pakistan Representations by the Notice for production of records
+ department against FTO order
+ dated 17.01.2014 in complaint
+ No. 954/LHR/Cust(59)/ 1744/2013 
+ Appellate Tribunal Inland O-in-A No.33/A-II/2011 dated 
+ Revenue, Lahore 10.01.2012 
+ FTO Complaint No. 741/LHR/ST(16) FTO decision in favor of
+ 1323/2012 regarding SRO 308(1) company, pending for
+ /2008 (rate difference) implementation of FTO order
+ FTO Complaint No. 378-80/LHR/IT FTO decision in favor of
+ (290-92)/713-15/2012 regarding company, pending for
+ compensation for delayed refunds implementation of FTO order
+
+
+
+Rupees 
+ 2014 2013
+
+
+31. EARNING PER SHARE - BASIC & DILUTED
+ There is no dilutive effect on the basic earnings per share which is based on:
+ Profit after taxation 390,859,859 127,660,961
+ Weighted average number of ordinary shares 82,041,153 74,027,919
+ Basic earning per share 4.76 1.72
+
+32.
+ CASH & CASH EQUIVALENTS
+ Cash and bank balances 117,345,747 103,953,771
+ Short term financing (2,802,741,491) 1,070,950,036
+ (2,685,395,744) (966,996,265)
+
+33. PLANT CAPACITY AND ACTUAL PRODUCTION
+ Production at normal capacity in Metric Tonne
+ - Melting 294,000 78,000
+ - Rolling 675,000 675,000
+ Actual production in Metric Tonne
+ - Melting 46,732 19,845
+ - Rolling 112,771 36,443
+
+33.1 Low production during the period is due to gas and electricity shortages.
+34. NUMBER OF EMPLOYEES
+ Number of employees as at June 30 416 282
+ Average number of employees during the year 349 255
+
+
+35. RELATED PARTY DISCLOSURES
+ The related parties comprise of directors, major shareholders, key management personnel, entities over
+ which the directors are able to exercise influence, entities under common directorship and employees’ funds.
+ Transactions with related parties are given below, while the balances outstanding at the year end are disclosed
+ in their respective notes. Remuneration of chief executive, directors and executives are disclosed in notes 36
+ to the financial statements respectively.
+----
+66 Mughal Iron & Steel Industries Limited
+
+
+
+
+ NOTES TO AND FORMING PART OF THE
+ FINANCIAL STATEMENTS
+ for the year ended June 30, 2014
+ Disclosure of transactions between the Company and related parties:
+
+ Relationship Nature of Transaction 2014 2013
+ Rupees in thousand
+
+
+ (i) Associated companies - common
+ directorship
+ - Mughal Steel (Sole Proprietor) - Sale of goods 1,542,627,120 773,166,401
+ - Rental Income 1,080,000 1,440,000
+ - Net loan repaid /
+ disbursed 358,249,623 405,296,234
+ - Mughal Steel Metallurgies
+ Corporation Limited - Sale of goods 163,759,595 18,946,817
+ - Rental income 2,400,000 1,200,000
+ - Al-Bashir Steels Industries
+ (Private) Limited - Rental expense 1,440,000 1,440,000
+ (ii) Employee benefits - Payments for gratuity 383,544 –
+ - Payment of WPPF 6,161,494 6,079,581
+ (iii) Directors - Loan disbursed 870,459,709 –
+
+ Sale and purchase transactions have been carried out on commercial terms and conditions under comparable
+ uncontrolled price method. Outstanding balances with related parties as at year end have been disclosed in
+ relevant notes. Details of key management personnel is given in Note 36. below. Transactions at non arm’s
+ length, if any, are approved by the BoD.
+
+ 36. REMUNERATION OF CHIEF EXECUTIVE, DIRECTORS & EXECUTIVES
+ Chief Executive Directors
+ 2014 2013 2014 2013
+
+
+ Managerial remuneration 3,000,000 3,000,000 6,000,000 6,000,000
+ Number of persons 1 1 3 3
+
+ Executives
+ 2014 2013
+
+
+ Managerial remuneration 19,699,891 16,782,163
+ Other allowances 6,580,062 1,678,216
+ 26,279,953 18,460,379
+ Number of persons 23 16
+
+ 36.1 No meeting fee has been paid to any director of the Company during the period. Chief executive and directors
+ are provided with Company maintained cars for business use only. Executives include employees whose
+ annual basic salary is more than Rs. 500,000/-.
+----
+Annual Report for the year ended June 30, 2014 67
+
+
+
+
+37. FINANCIAL INSTRUEMNTS AND RELATED DISCLOSURES
+37.1 Risk management framework
+ The Company’s activities expose it to a variety of financial risks. The Board of Directors has overall
+ responsibility for the establishment and oversight of the Company’s risk management framework. The
+ Board is also responsible for developing and monitoring the Company’s risk management policies. The
+ Board meets frequently throughout the year for developing and monitoring the Company’s risk management
+ policies. The Company’s risk management policies are established to identify and analyze the risks faced by
+ the Company, to set appropriate risk limits and controls, and to monitor risks and adherence to limits. Risk
+ management policies and systems are reviewed regularly to reflect changes in market conditions and the
+ Company’s activities. The Company, through its training and management standards and procedures, aims to
+ develop a disciplined and constructive control environment in which all employees understand their roles and
+ obligations.
+
+ Maturity
+ Up to one year After one year Total
+
+
+37.2 Financial instruments as per balance sheet
+ FINANCIAL ASSETS
+ (Non interest bearing)
+ Loans & receivables
+ Long-term deposits & loans – 19,007,848 19,007,848
+ Trade debts 321,049,463 – 321,049,463
+ Advances 6,141,217 – 6,141,217
+ Other receivables 5,106,976 – 5,106,976
+ Cash and bank balances 117,345,747 – 117,345,747
+ Total 2014 449,643,403 19,007,848 468,651,251
+ Total 2013 343,518,222 17,854,312 361,372,534
+ FINANCIAL LIABILITIES
+ (Interest bearing)
+ At amortized cost
+ Long term financing - banking companies 188,770,159 254,645,565 443,415,724
+ Short term borrowings 2,802,741,491 – 2,802,741,491
+ (Non interest bearing)
+ At cost
+ Long term loans from related parties – 1,834,464,178 1,834,464,178
+ At amortized cost
+ Trade and other payables 230,293,986 – 230,293,986
+ Mark-up accrued on secured loans 40,512,933 - 40,512,933
+ Total 2014 
+ 3,262,318,569 2,089,109,743 5,351,428,312
+ Total 2013 1,511,465,052 1,484,650,196 2,996,115,248
+ On balance sheet gap
+ Total 2014 (2,812,675,166) (2,070,101,895) (4,882,777,061)
+ Total 2013 (1,167,946,830) (1,466,795,884) (2,634,742,714)
+ Off balance sheet financial instruments
+ Letter of credits 1,096,732,501
+ Letter of guarantees 124,400,000
+ Total 2014 
+ 1,221,132,501
+ Total 2013 2,066,170,936
+----
+68 Mughal Iron & Steel Industries Limited
+
+
+
+
+ NOTES TO AND FORMING PART OF THE
+ FINANCIAL STATEMENTS
+ for the year ended June 30, 2014
+ 37.2.1 The respective interest/markup rates for the monetary financial asset and liabilities are mentioned in
+ respective notes to the financial statements.
+
+ 37.2.2 Fair value
+ The carrying values of the financial assets and financial liabilities approximate their fair values except for
+ loans from related parties and long term investments in subsidiary as disclosed in note. 18 and 5 respectively
+ to the financial statements. Fair value is the amount for which an asset could be exchanged, or a liability
+ settled, between knowledgeable, willing parties in an arm’s length transaction. If the transaction is not based
+ on market terms, or if a market price cannot be readily determined, then an estimate of future cash payments
+ or receipts, discounted using the current market interest rate for a similar financial instrument, is used to
+ approximate the fair value.
+
+ 37.3 Financial Risk Factors
+ The Company is exposed to the following risks from its use of financial instruments:
+
+ - Credit Risk
+ - Liquidity Risk
+ - Market Risk
+
+ 37.4 Credit risk
+ Credit risk is the risk of financial loss to the Company if a customer or counter party to a financial instrument
+ fails to meet its contractual obligations, and arises principally from investments, long term security deposits,
+ advances to employees, deposits, trade debts, other receivables and bank balances . The carrying amount of
+ financial assets represents the maximum credit exposure before any credit enhancements. The maximum
+ exposure to credit risk at the reporting date was:
+
+ Rupees 
+ 2014 2013
+
+
+ Long term investments – 431,000
+ Long term security deposits 19,007,848 17,423,312
+ Trade debts 321,049,463 230,560,623
+ Advances 6,141,217 6,495,025
+ Other receivables 5,106,976 2,508,803
+ Bank balances 116,621,323 103,598,241
+ 467,926,827 361,017,004
+
+ Geographically there is no concentration of credit risk. The maximum exposure to credit risk for trade debts
+ at the reporting date are with dealers within the country. Concentration of credit risk arises when a number of
+ counter parties are engaged in similar business activities or have similar economic features that would cause
+ their abilities to meet contractual obligation to be similarly effected by the changes in economic, political or
+ other conditions. The Company believes that it is not exposed to major concentration of credit risk.
+
+ The Company’s most significant amount receivable is from Mughal Steel Metallurgies Corporation Limited
+ (2013: M/s Khalid Rauf). This is included in total carrying amount of trade receivables as at reporting date.
+
+ Bank balances are held only with reputable banks with high quality credit ratings. Advances to employees
+ are not exposed to any material credit risk since these are secured against their salaries / gratuity payable.
+ Geographically there is no concentration of credit risk as all export sales are against advances. The maximum
+ exposure to credit risk for trade debts at the reporting date are with customers within the country .
+
+ The Company’s exposure to credit risk is influenced mainly by the individual characteristics of each customer.
+ To manage exposure to credit risk in respect of trade receivables, management reviews credit worthiness,

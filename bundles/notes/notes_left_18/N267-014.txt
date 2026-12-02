@@ -1,0 +1,493 @@
+Label: N267-014
+Company: AKZO
+Report year (YEAR): 2016
+
+Strategic
+
+ performance
+
+
+
+
+External - Operational External - Operational • Centrally monitor access control processes to our key IT
+ Business
+ systems to improve protection of critical business data
+Environmental risks and liabilities Information technology • Improve end-user awareness and behavior via cyber
+
+ performance
+ security campaigns and IT security e-learning training to
+Due to the nature of our business, we use – and have used One effect of the company’s longer term IT strategy is prevent and detect potential vulnerabilities
+in the past – organic and inorganic compounds (some increased reliance on fewer consolidated critical applications, • Continue with the roll-out of the new IM security standard
+of which are hazardous to the environment) in product including our industrial process control systems. The for industrial control systems to our manufacturing
+development programs and manufacturing. We have been, amount of digital exchanges of business transactions with locations
+and may still be, exposed to risks of environmental releases customers, suppliers and other stakeholders is increasing. • Further test and improve the IT security response and
+and contamination with associated risk of substantial Non-availability of our critical IT systems, or unauthorized incident management process
+costs related to compliance with environmental laws and access through cybercrime or other events, can have a
+
+
+ Leadership
+regulations, and claims relating to property damage and direct impact on our production processes, our competitive
+personal injury. The trend that, with time, regulations and position and our reputation. External - Financial
+standards are becoming increasingly stringent continues and
+is in part a reflection of growing public concern about human Mitigating actions Post-retirement benefits
+health and the environment in general. • Continuously test and update the systems used for
+ information security as part of the strategic IT security Our current policy is to contribute to defined contribution
+Mitigating actions roadmap 2016-2017 schemes wherever possible, although we still have a number
+• Conduct our activities in the safest and most responsible • Improve and implement measures such as redundant of defined benefit pension and healthcare schemes from the
+
+ Governance and
+ manner design, back-up processes, virus protection, anti-spoofing past. Generally, these schemes have been funded through
+• Contingency plans and assignment arrangements are in and advance forensic scanning to protect and detect IT external trusts or foundations, where AkzoNobel faces the
+ place to mitigate known material operational risks and security vulnerabilities potential risk of funding shortfalls.
+
+ compliance
+ monitor progress
+• A dedicated group of experts assesses, manages and Mitigating actions
+ resolves environmental liabilities. Sites with a higher • Our policy is to offer defined contribution schemes to new
+ environmental risk profile are subject to management employees and, where appropriate, to existing employees.
+ review periodically The most significant defined benefit schemes are the
+• Mandatory annual environmental liability reviews are ICI Pension Fund and the AkzoNobel (CPS) Pension
+ conducted to review risks, monitor progress in resolving Scheme in the UK. Both are closed to new entrants. They
+
+ Financial
+ our liabilities and assess changes in company exposure are managed and controlled by independent trustees.
+• Corporate directives are issued for recurring risk The funded status of these schemes is affected by
+ categories such as manufacturing sites that are closing
+ information
+ the trustees’ investment decisions, market conditions,
+• Environmental standards and regulations are integrated demographic experience and any regulatory actions. This
+ from the design phase of new plants onwards may require additional funding from the former employing
+• Recognize environmental clean-up cost or entities and Akzo Nobel N.V. and may adversely impact
+ indemnifications against earnings where a potential liability our business and results
+ has materialized, cash outflow is probable and can be • We practice proactive pension risk management and
+ reliably estimated Colleagues from our Technical Service and Quality Assurance groups in Europe and North continuously review options to reduce the financial risks
+ America teamed up to devise new digital solutions that are making technical service reporting
+• Innovation efforts to remain at the forefront of new, associated with all of our defined benefit plans (see
+ Sustainability
+ more efficient. As well as improving quality, customer issues can now be identified and resolved
+ sustainable product introductions much faster. Note 15 to the Consolidated financial statements)
+
+
+ statements
+ AkzoNobel Report 2016 | Strategic performance 51
+----
+SERVING OUR CHEMICALS
+ Now you can breath
+ CUSTOMERS IN CHINA
+ AS ONE OF THE BIGGEST It’s an irresistible combination, one which has seen the country become firmly
+ established as one of the world’s most attractive investment opportunities. The
+ AND MOST VIBRANT chemical industry in particular has been drawn to China, where the demand for
+ more innovative products and solutions has never been stronger.
+
+ MARKETS IN THE WORLD, Our Specialty Chemicals business continues to have a strong and growing pres-
+ ence in China, having adapted to today’s fast-paced business environment to build
+
+ CHINA IS AT THE FORE- a manufacturing base that’s focused on meeting ever-changing customer needs.
+
+ With demand for the essential ingredients we create increasing all the time, being
+ FRONT OF MANY OF closer to your customers is becoming ever more important. Our footprint in China
+ reflects this, with Specialty Chemicals having invested more than half a billion euros
+
+ TODAY’S MOST EXCITING
+ in the region over the last eight years.
+
+ The business’ biggest facility in China is the Ningbo multi-site, which has quickly
+
+ NEW DEVELOPMENTS. developed into one of the country’s most strategic chemical production hubs. First
+ opened in 2008, around 500 people now work at the site and produce essential
+ ingredients including chelates, ethylene amines and organic peroxides.
+ IT’S A CENTER FOR During 2016, two new plants were inaugurated in Ningbo – an alkoxylation facility
+
+ INNOVATION AND A MAJOR
+ which will primarily cater to the domestic demand in China’s agrochemical and
+ personal care markets; as well as the world’s largest unit for making organic perox-
+ ides that are used to crosslink plastics and rubbers.
+
+ GLOBAL BUSINESS HUB. We also announced the relocation and expansion of a large organic peroxides
+ factory in the Tianjin region. The €90 million facility – to be located in the Nangang
+ Chemical Park – will utilize state-of-the-art technology that meets new and more
+ stringent safety and environmental standards introduced by the Chinese govern-
+ ment. The new plant will see capacity increases in all of its production units, which
+ will help us to match the increase in customer demand we expect in the next five
+ years. It’s expected be operational in late 2018.
+
+ Our investments in China this year underline our commitment to accelerating our
+ organic growth ambitions and strengthening our competitive edge. As one of our
+ most strategically important markets, it will continue to play a vital role in helping
+ our customers make people’s lives more liveable and inspiring.
+
+
+84 Business performance | AkzoNobel Report 2016
+----
+Segment information
+
+
+ Decorative Paints Performance Coatings Specialty Chemicals
+ Whether our customers are professionals or DIY-ers, they We are a leading supplier of performance coatings with As a major producer of specialty chemicals with leadership
+ want great paint that gives a great finish. We supply a strong brands and technologies. Our high quality products positions in many markets, like surfactants, polymer
+ variety of quality products for every situation and surface, are used to protect and enhance everything from ships, chemistry, pulp processing and chlor-alkali, we make sure
+ including paints, lacquers and varnishes. We also offer cars, aircraft, yachts and architectural components that industries worldwide are supplied with high quality
+ a range of mixing machines and color concepts for the (structural steel, building products, flooring) to consumer ingredients and process aids for the manufacture of
+ building and renovation industry. Our specialty coatings for goods (mobile devices, appliances, beverage cans, life’s essentials.
+ metal, wood and other building materials lead the market. furniture) and oil and gas facilities.
+
+
+ Information per Business Area
+ Revenue from Amortization and
+ third parties Group revenue depreciation Incidentals Operating income ROS%1
+ In € millions 2015 2016 2015 2016 2015 2016 2015 2016 2015 2016 2015 2016
+ Decorative Paints 3,954 3,792 4,007 3,835 (150) (134) – 9 345 366 8.6 9.3
+ Performance Coatings 5,938 5,640 5,955 5,665 (146) (140) – (24) 792 735 13.3 13.4
+ Specialty Chemicals 4,965 4,760 4,988 4,783 (320) (324) 31 – 609 629 11.6 13.2
+ Corporate and other 2 5 (91) (86) (10) (8) 80 32 (173) (211) – –
+ Total 14,859 14,197 14,859 14,197 (626) (606) 111 17 1,573 1,519 9.8 10.6
+
+
+ Invested capital Total assets Total liabilities Capital expenditures ROI%2
+ In € millions 2015 2016 2015 2016 2015 2016 2015 2016 2015 2016
+ Decorative Paints 2,643 2,595 4,588 4,511 1,741 1,687 158 107 11.7 12.8
+ Performance Coatings 2,510 2,713 4,359 4,674 1,624 1,811 147 159 29.4 29.4
+ Specialty Chemicals 3,352 3,494 4,570 4,755 1,252 1,315 331 356 16.3 17.9
+ Corporate and other 1,324 1,464 2,446 2,256 4,366 4,349 15 12 – –
+ Total 9,829 10,266 15,963 16,196 8,983 9,162 651 634 14.0 15.0
+ 1
+ ROS% is calculated as EBIT (operating income excluding incidentals) as percentage of group revenue.
+ 2
+ ROI% is calculated as EBIT (operating income excluding incidentals) of the last 12 months as percentage of average invested capital of the last 12 months. Invested capital is calculated as total assets (excluding cash and cash
+ equivalents, investments in associates, the receivable from pension funds in an asset position and assets held for sale) less current tax liabilities, deferred tax liabilities and trade and other payables.
+
+
+
+
+ Regional information
+ Intangible assets and property,
+ Revenue by region of destination plant and equipment Invested capital Capital expenditures
+
+ In € millions 2015 2016 2015 2016 2015 2016 2015 2016
+ The Netherlands 693 651 1,681 1,805 2,070 2,214 102 114
+ Other European countries 5,687 5,456 2,256 2,369 3,035 3,229 258 210
+ US and Canada 2,494 2,351 1,208 1,278 1,865 1,844 100 103
+ Latin America 1,483 1,338 401 500 580 721 34 42
+ Asia 3,796 3,710 2,515 2,539 2,099 2,064 146 157
+ Other regions 706 691 98 112 180 194 11 8
+ Total 14,859 14,197 8,159 8,603 9,829 10,266 651 634
+
+
+
+
+136 Financial information | AkzoNobel Report 2016
+----
+Strategic
+
+ performance
+
+
+
+Goodwill and other intangibles per segment
+
+
+
+ Business
+ Brands with Other intangibles
+ Goodwill indefinite useful lives with finite useful lives Total intangibles
+In € millions 2015 2016 2015 2016 2015 2016 2015 2016
+
+
+ performance
+Decorative Paints 36 40 1,907 1,928 265 228 2,208 2,196
+Performance Coatings 731 954 – – 278 372 1,009 1,326
+Specialty Chemicals 557 559 – – 382 332 939 891
+Total 1,324 1,553 1,907 1,928 925 932 4,156 4,413
+
+
+
+
+Average revenue growth rates Brands with indefinite useful lives are almost fully related EBITDA-margin development projections were extra-
+
+
+ Leadership
+ to Dulux, which is the major brand, due to its global polated beyond the five-year explicit forecast period for
+In % per year 2017-2021
+ presence, high recognition and strategic nature. Other another five years, applying reduced average growth rates.
+Decorative Paints 3.4%
+ intangibles include licenses, know-how, intellectual prop-
+Performance Coatings 2.6%
+ erty rights, emission rights and development cost. Both at The key assumptions used in the projections are:
+Specialty Chemicals 2.1%
+ year-end 2016 and 2015, there were no purchase commit- • Revenue growth: based on actual experience, analysis
+ ments for individual intangible assets. No intangible assets of market growth and the expected market share
+ were registered as security for bank loans. development
+ • EBITDA-margin development: based on actual
+
+ Governance and
+ Impairment experience and management’s long-term projections
+ In 2016, we recorded incidental impairment charges of
+ €43 million for brands, customer lists and other intangibles For all business units, a terminal value was calculated
+
+
+ compliance
+ to align with the value in use as a result of a revised busi- based on the long-term inflation expectations of
+ ness outlook for certain activities in Performance Coatings. 1.2 percent. The estimated pre-tax cash flows are
+ The discount rates used for the fair value calculations discounted to their present value using a pre-tax weighted
+ range from 10.3 percent to 13.8 percent. average cost of capital. The discount rates are determined
+ for each business unit and range from 8.3 percent to
+ Impairment testing 11.4 percent, with a weighted average of 9.3 percent.
+ Goodwill and other intangibles with indefinite useful lives
+
+ Financial
+ are tested for impairment per business unit (one level A sensitivity test for growth assumptions (a 50 percent
+ below segment level) in the fourth quarter or whenever an reduction of the growth rate), EBITDA-margin development
+ assumptions (a one percentage point decrease) as
+ information
+ impairment trigger exists. The impairment test is in prin-
+ ciple based on cash flow projections of the five-year plan. well as for the weighted average cost of capital (a one
+ Elements considered to determine if a diffferent approach percentage point increase) confirms sufficient headroom in
+ would be more appropriate are, among others, high all businesses.
+ growth/emerging economies, geo expansion opportuni-
+ ties, introduction of new product ranges and opportunities No impairment charges were recognized in relation to the
+ from market consolidation. In 2016, the above exception annual impairment test, both in 2015 and 2016.
+ was applied for Decorative Paints Asia and Decorative
+ Paints Latin America, for which the revenue growth and Sustainability
+
+ statements
+ AkzoNobel Report 2016 | Financial information 149
+----
+9 Note 9: Property, plant and equipment
+
+
+
+
+ Property, plant and equipment Capital expenditures
+ • In Decorative Paints, we continued to invest in growth
+ Construction
+ Plant in progress markets, with investments in our Chengdu Plant,
+ equipment and China, in creating efficiency in Europe, in particular
+ Buildings and Other prepayments Assets not in Ashington, UK, and through optimization of our
+ In € millions and land machinery equipment on projects used Total
+ manufacturing footprint
+ Balance at January 1, 2015 • In Performance Coatings, we invested in production
+ Cost of acquisition 2,319 6,261 922 813 70 10,385 facilities in mature and growth markets to increase
+ Accumulated depreciation/impairments (1,193) (4,533) (695) (68) (61) (6,550) capacity and improve efficiency. In 2016, we started
+ Carrying value 1,126 1,728 227 745 9 3,835 building a new production facility for powder coatings
+ near Mumbai, India and another in Changzhou, China
+ Movements in 2015
+ • In Specialty Chemicals, we invested in several asset
+ Acquisitions – 11 1 1 – 13 integrity and efficiency improvement projects as well
+ Divestments (8) (11) (6) (4) (1) (30) as growth projects for specific segments. In 2016, we
+ Capital expenditures 21 134 31 465 – 651 officially opened two new plants at our Ningbo multi-
+ Transfer between categories 81 279 60 (420) – – site in China, where Polymer Chemicals commissioned
+ Depreciation (75) (336) (76) – – (487) the world’s largest DCP plant and Surface Chemistry
+ Impairments (11) (2) (1) (7) – (21) inaugurated a new finishing (alkoxylation) plant
+ Changes in exchange rates 12 16 6 9 (1) 42
+ Total movements 20 91 15 44 (2) 168 Impairments
+ The impairments recorded in 2016 were mainly related to
+ Balance at December 31, 2015
+ assets of Performance Coatings. In 2015, several small
+ Cost of acquisition 2,403 6,670 999 863 66 11,001
+ impairments were recorded, spread over all businesses.
+ Accumulated depreciation/impairments (1,257) (4,851) (757) (74) (59) (6,998)
+ Carrying value at December 31, 2015 1,146 1,819 242 789 7 4,003
+ Financial lease
+ Movements in 2016 The carrying value of the property, plant and equipment
+ Acquisitions 6 44 – – – 50 financed by hire purchase and leasing and not legally
+ Divestments (12) (3) (3) (1) – (19) owned by the company was €63 million (2015: €39 million)
+ Capital expenditures 31 99 36 468 – 634 of which €36 million is related to Buildings and land and
+ Transfer between categories 80 207 46 (333) – – €27 million to Plant equipment and machinery.
+ Depreciation (74) (326) (81) – (1) (482)
+ Impairments (7) (6) (3) (3) – (19)
+ In 2016, we entered into new financial leases of
+ Other – 28 – – – 28
+ €28 million, which were reported on the line Other.
+ Changes in exchange rates 15 16 (4) (32) – (5)
+ Total movements 39 59 (9) 99 (1) 187
+
+ Balance at December 31, 2016
+ Cost of acquisition 2,529 6,987 1,052 976 57 11,601
+ Accumulated depreciation/impairments (1,344) (5,109) (819) (88) (51) (7,411)
+ Carrying value at December 31, 2016 1,185 1,878 233 888 6 4,190
+
+
+
+
+150 Financial information | AkzoNobel Report 2016
+----
+12 Note 12: Inventories 13 Note 13: Trade and other receivables
+
+
+
+
+ Inventories Trade and other receivables Allowance for impairment of trade receivables
+
+ In € millions 2015 2016 In € millions 2015 2016 In € millions 2015 2016
+ Raw materials and supplies 450 480 Trade receivables 2,267 2,272 Balance at January 1 95 102
+ Work in progress 87 82 Prepaid expenses 62 55 Additions charged to income 43 48
+ Finished products and goods for resale 967 970 Tax receivables other than income tax 155 180 Release of unused amounts (17) (26)
+ Total 1,504 1,532 Receivables from associates and 29 13 Utilization (18) (19)
+ joint ventures Currency exchange differences (1) 2
+ FX and commodity contracts 24 29 Balance at December 31 102 107
+ Of the total carrying value of inventories at year-end 2016,
+ Other receivables 204 238
+ €54 million is measured at net realizable value (2015:
+ Total 2,741 2,787
+ €51 million). In 2016, €66 million was recognized in the The addition to and release of the allowance for
+ statement of income for the write-down of inventories impairment have been included in the statement of income
+ (2015: €63 million), while €17 million of write-downs were Trade receivables are presented net of an allowance for under Selling expenses.
+ reversed (2015: €15 million). There are no inventories impairment of €107 million (2015: €102 million). In 2016,
+ subject to retention of title clauses. €48 million of impairment losses were recognized in the The maximum exposure to credit risk at the reporting
+ statement of income (2015: €43 million), whilst €26 million date is the carrying value of each class of receivables
+ was reversed (2015: €17 million). mentioned. We do not hold any collateral for trade
+ receivables. We do not have a significant customer
+ Other receivables include the current part of the escrow concentration.
+ account of the Akzo Nobel (CPS) Pensions Scheme
+ in the UK amounting to €54 million (2015: €34 million),
+ see Note 15.
+
+ Ageing of trade receivables
+
+ In € millions 2015 2016
+ Performing accounts receivable 2,026 2,058
+
+ Past due accounts receivables
+ and not impaired
+ < 3 months 200 185
+ > 3 months 25 13
+ Impaired accounts receivables 118 123
+ Allowance for impairment (102) (107)
+ Total trade receivables 2,267 2,272
+
+
+
+ With respect to the trade and other receivables that are
+ neither impaired nor past due, there are no indications
+ as of reporting date that the debtors will not meet their
+ payment obligations.
+
+
+
+
+152 Financial information | AkzoNobel Report 2016
+----
+Strategic
+
+ performance
+
+
+
+borrowings is calculated as a total of long and short-term Fair value per financial instrument category
+borrowings less cash and cash equivalents, adding an after- Carrying value per IAS 39
+tax amount for the underfunding of post-retirement benefit category
+
+ Business
+obligations and lease commitments. Loans and At fair value
+ Carrying Out of scope receivables/ through profit Total
+ In € millions amount of IFRS 7 other liabilities or loss carrying value Fair value
+
+Fair value of financial instruments 2015 year-end performance
+and IAS 39 categories
+ Other financial non-current assets 903 666 237 – 237 255
+ Trade and other receivables 2,741 217 2,500 24 2,524 2,524
+In the table “Fair value per financial instrument category” Cash and cash equivalents 1,365 – – 1,365 1,365 1,365
+insight is provided in the recognition of the respective Total financial assets 5,009 883 2,737 1,389 4,126 4,144
+financial instruments per IAS 39 category. The total
+carrying value is based on the accounting principles
+
+
+ Leadership
+ Long-term borrowings 2,161 – 2,161 – 2,161 2,336
+as outlined in Note 1. The loans, receivables and other Short-term borrowings 430 – 430 – 430 436
+liabilities are recognized at amortized cost, using the Trade and other payables 3,473 1,271 2,137 65 2,202 2,202
+effective interest method. The only financial instruments Total financial liabilities 6,064 1,271 4,728 65 4,793 4,974
+accounted for at fair value through profit or loss are
+ 2016 year-end
+derivative financial instruments and the short-term
+investments included in cash. The fair value of foreign Other financial non-current assets 558 363 195 – 195 216
+
+currency contracts, swap contracts, oil contracts and Trade and other receivables 2,787 235 2,469 83 2,552 2,552
+
+gas and electricity futures was determined by valuation Cash and cash equivalents 1,479 – – 1,479 1,479 1,479
+
+
+ Governance and
+techniques using market observable input (such as foreign Total financial assets 4,824 598 2,664 1,562 4,226 4,247
+currency interest rates based on Reuters) and by obtaining
+quotes from dealers and brokers. Long-term borrowings 2,644 61 2,583 – 2,583 2,801
+
+
+ compliance
+ Short-term borrowings 87 9 78 – 78 78
+The following valuation methods for financial instruments Trade and other payables 3,475 963 2,502 10 2,512 2,512
+carried at fair value through profit or loss are distinguished: Total financial liabilities 6,206 1,033 5,163 10 5,173 5,391
+• Level 1: quoted prices (unadjusted) in active markets for
+ identical assets or liabilities
+• Level 2: inputs other than quoted prices included within for impairment, short-term borrowings and other current amounts owed by each counterparty on a single day in
+ level 1 that are observable for the asset or liability, either liabilities approximate fair value due to the short maturity respect of transactions outstanding in the same currency
+
+ Financial
+ directly (i.e. as prices) or indirectly (i.e. derived from period of those instruments and were determined using may be aggregated into a single net amount that is
+ prices) level 2 fair value methods. For €112 million of Other payable by one party to the other. In certain circumstances
+• Level 3: inputs for the asset or liability that are not based
+ information
+ financial non-current assets a level 3 fair valuation method – e.g. when a credit event such as a default occurs – all
+ on observable market data (unobservable) (discounted cash flow) was used resulting in a deviation outstanding transactions under the agreement may be
+ between the fair value and the carrying value. terminated, the termination value is assessed and a net
+For the purpose of determining the fair value per financial amount is payable in settlement of the transactions.
+instrument category, shown in the column “fair value”
+we estimated the fair value of our long-term borrowings Master netting agreements We have evaluated the potential effect of netting
+based on the quoted market prices (level 1) for the same agreements including the potential effect of rights of
+or similar issues or on the current rates offered to us for We enter into derivative transactions under International set-off. We did not offset any amounts regarding
+debt with similar maturities. The carrying amounts of cash Swaps and Derivatives Association (ISDA) master netting derivative transactions. Sustainability
+and cash equivalents, trade receivables less allowance agreements. In general, under such agreements the
+
+ statements
+ AkzoNobel Report 2016 | Financial information 169
+----
+• In Rotterdam, the Netherlands, new work processes west of the Netherlands. It will be at full capacity of • At LeMoyne in the US, our Specialty Chemicals
+ introduced by our Specialty Chemicals business 105 MW in early 2019. The four companies involved business optimized the furnaces, resulting in savings of
+ resulted in energy savings of €100,000 a year have agreed to source a total of 350 million kWh a year, more than 2,200 tons of direct CO2 per year
+ • At our Decorative Paints site in Garin, Argentina, a equivalent to the total annual consumption of 100,000 • In Jundiaí, Brazil, the electricity contract for our Specialty
+ number of cost-saving measures were introduced Dutch households Chemicals business was changed to 100 percent
+ following an energy scan. These related to the use • Renewable steam: The first steam was delivered from biomass, resulting in a reduction of over 4 kilotons of
+ of LEDs, high efficiency motors and compressor the sustainable steam project in Delfzijl, the Netherlands. CO2 compared with 2016
+ optimization and resulted in savings of €21,000 a year We have signed a 12-year agreement with Dutch energy
+ • The installation of new LED lighting at a Performance provider Eneco to purchase steam generated from Greenhouse gas emissions in million tons
+ Coatings site in Pudong, China, resulted in an energy reclaimed wood. The partnership will help to reduce Direct CO2(e) Mt kg CO2(e) per ton of production
+ reduction of more than 60 percent. The total savings will AkzoNobel’s CO2 emissions by more than 100,000 tons Indirect CO2(e) Mt
+
+ be in excess of €10,000 a year a year
+ • At our Powder Coatings plant in Reading, US, the • Netherlands on-site solar: Solar panels have been
+ 222 224
+ replacement of an old chiller with the latest technology installed at our locations in Amsterdam and Arnhem 221
+ resulted in a 12 percent energy reduction, saving more (100 kW), while construction is ongoing for panels at our 209
+ 2.8 2.8
+ than €100,000 a year R&D facility and factory at Sassenheim (500 kW) 2.3
+ 2.0
+ • In the Netherlands, all sites have made an energy • Renewables in the Nordics: The power contract for 1.6
+ 1.5
+ efficiency plan covering the period 2016 to 2020 the Nordic region was expanded to 60 percent 1.1 1.1
+ renewable energy in 2016. This is mainly comprised
+ Renewable energy of hydro energy, along with wind energy from the 2013 2014 2015 2016
+ Renewable energy is an important aspect of the VindIn consortia
+ improvements required to achieve our 2020 strategic Total greenhouse gas emissions made up of direct emissions from processes and
+ combustion at our facilities and indirect emissions from purchased energy.
+ carbon footprint target. Thanks to these initiatives, the proportion of renewable
+ energy in our operations is at 40 percent.
+ Our renewable energy supply strategy has three Greenhouse gas emissions per Business Area
+ focus areas: protecting our current renewable share, Greenhouse gas emissions from operations
+ participating in cost-effective, large energy ventures Greenhouse gas (GHG) emissions from our facilities are in million tons 2013 2014 2015 2016
+ and exploring commercially feasible on-site renewable primarily related to the fuel and power we use. This section Decorative Paints 0.1 0.1 0.1 0.1
+ energy generation. reflects the performance of our own operations covering Performance Coatings 0.3 0.3 0.2 0.2
+ the gate-to-gate scope. Specialty Chemicals 3.5 3.5 3.4 3.4
+ The diagram on the previous page details our energy
+ mix and renewable energy use. We launched a number Total greenhouse gas emissions per ton of production
+ of key initiatives during 2016 in order to increase the use decreased by 5 percent to 209 kg/ton CO2(e). Absolute
+ of renewables in our energy supplies and decrease our GHG emissions decreased to 3.7 million tons of CO2(e).
+ carbon footprint. These include: These were both caused by a change in product mix and
+ • Krammer wind park: AkzoNobel has formed a unique production volumes of main energy consumers.
+ consortium to source power from renewable energy
+ projects for part of their operations in the Netherlands. • At our Specialty Chemicals site in Alby, Sweden, a new
+ The first deal involves a multi-year agreement with boiler was installed, saving 5,000 tons of direct CO2
+ Krammer wind park, which was established by two per year
+ cooperatives together with 4,000 members in the south-
+
+
+220 Sustainability statements | AkzoNobel Report 2016

@@ -1,0 +1,30 @@
+Label: Q16-023
+
+FILE r.pdf pages=67 ocr=False consolidated_statements=False
+===== PLS page 23 =====
+   H
+   RP
+   Habib Rice Products Ltd.
+   STATEMENT OF PROFIT OR LOSS
+   FOR THE YEAR ENDED JUNE 30, 2026
+   2026   2025
+   NOTE   RUPEES   RUPEES
+Sales - net   25   2,288,052,918   2,136,281,090
+Cost of goods sold   26   (2,087,361,939) (1,966,289,863)
+Gross profit   200,690,979   169,991,227
+Distribution costs   27   (99,072,124)   (159,980,837)
+Administrative expenses   28   (143,139,714)   (141,134,524)
+Other expenses   29   (2,428,964)   (1,635,742)
+Other income   30   1,185,429   17,166,129
+Finance costs   31   (16,629,244)   (7,562,593)
+Loss before levies, minimum tax and final tax   (59,393,638)   (123,156,340)
+Levies, minimum tax and final tax   32   (28,181,528)   (26,214,276)
+Loss after levies, minimum tax and final tax   (87,575,166)   (149,370,616)
+Taxation   33   -   (6,341,379)
+Net loss for the year   (87,575,166)   (155,711,995)
+Loss per share - basic and diluted   34   (2.19)   (3.89)
+The annexed notes from 1 to 44 form an integral part of these financial statements.
+   OWAIS G. HABIB   JAMSHED ALI KHAN   GAFFAR A. HABIB
+   Chief Executive Officer   Chief Financial Officer   Chairman
+ 22
+

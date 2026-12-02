@@ -1,0 +1,805 @@
+Label: N30-021
+Company: Pakistan Cables Limited
+Report year (YEAR): 2025
+
+Organizational Structure
+
+
+ Chief Executive Officer
+
+
+
+
+ Chief Financial Officer Director Operations Director HR
+ and Supply Chain
+
+
+
+
+ Treasury & Engineering CoE
+ Budgeting
+
+
+
+
+ Accounting QHSE ER/IR
+
+
+
+
+ Costing Production HRBP
+
+
+
+
+ Statutory & Supply Chain
+ Mgt. Reporting Admin, Security
+ & Facilities
+
+
+
+
+ Taxation Technical
+
+
+
+
+65 | Pakistan Cables Limited
+----
+Directors’ Report
+ The Board of Directors are pleased to present the 72nd Annual Report along with the audited accounts of Pakistan
+ Cables Limited (the “Company”) for the year ended June 30, 2025.
+
+
+ Overview of the Company
+ The Company is a pioneer in Pakistan’s cable industry. The advances in operational, technical and engineering
+ Company is principally engaged in the manufacture of functions. Initiatives are underway that will continue to
+ conductors, cables and wires for transmission and improve lead times, lower inventories and reduce
+ distribution of electricity since 1953. The Company also wastages. The Company is continuously looking at ways
+ sells PVC compound, Copper Rod, Aluminium Rod and wiring to optimize systems to ensure proper visibility and
+ accessories as part of its portfolio of products. As such the monitoring of key metrics and is placing a greater
+ Company is integrated upstream for three of its critical raw emphasis on reporting through its ERP system. The
+ material inputs, in the form of state-of-the-art Copper Rod, implementation of Oracle Process Manufacturing (OPM)
+ Aluminium Rod and PVC compounding plants. ERP module has been rolled out and implemented, thus
+ expanding the suite of Oracle modules now in use within
+ The Company purchased a plot of land in Nooriabad for the Company.
+ the purposes of establishing new manufacturing facilities.
+ The construction work has been completed and the new The Company has an integrated business approach linking
+ machines purchased have been installed and demand planning with the material and production
+ commissioned. The shifting of machines from Karachi planning to effectively deploy the order fulfilment process.
+ factory to Nooriabad has been largely completed and Through increasing accuracy in forecasting, benefits have
+ primary operations have been consolidated almost started getting realized in several areas. The Company
+ completely in the new plant. The new facility is designed has enhanced production levels with capacity
+ to support an approach towards environmental enhancement and adjustments to support higher
+ sustainability and includes an urban forest with over productivity.
+ 50,000 trees on 3 acres of land. The new facility will enable
+ the Company to operate with improved efficiencies and The Company closely monitors evolving customer needs
+ will enhance capacities of several value streams including and technology trends. A comprehensive product
+ Copper Rod, PVC compound and various different types development program is in place at a cross functional
+ of cables. Two critical additions to the Nooriabad facility level. With a greater emphasis on customer safety in
+ include: a state-of-art CCV line with German engineering recent times, several customers are opting for cables with
+ and technology that will manufacture medium voltage enhanced safety features with greater flame retardancy
+ cables up to 69 kV, the highest voltage grade rating for and low smoke in the event of fire. As such, the Company
+ cables available in Pakistan and the setting-up of is the first in Pakistan to have its Low Smoke Zero Halogen
+ Aluminium Rod Plant, allowing the Company to (LSZH) power cables type tested by the internationally
+ manufacture Aluminium Rod. The Company invested in renowned KEMA Laboratory. As per our knowledge, the
+ 2 MW solar, which further reinforces its commitment to Company is the only cable company in Pakistan to have
+ sustainability and reduces its operating cost. a fire testing laboratory for flame propagation testing. The
+ Company has also added several new products to its
+ Performance Review portfolio including certified solar DC cables, CAT 6 LAN
+ internet cables and a new range of switches and sockets
+ (wiring accessories). The Company earned international
+ Development of Business
+ TUV certification for its locally manufactured solar DC
+ Improvement in business processes is paramount for any
+ cables, becoming the first company in Pakistan to receive
+ industry to stay competitive in today’s market. The
+ this distinction.
+ Company is engaged in continuous improvement exercises
+ to enhance efficiencies and benefit from technological
+
+
+
+71 | Pakistan Cables Limited
+----
+Statement of Financial Position
+ As at June 30, 2025
+ Note 2025 2024
+ (Rupees in ‘000)
+ ASSETS
+ Non-current assets
+ Property, plant and equipment 4 15,765,376 16,631,645
+ Right-of-use assets 5 74,206 97,698
+ Intangible assets 6 23,806 17,716
+ Investment in associated company 7 87,945 -
+ Long-term loans receivable 8 6,420 11,751
+ Long-term deposits 18,538 7,718
+ 15,976,291 16,766,528
+ Current assets
+ Stores and spares 9 115,138 81,616
+ Stock-in-trade 10 7,525,045 5,100,736
+ Trade debts 11 7,591,543 6,370,762
+ Short-term loans and advances 12 69,937 47,019
+ Short-term deposits and prepayments 13 49,162 40,369
+ Short term investment 14 112,154 124,002
+ Other receivables 15 1,069,816 908,221
+ Taxation - payments less provisions 1,305,847 575,912
+ Cash and bank balances 16 376,971 236,057
+ 18,215,613 13,484,694
+ Assets classified as held for sale 17 3,361,945 1,419,385
+ Total current assets 21,577,558 14,904,079
+
+ Total assets 37,553,849 31,670,607
+
+ EQUITY AND LIABILITIES
+ Share capital and reserves
+ Authorised share capital
+ 100,000,000 (June 30, 2024: 100,000,000) ordinary shares of Rs. 10 each 1,000,000 1,000,000
+ Issued, subscribed and paid-up capital 18 544,574 495,067
+ Capital reserves
+ Share premium reserve 19 1,595,139 1,595,139
+ Revaluation surplus on property (land and building) - net of tax 20 4,715,605 4,597,117
+ Revenue reserves
+ General reserve 21 2,943,000 2,618,000
+ Un-appropriated (loss) / profit (316,337) 374,778
+ Total Shareholders' equity 9,481,981 9,680,101
+
+ Non-current liabilities
+ Long-term financing - secured 22 6,535,748 6,924,567
+ Lease liabilities 5 65,679 84,636
+ Staff retirement benefits 23 49,122 54,509
+ Staff compensated absences 24 5,163 4,892
+ Deferred income - Government grant 25 412,347 488,042
+ Deferred taxation 26 129,960 194,057
+ 7,198,019 7,750,703
+ Current liabilities
+ Current portion of long-term financing 22 248,376 195,817
+ Current portion of lease liabilities 5 19,137 14,717
+ Trade and other payables 27 6,978,437 4,287,551
+ Short-term borrowings - secured 28 10,419,782 7,888,660
+ Contract liabilities 29 478,797 771,558
+ Advance against assets classified as held for sale 17 2,425,588 547,449
+ Unclaimed dividend 31,563 33,206
+ Accrued mark-up 272,169 500,845
+ 20,873,849 14,239,803
+ Total liabilities 28,071,868 21,990,506
+
+ Contingencies and commitments 30
+ Total equity and liabilities 37,553,849 31,670,607
+
+ The annexed notes from 1 to 51 form an integral part of these financial statements.
+
+
+
+ Chief Executive Officer Director Chief Financial Officer
+137 | Pakistan Cables Limited
+----
+10. STOCK-IN-TRADE Note 2025 2024
+ (Rupees in ‘000)
+
+ Raw materials [including Rs. 3,066.50 million
+ in transit (2024: Rs. 768.39 million)] 10.1 4,208,007 2,617,543
+ Work-in-process 10.2 1,327,428 899,811
+ Finished goods 10.3 1,584,008 1,457,236
+ Scrap 405,602 126,146
+ 7,525,045 5,100,736
+
+
+
+10.1 Raw material includes slow moving items amounting to Rs. 11.50 million (2024: Rs. 27.24 million) against which provision
+ has been made.
+
+10.2 Work-in-process include slow moving items amounting to Rs. 7.45 million (2024: Rs. 45.56 million) stated at their net realizable
+ values against their cost of Rs. 12.53 million (2024: Rs. 84.31 million).
+
+10.3 Finished goods include items amounting to Rs. 25.07 million (2024: Rs. 424.46 million) stated at their net realizable values
+ against their cost of Rs. 42.83 million (2024: Rs. 476.66 million).
+
+
+
+10.4 Provision against raw materials Note 2025 2024
+ (Rupees in ‘000)
+
+ Balance at the beginning of the year 27,240 32,074
+ Reversal during the year (15,743) (4,834)
+ Balance at the end of the year 11,497 27,240
+
+11. TRADE DEBTS
+
+ Unsecured and non-interest bearing
+ Due from related parties 11.1 674,686 711,157
+ Others 7,003,642 5,754,790
+ 7,678,328 6,465,947
+
+ Allowance for expected credit losses 11.2 (86,785) (95,185)
+ 7,591,543 6,370,762
+
+11.1 The related parties from whom the debts are due are as under:
+
+ Intermark (Private) Limited 641,273 698,933
+ Fauji Fertilizer Company Limited 31,093 6,427
+ International Industries Limited - 1,480
+ International Steel Limited - 2,765
+ National Foods Limited 44 120
+ Cherat Packaging Limited - 1,288
+ Atlas Battery Limited 726 -
+ Cherat Cement Company Limited 1,550 144
+ 11.1.1 674,686 711,157
+
+
+
+
+ Annual Report 2025 | 162
+----
+11.1.1 Above balances are mark-up free and unsecured. Aging of above balances at the reporting date is as follows:
+
+ 2025 2024
+ (Rupees in ‘000)
+
+ Not past due 425,078 358,466
+ Past due 1-365 days 249,608 352,691
+ 674,686 711,157
+
+ None of the above debts are considered to be impaired.
+
+ 11.2 Allowance for expected credit losses
+
+ Balance at the beginning of the year 95,185 52,136
+ (Reversal) / charge during the year - net (8,050) 52,034
+ Trade debts balances written off during the year (350) (8,985)
+ 86,785 95,185
+
+
+
+ 11.3 The related parties from whom the maximum aggregate amount outstanding at any time during the year calculated by
+ reference to month-end balances are as under:
+
+ Note 2025 2024
+ (Rupees in ‘000)
+
+
+ Intermark (Private) Limited 1,028,192 698,933
+ Fauji Fertilizer Company Limited 48,121 15,223
+ National Foods Limited 300 326
+ International Steels Limited 4,276 34,631
+ International Industries Limited 3,708 3,130
+ Cherat Cement Company Limited 12,074 29,078
+ Atlas Battery Limited 726 -
+ Chinoy Engineering & Construction (Private) Limited 26,801 -
+ Cherat Packaging Limited 169 144
+ Aga Khan Cultural Service Pakistan - 2,299
+ National Management Foundation - 2,127
+
+
+
+ 12. SHORT-TERM LOANS AND ADVANCES
+
+ Current portion of long-term loans 8 6,118 6,920
+
+ Short-term advances to employees 9,737 10,414
+ Advances to suppliers 54,082 29,685
+
+ 63,819 40,099
+ 69,937 47,019
+
+
+163 | Pakistan Cables Limited
+----
+13. SHORT-TERM DEPOSITS AND PREPAYMENTS Note 2025 2024
+ (Rupees in ‘000)
+
+ Deposits 31,200 28,236
+ Prepayments 17,962 12,133
+ 49,162 40,369
+
+14. SHORT TERM INVESTMENT
+
+
+ International Industries Limited (IIL) 633,600
+ (June 30, 2024: 633,600) fully paid ordinary shares
+ of Rs.10 each [market value of Rs. 177.01
+ (June 30, 2024: Rs.195.71)] 112,154 124,002
+
+
+15. OTHER RECEIVABLES - considered good
+
+
+ Sales tax refundable 935,294 726,596
+ Receivable from staff pension fund - related party 23.1.2 47,166 84,539
+ Duty draw back claim 76,363 79,229
+ Margin against guarantee - related party 5,885 12,670
+ Receivable from ASC Foundation - related party 690 -
+ Export lien 798 3,630
+ Others 3,620 1,557
+ 1,069,816 908,221
+16. CASH AND BANK BALANCES
+
+ Cash at bank
+ Current accounts - local currency 215,837 78,422
+ - foreign currency 14,189 80,309
+ Saving accounts - local currency 16.1 29,865 14,696
+ 259,891 173,427
+ Islamic
+ Current accounts - foreign currency 15,654 3,597
+ Term deposit receipts 16.2 98,681 58,681
+ 114,335 62,278
+ Cash in hand 2,745 352
+ 376,971 236,057
+
+
+16.1 The profit and loss sharing bank balance carry profit at the rate of 8.00% (2024: 20.50%) per annum.
+
+
+16.2 This includes term deposit certificate placed with local bank and carry profit at declared rates of 6.50% to 18.00%
+ per annum (2024: 16.50% to 18.00%).
+
+
+
+
+ Annual Report 2025 | 164
+----
+20. REVALUATION SURPLUS ON PROPERTY (land and building) - net of tax Note 2025 2024
+ (Rupees in ‘000)
+
+ Leasehold land
+ Balance at the beginning of the year 4,343,413 4,479,828
+ Surplus / (deficit) arising on revaluation carried out during the year 348,500 (136,415)
+ Deficit due to transfer from property, plant and equipment
+ to assets held for sale (163,837) -
+ 4,528,076 4,343,413
+ Building on leasehold land
+ Balance at the beginning of the year 415,903 395,901
+ Surplus arising on revaluation carried during the year 121,712 80,362
+ Deficit due to transfer from property, plant and equipment
+ to assets held for sale (224,387) (37,984)
+ Transferred to unappropriated profit in respect of incremental depreciation
+ charged during the year 20.2 (5,810) (22,376)
+ 307,418 415,903
+ Related deferred tax liability at beginning of the year (162,199) (114,812)
+ Related deferred tax liability on revaluation carried out as at June 30, 2025 (35,296) (23,301)
+ Related deferred tax liability due to transfer from property,
+ plant, and equipment to Assets held for Sale 87,511 11,015
+ Effect of super tax impact on deferred tax liability of revaluation surplus (12,171) (41,590)
+ Related deferred tax liability of amount transferred to unappropriated
+ profit in respect of incremental depreciation charged during the year 20.2 2,266 6,489
+ Balance of deferred tax liability as of the year-end 26 (119,889) (162,199)
+ 4,715,605 4,597,117
+
+
+
+20.1 The revaluation surplus on land and building is a capital reserve and is not available for distribution to the shareholders
+ of the Company in accordance with section 241 of the Companies Act, 2017.
+
+
+20.2 Net transfer to unappropriated profit amounted to Rs. 3.54 million (2024: Rs. 15.89 million).
+
+
+21. GENERAL RESERVE
+
+
+ General reserve is maintained for fulfilling various business needs including meeting contingencies.
+
+
+
+
+ Annual Report 2025 | 166
+----
+23.1.8 Recognised asset / (liability)
+ 2025 2024
+ Note Pension Gratuity Pension Gratuity
+ ----------------------------- (Rupees in '000)-----------------------------
+
+ Balance at the beginning of the year 84,539 (54,509) 30,989 (56,936)
+ Income / (Expense) recognised 23.1.6 (37,373) (7,953) 53,550 (4,911)
+ Payments during the year - 13,340 - 7,338
+ Company's asset / (liability)
+ Balance at the end of the year 47,166 (49,122) 84,539 (54,509)
+
+
+
+23.1.9 Actual return on plan assets 86,362 - 124,754 -
+
+
+23.1.10 Fund investments composition / fair value of plan assets
+
+ 2025 2024 2025 2024
+ (Percentage) (Rupees in '000)
+ Having quoted market price
+ Listed equity shares
+ - International Industries Limited
+ (related party) 7.7% 9% 45,290 50,074
+ - Engro Polymer & Chemicals
+ Limited (Preference shares) 1.7% 2% 9,932 8,327
+
+ Mutual funds
+ - NBP money market fund 0.8% 18% 4,662 96,568
+ - Atlas Islamic Income Fund 0.9% 1.0% 5,239 4,554
+ - Atlas Income Fund 0.4% 0.3% 2,100 1,801
+ - Atlas Money Market Fund 1.3% 1.0% 7,904 6,865
+ - Al-Falah GHP Islamic Income Fund 0.7% 0.6% 4,042 3,549
+
+ Not having quoted market price
+ Government bonds
+ - Pakistan Investment Bonds and
+ Market Treasury Bills 80.6% 61% 473,138 332,972
+ Corporate bonds
+ - TFC Soneri Bank Limited 2.2% 3% 12,987 17,946
+
+ Bank balances 3.7% 4% 22,017 24,216
+ 587,311 546,872
+
+
+
+
+ Annual Report 2025 | 170
+----
+26. DEFERRED TAXATION - net
+ 2024 2025
+ Balance as at Recognised in Recognised in Recognised in Balance as at Recognised in Recognised in Recognised in Balance as at
+ June 30, 2023 statement of surplus on other June 30, 2024 statement of surplus on other June 30, 2025
+ profit or loss revaluation of comprehensive profit or loss revaluation of comprehensive
+ property, plant income property, plant income
+ and equipment and equipment
+
+
+ ---------------------------------------------------------------------- (Rupees in '000) -----------------------------------------------------------------------
+
+
+ Taxable temporary differences on
+
+ Accelerated tax deprecation 51,699 127,924 - - 179,623 324,886 - - 504,509
+ Surplus on revaluation of building
+ on leasehold land 114,812 (6,489) 53,876 - 162,199 (2,266) (40,044) - 119,889
+ Share of surplus on revaluation of land and
+ building of the associated Company 4,312 - (4,312) - - - - - -
+ Share of profit of an equity accounted
+ associated Company 10,617 (10,617) - - - 9,874 - - 9,874
+ 181,440 110,818 49,564 - 341,822 332,494 (40,044) - 634,272
+ Deductible temporary differences on
+
+ Provision for staff retirement benefit (16,520) (7,063) - 2,393 (21,190) 1,099 - 674 (19,417)
+ Provision for doubtful debts (15,120) (22,002) - - (37,122) 3,140 - - (33,982)
+ Provision for slow-moving stores and spares (5,689) (2,428) - - (8,117) (860) - - (8,977)
+ Business losses - - - - - (372,871) - - (372,871)
+ Provision for import levies and other provisions (58,714) (22,622) - - (81,336) 12,271 - - (69,065)
+ (96,043) (54,115) - 2,393 (147,765) (357,221) - 674 (504,312)
+ Deferred taxation - net 85,397 56,703 49,564 2,393 194,057 (24,727) (40,044) 674 129,960
+
+
+ 26.1 Deferred tax balance has been recognised at the rate at which these are expected to be settled / realised.
+
+
+
+ 27. TRADE AND OTHER PAYABLES Note 2025 2024
+ (Rupees in ‘000)
+
+ Creditors 5,239,804 2,623,976
+ Accrued expenses 440,250 680,493
+ Salary and wages payable 21,461 27,479
+ Accrual for import levies 27.2 1,130,017 829,890
+ Payable to staff provident fund - related party 6,430 6,185
+ Workers' profit participation fund - 16,975
+ Workers' welfare fund 1,346 7,515
+ Current portion of deferred income - Government grant 25 75,695 75,685
+ Security deposits from distributors and employees 27.3 5,950 6,139
+ Withholding income tax payable 52,977 10,551
+ Others 4,507 2,663
+ 6,978,437 4,287,551
+
+ 27.1 All the above liabilities are non-interest bearing.
+
+ 27.2 This represents accrual made on account of levies on import of raw materials and machinery.
+
+
+
+
+173 | Pakistan Cables Limited
+----
+28.4 Foreign currency export finance under markup arrangements
+
+ The amount outstanding against the foreign currency export finance facility as at June 30, 2025 available from banks
+ was Rs. 345 million (2024: Nil) earmarked out of the total running finance facilities of Rs. 4,995 million obtained from
+ those banks. At 30 June 2025, the outstanding balance carried markup ranging between 5.00% per annum to 7.00%
+ per annum (2024: Nil).
+
+ 28.5 Export Refinance Scheme
+
+ The amount outstanding against the Export Refinance Scheme as at June 30, 2025 available from bank was Rs. 66
+ million (2024: Nil). The rate of markup on ERF Scheme was at 9.0% per annum (2024: Nil). The total facility available
+ under this arrangement amounts Rs. 2,900 million (2024: Rs. 1,000 million) which is a sub-limit of the above running
+ finance limits.
+
+ 28.6 Other facilities
+
+ The facility for opening letters of credit and guarantees as at June 30, 2025 amounted to Rs. 14,020 million including
+ Rs. 4,150 million relating to the guarantees (2024:Rs. 12,000 million including Rs. 3,650 million relating to the
+ guarantees) of which the amount remained unutilised as at June 30, 2025 was Rs. 8,788 million including Rs. 1,716
+ million relating to the guarantees (2024: Rs. 7,039 million including Rs. 1,469 million relating to the guarantees).
+
+ 28.7 Securities
+
+ These above arrangements are secured by way of joint pari passu hypothecation over current assets of the company
+ of Rs. 23,890 million and ranking charges of Rs. 667 million, Rs. 2,667 million and Rs. 1,000 million for facilities availed
+ from The Bank of Punjab, Faysal Bank Limited and MCB Bank Limited respectively, which will be upgraded to first
+ Joint Pari Passu Charge.
+
+ 29. CONTRACT LIABILITIES
+
+ The contract liabilities primarily relate to the advance consideration received from customers for future sales as per
+ the Company's policy, for which revenue is recognised at a point in time. Revenue recognised from contract liabilities
+ during the year amounts to Rs. 606.28 million (2024: Rs. 515.53 million).
+
+ 30. CONTINGENCIES AND COMMITMENTS
+
+ 30.1 Contingencies
+
+ a) The Company has issued to the Collector of Customs post dated cheques amounting to Rs. 5.43 million (2024:
+ Rs. 5.43 million) against partial exemption of import levies.
+
+ b) Bank guarantees amounting to Rs. 2,434 million (2024: Rs. 2,181 million) have been given to various parties for
+ contract performance, tender deposits, import levies, etc.
+
+ c) Refer note 38 also for tax related details.
+
+ 30.2 Commitments
+
+ a) Aggregate commitments for capital expenditure as at June 30, 2025 amounted to Rs. 231.07 million (2024: Rs.
+ 414.11 million).
+
+
+
+
+175 | Pakistan Cables Limited
+----
+b) Commitments under letters of credit for the import of raw materials, etc. (non-capital expenditure) as at June 30,
+ 2025 amounted to Rs. 2,776.49 million (2024: Rs. 2,763.04 million). These are in respect of the letters of credit
+ opened before the year end but no shipment by then had been made.
+
+ c) The Company has issued a guarantee to Reko Diq Mining Company Ltd (RDMC) to ensure that CECL, an associated
+ company, performs its obligations under the contract with RDMC, with joint and several liability with associated
+ companies, International Industries Limited and International Steels Limited.
+
+
+31. REVENUE FROM CONTRACTS WITH CUSTOMERS 2025 2024
+ (Rupees in ‘000)
+
+ Gross local sales 32,049,866 29,158,709
+ Export sales 1,974,311 1,518,723
+ 34,024,177 30,677,432
+
+ Sales tax (4,935,804) (4,510,395)
+ 29,088,373 26,167,037
+
+31.1 Disaggregation of revenue
+
+ In the following table, revenue is disaggregated by primary geographical markets, major product lines and sales channels:
+
+ 2025 2024
+ Primary geographical markets (Rupees in ‘000)
+
+ Pakistan 27,114,063 24,648,314
+ Africa 1,096,256 714,308
+ North America 368,328 599,362
+ South America 251,941 6,202
+ Middle East 156,235 98,634
+ Asia (other than Pakistan) 101,550 100,217
+ 29,088,373 26,167,037
+
+ Major products lines
+
+ Wire and cables 28,927,490 25,741,768
+ Aluminium profile business 160,883 425,269
+ 29,088,373 26,167,037
+
+ Sales channels
+
+ Goods sold:
+ - directly to consumers 25,121,980 22,265,586
+ - through intermediaries 3,966,393 3,901,451
+ 29,088,373 26,167,037
+
+
+
+
+ Annual Report 2025 | 176
+----
+32. COST OF SALES Note 2025 2024
+ (Rupees in ‘000)
+
+ Opening work-in-process 899,811 786,361
+
+
+ Opening stock - raw material 2,617,543 1,833,785
+ Opening stock - scrap 126,146 44,868
+ 2,743,689 1,878,653
+ Purchases of raw material 25,520,378 21,461,427
+ 28,264,067 23,340,080
+ Sales of scrap material during the year (731,209) (314,715)
+ Closing stock - raw material 10 (4,208,007) (2,617,543)
+ Closing stock - scrap 10 (405,602) (126,146)
+ (4,613,609) (2,743,689)
+ 22,919,249 20,281,676
+ Stores and spares consumed 210,096 219,721
+ Fuel and power 775,249 784,714
+ Salaries, wages and benefits 32.1 1,372,521 1,173,783
+ Rent, rates and taxes 32.2 135,022 97,747
+ Insurance 40,088 30,023
+ Repairs and maintenance 133,724 79,901
+ Depreciation 4.1.4 440,283 205,195
+ Amortisation 6.1.1 13,024 5,775
+ Communication and stationery 11,494 13,276
+ Training, travelling and entertainment 404,995 224,780
+ Carriage and forwarding 44,918 46,666
+ Security expense 42,735 38,103
+ General works 73,244 76,757
+ Cost of production 3,697,393 2,996,441
+ 27,516,453 24,064,478
+ Closing work-in-process 10 (1,327,428) (899,811)
+ Cost of goods manufactured 26,189,025 23,164,667
+ Opening stock of finished goods 1,457,236 1,096,209
+ 27,646,261 24,260,876
+ Closing stock of finished goods 10 (1,584,008) (1,457,236)
+ 26,062,253 22,803,640
+
+
+ 32.1 Details of salaries, wages and benefits
+ Salaries, wages and benefits 1,344,301 1,145,424
+ Provident fund contributions 19,383 16,709
+ (Reversal) / charge for pension fund obligation (846) 602
+ Charge for staff retirement gratuity 9,683 11,048
+ 1,372,521 1,173,783
+
+ 32.2 This includes expense relating to short term and low value leases amounting to Rs. 7.88 million (2024: Rs. 8.32 million).
+
+
+
+177 | Pakistan Cables Limited
+----
+42.1.6 Settlement risk
+
+ All transactions are settled / paid for upon delivery as per the advice of the management. The Company's policy is to
+ enter into financial instrument contract by internal guidelines such as approving counter parties and approving credits.
+
+42.1.7 Bank balances
+
+ The Company maintain bank balances with banks having good credit rating. Currently the balances are held with banks
+ having long-term ratings of AAA Rs. 64.51 million (2024: Rs. 177.02 million) and A Rs. 98.68 million (2024: Rs. 58.68 million)
+
+42.2 Liquidity risk
+
+ Liquidity risk is the risk that the Company will encounter difficulty in meeting its financial obligations as they fall due.
+ Liquidity risk arises because of the possibility that the Company could be required to pay its liabilities earlier than
+ expected or difficulty in raising funds to meet commitments associated with financial liabilities as they fall due. The
+ Company’s approach to managing liquidity is to ensure, as far as possible, that it will always have sufficient liquidity
+ to meet its liabilities when due, under both normal and stressed conditions, without incurring unacceptable losses or
+ risking damage to the Company's reputation.
+
+ Following are the contractual maturities of undiscounted financial liabilities, including interest payments (based on
+ the remaining period to maturity):
+ 2025
+ Contractual cash flows
+ Carrying Total contractual Six months Six to One to More than
+ amount cash flows or less twelve months two years two years
+ ------------------------------------------(Rupees in '000)------------------------------------
+ Non-derivative
+ Financial liabilities
+ Long-term financing
+ including mark up thereon 7,268,346 (11,327,270) (555,660) (465,827) (1,297,533) (9,008,250)
+ Trade and other payables 5,627,288 (5,627,288) (5,627,288) - - -
+ Lease liabilities 84,816 (111,213) (24,421) (36,041) (50,751) -
+ Short-term borrowings
+ including mark up thereon 10,602,307 (10,602,307) (10,602,307) - - -
+ 23,582,757 (27,668,078) (16,809,676) (501,868) (1,348,284) (9,008,250)
+
+ 2024
+ Contractual cash flows
+ Carrying Total contractual Six months Six to One to More than
+ amount cash flows or less twelve months two years two years
+ ------------------------------------------(Rupees in '000)-------------------------------------
+ Non-derivative
+ Financial liabilities
+ Long-term financing
+ including mark up thereon 7,863,845 (14,252,250) (745,184) (768,878) (2,187,526) (10,550,662)
+ Trade and other payables 3,184,179 (3,184,179) (3,184,179) - - -
+ Lease liabilities 99,353 (157,871) (25,096) (11,136) (36,716) (84,923)
+ Short-term borrowings
+ including mark up thereon 8,200,361 (8,200,361) (8,200,361) - - -
+ 19,347,738 (25,794,661) (12,154,820) (780,014) (2,224,242) (10,635,585)
+
+
+42.2.1 The contractual cash flows relating to the above financial liabilities have been determined on the basis of mark-up
+ rates effective as at June 30 (and includes both principal and interest payable thereon). The rates of mark-up have
+ been disclosed in note 22 and 28 to these financial statements.
+
+
+ Annual Report 2025 | 184
+----
+45.1 Relationship with Shariah-compliant financial institutions
+
+ Islamic banks
+ The Company has facilities with Faysal Bank Limited for Letter of Credits (Sight - Under Murabaha Arrangement),
+ Running Musharakah (RM), Running Musharakah - Short Term Finance (Sub Limit of RM - upto 180 days),Import
+ Murabaha (Sub limit of RM), Letter of Guarantee under Kafalah Arrangement (Sub Limit of RM) amounting to Rs.
+ 1,000 million, Rs. 2,500 million, Rs. 2,500 million, Rs. 500 million and Rs. 100 million respectively.
+
+ The Company has facilities with Meezan Bank Limited for Running Musharakah (RM), Musawammah (Sub limit of
+ RM), Letter of Guarantee (Sub Limit of RM), Sight LC and Usance LC, Ijarah Non-Commercial Vehicle amounting to
+ Rs. 1,500 million, Rs. 1,500 million, Rs. 0.85 million, Rs. 1000 million and Rs. 25 million.
+
+ The Company has a Diminishing Musharakah facility amounting to Rs. 230.01 million with First Habib Modaraba.
+
+ The Company has facilities with MCB Islamic Bank Limited for Letter of Guarantees (LG), Musharakah Running
+ Finance (Sub limit of LG), Murabaha (Local/Import (Sub limit of LG)), Istisna (Local (Sub limit of LG)) and Letter or
+ Credits - Sight (Foreign (Sub limit of LG)) amounting to Rs. 1,000 million, Rs. 1,000 million, Rs. 1,000 million, Rs. 1,000
+ million and Rs. 1,000 million.
+
+ Takaful operators
+
+ The company has no relationship with takaful operators.
+
+46. REMUNERATION OF THE CHIEF EXECUTIVE, DIRECTORS AND EXECUTIVES
+
+46.1 Remuneration of the chief executive, directors and executives
+
+ The aggregate amount charged in these financial statements for remuneration including all benefits to the chief
+ executive and executives of the Company were as follows:
+
+
+
+ 2025 2024
+ Chief Executives Chief Executives
+ Executive Executive
+ ---------------------------------(Rupees in ‘000)--------------------------------
+ Managerial remuneration
+ (including performance bonus) 45,421 336,208 42,012 343,598
+ Utilities and others 6,352 4,816 4,907 21,301
+ Retirement benefits 1,385 12,856 2,587 14,198
+ 53,158 353,880 49,506 379,097
+
+ Number of persons 1 57 1 58
+
+
+
+
+ Annual Report 2025 | 192
+----
+Categories of Shareholders
+As at June 30, 2025
+ No. of No. of Percentage
+ Shareholders Shares
+Associated Companies, Undertakings and Related Parties 2
+INTERNATIONAL INDUSTRIES LIMITED 9,325,438 17.12%
+SHIRAZI INVESTMENTS (PVT) LIMITED 2,295,975 4.22%
+
+Mutual Funds 4
+CDC - TRUSTEE GOLDEN ARROW STOCK FUND 42,660 0.08%
+CDC - TRUSTEE NIT-EQUITY MARKET OPPORTUNITY FUND 21,991 0.04%
+CDC - TRUSTEE ABL STOCK FUND 9,380 0.02%
+CDC - TRUSTEE AKD OPPORTUNITY FUND 2,916 0.01%
+
+Directors, Chief Executive Officer, their Spouses
+and Minor Children 9 14,683,699 26.96%
+
+Executives 7 24,113 0.04%
+
+Public Sector Companies and Corporations - - -
+
+Banks, Development Finance Institutions, Non-Banking Finance
+Companies, Insurance Companies, Takaful, Modarabas and
+and Pension Funds 10 1,243,970 2.28%
+
+Shareholders holding five Percent or more voting
+rights in the Company 3 10,434,201 19.16%
+
+General Public (Local) 2,269 14,080,166 25.86%
+
+General Public (Foreigner) 88 202,789 0.37%
+
+Others 29 2,090,120 3.84%
+
+Total 2,421 54,457,418 100.00%
+
+
+
+
+ Annual Report 2025 | 200

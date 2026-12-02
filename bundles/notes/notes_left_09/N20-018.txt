@@ -1,0 +1,118 @@
+Label: N20-018
+Company: Globe Textile Mills Limited
+Report year (YEAR): 2024
+
+GLOBE TEXTILE MILLS LTD.
+PERFORMANCE OF THE COMPANY AT A GLANCE
+YEAR ENDED JUNE 30, 2024
+2018 2019 2020 2021 2022 2023 2024
+Rupees in thousand
+RESTATED
+
+STATISTICAL SUMMARY
+(Loss)/Profit before taxation (1,964) (2,237) (4,204) (3,039) (3,176) (3,263) (4,478)
+(Loss)/Profit after taxation (1,964) (2,237) (4,204) (3,039) (3,176) (3,263) (4,478)
+Total Assets 57,395 56,372 54,055 53,102 52,393 51,820 50,384
+Paid-up-capital 163,674 163,664 163,664 163,664 163,664 163,664 163,664
+Shareholders' equity 56,705 54,467 50,262 47,222 44,046 40,784 36,306
+
+0.346451336 0.332797683 —0.3071048 0.288530159 0.269124548 0.24919347 0.22183253
+EARNING AND PAY OUT
+(Loss)/Earning per share after taxation (0.12) (0.137) (0.257) (0.186) (0.194) (0.199) (0.274)
+Break-up value 3.46 3.32 3.07 2.88 2.69 2.49 2.21
+Bonus shares - - - - - - -
+Cash dividend - - - - - - -
+FINANCIAL RATIOS
+Current Assets: Current Liabilities - - - - - - -
+Long-term Debts: Equity - - - - - - -
+PRODUCTION
+Cotton yarn (000 Kgs) - - - - - - -
+----
+3.15 Related party transactions
+Related parties comprises of entities having directors in common with the Company, major shareholders of the
+Company, directors and other key management personnel. Transactions with related parties are entered into at
+rates negotiated with them (agreed terms).
+3.16 Change in accounting policy
+Previously, sum of current tax expense calculated as per applicable tax laws, prior year tax expense and deferred
+tax was recorded as income tax expense.
+During the year the Institute of Chartered Accountants of Pakistan has issued the guidance for accounting of
+minimum and final taxes through circular No. 7/2024 dated May 15, 2024, and defined following two
+approaches:
+Approach 1:
+Designate the amount calculated as tax on gross amount of revenue or other basis as a levy within the scope of
+IFRIC 21/IAS 37 and recognize it as an operating expense. Any excess over the amount designated as a levy is
+then recognized as current income tax expense falling under the scope of IAS 12.
+Approach 2:
+Designate the amount of tax calculated on taxable income using the notified tax rate as an income tax within the
+scope of IAS 12 ‘Income Taxes' and recognize it as current income tax expense. Any excess over the amount
+designated as income tax is then recognized as a levy falling under the scope of IFRIC 21/IAS 37.
+; During the year end 30 June 2024, the company has revised its accounting policy and adopted approach 1.
+The Company has not restated its financial statements as per IAS 8, so the impact is not material.
+----
+June 30, June 30,
+2024 2023
+(Restated)
+10. ADMINISTRATIVE EXPENSES Note ---Rupees in '000'---
+Management Fee 948 881
+Subscription, fees and taxes 162 145
+Security Expenses 14 12
+Office rent 1,120 1,042
+Utilities Expenses 517 481
+Professional charges - 40
+Printing, stationery and others 2 14
+Advertisement - 9
+Auditors' remuneration 10.1 282 281
+| 3,045 2,905
+| 10.1 Auditor's remuneration
+Annual audit fee 200 200
+Fee for half yearly review & code of corporate governance 75 n
+certification.
+Out of pocket expenses 7 10
+282 281
+11. OTHER EXPENSES
+Depreciation - idle plant and equipment - 358
+Impairment - idle plant and equipment 4 1,433 -
+1,433 358
+12 TAXATION
+12.1. The income tax assessments of the Company have been finalised up to and including the tax year 2023.
+13. LOSS PER SHARE - BASIC & DILUTED
+. Loss after taxation (4,478,000) (3,263,000)
+Weighted average number of shares 16,366,351 16,366,351
+Basic & diluted - loss per share (Rupees) (0.27) (0.20)
+14. REMUNERATION OF CHIEF EXECUTIVE OFFICER, DIRECTORS AND EXECUTIVES
+No remuneration or benefit has been paid to chief executive officer and directors of the Company
+during the year (2023: nil). There were no executives of the Company during the year.
+----
+15. RELATED PARTY TRANSACTIONS
+The related parties of the Company include entities having directors in common with the Company,
+major shareholders of the Company, directors and other key management personnel as disclosed in note
+3.14.
+June 30, June 30,
+Related Part Nature of Nature of transaction / 2024 2023
+y relationship balance ---Rupees in '000'---
+2 . Payment received from
+Chie Executive Director Chief Executive Officer of - 219
+Officer
+the Company.
+M/s. Globe Common
+Textile Mills Directorshi Payable 1,120 5,672
+(OE) Limited 7
+16. FINANCIAL INSTRUMENTS BY CATEGORY
+Amortised EVTOCI FVTPL TOTAL
+cost
+June 30, 2024
+Financial assets
+Due from related party 50,345 - - 50,345
+Cash and bank balance 39 - - 39
+50,384 - : 50,602
+Financial liabilities
+Accrued liabilities and other
+payables 14,078 - - 14,078
+June 30, 2023
+Financial assets
+. Due from related party 50,345 - - 50,345
+Cash and bank balance 41 - - 41
+50,386 - = 50,602
+Financial liabilities
+Accrued liabilities and other
+payables 11,036 - - 11,036

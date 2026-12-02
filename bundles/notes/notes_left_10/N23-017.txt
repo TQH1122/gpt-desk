@@ -1,0 +1,756 @@
+Label: N23-017
+Company: The Hub Power Company Limited
+Report year (YEAR): 2025
+
+Company Profile
+The Hub Power Company Limited (HUBCO) is Pakistan’s first
+and one of the largest Independent Power Producers (IPP)
+with a combined power generation capacity of 2,289 MW,
+and now a diversified group with investments in power,
+mining, oil & gas, NEVs and EV charging infrastructure.
+
+
+
+
+ Vision
+ “Fueling lives through energy.”
+
+
+
+
+ Mission
+ "To be a growth-oriented company recognized for
+ international standards in safety and environment
+ in providing reliable and affordable energy;
+ serving the country, its stakeholders and local
+ community as a responsible corporate citizen."
+
+
+
+09 | HUBCO Integrated Annual Report 2025
+----
+Geographical Presence
+ ISLAMABAD
+ OFFICE
+ THALNOVA
+ 330 MW
+ NEL
+ TEL 225 MW
+ 330 MW
+ SECMC
+ 7.6 MTPA** LEL
+ 84 MW
+ HEAD OFFICE
+
+ PIOGCL
+ 10.6 MMBOE*
+
+
+
+ HUB
+ SITE
+
+
+ CPHGC
+ 1320 MW
+
+
+
+
+ * GAS PROCESSING
+ PLANT CAPACITY
+ **COAL MINING
+ CAPACITY
+
+
+
+
+ | HUBCO
+00 15 | HUBCO
+ Annual
+ Integrated
+ ReportAnnual
+ 2024 Report 2025
+----
+Key financial data (unconsolidated) of last six years is as follows:
+Rs. in millions
+ Fiscal year 2025 2024 2023 2022 2021 2020
+ ending June
+ Turnover 13,210 41,534 44,516 62,544 32,292 27,524
+ Profit 19,079 33,879 30,942 21,128 21,434 10,167
+ Assets 91,533 157,390 151,823 154,008 160,007 164,521
+ Dividend 17,512 22,700 31,132 14,917 9,080 -
+
+Value of investments of provident fund and gratuity scheme based on their respective audited accounts as of June 30,
+2024, are as follows:
+
+ Fund Rs. in million
+ Provident Fund 3.9
+ Gratuity Fund 292
+
+
+Risk Management & Strategy for Mitigating Risks
+The Company remains steadfast in upholding rigorous standards in risk management, recognizing that a comprehensive
+and forward-looking approach is essential for operational resilience and long-term strategic success. Our Enterprise
+Risk Management (ERM) framework, embedded within our corporate governance structure, facilitates the proactive
+identification, evaluation and mitigation of risks across all levels of the organization.
+
+To address principal risks, we have deployed robust mitigation strategies, including diversifying energy sources,
+establishing alternative revenue streams and strengthening operational resilience through targeted maintenance and
+capacity-building programs. These efforts are guided by our defined risk appetite, ensuring that risk-taking is aligned
+with our strategic objectives and that potential impacts are effectively managed.
+
+Through continuous monitoring and timely reporting, our proactive risk management framework enables us to adapt
+swiftly to emerging uncertainties, safeguard stakeholder value, and maintain sustainable performance in a dynamic
+operating environment.
+
+For further information on key risks and mitigation, please refer to page 91 of the Annual Report.
+
+
+Health, Safety & Environment (HSE)
+At HUBCO, health, safety and environmental well-being of our employees, contractors, local communities and
+ecosystem are central to our operations. We view a safe workplace not only as a legal and moral obligation but as
+the foundation for sustainable business success.
+
+Our integrated Health, Safety & Environment (HSE) Management System aligns with international standards including
+ISO 45001, ISO 14001 and the Process Safety Management (PSM) standard based on OSHA CFR 1910.119. This system
+is designed to prevent serious, process-related incidents that could affect personnel, contractors, off-site communities,
+or the environment and cause significant loss.
+
+For more details, please refer to page 111 of the Annual Report.
+
+Environment, Social & Governance (ESG)
+HUBCO progressively embeds ESG principles at the core of its operations, reflecting its commitment to sustainable
+and responsible growth. Since establishing the Sustainable Growth Committee (SGC) in 2024, HUBCO has strengthened
+its governance framework to oversee ESG strategy and performance.
+
+
+ HUBCO Integrated Annual Report 2025 | 46
+----
+Metrics Units TEL TNPTL Headoffice NEL Laraib Cumulative
+ Total Electricity
+ Generated (Base Fuel) GWh 1,745 1,946 0 39 356 4,086
+
+
+ Total Electricity Generated GWh 1.66 1.79 0 0 0 3.45
+ (by generators)
+
+ Electricity Dispatched GWh 1,594 1,768 0 38 354 3,754
+
+
+ Electricity Import GWh 3.94 2.80 0.07 1.15 0.31 8.27
+
+
+Table 3. Energy metrics
+
+
+ Electricity is generated through both base fuels and • Motion Sensor Lighting: In the powerhouse, a
+ renewable sources. HUBCO also utilizes diesel generators significant number of LED lights have been replaced
+ at selected facilities and imports electricity to supplement with motion sensor lights to further reduce
+ operational needs. Total electricity dispatched stood at unnecessary energyusage. This change has reduced
+ 3,754 GWh. The company actively conducts energy audits daily consumption from 216 units to 86 units,
+ and performance reviews to optimize energy utilization. equating to a daily saving of 129.6 units and a
+ Although the current contribution of renewable energy monthly saving of approximately 3,888 units.
+ is significant in specific areas, HUBCO remains focused
+ on expanding clean energy adoption across all operations These initiatives reflect our ongoing efforts to
+ to support a more sustainable energy mix. reduce the energy requirements of our operations
+ through the adoption of efficient technologies and
+ As part of our WWF Green Office commitments to practices. We continue to identify and implement
+ improving energy efficiency and reducing overall energy solutions that support our broader sustainability
+ consumption, we have implemented several targeted and environmental objectives.
+ measures at LEL Head office, NBE plant site and the
+ HUBCO head office: No energy is consumed outside the organization.
+
+
+ • Lighting Retrofit: We replaced 400W conventional
+ 3. Air Quality
+ Tango lights with energy-efficient 100W LED lights. HUBCO implements comprehensive air emissions
+ This has led to a monthly energy saving of monitoring across its power generation facilities
+ approximately 2,880 kWh. to ensure compliance with environmental
+ regulations and to minimize impacts on air quality.
+ • Office Lighting Upgrade: Conventional fluorescent Emissions of key pollutants such as NOx, SOx,
+ tube rods in the office sitting area were replaced and PM are tracked based on each plant’s
+ with long-lasting and energy-efficient LED lights. operational and technological setup.
+ The previous setup consumed 6,049 units per
+ month, whereas the new LED system consumes
+ only 1,329 units, resulting in a monthly energy
+ saving of 4,720 units.
+
+
+
+
+ HUBCO Integrated Annual Report 2025 | 106
+----
+HUBCO actively supports other industries and educational Hours worked
+institutions in enhancing HSE awareness. In this regard,
+comprehensive training sessions conducted at organizations Contractor Hubco
+such as Haleeb Foods Pvt. Ltd., along with Process Safety
+ NEL 183,744 266,256
+awareness sessions at the University of Engineering and
+Technology, Lahore. LEL 141,440 278,560
+
+ TEL 1,504,130 501,588
+
+ TNPTL 1,252,052 467,948
+
+ Table 8. Hours worked
+
+
+
+
+HSE Trainings
+In FY 2025, HUBCO conducted 1,670 HSE and technical training sessions, delivering over 23,110 man-hours of focused learning.
+Our comprehensive training programs cover critical areas such as Cardinal Rules, Permit-to-Work systems, firefighting and
+emergency response, risk assessment and hazard control, incident investigation, behavioral safety, confined space entry, SCBA
+use, chemical handling, spill prevention, waste management, ISO 14001:2015 and ISO 45001:2018 standards, crisis management,
+pre-startup safety reviews, and Process Safety Management including Process Hazard Analysis.
+
+These programs are delivered through a combination of classroom sessions, toolbox talks, practical drills, and expert-led
+modules, ensuring that employees are equipped with the knowledge, skills, and mindset necessary to perform their duties
+safely and responsibly. HUBCO’s training system is designed to address the needs of new employees, those transferred
+between sites, supervisors and promoted personnel, as well as contractor employees. A robust system is in place to provide
+initial HSE orientation for new or transferred staff and contractors, while management personnel receive specialized training
+to lead effective HSE management within their areas of responsibility.`
+
+Line management is responsible for ensuring that all employees under their supervision receive adequate training,
+supported by periodic refresher courses and competency demonstrations through job cycle checks and assessments.
+Training programs are developed based on detailed position- and individual-specific training needs analyses that identify
+the essential safety competencies required for each role. This approach ensures HUBCO’s workforce remains proficient,
+motivated, and fully aligned with our commitment to operational safety excellence.
+
+
+Asset Integrity and Critical Incident Management
+Maintaining asset integrity is essential to ensure safety, reliability, and environmental
+protection. HUBCO has established robust systems for asset monitoring, preventive
+maintenance, and lifecycle management across all facilities. Regular audits are
+conducted to ensure compliance with maintenance plans.
+
+A robust protocol is in place to manage critical incidents, incorporating early warning
+systems, contingency planning, and emergency response training. These measures
+ensure swift and effective action in the event of equipment failure or environmental
+risk, safeguarding both people and the environment. Skilled firefighting, medical,
+and emergency response teams are available on-site 24/7. To maintain readiness and
+adherence to protocols, regular emergency drills are conducted.
+
+
+
+
+115 | HUBCO Integrated Annual Report 2025
+----
+Six Years Statement of Financial
+Position at a glance
+ 2025 2024 2023 2022 2021 2020
+ Rs. (Millions) Rs. (Millions) Rs. (Millions) Rs. (Millions) Rs. (Millions) Rs. (Millions)
+
+
+ASSETS
+NON-CURRENT ASSETS
+Fixed Assets
+ Property, plant and equipment 4,449 4,901 6,760 8,314 10,257 12,146
+ Intangibles - 1 1 2 6 26
+Long term investments 64,806 63,993 62,825 60,320 57,295 56,549
+Long term loan to subsidiary 3,266.57 - 3,846 1,489 - -
+Long term deposits 8 14 13 9 22 22
+ 72,530 68,909 73,445 70,134 67,580 68,743
+CURRENT ASSETS
+ Stores, spares and consumables 433 638 850 1,016 1,378 1,722
+ Stock-in-trade 301 2,263 2,253 1,831 2,806 6,319
+ Trade debts - 62,917 55,084 62,919 72,206 75,031
+ Loans and advances 34 87 50 47 686 160
+ Prepayments and other receivables 17,359 20,220 19,557 17,673 15,051 12,035
+ Cash and bank balances 876 2,356 584 388 301 511
+ 19,003 88,481 78,378 83,874 92,428 95,778
+
+
+
+TOTAL ASSETS 91,533 157,390 151,823 154,008 160,008 164,521
+
+EQUITY AND LIABILITIES
+SHARE CAPTIAL AND RESERVE
+ Share Capital
+ Authorised 17,000 17,000 17,000 17,000 17,000 17,000
+ Issued, subscribed and paid-up 12,972 12,972 12,972 12,972 12,972 12,972
+ Capital Reserve
+ Share premium 5,600 5,600 5,600 5,600 5,600 5,600
+ Revenue Reserve
+ Unappropriated profit 57,681 55,241 42,884 42,916 36,353 24,108
+ TOTAL EQUITY 76,253 73,813 61,456 61,488 54,925 42,680
+NON-CURRENT LIABILITIES
+ Long term loans - 9,737 14,796 21,786 30,420 34,006
+ Long term lease liabilities 128 154 173 189 264 294
+ 128 9,891 14,969 21,975 30,684 34,300
+CURRENT LIABILITIES
+ Trade and other payables 8,065 38,477 36,727 32,145 41,817 55,981
+ Provision For Tax 2,518 2,368 1,654 978 - -
+ Unclaimed dividend 304 231 211 223 228 208
+ Unpaid dividend 175 217 129 115 46 44
+ Interest / mark-up accrued 15 752 1,304 851 632 809
+ Short term borrowings 4,051 26,568 26,420 26,170 27,069 29,914
+ Current maturity of long term loans - 5,052 8,937 10,051 4,577 562
+ Current maturity of long term lease liabilities 26 21 16 12 30 23
+ 15,153 73,686 75,398 70,545 74,399 87,541
+COMMITMENTS AND CONTINGENCIES
+TOTAL EQUITY AND LIABILITIES 91,533 157,390 151,823 154,008 160,008 164,521
+
+
+ HUBCO Integrated Annual Report 2025 | 194
+----
+UNCONSOLIDATED STATEMENT OF
+FINANCIAL POSITION
+AS AT JUNE 30, 2025
+
+ Note 2025 2024
+
+ (Rs. '000s) (Rs. '000s)
+ASSETS
+NON-CURRENT ASSETS
+ Fixed Assets
+ Property, plant and equipment 13 4,449,228 4,901,011
+ Intangibles 14 - 342
+ Long term investments 15 64,806,359 63,993,339
+ Long term loan to subsidiary 16 3,266,568 -
+ Long term deposits 7,695 14,314
+ 72,529,850 68,909,006
+ CURRENT ASSETS
+ Stores, spares and consumables 17 432,985 638,189
+ Stock-in-trade 18 300,781 2,263,240
+ Trade debts 19 - 62,917,423
+ Loans and advances 20 34,475 85,710
+ Prepayments and other receivables 21 17,358,827 20,220,475
+ Cash and bank balances 22 876,269 2,355,983
+ 19,003,337 88,481,020
+TOTAL ASSETS 91,533,187 157,390,026
+
+EQUITY AND LIABILITIES
+SHARE CAPITAL AND RESERVES
+ Share Capital
+ Authorised 17,000,000 17,000,000
+ Issued, subscribed and paid-up 23 12,971,544 12,971,544
+ Capital Reserve
+ Share premium 5,600,000 5,600,000
+ Revenue Reserve
+ Unappropriated profit 57,681,012 55,241,237
+ 76,252,556 73,812,781
+NON-CURRENT LIABILITIES
+ Long term loans 24 - 9,737,403
+ Long term lease liabilities 25 128,080 154,292
+ 128,080 9,891,695
+CURRENT LIABILITIES
+ Trade and other payables 26 8,065,017 38,476,743
+ Provision for taxation 2,517,561 2,368,297
+ Unclaimed dividend 303,805 231,202
+ Unpaid dividend 175,019 216,501
+ Interest / mark-up accrued 14,664 752,248
+ Short term borrowings 27 4,050,790 26,568,108
+ Current maturity of long term loans 24 - 5,051,764
+ Current maturity of long term lease liabilities 25 25,695 20,687
+ 15,152,551 73,685,550
+TOTAL LIABILITIES 15,280,631 83,577,245
+TOTAL EQUITY AND LIABILITIES 91,533,187 157,390,026
+COMMITMENTS AND CONTINGENCIES 28
+The annexed notes from 1 to 45 form an integral part of these unconsolidated financial statements.
+
+
+
+
+ M. HABIBULLAH KHAN KAMRAN KAMAL MUHAMMAD SAQIB
+ Chairman Chief Executive Chief Financial Officer
+ HUBCO Integrated Annual Report 2025 | 210
+----
+Estimates and underlying assumptions are reviewed on an ongoing basis. Revisions to the accounting estimates are
+ recognised in the periods in which the estimates are revised and in any future periods affected. Significant estimates,
+ assumptions and judgements are disclosed in the relevant accounting policies and notes to these unconsolidated
+ financial statements.
+
+ Following are the significant areas where management used estimates and judgements other than those which have
+ been disclosed elsewhere in these unconsolidated financial statements:
+
+ a) Determining the residual values and useful lives of property, plant and equipment and intangibles;
+ b) Distinguishing between capital spares, servicing equipment and stores and spares;
+ c) Provisions;
+ d) Recognition of taxation;
+ e) Recognition of provision for staff retirement benefits;
+ f) Impairment of trade debts and other receivables;
+ g) Commitments and contingencies;
+ h) Determining the fair value of equity instruments designated as FVTOCI; and
+ i) Recognition of lease liabilities and right of use assets.
+
+
+ Note 2025 2024
+
+ (Rs. '000s) (Rs. '000s)
+
+5. REVENUE FROM CONTRACT WITH CUSTOMER - NET
+
+ Capacity Purchase Price (CPP) 8,305,888 31,780,864
+ Energy Purchase Price (EPP) 758,821 -
+ Others 5.1 4,257,996 9,753,540
+ 13,322,705 41,534,404
+ Less: Sales tax on EPP (113,192) -
+ 13,209,513 41,534,404
+
+5.1 This includes Late Payment Interest (LPI) and other revenue under PPA.
+
+6. COST OF REVENUE
+
+ Fuel cost 828,278 -
+ Late payment interest to fuel supplier 1,232,073 5,618,151
+ Stores and spares 135,434 431,456
+ Operations and maintenance 6.1 50,400 170,000
+ Salaries, benefits and other allowances 6.2 & 6.3 153,189 564,837
+ Insurance 471,997 1,537,464
+ Depreciation 13.4 490,469 1,852,375
+ Amortisation 14.1 330 629
+ Repairs, maintenance and other costs 789,498 925,816
+ 4,151,668 11,100,728
+
+6.1 This represents services rendered by HPSL (a subsidiary company), under Operations and Maintainance Agreement, which
+ was terminated on October 1, 2024.
+
+6.2 This includes salaries, wages and benefits of employees seconded from HPSL to the Company. As at June 30, 2025,
+ number of seconded employees were Nil (2024: 134).
+
+
+ HUBCO Integrated Annual Report 2025 | 220
+----
+Note 2025 2024
+
+ (Rs. '000s) (Rs. '000s)
+27. SHORT TERM BORROWINGS
+
+ Secured
+ Financing from banks 27.1 1,546,821 14,657,173
+
+ Unsecured
+ Privately placed Sukuks 27.2 - 6,000,000
+ Short term loan - HPHL 27.3 - 5,517,015
+ Short term loan - HPSL 27.4 276,000 393,920
+ Short term loan - NEL 27.5 2,227,969 -
+ 2,503,969 11,910,935
+ 4,050,790 26,568,108
+
+
+
+27.1 The Islamic facility for short term loans available from a bank amounted to Rs. 9,000 million at mark-up 0.20% per
+ annum above one / three month / six month KIBOR. The mark-up on the facility is payable in arrear. The facility will
+ expire on 30th September 2025. Any late payment by the Company is subject to an additional payment of 2% per
+ annum above the normal mark-up rate. The facilities are secured by way of ranking charge over the plant, machinery,
+ stores and spare parts of the Company for the Hub plant.
+
+27.2 The Company issued privately placed unsecured Sukuk certificates based on Musharaka amounting to Rs. 6,000
+ million at a mark-up of 0.10% (Bases Rate) per annum above six month KIBOR. The mark-up and the principal on the
+ Sukuk was paid on November 4, 2024.
+
+27.3 The Company has arranged an unsecured short term loan facility for an amount of up to Rs. 12,000 million from
+ HPHL, to meet its working capital requirements. This facility carries mark-up at the rate of 0.7% per annum above
+ one month KIBOR payable on quarterly basis. The maximum aggregate amount outstanding at any month end during
+ the year was Rs. 5,647 million (2024: Rs. 5,825 million).
+
+27.4 The Company has arranged an unsecured short term loan facility for an amount of up to Rs. 500 million (2024: Rs.
+ 500 million) from HPSL, to meet its working capital requirements. This facility carries mark-up at the rate of 0.75%
+ per annum above one month KIBOR payable on quarterly basis. The maximum aggregate amount outstanding at
+ any month end during the year was Rs. 394 million (2024: Rs. 394 million).
+
+27.5 The Company has arranged an unsecured short term loan facility for an amount of up to Rs. 20,000 million (2024:
+ Rs. 20,000 million) from NEL, to meet its working capital requirements. This facility carries mark-up at the rate of
+ 0.40% per annum above one month KIBOR payable on quarterly basis. The maximum aggregate amount outstanding
+ at any time during the year was Rs. 7,799 million (2024: Rs. 4,185 million).
+
+28. COMMITMENTS AND CONTINGENCIES
+
+28.1 Commitments in respect of capital and revenue expenditures amounted to Rs. 15 million (2024: Rs. 119 million).
+
+28.2 Pursuant to the NSA dated October 17, 2024, the Power Purchase Agreement (PPA) with respect to the Hub Plant
+ was prematurely terminated effective October 1, 2024. Based on in-house legal opinion, the Company believes the
+ premature PPA termination being a situation beyond its reasonable control, falls within the ambit of an Excusable
+ Event under the PEPI Agreement executed between the Company and General Electric Global Services GmbH (GEGS)
+ therefore, no termination or residual value payments are payable to GEGS. However, as a matter of prudence, a
+ provision of USD 2.2 million has been recognised in these unconsolidated financial statements.
+
+ HUBCO Integrated Annual Report 2025 | 244
+----
+32. PROVIDENT FUND TRUST
+
+ Contribution to defined contribution plan was transferred to Meezan Tahaffuz Pension Fund (MTPF), the voluntary
+ pension system (VPS) with the consent of all members of provident fund with effect from July 2015 as allowed under
+ clause (aa) of sub-rule (1) of Rule 103 of the Income Tax Rules, 2002.
+
+33. PLANT CAPACITY AND PRODUCTION
+
+ Note 2025 2024
+
+ (Rs. '000s) (Rs. '000s)
+
+
+ HUB PLANT
+
+ Theoretical Maximum Output 2,650 GWh 10,540 GWh
+ Total Output 15 GWh 0 GWh
+
+ Load Factor 0.57% 0.00%
+
+ Practical maximum output for the power plant taking into account all the scheduled outages was 2,478 GWh (2024:
+ 9,757 GWh). Output produced by the plant was dependent on the load demanded by CPPA(G) and the plant availability.
+ PPA of Hub plant was terminated with effect from October 1, 2024. Therefore, theoretical maximum output was taken
+ till September 30, 2024.
+
+
+
+ Note 2025 2024
+
+ (Rs. '000s) (Rs. '000s)
+
+
+34. WORKING CAPITAL CHANGES
+
+ (Increase) / decrease in current assets
+ Stores, spares and consumables (27,275) (18,078)
+ Stock-in-trade 1,962,459 (10,083)
+ Trade debts 62,917,423 (7,833,648)
+ Loans, advances, prepayments and other receivables (64,037) 982,326
+ 64,788,570 (6,879,483)
+ (Decrease) / increase in current liabilities
+ Trade and other payables (30,642,798) 1,771,867
+ 34,145,772 (5,107,616)
+
+35. CASH AND CASH EQUIVALENTS
+
+ Cash and bank balances 22 876,269 2,355,983
+ Short term borrowings (2,503,969) (20,568,108)
+ (1,627,700) (18,212,125)
+
+
+
+
+ HUBCO Integrated Annual Report 2025 | 258
+----
+CONSOLIDATED STATEMENT OF
+FINANCIAL POSITION
+AS AT JUNE 30, 2025
+
+ Note 2025 2024
+
+ (Rs. '000s) (Rs. '000s)
+ASSETS
+NON-CURRENT ASSETS
+ Fixed Assets
+ Property, plant and equipment 14 124,751,778 128,939,945
+ Intangibles 15 1,519,444 1,464,036
+ Long term investments 16 196,124,862 151,057,613
+ Long term deposits and others 17 15,713 23,444
+ 322,411,797 281,485,038
+CURRENT ASSETS
+ Stores, spares and consumables 18 4,573,028 4,705,612
+ Stock-in-trade 19 1,609,093 4,214,351
+ Trade debts 20 28,966,134 99,740,148
+ Contract asset 21 - 8,505,150
+ Loans and advances 22 1,603,767 301,469
+ Deposits, prepayments and other receivables 23 24,310,692 24,747,491
+ Cash and bank balances 24 31,247,676 29,105,160
+ 92,310,390 171,319,381
+TOTAL ASSETS 414,722,187 452,804,419
+EQUITY AND LIABILITIES
+SHARE CAPITAL AND RESERVES
+ Share Capital
+ Authorised 25 17,000,000 17,000,000
+ Issued, subscribed and paid-up 25 12,971,544 12,971,544
+ Capital Reserve
+ Share premium 5,600,000 5,600,000
+ Revenue Reserve
+ Operation & maintenance reserve 25.3 3,129,120 -
+ Unappropriated profit 198,007,417 171,797,319
+ATTRIBUTABLE TO OWNERS OF THE HOLDING COMPANY 219,708,081 190,368,863
+NON-CONTROLLING INTERESTS 24,213,824 19,603,615
+ 243,921,905 209,972,478
+NON-CURRENT LIABILITIES
+ Long term loans 26 71,824,944 88,940,900
+ Long term lease liabilities 27 134,136 154,292
+ Deferred taxation 28 35,730,838 25,468,708
+ 107,689,918 114,563,900
+CURRENT LIABILITIES
+ Trade and other payables 29 34,677,770 67,434,192
+ Provision for taxation 7,051,952 6,561,676
+ Unclaimed dividend 303,805 231,202
+ Unpaid dividend 186,218 1,218,757
+ Interest / mark-up accrued 30 3,764,321 6,374,703
+ Refund liability 21 4,786,690 -
+ Short term borrowings 31 5,686,292 29,365,984
+ Current maturity of long term loans 26 6,597,412 16,167,972
+ Current maturity of long term lease liabilities 27 55,904 913,555
+ 63,110,364 128,268,041
+TOTAL EQUITY AND LIABILITIES 414,722,187 452,804,419
+COMMITMENTS AND CONTINGENCIES 32
+The annexed notes from 1 to 51 form an integral part of these consolidated financial statements.
+
+
+
+ M. HABIBULLAH KHAN KAMRAN KAMAL MUHAMMAD SAQIB
+ Chairman Chief Executive Chief Financial Officer
+ HUBCO Integrated Annual Report 2025 | 278
+----
+Estimates and underlying assumptions are reviewed on an ongoing basis. Revisions to the accounting estimates are
+ recognised in the periods in which the estimates are revised and in any future periods affected. Significant estimates,
+ assumptions and judgements are disclosed in the relevant accounting policies and notes to these consolidated
+ financial statements.
+
+ Following are the significant areas where management used estimates and judgements other than those which have
+ been disclosed elsewhere in these consolidated financial statements:
+
+ a) Determining the residual values and useful lives of property, plant and equipment and intangibles;
+
+ b) Distinguishing between capital spares, servicing equipment and stores and spares;
+
+ c) Determining the amount to be recognised as revenue and related contract asset / refund liability based on
+ adjustment of tariff;
+
+ d) Provisions;
+
+ e) Recognition of taxation;
+
+ f) Recognition of provision for staff retirement benefits;
+
+ g) Impairment of goodwill, trade debts and other receivables;
+
+ h) Commitments and contingencies;
+
+ i) Determining the fair value of equity instruments designated as FVTOCI;
+
+ j) Recognition of lease liabilities and right of use assets;
+
+ k) Capitalisation of certain expenses as capital work-in-progress; and
+
+ l) Fair value of investment in associate.
+
+
+ 2025 2024
+
+ (Rs. '000s) (Rs. '000s)
+
+5. REVENUE FROM CONTRACTS WITH CUSTOMERS - NET
+
+ Capacity Purchase Price (CPP) 47,146,724 76,195,522
+ Energy Purchase Price (EPP) 34,413,944 46,081,160
+ Late Payment Interest (LPI) 6,980,847 14,649,805
+ Startup Charges (SC) 37,566 115,290
+ Part Load Adjustment Charges (PLAC) 98,654 -
+ 88,677,735 137,041,777
+ Less: Sales tax on EPP (5,326,243) (6,516,244)
+ 83,351,492 130,525,533
+
+
+
+
+ HUBCO Integrated Annual Report 2025 | 296
+----
+The summarised financial information of CPHGC is set out below:
+
+ Note 2025 2024
+
+ (Rs. '000s) (Rs. '000s)
+
+ Non-current assets 346,481,744 357,704,875
+ Current assets 296,978,686 260,425,579
+ Total assets 643,460,430 618,130,454
+
+ Non-current liabilities (212,257,679) (246,746,439)
+ Current liabilities (110,951,120) (125,771,967)
+ Total liabilities (323,208,799) (372,518,406)
+
+ Net assets of the associate available for distribution 320,251,631 245,612,048
+ Proportion of HPHL's interest in associate 47.5% 47.5%
+ 152,119,525 116,665,723
+ Goodwill 4,873,649 4,873,649
+ Carrying amount of HPHL's interest in associate as at June 30 156,993,174 121,539,372
+
+ Revenue from contract with customer 142,725,709 161,563,934
+
+ Profit for the year 75,329,140 84,919,596
+ Other comprehensive (loss) / income for the year (3,605) 2,655
+ Total comprehensive income for the year 75,325,535 84,922,251
+
+
+
+ CPHGC has tax contingencies wherein the tax authorities have demanded amount of Rs. 13,223 million (2024: Rs.
+ 7,217 million) in several notices, demands and orders. However, considering the grounds of the matter, the management
+ and their tax advisor are of the opinion that the position of CPHGC is sound on technical basis, accordingly no
+ provision has been made.
+
+ Outstanding commitments as at June 30, 2025 amount to USD 5.8 million (Rs. 1,646 million) [2024: USD 84.93 million
+ (Rs. 23,657 million)].
+
+16.1.1 During the year, CPHGC declared and paid dividend to its foreign shareholder, China Power International (Pakistan)
+ Investment Limited (CPIPI) amounting to Rs. 685.95 million. HPHL waived its entitlement to the accrued interest
+ income that had arisen on account of delay in remittance of the dividend to CPIPI. HPHL has recognised the impact
+ of this change in net assets directly in the unappropriated profit.
+
+
+ 2025 2024
+
+ (Rs. '000s) (Rs. '000s)
+
+16.2 Mega Motor Company (Private) Limited (MMCPL)
+
+ Fair value of retained investment 2,062,492 -
+ Share of profit from associate 3,798 -
+ Company's share in share issue cost (2,951) -
+ 2,063,339 -
+
+
+
+
+ HUBCO Integrated Annual Report 2025 | 308
+----
+MMCPL had no material contingency as at June 30, 2025. Outstanding commitments as at June 30, 2025 amount
+ to Rs. 4.14 million.
+
+ Based on rights and obligations envisaged in SHA, the investment in MMCPL is classified as an investment in associated
+ company and it is accounted for under the equity method in these consolidated financial statements.
+
+
+ 2025 2024
+
+ (Rs. '000s) (Rs. '000s)
+
+16.3 ThalNova Power Thar (Private) Limited (TNPTL)
+
+ Opening investment 13,070,834 9,248,899
+ Investment during the year - 87,780
+ Share of profit from joint venture 4,363,121 3,690,831
+ Realised profit on services 48,868 48,868
+ Group's share in share issuance cost - (5,544)
+ 17,482,823 13,070,834
+
+
+
+ TNPTL is a private limited company, incorporated in Pakistan on April 18, 2016. The principal activities of TNPTL are
+ to develop, own, operate and maintain a 1 x 330 MW mine-mouth coal fired power plant (the Project) at Thar Block
+ II, Thar Coal Mine, Sindh.
+
+ In 2019, the holding company, through HPHL, acquired 38.3% ownership interest in TNPTL pursuant to Share
+ Subscription Agreement (SSA) / Shareholders Agreement (SHA) entered between HPHL, TNPTL and its sponsors
+ (Thal SPV and Nova SPV). As at June 30, 2025, HPHL has injected USD 52.074 million (Rs. 8,973 million) in TNPTL
+ based on the estimated project cost. All the requirements of equity injection have been completed.
+
+ Project status
+
+ On September 30, 2020, Private Power Infrastructure Board (PPIB) on behalf of the Government of Pakistan notified
+ the achievement of Financial Close of TNPTL. TNPTL achieved COD on February 17, 2023.
+
+ Under the Power Purchase Agreement (PPA), the Company's Required Commercial Operations Date (RCOD) was
+ March 31, 2021. Considering the delay in RCOD, the Company requested Central Power Purchasing Agency (Guarantee)
+ Limited [CPPA(G)] for extension in RCOD in view of the COVID-19 Force Majeure Event (FME) and delay in expected
+ availability of indigenous coal under the Coal Supply Agreement with SECMC. CPPA(G) granted extension in the
+ RCOD of the Company till June 30, 2022, subject to payment of undisputed High Voltage Direct Current (HVDC)
+ Transmission Line charges under certain conditions, if charged to CPPA(G) by National Transmission and Dispatch
+ Company Limited (NTDC), from the COD of HVDC Transmission Line under certain conditions.
+
+ CPPA(G) has raised invoices for payment of HVDC charges amounting to USD 31 million, TNPTL has challenged the
+ determination of the invoices, and has sought certain clarifications from CPPA(G). Despite several requests, the
+ CPPA(G) has not furnished the requested information so far, and consequently TNPTL has disputed all the invoices
+ raised by the CPPA(G). Accordingly, in view of TNPTL's management, supported by its legal counsel there is no
+ exposure on the TNPTL to make any payment on account of HVDC charges.
+
+
+
+
+ HUBCO Integrated Annual Report 2025 | 310

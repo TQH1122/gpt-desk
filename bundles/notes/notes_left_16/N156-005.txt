@@ -1,0 +1,835 @@
+Label: N156-005
+Company: DOL
+Report year (YEAR): 2015
+
+BALANCE SHEET AS AT JUNE 30, 2015
+
+ 2015 2014
+ Note
+ Rupees Rupees
+ ASSETS
+ Non Current Assets
+ Property, plant and equipment 4 486,101,762 515,068,003
+ Intangible assets 5 18,482,976 23,103,720
+ Long term investments 6 - 56,944,599
+ Long term deposits 7,649,956 8,297,219
+ Retirement benefit asset - prepayments 7 2,438,088 2,062,799
+
+ 514,672,782 605,476,340
+ Current Assets
+ Stores and spares 12,623,714 11,951,063
+ Stock in trade 8 310,962,253 296,484,029
+ Trade debts 9 321,961,579 410,343,355
+ Loans and advances 10 115,995,531 150,488,236
+ Short term prepayments and other receivables 11 10,847,437 7,554,502
+ Bank balances 12 1,947,185 8,891,201
+ 774,337,699 885,712,386
+ Total Assets 1,289,010,481 1,491,188,726
+ EQUITY AND LIABILITIES
+ Share Capital and Reserves
+ Authorized share capital
+ 230,000,000 (2014: 230,000,000) Ordinary
+ shares of Rs. 5 each 1,150,000,000 1,150,000,000
+
+ Issued, subscribed and paid up share capital 13 997,789,280 997,789,280
+ Reserves 14 (804,018,820) (721,984,840)
+ 193,770,460 275,804,440
+ Surplus on Revaluation of Property, Plant and Equipment 15 47,149,031 47,059,136
+ Non Current Liabilities
+ Long term financing from banking companies 16 89,666,672 179,333,336
+ Long term financing from director 17 31,610,558 -
+ Deferred revenue 1,048,680 -
+ Deferred tax liability 18 29,161,545 27,246,917
+ 151,487,455 206,580,253
+
+ Current Liabilities
+
+ Trade and other payables 19 287,349,743 175,630,033
+ Accrued mark up 20 14,485,877 22,390,581
+ Short term borrowings 21 479,571,170 652,062,335
+ Current portion of long term financing 16 89,666,661 89,666,664
+ Current portion of Deferred revenue 7,340,762 -
+ Provision for taxation 22 18,189,322 21,995,284
+ 896,603,535 961,744,897
+ Contingencies and Commitments 23 - -
+ Total Equity and Liabilities 1,289,010,481 1,491,188,726
+ The annexed notes form an integral part of these financial statements.
+
+
+
+
+ CHIEF EXECUTIVE DIRECTOR
+
+
+
+14 DESCON CHEMICALS LIMITED
+----
+ANNUAL REPORT 2015
+
+
+
+
+Notes to and Forming Part of the Financial Statements 
+ 2015 2014
+6. Long Term Investments Note
+ Rupees Rupees
+Related Parties - Associates
+
+
+Quoted - Measured using the Equity Method 6.1
+
+
+ Descon Oxychem Limited
+ - Cost of investment 107,737,000 107,737,000
+ - Post acquisition loss brought forward - net (52,168,394) (45,753,896)
+ 55,568,606 61,983,104
+ - Share of net loss for the period / year 6.2 (12,585,993) (6,472,330)
+ - Share of un-realised (loss) / gain on available-for-
+ sale investment of associate (76,000) 57,832
+ - Disposal of investment - NBV (42,906,613) -
+ - 55,568,606
+
+
+Unquoted - Measured at cost 6.1
+
+ Jotun Powder Coatings Pakistan (Private) Limited
+ - Nil (2014: 220,000) fully paid - 2,200,000
+ ordinary shares of Rs. 10 each
+ - Equity holding Nil (2014: 0.41%)
+ Impairment charged during the year (1,244,907)
+ - 955,093
+
+
+Others - Quoted (Available-for-Sale) 6.1
+
+
+ TRG Pakistan Limited
+ - Nil (2014: 30,000) fully paid ordinary - 420,900
+ shares of Rs. 10 each
+ - Cost of investment - Nil (2014: Rs. 300,000)
+ - Nil (2014: Rs. 14.03) per share
+ - 56,944,599
+
+6.1 The Company has disposed off its investments entirely during the year.
+
+6.2 Share of net loss for the period is calculated till the date of disposal of investment (March 9, 2015). 
+
+
+ 2015 2014
+7. Retirement Benefit Asset - Prepayments Rupees Rupees
+
+
+
+
+ Retirement benefit asset 2,438,088 2,062,799
+
+
+7.1 As stated in note 3.9, the Company operates an approved gratuity scheme for its permanent employees subject to
+ attainment of retirement age and minimum service of prescribed period. Actuarial valuation of the scheme is carried
+ out every year by an independent actuary and the latest actuarial valuation was carried out as at June 30, 2015. The
+ disclosures made in note 7.2 are based on the information included in that actuarial report. Actuarial valuation of the
+ scheme resulted in retirement benefit asset in current year as presented in the following notes:
+
+
+
+
+ 29
+----
+NOTES
+ 
+ TO AND FORMING PART OF THE FINANCIAL STATEMENTS
+ 2015 2014
+ Rupees Rupees
+
+ 8.1 Provision for obsolescence of stock
+
+ Opening balance 2,572,736 380,961
+ Provision for the year 2,510,204 2,191,775
+ 5,082,940 2,572,736
+ Less: Obsolete stocks written off (1,299,000) -
+ 3,783,940 2,572,736
+
+ 8.2 Certain long term financing and short term borrowings are secured against stocks of raw materials and finished goods as
+ disclosed in Note 16 to these financial statements.
+
+
+
+ Note 2015 2014
+ 9. Trade Debts
+ Rupees Rupees
+
+ Unsecured
+
+ Considered good 321,961,579 408,624,318
+ Considered doubtful 58,745,446 62,518,280
+
+ Secured
+
+ Foreign debtors - 1,719,037
+ 380,707,025 472,861,635
+
+ Less: Provision for doubtful debts 9.2 (58,745,446) (62,518,280)
+ 321,961,579 410,343,355
+
+ 9.1 Trade debts include Rs. Nil due from related parties (2014: Nil).
+
+ 9.2 Provision for doubtful debts
+
+ Opening balance 62,518,280 52,661,761
+ Provision for the year 17,395,507 9,856,519
+ 79,913,787 62,518,280
+ Less: Bad debts written off (21,168,341) -
+ 58,745,446 62,518,280
+
+
+
+
+ 2015 2014
+ 10. Loans and Advances Note
+ Rupees Rupees
+ Advances (Unsecured - Considered good):
+ - Suppliers and contractors 6,523,609 4,552,365
+ - Employees 10.1 274,931 243,871
+ - Letters of credit - 320,032
+ Short term loans to employees (Secured - Considered good) 10.2 1,031,787 919,910
+ Income tax deducted at source and advance tax 100,500,298 135,165,742
+ Sales tax refundable - Net 7,664,906 9,286,316
+ 115,995,531 150,488,236
+
+ 10.1 Advances to employees include Rs. 21,382 (2014: Rs. 241,722) given to directors and executives of the Company for
+ business travel purposes as per the Company’s policy.
+
+
+
+
+32 DESCON CHEMICALS LIMITED
+----
+ANNUAL REPORT 2015
+
+
+
+
+Notes to and Forming Part of the Financial Statements
+10.2 This represents interest-free loans given to employees as per the Company’s policy. These loans are recoverable in
+ monthly instalments from salary and are secured against provident fund balances of employees.
+
+
+ 2015 2014
+11. Short Term Prepayments and Other Receivables Note
+ Rupees Rupees
+
+
+ Prepayments 2,873,952 3,972,818
+ Due from associates / related parties 11.1 7,943,485 2,995,756
+ Imprest with employees 30,000 56,000
+ Other receivables - 529,928
+ 10,847,437 7,554,502
+
+
+11.1 This represents amounts due from associates / related parties as under: 
+
+
+ Descon Oxychem Limited 460,177 956,201
+ Gray Mackenzie Engineering Services LLC 754,685 169,880
+ Gray Mackenzie Engineering Services WLL Qatar 107,311 139,895
+ Inspectest (Private) Limited 83,351 503,092
+ Inspectest Industrial Solutions LLC 4,296,804 168,021
+ Rousch (Pakistan) Power Limited 22,800 80,990
+ Descon Power Solutions (Private) Limited 71,588 725,293
+ Interworld Travels (Private) Limited 97,649 232,401
+ Olyan Descon Industrial Company Limited 167,703 19,983
+ Altern Energy Limited 1,730,550 -
+ Descon Training Institute 22,867 -
+ Descon Chemicals Provident Fund Trust 55,868 -
+ Descon Oxychem Provident Fund Trust 21,680 -
+ Descon Power Solutions (Private) Limited Provident Fund Trust 40,444 -
+ Inpectest (Private) Limited Provident Fund Trust 10,008 -
+ 7,943,485 2,995,756
+
+
+11.1.1 These balances represent receivables on account of sharing of common expenses; none of the balance is past due.
+
+
+
+ 2015 2014
+12. Bank Balances Note
+ Rupees Rupees
+
+
+ Cash at bank - in current accounts 66,510 1,033,329
+ Cash at bank - in saving accounts 12.1 1,880,675 7,857,872
+ 1,947,185 8,891,201
+
+
+12.1 It carries interest at the rates ranging from 4.5% to 8.0% (2014: 7.0% to 9.5%) per annum.
+
+
+
+
+ 33
+----
+ANNUAL REPORT 2015
+
+
+
+
+Notes to and Forming Part of the Financial Statements
+ 2015 2014
+19. Trade and Other Payables Note
+ Rupees Rupees
+ Creditors 19.1 98,085,472 73,070,138
+ Letter of credit payable 82,254,338 46,008,828
+ Bills payable 29,310,100 42,790,800
+ Accrued liabilities 14,976,433 6,715,879
+ Advances from customers 59,895,562 2,347,398
+ Provident fund payable 55,137 61,663
+ Unclaimed dividends 292,819 292,819
+ Due to associate / related parties 2,479,882 4,342,508
+ 287,349,743 175,630,033
+19.1 Creditors include due to related parties amounting to Rs. 207,370 (2014: Rs. 408,870) arising in the normal course
+ of business.
+
+
+ 2015 2014
+20. Accrued Mark up
+ Rupees Rupees
+
+
+ Long term financing - Banking companies 5,178,166 8,248,890
+ Short term borrowings - Banking companies 9,307,711 14,141,691
+ 14,485,877 22,390,581
+
+
+ 2015 2014
+21. Short Term Borrowings
+ Rupees Rupees
+
+
+ Banking companies - Secured
+
+
+ Running finance 173,421,336 225,895,849
+ Borrowings / FATRs 306,149,834 426,166,486
+ 479,571,170 652,062,335
+21.1 Terms and conditions of borrowings
+ Purpose
+ This represents utilized portion of various facilities that have been obtained from certain banking companies with
+ sanctioned limit, funded and unfunded, of Rs. 1,275 million (2014: Rs. 1,275 million) for working capital requirements,
+ retirement of local and foreign LCs, discounting local bills / receivables and loan against trust receipts etc.
+
+
+ Mark-up
+ Mark-up on short term borrowings is charged using 3 to 6 Months KIBOR + 1% to 1.5% (2014: 3 to 6 Months KIBOR
+ + 1% to 1.50%) per annum. Mark up is payable on quarterly basis in arrears. Further, some limits carry commission
+ against foreign and local LCs at 0.1% to 0.25% (2014: 0.1% to 0.25%) per quarter.
+ Securities
+ Securities against short term borrowings have been disclosed in Note 16.2 and 16.4 to the financial statements. All
+ these facilities are renewable latest by January 31, 2016.
+
+
+
+
+ 37
+----
+Notes to and Forming Part of the Financial Statements
+ 2015 2014
+ 22. Provision for Taxation
+ Rupees Rupees
+
+
+
+ Opening balance 21,995,284 11,988,140
+ Add: Charge for the year 18,189,322 21,995,284
+ Add: Adjustment for prior years (200,038) 186,434
+ 39,984,568 34,169,858
+ Less: Payment / adjustments against advance tax (21,795,246) (12,174,574)
+ 18,189,322 21,995,284
+
+ 22.1 Income tax assessments are deemed finalised by the management up to the Tax Year 2014 as tax returns were filed
+ under the self assessment scheme.
+
+
+ 23. Contingencies and Commitments
+
+ 23.1 Contingencies
+ 23.1.1 The Customs Department passed an order under Section 25 of the Customs Act in the case of Ravi Resins Limited
+ (previous name of the Company) creating a demand of Rs. 1.02 million (2014: Rs. 1.02 million). The Tribunal has
+ dismissed the appeal filed against this order and the management has filed an appeal in the Lahore High Court that is
+ pending adjudication. The Company has also filed an application before Alternate Dispute Resolution Committee for
+ the resolution of this pending issue. Furthermore, Customs Department raised a demand of Rs. 3.190 million against
+ the Company during the year 2011 to cater for difference in valuation of certain imported raw materials. No provision
+ has been made in these financial statements in respect of these demands as the management believes that these
+ cases would be decided in its favour.
+ 23.1.2 The Income Tax Department has adjusted Rs. 20.163 million in respect of demands raised against the Tax Years
+ 2003, 2004, 2005 and 2006. The Company has not admitted these demands and filed appeals against these adjust-
+ ments. No provision has been incorporated in these financial statements as the management is confident that these
+ matters would be settled in the favour of the Company. The return for Tax Year 2011 has been selected for audit u/s
+ 177 of the Income Tax Ordinance, 2001; proceedings in this respect have been initiated by the Income Tax Depart-
+ ment that have not been completed yet.
+ 23.1.3 The Company has filed a suit against a material supplier and certain customers for the recovery of advance and trade
+ debts amounting to Rs. 35.653 million. The Company expects a favourable outcome of these suits; therefore, no pro-
+ vision has been made in these financial statements.
+
+
+ 23.2 Guarantees 2015 2014
+ Rupees in (000)
+
+
+ Sui Northern Gas Pipelines Limited 3,090 3,090
+
+
+ 23.3 Commitments
+ Letters of credit 194,471 160,961
+
+
+
+
+38 DESCON CHEMICALS LIMITED
+----
+Notes to and Forming Part of the Financial Statements
+ 2015 2014
+ 32. Taxation
+ Rupees Rupees
+ Current tax:
+ - Current year 18,189,322 21,995,284
+ - Adjustment for prior years (200,038) 186,434
+ 17,989,284 22,181,718
+ Deferred tax 2,052,417 (10,865,223)
+ 20,041,701 11,316,495
+
+ 32.1 The charge for taxation is based on minimum tax under section 113(c) of the Income Tax Ordinance, 2001.
+
+ 32.2 Numerical reconciliation between the average effective tax rate and the applicable tax rate is not given due to account-
+ ing and tax losses.
+
+ 33. Loss per share 2015 2014
+
+ Net loss for the year Rupees (82,366,916) (69,074,208)
+
+ Weighted average number of ordinary shares outstanding
+ during the year Numbers 199,557,856 199,557,856
+
+ Loss per share - basic Rupees (0.41) (0.35)
+
+ 33.1 Diluted earnings per share
+ There is no dilution effect on the basic earnings per share of the Company as the Company has no such commitments
+ that would result in dilution of earnings of the Company.
+
+ 2015 2014
+ 34. Cash Generated from Operations
+ Rupees Rupees
+
+ Loss before taxation and share of loss of associate (49,739,222) (51,285,383)
+ Adjustments for:
+
+ -Depreciation 30,109,075 32,873,955
+ -Amortization of intangible asset 4,620,744 4,620,743
+ -Provision for gratuity 167,191 288,576
+ -Provision for obsolescence of stock 2,510,204 2,191,775
+ -Provision for doubtful debts 17,395,507 9,856,519
+ -Liabilities written back - (2,781,055)
+ -Security deposits written off 647,263 -
+ -Gain on disposal of property, plant and equipment (308,088) (1,152,946)
+ -Gain on disposal of investment (15,431,231) -
+ -Exchange gain (227,780) -
+ -Finance cost 94,645,423 111,522,387
+ -Impairment loss on investment - 1,244,907
+ -Interest income (379,156) (665,777)
+ 133,749,152 157,999,084
+ Operating profit before working capital changes 84,009,930 106,713,701
+ (Increase) / decrease in current assets
+ -Stores and spares (672,651) (1,746,295)
+ -Stock in trade (16,988,428) 44,883,659
+ -Trade debts 71,214,049 (45,970,806)
+ -Loans and advances (172,739) 4,145,935
+ -Short term prepayments and other receivables (3,292,935) (713,322)
+ Increase / (decrease) in current liabilities
+ -Trade and other payables 111,719,710 (32,899,278)
+ 161,807,006 (32,300,107)
+ Cash generated from operations 245,816,936 74,413,594
+
+
+
+
+42 DESCON CHEMICALS LIMITED
+----
+ANNUAL REPORT 2015
+
+
+
+
+Notes to and Forming Part of the Financial Statements
+35. Remuneration of Chief Executive, Directors and Executives
+
+
+The aggregate amounts charged in the financial statements for the year as remuneration and benefits to the chief executive, directors and
+executives of the Company are as follows:
+
+ Chief Executive Executive Director Non-Executive Directors Executives
+ 2015 2014 2015 2014 2015 2014 2015 2014
+ Rupees in Thousand
+
+Managerial remuneration 5,531 4,032 486 907 1,881 2,377 21,899 16,667
+Car and other allowances 279 - - - - - 2,949 3,428
+Staff retirement benefits 212 202 - - 76 76 659 750
+ 6,022 4,234 486 907 1,957 2,453 25,507 20,845
+
+Number of persons 1 1 1 1 2 2 16 17
+
+35.1 An executive is defined as an employee, other than the chief executive and directors, whose basic salary exceeds Rs. 500,000 in a
+ financial year.
+
+35.2 Chief executive, two directors and certain executives are provided with free use of Company maintained vehicles.
+
+35.3 No meeting fee has been paid to any director of the Company.
+
+35.4 There has been no increase in the salary of chief executive officer / directors. The variation is due to time allocation of the chief executive
+ officer / directors in group companies.
+
+36. Balances and Transaction with Related Parties
+
+
+Related parties comprise related group companies, associated companies, staff retirement funds, directors and key management personnel. The
+Company in the normal course of business carries out transactions with various related parties. The Company enters into transactions with related
+parties on the basis of mutually agreed terms. Significant balances and transactions with related parties are as follows:
+
+Transactions during the year
+
+Related party Relationship Nature of Transaction June 2015 June 2014
+ Rupees in thousand
+
+Altern Energy Limited Associate Sale of goods, services provided and reimbursement of
+ 1,731 5
+ expenses
+
+Descon Corporation Associate Sale of goods, services provided and reimbursement of
+ 47 40
+(Private) Limited expenses
+ Rent expense 1,907 1,860
+ Purchase of goods, services received and
+ - 253
+ reimbursement of expenses
+
+Descon Engineering Associate Sale of goods, services provided and reimbursement of
+ 7,730 6,306
+Limited expenses
+ Purchase of goods, services received and
+ 8,981 4,448
+ reimbursement of expenses
+ Disposal of fixed assets 168 -
+
+Descon Oxychem Limited Associate Sale of goods, services provided and reimbursement of
+ 50,698 33,818
+ expenses
+ Purchase of goods, services received and
+ 12,852 13,605
+ reimbursement of expenses
+ Disposal of fixed assets - 1,265
+
+Descon Power Solutions Associate Sale of goods, services provided and reimbursement of
+ 12,501 12,237
+(Private) Limited expenses
+ Purchase of goods, services received and
+ - 30
+ reimbursement of expenses
+
+Descon Training Institute Associate Sale of goods, services provided and reimbursement of
+ 1,548 -
+ expenses
+
+
+
+
+ 43
+----
+Notes to and Forming Part of the Financial Statements
+ June 2015 June 2014
+ Rupees in thousand
+
+ Gray Mackenzie Associate Sale of goods, services provided and
+ Engineering Services LLC reimbursement of expenses 4,598 6,529
+ Purchase of goods, services received and
+ reimbursement of expenses 237 3,923
+
+ Gray Mackenzie Associate Sale of goods, services provided and
+ Engineering Services reimbursement of expenses 4,163 3,495
+ WLL Qatar Purchase of goods, services received and
+ reimbursement of expenses - -
+
+ Inspectest Industrial Associate Sale of goods, services provided and
+ Solutions LLC reimbursement of expenses 4,129 3,659
+ Purchase of goods, services received and
+ reimbursement of expenses - 195
+
+ Interworld Travels Associate Sale of goods, services provided and
+ (Private) Limited reimbursement of expenses 1,767 2,971
+ Purchase of goods, services received and
+ reimbursement of expenses 709 4,236
+ Disposal of fixed assets - 232
+
+ Inspectest (Private) Associate Sale of goods, services provided and
+ Limited reimbursement of expenses 9,510 11,286
+ Purchase of goods, services received and
+ reimbursement of expenses 73 95
+
+ Olyan Descon Industrial Associate Sale of goods, services provided and
+ Company Limited reimbursement of expenses 148 -
+
+ Popular Travels and Tours Associate Purchase of goods, services received and
+ reimbursement of expenses 651 346
+
+ Rousch (Pakistan) Power Associate Sale of goods, services provided and
+ Limited reimbursement of expenses 5,353 2,931
+
+ Abdul Razak Dawood Director Loan obtained from director - unamortized amount 40,000 -
+ Disposal of investment to director 58,977 -
+
+ 228,478 113,765
+
+ Balance outstanding as at June 30, June 2015 June 2014
+ Rupees in thousand
+
+ Due from associates / related parties
+
+ Descon Oxychem Limited 460 956
+ Gray Mackenzie Engineering Services LLC 755 170
+ Gray Mackenzie Engineering Services WLL Qatar 107 140
+ Inspectest (Private) Limited 83 503
+ Inspectest Industrial Solutions LLC 4,297 168
+ Rousch (Pakistan) Power Limited 23 81
+ Descon Power Solutions (Private) Limited 72 725
+ Interworld Travels (Private) Limited 98 232
+ Olyan Descon Industrial Company Limited 168 20
+ Altern Energy Limited 1,731 -
+ Descon Training Institute 23 -
+ Descon Chemicals Provident Fund Trust 56 -
+ Descon Oxychem Provident Fund Trust 22 -
+ Descon Power Solutions (Private) Limited Provident
+ 40 -
+ Fund Trust
+ Inpectest (Private) Limited Provident Fund Trust 10 -
+ 7,945 2,995
+
+ Due to associate / related parties
+
+ Descon Engineering Limited 2,480 4,343
+
+
+
+
+44 DESCON CHEMICALS LIMITED
+----
+ANNUAL REPORT 2015
+
+
+
+
+Notes to and Forming Part of the Financial Statements
+ June 2015 June 2014
+ Rupees in thousand
+Contribution to staff retirement benefits
+
+Chemicals Limited Employees' Provident Fund 4,191 4,344
+Descon Chemicals Limited Employees' Gratuity Fund - 178
+ 4,191 4,522
+
+There were no transactions with key management personnel other than undertaken as per terms of their employment as disclosed in Note 35.
+
+Sale and purchase transactions have been carried out on commercial terms and conditions as per the Company’s Policy.
+
+37 Segment Reporting
+
+37.1 A business segment is a group of assets and operations engaged in providing products that are subject to risks and returns that are
+ different from those of other business segments. The management has determined its operating segments based on the information that
+ is presented to the Chief Executive Officer for allocation of resources and assessments of performance. Based on internal management
+ reporting structure and products produced and sold, the Company is organized into the following four operating segments:
+
+ - Coating and Emulsion
+ - Polyester
+ - Textile and Paper
+ - Trading
+
+ The management monitors the operating results of its business units separately for the purpose of making decision about resource allocation
+ and performance assessment. Segment performance is generally evaluated based on certain key performance indicators including business
+ volume, gross profit, profit from operations, reduction in operating cost and free cash flows.
+
+ Segment assets include all operating assets used by a segment and consist principally of receivables, inventories and property, plant and
+ equipment, net of impairment and provisions. Segment liabilities include all operating liabilities and consist principally of trade and bills
+ payable.
+
+37.2 Segment analysis
+
+ The segment information for the reportable segments for the year ended June 30, 2015 is as follows.
+
+ Coating and Polyester Textile and
+ Trading Total
+ Emulsion Paper
+ Rupees in Thousand
+
+ Segment Results for the year ended June 30, 2015
+
+ Revenue 1,051,930 64,931 440,639 248,927 1,806,427
+
+ Segment results 47,924 (8,070) 15,856 (17,234) 38,476
+
+ Other operating expenses (19,203)
+ Finance costs (94,646)
+ Other income 25,634
+ Share of net loss of associate (12,586)
+ Loss before taxation (62,325)
+
+ Segment Results for the year ended June 30, 2014
+
+ Revenue 1,143,844 72,065 533,460 450,159 2,199,528
+
+ Segment results June 30, 2014 40,615 (9,989) 18,643 9,695 58,964
+
+ Other operating expenses (12,752)
+ Finance costs (111,523)
+ Other income 14,026
+ Share of net loss of associate (6,473)
+ Loss before taxation (57,758)
+
+ Segment asset and liabilities as at June 30, 2015
+
+ Segment assets 393,972 121,311 182,727 127,613 825,623
+
+ Segment liabilities 124,591 11,978 70,081 5,601 212,251
+
+ Segment asset and liabilities as at June 30, 2014
+
+ Segment assets 448,492 136,433 226,222 106,340 917,487
+
+ Segment liabilities 99,049 11,439 50,314 10,984 171,786
+
+
+
+
+ 45
+----
+ANNUAL REPORT 2015
+
+
+
+
+Notes to and Forming Part of the Financial Statements
+ 38.2 Financial instruments by categories
+
+ Financial assets as at June 30, 2015
+ Cash and Cash Loans and Available-for-
+ Total
+ Equivalents advances sale
+ ------------------------------------ Rupees ------------------------------------
+
+ Long term deposits - 7,649,956 - 7,649,956
+ Trade debts - 321,961,579 - 321,961,579
+ Other receivables - 7,943,485 - 7,943,485
+ Bank balances 1,947,185 - - 1,947,185
+ 1,947,185 337,555,020 - 339,502,205
+
+ Financial assets as at June 30, 2014
+
+ Cash and Cash Loans and Available-for-
+ Total
+ Equivalents advances sale
+ ------------------------------------ Rupees ------------------------------------
+
+ Long term investments - - 1,375,993 1,375,993
+ Long term deposits - 8,297,219 - 8,297,219
+ Trade debts - 410,343,355 - 410,343,355
+ Other receivables - 3,525,684 - 3,525,684
+ Bank balances 8,891,201 - - 8,891,201
+ 8,891,201 422,166,258 1,375,993 432,433,452
+
+ Financial liabilities at amortized cost
+ 2015 2014
+ Rupees Rupees
+
+ Long term finances 179,333,333 269,000,000
+ Long term financing from director 31,610,558 -
+ Trade and other payables 144,851,887 172,928,153
+ Accrued mark up 14,485,877 22,390,581
+ Short term borrowings 479,571,170 652,062,335
+ 849,852,825 1,116,381,069
+
+ 38.3 Fair values of financial assets and liabilities
+
+ Carrying values of all financial assets and liabilities reflected in these financial statements approximate to their fair values. Fair value is
+ determined on the basis of objective evidence at each reporting date.
+
+39 Capital Risk Management
+
+While managing capital, the objectives of the Company are to ensure that it continues to meet the going concern assumption, enhances shareholders’
+wealth and meets stakeholders’ expectations. The Company ensures its sustainable growth viz. maintaining optimal capital structure, keeping its
+finance cost low, exercising the option of issuing right shares or repurchasing shares, if possible, selling surplus property, plant and equipment
+without affecting the optimal operating level and regulating its dividend payout thus maintaining smooth capital management.
+
+In line with the industry norm, the Company monitors capital on the basis of the gearing ratio. This ratio is calculated as net debt divided by total
+capital. Net debt is calculated as total borrowings (including current and non current) less cash and cash equivalents. Total capital is calculated as
+equity, as shown in the balance sheet, plus net debt.
+
+
+
+
+ 49
+----
+Notes to and Forming Part of the Financial Statements
+ As at the balance sheet date, the gearing ratio of the Company was worked out as under:
+
+ 2015 2014
+ Rupees Rupees
+
+ Total borrowings 690,515,061 921,062,335
+ Cash and bank balances (1,947,185) (8,891,201)
+ Net debt 688,567,876 912,171,134
+ Equity 193,770,460 275,804,440
+ Total capital employed 882,338,336 1,187,975,574
+
+ Gearing ratio 78.04% 76.78%
+
+
+
+
+ 40 Plant Capacity and Production 2015 2014
+ Metric Ton Metric Ton
+
+ Actual production 14,487 13,944
+
+ The plant production capacity is indeterminable because it is a multi-product plant involving varying processes of manufacturing.
+
+ 41 Provident Fund Related Disclosures
+
+ The Company runs a recognized provident fund (Descon Chemicals Limited Staff Provident Fund Trust) established on April 30, 1987 in which
+ equal contributions are made by the Company and employees.
+
+ The fund has been formed to accumulate certain sums to the benefit of employees of Descon Chemicals Limited and their families in the event of
+ employees’ termination of service, retirement or death as provided by the fund rules. Following information is based on audited financials of the
+ Fund:
+ 2015 2014
+ Note
+ Rupees Rupees
+
+ Total assets of the fund 52,106,658 45,663,474
+ Fair value of the investments 41.2 37,753,439 37,553,681
+
+ Investments as a percentage of total assets 72.45% 82.24%
+
+ 41.1 The cost of above investments amount to Rs. 33.19 million (2014: Rs. 35.19 million).
+
+ 41.2 The break-up of fair value of investments is as follows:
+ 2015 2014 2015 2014
+ Percentage Percentage Rupees Rupees
+
+ - Listed securities 26.03% 28.62% 13,567,917 13,072,169
+ - GOP Treasury Bills 1.91% 3.16% 993,190 1,441,200
+ - National Saving Certificates 9.07% 10.35% 4,725,000 4,725,000
+ - GOP - PIBs 35.44% 40.11% 18,467,332 18,315,312
+ 72.45% 82.24% 37,753,439 37,553,681
+
+ 41.3 The provident fund has invested its funds in accordance with the provisions of Section 227 of the Companies Ordinance, 1984 and the
+ rules formulated for that purpose.
+
+
+
+
+50 DESCON CHEMICALS LIMITED

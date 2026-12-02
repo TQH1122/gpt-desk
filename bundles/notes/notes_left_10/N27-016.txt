@@ -1,0 +1,758 @@
+Label: N27-016
+Company: Sui Southern Gas Company Limited
+Report year (YEAR): 2026
+
+UNCONSOLIDATED STATEMENT OF FINANCIAL POSITION
+As at June 30, 2026
+ 2026 2025
+ Note (Rupees in '000)
+EQUITY AND LIABILITIES
+ Share Capital and Reserves
+ Share capital 21 8,809,163 8,809,163
+ Capital reserves 22 74,355,457 60,487,587
+ Revenue reserves 22 (63,278,916) (61,028,300)
+ 19,885,704 8,268,450
+LIABILITIES
+ Non-current liabilities
+ Long term financing 23 34,914,037 10,295,706
+ Security deposits 24 42,992,736 39,086,356
+ Employee benefits 25 10,599,142 9,623,940
+ Payable against transfer of pipeline 26 329,613 430,722
+ Deferred credit 27 5,486,022 5,612,881
+ Contract liabilities 28 13,932,938 12,248,838
+ Lease liabilities 29 77,578 11,732
+ Long term advances 30 4,334,196 3,610,466
+ Total non-current liabilities 112,666,262 80,920,641
+ Current liabilities
+ Current portion of :
+ Long term financing 31 6,362,106 43,107,851
+ Payable against transfer of pipeline 26 101,109 92,447
+ Deferred credit 27 679,650 573,451
+ Contract liabilities 28 383,260 334,269
+ Lease liabilities 29 111,318 78,527
+ Short term borrowings 32 109,123,113 82,806,374
+ Trade and other payables 33 935,685,449 895,653,702
+ Unclaimed dividend 77,945 341,320
+ Accrued Markup 34 3,526,554 2,330,568
+Total current liabilities 1,056,050,504 1,025,318,509
+Total liabilities 1,168,716,766 1,106,239,150
+Total equity and liabilities 1,188,602,470 1,114,507,600
+CONTINGENCIES AND COMMITMENTS 35
+
+The annexed notes 1 to 59 form an integral part of these unconsolidated financial statements.
+
+
+
+
+ Asif Inam Muhammad Amin Rajput Wajeeh Uddin Sheikh
+ Chairman Managing Director
+
+
+
+
+ 99
+
+ Annual Report 2026
+----
+Location Area of Land
+ Sq. Yards
+Particulars of Land and Building
+Larkana Repeater Station - Sindh 25,749
+Indus Left Bank Pipeline Project (ILBP) ROW 12,342,000
+Attock Cement Pipline Project (ACPL) ROW 580,800
+Sui Field Area 16" DETORG-2 Project ROW 116,160
+Quetta Pishin Pipeline Project ROW 329,120
+Habibullah Coastal Energy Power Plant Quetta ROW 111,320
+18" Dia QPCEP-III b/w Aab-e-Gum & MVA ROW 11,858
+Acquisition Of Land for Telecom Tower at HQ-1 ROW 9,559
+16" Dia 3rd Supply Distribution Main From HQ-3 to TBS Fateh Chowk ROW 38,599
+Acquisition of land for Repeater Station-3 at Shahdadpur ROW 21,780
+Sujawal Gas Field ROW 91,960
+Kunnar / Passaki Gas Field ROW 241,274
+Zarghoon Gas Field ROW 394,118
+Mehar Gas Field (120-39) ROW 585,156
+Nur / Bagla Gas Field ROW 131,285
+Jhal Magsi Gas Pipeline ROW 720,737
+Indus Right Bank Pipeline Project (IRBP) ROW 6,560,233
+Quetta Natural Gas Pipeline Project (QPL) ROW 5,808,000
+Pirkoh Gas Field Integration Project (PGFIP) ROW 1,016,400
+Dingra Nala By-pass QPL-GIREP-II ROW 193,721
+QPL-Capacity Expansion Project (QPL-CEP) ROW 474,320
+Badin Gas Field Integration Project (BGFIP) ROW 1,939,509
+IRBP Capacity Expansion Project (IRBPCEP) ROW 1,126,873
+SSREP (Shikarpur-Larkana) Project ROW 425,073
+QPL-CEP Phase-I (Shikarpur-Jacobabad) ROW 483,032
+SSREP (Kadanwari-Karachi) ROW 680,383
+SSREP (Kadanwari-Karachi), B/W SMS Malir & SMS Pak Steel ROW 36,058
+SSREP (Fuji-Fertilizer) Loop line ROW 94,017
+SSREP (Dadu Karchat) ROW 1,002,243
+Kunnar Pasaki Gas Field Integration Pipeline Project ROW 208,120
+Mehar Gas Field Integration Pipeline Project ROW 585,640
+Nur Bagla Gas Field Integration Pipeline Project ROW 130,680
+Sujawal Gas Field Integration Pipeline Project ROW 91,960
+Bhit Bajara Project (GIREP-I) ROW 881,122
+Deh Ghaghar, Deh Dhageni & District Malir 30" Dia X 125 ROW 76,835
+Taluqa Kotri District Jamshoro 30" Dia X 125 Km Loopline ROW 113,619
+Row Taluqa Deh Kohistan & District Thatta 30" Dia X 125 ROW 526,229
+Head Quarter Shikarpur 74,173
+Head Quarter-1 Sukkur 43,329
+LPG Plant, Allotment of Government Land in Mauza Karwat Gwader 24,200
+LPG Air Mix Plant Sorab 19,360
+LPG Air Mix Plant Noshki 19,360
+LPG Air Mix Plant Gwader 14,520
+LPG Air Mix Plant Awaran 19,360
+LPG Air Mix Plant Bela 19,360
+LPG Air Mix Plant Kot Ghulam Muhammad 24,248
+Hut At Hawksbay Karachi 100
+Hut At Sandspit Karachi 250
+Head Office Building Karachi 24,200
+Medical Center, M.A. Jinnah Road Karachi 115
+
+
+
+
+ 126
+
+ Annual Report 2026
+----
+The Company filed a suit in the HCS in April 2016, for recovery of its outstanding amount of gas bills and LPS
+ aggregate claim amounting to Rs. 41,354 million up to February 2016.
+
+ On April, 2016, the HCS passed an order restraining PSML from creating any third party interest in relation to its assets
+ including but not limited to immovable assets owned by it upto the extent of this amount.
+
+ PSML has filed counter claim approximately of Rs. 38,660 million on account of losses due to low gas pressure
+ provided to PSML from March 2015 to December 2016. Legal counsel of the Company is of the view that due to
+ vagaries of litigation nothing could be expressed with any degree of certainty in the contested matters.
+
+ Due to adverse financial position of PSML’s and no capacity to repay its obligations on its own, the entire amount as
+ appeared in books of account was claimed from OGRA in the determination of Final Revenue Requirement (FRR) FY
+ 2024-25 of the Company. OGRA in its decision directed the Company to take up the matter of PSML's outstanding
+ balances with the Federal Government (FG) for a comprehensive resolution.
+
+ Since gas supply to PSML was disconnected in mid-2024, the Company has continued pursuing the Federal
+ Government for settlement of its outstanding dues. In recent months, the FG has moved forward with plans, under the
+ Special Investment Facilitation Council (SIFC) framework, to convert a large portion of PSML's land (roughly 6,400
+ acres) into a Special Economic Zone known as the Karachi Industrial Park. The Company has formally raised its
+ outstanding claims with the relevant authorities in this context, and has reminded them of the court order that still bars
+ PSML from transferring or creating any third-party rights over its assets. The recovery suit has been transferred to the
+ Malir Civil Court pursuant to the Sindh Civil Court (Amendment) Act, 2021. An application has been filed by SSGCL
+ seeking transfer of the case to the Gas Utility Court, Karachi, which is currently under process. As of this report, no
+ final settlement has been reached, and recovery of the Company's outstanding receivable remains dependent on how
+ the FG broader plans for PSML's land ultimately unfold.
+
+ 2026 2025
+ Note (Rupees in '000)
+
+14.3 The movement in allowance for expected credit loss is as follows:
+
+ Balance as at July 01, 33,161,685 27,445,368
+ Add: Charge for the year 5,097,331 5,716,317
+ Balance as at June 30, 38,259,016 33,161,685
+
+
+
+15 LOANS AND ADVANCES
+
+
+ Loans to related party 15.1 59,286 296,429
+
+ Secured
+ Advance to:
+ Executives 15.2 38,709 1,738
+ Non-executive employees 15.2 324,252 576,634
+ 362,961 578,372
+ Current portion of long term loans
+ to subsidiary 10 100,000 100,000
+ Non-executive employees 10 43,490 42,232
+ 143,490 142,232
+ 565,737 1,017,033
+
+
+
+
+ 133
+
+ Annual Report 2026
+----
+2026 2025
+ Note (Rupees in '000)
+18.1 Receivable from GoP against tariff adjustment - indigenous gas
+
+ Balance as at July 01, 545,281,936 564,329,233
+ Recovered for the year 37.1 (9,655,952) (20,458,963)
+ Add: Subsidy for LPG air mix operations 1,343,735 1,411,666
+ Balance as at June 30, 18.1.1 536,969,719 545,281,936
+
+18.1.1 This includes Rs. 390 million (2025: Rs. 390 million) recoverable from the Government of Pakistan (GoP) on account
+ of remission of gas receivables from people of Ziarat under instructions from GoP. Although, management is
+ confident that this amount is fully recoverable. However, on prudent basis the management has fully provided
+ provision in these unconsolidated financial statements.
+
+18.2 At the reporting date, receivable balance from SNGPL comprises of the following:
+
+ 2026 2025
+ Note (Rupees in '000)
+
+ Differential tariff 18.2.1 4,284,080 4,284,080
+ Uniform cost of RLNG 18.2.2 20,000,000 20,000,000
+ Lease rentals 208,404 18,207
+ Contingent rent 3,521 19,529
+ Capacity and utilisation charges of RLNG 8,240,808 3,958,765
+ LSA margins of RLNG 631,297 374,281
+ RLNG transportation income 26,274,120 19,848,117
+ 18.2.3 59,642,230 48,502,979
+
+
+18.2.1 This represents balance outstanding since May 2020.
+
+ OGRA vide its decision dated November 20, 2018, had directed that the stock of RLNG withheld by the Company to
+ be purchased from Sui Northern Gas Pipeline Limited (SNGPL) will be calculated based on the historical weighted
+ average cost price in Pakistani Rupees. Consequently, the Company has recorded sales as per the relevant
+ applicable OGRA notified rates. The Tariff differential represents gain owing to the difference between the current
+ and historical rates, which were passed on to the SNGPL up to May 2020.
+ The Company is in the process of reconciling this disputed amount and is hopeful that it will be sorted
+ out in due course.
+
+18.2.2 This represents advance paid to SNGPL against Cost of Gas Equalization to be adjusted against any shortfall, if any,
+ in Final Revenue Requirement (FRR) determined by the Oil and Gas Regulatory Authority (OGRA). The Ministry of
+ Energy (Petroleum Division) has directed the Company and SNGPL to enter into a ‘Cost of Gas Equalization
+ Agreement’ to facilitate the adjustments arising out of FRR. The execution of agreement is currently pending between
+ both parties.
+
+18.2.3 In the year 2025, with the mutual consent of both Sui companies, an exercise was initiated to reconcile the long
+ outstanding balances pertaining prior to June 2020. Resultantly, the Company made a settlement with SNGPL and
+ has reconciled these long outstanding balances except for disclosed in 18.2.1.
+
+18.3 This balance represent receivable in respect of royalty income & fuel charges, sale of natural gas liquids, Federal
+ Excise Duty (FED), Sindh Sales Tax (SST) on franchise services and receivable from JJVL at the rate of ad-hoc 57%
+ value of LPG / NGL extraction as per the agreement signed between the Company and Jamshoro Joint Venture
+ Limited (JJVL) pursuant to Honourable Supreme Court of Pakistan (SCP) order dated December 04, 2018 amounting
+ to Rs. 19 million (2025: Rs. 19 million), Rs. 108 million ( 2025: Rs. 108 million), Rs. 1,070 million (2025: Rs. 1,070
+ million), Rs. 646 million (2025: Rs. 646 million) and Rs. Nil (2025: Rs. 420 million) respectively. Although,
+ management is confident that this amount is fully recoverable. However, the management on prudent basis has
+ made provision against the same has already been recorded in these unconsolidated financial statements.
+
+
+
+ 135
+
+ Annual Report 2026
+----
+However, as a concession, the same is to be recovered in twenty four equal monthly instalments starting from
+ August 01, 2020 without the component of late payment surcharge. The Company has initiated the billing of GIDC
+ from August 01, 2020, the same is recovered from customers and submitted to MP&NR. The SCP in its judgment
+ dated November 03, 2020 dismissed all review petitions filed against its earlier judgment dated August 13, 2020,
+ stating that the companies claiming any relief under GIDC Act may approach the right forum. Subsequent to the
+ judgment of SCP dated August 13, 2020, more than 1700 customers have filed fresh cases before HCS, wherein,
+ customers stated that they are not liable to pay GIDC as the same has not been collected by them, HCS restrained
+ the company from collection of GIDC installments from those customers and the matter is pending adjudication before HCS.
+33.8 This represents levy imposed by Government of Pakistan agreed with IMF under memorandum of Economic and Financial
+ Policies (MEPP) particularly the structural benchmark on energy sector on captive power usage to encourage industries to
+ shift from captive generation to the national grid.
+ 2026 2025
+ Note (Rupees in '000)
+33.9 Workers' Profit Participation Fund
+ Balance as at July 01, 1,382,612 911,973
+ Charge for the year 40 199,186 373,574
+ Interest accrued 163,885 97,065
+ Balance as at June 30, 1,745,683 1,382,612
+
+33.10 This includes Rs. 949 million (2025: Rs. 662 million) on account of amount payable to disconnected customers for
+ gas supply deposits.
+ 2026 2025
+ (Rupees in '000)
+34 ACCRUED MARKUP
+ Long term financing - banking companies 494,973 448,561
+ Long term deposits from customers 962,812 953,970
+ Short term borrowings 1,969,486 828,754
+ Late payment surcharge on processing charges 99,283 99,283
+ 3,526,554 2,330,568
+
+35 CONTINGENCIES AND COMMITMENTS
+
+35.1 Except for the contingencies disclosed elsewhere in the unconsolidated financial statements, the following
+ contingencies primarily relate to tax matters and other legal disputes;
+
+35.1.1 As disclosed in note 34.2, the management has reversed Late Payment Surcharge (LPS) expense with effect
+ from July 01, 2012 to June 30, 2016 amounting to Rs. 26,222 million on Government Controlled E&P Companies
+ liabilities and ceased to record LPS expense for the year ended June 30, 2017, June 30, 2018, June 30, 2019,
+ June 30, 2020, June 30, 2021, June 30, 2022, June 30, 2023, June 30, 2024, June 30, 2025 and June 30, 2026
+ amounting to Rs. 7,569 million, Rs. 7,477 million, Rs. 10,525 million, Rs. 26,335 million, Rs 25,939 million, Rs.
+ 27,921 million, Rs. 44,303 million, Rs. 99,005 million, Rs. 95,359 million and Rs.106,782, respectively in these
+ unconsolidated financial statements. The Company will record and pay such LPS in the period when it receives
+ LPS on amount receivable from KE and PSML.
+
+35.1.2 The Honourable Supreme Court of Pakistan (SCP) based on the constitutional petition filed by the petitioner had
+ declared the Implementation Agreement dated August 12, 2003, awarded to Jamshoro Joint Venture Limited
+ (JJVL) to be in gross violation of the bidding process and constituted a Committee to calculate the additional
+ royalty payable by JJVL based on Saudi Aramco price plus freight. The committee calculated the additional
+ royalty of Rs. 4,250 million which was paid by JJVL accordingly. However, the freight matter is still outstanding
+ and to be resolved by a final decision by the SCP.
+
+ In the hearing held in January 2019, SCP directed JJVL to pay admitted liability of Rs. 249 million in respect of
+ freight which was also paid by JJVL and the remaining balance is yet to be determined by SCP.
+
+
+
+
+ 146
+
+ Annual Report 2026
+----
+2026
+ Executives Non-executives
+ Pension Gratuity Pension Gratuity
+ ------------------------------(Rupees in '000)--------------------------------
+Remeasurement actuarial (gain) / loss recognised in
+ unconsolidated statement of comprehensive income
+ Remeasurement actuarial (gain) / loss on defined benefit obligation due to:
+
+ Financial assumptions 14,963 348,352 - 1,485,596
+ Experience adjustments 115,419 355,068 (538) 393,074
+ 130,382 703,420 (538) 1,878,670
+ Remeasurement on plan assets arising on
+ Actual return on plan assets (202,090) (1,132,878) (55,816) (751,304)
+ Expected return on plan assets 240,671 888,397 82,852 802,627
+ Net return on plan assets over interest income 38,581 (244,481) 27,036 51,323
+ (51,626) 67,324 (1,720) (62,228)
+ Difference in opening fair value of assets after audit
+ (13,045) (177,157) 25,316 (10,905)
+ Adjustment for previous amount transferrable (74,256) (78,064) - 69,000
+ 43,081 448,199 24,778 1,936,765
+Composition of plan assets of the fund
+ Listed shares 0.00% 0.19% 0.00% 0.21%
+ Debt instruments 82.87% 104.65% 60.99% 102.60%
+ Others including cash & cash equivalents 17.13% 1.69% 39.01% 0.79%
+ Investment in mutual fund. 0.00% 0.00% 0.00% 0.00%
+ Payable to related party 0.00% -6.53% 0.00% -3.61%
+ Total 100.00% 100.00% 100.00% 100.00%
+
+Fair value of plan assets of the fund
+ Listed shares - 15,392 - 15,392
+ Debt instruments 1,870,484 8,477,932 472,549 7,513,009
+ Others including cash & cash equivalents 386,584 137,212 302,233 57,904
+ Investment in mutual fund. - 13 - 26
+ Payable to related party - (529,388) - (264,066)
+ Total 2,257,068 8,101,161 774,782 7,322,265
+
+Detail of employees valued
+ Detail of employees valued related to above scheme are as follows for the year ended June 30, 2026:
+
+ Total number of employees 1,395 1,395 - 4,007
+ Total monthly salaries 293,284 293,284 - 265,289
+ Total number of pensioner 209 - 15 -
+ Total monthly pension 5,470 - 135 -
+Significant actuarial assumptions for the determination of the defined benefit obligation are discount rate, expected rate of salary and pension increase.
+The sensitivity analysis below have been determined based on reasonably possible changes of the respective assumptions occurring at the end of the
+reporting period, while holding all other assumptions constant:
+
+Maturity profile of the defined benefit obligation- Executive Executives Non-executives
+ Pension Gratuity Pension Gratuity
+ 1- Weighted average duration of the PBO 8.45 3.74 5.53 4.20
+ 2- Distribution of timing of benefit payments (time in years)
+ 1 36,197 1,811,271 1,713 1,879,324
+ 2 79,721 2,264,161 1,811 2,026,503
+ 3 91,654 2,162,329 1,916 2,162,685
+ 4 103,796 2,098,025 2,026 2,502,144
+ 5 115,956 2,023,036 2,142 2,619,666
+ 6-10 725,872 4,813,117 12,707 12,296,603
+
+ Impact of change in assumptions in
+ present value of defined benefit obligation
+ Executives Non-Executives
+ Change in
+ Pension Gratuity Pension Gratuity
+ assumption
+ ------------------------------(Rupees in '000)--------------------------------
+
+ Discount rate 1% 1,480,635 9,365,689 11,129 12,370,571
+ Salary increase rate 1% 1,648,880 10,047,715 - 13,438,567
+ Increase in assumption
+ Pension increase
+ rate 1% 1,717,402 - 12,547 -
+ Discount rate 1% 1,749,821 10,094,543 12,510 13,504,031
+ Salary growth rate 1% Decrease in 1,587,867 9,403,503 - 12,421,575
+ Pension increase assumption
+ rate 1% 1,506,281 - 11,088 -
+
+
+
+
+ 158
+
+ Annual Report 2026
+----
+2025
+ Executives Non-executives
+ Pension Gratuity Pension Gratuity
+ ------------------------------(Rupees in '000)--------------------------------
+Remeasurement actuarial (gain) / loss recognised in
+ unconsolidated statement of comprehensive income
+ Remeasurement actuarial (gain) / loss on defined benefit obligation due to:
+ Financial assumptions 23,550 582,769 (124) 998,267
+ Experience adjustments (359,358) 850,094 869 (1,562,441)
+ (335,808) 1,432,863 745 (564,174)
+ Remeasurement on plan assets arising on
+ Actual return on plan assets (362,862) (1,269,304) (137,185) (1,242,679)
+ Expected return on plan assets 192,728 1,035,221 21,470 831,508
+ Net return on plan assets over interest income (170,134) (234,083) (115,715) (411,171)
+ Difference in opening fair value of assets after audit
+ (10,144) (124,619) (1,794) (95,439)
+ (180,278) (358,702) (117,509) (506,610)
+ Adjustment for previous amount transferrable (17,160) 17,160 (13,141) 13,141
+ (533,246) 1,091,321 (129,905) (1,057,643)
+Composition of plan assets of the fund
+ Listed shares 11.82% 0.56% 18.77% 0.14%
+ Debt instruments 87.48% 97.01% 78.89% 100.16%
+ Others including cash & cash equivalents 0.69% 2.43% 2.34% 1.75%
+ Investment in mutual fund. 0.00% 0.00% 0.00% 0.01%
+ Payable to related party 0.00% 0.00% 0.00% (2.07)%
+ Total 100.00% 100.00% 100.00% 100.00%
+
+Fair value of plan assets of the fund
+ Listed shares 245,895 45,944 139,940 10,138
+ Debt instruments 1,819,223 7,900,684 588,199 7,148,126
+ Others including cash & cash equivalents 14,451 197,630 17,481 125,058
+ Investment in mutual fund. - - - 868
+ Payable to related party - - - (147,417)
+ Total 2,079,569 8,144,258 745,620 7,136,773
+Detail of employees valued
+ Detail of employees valued related to above scheme are as follows for the year ended June 30, 2025:
+
+ Total number of employees 1,740 1,740 - 4,256
+ Total monthly salaries 303,636 303,636 - 220,792
+ Total number of pensioner 190 - 16 -
+ Total monthly pension 4,666 - 144 -
+
+Maturity profile of the defined benefit obligation- Executive Executives Non-executives
+ Pension Gratuity Pension Gratuity
+ 1- Weighted average duration of the PBO 7.83 3.74 5.58 4.20
+ 2- Distribution of timing of benefit payments (time in years)
+
+ 1 31,252 1,777,420 1,827 1,506,412
+ 2 68,355 1,751,923 1,932 1,656,508
+ 3 78,411 2,091,693 2,043 1,767,004
+ 4 89,558 2,069,627 2,161 1,906,502
+ 5 100,919 1,956,611 2,285 2,147,672
+ 6-10 651,062 5,432,550 13,553 10,900,063
+Significant assumptions used for the valuation of above schemes are as follows:
+ Executives and
+ Non-Executives
+ 2026 2025
+
+ Discount rate 11.75% 11.75%
+ Salary increase rate in the first year
+ Executives 13.00% 15.00%
+ Non- Executives 13.00% 25.00%
+ Salary increase rate in the first year
+ Non- Executives 11.75% 0.00%
+ Expected rate of increase in salary level
+ Executives 11.25% 10.75%
+ Non- Executives 11.75% 11.75%
+ Increase in pension 5.75% 5.75%
+ Mortality rates SLIC (2001-05)-1
+ Rates of employee turnover Moderate Moderate
+
+
+
+
+ 160
+
+ Annual Report 2026
+----
+49 REMUNERATION OF MANAGING DIRECTOR, DIRECTORS AND EXECUTIVES
+
+ 2026 2025
+ Managing Managing
+ Directors Executives Directors Executives
+ Director Director
+ --------------------------------------------------------------------- (Rupees in 000) ---------------------------------------------------------------
+ Directors' fees (note 49.3) - 28,200 - - 28,167 -
+ Managerial remuneration 35,390 - 4,566,547 29,319 - 4,145,924
+ Housing 12,782 - 1,703,224 10,088 - 1,513,846
+ Utilities 2,840 - 378,493 2,242 - 336,409
+ Retirement benefits - - - - - -
+ Gratuity 137 - 265,512 158 - 235,911
+ Provident fund 1,208 - 270,241 1,681 - 179,277
+ Pension 133 - 233,143 143 - 198,292
+ EOBI 5 - 6,533 4 - 5,969
+ 1,483 - 775,429 1,986 - 619,449
+
+ 52,494 28,200 7,423,693 43,635 28,167 6,615,628
+ Total number 1 12 1,436 1 12 1,370
+
+
+
+49.1 Executive means any employee whose basic salary exceeds Rs. 1.2 million per year.
+
+49.2 The Chairman, Managing Director and certain Executives are also provided with the Company maintained vehicles in
+ accordance with their entitlement. In addition, the Chairman of the Company was paid Rs. 1.1 million (2025: Rs. 2.57
+ million) as Honorarium. Executives are also provided with medical facilities in accordance with their entitlement.
+
+49.3 Non-executive directors are paid fees for attending meetings of the Board of Directors and its committees, with no other
+ remuneration.
+
+50 CAPACITY AND ACTUAL PERFORMANCE
+ Natural gas transmission
+ 2026 2025
+ MMCF HM3 MMCF HM3
+
+ Transmission operation
+ Capacity - annual rated
+ capacity at 100% load
+ factor with compression 995,355 280,429,825 990,610 279,092,975
+ Utilisation - volume of
+ gas transmitted 476,394 134,218,488 596,411 168,031,941
+ Capacity utilisation factor (%) 47.86% 47.86% 60.21% 60.21%
+
+ Natural gas distribution
+
+ The Company has no control over the rate of utilisation of its capacity as the use of available capacity is dependent on off-
+ takes by the customers.
+
+ Meter manufacturing division
+
+ During the year meter manufacturing division produced and assembled 385,266 meters (2025: 1,117,334 meters) against
+ an annual capacity of 1.2 million meters (With extended assembly lines and extra hour working).
+
+
+
+
+ 165
+
+ Annual Report 2026
+----
+2026 2025
+ Basis of
+ (Rupees in '000)
+ Relationship
+ - Capacity and utilisation charges of RLNG 8,240,808 3,958,765
+ - RLNG transportation income 27,084,001 20,680,918
+ - LSA margins 631,297 374,281
+ - Lease rentals 449,741 18,207
+ - Advance for sharing right of way (18,088) (18,088)
+ - Advance against LPG purchases 161,427 118,518
+ - Long term deposits 13,697 12,663
+ - Retention Money (2,761) (2,512)
+ - Prepayment 130,908 177,924
+
+* Karachi Grammar School Associate
+ - Sale of gas and allied charges - 5
+ - Gas supply deposit - (22)
+
+** Diamond International Corporation Limited Associate
+ - Sale of gas and allied charges 264,060 -
+ - Gas supply deposit - -
+
+** N. P. Cotton Mills Limited Associate
+ - Sale of gas and allied charges 486,338 -
+ - Gas supply deposit (3,041) -
+
+** JS Bank Limited Associate
+ - Sale of gas and allied charges (36) -
+ - Gas supply deposit - -
+
+* Pakistan Stock Exchange Associate
+ - Sale of gas and allied charges - 8
+ - Gas supply deposit - (99)
+
+* Pakistan Cables Ltd Associate
+ - Sale of gas and allied charges - 7,696
+ - Gas supply deposit - (1,189)
+
+ SSGC LPG Limited Wholly owned subsidiary
+ - Long term investment 1,082,278 1,082,278
+ - Interest on loan 9,319 16,254
+ - Long term loan 225,000 325,000
+ - Current portion of long term loan 100,000 100,000
+ - Short term loan 59,286 296,429
+ - LPG sales 5,698 5,698
+ - Rent on premises 1,401 738
+ - Receivable against management fees 1,408 1,408
+ SSGC Alternate Energy (Private) Limited
+ - Long term investment
+ 20,000 20,000
+ - Other receivables 9,491 2,995
+ - Accrued markup 5,007 4,412
+
+* Current balances with these parties have been disclosed till the month of common directorship.
+
+** Comparative balances with these parties have not been disclosed as these parties were not related parties in last
+ year.
+51.1 Maximum aggregate outstanding balance from related parties at the end of any month is as below:
+
+
+
+ 168
+
+ Annual Report 2026
+----
+CONSOLIDATED STATEMENT OF FINANCIAL POSITION
+As at June 30, 2026
+ 2026 2025
+ Note (Rupees in '000)
+EQUITY AND LIABILITIES
+ Share Capital and Reserves
+ Share capital 21 8,809,163 8,809,163
+ Capital reserve 22 75,262,958 61,395,088
+ Revenue reserve (58,711,589) (58,057,032)
+ 25,360,532 12,147,219
+LIABILITIES
+ Non-current liabilities
+ Long term financing 23 34,914,037 10,295,706
+ Security deposits 24 43,913,080 39,903,488
+ Employee benefits 25 10,605,193 9,631,488
+ Payable against transfer of pipeline 26 329,613 430,722
+ Deferred credit 27 5,486,022 5,612,881
+ Contract liabilities 28 13,932,938 12,248,838
+ Lease liabilities 29 99,173 31,812
+ Long term advances 30 4,334,196 3,610,466
+ Total non-current liabilities 113,614,252 81,765,401
+ Current liabilities
+ Current portion of
+ Long term financing 31 6,362,106 43,107,851
+ Payable against transfer of pipeline 26 101,109 92,447
+ Deferred credit 27 679,650 573,451
+ Contract liabilities 28 383,260 334,269
+ Lease liabilities 29 113,364 82,352
+ Short term borrowings 32 109,123,113 82,806,374
+ Trade and other payables 33 939,154,690 898,310,576
+ Unclaimed dividend 77,945 341,320
+ Accrued markup 34 3,526,554 2,330,568
+Total current liabilities 1,059,521,791 1,027,979,208
+Total liabilities 1,173,136,043 1,109,744,609
+Total equity and liabilities 1,198,496,575 1,121,891,828
+CONTINGENCIES AND COMMITMENTS 35
+
+The annexed notes 1 to 59 form an integral part of these consolidated financial statements.
+
+
+
+
+ Asif Inam Muhammad Amin Rajput Wajeeh Uddin Sheikh
+ Chairman Managing Director
+
+
+
+
+ 191
+
+ Annual Report 2026
+----
+2026 2025
+ --------- (Rupees in '000) --------
+
+
+ Staff Retirement Benefit Plans
+ - Contribution to provident fund 601,876 505,649
+ - Contribution to pension fund 752,912 1,029,946
+ - Contribution to gratuity fund 595,829 545,236
+
+* Current balances with these parties have been disclosed till the month of common directorship.
+
+** Comparative balances with these parties have not been disclosed as these parties were not related parties in last year.
+
+ Contribution to the defined contribution and benefit plans are in accordance with the terms of the entitlement of the
+ employees and / or actuarial advice. Balance payable to / receivable from these employees benefit plans are disclosed in
+ notes 26, 34 and 45 to these consolidated financial statements.
+
+ Remuneration to the executive officers of the Holding consolidated (disclosed in note 49 to these consolidated financial
+ statements) and loans and advances to them (disclosed in notes 10 and 15 to these consolidated financial statements)
+ are determined in accordance with the terms of their employment. Mark-up free security deposits for gas connections to
+ the executive staff of the Holding consolidated is received at rates prescribed by the Government of Pakistan (GOP).
+
+ The details of amount due (to) / from related parties not disclosed elsewhere in these consolidated financial statements
+ are as follows:
+ 2026 2025
+ Basis of
+ (Rupees in '000)
+ Relationship
+ Government related entities - various
+
+ - Sale of gas and allied charges 57,454,352 57,369,526
+ - Borrowings (9,999,110) -
+ - Gas purchases - Indigenous gas (754,282,650) (716,733,782)
+ - Gas purchases - RLNG (16,948,397) (18,342,310)
+ - Sale of gas condensate 4,365 4,365
+ - Gas meters and spare parts 52,218 1,328,686
+ - Uniform cost of gas- RLNG 20,000,000 20,000,000
+ - Cash at bank 15,443 19,339
+ - Stock loan 5,774 28,015
+ - Gas supply deposit (519,839) (508,767)
+ - Contingent rent 3,521 19,529
+ - Differential tariff 4,284,080 4,284,080
+ - Capacity and utilisation charges of RLNG 8,240,808 3,958,765
+ - RLNG transportation income 27,084,001 20,680,918
+ - LSA margins 631,297 374,281
+ - Lease rentals 449,741 18,207
+ - Advance for sharing right of way (18,088) (18,088)
+ - Advance against LPG purchases 161,427 118,518
+ - Long term deposits 13,697 12,663
+ - Retention Money (2,761) (2,512)
+ - Prepayment 130,908 177,924
+
+* Karachi Grammar School Associate
+ - Sale of gas and allied charges - 5
+ - Gas supply deposit - (22)
+
+
+
+
+ 272
+
+ Annual Report 2026
+----
+Categories of Shareholders
+As at June 30, 2026
+
+CATEGORIES OF SHAREHOLDERS SHAREHOLDERS SHARES HELD PERCENTAGE
+
+Government
+
+THE PRESIDENT ISLAMIC REPUBLIC OF PAKISTAN 1 468,468,218 53.18
+
+SSGC EMPLOYEES EMPOWERMENT TRUST 1 63,882,029 7.25
+
+Associated Companies, undertakings
+and related parties - - -
+
+Mutual Funds 15 22,708,065 2.58
+
+Directors and their spouse(s) and minor children
+
+KHALID RAHMAN 1 5,000 0 .00
+
+ZUHAIR SIDDIQUI 1 500 0 .00
+
+Executives 1 500 0.00
+
+Public Sector Companies and Corporation 12 27,953,551 3.17
+
+Banks, Development Finance Institutions,
+Non-banking Finance Companies, Insurance
+Companies, Takaful Companies, and Modarabas 29 41,157,596 4.67
+
+General Public
+ a. Local 37,967 195,372,618 22.18
+ b. Foreign 835 5,232,814 0.59
+
+Foreign Companies 16 403,463 0.05
+
+Others 193 55,731,955 6.33
+
+Totals 39,072 880,916,309 100.00
+
+
+SHARE HOLDERS HOLDING 5% OR MORE SHARES HELD PERCENTAGE
+
+THE PRESIDENT ISLAMIC REPUBLIC OF PAKISTAN 468,468,218 53.18
+
+SSGC EMPLOYEES EMPOWERMENT TRUST 63,882,029 7.25
+
+
+
+
+ 295
+
+ Annual Report 2026

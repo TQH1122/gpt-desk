@@ -1,0 +1,865 @@
+Label: N32-010
+Company: First Treet Manufacturing Modaraba
+Report year (YEAR): 2023
+
+BALANCE SHEET
+ As at 30 June 2023
+
+ Note 2023 2022
+ (Rupees in thousand)
+ PROPERTIES AND ASSETS
+ Non-current assets
+ Property, plant and equipment 5 693,031 8,368,276
+ Right-of-use (ROU) asset 6 - 25,641
+ Long term deposits 7 21,724 59,013
+ 714,755 8,452,930
+ Current assets
+ Stores and spares 8 88,102 117,501
+ Stock in trade 9 414,991 1,164,970
+ Trade debtors 10 860,067 765,525
+ Advances, deposits, prepayments and other receivables 11 602,475 156,382
+ Taxes recoverable/ adjustable 12 960,053 684,804
+ Cash and bank balances 13 65,313 237,036
+ 2,991,001 3,126,218
+
+ Total properties and assets 3,705,756 11,579,148
+
+ EQUITY AND LIABILITIES
+
+ Certificate capital and reserves:
+
+ Certificate capital 14 8,835,903 8,835,903
+ Deposits for purchase of certificates 15 1 1
+
+ Capital reserves
+ Statutory reserve 16 511,941 511,941
+ Certificate premium 17 - 1,952,870
+ Surplus on revaluation of property, plant and equipment 18 553,025 1,212,893
+ Demerger reserve 19 (6,879,903) -
+ (5,814,937) 3,677,704
+
+ Revenue reserves
+ Unappropriated loss (27,118) (8,141,947)
+ Certificate holders’ equity 2,993,849 4,371,661
+
+ Non-current liabilities
+ Lease liability 20 - 18,962
+ Deferred taxation 21 87,584 314,347
+ 87,584 333,309
+ Current liabilities
+ Retention money payable 11,363 11,590
+ Current portion of lease liability - 5,604
+ Short term borrowings 22 - 5,569,103
+ Trade and other payables 23 486,476 1,090,167
+ Accrued profit on secured borrowings - 101,734
+ Provision for taxation 126,484 95,980
+ 624,323 6,874,178
+
+ Contingencies and commitments 24 - -
+
+ Total equity and liabilities 3,705,756 11,579,148
+
+ The annexed notes 1 to 42 form an integral part of these financial statements.
+
+
+
+
+ LAHORE Syed Shahid Ali Mohtashim Aftab Syed Shahid Ali Ms. Sidra Fatima Sheikh
+ 28th September 2023 Chief Executive Officer Group Chief Financial Officer Director Director
+
+
+30 FIRST TREET MANUFACTURING MODARABA
+----
+STATEMENT OF CASH FLOWS
+For the year ended 30 June 2023
+
+ 2023 2022
+ Note (Rupees in thousand)
+Cash flows from operating activities
+
+Profit/ (loss) before taxation 201,565 (518,809)
+
+Adjustments for non-cash and other items:
+Depreciation on operating fixed assets 36,540 310,641
+Depreciation on ROU asset - 6,745
+Gain on disposal of property, plant and equipment (31) (201,776)
+Profit on bank and other deposits (9,349) -
+Finance cost 3,875 480,392
+Allowance for expected credit loss - 24,534
+Reversal of impairment under expected credit loss (43,891) -
+Provision for warranty - 127,696
+Exchange loss 3,397 17,342
+Loss on lease cancellation - 4,735
+ (9,459) 770,309
+Operating cash flows before working capital changes 192,106 251,500
+Changes in working capital
+(Increase)/ decrease in current assets:
+Stores and spares (26,623) (30,549)
+Stock in trade (750,501) (28,594)
+Short term investment - 60,000
+Trade debtors (377,357) (62,605)
+Advances, deposits, prepayments and other receivables (530,293) (69,213)
+Taxes recoverable/ adjustable (275,249) 25,038
+ (1,960,023) (105,923)
+Increase/ (decrease) in current liabilities:
+Retention money payable (227) (1,363)
+Trade and other payables 884,918 (318,781)
+Cash used in operations (883,226) (174,567)
+Income tax paid (96,366) (74,133)
+Financial cost paid (4,158) (794,216)
+Net cash used in operating activities (983,750) (1,042,916)
+
+CASH FLOWS FROM INVESTING ACTIVITIES
+Investments made in property, plant and equipment (141,145) (78,315)
+Profit received on bank deposits 9,349 -
+Proceeds from disposal of property, plant and equipment 31 540,051
+Long term deposits 761 (14,058)
+Net cash (used in)/ generated from investing activities (131,004) 447,678
+
+CASH FLOWS FROM FINANCING ACTIVITIES
+Short term borrowings 947,118 (1,143,521)
+Lease liability (4,087) (7,114)
+Borrowings from related party - parent company - net - 1,827,101
+Net cash generated from financing activities 943,031 676,466
+
+Net (decrease)/ increase in cash and cash equivalents (171,723) 81,228
+Cash and cash equivalents at the beginning of the year 237,036 72,573
+Cash and cash equivalents at the end of the year 13 65,313 153,801
+
+The reconciliation in cash and cash equivalents is as follows:
+
+Cash and bank balances 13 65,313 237,036
+Temporary book overdraft - unsecured 23 - (83,235)
+Cash and cash equivalents at the end of the year 65,313 153,801
+
+The annexed notes 1 to 42 form an integral part of these financial statements.
+
+
+
+
+ LAHORE Syed Shahid Ali Mohtashim Aftab Syed Shahid Ali Ms. Sidra Fatima Sheikh
+ 28th September 2023 Chief Executive Officer Group Chief Financial Officer Director Director
+
+
+Annual Report 2023 33
+----
+Notes to the Financial Statements
+ For the year ended 30 June 2023
+
+ 2023 2022
+ Note (Rupees in thousand)
+
+ 10 TRADE DEBTORS
+
+
+ Trade debtors - unsecured: 10.1 869,830 819,179
+ Less: Impairment loss of trade debtors under expected credit loss 10.2 (9,763) (53,654)
+ 860,067 765,525
+
+ 10.1 This includes balances receivable from the following
+ related parties:
+ Renacon Pharma Limited 87 789
+ Multiple Autoparts Industries (Pvt.) Limited - 5
+ Specialized Autoparts Industries (Pvt.) Limited - 5
+ Loads Limited - 74
+ Elite Brands Limited 14,177 3,353
+ 14,264 4,226
+
+ 10.1.1 The maximum aggregate of amount due from related
+ parties at the end of any month during the year was as
+ follows:
+ Renacon Pharma Limited 87 942
+ Multiple AutoParts Industries (Pvt) Limited - 5
+ Specialized AutoParts Industries (Pvt) Limited - 81
+ Loads Limited - 75
+ Elite Brands Limited 14,177 7,838
+
+ The ageing analysis of unimpaired and past due balances
+ receivable from the above named related parties is as
+ follows:
+ Not past due
+ Past due but not impaired - -
+ Past due 1 - 90 days 14,264 4,226
+ Past due 90 - 180 days - -
+ Past due 180 days - -
+ 14,264 4,226
+
+ 10.2 The reconciliation in this head of account is as follows:
+ Opening balance 53,654 32,057
+ (Reversal)/ Allowance for expected credit loss made 31 (43,891) 24,535
+ during the year
+ Bad debts written off during the year - (2,938)
+ Balance as at 30 June 9,763 53,654
+
+
+
+
+54 FIRST TREET MANUFACTURING MODARABA
+----
+Notes to the Financial Statements
+For the year ended 30 June 2023
+
+ 2023 2022
+ Note (Rupees in thousand)
+
+
+11 ADVANCES, DEPOSITS, PREPAYMENTS AND OTHER RECEIVABLES
+ Advances to:
+ Employees against expenses - secured and considered good 11.1 50,169 55,509
+ Related parties: 11.2
+ Treet Corporation Limited - parent company 97,674 -
+ Renacon Pharma Limited - associated undertaking 1,938 860
+ Treet Battery Limited - associated undertaking 350,875 -
+ IGI General Insurance Limited - associated undertaking 21 22
+
+
+ Suppliers - unsecured and considered good - local 93,096 91,890
+ 593,773 148,281
+
+
+ Trade deposits 7,451 7,451
+ Other receivables - unsecured and considered good
+ Balance with statutory authorities 11.3 332 650
+ Others 919 -
+ 1,251 650
+ 602,475 156,382
+
+ 11.1 These advances are given to employees for routine nature expenses at site.
+
+ 11.2 The maximum aggregate balance due from related parties at the end of any month during the year was
+ as follows:
+
+ Treet Corporation Limited - parent company 113,914 -
+ Renacon Pharma Limited - associated undertaking 1,938 860
+ Treet Battery Limited - associated undertaking 431,851 -
+ IGI General Insurance Limited - associated undertaking 21 22
+
+ 11.2.1 The aging of Renacon Pharma Limited at the reporting date is:
+
+
+ Not past due - -
+ Past due 1 - 90 days 449,648 882
+ Past due 90 - 180 days - -
+ Past due 180 days 860 -
+ 450,508 882
+
+ 11.3 This represents amounts given to Collector of Customs which will be adjusted against the letters of
+ credit. This is unsecured, interest free and adjusted subsequent to the balance sheet date.
+
+
+
+12 TAXES RECOVERABLE/ ADJUSTABLE
+
+ Sales tax adjustable 666,916 552,631
+ Income tax refundable 293,137 132,173
+ 960,053 684,804
+
+
+
+Annual Report 2023 55
+----
+Notes to the Financial Statements
+For the year ended 30 June 2023
+
+ 2023 2022
+ Note (Rupees in thousand)
+22 SHORT TERM BORROWINGS
+
+ From banking companies - secured and profit bearing
+ Running finances - Islamic mode of financing 22.1 - 3,283,892
+
+ From related parties - unsecured
+ Treet Corporation Limited - parent company 22.2 - 2,218,590
+ Treet Holdings Limited - management company - 66,621
+ - 5,569,103
+
+ 22.1 Running finances - Islamic mode of financing
+
+ These represented Istisna, Murabaha and Karobar Finance facilities obtained from various financial
+ institutions under shariah compliant arrangements to meet working capital requirements, for
+ procurement of raw materials, stocks, chemicals, stores, tools and spare parts and the manufacturing of
+ batteries out of the total sanctioned limits of Rs. 3,854.50 million.
+
+ All the short term borrowings from the various financial institutions as disclosed, carried profit rates
+ ranging from 3 to 9 Months KIBOR + 0.75% to 2.5% (2022: 3 to 9 Months KIBOR + 0.75% to 2.5%) per annum,
+ payable quarterly. Further, these were secured against the 1st/ Joint Pari Passu charge over all present
+ and future current assets, plant and machinery of the Modaraba (including 25% safety margin) and
+ corporate guarantee of Treet Corporation Limited. The limits expired on various dates by 31 March 2023
+ but were subsequently renewed.
+
+ Pursuant to the Scheme and the court order, the following short term borrowings were transferred from
+ the Modaraba to TBL (note 1.6). However, at the reporting date, the banks' offer letters are not yet issued
+ in favour of TBL and outstanding balances of the borrowings are confirmed by the relevant banks in the
+ name of the Modaraba, which shall be tranferred in the name of TBL on completion of due process as the
+ banks are in process of arranging approval for issuance of financing offer letters in favour of TBL:
+
+
+
+ Name of financial institution Facility limit Balance confirmed in
+ name of the Modaraba
+ ---------------(Rs in 000's)---------------
+ Bank Al Habib Limited 500,000 398,600
+ BankIslami Pakistan Limited 500,000 500,000
+ MCB Islamic Limited 350,000 222,165
+ Al Baraka Bank Limited 370,000 370,000
+ Faysal Bank 500,000 500,000
+ Soneri Bank Limited 400,000 400,000
+
+
+
+
+Annual Report 2023 59
+----
+Notes to the Financial Statements
+ For the year ended 30 June 2023
+
+ 22.2 Treet Corporation Limited - parent company
+
+ This represented loan obtained from the above named related party to meet the working capital
+ requirements of the Modaraba. It was unsecured, carried profit at the weighted average cost of capital of
+ the parent company and was stated to be payable on demand, particularly when the Modaraba will have
+ profitable operations and generate sufficient cash flows.
+
+ During the preceding financial year, an amount of Rs. 342.40 million was raised as running finance from
+ a financial institution but was inadvertently classified as loan from the parent company. The facility
+ pertained to the Battery segment of the Modaraba. In the current financial year, the aforementioned
+ misclassification has been rectified in the corresponding figure (note 22).
+
+
+
+ 2023 2022
+ Note (Rupees in thousand)
+
+ 23 TRADE AND OTHER PAYABLES
+
+ Creditors
+ -Foreign - 178
+ -Local 23.1 354,324 624,115
+ 354,324 624,293
+
+ Accrued liabilities 93,779 152,045
+ Provision for warranty - 127,696
+ Withholding sales tax payable 2,575 3,493
+ Temporary book overdraft - unsecured 23.2 - 83,235
+ Contract liabilities 23.3 22,665 82,380
+ Income tax deducted at source payable 5,885 11,325
+ Unclaimed dividend 34 34
+ Payable to charity 23.4 6,290 4,606
+ Other payables 924 1,060
+ 486,476 1,090,167
+
+ 23.1 These include balances payable to IGI Insurance Limited (related party) amounting to Rs. 0.002 million
+ (2022: Rs. Nil).
+
+ 23.2 This represents unpresented cheques at the terminal date, which have been cleared subsequent to the
+ balance sheet date.
+
+ 23.3 These represent advances received from customers against the onward sale of goods by the Modaraba.
+ These include Rs. Nil (2022: Rs. 3.352 million) received from Elite Brands Limited (related party).
+
+ 23.4 This represents amount payable to charitable organisations registered under Pakistan Law as charitable
+ organisation under Rule V of Shariah Compliance and Shahriah Audit Mechanism (SCSAM) for Mudarbas
+ as per circular no. 8 of 2012 on SCSAM for Mudarbas.
+
+
+
+
+60 FIRST TREET MANUFACTURING MODARABA
+----
+Notes to the Financial Statements
+For the year ended 30 June 2023
+
+24 CONTINGENCIES AND COMMITMENTS
+
+ 24.1 Contingencies
+
+ 24.1.1 For the tax period July 2011 to June 2013 a sale tax demand of Rs. 9,526,018 along with default surcharge
+ of Rs. 35,463 and penalty amounting to Rs. 508,485 was created by ACIR, Audit Unit-03, Zone-VI, CRTO,
+ Lahore after conducting audit u/s 25 of the Sales Tax Act, 1990 mainly on the issue of inadmissibility of
+ input sales tax. Against this order, the Modaraba filed appeal before the Commissioner Inland Revenue
+ (Appeals), Zone-II, Lahore and the learned CIR-Appeals has decided the case in favor of the Modaraba.
+ Against this order, the department went into an appeal before ATIR, pending adjudication until the year
+ end.
+
+ 24.1.2 For the tax period July 2017 to June 2018 a sale tax demand of Rs. 14,753,014 along with penalty of
+ Rs. 855,726 (aggregating to Rs. 15,608,740) was created by Deputy Commissioner Inland Revenue,
+ Unit-08, Audit-01, LTO, Lahore after conducting audit u/s 25 of the Sales Tax Act, 1990 mainly on the
+ issue of inadmissible claim of input tax Rs. 13,574,483, non-compliance of 73 etc. Against this order the
+ Modaraba filed appeal before the CIR (Appeals), Zone-1, Lahore on 26-05-2022 and the appeal was heard
+ on 01-08-2022 and CIR Appeals has remanded the case back for re-adjudication. Against this order, the
+ department filed a second appeal before the ATIR on 29-12-2022 which is pending adjudication at the
+ year end. As per the opinion of legal advisor of the Modaraba, a favourable outcome is expected.
+
+ 24.1.3 For the the tax period April 2016 to April 2019, a refund of input sales tax refund of Rs. 43,412,131 has
+ been rejected alongwith default surcharge (to be calculated at the time of payment/ recovery) and
+ penalty amounting to Rs. 2,331,682 by DCIR, Unit-8, Audit-01, LTU, Lahore after conducting post refund
+ audit in terms of rule 36 of the sales tax rules, 2006. Against this order the Modaraba filed an appeal
+ before the commisioner inland revenue (appeals), Zone-01, Lahore on 02-09-2022. As per the opinion of
+ legal advisor of the Modaraba, a favourable outcome is expected.
+
+ 2023 2022
+ (Rupees in thousand)
+
+ 24.2 Commitments
+
+ 24.2.1 Guarantees 58,178 16,049
+
+ Pursuant to the Scheme and the court order, the following bank guarantees were transferred from the
+ Modaraba to TBL. However, at the reporting date these are confirmed by the relevant banks outstanding
+ in the name of the Modaraba, which shall be tranferred in the name of TBL on completion of due process:
+
+ Name of financial institution
+ Faysal Bank Limited 35,547 -
+ MCB Islamic Bank Limited 22,631 -
+ 58,178 -
+
+ 24.2.2 Letters of credit
+ Outstanding letters of credit 44,048 71,328
+
+
+
+
+Annual Report 2023 61
+----
+Notes to the Financial Statements
+ For the year ended 30 June 2023
+
+ Corrugated Boxes Soaps Total
+ Note 2023 2022 2023 2022 2023 2022
+ ------------------------------(Rupees in thousand) ------------------------------
+
+ 25 Revenue - net
+
+ External customers - Local 3,139,750 2,440,773 1,198,563 590,169 4,338,313 3,030,942
+ Related parties: - - - - - -
+ - Treet Corporation Limited -
+ Associated undertaking 71,713 48,950 - - 71,713 48,950
+ - Renacon Pharma Limited -
+ Associated undertaking 35,479 30,127 - - 35,479 30,127
+ 3,246,942 2,519,850 1,198,563 590,169 4,445,505 3,110,019
+
+ Inter segment sales 8,163 2,833 - - 8,163 2,833
+ Sale of scrap (waste paper and
+ lead) 186,924 179,461 - - 186,924 179,461
+ 3,442,029 2,702,144 1,198,563 590,169 4,640,592 3,292,313
+ Less:
+ Sales tax (510,443) (392,340) (210,237) (100,017) (720,680) (492,357)
+ Trade discount (187) (242) (139) (392) (326) (634)
+ (510,630) (392,582) (210,376) (100,409) (721,006) (492,991)
+ Elimination of Inter segment sales (8,163) (2,833) - - (8,163) (2,833)
+ 2,923,236 2,306,729 988,187 489,760 3,911,423 2,796,489
+
+ 26 Cost of goods sold
+ Opening stock- raw and packing 199,788 117,651 35,893 33,993 235,681 151,644
+ material
+ Add: Purchases
+
+ Inter-segment - - 8,163 2,833 8,163 2,833
+ Others 2,174,685 1,812,193 842,190 405,776 3,016,875 2,217,969
+ 2,174,685 1,812,193 850,353 408,609 3,025,038 2,220,802
+ Less: Closing stock (195,734) (199,788) (54,342) (35,893) (250,076) (235,681)
+ Elimination of Inter segment
+ purchases - - (8,163) (2,833) (8,163) (2,833)
+ Raw and packing material
+ consumed 2,178,739 1,730,056 823,741 403,876 3,002,480 2,133,932
+
+ Stores and spares consumed 41,879 37,680 1,871 3,396 43,750 41,076
+ Outsourcing of manpower 26.1 203,713 193,905 11,968 24,769 215,681 218,674
+ Fuel and power 155,912 115,156 - 15,875 155,912 131,031
+ Freight and forwarding 97,035 68,855 25,199 8,065 122,234 76,920
+ Depreciation on operating fixed
+ assets 5.1.3 33,482 28,612 416 3,588 33,898 32,200
+ Repair and maintenance 40,338 28,164 1,105 1,051 41,443 29,215
+ Traveling and conveyance 6,388 3,967 874 579 7,262 4,546
+ Insurance 3,499 3,784 318 401 3,817 4,185
+ Rent, rates and taxes 855 766 - - 855 766
+ Other manufacturing expenses 14,433 7,299 40,091 3,876 54,524 11,175
+ 2,776,273 2,218,244 905,583 465,476 3,681,856 2,683,720
+ Work in process
+ Add: Opening stock 7,975 7,629 - - 7,975 7,629
+ Less: Closing stock (11,197) (7,975) - - (11,197) (7,975)
+ Cost of goods manufactured 2,773,051 2,217,898 905,583 465,476 3,678,634 2,683,374
+ Finished goods
+ Add: Opening stock 22,941 8,333 28,198 26,373 51,139 34,706
+ Less: Closing stock (38,669) (22,941) (82,898) (28,198) (121,567) (51,139)
+ 2,757,323 2,203,290 850,883 463,651 3,608,206 2,666,941
+
+ 26.1 Outsourcing of manpower include Rs. 15.583 million (2022: Rs. 5.977 million) for corrugation boxes segment and Rs. 2.545 million (2022:
+ Rs. 0.855 million) for soap segment in respect of contribution to staff retirement benefit plans.
+
+
+
+
+62 FIRST TREET MANUFACTURING MODARABA
+----
+Notes to the Financial Statements
+ For the year ended 30 June 2023
+
+ 28.1 Outsourcing of manpower include Rs. 2.945 million (2022: Rs. 1.153 million) for corrugation segment in
+ respect of contribution to staff retirement benefit plans.
+
+ 2023 2022
+ Note (Rupees in thousand)
+
+ 29 Other Expenses
+
+ Provision for doubtful debts 10.2 20,630 22,526
+ Exchange loss 3,397 662
+ Other - 18,352
+ 24,027 41,540
+
+ 30 Finance Cost
+
+
+ Bank charges 3,875 5,555
+ 3,875 5,555
+
+ 31 Other Income
+
+ Income from financial assets
+
+ Profit on bank and other deposits 31.1 9,349 6,084
+ Profit earned on advance to related parties:
+ Treet Battery Limited - associated undertaking 19,128 -
+ Treet Corporation Limited - parent company 505 -
+ 28,982 6,084
+ Income from non financial assets
+
+ Sale of scrap 3,898 3,363
+ Reversal of impairment under expected credit loss 10.2 43,891 -
+ Intercompany rental income 1,729 -
+ Gain on disposal of property, plant and equipment 31 201,755
+ Others 36 18,144
+ 49,585 223,262
+ 78,567 229,346
+
+ 31.1 These profits are earned on accounts and deposits maintained under Shariah permissible arrangement.
+
+
+
+
+64 FIRST TREET MANUFACTURING MODARABA
+----
+Notes to the Financial Statements
+For the year ended 30 June 2023
+
+ 2023 2022
+ Note (Rupees in thousand)
+32 Taxation
+
+ Current
+ Minimum Tax 48,893 61,023
+ Prior year (1,748) -
+ Deferred 47,145 61,023
+ For the year 21.1.1 (10,755) (49,689)
+ 36,390 11,334
+
+ 32.1 Due to loss for the year, no provision for income tax under the normal tax regime or alternate corporate tax is
+ required in the instant case. However, the provision of minimum tax chargable under section 113 of Income
+ Tax Ordinance, 2001 has been accounted for in these financial statements. Accordingly, the reconciliation
+ of tax expenses and product of accounting profit multiplied by the applicable tax rate is also not applicable.
+
+33 Loss Per Modaraba Certificate - Basic and Diluted
+
+ Loss after taxation Rupees in thousand (126,388) (541,738)
+
+ Weighted average number of certificates Number in thousand 859,950 859,950
+
+ Loss per certificate (basic) : (Rupees) (0.15) (0.63)
+
+ There is no dilutive effect on the basic loss per modaraba certificate as the Modaraba has no potentially issuable
+ certificates or such commitments at the reporting date.
+
+ Period ended 01 April For the year ended
+ 2023 30 June 2022
+ (Rupees in thousand)
+34 Loss from discontinued operations
+
+ As described in note 1, the profit and loss account and cash flows statement of the discontinued operations as a
+ result of the demerger of the battey segment from the Modaraba and transfer to TBL are given below:
+
+ Revenue - net 6,207,319 4,881,872
+ Cost of sales (5,342,623) (4,726,702)
+ Gross profit 864,696 155,170
+ Operating expenses
+ Administration and general expenses (147,263) (44,248)
+ Selling and distribution expenses (423,467) (384,599)
+ Other expenses (38,837) (22,928)
+ (609,567) (451,775)
+ Operating profit/ (loss) 255,129 (296,605)
+ Finance cost (530,729) (474,837)
+ Other income 1,855 11,912
+ Loss before taxation (273,745) (759,530)
+ Taxation (17,818) (11,594)
+ Loss after tax (291,563) 771,124)
+
+ Cash flows from the demerged battery segment for the period
+ ended 01 April 2023:
+ Net cash flows from operating activities (712,893) -
+ Net cash flows from investing activities (251,091) -
+ Net cash flows from financing activities 952,654 -
+ Net decrease in cash and cash equivalents (11,330) -
+
+
+Annual Report 2023 65
+----
+Notes to the Financial Statements
+For the year ended 30 June 2023
+
+ a) Credit risk
+
+ Credit risk is the risk of financial loss to the Modaraba if a customer or a counterparty to a financial
+ instrument fails to meet its contractual obligations. To manage credit risk the Modaraba maintains
+ procedures covering the application for credit approvals, granting and renewal of counterparty limits
+ and monitoring of exposures against these limits. As part of these processes the financial viability of all
+ counterparties is regularly monitored and assessed. The credit risk arises principally from the Modaraba’s
+ receivables from customers, refundable deposits and advances, other receivables and bank balances. Out
+ of the total financial assets of Rs. 1,414.826 million (2022: Rs. 1,069.024 million) financial assets which are
+ subject to credit risk amounted to Rs. 1,413.544 million (2022: Rs. 1,062.428 million).
+
+ The Modaraba has a policy of cash sales or for very limited credit period in case of corrugation segment.
+ Therefore, the Modaraba’s exposure to credit risk is minimum. Timely realization of sale proceeds under
+ the credit period are critical for cash flow management, reduced level of borrowing, efficient utilization of
+ funds and, meeting financial obligations on a timely basis. Wherever the entity allows credit to its cus-
+ tomer, the credit period will be determined on the basis of customer credit history, sales volume, custom-
+ er financial standing, sponsors profile. All resources should be realized within the stipulated credit period.
+ In case of any delays or default, it must be reported through aging report, and the concerned entity head
+ shall be responsible for the realization of funds.
+
+ The carrying amount of financial assets represents the maximum credit exposure before any credit
+ enhancements. The maximum exposure to credit risk at the reporting date is:
+
+ 2023 2022
+ Note (Rupees in thousand)
+
+ FINANCIAL ASSETS
+ Long term deposits 7 21,724 59,013
+ Trade debtors 10 869,830 765,525
+ Advances, deposits, prepayments and other receivables 11 457,960 8,333
+ Bank balances 13 64,031 232,439
+ 1,413,545 1,065,310
+
+
+ Credit quality of financial assets is assessed by reference to external credit ratings, where available, or
+ to historical information about counterparty default rates. Banks and financial institutions have external
+ credit ratings determined by various credit rating agencies. Credit quality of customers and other
+ receivables are assessed by reference to historical default rates and present aging.
+
+ Customers are counterparties to local trade debts against sale of corrugated boxes and soaps. New
+ customer is analyzed individually for creditworthiness before the Modaraba’s standard payment and
+ delivery terms and conditions are offered. Sales limits are established for each customer based on
+ internal rating criteria and reviewed regularly. Any sales exceeding these limits require special approval.
+ Outstanding customer receivables are regularly monitored. The analysis of ages of trade debts of the
+ Modaraba as at the reporting date was as follows:
+
+
+
+
+Annual Report 2023 69
+----
+Notes to the Financial Statements
+ For the year ended 30 June 2023
+
+ Name of Related party Nature of Basis of Percentage of
+ relationship relationship shareholding
+
+ Frag Games (Pvt) Limited
+ Spell Digital Movies (Pvt) Limited
+ Auto Technical Services (Pvt) Limited Associated Common
+ NIL
+ Hamid Latif Hospital Undertaking Directorship
+ Yugo (Pvt) Limited
+ Get Gaari Technologies (Pvt) Limited
+
+ B. Related party transactions
+ Amounts due from/ to related parties are disclosed in respective notes to these financial statements. Other
+ significant transactions with related parties are as follows:
+
+ Name of the party Nature of transactions 2023 2022
+ (Rupees in thousand)
+ Parent company
+
+ Treet Corporation Limited Sale of corrugated boxes 71,713 48,950
+ Rental charged by the parent company 4,195 4,582
+ Finance cost charged by the parent company 183,043 73,630
+ Expenses born by the parent company 450,932 472,192
+ Funds paid to the parent company - net of - 932,110
+ receipts
+ Funds recieved from the parent company - 318,525 -
+ net of payments
+ Purchase of goods from the parent company - 17
+ Issuance of modraba certificate capital - 1,835,903
+
+ Modaraba Management
+ Company
+
+ Treet Holdings Limited Finance cost charged by the Modaraba - 3,736
+ management company
+ Funds received from the modarba - 33,000
+ management company
+ Expenses born by the Modaraba - 209
+ management company
+
+
+
+
+78 FIRST TREET MANUFACTURING MODARABA
+----
+Notes to the Financial Statements
+ For the year ended 30 June 2023
+
+ 37.4 Remuneration of Executives
+
+ The aggregated amounts charged in these financial statements for the remuneration, including all
+ benefits, to the executives of the Modaraba were as follows:
+
+ Charged to battery
+ segment for the
+ 2023 2022
+ period ended 01
+ April 2023
+ --------------- (Rupees in thousand) ---------------
+
+ Managerial remuneration 42,190 22,748 65,076
+ Bonus 1,324 3,577 1,376
+ Medical allowance 4,219 2,275 6,508
+ House rent allowance 5,552 10,237 18,171
+ Utilities allowance 1,234 2,275 4,038
+ Other perquisites 13,494 12,946 31,806
+ Employees' funds
+ -Provident fund 1,067 1,571 3,648
+ -Service fund 1,067 1,571 3,648
+ 2,134 3,142 7,296
+ 70,147 57,200 134,271
+ Number of executives 4 8 15
+
+
+ 37.4.1 Executives and operations of the battery segment were transferred to TBL on 01 April 2023 pursuant
+ to the Scheme as described in note 1.4 and 1.5. The remuneration paid to such executives for the period
+ from 01 April 2023 to 30 June 2023 has been disclosed in the financial statements of TBL.
+
+
+ 37.5 In addition to the above, the company maintained vehicles are provided to the executives of the Modaraba
+ for official purposes only by the parent company of the Modaraba as per the employment rules and
+ policies.
+
+
+ Annual rated capacity
+ UOM 2023 2022
+
+ 38 Plant capacity and production
+
+ Corrugated boxes Metric Tons 30,000 30,000
+ Soaps Metric Tons N/A N/A
+ Batteries Numbers 1,200,000 1,200,000
+
+ Annual production
+ UOM 2023 2022
+
+ Corrugated boxes Metric Tons 20,466 23,578
+ Soaps Metric Tons 2,462 1,957
+ Batteries Numbers 646,941 672,711
+
+
+
+
+80 FIRST TREET MANUFACTURING MODARABA
+----
+THE COMPANIES ACT, 2017
+ (Section 227(2)(f))
+1.1 Name of Company First Treet Manufacturing Modaraba
+2.1 Pattern of holding of the shares held by the shareholders as at 30-6-2023
+
+
+ SHAREHOLDINGS
+ 2.2 N0. OF SHAREHOLDERS From To TOTAL SHARES HELD
+
+
+ 65 1 100 765
+ 53 101 500 25,870
+ 26 501 1,000 24,826
+ 74 1,001 5,000 218,616
+ 29 5,001 10,000 242,708
+ 13 10,001 15,000 176,500
+ 6 15,001 20,000 115,500
+ 10 20,001 25,000 239,947
+ 6 25,001 30,000 161,000
+ 2 30,001 35,000 68,000
+ 3 35,001 40,000 119,000
+ 2 40,001 45,000 83,500
+ 3 45,001 50,000 147,000
+ 5 50,001 55,000 263,500
+ 2 55,001 60,000 116,000
+ 1 60,001 65,000 61,000
+ 2 65,001 70,000 136,000
+ 1 95,001 100,000 100,000
+ 1 105,001 110,000 110,000
+ 1 110,001 115,000 114,500
+ 1 115,001 120,000 120,000
+ 1 125,001 130,000 129,000
+ 1 145,001 150,000 150,000
+ 1 160,001 165,000 164,000
+ 1 170,001 175,000 170,500
+ 1 195,001 200,000 200,000
+ 1 215,001 220,000 215,500
+ 1 295,001 300,000 300,000
+ 1 325,001 330,000 329,000
+ 1 405,001 410,000 410,000
+ 1 425,001 430,000 426,500
+ 1 750,001 755,000 753,000
+ 1 845,001 850,000 850,000
+ 1 19,590,001 19,595,000 19,590,562
+ 1 857,255,001 857,260,000 857,257,993
+ 320 883,590,287
+
+
+
+Annual Report 2023 83
+----
+2.3 Categories of Shareholders Shares Held Percentage
+
+
+ 2.3.1 Directors, Chief Executive Officer, and their spouse and
+ minor children
+ Syed Sheharyar Ali 21,447 0.0024%
+
+
+ 2.3.2 Associated Companies,
+ Treet corporation limited (CDC) 858,010,993 97.1051
+ Treet holdings limited (CDC) 19,590,562 2.2172
+ 99.3222
+ 2.3.3 NIT and ICP 0 0.0000%
+ 2.3.4 Banks Development 0 0.0000%
+ Financial Institutions, Non
+ Banking Financial Institutions.
+
+
+ 2.3.5 Insurance Companies 0 0.0000%
+ 2.3.6 Modarabas and Mutual Funds 500 0.0001%
+
+
+ 2.3.7 Shareholders holding 10% or more 500 0.0001%
+ Treet Corporation Limited 858,010,993 97.1051%
+
+
+ 2.3.8 General Public
+ a. Local 5,405,785 0.6118%
+ b. Foreign 0 0.0000%
+
+
+ 2.3.9 Others (to be specified)
+ 1- Joint Stock Companies 561,000 0.0635%
+
+
+ Categories of Shareholding required under Code of Corporate Governance (CCG)
+ As on June 30, 2023
+
+
+ Associated Companies, Undertakings and Related Parties (Name Wise Detail):
+ 1. TREET CORPORATION LIMITED (CDC) 858,010,993 97.1051
+ 2. TREET HOLDINGS LIMITED (CDC) 19,590,562 2.2172
+
+
+
+
+84 FIRST TREET MANUFACTURING MODARABA

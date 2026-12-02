@@ -1,0 +1,689 @@
+Label: N30-007
+Company: TPL Properties Limited
+Report year (YEAR): 2024
+
+HORIZONTAL ANALYSIS CASH FLOW STATEMENT
+ 2024 2023 2022 2021 2020 2019
+
+
+ CASH FLOWS FROM OPERATING ACTIVITIES (3,630,153,115) 4,290,975,623 4,877,694,859 (581,027,330) 277,523,341 752,221,610
+ Net proﬁt before taxation
+ Adjustment for non cash charges and other items: 52,815,522 56,680,355 53,109,142 7,575,711 3,611,320 2,534,302
+ Depreciation - - - - - -
+ Fixed assets write-off 56,867 93,810 150,696 150,696 150,690 150,690
+ Amortisation of intangible assets 603,201,363 160,558,096 332,568,498 424,646,747 419,071,628 267,247,691
+ Finance cost - - - 33,675,653
+ Other expenses - - - - (292,165,699) (666,992,964)
+ Remeasurement of investment property at fair value - (56,572) - - - -
+ Gain on disposal of investment in mutual funds (364,900,194) (46,013,725) (87,530,895) (55,680,479) (61,292,126) 7,576,198
+ Markrup on long term loan - - 66,864,481 2,878,861 155,022
+ Allowance for expected credit losses - - (2,398,050,000) (1,385,177) (370,021)
+ Unrealised gain on Investment in mutual funds - - - (16,265,470) (2,791,879) (5,583,720)
+ Gain on disposal of shares (19,688,784) (30,304,916) (158,694,143) (27,374,557) (12,098,997) (33,252,590)
+ Mark up on saving account - - - (500,000) - -
+ Gain on disposal of Operating Fixed Assets - - - (30,651,665) - -
+ Gain on disposal of non-current asset held for sale - - - (29,822,466) - -
+ Reversal of provision for GIDC - - - (4,675,267) - -
+ Remeasurement gain on GIDC - - (1,587,801) - - -
+ Proﬁt on TFCs - - (431,507)
+ Other Income - 340,000 11,000,000 80,440,000 - -
+ Employee Share options 3,084,780,115 (4,311,450,000)
+ Unreailzed gain on investment in REIT fund 1 - (875,000,000) - - - -
+ Realized gain on sale of investment 3,356,264,889 (5,045,152,952) (2,182,601,529) 383,012,587 54,269,938 (428,320,393)
+ 323,901,217
+ Operating proﬁt before working capital changes (273,888,226) (754,177,330) 2,695,093,330 (198,014,743) 331,793,279
+ (Increase) / decrease in current assets
+ Advance, deposits and prepayments 358,882,162 69,715,193 1,108,669,598 (105,377,011) 14,190,774 69,101,474
+ Tools - - - 963,751 107,600
+ Receivables against rent - - 108,399,924 8,762,044 (24,138,769) 21,032,666
+ Short term investment (65,411) - - -
+ Due from related parties 53,887,247 (778,529,221) 1,993,158 (68,238,745) 217,662,632 (214,862,834)
+ 412,703,998 (708,814,028) 1,219,062,679 (163,889,961) 207,822,237 (124,728,694)
+ Increase / (decrease) in current liabilities
+ Trade and other payables (424,397,943) 311,026,185 820,003,673 82,840,874 111,498,396 (6,437,257)
+ Due to a related party – unsecured (329,864,624) 800,000,000 (2,169,130) (20,037,168) 4,569,237 -
+ Advance against rent - - - (148,002,285) (4,527,150) 42,133,628
+ Unclaimed dividend (48,752,984) 49,625,889 - - - -
+ Cash generated from operations (664,199,779) (302,339,284) 4,731,990,552 (447,103,283) 651,155,999 234,868,894
+ Receipts / (payments) for :
+ GIDC Installments Paid - (16,854,000) (12,700,076) (10,672,137)
+ Finance cost (519,950,046) (113,386,032) (333,091,331) (486,276,714) (404,541,349) (234,765,644)
+ Mark up on saving account received 260,257,960 23,425,903 396,689,554 27,374,557 11,849,036 33,252,590
+ Long term deposits - - - - - -
+ Income taxes (3,075,235) (26,897,160) (20,856,880) 37,469,235 27,007,635 (72,737,677)
+ (262,767,321) (133,711,288) 30,041,267 (432,105,059) (365,684,678) (274,250,731)
+ Net cash ﬂows (used in) / from operating activities (926,967,100) (436,050,572) 4,762,031,818 (879,208,342) 285,471,321 (39,381,837)
+ CASH FLOWS FROM INVESTING ACTIVITIES
+ Purchase of - property and equipment (411,804) (7,033,110) (264,732,691) (65,927,039) (1,559,029) (2,364,274)
+ Expenditure - investment property under construction - - - - - -
+ - incurred on investment property - - - (5,367,500) (87,836,349) (13,916,864)
+ Advance for future issue of shares - - 1,370,000,000 (1,370,000,000)
+ Addition to capital work-in-progress - - - - - (4,034,487)
+ Sale proceed from ﬁxed assets 28,759,033 - - - - -
+ Long-term deposits - - (1,000,000) - - -
+ Purchase of Intangible asset - - - - - -
+ Long-term loan-net - - 875,543,424 (1,173,969,734) (661,805,788) (279,999,069)
+ Investments (124,900,000) (493,800,000) (6,619,005,296) - - -
+ Purchase of New Shares - - - - (1,100,000) (51,000,000)
+ Proceeds from sale of Term Finance Cerrtiﬁcates - 475,000,000 - - - -
+ Purchase of Investment in mutual funds - - 116,892,719 (977,785,315) (10,000,000)
+ Proceeds from disposal of shares / untis 218,142,385 - - 977,745,274 12,500,000 94,174,320
+ Expenditure incurred for Non Current Asset held for sale - - - (102,348,335)
+ Proceeds from sale of Non Current Assets - - 112,449,600 7,362,500,000
+ Proceeds from sale of operating assets - - - 500,000
+ Markrup on subordinated loan received - - - - - -
+ Markrup on saving account - - - - - -
+ Net cash (used in) / generated from investing activities 121,589,614 (25,833,110) (4,409,852,244) 4,645,347,351 (749,801,166) (257,140,374)
+ CASH FLOWS FROM FINANCING ACTIVITIES
+ Purchase of own shares (113,060,099) - - - - -
+ Employee Share options - 80,340,000 - - - -
+ Long-term loans – net - - - - 477,543,239 (36,889,058)
+42 Loan from Director / related party - - - - - 2,308,906
+ Long term Financing - net (51,031,444) (282,314,189) (718,241,617) (1,177,259,210) - -
+ Short-term borrowing 438,340,174 1,505,043,222 41,941,183 (400,000,000) - -
+ Dividends Paid - (1,139,613,133) - (327,393,106)
+ Net cash generated (used in) / from ﬁnancing activities 274,248,631 163,455,900 (676,300,434) (1,904,652,316) 477,543,239 (34,580,152)
+ Net (decrease) / increase in cash and cash equivalents (531,128,855) (298,427,782) (324,120,860) 1,861,486,693 13,213,394 (331,102,363)
+ Cash and cash equivalents at the beginning of the year 1,464,070,186 1,762,497,967 2,086,618,827 225,132,134 209,486,831 540,589,194
+ Cash and cash equivalents trasneferred under the scheme - - - 2,431,909
+ Cash and cash equivalents at the end of the year 932,941,332 1,464,070,186 1,762,497,967 2,086,618,827 225,132,134 209,486,831
+----
+Consolidated Performance
+
+Brief Results of Consolidated Performance of the company is as follows:
+
+ Description. June 30,2024 June 30,2023
+ (Audited) (Audited)
+ PKR PKR
+ (Loss)/Income
+ TPL RMC 629,576,564 1,052,044,800
+ TPL Developments 262,730,533 120,000,000
+ TPL Property Management 25,000,000 25,000,000
+ Sub Total 917,307,097 1,197,044,800
+ TPL Properties Ltd-Unrealized (loss)/income (3,084,780,115) 4,311,450,000
+ Total-(Loss)/Income (2,167,473,018) 5,508,494,800
+ (Loss)/Proﬁt before tax (3,910,436,273) 3,308,157,448
+ (Loss)/Proﬁt after tax (4,020,955,273) 2,908,843,089
+ Number of outstanding shares 561,086,879 569,806,570
+ (Loss)/Earnings per share-basic and diluted (7.10) 5.18
+
+The consolidated loss for the period stood at PKR 2,167mn majorly because of the unrealized loss on investments in TPL RF I
+due to the change in valuation method from level 3 to level 1 (as explained above). This loss was partially off-set by combined
+revenue of PKR 917mn (Jun 2023: PKR 1,197mn) from consolidating entities – TPL RMC PKR 629mn (June 2023: PKR
+1,052mn), TPL Developments PKR 263mn (June 2023: PKR 120mn). Further, admin and general expenses have shown 34%
+decline due to decrease in salaries expense in TPL Properties as explained earlier and signiﬁcant decrease in Directors’ fee in
+TPL RMC. The consolidated ﬁnance cost for the year was PKR 595mn as compared to PKR 170mn last year which also
+attributed to the overall loss.
+
+DIVIDEND
+
+The Board of Directors has recommended holding the retained earnings to meet the working capital requirements and for
+investment in potential projects to enhance future proﬁtability of the Company.
+
+AUDITORS
+
+M/s. BDO Ebrahim & Co., Chartered Accountants, shall stand retired at the Company's upcoming annual general meeting for the
+year ended June 30, 2024.
+
+RELATED PARTIES TRANSACTIONS
+
+During the year, the Company carried out transactions with its related parties. Details of these transactions are disclosed in note
+31 to unconsolidated ﬁnancial statements attached therein.
+
+CORPORATE SOCIAL RESPONSIBILITY
+
+The Company has an Environmental, Social, and Governance (“ESG”) policy explicating its responsible and impact investing,
+thereby demonstrating its commitment to sustainability and responsible governance. An ESG focused committee is being
+constituted together with development of frameworks to ensure the effective implementation in furtherance of these cardinal
+principles.
+
+CODE OF CONDUCT FOR PROTECTION AGAINST HARASSMENT AT WORK PLACE
+
+The Company possesses and has implemented a comprehensive Anti-Harassment policy to ensure a safe, respectful, and
+ 47
+inclusive work environment for all employees irrespective of gender. A dedicated committee has also been established to
+oversee its enforcement and address any related issues that may arise. We are continuously working to enhance the
+frameworks and procedures in order to ensure that all reports of harassment are handled anonymously.
+----
+UNCONSOLIDATED STATEMENT OF FINANCIAL POSITION
+ As at June 30, 2024
+ 2024 2023
+ Note Rupees
+
+ ASSETS
+ NON-CURRENT ASSETS
+ Property and equipment 6 143,027,603 224,190,354
+ Intangible assets 7 - 56,868
+ Long-term investment 8 11,483,777,500 14,661,800,000
+ Long-term deposits 9 2,786,919 2,786,919
+ 11,629,592,022 14,888,834,141
+ CURRENT ASSETS
+ Loans, advances, prepayments, and other receivables 10 378,474,374 737,356,536
+ Due from related parties 11 791,927,162 845,814,409
+ Taxation-net 12 111,955,362 108,880,127
+ Short-term investment 13 484,181 418,770
+ Accrued interest 14 203,509,482 79,178,464
+ Cash and bank balances 15 932,941,331 1,464,070,186
+ 2,419,291,892 3,235,718,492
+ TOTAL ASSETS 14,048,883,914 18,124,552,633
+ EQUITY AND LIABILITIES
+ SHARE CAPITAL AND RESERVES
+ Authorised share capital
+ 750,000,000 ( 2023: 750,000,000) ordinary shares of Rs. 10/- 7,500,000,000 7,500,000,000
+ each
+
+ Issued, subscribed and paid-up capital 16 5,610,868,792 5,698,065,702
+ Capital reserve (225,868,846) (313,065,756)
+ Revenue reserve 4,598,371,146 8,341,584,360
+ 9,983,371,092 13,726,584,306
+ NON-CURRENT LIABILITIES
+ Long-term ﬁnancing 17 23,571,719 67,773,013
+
+ CURRENT LIABILITIES
+ Trade and other payables 18 891,511,592 1,315,909,535
+ Due to related parties 19 470,135,376 800,000,000
+ Accrued mark-up 20 172,756,856 89,505,540
+ Short-term borrowings 21 1,985,324,579 1,546,984,405
+ Current portion of long - term ﬁnancing 17 521,137,053 527,967,203
+ Unclaimed dividend 1,075,647 49,828,631
+ 4,041,941,103 4,330,195,314
+ TOTAL EQUITY AND LIABILITIES 14,048,883,914 18,124,552,633
+ CONTINGENCIES AND COMMITMENTS 22
+
+ The annexed notes from 1 to 41 form an integral part of these unconsolidated ﬁnancial statements.
+
+
+
+76
+
+
+
+
+ CHIEF EXECUTIVE OFFICER CHIEF FINANCIAL OFFICER DIRECTOR
+----
+UNCONSOLIDATED STATEMENT OF CASH FLOWS
+ FOR THE YEAR ENDED JUNE 30, 2024
+ 2024 2023
+ Note Rupees
+
+
+ CASH FLOW FROM OPERATING ACTIVITIES
+ (Loss) / proﬁt before taxation (3,630,153,115) 4,290,975,623
+ Adjustments for non-cash items:
+ Depreciation 52,815,522 56,680,355
+ Amortization 56,867 93,810
+ Finance costs 603,201,363 160,558,096
+ Mark-up on savings account (19,688,784) (30,304,916)
+ Mark-up on long-term loan to subsidiaries (364,900,194) (46,013,725)
+ Provision for employee share options - 340,000
+ Gain on disposal of investment in mutual funds - (56,572)
+ Unrealized (loss)/gain on investment in REIT Fund I 3,084,780,115 (4,311,450,000)
+ Gain on redemption of units in mutual funds - (875,000,000)
+ 3,356,264,889 (5,045,152,952)
+ Working capital changes
+ Decrease / (increase) in current assets
+ Loans, advances, prepayments and other receivables 358,882,162 69,715,193
+ Short term investments (65,411) -
+ Due from related parties 53,887,247 (778,529,221)
+ 412,703,998 (708,814,028)
+ (Decrease) / increase in current liabilities
+ Due to related parties (329,864,624) 800,000,000
+ Trade and other payables (424,397,943) 311,026,185
+ Unclaimed dividend (48,752,984) 49,625,889
+ (803,015,551) 1,160,652,074
+ Net cash used in operations (664,199,778) (302,339,284)
+
+ GIDC installment paid - (16,854,000)
+ Finance cost paid (519,950,046) (113,386,032)
+ Markup on savings account received 260,257,960 23,425,903
+ Income tax paid (3,075,235) (26,897,160)
+ Net cash ﬂow used in operating activities (926,967,100) (436,050,572)
+
+ CASH FLOW FROM INVESTING ACTIVITIES
+ Investment in subsidiaries - net (124,900,000) (493,800,000)
+ Additions to operating ﬁxed assets (411,804) (7,033,110)
+ Proceeds from sale of operating ﬁxed asset 28,759,033 -
+ Proceeds from sale of Term Finance Certiﬁcates - 475,000,000
+ Proceeds from sale of REIT units 218,142,385 -
+ Net cash ﬂow generated from / (used in) investing activities 121,589,614 (25,833,110)
+
+ CASH FLOW FROM FINANCING ACTIVITIES
+ Repayments of long term ﬁnancing (51,031,444) (282,314,189)
+ Payment for own shares purchased for cancellation (113,060,099) -
+ Dividend paid - (1,139,613,133)
+ Employee share option - 80,340,000
+ Short term borrowings 438,340,174 1,505,043,222
+ Net cash ﬂow generated from ﬁnancing activities 274,248,631 163,455,900
+ Net decrease in cash and cash equivalents during the year (531,128,855) (298,427,782)
+ Cash and cash equivalents at beginning of the year 1,464,070,186 1,762,497,967
+ Cash and cash equivalents at end of the year 15 932,941,331 1,464,070,186
+80
+ The annexed notes from 1 to 41 form an integral part of these unconsolidated ﬁnancial statements.
+
+
+
+
+ CHIEF EXECUTIVE OFFICER CHIEF FINANCIAL OFFICER DIRECTOR
+----
+NOTES TO THE UNCONSOLIDATED FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2024
+
+ 2024 2023
+ Note Rupees
+11 DUE FROM RELATED PARTIES
+
+ (Unsecured - considered good)
+ TPL Property Management (Private) Ltd 11.1 771,240,073 825,235,766
+ TPL REIT Management Company Limited - 2,338,214
+ TPL Development (Private) Limited 19,932,089 18,240,429
+ TPL Logistic Park (Private) Limited 755,000 -
+ 791,927,162 845,814,409
+
+
+11.1 These amounts are interest bearing at the rate of 3 months KIBOR plus 2.5% per annum and repayable on demand.
+
+11.2 The maximum amount outstanding at any time during the year calculated by reference to month end balances was as
+ follows:
+
+ 2024 2023
+ Note Rupees
+
+
+
+ TPL Property Management (Private) Limited 771,240,073 825,235,766
+ TPL REIT Management Company Limited 2,338,214 2,338,214
+ TPL Development (Private) Limited 32,182,464 18,240,429
+ TPL Logistic Park (Private) Limited 755,000 -
+
+12 TAXATION- NET
+
+ Opening balance 108,880,127 102,093,672
+ Advance tax paid 3,075,235 26,897,160
+ Provision for taxation - (20,110,705)
+ Closing balance 111,955,362 108,880,127
+
+13 SHORT TERM INVESTMENT
+
+ Investment in mutual funds 484,181 418,770
+ (designated at fair value through proﬁt or loss) 13.1 484,181 418,770
+
+
+
+
+13.1 The particulars of mutual fund units are as follows:
+
+ 2024 2023 2024 2023
+ Name of Mutual Funds
+ (Number of units) Carrying Value Fair Value Carrying Value Fair Value
+ -------------------------Rupees------------------------------
+ AKD Aggressive Income
+ 97
+ 2,609 2,238 Fund 98,967 134,241 98,967 113,900
+ Pak Oman Advantage
+ 6,550 5,718 Islamic Income Fund 263,234 350,235 263,234 304,573
+ 9,159 7,956 362,201 484,181 362,201 418,473
+----
+NOTES TO THE UNCONSOLIDATED FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED JUNE 30, 2024
+ 22 CONTINGENCIES AND COMMITMENTS
+ 22.1 Contingencies
+ There are no contingencies at the reporting date (2023 : Nil ).
+ 22.2 Commitments
+ The Company has entered into Ijarah agreements for vehicles with commercial banks. Aggregate commitments for
+ these Ijarah arrangements as at June 30, are as follows:
+ 2024 2023
+ Note Rupees
+
+
+ Not later than one year 14,069,890 11,961,462
+ Later than one year and not later than ﬁve years 32,442,362 46,512,252
+ 46,512,252 58,473,714
+ 23 (LOSS) / INCOME
+
+ Gain on sale of investment - 875,000,000
+ Un-realised (loss)/gain on investment in TPL REIT
+ Fund I (3,084,780,115) 4,268,850,000
+ Dividend income - 100,000,000
+ (3,084,780,115) 5,243,850,000
+
+ 24 ADMINISTRATIVE AND GENERAL EXPENSES
+
+ Salaries, wages and other beneﬁts 24.1 &24.2 203,604,360 646,341,118
+ Employee share options - 340,000
+ Legal and professional 67,608,917 139,461,626
+ Repairs and maintenance 29,255,949 49,406,790
+ Rent expense 22,665,115 14,868,480
+ Charity and donations 24.3 - 4,448,839
+ Entertainment 410,100 581,164
+ Fuel and mobile reimbursement 2,916,583 4,693,563
+ Advertising 2,899,647 5,682,808
+ Depreciation expense 6.1 52,815,522 56,703,059
+ Amortization 7.1 56,867 93,810
+ Travelling expenses 9,266,511 24,402,207
+ Auditor's remuneration 24.4 2,999,997 2,667,218
+ Printing and stationery 656,840 1,332,326
+ Insurance expense 5,115,302 2,051,723
+ Training & Development 3,000,688 -
+ IT Softwares / communications 1,839,733 2,858,988
+ Dues and subscription 33,000 505,700
+ Security 12,889,800 7,386,362
+ Utilities 5,317,777 3,775,023
+ Staff welfare 2,708,543 2,234,246
+ Ijara rentals 7,733,857 8,052,224
+102 Courier and telecommunication charges 283,140 -
+ Impairment 24.5 216,667,300 -
+ Others - 560,083
+ 650,745,548 978,447,358
+----
+NOTES TO THE UNCONSOLIDATED FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED JUNE 30, 2024
+ 30 REMUNERATION OF CHIEF EXECUTIVE, DIRECTORS AND EXECUTIVES
+
+ The aggregate amount charged in the unconsolidated ﬁnancial statements for remuneration, including all beneﬁts to
+ executives and other employees of the Company is as follows:
+
+ Chief Executive Directors Other Executives
+ 2024 2023 2024 2023 2024 2023
+ Note
+ ------------------------- Rupees --------------------------------
+
+ - Meeting fee 30.2 - - 900,000 900,000 - -
+ - Managerial remuneration, utilities, housing
+ perquisites, etc 133,595,113 78,585,738 - - 20,207,664 28,337,141
+ - Employee share options - 340,000 - - - -
+ - Retirement beneﬁts 7,674,809 4,514,625 - - 1,160,895 1,586,557
+ - Bonus - 190,000,000 - - - 43,314,000
+ - Medical 9,204,887 5,414,262 - - 1,392,336 1,902,859
+ Total 150,474,809 278,854,625 900,000 900,000 22,760,895 75,140,557
+ Number of persons 1 1 3 3 1 7
+
+ 30.1 In addition, the Chief Executive has also been provided with free use of Company maintained car and other beneﬁts in
+ accordance with his entitlements as per the rules of the Company.
+
+ 30.2 This represents aggregate of meeting fees paid / payable to non-executive directors.
+
+ 30.3 As per revised requirement of the Act, executive means an employee, other than chief executive and directors, whose
+ basic salary exceeds twelve hundred thousand rupees in a ﬁnancial year.
+
+ 30.4 The total number of directors as at the reporting date were 7 (2023: 7).
+
+ 31 TRANSACTIONS WITH RELATED PARTIES
+
+ The related parties of the Company comprise ultimate parent company, parent company, subsidiaries , associated
+ companies, major shareholders, directors and key management personnel and staff retirement beneﬁt fund. All the
+ transactions with related parties are entered into at agreed terms duly approved by the Board of Directors of the
+ Company. The transactions with related parties other than those disclosed elsewhere in the unconsolidated ﬁnancial
+ statements are as follows:
+
+
+
+
+106
+----
+NOTES TO THE UNCONSOLIDATED FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED JUNE 30, 2024
+ 32.2 Market risk
+
+ Market risk is the risk that the value of the ﬁnancial instruments may ﬂuctuate as a result of changes in market
+ currency rates, interest rates or the equity prices due to a change in credit rating of the issuer or the instrument,
+ change in market sentiments, speculative activities, supply and demand of securities and liquidity in the market. There
+ has been no change in the Company's exposure to market risk or the manner in which this risk is managed and
+ measured.
+
+ 32.2.1 Currency risk
+
+ Currency risk is the risk that the fair value or future cash ﬂows of a ﬁnancial instrument will ﬂuctuate because of
+ changes in foreign exchange rates. As at reporting date, the Company is not exposed to currency risk.
+
+ 32.2.2 Interest rate risk
+
+ Interest rate risk is the risk that the fair value or future cash ﬂows of the ﬁnancial instruments will ﬂuctuate because of
+ changes in market interest rates. As of the reporting date, the Company's exposure to the risk of changes in market
+ interest rates relates primarily to the Company's long-term ﬁnancing and short-term borrowings at ﬂoating interest
+ rates.
+
+ The following table (note:32.2.3) demonstrates the sensitivity to a reasonably possible change in interest rates, with all
+ other variables held constant, on the Company's proﬁt before tax (through impact on ﬂoating rate borrowings).
+
+ 32.2.3 Other price risk
+
+ Other price risk is the risk that the fair value of future cash ﬂows of the ﬁnancial instruments will ﬂuctuate because of
+ changes in market prices such as equity price risk. Equity price risk is the risk arising from uncertainties about future
+ values of investments securities. As at reporting date, the Company is exposed to equity price risk to the extent of its
+ investments in REIT Fund-1 and mutual funds
+
+ Increase / Increase /
+ decrease in basis (decrease) in
+ points proﬁt before tax
+
+ 2024 +100 13,001,286
+ -100 (13,001,286)
+ 2023 +100 8,750,000
+ -100 (8,750,000)
+ 32.2.4 Liquidity risk
+
+ Liquidity risk represents the risk that a Company will encounter difﬁculties in meeting obligations with the ﬁnancial
+ liabilities. The Company's objective is to maintain a balance working capital management. As of the reporting date, the
+ Company is exposed to liquidity risk in respect of long-term ﬁnancing, short-term borrowings, trade and other payables
+ and due to related parties.
+
+
+ June 30, 2024
+ Less than 3
+ On demand 3 to 12 months 1 to 5 years More than 5 years Total
+ months
+ ---------------------------Rupees----------------------------
+ Financial Liabilities
+ Long term ﬁnancing - - - 23,571,719 - 23,571,719
+110 Current portion of long - term ﬁnancing 500,000,000 - 21,137,053 - - 521,137,053
+ Short term borrowings - - 1,985,324,579 - - 1,985,324,579
+ Trade and other payables - 448,096,232 525,915,360 - - 974,011,592
+ Loan from Ultimate Holding Company - - 470,135,376 - - 470,135,376
+ Accrued mark-up 30,900,000 117,100,377 24,756,478 - - 172,756,855
+ Unclaimed dividend 1,075,646 1,075,646
+ 531,975,646 565,196,609 3,027,268,845 23,571,719 - 4,148,012,819
+----
+CONSOLIDATED STATEMENT OF FINANCIAL POSITION (CONTINUED)
+As at June 30, 2024
+ 2024 2023
+ Note Rupees
+
+
+NON-CURRENT LIABILITIES
+ Long-term ﬁnancing 22 23,571,719 67,773,013
+ Lease liability 23 146,643,509 155,310,000
+ Deferred tax liability - net 24 235,263,000 162,342,000
+ 405,478,228 385,425,013
+CURRENT LIABILITIES
+ Trade and other payables 25 1,637,134,162 1,848,556,707
+ Due to related parties 26 570,456,000 998,049,000
+ Accrued mark-up 27 155,971,720 90,884,592
+ Short-term borrowings 28 2,010,333,852 1,566,952,825
+ Current portion of long-term ﬁnancing 22 521,137,053 527,967,203
+ Current portion of lease liability 23 52,389,491 56,369,000
+ Unclaimed dividend 1,075,646 49,828,631
+ 4,948,497,925 5,138,607,959
+
+TOTAL EQUITY AND LIABILITIES 14,807,765,782 19,118,638,973
+CONTINGENCIES AND COMMITMENTS 29
+
+The annexed notes from 1 to 48 form an integral part of these consolidated ﬁnancial statements.
+
+
+
+
+ 119
+
+
+
+
+ CHIEF EXECUTIVE OFFICER CHIEF FINANCIAL OFFICER DIRECTOR
+----
+NOTES TO THE CONSOLIDATED FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED JUNE 30, 2024
+ 28.1 The Company raised ﬁnancing from a non banking ﬁnancial institution which carry markup at a ﬁxed rate of 22% per
+ annum (2023: One month Kibor plus 2% per annum).
+
+ 28.2 The Company raised a syndicated bridge ﬁnance facility for a period of 3 months to the extent of Rs. 1,500 million for
+ the purpose of further equity injection of USD 1 million in TPL Investment Management Limited based in Abu Dhabi,
+ meeting the working capital requirements of the customer to the tune of Rs. 300 million and partial ﬁnancing the
+ acquisition of property amounting to Rs. 800 million. This facility carry mark-up at the rate of 3 months Kibor plus 2%
+ per annum.The entire facility amount along with the markup will be repaid as a bullet payment at the end of the tenure.
+ The facility has been secured against the following:
+
+ - Charge by way of hypothetication over the assets of TPL RMC in favour of security agent in the aggregated sum of
+ 1,500 million which shall constitute a ﬁrst charge.
+
+ - Pledge REIT units in favour of security agent in the aggregate sum of Rs. 2,500 million inclusive of ( 40% margin).
+
+ - An insurance guarantee in favour of security agent in terms of a credit guarantee.
+
+ - Assignment of dividends from TPL RMC.
+
+ The facility has paid off during the period
+
+ 28.3 During the year, the Company entered into an agreement with a commercial bank to raise short term ﬁnance for a
+ preiod of 1 year to the extent of Rs. 400 million. The facility carry markup at the rate of 1 month KIBOR plus 2% per
+ annum. The facility has been secured against the following:
+
+ - 1st Pari Passu hypo charge over non-current assets (exc. Land and buildings) of Rs. 534 million with 25% margin.
+ Recourse of the charge to be built up against additional pledge over investments units of TPL REIT Fund-1 of Rs.
+ 534 million against published NAV.
+
+ Disbursement to be allowed against ranking charge, which shall be upgraded to pari passu charge within 120 days
+ from the date of disbursement”
+
+ - 1st Pari Passu Hypo charge over receivables and short term investments of Rs.534 million with 25% margin.
+ Disbursement to be allowed against ranking charge, which shall be upgraded to pari passu charge within 120 days
+ from the date of disbursement.
+
+ 28.4 During the year, the Company issued Term Finance Certiﬁcates (TFCs) at a face value of Rs. 1 million each on dated
+ December 29, 2023 upto the amount of Rs. 1,575 million for a period of 1 year. The facility carries quarterly markup
+ payment at the rate of 3 months KIBOR plus 2%.
+
+ 29 CONTINGENCIES AND COMMITMENTS
+
+ 29.1 Contingencies
+
+ There are no contingencies as at the reporting date except as disclosed in note 37.1 (2023: Nil).
+
+
+ 2024 2023
+ Note Rupees
+ 29.2 Commitments
+
+ Not later than one year 14,069,890 11,961,462
+ Later than one year and not later than ﬁve years 29.2.1 839,344,362 46,512,252
+146 853,414,252 58,473,714
+
+
+ 29.2.1 This includes commitment of TPL Property Management (Private) Limited amounting to Rs. 806.902 million against
+ purchase of property as further detailed in note 9 of these consolidated ﬁnancial statements.
+----
+NOTES TO THE CONSOLIDATED FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED JUNE 30, 2024
+ 39 REMUNERATION OF CHIEF EXECUTIVE, DIRECTORS AND OTHER EXECUTIVES
+
+ 39.1 The aggregate amounts charged in these consolidated ﬁnancial statements for the year are as follows:
+
+ Chief Executive Directors Other Executives
+ 2024 2023 2024 2023 2024 2023
+ --------------------------------------- ( Rupees ) -------------------------------------------------
+
+ - Directors' fee (note 40.3) - - 900,000 900,000 - -
+
+ - Managerial remuneration,
+ utilities, housing
+ perquisites, etc. 190,850,161 78,585,738 - - 33,679,440 28,337,141
+
+ - Employee share options - 340,000 - - - -
+
+ - Retirement beneﬁt 10,964,013 4,514,625 - - 1,934,826 1,586,557
+
+ - Bonus - 190,000,000 - - - 43,314,000
+
+ - Medical 13,149,839 5,414,262 - - 2,320,560 1,902,859
+
+ Total 214,964,013 278,854,625 900,000 900,000 37,934,826 75,140,557
+
+ Number of persons 1 1 3 3 2 7
+
+ 39.2 In addition, the Chief Executive Ofﬁcer has been provided with free use of Group owned and maintained car and other
+ beneﬁts and is also entitled to employee share options in accordance with their entitlement.
+
+ 39.3 This represents aggregate of meeting fees paid / payable to non-executive directors.
+
+ 39.4 As per the Act, executive means an employee, other than chief executive and directors, whose basic salary exceeds
+ twelve hundred thousand rupees in a ﬁnancial year.
+
+ 39.5 The total number of directors as at the reporting date were 7 (2023: 7).
+
+ 39.6 The above disclosure represents the ﬁgures based on separate ﬁnancial statements of TPL Properties Limited as at
+ June 30, 2024.
+
+ 40 TRANSACTIONS WITH RELATED PARTIES
+
+ The related parties of the Group comprise of the Ultimate Parent Company, Parent Company, associated companies,
+ major shareholders, directors, key management personnel and staff retirement beneﬁt fund. All the transactions with
+ related parties are entered into at agreed terms duly approved by the Board of Directors. The transactions with related
+ parties other than those disclosed elsewhere in these consolidated ﬁnancial statements are as follows:
+
+
+
+
+152
+----
+NOTES TO THE CONSOLIDATED FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2024
+
+ 2024 2023
+ Note Rupees
+
+
+
+ Long-term ﬁnancing 22 23,571,719 67,773,013
+ Trade and other payables 25 1,637,134,162 1,848,556,707
+ Due to related parties 26 570,456,000 998,049,000
+ Accrued mark-up 27 155,971,720 90,884,592
+ Advance against rent from tenants 1,075,646 49,828,631
+ Total debts 2,388,209,247 3,055,091,943
+ Less: cash and bank balances 19 1,216,595,207 1,852,346,023
+ Net debt / (surplus) 1,171,614,040 1,202,745,920
+ Total equity 9,453,789,629 13,594,606,001
+ Total capital 10,625,403,669 14,797,351,921
+
+ Gearing ratio 11% 8%
+
+44 DISCLOSURE BY COMPANIES LISTED IN ISLAMIC INDEX
+
+ Following information has been disclosed as required under para 10 of Part-I of the Fourth Schedule to the Companies
+ Act, 2017.
+ 2024 2023
+ Rupees
+
+
+
+ Shariah complaint bank balances 497,471,825 656,144,974
+
+ Mark up earned on Shariah compliant saving accounts 19,688,784 30,304,916
+ Investment in Mutual Funds- Pak Oman Advantage
+ 304,900 304,900
+ Income Fund
+ Investment in AKD Islamic Income Fund 6,000 6,000
+
+ Investment in Ehad Sukuk II 6,355,000 -
+ Investment in
+ 10,463,977,500 13,766,900,000
+ TPL REIT Fund-1
+ Dividend received from Mutual Fund-Pak Oman
+ 63,362 44,945
+ Unrealized gain on Mutual Fund-Pak Oman Advantage
+ 1,011 717
+ Unrealized (loss) / income on investment in TPL REIT
+ (3,084,780,115) 4,311,450,000
+ Fund-1
+ Shariah complaint income 892,307,097 1,172,044,800
+
+
+
+ 159

@@ -1,0 +1,30 @@
+These are 18 quarterly or annual results filings of Pakistan Stock Exchange companies, each in its own file named
+by its label (like Q07-031). Read each file yourself, with your own eyes on the text: never write or run code to pull out figures (a code
+guess is not a reading), and never search the web: use only what is printed in the file; if the company name is not
+printed, write "not printed". Read each file on its own and never mix figures between filings. For each one, answer exactly
+as the instructions below say. Copy figures exactly as printed; never compute, round or guess; leave a field out when it is
+not printed.
+When all are done, give me ONE file to download named answers_q17.json: a JSON object whose keys are the labels and whose
+values are that filing's answer. If you must stop part way, give the file for the labels done so far.
+
+You copy figures from the profit and loss statement (or the results table) of one Pakistan Stock Exchange
+company's quarterly, half yearly, nine monthly or annual results.
+Return only JSON in exactly this shape:
+{"company":"company name exactly as printed","unit":"unit printed above the figures, like Rupees, Rupees in thousand, Rupees in million",
+ "cols":[{"basis":"consolidated|company only","end":"YYYY-MM-DD","months":3,
+          "rev":0,"cos":0,"gp":0,"op":0,"fin":0,"pbt":0,"tax":0,"pat":0,"ni":0,"nci":0,"eps":0}]}
+Give one entry in "cols" for every column of figures: this year and the prior year, for each period printed (three months
+ended, half year ended, six months ended, nine months ended, year ended). "end" is the date that column's period ends;
+"months" is how many months that column covers (3, 6, 9 or 12). "basis" is the basis printed in that page's title
+(consolidated, or unconsolidated, separate or standalone = company only).
+Fields (leave a field out when it is not printed):
+ rev net sales or revenue (for banks: leave out); cos cost of sales; gp gross profit; op operating profit (before finance
+ cost); fin finance cost; pbt profit before tax: the line from which taxation is deducted to give profit after tax (after any
+ levy or final tax lines); tax that taxation; pat profit after tax for the period; ni profit attributable to owners (equity
+ holders) of the holding or parent company, only where that line is printed; nci profit attributable to non controlling
+ interest; eps basic earnings per share.
+Rules:
+- Copy every number exactly as printed, digits and decimals, in the printed unit. Never add, convert, round or guess.
+- A number printed in brackets is negative: write it with a minus sign. Costs and tax as printed (positive if printed plain).
+- Use only these pages. If they hold no profit and loss figures of a company, return {"company":"what it is","skip":"reason"}.
+PAGES:

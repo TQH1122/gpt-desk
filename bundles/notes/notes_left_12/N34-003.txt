@@ -1,0 +1,426 @@
+Label: N34-003
+Company: Waves Home Appliances Limited
+Report year (YEAR): 2024
+
+Waves Home Appliances Limited (WAVESAPP)
+
+The Audit Committee has recommended the reappointment of M/s. Rizwan and Company
+(Chartered Accountants) as Statutory Auditors of the company for the year ending 31 December
+2025, at a fee to be mutually agreed upon. The Board has endorsed this recommendation.
+
+ 3.12 Acknowledgements
+
+We would like to thank all our stakeholders, especially our valued customers, suppliers, business
+partners, financial institutions, regulators, who have positioned their trust in us. The Company’s
+accomplishments and present standing could not have been possible without the unswerving
+commitment, hard work, immense support, and efforts of our management team and other
+employees who deserve a full compliment. We are confident that the team will continue to grow
+and constantly deliver on the expectations of all stakeholders. The Board would also like to place
+its appreciation for the Securities & Exchange Commission of Pakistan, State Bank of Pakistan,
+and the management of the Pakistan Stock Exchange for their continued support and cooperation.
+
+We would also like to extend our sincerest gratitude to our shareholders for the confidence and
+trust they have reposed in us and for their unwavering support.
+
+
+
+
+For and on behalf of the Board:
+
+
+
+
+___________________ ___________________
+Haroon Ahmad Khan Moazzam Ahmad Khan
+Chief Executive Officer Director
+Lahore
+
+
+
+
+ 15
+----
+Waves Home Appliances Limited (WAVESAPP)
+
+
+7. OTHER INFORMATION
+
+ 7.1 PATTERN OF SHAREHOLDING
+
+ THE COMPANIES ACT, 2017
+ Form 20
+ Section 227(2)(f)
+ PATTERN OF SHAREHOLDING
+
+ 1.1 Name of the Company: Waves Home Appliances Limited
+ 2.1 Pattern of holding of shares held by the shareholders as at: 31 December 2024
+ ------Shareholdings------
+2.2 No. of Shareholders From To Total Shares Held
+
+ 1,109 1 100 54,744
+ 1,474 101 500 437,126
+ 754 501 1,000 640,565
+ 1,317 1,001 5,000 3,704,207
+ 525 5,001 10,000 4,321,853
+ 207 10,001 15,000 2,721,607
+ 180 15,001 20,000 3,392,483
+ 135 20,001 25,000 3,195,404
+ 62 25,001 30,000 1,801,323
+ 36 30,001 35,000 1,198,411
+ 33 35,001 40,000 1,292,328
+ 31 40,001 45,000 1,345,313
+ 68 45,001 50,000 3,374,980
+ 21 50,001 55,000 1,113,757
+ 23 55,001 60,000 1,354,961
+ 6 60,001 65,000 374,688
+ 5 65,001 70,000 347,000
+ 12 70,001 75,000 884,087
+ 14 75,001 80,000 1,102,696
+ 5 80,001 85,000 414,600
+ 8 85,001 90,000 696,040
+ 4 90,001 95,000 373,500
+ 58 95,001 100,000 5,793,804
+ 4 100,001 105,000 410,863
+ 7 105,001 110,000 759,961
+ 4 110,001 115,000 448,959
+ 4 115,001 120,000 476,000
+ 5 120,001 125,000 618,555
+ 6 125,001 130,000 766,660
+ 3 130,001 135,000 400,381
+ 3 135,001 140,000 409,953
+ 3 140,001 145,000 430,100
+ 9 145,001 150,000 1,346,097
+ 3 150,001 155,000 457,510
+ 3 155,001 160,000 477,029
+
+ 26
+----
+Waves Home Appliances Limited
+ Statement of financial position
+ As at December 31, 2024
+ 2024 2023 2024 2023
+ Note (Rupees in '000) Note (Rupees in '000)
+ Equity and liabilities Assets
+ Share capital and reserves Non-current assets
+ Share capital 5 2,678,853 2,678,853 Property, plant and equipment 20 8,345,118 7,532,279
+ Capital reserves 6 3,690,236 3,690,236 Intangible assets 21 2,754,728 2,788,355
+ Loan from directors 7 430,084 229,017 Investment property 22 87,200 135,007
+ Revaluation surplus 8 347,475 373,279 Long term deposits 23 11,674 12,003
+ Unappropriated profit 822,360 643,269 Employee retirement benefits 12 16,092 16,092
+ 7,969,008 7,614,654 11,214,812 10,483,736
+ Non-current liabilities Current assets
+ Long term financings 9 3,636,592 766,332 Stock-in-trade 24 2,094,350 2,595,322
+ Due to parent company 10 2,000,000 1,926,938 Stores, spares and loose tools 25 21,306 28,109
+ Lease liabilities 11 8,660 20,504 Trade debts 26 4,212,667 2,987,760
+ Employee retirement benefits 12 7,622 7,627 Advances, deposits, prepayments and
+ Deferred taxation 13 391,936 407,694 other receivables 27 685,956 783,310
+ Deferred income 14 4,070 5,232 Short term investment 28 3,000 3,000
+ 6,048,880 3,134,327 Advance income tax net 297,127 365,525
+ Cash and bank balances 29 338 5,453
+ Current liabilities 7,314,744 6,768,478
+ Trade and other payables 15 2,614,379 2,253,263
+ Accrued markup on borrowings 16 530,772 516,547
+ Short term borrowings 17 941,535 3,026,145
+ Current portion of long term liabilities 18 424,982 707,277
+ 4,511,668 6,503,232
+ 18,529,556 17,252,214 18,529,556 17,252,214
+ Contingencies and commitments 19
+ The annexed notes from 1 to 51 form an integral part of these financial statements.
+ sm
+ Chief Executive Director Chief Financial Officer
+----
+Waves Home Appliances Limited
+ 2024 2023
+ 13 Deferred taxation Note (Rupees in '000)
+ Deferred tax liability 13.1 391,936 407,694
+ 13.1 This comprises of following:
+ Opening Charge I Charge I Closing
+ balance (reversal) to (reversal) to balance
+ P&L OCI
+ (Rupees in '000)
+ December 31, 2024
+ Taxable / (Deductible) temporary difference
+ Accelerated tax depreciation 361,091 35,797 396,887
+ Right of use asset 5,169 (3,040) 2,129
+ Revaluation surplus 127,470 (10,540) 116,930
+ Staff retirement benefits 2,455 1 2,456
+ Expected credit loss against trade receivables (17,528) (42,569) (60,097)
+ Allowance for doubtful receivables (1,670) 1,670
+ Lease liabilities (8,389) 2,923 (5,466)
+ Unused tax credits (58,556) (58,556)
+ Other provisions (2,349) (2,349)
+ 407,694 (15,758) 391,936
+ December 31, 2023
+ Taxable /(deductible) temporary difference
+ Accelerated tax depreciation 334,022 27,069 361,091
+ Right of use asset 38,176 (33,007) 5,169
+ Staff Revaluation retirement surplus benefits 114,982 1,783 (10,734) 672 23,223 127,470 2,455
+ Expected credit loss against trade receivables (17,528) (17,528)
+ Allowance for doubtful receivables (1,670) (1,670)
+ Other Leasel Unused provisions liabilities tax credits (36,090) (44,599) (679) (13,957) 27,701 (1,670) (58,556) (2,349) (8,389)
+ Deferred tax liability net 407,595 (23,124) 23,223 407,694
+ 13.2 Being prudent, the management has recognized deferred tax asset since it believes that the utilization of related
+ deductible temporary differences against future taxable profits is certain.
+ 13.3 Deferred tax asset on tax credits and tax losses has not been recognised as a metter of prudence.
+ 2024 2023
+ 14 Deferred Income Note (Rupees in '000)
+ Grant in aid 14.2 5,233 6,395
+ Less: Current portion (1,163) (1,163)
+ 4,070 5,232
+ 14.1 Grant Substances in aid represents (ODS) by acquiring the amount asset received (production from the facility) World which Bank under manufactures a project products to phase that out the are Ozone free from Depleting such
+ substances. This grant is classified as deferred income and is being amortised over the useful life of the asset.
+ Amortisation for the year is based on 8.33% of the balance in accordance with the depreciation charged on plant and
+ machinery for which the grant was received.
+ 2024 2023
+ 14.2 Reconciliation of carrying amounts (Rupees in '000)
+ Cost
+ Balance as at the beginning of the year 13,953 13,953
+ Addition during the year
+ Balance as at the end of the year 13,953 13,953
+ n
+----
+Waves Home Appliances Limited
+ to 25.62%) per annum with expiry by June 30, 2025. During the year the FATR of various banks except for one bank
+ have been restructured and accordingly the same has been classified as long term financing as disclosed in note 9.2.
+ 17.5 Short term borrowings under Murabaha arrangement
+ This represents utilized amount of Musharaka / Tijara borrowings availed from two Islamic banking institutions
+ million aggregating passu charge and joint to over Rupees pari all passu 284.941 present charge and million future over (2023: fixed current Rupees assets assets 284.941 (Plant (stocks and million). and machinery) receivables) These facilities of Rupees of the were 133.333 Company secured million against for Rupees and joint cross 107 pari
+ corporate 16.36% to guarantees 24.45% (2023: of Holding 17.93% company to 25.47%) M/s per Waves annum Corporation payable quarterly Limited and in arrears. carrying Borrowing mark-up from rates one ranging institution from
+ was repayable by May 31, 2023 and was overdue.
+ the Subsequent Company. to Accordingly; the reporting impact date, another of such banking restructuring.has company has not approved been incorporated restructuring in these of the financial loan on statements the request in of
+ accordance with the provisions of International Accounting Standards 1 "Presentation of Financial Statements".
+ 17.6 Short term borrowings under Musharaka arrangement
+ This represents short term borrowing obtained under modaraba arrangements from Elahi Group of Companies
+ the Musharaka amounting amounting Company to Rupees property has the extent repaid in Nil favour of (2023: the principal loan of Rupees Elahi amount exposure Group 127.059). in full. of of Companies Musharaka The facility to and be was demand held secured by promissory Elahi against Group note lien of Companies. of along title with deeds security During in respect the cheques year, of
+ 17.7 As conditions per the imposed financing by arrangements, the providers of the finance. Company is required to comply with certain financial covenants and other
+ 17.8 Loan from Employees provident fund
+ This annum Rupees represents (2023: 288 million). 19.30% unsecured The to 19.52%) loan loan is obtained per repayable annum. from on demand employees and provident carries markup fund aggregating rate ranging to from Rupees 17.63% 288 to million 17.63% (2023: per
+ 17.9 Unavailed credit facilities
+ The remaining facilities unutilized as at December amount was 31, Rupees 2024 were 1,140.572 Rupees million 5,302.735 (2023: Rupees million (2023: 1,188.171 Rupees million). 5,263.280 million) of which
+ 2024 2023
+ 18 Current portion of long term liabilities Note (Rupees in '000)
+ Long term loans - Banking Companies 9 275,299 468,277
+ Long term loans - Non Banking Companies 9 138,332 229,414
+ Lease liabilities 11 10,188 8,423
+ Deferred income 14 1,163 1,163
+ 424,982 707,277
+ 19 Contingencies and commitments
+ 19.1 Contingencies
+ 19.1.1 routing Based on of transactions the legal opinion, in order due to to absorb the Scheme the impact of Compromises, of sales tax to Arrangement the Company and is in Reconstruction line with the Scheme (the Scheme); sanctioned the
+ by will the be Honorable negative inference; Court. Therefore, then the same there will will be be dealt no non-compliance accordingly. at this point of time, however, at any stage if there
+ 19.2 Contingencies related to Waves Corporation Limited transferred under scheme of arrangement
+ 19.2.1 2019 24,118,794 During and the respective financial for the year consignment order 2019, dated the October of Company Polyethylene 17, 2019 received in polyphenylene which a show the cause Company isocyanate notice was from directed which Collector was to deposit cleared of Customs an through amount dated erroneous of April Rupees 05,
+ application of SRO 659/2007 dated June 30, 2007. The Company has filed an appeal against the order in Customs
+ customs Appellate authorities Tribunal. The has the case right was to decided file an appeal in the in favour higher of appellate the Company forum. vide order dated May 16, 2023; however, the
+ L
+----
+Waves Home Appliances Limited
+ 19.2.2 The Company received a show cause notice from Collector of Customs and respective order dated December 14, 2017
+ in which the Company was directed to deposit an amount of Rupees 10,449,214 for the consignment of Polyethylene
+ polyphenylene isocyanate which was cleared through erroneous application of SRO 659/2007 dated June 30, 2007.
+ The Company has filed an appeal against the order in Customs Appellate Tribunal. The case was decided in the favour
+ of the Company vide order dated May 16, 2023; however, the customs authorities has the right to file an appeal in
+ higher appellate forum.
+ 19.3 Contingencies related to Samin Textiles Limited
+ 19.3.1 A petition for execution of decree of the Civil Court relating to land of the Company situated in village Rousa, Kasur
+ which has been sold earlier period is pending before Civil Judge, Kasur.
+ 19.3.2 A suit has been initiated by Dynamic Equipment & Control (Private) Limited on October 12, 2018 seeking recovery of
+ Rupees 8.4 million from the Company. Notices havel been issued and the Company is actively defending its rights in the
+ ongoing legal proceedings. As per advice of thel legal counsel the Company has already recorded payable amounting to
+ Rupees 7.1 million and there is very likelihood that no additional liability is required in these financial statements.
+ 19.3.3 An appeal has been lodged against the Company in a separate recovery suit by a customer of Samin Textile Limited.
+ with The customer an additional alleges claim damages for damages stemming totaling from Rupees the supply 5 million. of defective The matter cloth is amounting currently subjudice to Rupees before 11.383 the million Lahore along High
+ Court, Lahore. As per the advice of the legal counsel of the Company; there is very likelihood that matter will be
+ resolved in favour of the Company. Accordingly, no provision/liability is required in these financial statements.
+ 19.3.4 An appeal effect order under section 124 for Tax Year 2008 was issued following the direction provided in the
+ communication from the Commissioner Inland Revenue (Appeals) -Il dated 16-04-2014. This order resulted in the
+ determination of total losses amounting to Rupees 128,915,283 with a corresponding demand of Rupees 28,482,019
+ approaching being vacated. the Subsequently, Appellate Tribunal both Inland the Company Revenue against and tax the department order of Commissioner have pursued Inland further Revenue legal (Appeals) recourse - by II,
+ As of the present date, this matter remains pending adjudication before the Appellate Tribunal Inland Revenue. Based
+ on the circumstances and legal consideration surrounding the case and as per the advice of the legal counsel of the
+ Company; there is very likelihood that matter will be resolved in favour of the Company.
+ 19.3.5 An order under section 122(5A) for Tax Year 2009 was issued on October 27, 2014 by the Additional Commissioner
+ Inland Revenue (Add. CIR), resulting in the raising of a demand amounting to Rupees 4.8 million. Following this order,
+ an appeal was filed before the Commissioner Inland Revenue Appeals, who granted partial relief. Notably, interest on
+ Workers' Profit Participation Fund (WPPF) and on short term borrowings was disallowed against export sale.
+ Tribunal Subsequently, Inland the Revenue Subsidiary on May Company 17, 2015 opted against to the challenge order issued the decision by Commissioner by filling Inland an appeal Revenue before (Appeals) the Appellate As of
+ the current date, this appeal remains pending adjudication before the Appellate Tribunal Inland Revenue. Based on the
+ merits of the case and the legal arguments presented and as per the advice of the legal counsel of the Company; there
+ is very likelihood that matter will be resolved in favour of the Company.
+ 19.3.6 An order under section 122(5A) for Tax Year 2010 was issued on October 31, 2012 by the Additional Commissioner
+ Inland minimum Revenue tax under (Add. section CIR), 113 which at a reduced rate of the 0.5% Income on local Tax sales Refunds amounting to Rupees to Rupees to Rupees 4,412,674. 521,334 Subsequently, by imposing an a
+ appeal was filed before the Commissioner Inland Revenue (CIR) Appeals, who upheld the stance of the Additional
+ Commissioner Inland Revenue. Following this decision, an appeal against the order of Commissioner Inland Revenue
+ (CIR) Appeals was filed on July 04, 2013 before the Appellate Tribunal Inland Revenue (ATIR). The appeal was heard
+ on April 11, 2019, where the Appellate Tribunal Inland Revenue upheld the decision of the Commissioner Inland
+ Revenue. In response to these legal developments, the Company has taken further recourse by approaching the
+ Honorable likelihood that High matter Court, will Lahore, be resolved against in such favour order. of the As Company. per the advice of the legal counsel of the Company; there is very
+ 19.3.7 Additionally, orders for Tax Year 2010 under section 122(5A) dated September 16, 2015 and November 26, 2015, were
+ passed to Rupees by the 1,640,269 Commissioner and Rupees Inland Revenue, 1,775,510 which respectively. reduced Subsequently, brought forward an losses appeal and against created these a liability orders amounting of the
+ Commissioner Inland Revenue was filed before Commissioner Inland Revenue Appeals-Il, who annulled the
+ aforementioned orders and remanded the case back to the Department for re-examination through an order dated
+ February 06, 2019. In response, an appeal has been filed by the tax department before the Appellate Tribunal Inland
+ Revenue, likelihood that which matter is currently will be resolved pending adjudication. in favour of the As Company. per the advice of the legal counsel of the Company; there is very
+ 19.3.8 An order under section 122(5A) for Tax Year 2011 was issued on February 02, 2016 by the Commissioner Inland
+ Revenue (CIR), reducing the Income Tax Refunds from Rupees 8,939,819 to Rupees 2,925,744. Sub
+----
+Waves Home Appliances Limited
+ the Ordinance by the Commissioner Inland Revenue. Additionally, a direction was issued to re-examine the issue of
+ before refunds the by Appellate the department Tribunal through Inland an Revenue order dated (ATIR), February on March 06, 22, 2019. 2019. However, As of the the current tax department date, this appeal filed an remains appeal
+ legal will pending be arguments resolved adjudication in presented favour before of and the the Company. upon Appellate the advice Tribunal of legal Inland counsel Revenue of the (ATIR). Company. Based There on the is merits very likelihood of the case that and matter the
+ 19.3.9 The Additional Commissioner Inland Revenue (ACIR) passed an order on June 23, 2018 under section 122(5A) of the
+ Ordinance, along with a notice of demand under Section 137 of the Ordinance. This resulted in the raising of a tax
+ Commissioner will July Rupees demand of Subsequently, Commissioner be 26, resolved 2021 22,530,747 amounting was the Inland in Appeals-ll. favour passed Company to was Revenue Rupees of by deleted. the As filed Commissioner Company. for per 3,971,666 an re-examination. However, the appeal advice Appeals-Il, and before the of made the remaining As the legal of Commissioner wherein an the counsel impugned present additions the of addition date, Appeals-Il. the addition/disallowance have the Company; made been department The on remanded there account appellate has is very not of of back order 'Markup' Rupees challenged likelihood to no. the 18/A-V amounting 22,739,169. that Additional this matter dated order to
+ 19.3.10 An additions date, numbered off Revenue Revenue additions demand disallowance the order the legal of department under were (ACIR), made was 33/A-V counsel Rupees of filed remanded section122(1)(5) 'power on Unit-02, and of account before has 1,293,704. the dated and not Company; back Zone-VII, the June been fuel of to Subsequently, Commissioner salaries for 25, the challenged charges' This there Tax 2021 Additional Year order amounting is was amounting very this 2014 resulted an passed Inland Commissioner likelihood order appeal was to to of Revenue by in Rupees issued Commissioner the Rupees against Commissioner that addition matter Inland on 900,000 Appeals-Il the 1,500,000 July will Revenue of order 29, Inland Inland Rupees be were 2017 resolved (CIR of was Revenue for Revenue the reduced 23,525,775 by Appeals-Il). deleted. re-examination. Additional Additional in favour Appeals-Il. Appeals-ll. by However, and 50%. of Commissioner The Commissioner the the As As Additionally, appellate Company. In raising the of per this the remaining the order, of present advice Inland order, Inland a the the tax
+ 19.3.11 An and been Company; account back 17,462,076 Revenue whereby order dated to challenged the of an under was there July Additional donations to addition filed Rupees 26, section is this very 2021 before of order amounting Commissioner 17,099,006. likelihood 122(1) Rupees was the of Additional passed Commissioner for 18,856,268 to that Tax Subsequently Rupees Inland matter by Year Commissioner Commissioner Revenue 2015 was 300,000 will Inland be made , was an resolved Revenue were for appeal issued and Inland Inland reexamination. deleted. the in against by Appeal Revenue. favour Revenue tax the refund However, Additional the of (CIR-A). As the appeals. As order claimed of Company. per the the Commissioner The of the present remaining In demand the appellate advice this Additional order, date, was of additions Inland order the the the reduced Commissioner legal department additions numbered Revenue were counsel from remanded made (ACIR), Rupees has 19/A-V Inland of the not on
+ 19.3.12 indebtedness, unsecured According and the Company the Company, to related clause claim and all the to 4 including liabilities the of Purchaser the Company Share demand, whether and purchase and suit, disclosed loss, pertaining litigation, agreement damage, or undisclosed to arbitration, taxes the dated period (direct January including assessment up-to or 22, indirect), consummation but 2021 not or between proceeding settlement limited to of Ex-sponsors, direct this made agreements, transaction or or indirect brought New secured liabilities, sponsors shall against be or
+ contingencies. responsibility and liability of the Sellers. Accordingly no further provision is required in respect of above mentioned other
+ no statements. Based Company provision on has the (in opinion strong addition legal of to the grounds already legal and held against tax in respect advisors each case of handling certain and that cases the no above financial of the litigations, Company) liability is the has expected management been made to accrue. in believes these Accordingly, financial that the
+ 19.4 Commitments
+ 19.4.1 There are no other material commitments to report as at reporting date (2023: Nil).
+ 2024 2023
+ 20 Property, plant and equipment Note (Rupees in '000)
+ Operating fixed assets 20.1 3,145,595 3,341,527
+ Right of use assets 20.1 7,343 17,825
+ Capital work in progress 20.2 5,192,180 4,172,927
+ 8,345,118 7,532,279
+ no
+----
+vvaves nome Appnances Limeu
+ 2024 2023
+ Note (Rupees in '000)
+ 26.3.2 Age analysis of amount due from related party
+ Amount not past due
+ Amount past due
+ 1-30 days
+ 31-60 days
+ 61-90 days
+ 91-365 days 338,399
+ 365 days
+ Total gross amount due 338,399
+ 27 Advances, deposits, prepayments and other receivables
+ Un-secured - consider good:
+ Advances to suppliers 477,772 35,264
+ Less: Allowances against doubtful advances (6,502)
+ 471,270 35,264
+ Advances against imports 179,775 185,445
+ Advances to employees 13,813 8,177
+ Security deposits 10,499 10,129
+ Prepayments 851 2,355
+ Due from related parties 27.1 3,787 541,895
+ Accrued mark up on investment 42 45
+ Other receivables 27.2 14,018 8,099
+ Less: Loss allowances against other receivables 27.3 (8,099) (8,099)
+ 5,919
+ 685,956 783,310
+ 27.1 Due from related parties
+ 27.1.1 Details of amount due from related party as at reporting date was as under:
+ Waves Builders and
+ Waves Corporation Limited Developers (Private) Limited
+ 2024 2023 2024 2023
+ (Rupees in '000) (Rupees in '000)
+ Details of amount due as at reporting
+ date was as under:
+ Gross amount due 538,108 3,787 3,787
+ Past due amount 164,043 3,787
+ Provision for doubtful receivables
+ Reversal of provision of doubtful receivables
+ Amount written off
+ Net amount 538,108 3,787 3,787
+ Maximum amount outstanding during the year 541,710 904,965 3,787 3,787
+ 27.1.2 Age analysis of amount due from related parties:
+ Amount not past due 374,065 3,787
+ Amount past due:
+ 1-30 days
+ 31-60 days 30
+ 61-90 days 23
+ 91-365 days 163,900
+ 365 days 3,787
+ Total gross amount due 538,018 3,787 3,787
+ m
+----
+Waves Home Appliances Limited
+ 44.2 Liquidity risk
+ liabilities maintains ratios stressed to unavailed Company's Liquidity ensure against risk that conditions, facilities as committed liquidity is are far internal the as settled of risk management possible lines running without that and by of delivering the external credit finances to incurring Company always involves as cash regulatory to disclosed have unacceptable meet will forecasting or sufficient encounter another the in requirements deficit, note financial future losses liquidity 17 difficulty if required to cash ensure or and asset. to in risking flow meet to meeting maintaining flexibility The meet requirements, its damage Company's liabilities the the in short obligations debt funding. to when term monitoring the approach financing In Company's due, liquidity associated addition, under to balance plans. commitment. managing the both reputation. with The Company sheet normal its Company liquidity financial liquidity The and has is
+ 44.2.1 Exposure to liquidity risk
+ Following including interest are the obligations: contractual maturities of the financial liabilities (based on the remaining period as of the period-end),
+ Carrying Contractual One year or One to two Two to five
+ amount cash flows less years years
+ December 31, 2024 (Rupees in '000)
+ Financial liabilities
+ Due Long to term parent financings company 2,000,000 3,433,673 (2,000,000) (3,433,673) (594,291) (2,000,000) (421,882) (2,417,500)
+ Lease liabilities 18,848 (18,848) (10,188) (8,660)
+ Trade and other payables 1,067,076 (1,067,076) (1,067,076)
+ Accrued markup on borrowings 530,772 (530,772) (530,772)
+ Short term borrowings 941,535 (941,535) (941,535)
+ December 31, 2023 7,991,904 (7,991,904) (3,143,862) (2,430,542) (2,417,500)
+ Financial liabilities
+ Long term financings 1,464,023 (1,464,023) (594,291) (421,882) (447,850)
+ Due to parent company 1,926,938 (1,926,938) (1,926,938)
+ Lease liabilities 28,927 (28,927) (8,423) (20,504)
+ Trade and other payables 1,232,567 (1,232,567) (1,232,567)
+ Accrued markup on borrowings 516,548 (516,548) (516,548)
+ Short term borrowings 3,026,145 (3,026,145) (3,026,145)
+ 8,195,149 (8,195,149) (5,377,974) (442,386) (2,374,788)
+ 44.3 Market risk
+ Market effect risk and the risk interest Company's is the rate risk risk. income that changes or the in value market of its price, holdings such of as financial foreign exchange instruments. rates, The interest Company rates is and exposed equity to prices currency will
+ 44.3.1 Currency risk
+ The Company is exposed to currency risk to the extent that there is a mismatch between the currencies in which sales
+ and Company purchases is Pak are Rupee. denominated The currencies and the in respective which these functional transactions currency are primarily of the Company. denominated The functional are Euros currency and US dollars. of the
+ 44.3.2 Exposure to currency risk
+ The Company is mainly exposed to currency risk on import of raw materials and merchandise denominated in US
+ dollars. The Company's exposure to foreign currency risk at the reporting date is as follows:
+ 2024 2023 2024 2023
+ (USD in '000) (Rupees in '000)
+ Trade creditors 471.449 1,001 131,322 278,512
+ AW
+----
+Waves Home Appliances Limited
+ 47 Events after the reporting date
+ 47.1 The Company has applied for its loan restructuring to certain banks subsequent to the reporting date. This event
+ occurred after the reporting period but before the financial statements were authorized for issue, it is considered a non-
+ adjusting event in accordance with International Accounting Standard 10 "Events After the Reporting Period".
+ Accordingly, no adjustment is required to be made in these financial statements.
+ Capacity Production
+ 2024 2023 2024 2023
+ Units Units
+ 48 Plant capacity and actual production
+ Refrigerators 125,000 125,000 19,448 23,213
+ Deep Freezer 115,000 115,000 23,705 28,750
+ Microwave ovens 60,000 60,000 32
+ Air conditioners 60,000 60,000
+ Washing Machines 40,000 40,000 474
+ Gas appliances 25,000 25,000
+ Televisions 22,500 22,500
+ Water dispenser 20,000 20,000
+ 467,500 467,500 43,153 52,469
+ 48.1 This underutilization of capacity is due to the Company's order-based production model, where goods are manufactured
+ based on customer orders received during the period.
+ 49 Corresponding figures
+ The comparison corresponding and better figures presentation. have been Following rearranged significant and reclassified, reclassification wherever has been considered made: necessary, for the purposes of
+ 2023
+ (Rupees in
+ Reclassified from component Reclassified to component '000)
+ Trade and other payables: Trade and other payables:
+ - Trade creditors Payable against capital work in progress 15,367
+ Other payables Accrued liabilities 20,041
+ - Other payables Payable to the provident fund 16,137
+ - Sales tax payable - Withholding sales tax payable 48,171
+ Advances, deposits,
+ prepayments and other Trade and other payables:
+ receivables:
+ Advances to employees - Accrued liabilities 7,376
+ Cost of sales freight charges Marketing and selling - freight charges 49,010
+ Marketing and selling Marketing and selling
+ Warranties Salaries, wages and other benefits 37,274
+ Warranties Rent, rates and taxes 2,964
+ Warranties Publicity and sales promotion 256
+ Warranties Freight
+ Warranties Utilities 1,243
+ Warranties Others 937
+ 171
+ Other operating expenses Administrative and general expenses
+ Research and development Salaries wages and other benefits 7,064
+ 50 General
+ Figures have been rounded off to the nearest rupees, unless otherwise stated.
+ nw

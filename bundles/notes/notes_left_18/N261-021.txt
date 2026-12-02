@@ -1,0 +1,548 @@
+Label: N261-021
+Company: AKZO
+Report year (YEAR): 2018
+
+Strategic
+ FINANCIAL INFORMATION
+ performance
+
+
+
+
+ Financial statements Note 23 Related party transactions 128
+
+ Business
+ Consolidated statement of income 90 Note 24 Remuneration of the Supervisory Board 129
+ Consolidated statement of comprehensive income 90 and the Board of Management
+
+ performance
+ Consolidated balance sheet 91 Note 25 Financial risk management 131
+ Consolidated statement of cash flows 92 Note 26 Subsequent events 134
+ Consolidated statement of changes in equity 93
+ Segment information 94 Company financial statements
+ Statement of income 135
+ Notes to the Consolidated financial statements Balance sheet 135
+
+
+ Leadership
+ Note 1 Summary of significant accounting policies 95 Movements in shareholders’equity 136
+ Note 2 Scope of consolidation 103 Note A General information 137
+ Note 3 Alternative performance measures 105 Note B Other results 137
+ Note 4 Revenue 106 Note C Financing income and expense 137
+ Note 5 Operating income 107 Note D Financial non-current assets 137
+ Note 6 Employee benefits 108 Note E Short-term receivables 138
+
+ Governance and
+ Note 7 Financing income and expenses 110 Note F Shareholders’equity 138
+ Note 8 Income tax 110 Note G Net debt 139
+
+
+ compliance
+ Note 9 Earnings per share 112 Note H Other current liabilities 139
+ Note 10 Intangible assets 113 Note I Financial instruments 139
+ Note 11 Property, plant and equipment 114 Note J Contingent liabilities 140
+ Note 12 Investments in associates and joint ventures 116 Note K Auditor’s fees 140
+Paint range delivers on its promise Note 13 Other financial non-current assets 116
+
+
+
+
+ information
+One of our most high profile product launches during 2018 Note 14 Inventories 116 Other information
+
+
+
+ Financial information
+ Financial
+took place in Pakistan, where we introduced our Dulux Note 15 Trade and other receivables 117 Other information 140
+Promise interior and exterior range to the country’s mass Note 16 Group equity 117 Independent auditor’s report 141
+market segment.
+ Note 17 Post-retirement benefit provisions 119 Profit allocation and distributions 147
+The response was instant, as we enjoyed the most Note 18 Other provisions and contingent liabilities 124
+successful launch month for any of our products in Note 19 Net debt 126 Financial summary 148
+recent history.
+ Note 20 Trade and other payables 127
+As well as offering interior and exterior emulsions, the Note 21 Cash flow 128
+Dulux Promise range includes primer and putty, providing Note 22 Commitments 128 Sustainability
+customers with a complete deco and pre-deco solution.
+
+ statements
+ 2018 | Financial information
+ AkzoNobel Report 2017 89
+----
+SEGMENT INFORMATION
+
+ Decorative Paints building and renovation industry. Our specialty coatings for are used to protect and enhance everything from ships,
+ Whether our customers are professionals or DIY-ers, they metal, wood and other building materials lead the market. cars, aircraft, yachts and architectural components (struc-
+ want great paint that gives a great finish. We supply a tural steel, building products, flooring) to consumer goods
+ variety of quality products for every situation and surface, Performance Coatings (mobile devices, appliances, beverage cans, furniture) and
+ including paints, lacquers and varnishes. We also offer We are a leading supplier of performance coatings with oil and gas facilities.
+ a range of mixing machines and color concepts for the strong brands and technologies. Our high quality products
+
+
+
+
+ Information per segment
+ Amortization and
+ Revenue from third parties Group revenue depreciation Identified items Operating income ROS%*
+ In € millions 2017 2018 2017 2018 2017 2018 2017 2018 2017 2018 2017 2018
+ Decorative Paints 3,859 3,667 3,898 3,699 (121) (92) (17) (38) 334 308 9.0 9.4
+ Performance Coatings 5,751 5,563 5,775 5,587 (148) (138) (1) (52) 668 577 11.6 11.3
+ Corporate and other 2 26 (61) (30) (7) (9) (62) (103) (177) (280)
+ Total 9,612 9,256 9,612 9,256 (276) (239) (80) (193) 825 605 9.4 8.6
+ * ROS% is calculated as adjusted operating income (operating income excluding identified items) as percentage of group revenue.
+
+
+ Information per segment
+ Invested capital Total assets Total liabilities Capital expenditures ROI%*
+ In € millions 2017 2018 2017 2018 2017 2018 2017 2018 2017 2018
+ Decorative Paints 2,705 2,759 4,318 4,357 1,513 1,511 112 50 12.5 12.4
+ Performance Coatings 2,869 2,963 4,691 4,766 1,638 1,563 129 106 23.4 20.5
+ Corporate and Other 471 481 2,568 9,661 4,524 3,672 9 4 – –
+ Total 6,045 6,203 11,577 18,784 7,675 6,746 250 160 13.9 12.6
+ * ROI% is calculated as adjusted operating income (operating income excluding identified items) of the last 12 months as percentage of average invested capital of the last 12 months. Invested capital is calculated as total assets (excluding
+ cash and cash equivalents, short-term investments, investments in associates, the receivable from pension funds in an asset position and assets held for sale) less current tax liabilities, deferred tax liabilities and trade and other payables.
+
+
+
+ Regional information
+ Intangible assets
+ and property,
+ Revenue by region of destination plant and equipment Invested capital Capital expenditures
+
+ In € millions 2017 2018 2017 2018 2017 2018 2017 2018
+ The Netherlands 282 318 1,189 1,198 1,374 1,639 17 9
+ Other European countries 3,731 3,726 1,435 1,469 2,144 2,023 105 76
+ North America 1,189 1,134 474 485 714 636 23 18
+ South America 900 815 268 255 348 332 23 13
+ Asia 2,937 2,704 1,772 1,698 1,296 1,386 73 34
+ Other regions 573 559 103 101 169 187 9 10
+ Total 9,612 9,256 5,241 5,206 6,045 6,203 250 160
+
+
+
+
+94 Financial information | AkzoNobel Report 2018
+----
+Impact of adoption of IFRS 9 and IFRS 15 and application of IAS 29 Impairment model
+ IFRS 9 introduces a new impairment model, whereby
+ As reported at Restatement Restatement Restatement Restated opening
+ December 31, due to adoption due to adoption due to application balance at recognition of an allowance for expected credit losses
+ In € millions 2017 of IFRS 9 of IFRS 15 of IAS 29 January 1, 2018 on financial assets is required, which deviates from the
+ Intangible assets 3,409 – – 9 3,418 recognition of incurred credit losses under IAS 39. The
+ Property, plant and equipment 1,832 – (66) 14 1,780 new impairment model is applicable for debt instrument
+ Deferred tax assets 575 1 12 – 588 financial assets measured at amortized cost, for debt
+ Investments in associates and 118 – – – 118 instrument financial assets measured at fair value through
+ joint ventures Other comprehensive income, for lease receivables,
+ Other financial non-current assets 1,201 – – – 1,201 contract assets, loan commitments and certain financial
+ Inventories 1,094 – – 1 1,095 guarantee contracts.
+ Current tax assets 62 – – – 62
+ Trade and other receivables 1,964 (4) – – 1,960 As the IFRS 9 impairment model accelerates the timing of
+ Cash and cash equivalents 1,322 – – – 1,322 recognizing impairment losses, the implementation of IFRS
+ Assets held for sale 4,601 – – 6 4,607 9 led to recognition of an additional impairment loss of
+ Total assets 16,178 (3) (54) 30 16,151 €4 million as per January 1, 2018, mainly relating to trade
+ Shareholder’s equity 5,865 (3) (48) 23 5,837 receivables. The after tax-effect was a charge of €3 million.
+ Non-controlling interest 442 – (5) – 437 The part of the restatement related to discontinued opera-
+ Deferred tax liabilities 285 – (4) 6 287 tions was not significant.
+ Other non-current liabilities 3,264 – – – 3,264
+ Trade and other payables 2,794 – 3 – 2,797
+ IFRS 15 “Revenue from contracts with
+ Other current liabilities 1,332 – – – 1,332
+ customers”
+ IFRS 15 replaces existing revenue recognition guidance in
+ Liabilities held for sale 2,196 – – 1 2,197
+ IFRS. It introduces a five-step model to determine when to
+ Total equity and liabilities 16,178 (3) (54) 30 16,151
+ recognize revenue and at what amount, based on transfer
+ of control over goods or services to the customer. New
+ qualitative and quantitative disclosures are also required.
+ IFRS 9 “Financial Instruments” the criteria of the Solely Payments of Principal and Interest
+ IFRS 9 introduces new requirements for classifying and test have been met. AkzoNobel adopted this new standard as from January 1,
+ measuring financial assets and liabilities, new requirements 2018, applying the modified retrospective approach only
+ for impairment of financial assets and for hedge account- An amount of €32 million of the Other financial non-current to contracts that were not completed on January 1, 2018,
+ ing. AkzoNobel adopted the new standard as per January assets and Trade and other receivables was recognized without restatement of its 2017 comparative figures.
+ 1, 2018, and did not restate its 2017 comparative figures. at fair value through profit and loss as at December 31,
+ 2017 and relates to derivative financial instruments and Sale of goods
+ Classification and measurement securities. The classification and measurement of these In accordance with IFRS 15, revenue should be recog-
+ The impact on the classification and measurement of financial assets remained unchanged under IFRS 9. nized when the customer obtains control of the goods.
+ financial assets is not significant. The vast majority of The application of IFRS 15 did not result in a significant
+ Other financial non-current assets as well as the Trade AkzoNobel had certain not significant equity investments, impact on our consolidated financial statements, includ-
+ and other receivables were measured at amortized cost, which were measured at their historic cost price. In ing the accounting treatment of variable consideration,
+ using the effective interest method, less any impairment accordance with IFRS 9, these equity investments are now inclusive among others rebates, bonuses, discounts and
+ losses. In accordance with IFRS 9, these Other financial measured at fair value through profit and loss. The impact payments to customers.
+ non-current assets and Trade and other receivables of this change is not significant.
+ will continue to be measured at amortized cost because
+
+
+96 Financial information | AkzoNobel Report 2018
+----
+2 Scope of consolidation Strategic
+
+ performance
+
+
+
+Material subsidiaries Recognized fair values at acquisition ers approved the proposed separation of the Specialty
+The Consolidated financial statements comprise the Chemicals business from AkzoNobel through a private sale
+assets, liabilities, income and expenses of approximately or a legal demerger.
+ Business
+ Acquisitions
+283 legal entities (including the entities reported as held In € millions 2018
+for sale). We consider legal entities material when they Other intangibles 59 As from December 22, 2017, the Specialty Chemicals
+
+ performance
+represent, for at least two subsequent years, more than Property, plant and equipment 27 business is classified as held for sale and discontinued
+5% of either revenue or operating income (before identified Associates and joint ventures 3 operations, therefore the Consolidated statement of
+items) or based on qualitative aspects. Material subsid- Inventories 21 income and the Consolidated statement of cash flows
+iaries included in the table below are 100% owned at Trade and other receivables 47 show the results of the Specialty Chemicals business as
+year-end 2018. Cash and cash equivalents 5
+ discontinued. The Specialty Chemicals business presented
+ Long-term debt (20)
+ as held for sale and discontinued operations consists
+Material subsidiaries related to continuing of the former Business Area Specialty Chemicals and
+ Provisions (1)
+operations assets, liabilities, income and expenses which are directly
+
+
+ Leadership
+ Principal place of Deferred tax assets/(liabilities) (9)
+ attributed to the Specialty Chemicals business, previously
+ business/country Trade and other payables (37)
+Legal entity of corporation included in Corporate and Other, which are not recog-
+ Net identifiable assets and liabilities 95
+Akzo Nobel Coatings Inc. United States nized on an ongoing basis by AkzoNobel. The sale of the
+ Goodwill 42
+Akzo Nobel Swire Paints (Shanghai) Ltd. China
+ Specialty Chemicals business to the Carlyle Group and
+ Purchase consideration 137
+Imperial Chemical Industries Limited United Kingdom
+ GIC for an enterprise value of €10.1 billion was completed
+ Cash and cash equivalents acquired (5) on October 1, 2018. The difference of €8.3 billion with
+International Paint LLC United States
+ To be paid in 2019 and later years (4) the consideration for the shares of €10.1 billion consists
+Akzo Nobel Coatings SPA Italy
+ Net cash outflow 128 of settlement of net debt, provisions and working capital
+
+ Governance and
+ as included in the closing balance sheet. The Specialty
+Acquisitions Chemicals business is now called Nouryon.
+On October 1, 2018, we acquired Fabryo Corporation The aggregated outcome of the preliminary purchase
+
+ compliance
+S.R.L. (Fabryo) in Romania. The transaction includes price allocations performed in 2018 is represented in the At year end 2018, AkzoNobel made a best estimate of
+two production facilities and six distribution centers for table above. the expected deal proceeds for the sale of the Specialty
+decorative paints, adhesives and mortars, including one Chemicals business, including the net debt/working capital
+of the largest decorative paints factories in the region, with In December 2018, we also acquired the non-controlling settlement that will be finalized in 2019.
+capacity for further expansion. The business generated interests from Swire Industrial Limited in several Akzo
+revenue of around €45 million in 2017 and is the only Nobel Swire Paints subsidiaries for €407 million. The In 2017 and 2018, otherwise no other significant divest-
+player with both a leading product portfolio for consumers goodwill on this transaction of €208 million was charged ments occurred.
+
+ Financial
+as well as professional segments in the Romanian market, directly to shareholders’ equity.
+including brands Savana, APLA and InnenWeiss. In 2018, Discontinued operations and held for sale
+ In 2017, the acquisitions included Disa Technology
+ information
+we performed a preliminary purchase price allocation. The results and cash flows from discontinued operations in
+The goodwill is fully allocated to business unit Decorative (Disatech), Flexcrete Technologies Ltd and the business of 2017 as well as 2018 and the assets and liabilities held for
+Paints Europe, Middle East and Africa. V.Powdertech Co., Ltd. sale at December 31, 2017 almost completely relate to the
+ Specialty Chemicals business.
+In 2018, other smaller acquisitions included Doves Divestments
+Decorating Supplies in the United Kingdom, Xylazel S.A. In April 2017, AkzoNobel announced its decision to sepa- The income and expenses included in Held for sale effects
+in Spain and Colourland Paints Sdn Bhd and Colourland rate the Specialty Chemicals business, thereby creating and other mainly relate to the impact of ceasing of depre-
+Paints (Marketing) Sdn Bhd in Malaysia. two focused, high performing businesses – Paints and ciation and amortization, partly offset by the related impact
+ Coatings, and Specialty Chemicals. At the Extraordinary on inventory valuation, following IFRS 5 Assets held for Sustainability
+ General Meeting on November 30, 2017, the sharehold- sale accounting, as well as seperation costs.
+
+ statements
+ AkzoNobel Report 2018 | Financial information 103
+----
+10 Intangible assets Strategic
+
+ performance
+
+
+
+Intangible assets Brands with indefinite useful lives are almost fully related
+ Customer Other to Dulux, which is the major brand, due to its global pres-
+In € millions Goodwill Brands lists intangibles Total ence, high recognition and strategic nature. Other intan-
+ Business
+ gibles include licenses, know-how, intellectual property
+Balance at January 1, 2017
+ rights, emission rights and development cost. Both at
+
+ performance
+Cost of acquisition 1,652 2,290 1,204 399 5,545
+ year-end 2018 and 2017, there were no purchase commit-
+Cost of internally developed intangibles – – – 221 221
+ ments for individual intangible assets. No intangible assets
+Accumulated amortization/impairment (99) (165) (748) (341) (1,353)
+ were registered as security for bank loans.
+Carrying value 1,553 2,125 456 279 4,413
+
+Movements in 2017 Impairment testing
+Acquisitions through business combinations (3) 2 89 10 98 Goodwill and other intangibles with indefinite useful lives
+Investments – including internally developed intangibles – – – 22 22
+ are tested for impairment per business unit (one level
+ below segment level) in the fourth quarter or whenever an
+
+
+ Leadership
+Divestments – – – (4) (4)
+ impairment trigger exists. The impairment test is in prin-
+Amortization – (12) (67) (42) (121)
+ ciple based on cash flow projections of the five-year plan.
+Classified as held for sale (517) – (141) (129) (787)
+ Elements considered to determine if a different approach
+Changes in exchange rates (88) (90) (22) (12) (212)
+ would be more appropriate are, among others, high
+Total movements (608) (100) (141) (155) (1,004)
+ growth/emerging economies, geo expansion opportuni-
+Balance at December 31, 2017 ties, introduction of new product ranges and opportunities
+Cost of acquisition 991 2,189 754 192 4,126 from market consolidation. In 2018, the above exception
+Cost of internally developed intangibles – – – 160 160 was applied for Decorative Paints Asia and Decorative
+
+ Governance and
+Accumulated amortization/impairment (46) (164) (439) (228) (877) Paints South America, for which the revenue growth and
+Carrying value at December 31, 2017 945 2,025 315 124 3,409 adjusted EBITDA-margin development projections were
+Impact application of IAS 29 1 8 – – 9 extrapolated beyond the five-year explicit forecast
+
+ compliance
+Balance at January 1, 2018 946 2,033 315 124 3,418 period for another five years, applying reduced average
+ growth rates.
+Movements in 2018
+Acquisitions through business combinations 42 38 19 2 101 The key assumptions used in the projections are:
+Investments – including internally developed intangibles – – 2 22 24 • Revenue growth: based on actual experience, analysis
+Amortization – (11) (32) (15) (58) of market growth and the expected market share
+Classified as held for sale – – – (4) (4) development
+
+ Financial
+Changes in exchange rates 2 (21) – (4) (23) • Adjusted EBITDA-margin development: based on actual
+Total movements 44 6 (11) 1 40 experience and management’s long-term projections
+
+Balance at December 31, 2018 For all business units, a terminal value was calculated information
+Cost of acquisition 1,013 2,216 810 221 4,260 based on the long-term inflation expectations of 1.2%.
+Cost of internally developed intangibles – – – 158 158 The estimated pre-tax cash flows are discounted to their
+Accumulated amortization/impairment (23) (177) (506) (254) (960) present value using a pre-tax weighted average cost of
+Carrying value at December 31, 2018 990 2,039 304 125 3,458 capital. The discount rates are determined for each busi-
+ ness unit and range from 8.6% to 12.0%, with a weighted
+ average of 9.3%.
+ Sustainability
+
+ statements
+ AkzoNobel Report 2018 | Financial information 113
+----
+11 Property, plant and equipment
+
+
+
+
+ Goodwill and other intangibles per segment Capital expenditures
+ In 2018, we have slightly underspent our CAPEX initial
+ Brands with indefinite Other intangibles
+ Goodwill useful lives with finite useful lives Total intangibles plan due to increased CAPEX governance and rigor, whilst
+ In € millions 2017 2018 2017 2018 2017 2018 2017 2018 we also re-evaluated all CAPEX submissions to ensure full
+ Decorative Paints 40 75 1,845 1,830 194 239 2,079 2,144
+ alignment with our 15% ROS by 2020 strategy.
+ Performance Coatings 905 915 – – 425 399 1,330 1,314
+ During the year we have primarily invested in incremental
+ Total 945 990 1,845 1,830 619 638 3,409 3,458
+ capacity to support growth (an example is the Powder
+ Coatings site in India) as well as in further the optimiza-
+ tion of our asset footprint (for both production consolida-
+ tion and insourcing from past acquisitions such as BASF
+ Sensitivity tests were performed for growth assumptions Average revenue growth rates Industrial Coatings). We also continued our investment
+ (a 50 percent reduction of the growth rate), Adjusted strategy to support our resource productivity ambition
+ In % per year 2019-2023
+ EBITDA margin development assumptions (a one percent- with VOC abatement systems, on-site solvent recov-
+ Decorative Paints 3.6%
+ age point decrease) and for the weighted average ery systems and waste water minimization systems as
+ Performance Coatings 3.7%
+ cost of capital (a one percentage point increase). All sensi- examples.
+ tivity tests individually confirm sufficient headroom
+ in all businesses. Impairments
+ In 2018, no significant impairments were recognized. In
+ No impairment charges were recognized in relation to the 2017, several small impairments and reversals of impair-
+ annual impairment test, both in 2017 and 2018. ments were recognized, spread over all businesses.
+
+ Financial lease
+ The carrying value of the property, plant and equipment
+ financed by hire purchase and leasing and not legally
+ owned by the company was €30 million (2017: €33 million)
+ of which €29 million is relating to buildings.
+
+ In 2018, we did not enter into new financial leases.
+
+
+
+
+114 Financial information | AkzoNobel Report 2018
+----
+15 Trade and other receivables 16 Group equity Strategic
+
+ performance
+
+
+
+Trade and other receivables Allowance for impairment of trade receivables Composition of share capital at year-end 2017
+
+In € millions 2017 2018 In € millions 2017 2018 Authorized Subscribed
+
+
+ Business
+ Balance at January 1 under IAS 39 107 84 In € share capital share capital
+Trade receivables 1,700 1,843
+ Impact adoption IFRS 9 – 4 Priority shares (48 with nominal value 19,200 19,200
+Prepaid expenses 29 50
+ of €400)
+
+ performance
+Tax receivables other than income tax 112 92 Opening balance at January 1, 107 88
+ 2018 under IFRS 9 Cumulative preferred shares 400,000,000 –
+FX and commodity contracts 11 6 (200 million with nominal value of €2)
+Other receivables 112 150 Additions charged to income 45 38
+ Common shares 1,200,000,000 505,241,170
+Total 1,964 2,141 Release of unused amounts (37) (35) (600 million with nominal value of €2)
+ Utilization (19) (22) Total 1,600,019,200 505,260,370
+ Acquisitions – 3
+Trade receivables are presented net of an allowance for
+ Classified as assets held for sale (6) –
+impairment of €69 million (2017: €84 million).
+ Currency exchange differences (6) (3)
+ Composition of share capital at year-end 2018
+
+
+ Leadership
+ Balance at December 31 84 69
+In 2018, €38 million of impairment losses were recognized
+ Authorized Subscribed
+in the statement of income (2017: €45 million). An amount In € share capital share capital
+of €35 million was reversed (2017: €37 million). Since the total amount of impairment losses under IFRS 9 Priority shares (48 with nominal value 19,200 19,200
+ is not significant no separate disclosure was made in the of €400)
+ statement of income. Cumulative preferred shares 400,000,000 –
+Ageing of trade receivables (200 million with nominal value of €2)
+In € millions 2017 2018 In 2018, the addition to and release of the allowance for Common shares 1,200,000,000 512,438,602
+ (600 million with nominal value of €2)
+Performing trade receivables 1,505 1,638 impairment have been included in the statement of income
+
+ Governance and
+ under Selling expenses. In 2017, they have been reported Total 1,600,019,200 512,457,802
+Past due trade receivables and not
+impaired there also for the continuing operations and under Profit
+< 3 months 140 161 for the period from discontinued operations for the
+
+ compliance
+> 3 months 31 29
+ Specialty Chemicals business. Outstanding common shares
+Impaired trade receivables 108 84
+ In 2018, the impairment of trade receivables is based Number of shares 2017 2018
+Allowance for impairment (84) (69)
+ on the expected credit losses model following the simpli- Outstanding at January 1 252,176,412 252,620,585
+Total trade receivables 1,700 1,843
+ fied approach. In 2017, it was based on the incurred Issued in connection to 405,231 991,928
+ performance-related share plan
+ loss model. and share-matching plan
+ Stock dividend 2,418,168 2,606,788
+
+ Financial
+ Share repurchase (2,379,226) –
+ Balance at December 31 252,620,585 256,219,301
+
+ information
+ Weighted average number of shares
+ Number of shares 2017 2018
+ Weighted average number of 251,635,130 254,873,298
+ shares
+
+
+
+ For further details on weighted average number of shares, Sustainability
+ refer to Note 9.
+
+ statements
+ AkzoNobel Report 2018 | Financial information 117
+----
+21 Cash flow 22 Commitments 23 Related party transactions
+
+
+
+
+ Operating activities in 2018 resulted in a cash inflow of Purchase commitments for property, plant and equipment We purchased and sold goods and services to various
+ €162 million (2017: cash inflow of €278 million). aggregated €8 million (2017: €7 million). related parties in which we hold a 50% or less equity inter-
+ est (associates and joint ventures). Such transactions were
+ Changes in working capital per cash flow statement Lease payments during 2018 amounted to €124 million conducted at arm’s length with terms comparable with
+ In € millions 2017 2018 (2017: €211 million). Our operational lease portfolio transactions with third parties.
+ Trade and other receivables (179) (199) mainly consists of leases related to land, property and
+ Inventories (139) (49) employee cars. During 2018, we considered the members of the Execu-
+ Trade and other payables 213 71 tive Committee and the Supervisory Board to be the key
+ Total (105) (177) Maturity operational lease contracts management personnel as defined in IAS 24 “Related
+ parties”. For details on their remuneration, as well as on
+ In € millions 2017* 2018
+ shares held by members of the Supervisory Board or
+ Payments due within one year 166 110
+ Changes in provisions per cash flow statement Board of Management, refer to Note 24. In the ordinary
+ Payments between one and five years 306 214
+ course of business, we also have transactions with various
+ In € millions 2017 2018 Payments due after more than five 210 96
+ organizations with which certain members of the Super-
+ Post-retirement provisions (255) (157) years
+ visory Board or Executive Committee are associated. All
+ Restructuring provisions 8 (4) Total 682 420
+ related party transactions were conducted at arm’s length.
+ Environmental and sundry provisions (91) (42)
+ * An amount of €307 million of the total commitments concerned discontinued No loans, advance payments or guarantees have been
+ Total (338) (203) operations.
+ extended to members of the Supervisory Board or Execu-
+ tive Committee, or any family member of such persons.
+ The above amounts cannot be reconciled directly to the For related party transactions with pension funds, refer to
+ respective balance sheet positions. They reflect changes Note 13, 15 and 17. For receivables from and payables to
+ in balance sheet positions only to the extent they have a other related parties, refer to Note 15 and 20.
+ cash flow impact, such as utilization, or they reverse the
+ non-cash impact as included in Profit for the period. These
+ amounts exclude non-cash movements such as unwind
+ of discount, movements through Other comprehensive
+ income, acquisitions and divestments, and changes in
+ exchange rates.
+
+
+
+
+128 Financial information | AkzoNobel Report 2018
+----
+INDEX
+
+
+ 2018 facts and figures cover flap Energy 160 Report of the Supervisory Board 48
+ Audit Committee 52, 66 Executive Committee 61 Resource productivity 159
+ Auditor’s report 178 Financial calendar 184 Return on investment 5
+ Automotive and Specialty Coatings 34 Financial guidance 4 Return on sales 5
+ Board of Management 42, 61 Financial instruments 139 Risk management 71
+ Borrowings 126 Financial summary 148 Safety 168
+ Business performance 26 How we create value 22 Segment information 94
+ Carbon footprint/Cradle-to-grave carbon footprint 25, 163 Human rights 70, 171 Shareholders’ equity 93, 117, 136, 138
+ Cash, cash flow and net debt 23, 128 Industrial Coatings 36 Stakeholder engagement 172, 177
+ CEO statement 6 Innovation 14, 19, 30 Strategy 18
+ Circular economy 163 Intangible assets 113 Supervisory Board 64
+ Code of Conduct 76 Integrated supply chain 18 Supplier management 164
+ Commercial excellence 156 Internal controls 69 Sustainable Development Goals (SDGs) 158
+ Community Program 174 Invested capital 23 Sustainability statements 152
+ Company financial statements 135 “Let’s Colour” 10, 174 Sustainability targets 5
+ Compliance 76 Marine and Protective Coatings 35 Talent management 162
+ Consolidated balance sheet 91 Net debt 126 Value selling 155
+ Consolidated statement of cash flows 92 Nomination Committee 55 Waste 159
+ Consolidated statement of changes in equity 93 Operating income 107 Water 161
+ Consolidated statement of comprehensive income 90 Outlook 24
+ Consolidated statement of income 90 Paint the Future startup challenge 14
+ Commitments 128 Pensions 119
+ Continuous improvement 18 Powder Coatings 37
+ Core principles and values 19 Product stewardship 169
+ Corporate governance 60 Profit allocation 147
+ Decorative Paints 31, 32, 33 Property, plant and equipment 114
+ Dividend proposal 24 Provisions 124
+ Earnings per share 24, 112 Raw materials 165
+ Eco-premium solutions 24, 155 Regional statistics 151
+ Emissions 160 Remuneration 80, 129
+ Employees 162 Remuneration Committee 54
+
+
+
+182

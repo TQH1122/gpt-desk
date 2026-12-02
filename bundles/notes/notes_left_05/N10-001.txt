@@ -1,0 +1,975 @@
+Label: N10-001
+Company: Image Pakistan Limited
+Report year (YEAR): 2026
+
+/ŵĂŐĞWĂŬŝƐƚĂŶ>ŝŵŝƚĞĚͮŶŶƵĂůZĞƉŽƌƚϮϬϮϲ /ŵĂŐĞWĂŬŝƐƚĂŶ>ŝŵŝƚĞĚͮŶŶƵĂůZĞƉŽƌƚϮϬϮϲ
+
+
+Financial Performance for-money products require constant innovation, efficient supply chain management, and superior customer
+The consolidated financial performance of the Company is summarized as follows: engagement. Failing to adapt to these evolving market dynamics could impact Image’s market positioning.
+
+ FINANCIAL PERFORMANCE Another area of concern is the supply chain and raw material dependency. Global supply chain disruptions, delays
+ Particulars 2026 2025 in imports, and volatility in raw material prices—particularly textiles, dyes, and accessories—pose risks to
+ Gross revenue production planning and cost management. To mitigate this, the Company continues to diversify sourcing
+ channels, strengthen relationships with suppliers, and maintain adequate inventory levels.
+ Local sales 4,235,735,973 4,054,960,757
+ Export sales 789,652,119 1,164,505,611 The recent floods across parts of the country also posed challenges, disrupting logistics and dampening retail
+ 5,025,388,092 5,219,466,368 activity in affected regions. While the impact on our operations was contained, such climate-related risks
+ Sales tax 645,124,504 (624,435,250) underscore the need for resilient supply chains and adaptive business strategies.
+ Net Revenue 4,380,263,588 4,595,031,118 The increasing reliance on technology and digital platforms also exposes the Company to risks related to
+ Gross profit 2,045,485,499 2,124,836,266 cybersecurity, data privacy, and system reliability. To address this, Image Pakistan has recently migrated to
+ Earnings before interest, taxes and depreciation (EBITDA) 1,422,677,293 1,508,769,559 Microsoft Dynamics 365, strengthening its IT infrastructure, internal controls, and data security protocols.
+ Depreciation 417,356,608 406,083,681
+ Regulatory and compliance risks form another critical dimension. Changes in tax policies, labor laws,
+ Finance cost 255,873,017 179,865,531
+ environmental regulations, and corporate governance requirements can create additional compliance costs and
+ Profit before taxation 704,423,017 922,820,347
+ operational complexities. The Company maintains close coordination with regulators, industry associations, and
+ Profit after taxation 659,588,024 759,468,262 advisors to remain compliant and minimize the impact of regulatory changes.
+ Earnings per share (Rs.) 2.86 3.30
+ Lastly, human capital risks are inherent in a growing organization. Attracting, retaining, and developing skilled
+In the current fiscal year, the Company achieved a gross profit of Rs. 2,045 million, compared to Rs. 2,124 million professionals in design, marketing, supply chain, and technology is vital to sustaining competitive advantage. The
+in the previous year, representing a slight decline. Company addresses this through continuous investment in training, leadership development, and fostering an
+ inclusive, performance-driven culture.
+LIQUIDITY AND CASH FLOW MANAGEMENT In light of these risks, Image Pakistan has embedded a culture of risk management and resilience across the
+Your Company continues to operate an efficient and proactive cash flow management system that regularly organization. By maintaining strong financial discipline, investing in innovation, diversifying growth channels, and
+forecasts and monitors inflows and outflows. The guiding principle is to maintain a strong liquidity position that upholding the highest standards of governance, the Company is confident in its ability to navigate these
+can support capital expenditures, working capital needs, strategic investments, and modernization initiatives, challenges and continue delivering value to its stakeholders.
+while also providing adequate buffers to meet unforeseen contingencies in light of the prevailing macroeconomic CORPORATE AND SOCIAL RESPONSIBILITY
+environment.
+ At Image, we recognize the importance of contributing to the well-being of society and fostering a positive impact
+During the year under review, the Company deployed resources in a balanced and disciplined manner. Major through our business practices. We remain deeply committed to addressing social, environmental, and
+allocations included capital expenditure of Rs. 249.692 million towards production efficiency and retail expansion. community challenges by aligning our initiatives with our core values and the United Nations Sustainable
+This prudent approach to cash flow management not only ensures financial stability but also positions the Development Goals (SDGs). Our corporate social responsibility efforts reflect our dedication to creating
+Company to take advantage of growth opportunities while continuing to safeguard the interests of all meaningful change in the communities we serve. During the year, the Company undertook several impactful CSR
+stakeholders. activities, as outlined below:
+
+BUSINESS RISKS AND CHALLENGES 1) Sponsorship of the 2nd Image - Ribat Golf Tournament 2026: Image was proud to sponsor the 2nd Image
+ Ribat Golf Tournament 2026, a prestigious event that brought together talented golfers from across the
+Operating in the highly competitive and dynamic fashion retail industry, Image Pakistan Limited is exposed to a
+ country. By supporting this tournament, the Company reaffirmed its commitment to nurturing sports,
+range of risks that require proactive and continuous management. These risks stem from both external
+ encouraging youth participation, and contributing to the development of a healthier and more vibrant
+macroeconomic conditions and internal operational factors, and addressing them effectively is critical for
+ society.
+safeguarding profitability and ensuring long-term sustainability.
+ 2) Gender Equality: Image Pakistan Limited reaffirmed its commitment to women’s empowerment by
+One of the most significant challenges is the macroeconomic environment. Although the economy has shown celebrating International Women’s Day and supporting Pinktober 
+----
+Image Pakistan Limited | Annual Report 2026 Image Pakistan Limited | Annual Report 2026
+
+IMAGE PAKISTAN LIMITED IMAGE PAKISTAN LIMITED
+UNCONSOLIDATED STATEMENT OF FINANCIAL POSITION UNCONSOLIDATED STATEMENT OF PROFIT OR LOSS
+AS AT JUNE 30, 2026
+ FOR THE YEAR ENDED JUNE 30, 2026
+ Restated
+ Note 2026 2025
+ ---------- Rupees ----------
+ASSETS
+NON-CURRENT ASSETS Note 2026 2025
+Property, plant and equipment 7 2,047,323,169 1,953,657,767 -------------- Rupees --------------
+Intangibles 8 38,391,279 49,627,751
+Right-of-use assets 9 847,114,729 554,270,037
+Long term deposits 10 52,761,645 41,434,971 Revenue 29 3,726,984,868 3,647,663,966
+Long term investments 11 26,208,509 26,108,589 Cost of sales 30 (1,916,528,265) (1,957,175,478)
+ Gross profit 1,810,456,603 1,690,488,488
+CURRENT ASSETS
+Stock-in-trade 12 2,179,022,739 2,580,229,407
+Trade debtors - unsecured 13 1,324,519,838 997,621,477
+ Distribution and selling expenses 31 (672,632,356) (548,120,575)
+Advances 14 330,729,666 163,634,799 Administrative expenses 32 (269,748,684) (250,510,882)
+Prepayments and other receivables 15 1,314,860 6,416,658 (942,381,040) (798,631,457)
+Cash and bank balances 16 231,505,545 89,889,620
+ 4,067,092,648 3,837,791,961
+ Other income / (loss) 33 329,786 (30,357,104)
+ 7,078,891,979 6,462,891,076
+
+EQUITY AND LIABILITIES Operating profit 868,405,348 861,499,927
+CAPITAL & RESERVES
+Authorized capital Finance cost 34 (243,998,106) (160,930,203)
+500,000,000 (June 2025: 500,000,000) ordinary shares of Rs. 10/- each 5,000,000,000 5,000,000,000
+ Other charges 35 (33,785,362) (27,652,432)
+Issued, subscribed and paid-up capital 17 2,303,696,500 2,303,696,500 (277,783,469) (188,582,635)
+Share premium 80,979,590 80,979,590
+Surplus on revaluation of property, plant and equipment 18 704,244,732 717,123,092
+ Profit before taxation 590,621,879 672,917,292
+Revenue reserves 1,076,904,381 746,655,282
+Shareholders' equity 4,165,825,203 3,848,454,464
+ Taxation 36 (43,206,316) (161,424,011)
+NON-CURRENT LIABILITIES
+Long term loan from associates and related parties 19 187,947,892 255,010,000
+ Profit after taxation 547,415,563 511,493,281
+Diminishing Musharika financing facility 20 393,146,346 297,409,368
+Lease liabilities 21 787,692,025 460,682,077
+Deferred liabilities
+ Deferred tax liability - net 22 114,691,922 122,966,482 Earning per share - basic & diluted 37 2.38 2.22
+ Staff gratuity - unfunded 23 46,130,319 27,129,538
+ 160,822,241 150,096,020
+CURRENT LIABILITIES The annexed notes from 1 to 49 form an integral part of these financial statements.
+Trade and other payables 24 616,600,474 967,037,232
+Markup payable 22,813,083 45,603,599
+Short Term borrowings 25 150,000,000 -
+Current maturity of Diminishing Musharika financing facility 20 131,484,157 42,321,197
+Current maturity of lease liabilities 21 198,520,715 158,288,845
+Unclaimed dividend 26 15,439,399 15,516,043
+Unpaid dividend 72,575,392 84,049,321 Asad Ahmad Uzma Ahmad Fahd Ahmad
+Income tax payable - net 27 176,025,052 138,422,910
+ Chief Executive Officer Director Chief Financial Officer
+ 1,383,458,271 1,451,239,147
+Contingencies and commitments 28
+
+ 7,078,891,979 6,462,891,076
+
+The annexed notes from 1 to 49 form an integral part of these financial statements.
+
+
+
+ Asad Ahmad Uzma Ahmad Fahd Ahmad
+ Chief Executive Officer Director Chief Financial Officer
+
+
+
+ 47 48
+----
+Image Pakistan Limited | Annual Report 2026 Image Pakistan Limited | Annual Report 2026
+
+
+
+ This represents term loan obtained from islamic bank to finance the CAPEX requirement of the Company. The facility carries Finished goods
+ mark-up at the rate of three months KIBOR plus 2.25% per annum. The facility is repayable in three years renewable every Opening stock 1,395,629,247 1,078,775,199
+ year on May 31, Tenuore of Foincaing three year till May 31, 2028. The facility is secured against specific charge on Closing stock (1,174,063,264) (1,395,629,247)
+ Diminishing Musharika assets in favour of islamic bank. 221,565,983 (316,854,048)
+ 1,916,528,265 1,957,175,478
+
+26 Unclaimed dividend / Unpaid dividend 30.1 Raw and packing material consumed
+ Opening stock 800,680,702 777,221,853
+ The Company has opened separate bank accounts as required under the provision of section 244 of the Act and the required
+ Purchases 761,509,277 1,652,344,696
+ amounts have been transferred accordingly.
+ Raw material 1,562,189,979 2,429,566,549
+27 Income tax payable - net Raw material - closing stock (765,440,332) (800,680,702)
+ This includes provision of Rs. 100.406 against which withholding tax of Rs. 14.012 million is recorded. 796,749,647 1,628,885,847
+
+28 Contingencies and Commitments
+28.1 Contingencies 31 Distribution and selling expenses Note 2026 2025
+ There are no material contingencies as of the reporting date. Rupees
+28.2 Commitments Salaries and Benefits 131,023,217 73,392,532
+ There are no capital commitments as of the balance sheet date Advertisement and sales promotion 185,497,806 216,288,615
+ Dispatching expenses 7,329,396 14,810,647
+ Note 2026 2025 Travelling and conveyance 1,174,126 1,647,173
+ Rupees Rent, rates and taxes - -
+29 Revenue Depreciation 7.4 27,527,233 19,702,101
+ Local sales 3,579,032,669 3,289,830,493 Depreciation - right-of-use assets 219,843,458 168,045,345
+ Export sales 692,500,000 859,960,746 Entertainment 4,005,438 2,276,945
+ 4,271,532,669 4,149,791,239 Printing and stationery 602,518 993,401
+ Vehicle running and maintenance - 6,655
+ Less: Sales tax (544,547,801) (502,127,273) Repairs and maintenance 4,644,235 3,847,695
+ Sales returns - - Utilities 75,857,808 41,352,360
+ (544,547,801) (502,127,273) Communication 1,487,610 1,318,315
+ 3,726,984,868 3,647,663,966 Legal and professional fee 1,178,633 735,744
+ Note 2026 2025 Insurance 4,501,970 1,522,464
+ Rupees Others 7,958,909 2,180,583
+30 Cost of sales 672,632,356 548,120,575
+ Raw and packing material consumed 30.1 796,749,647 1,628,885,847 Note 2026 2025
+ Fuel, water and power 44,120,213 48,465,259 32 Administrative expenses Rupees
+ Salaries and Benefits 574,111,362 489,533,649 Salaries and Benefits 131,576,235 149,827,009
+ Stores and spare parts consumed 14,019 1,308,621 Communication 2,147,378 2,324,549
+ Repairs and maintenance 6,245,661 18,030,316 Printing and stationery 2,218,813 8,104,622
+ Depreciation 7.4 111,067,278 157,088,069 Vehicle running and maintenance 496,684 748,313
+ Travelling and conveyance 457,674 657,707 Utilities 4,469,853 21,714,293
+ Freight Inward 893,675 2,221,594 Legal and professional fee 23,844,490 8,549,301
+ Security Expenses 3,789,807 5,993,850 Depreciation 7.4 12,090,840 11,110,303
+ Entertainment 1,633,497 1,603,584 Depreciation - right of use assets 21,791,627 21,791,627
+ Vehicle running and maintenance 2,926,823 1,721,411 Amortization - intangibles 11,236,472 6,554,609
+ Communication 417,938 284,764 Entertainment 3,829,607 1,967,466
+ Printing and stationery 1,983,319 12,231,556 Travelling and conveyance 20,038,935 10,242,969
+ Insurance 5,544,009 5,292,037 Computer software 25,175,220 701,500
+ Others 607,043 273,458 Security Expenses 3,429,312 583,292
+ 1,550,561,966 2,373,591,722 Insurance 1,148,987 2,209,169
+ Work-in-process Rent, rates and taxes - -
+ Opening stock 383,919,458 284,357,262 Repairs and maintenance 4,706,120 2,798,084
+ Closing stock (239,519,143) (383,919,458) Auditor's remuneration 32.1 1,350,000 1,000,000
+ 144,400,315 (99,562,196) Others 198,112 283,776
+ Cost of Goods manufactured 1,694,962,281 2,274,029,526
+ 269,748,684 250,510,882
+
+
+
+
+ 67 68
+----
+Image Pakistan Limited | Annual Report 2026
+
+
+ Sensitivity analysis:
+
+
+
+
+ Through its treasury function, the Company continually monitors its liquidity position and ensures availability of funds by maintaining flexibility in funding by
+
+
+
+
+ 255,010,000
+ 339,730,565
+ 868,937,810
+ 99,565,364
+ 187,947,892
+ 524,630,503
+ 466,853,090
+ 88,014,791
+ The following figures demonstrate the sensitivity of a possible change in interest rate, with all other variables held constant, on the
+
+
+
+
+ The table below summarises the maturity profile of the Company's financial liabilities at undiscounted values at the following statement of financial position dates:
+ Company’s profit before tax:
+
+
+
+
+ Total
+
+
+
+
+ Total
+ Increase /
+ Effect on profit before tax
+ decrease in
+ basis points
+ (KIBOR) 2026 2025
+
+
+
+
+ Liquidity risk is the risk that an enterprise will encounter difficulty in raising funds to meet commitments associated with the financial instruments.
+ Rupees
+ +100 (7,103,784) (5,925,406)
+
+
+
+
+ -
+ -
+ -
+ -
+ -
+ -
+ -
+ -
+ -100 7,103,784 5,925,406
+
+
+
+
+ Over 5
+
+
+
+
+ Over 5
+ years
+
+
+
+
+ years
+38.2 Credit risk
+ Credit risk represents the accounting loss that would be recognised at the reporting date if counter parties failed completely to
+ perform as contracted.
+ The maximum credit risk is equal to the carrying amount of financial assets. For banks and financial institutions, only
+ independently rated parties with reasonable credit rating are accepted. For trade receivables and advances internal risk
+ assessment process considers the credit risk of the customer/vendor, taking into account its financial position, past experience
+
+
+
+
+ 255,010,000
+ 297,409,368
+ 187,947,892
+ 393,146,346
+
+
+
+
+ -
+ -
+ -
+ -
+ and other factors.
+
+
+
+
+ 1 to 5
+
+
+
+
+ 1 to 5
+ years
+
+
+
+
+ years
+ The carrying values of financial assets which are not impaired are as under:
+ 2026 2025
+
+
+
+
+ 2026
+
+
+
+
+ 2025
+ Rupees
+ Long term deposits 52,761,645 41,434,971
+ Trade debtors - unsecured 1,324,519,838 997,621,477
+
+
+
+
+ 34,582,286
+ 123,745,246
+ Advances 330,729,666 163,634,799
+
+
+
+
+ -
+
+ -
+ -
+ -
+
+ -
+ -
+ months
+
+
+
+
+ months
+ 3 to 12
+ Prepayments and other receivables 1,314,860 6,416,658
+
+
+
+
+ 3 to 12
+ Cash and bank balances 231,505,545 89,889,620
+ 1,940,831,554 1,298,997,525
+ Quality of financial assets
+ Concentration of credit risk exists when changes in economic or industry factors affect the group of counterparties whose
+
+
+
+
+ 7,738,911
+ 868,937,810
+ 7,738,911
+ 466,853,090
+ 3 months
+ aggregate credit exposure is significant in relation to the Company’s total credit exposure.
+
+
+
+
+ -
+
+
+
+ -
+ 3 months
+ Less than
+
+
+
+ -
+
+
+
+ -
+
+
+
+
+ Less than
+
+
+
+
+ 72
+ Concentration of credit risk exists when changes in economic or industry factors affect the group of counterparties whose
+ aggregate credit exposure is significant in relation to the Company’s total credit exposure.
+
+ The credit quality of financial assets that are neither past nor impaired can be assessed by reference to external credit ratings or
+
+
+
+
+ 99,565,364
+ 88,014,791
+ to historical information about counterparty default rates as follows:
+
+
+
+
+ demand
+
+
+
+
+ demand
+
+
+ -
+ -
+ -
+ -
+ -
+ -
+ 2026 2025
+
+
+
+
+ On
+
+
+
+
+ On
+ Rupees
+ Customers with no defaults in the past one year
+ Trade debts 1,324,519,838 997,621,477
+
+
+
+
+ Long term loan from associates and related parties
+
+
+
+
+ Long term loan from associates and related parties
+ The credit quality of Company’s bank balances can be assessed with reference to external credit ratings as follows:
+
+ Bank Agency Rating 2026 2025
+ Rupees
+
+
+
+ Image Pakistan Limited | Annual Report 2026
+
+
+
+
+ keeping committed credit lines available.
+
+
+
+
+ Diminishing Musharika financing facility
+
+
+
+
+ Diminishing Musharika financing facility
+ Bank Al Habib Limited PACRA AAA 2,144,658 84,596
+ Bank Alfalah Limited PACRA AAA 512,902 3,106,568
+ Meezan Bank Limited VIS AAA 166,372,260 90,721
+ Habib Bank Limited VIS AAA 263,065 1,669,722
+
+
+
+
+ Unclaimed / unpaid dividend
+
+
+
+
+ Unclaimed / unpaid dividend
+ Al Baraka Bank (Pakistan) Limited VIS AA- 61,792 4,386
+
+
+
+
+ Trade and other payables
+
+
+
+
+ Trade and other payables
+ MCB Bank Limited PACRA AAA 63,945 466,547
+ Easypaisa Bank Limited PACRA A+ 9,206 9,206
+ Faysal Bank Limited PACRA AA 5,882 5,952
+ United Bank Limited VIS AAA - 66,531
+ Liquidity risk
+
+
+
+ 169,433,710 5,504,228
+ 38.3
+
+
+
+
+ 71
+----
+Image Pakistan Limited | Annual Report 2026 Image Pakistan Limited | Annual Report 2026
+IMAGE PAKISTAN LIMITED IMAGE PAKISTAN LIMITED
+CONSOLIDATED STATEMENT OF FINANCIAL POSITION
+ CONSOLIDATED STATEMENT OF PROFIT OR LOSS
+AS AT JUNE 30, 2026
+ Restated FOR THE YEAR ENDED JUNE 30, 2026
+ Note 2026 2025
+ ---------- Rupees ----------
+ASSETS
+NON-CURRENT ASSETS
+Property, plant and equipment 7 2,047,323,169 1,953,657,767
+Intangibles 8 38,391,279 49,627,751
+ Note 2026 2025
+Right-of-use assets 9 902,313,527 619,644,917 -------------- Rupees --------------
+Long term deposits 10 52,761,645 42,434,971
+Goodwill 4,065,333 4,065,333
+ Revenue 28 4,380,263,588 4,595,031,118
+ Cost of sales 29 (2,334,778,088) (2,470,194,852)
+CURRENT ASSETS
+ Gross profit 2,045,485,499 2,124,836,266
+Stock-in-trade 11 2,309,209,854 2,601,354,007
+Trade debtors - unsecured 12 1,410,264,593 1,192,059,733
+Advances 13 1,188,279,560 605,240,834 Distribution and selling expenses 30 (719,428,787) (630,202,436)
+Prepayments and other receivables 14 1,314,860 6,416,658
+Cash and bank balances 15 298,567,529 97,059,779 Administrative expenses 31 (332,309,709) (334,006,932)
+ 5,207,636,396 4,502,131,011 (1,051,738,495) (964,209,368)
+ 8,252,491,349 7,171,561,750
+
+EQUITY AND LIABILITIES Other income / (loss) 32 337,209 (30,288,588)
+CAPITAL & RESERVES
+Authorized capital
+500,000,000 (June 2025: 500,000,000) ordinary shares of Rs. 10/- each 5,000,000,000 5,000,000,000 Operating profit 994,084,213 1,130,338,310
+
+Issued, subscribed and paid-up capital 16 2,303,696,500 2,303,696,500
+Share premium 80,979,590 80,979,590 Finance cost 33 (255,873,017) (179,865,531)
+Surplus on revaluation of property, plant and equipment 17 704,244,732 717,123,092 Other charges 34 (33,788,179) (27,652,432)
+Revenue reserves 1,666,773,629 1,224,491,068
+Shareholders' equity 4,755,694,451 4,326,290,250 (289,661,196) (207,517,963)
+Non-controlling interest 445,211 306,212
+ 4,756,139,662 4,326,596,462
+ Profit before taxation 704,423,017 922,820,347
+NON-CURRENT LIABILITIES
+Long term loan from associates and related parties 18 187,947,892 270,178,121
+Diminishing Musharika financing facility 19 393,146,346 297,409,368
+ Taxation 35 (44,834,993) (162,936,614)
+Lease liabilities 20 820,195,288 518,779,697
+Deferred liabilities Profit after taxation 659,588,024 759,883,733
+ Deferred tax liability - net 21 114,691,922 122,966,482
+ Staff gratuity - unfunded 22 46,130,319 27,129,538
+ 160,822,241 150,096,020
+CURRENT LIABILITIES
+Trade and other payables 23 1,128,214,662 1,104,505,617
+ Attributable to
+>ŽĂŶĨƌŽŵƐƐŽĐŝĂƚĞĚŽŵƉĂŶǇ 10,431,920 - Equity holders of the Holding Company 659,449,025 759,723,598
+Markup payable 22,813,083 45,603,599
+ Non-controlling interest 138,999 160,135
+Short Term borrowings 24 150,000,000 -
+Current maturity of Diminishing Musharika financing facility 19 131,484,157 42,321,197
+Current maturity of lease liabilities 20 224,115,072 178,083,395
+Unclaimed dividend 25 15,439,399 15,516,043
+Unpaid dividend 25 72,575,392 84,049,321
+ Earning per share - basic & diluted 36 2.86 3.30
+Income tax payable - net 26 179,166,234 138,422,910
+ 1,934,239,919 1,608,502,082
+ The annexed notes from 1 to 48 form an integral part of these financial statements.
+Contingencies and commitments 27
+
+ 8,252,491,349 7,171,561,750
+
+The annexed notes from 1 to 48 form an integral part of these financial statements.
+
+
+
+ Asad Ahmad Uzma Ahmad Fahd Ahmad
+ Chief Executive Officer Director Chief Financial Officer
+ Asad Ahmad Uzma Ahmad Fahd Ahmad
+ Chief Executive Officer Director Chief Financial Officer
+ 83 84
+----
+Image Pakistan Limited | Annual Report 2026 Image Pakistan Limited | Annual Report 2026
+
+
+ Deferred tax liability in respect of:
+ 22.8 Sensitivity analysis
+ revaluation net of related depreciation 47,341,577 51,092,167
+ A sensitivity analysis for the above principal actuarial assumptions as of the reporting date showing how the defined benefit
+ 114,691,922 122,966,482 obligation would have been affected by changes in the said assumptions is as follows:
+
+22 Staff gratuity - unfunded 2026 2025
+22.1 The Company operates an unfunded gratuity scheme for its permanent eligible employees. Gratuity benefit is payable under Rupees
+ the scheme to employees on cessation of employment due to death, retirement and resignation. The gratuity is payable based Discount rate + 1% 17,811,461 17,811,461
+ on the last drawn gross pay and the number of years of services. Discount rate - 1% 20,040,266 20,040,266
+ Salary increase + 1% 20,069,910 20,069,910
+22.2 The amounts recognized in the statement of financial position and other details, based on the recent actuarial valuation
+ Salary increase - 1% 17,765,583 17,765,583
+ carried on June 30, 2026, are as follows:
+
+ Note 2026 2025 Note 2026 2025
+ Rupees 23 Trade and other payables Rupees
+22.3 Changes in the present value of defined benefit obligation
+ Trade Creditors 23.1 394,628,754 625,044,725
+ Accrued Expenses 347,312,737 345,784,358
+ Balance at beginning of the year 27,129,538 19,132,442
+ Zakat Payable 16,560,655 16,560,655
+ Charge for the year 22.4 24,321,609 10,916,231
+ Withholding tax payable 103,899,652 59,854,714
+ Remeasurement (gain) / loss recognised in other comprehensive income (457,502) 1,624,849
+ Workers Profit Participation Fund 23.2 31,085,362 22,035,432
+ Payments made during the year (4,863,326) (4,543,984)
+ Book overdraft 166,149,453 35,226,183
+ 46,130,319 27,129,538
+ Others 68,578,049 -
+ 1,128,214,662 1,104,506,067
+22.4 Charge for the year recognised in the profit or loss is as follows:
+ 23.1 Includes payable amounting to Rs. 43.812 million (2025: Rs. 44.812) to Tri-Star Power Limited (a related party).
+ Current service cost 10,621,344 7,750,811
+ Past service cost 11,143,767 880,333
+ Finance cost 2,556,498 2,285,087 23.2 Workers Profit Participation Fund
+ 24,321,609 10,916,231
+ Balance at the beginning of the year 22,035,432 19,325,327
+22.5 Reconciliation of present value of defined benefit obligation Allocation for the year 31,085,362 22,035,432
+ 53,120,794 41,360,759
+ Present value of defined benefit obligation - opening 24,392,868 19,132,442
+ Payment during the year (22,035,432) (19,325,327)
+ Current service cost 10,621,344 7,750,811
+ Balance at the end of the year 31,085,362 22,035,432
+ Past service cost 11,143,767 880,333
+ Finance cost 2,556,498 2,285,087 24 Short Term borrowings
+ Benefits paid/Payables (5,270,879) (4,543,984)
+ Musharakah Running Finance 150,000,000 -
+ Actuarial (gain) / Loss - 34,963
+ Experience adjustment (457,502) 1,589,886
+ 42,986,096 27,129,538 This represents short term loan obtained from islamic bank to finance the CAPEX requirement of the Company. The facility
+ carries mark-up at the rate of three months KIBOR plus 2.25% per annum. The facility is repayable in three years renewable
+22.6 The charge for the year is allocated to cost of sales amounting to Rs. 7.866 million (2025: Rs. 7.866 million)
+ every year on May 31, Tenure of Financing three year till May 31, 2028. The facility is secured against specific charge on
+ 2026 2025 Diminishing Musharika assets in favour of islamic bank.
+22.7 Principal actuarial assumptions used are as follows:
+
+ Number of employees under the scheme 56 56 25 Unclaimed dividend / Unpaid dividend
+ Expected rate of increase in salary level 14.75% 14.75%
+ The Company has opened separate bank accounts as required under the provision of section 244 of the Act and the required
+ Discount rate used for interest cost in P&L charge 14.75% 14.75%
+ amounts have been transferred accordingly.
+ Discount rate used for year end obligation 14.75% 11.75%
+ Next salary increased at July 01, 2026 July 01, 2025 26 Income tax payable - net
+ Withdrawal Rates Age based Age based This includes provision of Rs. 103.547 million against which withholding tax of Rs. 14.012 million is recorded.
+ Retirement Assumption Age 60 Years 60 Years .
+ 27 Contingencies and Commitments
+ The mortality rate is based on the adjusted SLIC 2001-2005 mortality table, with a one-year age setback, as recommended 27.1 Contingencies
+ by the Pakistan Society of Actuaries (PSOA). There are no material contingencies as of the reporting date.
+
+ 27.2 Commitments
+ There are no capital commitments as of the balance sheet date
+
+
+
+
+ 101 102
+----
+Image Pakistan Limited | Annual Report 2026
+
+
+ The carrying values of financial assets which are not impaired are as under:
+
+
+
+
+ Through its treasury function, the Company continually monitors its liquidity position and ensures availability of funds by maintaining flexibility in funding by
+
+
+
+
+ 270,178,121
+ 339,730,565
+ 970,828,633
+ 99,565,364
+ 187,947,892
+ 524,630,503
+ 908,090,944
+ 88,014,791
+ 2026 2025
+
+
+
+
+ The table below summarises the maturity profile of the Company's financial liabilities at undiscounted values at the following statement of financial position dates:
+ Rupees
+
+
+
+
+ Total
+
+
+
+
+ Total
+ Long term deposits 52,761,645 41,434,971
+ Trade debtors - unsecured 1,324,519,838 997,621,477
+ Advances 330,729,666 163,634,799
+ Prepayments and other receivables 1,314,860 6,416,658
+ Cash and bank balances 231,505,545 89,889,620
+
+
+
+
+ Liquidity risk is the risk that an enterprise will encounter difficulty in raising funds to meet commitments associated with the financial instruments.
+ 1,940,831,554 1,298,997,525
+ Quality of financial assets
+
+
+
+
+ -
+ -
+ -
+ -
+ -
+ -
+ -
+ -
+ Over 5
+
+
+
+
+ Over 5
+ years
+
+
+
+
+ years
+ Concentration of credit risk exists when changes in economic or industry factors affect the group of counterparties whose
+ aggregate credit exposure is significant in relation to the Company’s total credit exposure.
+
+
+ Concentration of credit risk exists when changes in economic or industry factors affect the group of counterparties whose
+ aggregate credit exposure is significant in relation to the Company’s total credit exposure.
+
+
+
+
+ 270,178,121
+ 297,409,368
+ 187,947,892
+ 393,146,346
+ The credit quality of financial assets that are neither past nor impaired can be assessed by reference to external credit ratings or
+
+
+
+
+ -
+ -
+ -
+ -
+ 1 to 5
+
+
+
+
+ 1 to 5
+ years
+ to historical information about counterparty default rates as follows:
+
+
+
+
+ years
+ 2026 2025
+
+
+
+
+ 2026
+
+
+
+
+ 2025
+ Rupees
+ Customers with no defaults in the past one year
+ Trade debts 1,324,519,838 997,621,477
+
+
+
+
+ 40,192,817
+ 123,745,246
+
+
+
+
+ -
+
+ -
+ -
+ -
+
+ -
+ -
+ months
+
+
+
+
+ months
+ 3 to 12
+
+
+
+
+ 3 to 12
+ The credit quality of Company’s bank balances can be assessed with reference to external credit ratings as follows:
+
+ Bank Agency Rating 2026 2025
+ Rupees
+
+ Bank Al Habib Limited PACRA AAA 2,144,658 84,596
+
+
+
+
+ 2,128,380
+ 970,828,633
+ 7,738,911
+ 908,090,944
+ Bank Alfalah Limited PACRA AAA 512,902 3,106,568
+
+
+
+
+ 3 months
+
+
+
+
+ -
+
+
+
+ -
+ 3 months
+ Less than
+
+
+
+ -
+
+
+
+ -
+
+
+
+
+ Less than
+ Meezan Bank Limited VIS AAA 166,372,260 90,721
+
+
+
+
+ 108
+ Habib Bank Limited VIS AAA 263,065 1,669,722
+ Al Baraka Bank (Pakistan) Limited VIS AA- 61,792 4,386
+ MCB Bank Limited PACRA AAA 63,945 466,547
+ Easypaisa Bank Limited PACRA A+ 9,206 9,206
+
+
+
+
+ 99,565,364
+ 88,014,791
+ Faysal Bank Limited PACRA AA 5,882 5,952
+
+
+
+
+ demand
+
+
+
+
+ demand
+
+
+ -
+ -
+ -
+ -
+ -
+ -
+ United Bank Limited VIS AAA - 66,531
+
+
+
+
+ On
+
+
+
+
+ On
+ 169,433,710 5,504,228
+
+
+
+
+ Long term loan from associates and related parties
+
+
+
+
+ Long term loan from associates and related parties
+ Image Pakistan Limited | Annual Report 2026
+
+
+
+
+ keeping committed credit lines available.
+
+
+
+
+ Diminishing Musharika financing facility
+
+
+
+
+ Diminishing Musharika financing facility
+ Unclaimed / unpaid dividend
+
+
+
+
+ Unclaimed / unpaid dividend
+ Trade and other payables
+
+
+
+
+ Trade and other payables
+ Liquidity risk
+ 37.3
+
+
+
+
+ 107

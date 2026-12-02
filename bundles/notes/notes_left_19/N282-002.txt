@@ -1,0 +1,860 @@
+Label: N282-002
+Company: AHL
+Report year (YEAR): 2009
+
+48 Balance Sheet
+
+
+
+
+ Balance Sheet
+ As at 30 June 2009
+
+
+ (Rupees)
+ 2008
+ Note 2009 (Restated)
+
+ EQUITY AND LIABILITIES
+
+
+ Share capital and reserves
+
+
+ Authorised share capital 4.1 10,000,000,000 3,000,000,000
+
+
+ Issued, subscribed and paid up share capital 4.2 3,750,000,000 3,000,000,000
+
+
+ Reserves 5 12,385,322,933 16,049,923,525
+ 16,135,322,933 19,049,923,525
+
+
+ Non-current liabilities
+
+
+ Deferred taxation 6 2,950,231,966 2,310,175,396
+
+
+ Current liabilities
+
+
+ Trade and other payables 7 110,154,289 322,382,745
+ Interest/Mark-up accrued on short term borrowings 90,790,200 2,256,351
+ Short term borrowings 8 2,632,515,667 1,541,696,789
+ Provision for taxation - 51,140,420
+ 2,833,460,156 1,917,476,305
+
+
+
+
+ 21,919,015,055 23,277,575,226
+
+
+ Contingencies and commitments 9
+
+
+
+
+ Annual Report 2009
+----
+66 Notes to the Financial Statements
+
+
+
+
+ (Rupees)
+ 2008
+ Note 2009 (Restated)
+
+
+ 8. SHORT TERM BORROWINGS - secured
+
+ From banking companies other than related parties
+ - Short term running finance 8.1 2,632,515,667 1,541,696,789
+
+
+ 8.1 Short term running finance facilities are available from various commercial banks, under mark-
+ up arrangements, amounting to Rs.5,830 million (2008: Rs.4,800 million) which represents the
+ aggregate of sale prices of all mark-up agreements between the Company and the banks. These
+ facilities have various maturity dates upto 31 May 2010. These arrangements are secured against
+ pledge of marketable securities with 30% margin (2008: 30% margin). These running finance
+ facilities carry mark-up ranging from one month KIBOR+1% to 6 month KIBOR+2% per annum
+ (2008: one month KIBOR+1% to 6 month KIBOR+2% per annum) calculated on a daily product basis
+ that is payable quarterly. The carrying amount of securities pledged as collateral against
+ outstanding liability amounts to Rs.3,760.737 million (2008: Rs.2,206 million). The aggregate
+ amount of these facilities which have not been availed as at the balance sheet date amounts
+ to Rs.3,197.484 million (2008: Rs.3,258.303 million).
+
+ 9. CONTINGENCIES AND COMMITMENTS
+
+ 9.1 The Company is contesting alongwith other defendants four suits filed by M/s.Diamond Industries
+ Limited, Mr.Iftikhar Shafi, M/s.Shafi Chemicals Industries Limited and Mr.Nisar Elahi (The Plaintiffs)
+ in the year 2002-2003, for damages jointly against Mr. Saleem Chamdia, Mr.Arif Habib, Mr.Aqeel
+ Karim Dedhi, Mr. A. Ghaffar Usman Moosani, Mr. Shahid Ghaffar, the Karachi Stock Exchange
+ (Guarantee) Limited (KSE), the Securities and Exchange Commission of Pakistan (SECP), the
+ Central Depository Company of Pakistan Limited (CDC), M/s.Saleem Chamdia Securities (Private)
+ Limited, M/s. Arif Habib Securities Limited, M/s.Moosani Securities Limited and M/s.Aqeel Karim
+ Dedhi Securities Limited.
+
+ The suits are for recovery of damages amounting to Rs.10,989,948,199, Rs.5,606,611,760,
+ Rs.1,701,035,843 and Rs.428,440,971 respectively against the decision of the Karachi Stock
+ Exchange in respect of Risk Management System of its Clearing House during the year 2000. The
+ Chairman and Chief Executive of the Company were the Chairman of the Board of Directors
+ of KSE for the year 2000, the Company has been made party to the suits by the plaintiffs. All
+ the suits at present are pending before the honorable Sindh High Court, Karachi. While individual
+ liability of respective individuals and undertakings is not quantifiable.
+
+ The legal advisor of the Company is of the opinion that there are reasonable grounds for a
+ favorable decision and that the suits are likely to be dismissed as these are not based on factual
+ or legal basis and no financial liability is expected to accrue as a consequence of the said suits
+ against the Company. Therefore, Company has not made any provision in this respect in the
+ financial statements.
+
+ 9.2 There were no significant commitments at the balance sheet date.
+
+
+
+
+ Annual Report 2009
+----
+72 Notes to the Financial Statements
+
+
+
+
+ 11.5 Valuation techniques and key assumptions used for the remeasurement of following unquoted investments
+ at fair value are as under (the management estimates that changing any such assumptions to a reasonably
+ possible alternative, would not result in significantly different fair values):
+ Key assumptons used
+ Long Weighted Other
+ Name of Investment term Long term average Projection Valuation techniques assumptions
+ growth return on cost period used
+ rate equity of capital (years)
+
+ Pakarab Fertilizers
+ Limited 2009 5.00% 18.77% 16.40% 8 Discounted Cash flows (DCF) Market based
+ operational
+ assumptions
+ Sweetwater Dairies
+ Pakistan (Private) Market based
+ Limited 2009 2.50% 25.00% 25.00% 10 Discounted Cash flows (DCF) operational
+ assumptions
+ Fatima Fertilizer
+ Company Limited 2009 4.00% 25.00% 17.20% 10 Discounted Cash flows (DCF) Market based
+ operational
+ assumptions
+ (Rupees)
+ 2008
+ Note 2009 (Restated)
+ 12. LONG TERM DEPOSITS
+
+ Deposit with Central Depository Company of
+ Pakistan Limited 4,090 4,090
+ Deposits with cellular phone companies 40,500 40,500
+ Rupees 44,590 44,590
+ 13. TRADE DEBTS
+ Unsecured
+ - Considered good 13.1 - 3,510,575
+ - Considered doubtful - 12,930,524
+ - 16,441,099
+ Provision for doubtful debts
+ - Balance as at 1 July (12,930,523) (12,954,523)
+ - Written off during the year 12,915,523 -
+ - Reversal during the year 15,000 24,000
+ - Balance as at 30 June - (12,930,523)
+ - 3,510,576
+
+ 13.1 No balance was due from directors, chief executive and executives of the Company or any of them severally
+ or jointly with any other person and/or any other related party.
+ (Rupees)
+ 2008
+ Note 2009 (Restated)
+
+ 14 LOANS AND ADVANCES - considered good
+ Memon Health and Education Foundation 14.1 15,000,000 15,000,000
+ PPEML 14.2 12,188,785 10,523,665
+ 27,188,785 25,523,665
+ Provision for doubtful debts
+ - Balance as at 1 July - -
+ - Provision during the year (12,188,785) -
+ - Balance as at 30 June - -
+ (12,188,785) -
+ 15,000,000 25,523,665
+
+
+
+ Annual Report 2009
+----
+Notes to the Financial Statements 73
+
+
+
+
+14.1 This represents amount paid as qarz-e-hasna to Memon Health and Education Foundation, a Charitable Society
+ being registered under Societies Act, 1860. The CEO of the Company is one of the honorary governors out
+ of twenty five governors of the Society.
+14.2 This includes mark-up of Rs.1.665 million (2008: Rs.1.273 million), accrued at the rate of 18% per annum,
+ (2008: 12.5% per annum) on the outstanding balance, which had been lent to the subsidiary i.e. PPEML for
+ meeting expenses.
+14.3 Maximum balance due from related parties with reference to month end balance was Rs.12.188 million
+ (2008:Rs.18.275 million). (Rupees)
+ 2008
+ Note 2009 (Restated)
+15 OTHER RECEIVABLES
+
+ Considered good:
+ Accrued dividend income - 5,183,190
+ Mark-up accrued on bank deposits 68,400 -
+ Due from related parties
+ - Mark-up accrued on bank deposits - 7,551,749
+ - Receivable from SWDL 15.1 178,612 -
+ Other 1,699,000 1,300,000
+ 1,946,012 14,034,939
+
+15.1 This represents payment made in respect of expenditures incurred for attending board meetings of the
+ Sweetwater Dairies Pakistan (Private) Limited, an associated company, by the Company's nominee directors.
+ Expenditures shall be reimbursed upon commencement of commercial operations by the associated company.
+ (Rupees)
+ 2008
+ Note 2009 (Restated)
+16. SHORT TERM INVESTMENTS
+
+ At fair value through profit or
+ loss - held for trading 16.1
+ Investments in quoted equity securities 2,303,099,026 5,095,491,709
+ Investments in open-end mutual funds - 36,690,801
+ Investments in closed-end mutual funds 241,277,749 594,076,528
+ Investments in quoted term finance certificates - 48,065,118
+ 2,544,376,775 5,774,324,156
+
+16.1 Fair value of these investments is determined using quoted market prices and redemption / repurchase prices
+ prevailing at the balance sheet date. Short term investments include equity securities pledged with various
+ banking companies against short term running finance facilities having a market value of Rs.2,395.50 million
+ (2008: Rs.2,206 million).
+ (Rupees)
+ 2008
+ Note 2009 (Restated)
+16.2 Reconciliation of gain/(loss) on remeasurement of
+ investments at fair value through profit or loss -
+ held for trading
+
+ Cost of investment 5,100,722,491 5,605,619,573
+ Unrealised gain / (loss):
+ Balance as at 1 July 168,704,583 998,712,378
+ Unrealised loss for the year (2,725,050,299) (830,007,795)
+ Balance as at 30 June (2,556,345,716) 168,704,583
+ 2,544,376,775 5,774,324,156
+
+
+
+
+ Arif Habib Securities Limited
+----
+76 Notes to the Financial Statements
+
+
+
+
+ (Rupees)
+ 2008
+ Note 2009 (Restated)
+ 23. OTHER INCOME
+
+ Income from financial assets:
+ Related parties:
+ Mark up on bank deposit - AHBL - 17,399,879
+ Mark-up on loans and advances 74,575,593 1,273,540
+
+ Others
+ Mark up on bank deposits 9,010,441 15,853
+ Exchange gain on foreign currency bank balances 584,114 667,735
+ Others 15,000 24,000
+ 84,185,148 19,381,007
+
+ 24. FINANCE COST
+
+ Mark up on short term borrowings 24.1 455,525,966 70,816,351
+ Bank charges 588,751 595,710
+
+ 456,114,717 71,412,061
+
+ 24.1 This includes markup on short term borrowing from Arif Habib Bank Limited and Mr.Arif Habib, the CEO
+ amounting to Rs.1.416 million (2008: Rs.2.028 million) and Rs.82.050 million respectively.
+ (Rupees)
+ 2008
+ Note 2009 (Restated)
+ 25. TAXATION
+
+ For the year
+ - Current - 51,140,420
+ - Deferred 640,056,571 1,487,491,489
+ Prior year (5,715,522) 4,772,878
+ 634,341,049 1,543,404,787
+
+ 25.1 During the year, no current tax provision has been made due to tax loss. The tax assessments of the Company
+ have been finalised upto and including tax year 2008.
+
+ 25.2 Tax charge reconciliation
+ Reconciliation between the average effective tax rate and the applicable tax rate is as follows:
+ (Rupees)
+ 2008
+ Note 2009 (Restated)
+ (Loss) / profit before tax (2,134,586,688) 9,514,226,144
+
+ % %
+ Applicable tax rate - 35.00
+ Prior year income
+ Tax effect of amounts that are
+ deductible for tax purpose - (14.48)
+ Tax effect of amounts taxed at lower rates - (4.72)
+ Tax effect of rebates and tax credit - (0.12)
+
+ Average effective tax rate charged on income - 15.68
+
+ No current tax provision has been made by the Company due to tax loss incurred for the year. In view of loss,
+ tax reconciliation has not been presented for current year.
+
+
+
+
+ Annual Report 2009
+----
+80 Notes to the Financial Statements
+
+
+
+
+ On the balance sheet date, Company has cash and bank balance and unutilized credit lines of Rs.18.660
+ million (2008: Rs.23.284 million) and Rs. 3,197.484 million (2008: Rs. 3,258.303 million) as mentioned in note
+ 17 and 8.
+
+ The following are the contractual maturities of financial liabilities, including estimated interest payments:
+ 2009
+ Carrying Contractual Upto one year More than one
+ amount cash flows year
+ Financial liabilities
+ Trade and other payables 110,154,289 110,154,289 110,154,289 -
+ Short term borrowings 2,632,515,667 2,723,305,867 2,723,305,867 -
+
+ Rupees 2,742,669,956 2,833,460,156 2,833,460,156 -
+
+ 2008
+ Carrying Contractual Upto one year More than one
+ amount cash flows year
+ Financial liabilities
+ Trade and other payables 322,382,745 322,382,745 322,382,745 -
+ Short term borrowings 1,541,696,789 1,543,953,140 1,543,953,140 -
+ Rupees 1,864,079,534 1,866,335,885 1,866,335,885 -
+
+ Contractual cash flows include interest related cash flows upto the year end. The future interest related
+ cash flows depends on the extent of utilisation of running finance facilities and the interest rates applicable
+ at that time.
+
+ 30.3 Market risk
+
+ Market risk means that the fair value or future cash flows of a financial instrument will fluctuate because
+ of changes in market prices such as foreign exchange rates, interest rates and equity prices. The objective
+ is to manage and control market risk exposures within acceptable parameters, while optimising the return.
+ Market risk comprises of three types of risk: foreign exchange or currency risk, interest/mark up rate risk
+ and price risk. The market risks associated with the Company's business activities are discussed as under:
+
+ a) Foreign exchange risk management
+
+ Foreign currency risk arises mainly where receivables and payables exist due to transactions in foreign
+ currencies. Currently, the Company's foreign exchange risk exposure is restricted to long term equity
+ investments and bank balances in foreign currency. As such the Company does not regularly deal in foreign
+ currency transactions except for utilizing equity investment opportunities as and when it arises and maintenance
+ of foreign currency bank accounts which currently are denominated in US Dollars and UAE Dirhams. The
+ management believes that the Company's exposure emanating from any fluctuations in the foreign currencies
+ does not require to be hedged.
+
+ Financial assets and liabilities exposed to foreign exchange rate risk amounts to Rs.76.896 million (2008:
+ Rs.76.312 million) and Rs.NIL (2008: Rs.NIL) respectively, at the year end.
+
+ Sensitivity analysis
+
+ For the purpose of foreign exchange risk sensitivity analysis, it is observed that in the financial year the local
+ currency has weakened against US Dollars and UAE Dirham by approximately 16.10% and 16.04% respectively.
+ Subsequent to the balance sheet date and till the authorization of these financial statements a further decline
+ of 1.62% and 1.55% respectively, have been observed. During the year, the above decline has resulted in a
+ gain on foreign currency translation of Rs.0.584 million that is recognised in profit and loss account, therefore
+ the Company is not significantly exposed to foreign currency risk. Further, there are no commitments
+ or outstanding derivative contracts in foreign currency at the balance sheet date.
+
+
+
+
+ Annual Report 2009
+----
+84 Notes to the Financial Statements
+
+
+
+
+ 32. TRANSACTIONS WITH RELATED PARTIES
+
+ Related parties comprise of group companies (subsidiaries and associates), directors and their close family
+ members, major shareholders of the Company, key management personnel and staff provident fund.
+ Transactions with related parties are on arm's length. Remuneration and benefits to executives of the Company
+ are in accordance with the terms of the employment while contribution to the provident fund is in accordance
+ with staff service rules. Remuneration of chief executive, directors and executives is disclosed in note 27
+ to the financial statements. Transactions with related parties during the year other than those disclosed
+ elsewhere in the financial statements are given below:
+
+ (Rupees)
+
+ 2009 2008
+ Transaction with subsidiaries
+
+
+ - Services availed 7,905,585 26,403,000
+ - Mark up on short term running finance facility 1,416,644 2,028,000
+ - Mark up on bank deposit 5,179,525 17,399,879
+ - Dividend income 90,133,683 210,840,000
+ - Subscription of right shares - 3,157,715,000
+ - Initial/fresh equity investments 52,547,580 45,697,165
+ - Transfer of vehicle at book value 1,808,678 -
+
+
+ Transaction with associates
+
+
+ - Initial/fresh equity investment 189,115,129 448,000,570
+ - Subscription of right shares 226,849,285 -
+ - Payment for capital work in progress 43,750,472 24,000,000
+ - Loan advanced and repaid 400,000,000 -
+ - Mark-up on loans and advances 74,575,593 1,273,540
+
+
+ Transaction with other related parties
+
+
+ - Payment to employees' provident fund 430,000 53,906
+ - Purchase of shares - 773,998,820
+ - Sale of shares - 762,874,970
+ - Mark up on loan from CEO 82,050,173 -
+ - Sale of shares 1,800,413 -
+
+
+
+
+ Annual Report 2009
+----
+90 Consolidated Balance Sheet
+
+
+
+
+ Consolidated Balance Sheet
+ As at 30 June 2009
+
+
+ (Rupees)
+
+ Note 2009 2008
+
+ EQUITY AND LIABILITIES
+
+ Share capital and reserves
+
+ Authorised share capital 4.1 10,000,000,000 3,000,000,000
+
+ Issued, subscribed and paid up share capital 4.2 3,750,000,000 3,000,000,000
+ Reserves 5 9,480,434,178 14,615,043,615
+ 13,230,434,178 17,615,043,615
+
+ Minority interest 2,548,947,229 1,814,826,835
+ 15,779,381,407 19,429,870,450
+
+ Non-current liabilities
+ Long term loans 6 682,607,990 188,500,000
+ Liabilities against assets subject to finance lease 7 - 372,223
+ Deferred taxation 8 5,091,888 301,370,088
+
+ Current liabilities
+ Trade and other payables 9 696,680,952 16,602,917,096
+ Interest/Mark-up accrued 10 194,568,479 122,811,570
+ Short term borrowings 11 3,908,551,248 4,663,588,693
+ Current portion of:
+ - Long term loans 6 53,250,000 25,050,000
+ Provision for taxation 1,987,139 192,450,252
+ Liabilities classified as held for sale 12 26,956,786,000 -
+ 31,811,823,818 21,606,817,611
+
+
+
+
+ 48,278,905,103 41,526,930,372
+
+ Contingencies and commitments 13
+
+
+
+
+ Annual Report 2009
+----
+110 Notes to the Consolidated Financial Statements
+
+
+
+ (Rupees)
+
+ Note 2009 2008
+ 6. LONG TERM LOANS
+
+ From banking companies - secured
+ Allied Bank Limited - DF I 6.1 73,500,000 98,000,000
+ Allied Bank Limited - DF II 6.2 115,000,000 115,000,000
+ 188,500,000 213,000,000
+ Less: current portion of long term loan (53,250,000) (24,500,000)
+ 135,250,000 188,500,000
+ From related parties - unsecured 547,357,990 550,000
+ Less: current portion of long term loan - (550,000)
+ 547,357,990 -
+ 682,607,990 188,500,000
+
+ 6.1 This represents long term financing facility which is subject to mark-up at the rate of 6 months KIBOR
+ plus 1.5% per annum (2008: 6 months KIBOR plus 1.5% per annum). The principal amount of the loan is
+ repayable in half yearly installments. Mark-up is payable on half yearly basis. The loan is secured against
+ pledge of units/certificates of various mutual funds and equity securities held and owned by the Group
+ Companies. The agreement contains a clause that in case of a default in payment of any installment,
+ the bank reserves the right to demand immediate payment of outstanding balance or sell the pledged
+ securities.
+
+ 6.2 This represents long term financing facility which is subject to mark-up at the rate of 6 months KIBOR
+ plus 1.75% per annum (2008: 6 months KIBOR plus 1.75% per annum). The principal amount of the loan
+ is repayable in half yearly installments commencing from December 2009. Mark-up is payable on half
+ yearly basis. The loan is secured against pledge over units/certificates of various mutual fund and equity
+ securities of held and owned by the Group Companies. The agreement contains a clause that in case of
+ a default in payment of any installment, the bank reserves the right to demand immediate payment of
+ outstanding balance or sell the pledged securities.
+
+ 7. LIABILITIES AGAINST ASSETS SUBJECT TO FINANCE LEASE
+
+ This represent vehicle acquired under finance lease from a leasing company by AHL, which has been
+ transferred during the year on net book value to Arif Habib Securities Limited, the Parent Company.
+ (Rupees)
+
+ Note 2009 2008
+ 8. DEFERRED TAXATION
+
+ Deferred tax assets / (liabilities) arising in respect of
+ Deductible temporary differences
+ Accelerated tax depreciation / amortization in respect of:
+ - Liability against assets subject to finance lease - (547,684)
+ - Tax losses (15,243,552) -
+ - Loss on sale of unquoted securities (1,853,390) -
+ - Deficit on treasury bills - (793,000)
+ (17,096,942) (1,340,684)
+ Taxable temporary differences
+ Accelerated tax depreciation / amortization
+ in respect of:
+ - Property and equipment 21,040,705 6,488,718
+ - Specie distribution - 295,312,500
+ - Intangible assets 1,148,125 164,804
+ - Assets subject to finance lease - 744,750
+ 22,188,830 302,710,772
+
+ 5,091,888 301,370,088
+
+
+
+
+ Annual Report 2009
+----
+Notes to the Consolidated Financial Statements 133
+
+
+
+
+38. CAPITAL MANAGEMENT
+
+ The Group companies' policy is to maintain a strong capital base so as to maintain investor, creditor and
+ market confidence, sustain future development of the business, safeguard the Group companies' ability to
+ continue as a going concern in order to provide returns for shareholders and benefit for other stakeholders
+ and to maintain an optimal capital structure to reduce the cost of capital. The Board of Directors monitors
+ the return on capital, which the Group companies define as net profit after taxation divided by total
+ shareholders' equity. The Board of Directors also monitors the level of dividend to ordinary shareholders.
+ There were no changes in Group companies' approach to capital management during the year.
+
+39. TRANSACTIONS WITH RELATED PARTIES
+
+ Related parties comprise of group companies, directors and their close family members, major shareholders
+ of the Company, key management personnel and staff provident fund. Transactions with related parties are
+ on arm's length. Remuneration and benefits to executives of the Company are in accordance with the terms
+ of the employment while contribution to the provident fund is in accordance with staff service rules.
+ Remuneration of chief executive, directors and executives is disclosed in note 34 to the financial statements.
+
+ Transactions with related parties during the year other than those disclosed elsewhere in the financial
+ statements are given below:
+ (Rupees)
+
+ 2009 2008
+ Transactions with associates
+ - Initial/fresh equity investments 189,115,129 468,740,570
+ - Payment for capital work in progress 128,382,752 106,000,000
+ - Loan advanced and repaid 400,000,000 -
+ - Services availed 13,719,621 -
+ - Key management personnel 7,962,851 36,999,581
+ - Technical assistance fee 350,552 16,527,728
+
+ Transaction with other related parties
+ - Payment to employees' provident fund 9,958,009 13,933,000
+ - Purchase of shares from related party - 773,998,820
+ - Sale of shares from related party 1,800,413 762,874,970
+ - Memon Health & Education Foundation - 15,000,000
+ - Fatmid Foundation - 40,000
+ - Sale of property and equipment to employees 4,707,942 398,748
+ - Payment of rent 1,741,520 -
+ - Brokerage charged to others 13,554,877 -
+ - Building expenses shared with Arif Habib
+ REIT Management Ltd 209,703 -
+ - Mark up on employee loan 726,399 -
+ - Transfer of right to receive the amount of
+ investment and mark up there on to RECPL 85,017,070 -
+ - Dividend to CEO and Mr. Arif Habib 11,188,206 25,349,910
+
+
+
+
+ Arif Habib Securities Limited
+----
+134 Notes to the Consolidated Financial Statements
+
+
+
+
+ 40. SEGMENT INFORMATION
+
+ For management purposes the Group is organized into following major business segments:
+
+ Capital market operations Principaly engaged in trading of equity securities and maintaining
+ strategic and trading portfolios.
+
+ Banking Principally engaged in providing investment and commercial
+ banking services.
+
+ Investment advisory / Principally providing investment advisory and asset management
+ assets manager services to different mutual funds and unit trusts.
+
+ Brokerage and others Other operations of the Group Comprise of Brokerage, underwriting,
+ corporate consultancy, research and corporate finance services.
+
+ 2009
+ Investment Less
+ Capital Market Banking Brokerage Continuing
+ advisory / assets Consolidated banking
+ Operations (discontinued) and others operations
+ manager (discontinued)
+ Revenues
+
+ Operating revenue 233,286,220 3,319,853,000 311,066,975 202,078,958 4,066,285,153 3,319,853,000 746,432,153
+ (Loss) / gain on sale of securities-net (795,809,727) 29,468,000 (31,523,690) 247,014,480 (550,850,937) 29,468,000 (580,318,937)
+ (Loss) / gain on remeasurement
+ of investments-net (2,725,050,299) (45,940,000) - 132,681,459 (2,638,308,840) (45,940,000) (2,592,368,840)
+ (3,287,573,806) 3,303,381,000 279,543,285 581,774,897 877,125,376 3,303,381,000 (2,426,255,624)
+ Operating, administrative
+ and other expenses (74,120,117) (2,271,334,000) (565,203,465) (381,805,809) (3,292,463,391) (2,271,334,000) (1,021,129,391)
+ Operating (loss) / profit (3,361,693,923) 1,032,047,000 (285,660,180) 199,969,088 (2,415,338,015) 1,032,047,000 (3,447,385,015)
+
+ Other income 82,520,028 5,289,000 11,370,021 200,990,224 300,169,273 5,289,000 294,880,273
+ (3,279,173,895) 1,037,336,000 (274,290,159) 400,959,312 (2,115,168,742) 1,037,336,000 (3,152,504,742)
+
+ Finance cost (456,114,717) (2,363,690,000) (70,163,603) (235,097,779) (3,125,066,099) (2,363,690,000) (761,376,099)
+ (3,735,288,612) (1,326,354,000) (344,453,762) 165,861,533 (5,240,234,841) (1,326,354,000) (3,913,880,841)
+
+ Share of profit from associates 1,849,504,639 - - - 1,849,504,639 - 1,849,504,639
+ Segment results (1,885,783,973) (1,326,354,000) (344,453,762) 165,861,533 (3,390,730,202) (1,326,354,000) (2,064,376,202)
+
+ Unallocated expenditures - - - - - - -
+ (Loss) / profit before tax (1,885,783,973) (1,326,354,000) (344,453,762) 165,861,533 (3,390,730,202) (1,326,354,000) (2,064,376,202)
+ Taxation (7,837,239) 354,085,000 21,341,422 (14,320,730) 353,268,453 354,085,000 (816,547)
+ (Loss) / profit after tax (1,893,621,212) (972,269,000) (323,112,340) 151,540,803 (3,037,461,749) (972,269,000) (2,065,192,749)
+ Loss on remeasurement of disposal
+ group classified as held for sale - (511,745,202) - - (511,745,202) (511,745,202) -
+
+ Total Rupees (1,893,621,212) (1,484,014,202) (323,112,340) 151,540,803 (3,549,206,951) (1,484,014,202) (2,065,192,749)
+
+ Attributable to:
+ Equity holders of Arif Habib
+ Securities Limited (1,893,621,212) (1,089,340,763) (203,990,188) 36,799,828 (3,150,152,335) (1,089,340,763) (2,060,811,572)
+ Minority Interest - (394,673,439) (119,122,152) 114,740,975 (399,054,617) (394,673,439) (4,381,177)
+ Rupees (1,893,621,212) (1,484,014,202) (323,112,340) 151,540,803 (3,549,206,951) (1,484,014,202) (2,065,192,749)
+
+
+
+
+ 2009
+ Investment
+ Capital Market Banking Brokerage
+ advisory / assets Consolidated
+ Operations (discontinued) and others
+ manager
+ Other information
+ Segment assets 4,646,144,988 31,807,092,798 772,597,643 3,752,236,244 40,978,071,673
+ Investment in equity method associates 7,300,833,430 - - - 7,300,833,430
+ Unallocated corporate assets - - - - -
+ Consolidated total assets Rupees 11,946,978,418 31,807,092,798 772,597,643 3,752,236,244 48,278,905,103
+
+ Segment Liabilities 2,847,012,916 26,956,786,000 432,419,724 2,263,305,056 32,499,523,696
+ Unallocated corporate liabilities - - - - -
+ Consolidated total liabilities Rupees 2,847,012,916 26,956,786,000 432,419,724 2,263,305,056 32,499,523,696
+
+ Capital expenditure Rupees 45,600,901 181,111,000 10,876,376 155,728,223 393,316,500
+ Depreciation Rupees 1,742,851 37,650,000 9,620,110 9,329,827 58,342,788
+ Non-cash expenses other
+ than depreciation Rupees - - - - -
+
+
+
+
+ Annual Report 2009
+----
+Notes to the Consolidated Financial Statements 135
+
+
+
+
+40.1 Geographical Segment Analysis
+ (Loss)/profit Total assets Contingencies
+ Net assets
+ before tax employed & Commitments
+
+ Pakistan (3,897,282,819) 48,067,371,182 15,701,308,810 1,550,000
+ Colombo, Srilanka (158,401) 78,947,613 53,494,841 -
+ Dubai, UAE (5,034,184) 132,586,308 24,577,756 -
+
+ Rupees (3,902,475,404) 48,278,905,103 15,779,381,407 1,550,000
+
+
+41. DATE OF AUTHORIZATION FOR ISSUE
+
+ These financial statements have been authorized for issue on 24 August 2009 by the Board of
+ Directors of the Company.
+
+41.1. Event after the balance sheet date
+
+ The Board of Directors of the Parent Company in their adjourned meeting held on 5 August 2009
+ approved the sale of entire shareholding (249,995 shares) of Real Estate Modaraba Management
+ Company Limited to chairman and chief executive, Mr. Arif Habib.
+
+42. GENERAL
+
+ Corresponding figures have been re-arranged and / or re-classified, wherever necessary, for the
+ purposes of comparison and better presentation. The comparative profit and loss account and
+ cash flow statement have been represented as if the subsidiary discontinued this year has been
+ discontinued from the start of the corresponding year. Other major changes made during the
+ year are as follows:
+
+ Amount (Rupees)
+ Re-classified from Re-classified to Note From To Reason
+
+ Balance sheet
+
+ Short term investment Loans and advances 23 814,125,000 814,125,000 Better presentation
+
+
+
+
+ CHAIRMAN & C.E.O DIRECTOR
+
+
+
+
+ Arif Habib Securities Limited
+----
+Pattern of Shareholding 139
+
+
+
+
+Categories of shareholders as at 30 June 2009
+
+
+
+ Categories of shareholder No. Shares held Percentage
+ (%)
+
+ Directors, Chief Executive & their
+ Spouses and Minor Children 9 263,194,870 70.19
+
+ Mr. Arif Habib, Chief Executive - 206,250,247 55.00
+
+ Mr. Muhammad Kashif A. Habib,
+ Director - 29,166 -
+
+ Mr. Asadullah Khawaja, Director - 832 -
+
+ Mr. Sirajuddin Cassim, Director - 83,332 0.02
+
+ Mr. Nasim Beg, Director - 568,248 0.15
+
+ Mr. Syed Ajaz Ahmed Zaidi, Director - 832 -
+
+ Mr. Muhammad Khubaib, Director - 125 -
+
+ Mr. Muhammad Akmal Jameel,
+ Director - 12,213 -
+
+ Mrs. Zetun Arif,
+ W/o. Arif Habib - 56,250,000 15.00
+
+ Banks, Development Financial
+ Institutions & Non Banking
+ Financial Institutions 38 11,219,823 2.99
+
+ Insurance Companies 10 2,080,866 0.55
+
+ Modarabas and Mutual Funds 32 8,625,778 2.30
+
+ Other Joint Stock Companies & Funds 212 17,042,517 4.54
+
+ Foreign Investors 18 11,377,325 3.03
+
+ Individuals - Local 12,126 61,458,695 16.39
+
+ Total 12,445 375,000,000 100.00
+
+ Shareholders holding 10% or more voting
+ interest 2 262,500,247 70.00
+
+
+
+
+ Arif Habib Securities Limited
+----
+140 Pattern of Shareholding
+
+
+
+
+ Calender of Major Events
+
+ · The Company follows the period of July 1 to June 30 as the Financial Year.
+
+
+ For the Financial Year ending on June 30, 2010, Financial Results will be announced as per the
+ following tentative schedule:
+
+
+ 1st quarter ending September 30, 2009 Last week of October, 2009
+ 2nd quarter ending December 31, 2009 Last week of January, 2010
+ 3rd quarter ending March 31, 2010 Last week of April, 2010
+ Year ending June 30, 2010 Last week of July, 2010
+
+
+
+ · The Fifteenth Annual General Meeting of the Shareholders of Arif Habib Securities Limited ("the
+ Company") will be held on Saturday, September 26, 2009 at 10:30 a.m at the Beach Luxury Hotel,
+ Moulvi Tamizuddin Khan Road Karachi.
+
+
+ · The inauguration of new Corporate Office of the Company situated at Arif Habib Centre,
+ 23, M.T. Khan Road, Karachi, shall be held on 14th August 2009.
+
+
+
+
+ Annual Report 2009

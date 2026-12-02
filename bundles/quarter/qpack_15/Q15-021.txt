@@ -1,0 +1,41 @@
+Label: Q15-021
+
+FILE r.pdf pages=429 ocr=False consolidated_statements=True
+===== PLC page 289 =====
+Consolidated Statement of
+Profit or Loss
+For the year ended June 30, 2026
+		 Note   2026   2025
+			   (PKR in ‘000’)
+Gross Revenue   29.1   645,928,328   563,634,453
+Less: Sales tax and federal excise duty		   108,649,503   94,691,953
+		 Rebates and incentives		   20,920,014   14,882,534
+				   129,569,517   109,574,487
+Net revenue		   516,358,811   454,059,966
+Cost of sales   29.2   (385,053,784)   (326,892,051)
+Gross Profit		   131,305,027   127,167,915
+Distribution costs   31   (16,941,060)   (17,254,021)
+Administrative expenses   32   (8,583,980)   (7,559,413)
+Finance costs   33   (18,942,526)   (25,498,349)
+Other expenses   34   (8,006,359)   (4,728,985)
+Gain on bargain purchase		   –   292,555
+Other income   35   20,972,833   15,890,653
+				   99,803,935   88,310,355
+Share of profit – joint ventures and associates 8.10   16,753,167   17,779,995
+Profit before taxation and levy		   116,557,102   106,090,350
+Levy   36   (366,859)   (343,784)
+Profit before taxation		   116,190,243   105,746,566
+Taxation   36   (19,734,002)   (21,248,189)
+Profit after taxation		   96,456,241   84,498,377
+Attributable to:
+  Owners of the Holding Company		   89,042,169   76,956,147
+  Non–controlling interest		   7,414,072   7,542,230
+				   96,456,241   84,498,377
+				   (PKR)
+Earnings per share – basic and diluted   37   60.78   52.53
+The annexed notes from 1 to 49 form an integral part of these consolidated financial statements.
+ Muhammad Sohail Tabba   Muhammad Ali Tabba   Atif Kaludi
+   Chairman / Director   Chief Executive Officer   Chief Financial Officer
+   Unmoved by Uncertainty.
+   Focused on Growth.   287
+

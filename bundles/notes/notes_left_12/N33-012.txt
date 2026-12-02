@@ -1,0 +1,840 @@
+Label: N33-012
+Company: Exide Pakistan Limited
+Report year (YEAR): 2025
+
+Contents CONSOLIDATED FINANCIAL STATEMENTS
+
+Vision and Mission Statement 03 Auditors’ Report to the Members 79
+
+
+Corporate Profile 05 Statement of Financial Position 82
+
+
+Notice of Annual General Meeting 07 Statement of Profit or Loss and
+
+
+Chairman’s Review 11 Other Comprehensive Income 83
+
+
+Directors’ Report 15 Statement of Changes in Equity 84
+
+
+Gender Pay Gap Statement 24 Cash Flow Statement 85
+
+
+Statement of Compliance with the Notes to the Accounts 86
+
+
+Code of Corporate Governance 25 Pattern of Shareholding 121
+
+
+Performance Highlights 29 Categories of Shareholders 122
+
+ Form of Proxy 124
+
+
+UNCONSOLIDATED FINANCIAL STATEMENTS
+
+Review Report to The Members 32
+
+Auditors’ Report to The Members 33
+
+Statement of Financial Position 38
+
+Statement of Profit or Loss and
+
+Other Comprehensive Income 39
+
+Statement of Changes in Equity 40
+
+Cash Flow Statement 41
+
+Notes to the Accounts 42
+----
+UNCONSOLIDATED STATEMENT OF FINANCIAL POSITION
+AS AT MARCH 31, 2025
+ 2025 2024
+ Note ---------------- (Rupees '000) ----------------
+ASSETS
+Non-current assets
+
+Property, plant and equipment 6 2,188,932 2,077,736
+Intangible asset 7 4,252 -
+Long-term investment 8 - -
+Long-term loans 9 2,285 1,882
+Long-term deposits 10 40,735 40,727
+ 2,236,204 2,120,345
+Current assets
+Stores and spares 11 286,832 269,214
+Stock-in-trade 12 7,117,129 5,821,262
+Trade debts 13 4,107,004 4,401,936
+Loans and advances 14 122,365 94,360
+Trade deposits, prepayments and other receivables 15 25,618 273,570
+Advance tax 1,242,765 376,602
+Sales tax refundable - 119,940
+Cash and bank balances 16 1,155,572 603,177
+ 14,057,285 11,960,061
+ 16,293,489 14,080,406
+EQUITY AND LIABILITIES
+SHARE CAPITAL AND RESERVES
+Authorised share capital
+18,000,000 (2024: 18,000,000) ordinary shares of Rs. 10 each 180,000 180,000
+
+Issued, subscribed and paid-up share capital 17 77,686 77,686
+Capital reserves
+General capital reserve 259 259
+Reserve arising on amalgamation - net 25,823 25,823
+Revaluation surplus on property, plant and equipment - net of tax 18 1,520,781 1,542,562
+ 1,546,863 1,568,644
+Revenue reserves
+General Revenue reserves 3,329,991 3,329,991
+Unappropriated profit 1,868,696 1,304,332
+ 5,198,687 4,634,323
+ 6,823,236 6,280,653
+LIABILITIES
+
+Non-current liabilities
+
+Long term loan 19 160,898 162,239
+Deferred taxation - net 20 - -
+ 160,898 162,239
+Current liabilities
+
+Trade and other payables 21 3,543,591 4,456,959
+Unclaimed dividend 6,332 6,412
+Accrued profit / mark-up 22 196,342 233,194
+Loan from director 23 225,000 240,000
+Short-term borrowings 24 5,307,810 2,677,515
+Current portion of long term loan 19 30,280 23,434
+ 9,309,355 7,637,514
+TOTAL LIABILITIES 9,470,253 7,799,753
+TOTAL EQUITY AND LIABILITIES 16,293,489 14,080,406
+
+CONTINGENCIES AND COMMITMENTS 25
+
+The annexed notes 1 to 49 form an integral part of these unconsolidated financial statements.
+
+
+
+
+ Arif Hashwani Arshad Shehzada S. Haider Mehdi
+ Chairman
+
+ Annual Report 2025 38
+----
+The above changes have been accounted for in these financial statements as per the requirements of IAS 8 ‘Accounting
+ Policies, Changes in Accounting Estimates and Errors’. The adoption of this policy did not result in re-statement of
+ financial statements since the application of this guide did not result any material differences. Reclassifications are
+ presented as below:
+
+ Current Previous
+ Classification Classification
+ -------- (Rupees in '000) --------
+ Effect on statement of financial position:
+
+ As at March 31, 2024
+
+ Taxation-net - 376,602
+ Advance tax 376,602 -
+ 376,602 376,602
+
+ Effect on statement of profit or loss and other comprehensive income:
+
+ For the year ended March 31, 2024
+
+ Taxation:
+ - Current year 883,337 883,510
+ - Prior year 12,949 12,949
+ - Deferred tax 3,615 3,615
+ 899,901 900,074
+
+ Final taxes:
+ - export sales 173 -
+ 173 -
+
+4. CRITICAL ACCOUNTING ESTIMATES AND JUDGEMENTS
+
+ The preparation of the unconsolidated financial statements in conformity with the accounting and reporting standards
+ requires the use of certain critical accounting estimates. It also requires the management to exercise its judgement in the
+ process of applying the Company's accounting policies. Estimates and judgements are continually evaluated and are
+ based on historical experience, including expectations of future events that are believed to be reasonable under the
+ circumstances. The areas where various assumptions and estimates are significant to the Company's unconsolidated
+ financial statements or where judgment was exercised in application of accounting policies are as follows:
+
+
+ i) Estimation of useful lives and depreciation rates of property, plant and equipment (notes 6.1.1 and 6);
+ ii) Revaluation of property, plant and equipment (notes 6.1.1 & 18);
+ iii) Estimation of allowance against expected credit losses (notes 5.4.2, 5.7 and 13);
+ iv) Provision against slow moving and obsolete stock-in-trade (notes 5.6 and 12.2);
+ v) Provision against battery warranty claims (notes 5.11 and 21.4);
+ vi) Estimation of liability in respect of staff retirement benefits (notes 5.13 and 35);
+ vii) Provision for taxation (notes 5.15 and 33); and
+ viii) Contingencies and commitments (note 25).
+
+5. MATERIAL ACCOUNTING POLICY INFORMATION
+
+ The Material accounting polices applied in the preparation of these unconsolidated financial statements are set out
+ below. These polices have been consistently applied to all the years presented.
+
+5.1 Property, plant and equipment
+
+5.1.1 Operating assets
+
+ Leasehold land and buildings on leasehold land are stated at revalued amounts less accumulated depreciation and
+ accumulated impairment losses (if any). Plant and machinery, furniture and fixtures, office equipment and appliances,
+ vehicles and leasehold vehicles are stated at cost less accumulated depreciation and accumulated impairment losses (if
+ any).
+
+
+
+
+ Annual Report 2025 44
+----
+8. LONG-TERM INVESTMENT 2025 2024
+ Note --------- (Rupees '000) ---------
+ Investment in related party - at cost
+
+ Subsidiary company - unquoted
+
+ 22,350 (2024: 22,350) ordinary shares of Rs. 10 each held in
+ Chloride Pakistan (Private) Limited, a private limited company
+ incorporated in Pakistan
+ - at cost (wholly owned) 224 224
+ -provision 8.1 (224) (224)
+ - -
+
+
+8.1 Chloride Pakistan (Private) Limited (CPL) has not yet commenced production. The company has created full provision
+ against investment.
+
+ 2025 2024
+ Note --------- (Rupees '000) ---------
+9. LONG-TERM LOANS
+
+ Considered good - unsecured
+
+ Due from:
+ Executives 9.1, 9.2 3,451 2,434
+ Employees 9.1 1,173 1,303
+ 4,624 3,737
+
+ Less: current portion of long-term loan 14 (2,339) (1,855)
+
+ 2,285 1,882
+
+
+9.1 Loans to executives and employees are provided for the purchase of motor vehicles and other general purposes in
+ accordance with the terms of their employment. These loans are interest free and repayable over varying periods upto a
+ maximum period of five years. These are not discounted to present value as the impact is immaterial in the overall
+ context of the financial statements.
+
+ 2025 2024
+ Note --------- (Rupees '000) ---------
+9.2 Reconciliation of carrying amount of loans due from executives
+
+ Opening balance 2,434 1,064
+ Disbursements during the year 2,460 2,760
+ Repayments during the year (1,443) (1,390)
+
+ Closing balance 3,451 2,434
+
+
+10. LONG-TERM DEPOSITS
+
+ Utilities 25,343 25,142
+ Others 15,392 15,585
+
+ 40,735 40,727
+
+
+
+
+ Annual Report 2025 54
+----
+2025 2024
+ Note --------------(Rupees '000)--------------
+22. ACCRUED PROFIT / MARK-UP
+
+ Profit accrued on:
+ Running Musharakah 33,705 33,210
+ Tijarah 57,774 73,719
+ Istisna 62,289 56,635
+ 153,768 163,564
+ Markup accrued on:
+ Running finance 38,922 54,353
+ Long term finance 1,143 1,421
+ Loan from director 2,509 13,856
+ 42,574 69,630
+
+ 196,342 233,194
+
+23. LOAN FROM DIRECTOR
+
+ Loan from director - unsecured 23.1 & 23.2 225,000 240,000
+
+23.1 Loan from director is unsecured, it is subject to markup at the rate of Kibor+1% and is payable on demand.It is obtained
+ for the purpose of meeting working capital requirements.
+
+23.2 Movement of loan from director
+
+
+ As at As at
+ Receipts Repayment
+ April 1, March 31,
+ --------------------------------- (Rupees '000) ---------------------------------
+
+
+ Loan from director 2025 240,000 - (15,000) 225,000
+
+
+ 2024 250,000 - (10,000) 240,000
+
+ 2025 2024
+ Note --------------(Rupees '000)--------------
+24. SHORT-TERM BORROWINGS
+
+ From banking companies - secured 24.1
+
+ Running Musharakah 600,000 400,000
+ Tijarah 999,469 1,299,987
+ Istisna 1,499,890 934,426
+ 3,099,359 2,634,413
+
+ Running finance 2,208,451 43,102
+
+ 5,307,810 2,677,515
+
+24.1 These facilities, representing Running Musharakah, Istisna, Tijarah and Running Finance facilities, are available from
+ certain commercial banks up to Rs. 6,300 million (2024: Rs. 4,613 million) and carry profit / mark-up rates ranging from
+ 11.29% to 22.37% (2024: 21.64% to 24.34%) per annum. At March 31, 2025, unutilised facilities available to the
+ Company aggregated to Rs. 992.190 million (2024: Rs. 1,935.49 million). These facilities are secured by way of pari
+ passu and joint hypothecation charge over the Company's present and future stock-in-trade and trade debts.
+
+25. CONTINGENCIES AND COMMITMENTS
+
+25.1 Contingencies
+
+25.1.1 Company received show cause No. DCIR/Unit-2/Audit-I/LTO/KHI/Exide/2016/17 dated July 21, 2022 and DCIR/Unit-
+ 4/Audit-I/LTO/KHI/Exide/2016-17 dated November 23, 2022 under section 11(2) of the Sales Tax Act, 1990 for the tax
+ period April 2016 to March 2017. In response, the company, through its advisor, filed a petition in the High Court of
+ Sindh. The case is pending adjudication and the Company's legal counsel is confident that the same will be decided in
+ favour of the Company.
+
+
+
+
+ Annual Report 2025 60
+----
+25.1.2 Company received show cause No. DCIR/Unit-4/Inadmissible Input/Enf.-I/LTO/2022/909 dated March 24, 2022 under
+ section 11(2) of the Sales Tax Act, 1990 for the tax period July 2020 to November 2021 which stated that the company
+ claimed excess input tax of Rs. 1,1129,927,115. In response, the company, through its advisor, filed a petition in the
+ High Court of Sindh. The case is pending adjudication and the Company's legal counsel is confident that the same will
+ be decided in favour of the Company.
+
+ 25.1.3 On April 12, 2021, a notice was received from tax authorities which entailed audit observations pertaining to tax year
+ 2019 and was duly replied by the Company. Consequently, on June 03, 2021, a show cause notice u/s 122(9) of the
+ Income Tax Ordinance (ITO), 2001 for amendment of assessment u/s 122(1)(5) of the ITO,2001 was received seeking
+ reasons for charging certain expenses as allowable tax expenses. In response, the Company, through its tax advisor,
+ filed a petition in High Court of Sindh for a stay order against any coercive measures. The case is pending adjudication
+ and the Company's legal counsel is confident that the same will be decided in favour of the Company.
+
+ 25.1.4 As of year end, several cases filed against the Company before various court of law / tax forums, the amount of which
+ cannot be determined. The management, based on the opinion of its legal counsel, expect that the outcome of all those
+ cases will be in favor of the Company, as they have a reasonable defense in the cases filed. Accordingly, no provision
+ has been made in these unconsolidated financial statement.
+ 2025 2024
+ Note --------------(Rupees '000)--------------
+ 25.2 Commitments
+
+ 25.2.1 Commitments in respect of:
+
+ Letters of credit 921,031 726,497
+
+ Letters of guarantee 91,249 109,111
+
+ 26. SALES - NET
+
+ Sales 36,208,658 35,839,576
+ Less:
+ Sales tax 5,417,920 5,461,214
+ Discounts to distributors and customers 6,895,730 4,710,760
+ 12,313,650 10,171,974
+ Net sales 26.1 23,895,008 25,667,602
+
+ 26.1 This includes export sales amounted to Rs. 54.307 million (2024: Rs. 17.262 million).
+
+ 27. COST OF SALES
+
+ Opening stock of raw material 2,196,579 1,663,081
+ Purchases 18,260,655 19,441,563
+ 20,457,234 21,104,644
+ Closing stock of raw material (2,401,809) (2,196,579)
+ Raw and packing materials consumed 18,055,425 18,908,065
+
+ Salaries, wages and benefits 27.1 970,789 827,773
+ Spares consumed 510,196 258,149
+ Rent, rates and taxes 27.2 10,305 8,019
+ Fuel, power and water 1,269,551 1,230,574
+ Insurance 24,874 18,587
+ Repairs and maintenance 44,166 33,518
+ Depreciation 6.1.9 170,017 175,761
+ Amortisation 1,599 -
+ General expenses 64,803 53,466
+ Opening stock of work-in-process 2,440,988 2,048,706
+ Closing stock of work-in-process (2,885,535) (2,440,988)
+ Cost of goods manufactured 20,677,178 21,121,630
+
+ Opening stock of finished goods 1,230,749 925,040
+ 21,907,927 22,046,670
+
+ Closing stock of finished goods (1,882,278) (1,230,749)
+ 20,025,649 20,815,921
+
+ 27.1 Salaries, wages and benefits include Rs 6.58 million (2024: Rs 9.93 million) in respect of staff retirement benefits.
+
+ 27.2 The Company has a tenancy agreement with two related parties namely Zaver Enterprises and Hassan Ali Sons (Pvt)
+ Ltd. Rent has been charged during this year in respect of these properties.
+
+61 Exide Pakistan Limited
+----
+37. TRANSACTIONS WITH RELATED PARTIES
+
+ Related parties include subsidiary company, entities under common directorship, directors, major shareholders, key
+ management personnel and retirement benefit funds. Transactions with related parties essentially entail rent expense,
+ transactions with key management personnel and amounts charged to benefit and contribution plans. Details of
+ transactions with related parties and the balances with them as at year end other than those which have been disclosed
+ else where are as follows:
+
+ Subsidiary Key management Other related
+ company personnel parties
+ 2025 2024 2025 2024 2025 2024
+ --------------------------------- (Rupees '000) ---------------------------------
+
+
+ - Sales - - 2,683 - - -
+ - Salaries - - 44,430 41,401 - -
+ - Rent expense - - 5,400 5,400 - -
+ - Repayment of loan - - 15,000 10,000 - -
+ - Defined benefit plan - post employment benefits - - 452 479 - -
+ - Defined contribution plan - - 1,085 1,150 - -
+ Expenses charged 5 5 - - - -
+ Expenses charged in respect of
+ staff contribution plan - - - - 15,336 13,250
+ Expenses charged in respect of
+ staff defined benefit plan - - - - 7,093 5,082
+
+ 37.1 Following are the related parties with whom the Company had entered into transactions or have arrangement /
+ agreement in place:
+
+
+ Aggregate % of
+ S. No. Related party name Basis of association
+ shareholding
+
+ 1 Chloride Pakistan (Private) Limited Subsidiary company 100%
+ 2 Zaver Enterprises Common control N/A
+ 3 Hassan Ali Sons (Private) Limited Common control N/A
+ 4 SSFR (Private) Limited Common control N/A
+ 5 Altaf Hashwani Directorship N/A
+ 6 Arif Hashwani Directorship N/A
+ 7 Hussain Hashwani Directorship N/A
+ 8 Staff Contribution Plan Others N/A
+ 9 Staff Defined Benefit Plan Others N/A
+
+
+ 37.2 Consideration for services is determined with mutual agreement considering the level of services provided. All
+ transactions with related parties executed into at agreed terms, duly approved by the Board of directors of the Company.
+ Particulars of remuneration of Chief Executive, Directors and Executives are disclosed in note 36 to these unconsolidated
+ financial statements.
+
+ 37.3 Key management personnel are those persons having authority and responsibility for planning, directing and controlling
+ the activities of the entity. The Company considers all members of its management team, including the Chief Executive
+ Officer and the Directors to be key management personnel.
+
+ 37.4 Particulars of transactions with staff retirement benefit plans are disclosed in note 35. to these unconsolidated financial
+ statements.
+
+
+
+
+69 Exide Pakistan Limited
+----
+38. PRODUCTION CAPACITY
+
+ The actual production capacity of the battery plant cannot be determined as it depends on the proportion of different
+ types of batteries produced which varies in relation to the consumer demand. The actual production during the year
+ was according to market demand. The installed capacity of the chemical plants is 33,000 MT (2024: 33,000 MT) per
+ annum whereas actual production during the year was 27,375 MT (2024: 24,784 MT).
+
+ 2025 2024
+ Note --------- (Rupees '000) ---------
+39. CASH GENERATED FROM OPERATIONS
+
+ Profit before taxation 1,041,260 2,154,697
+
+ Adjustments:
+
+ Depreciation 6.1.9 199,325 194,750
+ Amortisation 7 1,871 -
+ Realised exchange loss 31 6,478 4,889
+ Unrealised exchange gain 31 (657) (1,122)
+ Gain on disposal of property, plant and equipment 30 (457) (9,270)
+ (Reversal) / Provision against slow moving and obsolete stores and spares 30 (2,172) 1,145
+ Allowance for expected credit losses - net 31,387 37,474
+ Provision against slow moving, NRV and obsolete stock-in-trade - net 31 5,439 6,655
+ Provision for battery warranty claims 21 852,832 665,627
+ Net charge of gratuity provision 35.7 (3,014) 5,082
+ Provision for Workers Welfare Fund 31 22,050 45,939
+ Provision for Workers Profit Participation Fund 31 59,269 115,823
+ Finance cost 32 731,065 858,112
+ Interest income 30 (883) (10,555)
+ Working capital changes 39.1 (1,646,911) (3,204,409)
+
+ 1,296,882 864,837
+
+39.1 Working capital changes
+
+ (Increase) / decrease in current assets
+
+ Stores and spares (15,446) (101,064)
+ Stock-in-trade (1,301,306) (1,231,489)
+ Trade debts 263,545 (3,957,470)
+ Loans and advances (28,005) 429,102
+ Trade deposits, prepayments and other receivables 250,966 (255,342)
+ Sales tax refundable 119,940 (20,118)
+
+ (710,306) (5,136,381)
+ Increase / (decrease) in current liabilities
+
+ Trade and other payables (952,383) 1,931,972
+ Sales tax payable 15,778 -
+ (1,646,911) (3,204,409)
+
+
+
+
+ Annual Report 2025 70
+----
+CONSOLIDATED STATEMENT OF FINANCIAL POSITION
+AS AT MARCH 31, 2025
+ 2025 2024
+ Note --------------- (Rupees '000) ---------------
+ASSETS
+Non-current assets
+
+Property, plant and equipment 6 2,188,932 2,077,736
+Intangible asset 7 4,252 -
+Long-term loans 8 2,285 1,882
+Long-term deposits 9 40,735 40,727
+ 2,236,204 2,120,345
+Current assets
+Stores and spares 10 286,832 269,214
+Stock-in-trade 11 7,117,129 5,821,262
+Trade debts 12 4,107,004 4,401,936
+Loans and advances 13 122,344 94,360
+Trade deposits, prepayments and other receivables 14 25,618 273,554
+Advance tax 1,242,765 376,602
+Sales tax refundable - 119,940
+Cash and bank balances 15 1,155,616 603,179
+ 14,057,308 11,960,047
+ 16,293,512 14,080,392
+EQUITY AND LIABILITIES
+SHARE CAPITAL AND RESERVES
+Authorised share capital
+18,000,000 (2024: 18,000,000) ordinary shares of Rs. 10 each 180,000 180,000
+
+Issued, subscribed and paid-up share capital 16 77,686 77,686
+Capital reserves
+General capital reserve 259 259
+Reserve arising on amalgamation - net 25,823 25,823
+Revaluation surplus on property, plant and equipment - net of tax 17 1,520,781 1,542,562
+ 1,546,863 1,568,644
+Revenue reserves
+General Revenue reserves 3,329,991 3,329,991
+Unappropriated profit 1,867,519 1,303,217
+ 5,197,510 4,633,208
+ 6,822,059 6,279,538
+LIABILITIES
+
+Non-current liabilities
+
+Long term loan 18 160,898 162,239
+Deferred taxation - net 19 - -
+ 160,898 162,239
+Current liabilities
+
+Trade and other payables 20 3,543,666 4,457,335
+Unclaimed dividend 6,332 6,412
+Accrued profit / mark-up 21 196,342 233,194
+Loan from director 22 226,125 240,725
+Short-term borrowings 23 5,307,810 2,677,515
+Current portion of long term loan 18 30,280 23,434
+ 9,310,555 7,638,615
+TOTAL LIABILITIES 9,471,453 7,800,854
+TOTAL EQUITY AND LIABILITIES 16,293,512 14,080,392
+
+CONTINGENCIES AND COMMITMENTS 24
+
+The annexed notes 1 to 48 form an integral part of these consolidated financial statements.
+
+
+
+
+ Arif Hashwani Arshad Shehzada S. Haider Mehdi
+ Chairman
+ Annual Report 2025 82
+----
+2025 2024
+ Note -------------(Rupees '000)-------------
+21. ACCRUED PROFIT / MARK-UP
+
+ Profit accrued on:
+ Running Musharakah 33,705 33,210
+ Tijarah 57,774 73,719
+ Istisna 62,289 56,635
+ 153,768 163,564
+ Markup accrued on:
+ Running finance 38,922 54,353
+ Long term finance 1,143 1,421
+ Loan from director 2,509 13,856
+ 42,574 69,630
+
+ 196,342 233,194
+
+22. LOAN FROM DIRECTOR
+
+ Loan from director - unsecured 22.1 & 22.2 226,125 240,725
+
+22.1 Loan from director is unsecured, it is subject to markup at the rate of Kibor+1% and is payable on demand.It is obtained
+ for the purpose of meeting working capital requirements.
+
+22.2 Movement of loan from director
+
+
+ As at As at
+ Receipts Repayment
+ April 1, March 31,
+ --------------------------------- (Rupees '000) ---------------------------------
+
+ Loan from director 2025 240,725 400 (15,000) 226,125
+
+
+ 2024 250,725 - (10,000) 240,725
+
+ 2025 2024
+ Note -------------(Rupees '000)-------------
+23. SHORT-TERM BORROWINGS
+
+ From banking companies - secured 23.1
+
+ Running Musharakah 600,000 400,000
+ Tijarah 999,469 1,299,987
+ Istisna 1,499,890 934,426
+ 3,099,359 2,634,413
+
+ Running finance 2,208,451 43,102
+
+ 5,307,810 2,677,515
+
+23.1 These facilities, representing Running Musharakah, Istisna, Tijarah and Running Finance facilities, are available from
+ certain commercial banks up to Rs. 6,300 million (2024: Rs. 4,613 million) and carry profit / mark-up rates ranging from
+ 11.29% to 22.37% (2024: 21.64% to 24.34%) per annum. At March 31, 2025, unutilised facilities available to the Group
+ aggregated to Rs. 992.190 million (2024: Rs. 1,935.49 million). These facilities are secured by way of pari passu and joint
+ hypothecation charge over the Group's present and future stock-in-trade and trade debts.
+
+24. CONTINGENCIES AND COMMITMENTS
+
+24.1 Contingencies
+
+24.1.1 Group received show cause No. DCIR/Unit-2/Audit-I/LTO/KHI/Exide/2016/17 dated July 21, 2022 and DCIR/Unit-4/Audit-
+ I/LTO/KHI/Exide/2016-17 dated November 23, 2022 under section 11(2) of the Sales Tax Act, 1990 for the tax period
+ April 2016 to March 2017. In response, the Group, through its advisor, filed a petition in the High Court of Sindh. The
+ case is pending adjudication and the Group's legal counsel is confident that the same will be decided in favour of the
+ Group.
+ Annual Report 2025 103
+----
+24.1.2 Group received show cause No. DCIR/Unit-4/Inadmissible Input/Enf.-I/LTO/2022/909 dated March 24, 2022 under
+ section 11(2) of the Sales Tax Act, 1990 for the tax period July 2020 to November 2021 which stated that the Group
+ claimed excess input tax of Rs. 1,1129,927,115. In response, the Group, through its advisor, filed a petition in the High
+ Court of Sindh. The case is pending adjudication and the Group's legal counsel is confident that the same will be decided
+ in favour of the Group.
+ 24.1.3 On April 12, 2021, a notice was received from tax authorities which entailed audit observations pertaining to tax year
+ 2019 and was duly replied by the Group. Consequently, on June 03, 2021, a show cause notice u/s 122(9) of the Income
+ Tax Ordinance (ITO), 2001 for amendment of assessment u/s 122(1)(5) of the ITO,2001 was received seeking reasons
+ for charging certain expenses as allowable tax expenses. In response, the Group, through its tax advisor, filed a petition in
+ High Court of Sindh for a stay order against any coercive measures. The case is pending adjudication and the Group's
+ legal counsel is confident that the same will be decided in favour of the Group.
+ 24.1.4 As of year end, several cases filed against the Group before various court of law / tax forums, the amount of which
+ cannot be determined. The management, based on the opinion of its legal counsel, expect that the outcome of all those
+ cases will be in favor of the Group, as they have a reasonable defense in the cases filed. Accordingly, no provision has
+ been made in these consolidated financial statement.
+ 2025 2024
+ Note ------------- (Rupees '000) -------------
+ 24.2 Commitments
+
+ 24.2.1 Commitments in respect of:
+
+ Letters of credit 921,031 726,497
+
+ Letters of guarantee 91,249 109,111
+
+ 25. SALES - NET
+
+ Sales 36,208,658 35,839,576
+ Less:
+ Sales tax 5,417,920 5,461,214
+ Discounts to distributors and customers 6,895,730 4,710,760
+ 12,313,650 10,171,974
+ Net sales 25.1 23,895,008 25,667,602
+
+ 25.1 This includes export sales amounted to Rs. 54.307 million (2024: Rs. 17.262 million).
+
+ 26. COST OF SALES
+
+ Opening stock of raw material 2,196,579 1,663,081
+ Purchases 18,260,655 19,441,563
+ 20,457,234 21,104,644
+ Closing stock of raw material (2,401,809) (2,196,579)
+ Raw and packing materials consumed 18,055,425 18,908,065
+
+ Salaries, wages and benefits 26.1 970,789 827,773
+ Spares consumed 510,196 258,149
+ Rent, rates and taxes 26.2 10,305 8,019
+ Fuel, power and water 1,269,551 1,230,574
+ Insurance 24,874 18,587
+ Repairs and maintenance 44,166 33,518
+ Depreciation 6.1.9 170,017 175,761
+ Amortisation 1,599 -
+ General expenses 64,803 53,466
+ Opening stock of work-in-process 2,440,988 2,048,706
+ Closing stock of work-in-process (2,885,535) (2,440,988)
+ Cost of goods manufactured 20,677,178 21,121,630
+
+ Opening stock of finished goods 1,230,749 925,040
+ 21,907,927 22,046,670
+
+ Closing stock of finished goods (1,882,278) (1,230,749)
+ 20,025,649 20,815,921
+
+ 26.1 Salaries, wages and benefits include Rs 6.58 million (2024: Rs 9.93 million) in respect of staff retirement benefits.
+
+ 26.2 The Group has a tenancy agreement with two related parties namely Zaver Enterprises and Hassan Ali Sons (Pvt) Ltd.
+ Rent has been charged during this year in respect of these properties.
+
+104 Exide Pakistan Limited
+----
+36. TRANSACTIONS WITH RELATED PARTIES
+
+ Related parties include entities under common directorship, directors, major shareholders, key management personnel and
+ retirement benefit funds. Transactions with related parties essentially entail rent expense, transactions with key
+ management personnel and amounts charged to benefit and contribution plans. Details of transactions with related parties
+ and the balances with them as at year end other than those which have been disclosed else where are as follows:
+
+
+ Key management Other related
+ personnel parties
+ 2025 2024 2025 2024
+ ------------------ (Rupees '000) ------------------
+
+
+ - Sales 2,683 - - -
+ - Salaries 44,430 41,401 - -
+ - Rent expense 5,400 5,400 - -
+ - Repayment of loan 15,000 10,000 - -
+ - Defined benefit plan - post employment benefits 452 479 - -
+ - Defined contribution plan 1,085 1,150 - -
+ Expenses charged - - - -
+ Expenses charged in respect of
+ staff contribution plan - - 15,336 13,250
+ Expenses charged in respect of
+ staff defined benefit plan - - 7,093 5,082
+
+ 36.1 Following are the related parties with whom the Group had entered into transactions or have arrangement / agreement in
+ place:
+
+
+ Aggregate % of
+ S. No. Related party name Basis of association
+ shareholding
+
+ 1 Zaver Enterprises Common control N/A
+ 2 Hassan Ali Sons (Private) Limited Common control N/A
+ 3 SSFR (Private) Limited Common control N/A
+ 4 Altaf Hashwani Directorship N/A
+ 5 Arif Hashwani Directorship N/A
+ 6 Hussain Hashwani Directorship N/A
+ 7 Staff Contribution Plan Others N/A
+ 8 Staff Defined Benefit Plan Others N/A
+
+ 36.2 Consideration for services is determined with mutual agreement considering the level of services provided. All transactions
+ with related parties executed into at agreed terms, duly approved by the Board of directors of the Group. Particulars of
+ remuneration of Chief Executive, Directors and Executives are disclosed in note 35 to these consolidated financial
+ statements.
+
+ 36.3 Key management personnel are those persons having authority and responsibility for planning, directing and controlling the
+ activities of the entity. The Group considers all members of its management team, including the Chief Executive Officer
+ and the Directors to be key management personnel.
+
+ 36.4 Particulars of transactions with staff retirement benefit plans are disclosed in note 34. to these consolidated financial
+ statements.
+
+
+
+
+112 Exide Pakistan Limited
+----
+37. PRODUCTION CAPACITY
+
+ The actual production capacity of the battery plant cannot be determined as it depends on the proportion of different types
+ of batteries produced which varies in relation to the consumer demand. The actual production during the year was
+ according to market demand. The installed capacity of the chemical plants is 33,000 MT (2024: 33,000 MT) per annum
+ whereas actual production during the year was 27,375 MT (2024: 24,784 MT).
+
+ 2025 2024
+ Note --------- (Rupees '000) ---------
+38. CASH GENERATED FROM OPERATIONS
+
+ Profit before taxation 1,041,198 2,154,650
+
+ Adjustments:
+
+ Depreciation 6.1.9 199,325 194,750
+ Amortisation 7 1,871 -
+ Realised exchange loss 30 6,478 4,889
+ Unrealised exchange gain 30 (657) (1,122)
+ Gain on disposal of property, plant and equipment 29 (457) (9,270)
+ (Reversal) / Provision against slow moving and obsolete stores and spares 29 (2,172) 1,145
+ Allowance for expected credit losses - net 31,387 37,474
+ Provision against slow moving, NRV and obsolete stock-in-trade - net 30 5,439 6,655
+ Provision for battery warranty claims 20 852,832 665,627
+ Net charge of gratuity provision 34.7 (3,014) 5,082
+ Provision for Workers Welfare Fund 30 22,050 45,939
+ Provision for Workers Profit Participation Fund 20 59,269 115,823
+ Finance cost 31 731,065 858,112
+ Interest income 29 (883) (10,554)
+ Working capital changes 38.1 (1,647,207) (3,204,362)
+
+ 1,296,524 864,838
+
+38.1 Working capital changes
+
+ (Increase) / decrease in current assets
+
+ Stores and spares (15,446) (101,064)
+ Stock-in-trade (1,301,306) (1,231,489)
+ Trade debts 263,545 (3,957,470)
+ Loans and advances (27,984) 429,102
+ Trade deposits, prepayments and other receivables 250,950 (255,338)
+ Sales tax refundable 119,940 (20,118)
+
+ (710,301) (5,136,377)
+ Increase / (decrease) in current liabilities
+
+ Trade and other payables (952,684) 1,932,015
+ Sales tax payable 15,778 -
+ (1,647,207) (3,204,362)
+
+
+
+
+ Annual Report 2025 113

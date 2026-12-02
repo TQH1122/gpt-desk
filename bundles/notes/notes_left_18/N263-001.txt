@@ -1,0 +1,676 @@
+Label: N263-001
+Company: GGL
+Report year (YEAR): 2018
+
+UNCONSOLIDATED STATEMENT OF FINANCIAL POSITION (BALANCE SHEET)
+ AS AT JUNE 30, 2018
+ 2018 2017
+ Note (Rupees '000')
+ASSETS
+Non-current assets
+Property, plant and equipment 7 3,044,313 2,939,108
+Intangible assets 8 14,631 70
+Long term investments 9 593,000 593,000
+Long term deposits 10 68,257 57,756
+ 3,720,201 3,589,934
+Current assets
+Stores, spares and loose tools 11 201,566 107,236
+Stock in trade 12 94,343 37,740
+Trade debts 13 468,959 529,520
+Loans and advances 14 195,853 134,560
+Trade deposits and prepayments 15 47,420 42,771
+Other receivables 16 864 80
+Tax refunds due from government 17 47,503 23,419
+Advance income tax - net 376,706 265,336
+Cash and bank balances 18 173,762 234,156
+ 1,606,976 1,374,818
+TOTAL ASSETS 5,327,177 4,964,752
+EQUITY AND LIABILITIES
+Share capital and reserves
+Authorized share capital
+200,000,000 (June 2017: 200,000,000) ordinary shares of Rs. 10 each 2,000,000 2,000,000
+Issued, subscribed and paid up share capital 19 1,322,682 1,247,813
+Capital reserve - share premium 20 460,198 535,067
+Unappropriated prot 724,141 566,436
+Loan from sponsors 21 231,450 638,500
+ 2,738,471 2,987,816
+Non-current liabilities
+Long term nancing 22 33,857 11,772
+Redeemable capital - Sukuk 23 812,499 1,029,166
+Long term security deposits 24 33,025 26,620
+Deferred taxation 25 282,834 254,448
+ 1,162,215 1,322,006
+Current liabilities
+Trade and other payables 26 199,937 101,828
+Payable to Employees' Provident Fund - 2,746
+Unclaimed dividend 853 858
+Accrued prot on nancing 27 23,957 16,535
+Short term borrowings 28 955,986 273,000
+Current portion of long term liabilities 29 242,280 229,179
+Provision for taxation 37 3,478 30,784
+ 1,426,491 654,930
+Total liabilities 2,588,706 1,976,936
+TOTAL EQUITY AND LIABILITIES 5,327,177 4,964,752
+CONTINGENCIES AND COMMITMENTS 30 - -
+The annexed notes from 1 to 52 form an integral part of these unconsolidated nancial statements.
+
+
+
+
+ ATIQUE AHMAD KHAN ASIM MAHMUD HAFIZ FAROOQ AHMAD
+ (CHIEF EXECUTIVE OFFICER) (CHIEF FINANCIAL OFFICER) (DIRECTOR)
+ Annual Report 2018 39
+----
+6.3 Trade and other payables
+ Liabilities for trade and other amounts payable are carried at amortized cost which is the fair value of the
+ consideration to be paid in the future for goods and services received.
+6.4 Provisions and contingencies
+ A provision is recognized in unconsolidated nancial statements when the Company has a legal or constructive
+ obligation as a result of past event, it is probable that an outow of resources embodying economic benets will be
+ required to settle the obligations and a reliable estimate can be made of the amount of obligation. Provision is
+ recognized at an amount that is the best estimate of an expenditure required to settle the present obligation at the
+ reporting date. Where outow of resources embodying economic benets is not probable, or where reliable
+ estimate of the amount of obligation cannot be made. A contingent liability is disclosed, unless the possibility of
+ outow is remote.
+6.5 Property, plant and equipment
+
+6.5.1 Owned
+ These are stated at cost less accumulated depreciation and impairment, if any, except freehold land which is stated
+ at cost. Cost of operating xed assets comprises historical cost, borrowing cost and other expenditure pertaining to
+ the acquisition, construction, erection and installation of these assets.
+
+ Residual value and the useful life of assets are reviewed at each nancial year end and if expectations differ from
+ previous estimates the change is accounted for as change in accounting estimate in accordance with IAS 8 -
+ Accounting Policies, Changes in Accounting Estimates and Errors.
+
+ Subsequent costs are included in the asset's carrying amount or recognized as a separate asset, as appropriate,
+ only when it is probable that future economic benets associated with the item will ow to the Company and the
+ cost of the item can be measured reliably. Normal repairs and maintenance costs are charged to unconsolidated
+ Statement of prot or loss as and when incurred.
+ Depreciation
+ Depreciation is charged to unconsolidated statement of prot or loss using the reducing balance method except for
+ plant and machinery on which depreciation is charged on production hours basis and leasehold land on which
+ depreciation is charged on straight line basis so as to write off the cost over the expected useful life of assets at
+ rates, which are disclosed in notes to the unconsolidated nancial statements. Depreciation on additions to
+ property, plant and equipment is charged from the month in which the asset is available for use, while no
+ depreciation is charged for the month in which the asset is disposed of.
+ De-recognition
+ An item of property, plant and equipment is derecognized upon disposal or when no future economic benets are
+ expected from its use or disposal. The gain or loss on disposal or retirement of an asset represented by the
+ difference between the sale proceeds and the carrying amount of the asset is recognized as an income or expense
+ in unconsolidated statement of prot or loss.
+
+6.5.2 Capital work in progress
+ Capital work-in-progress represents expenditure on property, plant and equipment which are in the course of
+ construction and installation. Transfers are made to relevant property, plant and equipment category as and when
+ assets are available for use.
+
+ Capital work-in-progress is stated at cost less any identied impairment loss.
+
+
+Ghani Gases Limited 50
+----
+6.17 Intangible assets
+ Goodwill
+ Goodwill represents the difference between the cost of the acquisition (fair value of consideration paid) and the fair
+ value of the net identiable assets acquired. Goodwill is stated at cost less any identied impairment loss.
+ Software
+ Software is stated at cost less accumulated amortization and any identied impairment loss. An intangible asset is
+ recognized if it is probable that future economic benets that are attributable to the asset will ow to the enterprise
+ and that the cost of such asset can also be measured reliably.
+ Software is amortized using straight line method at the rates given in notes to the unconsolidated nancial
+ statements. Amortization is charged to unconsolidated statement of prot or loss from the month in which the asset
+ is available for use. Amortization on additions is charged on pro-rata basis from the month in which asset is put into
+ use, while for disposals, amortization is charged up to the month of disposal.
+ Subsequent expenditure on intangible asset is capitalized only when it increases the future economic benets
+ embodied in the specic asset to which it relates. All expenditures are charged to income as and when incurred.
+ Gain or loss arising on disposal and retirement of intangible asset is determined as a difference between the net
+ disposal proceeds and carrying amount of the asset is recognized as income or expense in the statement of prot or
+ loss immediately.
+ Software is reviewed for impairment whenever events or changes in circumstances indicate that the carrying
+ amount may not be recoverable. An impairment loss is recognized for the amount by which the asset's carrying
+ amount exceeds its recoverable amount. Recoverable amount is the higher of an asset's fair value less costs to sell
+ and value in use.
+6.18 Investments in subsidiary and associate
+ Investments in subsidiary and associated companies are measured at cost. As per requirement of IAS 27 in
+ separate nancial statements at subsequent reporting dates, the recoverable amounts are estimated to determine
+ the extent of impairment loss, if any, and carrying amounts of investments are adjusted accordingly. Impairment
+ losses are recognized as an expense in unconsolidated statement of prot or loss. Where impairment losses
+ subsequently reverse, the carrying amounts of the investments are increased to the revised recoverable amounts
+ but limited to the extent of initial cost of investments. A reversal of impairment loss is recognized in unconsolidated
+ statement of prot or loss.
+ The prots or loss of the subsidiary and the associate is carried forward in respective nancial statements and not
+ dealt within these unconsolidated nancial statements except to the extent of dividend declared by the subsidiary
+ and the associate which are recognized in other income. Gain and losses on disposal of such investment is
+ included in other income. When the disposal of investment in subsidiary resulted in loss of control such that it
+ becomes an associate, the retained investment is carried at cost.
+6.19 Operating segments
+ Segment reporting is based on the operating (business) segments of the Company. An operating segment is a
+ component of the Company that engages in business activities from which it may earn revenues and incur
+ expenses, including revenues and expenses that relate to the transactions with any of the Company’s other
+ components. An operating segment’s operating results are reviewed regularly by the chief executive ofcer to make
+ decisions about resources to be allocated to the segment and assess its performance, and for which discrete
+ nancial information is available. The Company's format for segment reporting is based on its products and
+ services.
+ Segment results that are reported to the chief executive ofcer include items directly attributable to a segment as
+ well as those that can be allocated on a reasonable basis. Those income, expenses, assets, liabilities and other
+ balances which can not be allocated to a particular segment on a reasonable basis are reported as unallocated.
+
+ Annual Report 2018 53
+----
+7.1 Operating xed assets
+
+ 2018
+ BALANCE AS AT JULY 01, 2017 FOR THE YEAR BALANCE AS AT JUNE 30, 2018
+ Transferred in Disposal DEPRECIATION
+ Accumulated Accumulated
+ Net Book Cost / (Cost) / Depreciation Net Book RATES / USEFUL
+ DESCRIPTION Cost Depreciation / Additions Cost Depreciation /
+ Value / Amortization Value LIFE
+ Amortization (Accumulated Accumulated Amortization
+ Depreciation) Depreciation
+ (Rupees '000')
+
+ Land - Freehold 51,837 - 51,837 10,640 - - - 62,477 - 62,477 -
+ Land- Leasehold 25,826 2,867 22,959 - - - 527 25,826 3,394 22,432 49 years
+ Building 245,045 108,526 136,519 58,936 - - 14,204 303,981 122,730 181,251 10%
+ Plant and machinery 2,861,716 300,840 2,560,876 224,403 - (400) 78,979 3,085,719 379,787 2,705,932 Production hours
+ - 32
+ Furniture and ttings 29,145 11,363 17,782 761 - - 1,808 29,906 13,171 16,735 10%
+ Ofce equipment 3,932 1,299 2,633 419 - - 285 4,351 1,584 2,767 10%
+ Computers 9,647 5,355 4,292 811 - - 1,412 10,458 6,767 3,691 30%
+ Vehicles 75,221 33,157 42,064 18,822 - (15,758) 8,927 78,285 34,057 44,228 20%
+ 8,027
+ 3,302,369 463,407 2,838,962 314,792 - (16,158) 106,142 3,601,003 561,490 3,039,513
+ - 8,059
+
+ 2017
+ BALANCE AS AT JULY 01, 2016 FOR THE YEAR BALANCE AS AT JUNE 30, 2017
+ Transferred in Disposal DEPRECIATION
+ Accumulated Accumulated
+ Net Book Cost / (Cost) / Depreciation Net Book RATES / USEFUL
+ DESCRIPTION Cost Depreciation / Additions Cost Depreciation /
+ Value / Amortization Value LIFE
+ Amortization (Accumulated Accumulated Amortization
+ Depreciation) Depreciation
+ (Rupees '000')
+
+ Land - Freehold 51,837 - 51,837 - - - - 51,837 - 51,837 -
+ Land- Leasehold 25,826 2,340 23,486 - - - 527 25,826 2,867 22,959 49 years
+ Building 244,892 93,369 151,523 153 - - 15,157 245,045 108,526 136,519 10%
+ Plant and machinery 2,489,263 237,824 2,251,439 233,137 140,129 (813) 57,608 2,861,716 300,840 2,560,876 Production hours
+ (5,461) 53
+ Furniture and xtures 26,020 9,530 16,490 3,125 - - 1,833 29,145 11,363 17,782 10%
+ Ofce equipment 3,858 1,008 2,850 74 - - 291 3,932 1,299 2,633 10%
+ Computers 6,976 3,826 3,150 2,671 - - 1,529 9,647 5,355 4,292 30%
+ Vehicles 47,903 19,223 28,680 8,525 23,445 (4,652) 7,288 75,221 33,157 42,064 20%
+ (8,632) 1,986
+ 2,896,575 367,120 2,529,455 247,685 163,574 (5,465) 84,233 3,302,369 463,407 2,838,962
+ (14,093) 2,039
+
+ 7.1.1 Depreciation charge for the year on operating xed assets has been allocated as follows:
+
+ 2018 2017
+ Note (Rupees '000')
+ Cost of sales 31 91,967 71,336
+ Administrative expenses 33 14,175 12,897
+
+
+
+
+Annual Report 2018
+ 106,142 84,233
+
+ Plant and machinery having carrying value of Rupees 20.17 million (2017: Rupees 20.79 million) has been given to Ghani Global Glass Limited, an associated undertaking under rental arrangement. Refer note 35.
+
+
+
+
+55
+ 7.1.2
+----
+2018 2017
+ Note (Rupees '000')
+ 18 CASH AND BANK BALANCES
+
+ Cash in hand 141 270
+ Balances with banks in:
+ Current accounts 48,928 40,756
+ Deposit accounts 18.1 124,693 193,130
+
+ 173,621 233,886
+ 173,762 234,156
+
+18.1 The rate of return on deposit accounts ranges from 1.9% to 5.8% (2017: 2% to 5%) per annum.
+
+18.2 The Company has banking relationship with islamic windows of conventional banking system as well as shariah compliant banks only.
+
+ 2018 2017
+ Note (Rupees '000')
+
+ 19 ISSUED, SUBSCRIBED AND PAID UP SHARE CAPITAL
+
+
+ 122,956,711 (2017: 122,956,711) Ordinary shares of Rupees 10 each fully paid in cash
+ 1,229,567 1,229,567
+
+
+ 13,000 (2017: 13,000) Ordinary shares of Rupees 10 each issued for consideration other
+ 19.1 130 130
+ than cash under scheme of arrangement for amalgamation
+
+ 9,298,452 (2017: 1,811,575) Ordinary shares of Rupees 10 each issued as fully paid
+ 92,985 18,116
+ bonus shares
+
+ 1,322,682 1,247,813
+
+19.1 The process for amalgamation of Ghani Southern Gases (Private) Limited with and into the Company as on May 15, 2012 resulted in issuance of shares for
+ consideration other than cash.
+
+19.2 Movement to the issued, subscribed and paid-up share capital of the Company is as follows:
+
+
+ 2018 2017 2018 2017
+ (No. of Shares) (Rupees '000')
+
+ 124,781,286 124,781,286 Opening balance 1,247,813 1,247,813
+ 7,486,877 - Issued during the year 74,869 -
+ 132,268,163 124,781,286 Closing balance 1,322,682 1,247,813
+
+19.3 Ordinary shares of the Company held by the related parties as at June 30, 2018:
+ 2018 2017
+ (No. of Shares)
+ Name of directors
+ Mr. Masroor Ahmad Khan 16,953,817 15,965,866
+ Mr. Atique Ahmad Khan 15,522,402 14,615,474
+ Haz Farooq Ahmad 16,789,653 15,810,995
+ Mian Zahid Said - 840
+ Mrs. Ayesha Masroor 5,506,623 5,194,929
+ Mrs. Rabia Atique 7,457,856 6,545,148
+ Mrs. Saira Farooq 5,488,371 5,177,709
+ Mr. Farzand Ali 1,825 1,722
+ Mr. Tahir Bashir Khan 26 -
+ Mahmood Ahmed 31,605 -
+
+
+
+Ghani Gases Limited 60
+----
+2018 2017
+ (No. of Shares)
+ Name of other related parties
+ Mrs. Tahira Naheed 28,904 77,269
+ Ms. Zojaja Masroor 400,000 -
+ Ms. Waleeja Masroor 19,000 -
+
+20 CAPITAL RESERVE - SHARE PREMIUM
+
+ This includes share premium received by the Company on 2,500,000 ordinary shares at the rate of Rupees 5 per share, share premium of 7,000,000
+ ordinary shares issued at Rupees 2.50 per share and share premium on 43,019,834 ordinary shares at the rate of Rupees 10 per share. Share premium
+ may be utilized by the Company only for the purpose specied in Section 81 of the Companies Act, 2017.
+
+ During the year, the Company has utilized share premium to the extent of Rupees 74,868,770 by issuance of fully paid 7,486,877 bonus shares in
+ accordance with the provisions of Section 81 of the Companies Act, 2017.
+
+21 LOAN FROM SPONSORS
+
+ The loan has been obtained from sponsors of the Company, which is unsecured and interest free. There is neither xed tenure of loan nor there is any
+ schedule for repayment of loan. The repayment is at the option of the Company.
+
+ 2018 2017
+ Note (Rupees '000')
+22 LONG TERM FINANCING
+
+ From banking companies - secured:
+ Diminishing Musharakah 22.2 1,981 3,112
+ Diminishing Musharakah 22.3 9,899 16,498
+ Diminishing Musharakah 22.4 33,634 -
+ Diminishing Musharakah 22.5 13,471 -
+ 58,985 19,610
+ From Islamic Financial Institution - secured
+ Diminishing Musharakah 22.6 485 4,674
+ 59,470 24,284
+
+ Current portion taken as current liability 29 (25,613) (12,512)
+ 33,857 11,772
+
+22.1 Balance at beginning of year 24,284 1,095,717
+ Availed/adjustment during the year 54,456 174,050
+ 78,740 1,269,767
+ Repayment/adjustment during the year (19,270) (1,245,483)
+ Balance at the end of year 59,470 24,284
+
+
+22.2 This represents diminishing musharakah facility having credit limit of Rupees 10 million (2017: Rupees 10 million) availed from banking company for
+ purchase of vehicles. The term of the agreement is 3 years. The balance is repayable in 36 installments. It carries prot rate of 6 months KIBOR plus 100
+ BPS. It is secured against ownership of DM assets in favor of the banking company.
+
+22.3 This represents diminishing musharakah facility having credit limit of Rupees 20 million (2017: Rupees 20 million) availed from banking company for
+ purchase of vehicles and machinery for a period of 3 years. The balance is repayable in quarterly installments. It carries prot rate of 3 months KIBOR
+ plus 90 BPS. The facility is secured against ownership of Diminishing Musharakah assets in favor of the banking company and personal guarantee of
+ three directors of the Company.
+
+22.4 This represents diminishing musharakah facility having credit limit of Rupees 50 million (2017: Nil) availed from banking company for purchase of
+ machinery and equipments for a period of 3 years. The balance is repayable in 36 equal monthly installments. It carries prot rate of 6 months KIBOR
+ plus 100 BPS. The facility is secured against ownership of Diminishing Musharakah assets in favor of the banking company, customer share of at least
+ 10% and personal guarantee of three sponsoring directors of the Company.
+
+22.5 This represents diminishing musharakah facility having credit limit of Rupees 50 million (2017: Nil) availed from banking company to nance
+ machinery and equipments for a period of 3 years. The balance is repayable in 36 equal monthly installments. It carries prot rate of 1 year KIBOR plus
+ 80 BPS. The facility is secured against specic charge on assets and personal guarantee of three sponsoring directors of the Company.
+
+
+ Annual Report 2018 61
+----
+2018 2017
+ Note (Rupees '000')
+ 26 TRADE AND OTHER PAYABLES
+
+ Trade creditors 93,854 33,105
+ Advances from customers 64,967 35,537
+ Accrued liabilities 31,677 20,089
+ Payable to Workers' prot participation fund 26.1 8,228 10,382
+ Withholding tax 1,211 2,715
+ 199,937 101,828
+
+
+ 26.1 Workers' prot participation fund
+ Beginning balance 10,382 11,403
+ Allocation for the year 8,357 9,531
+ Prot on funds utilized in Company's business 137 219
+ 18,876 21,153
+ Less: Amount paid during the year (10,648) (10,771)
+ 8,228 10,382
+
+ 27 ACCRUED PROFIT ON FINANCINGS
+
+ Long term nancing 320 52
+ Redeemable capital - Sukuk 12,344 14,356
+ Short term borrowings 11,293 2,127
+ 23,957 16,535
+
+ 28 SHORT TERM BORROWINGS
+
+ From banking companies - secured:
+ Short term borrowings 955,986 273,000
+
+ 28.1 These nances have been obtained from banking companies under prot arrangements and are secured against joint pari passu hypothecation charge
+ on the present and future current assets of the Company and personal guarantees of sponsor directors of the Company. These form part of total credit
+ funded facilities of Rupees 1,125 million (2017: Rupees 860 million). The rates of prot ranging from relevant KIBOR plus 0.85% to 1.25% (2017:
+ relevant KIBOR plus 0.9% to 1.25%). These facilities are expiring on various dates by March 31, 2019 and are renewable.
+
+
+
+ 2018 2017
+ Note (Rupees '000)
+ 29 CURRENT PORTION OF LONG TERM LIABILITIES
+
+ Long term nancing 22 25,613 12,512
+ Redeemable capital - Sukuk 23 216,667 216,667
+ 242,280 229,179
+
+ 30 CONTINGENCIES AND COMMITMENTS
+
+ 30.1 Contingencies
+
+30.1.1 The Company has provided corporate guarantee amounting to Rupees 650 million (2017: Rupees 650 million) to banks against nancing facilities on
+ behalf of associated company namely Ghani Global Glass Limited.
+
+30.1.2 The Company has led two separate constitutional petitions on February 15, 2009 before the Honorable Lahore High Court, Lahore on the ground that the
+ Company was not required to pay any Advance Tax on electricity bills due to huge carried forward tax losses and available refunds. Honorable Lahore
+ High Court has granted stay orders upon furnishing bank guarantees in favor of LESCO amounting to Rupees 3.14 million (2017: Rupees 3.14 million).
+ The outcome of the cases is pending and the management is hopeful that matter shall be decided in favor of the Company.
+
+
+ Annual Report 2018 63
+----
+30.2 Commitments
+
+30.2.1 Commitments in respect of letter of credit amounted to Rupees 403.92 million (2017: Rupees 95.16 million).
+
+30.2.2 Commitments for construction of building as at balance sheet date amounted to Rupees 30 million (2017: Rupees 9.2 million).
+
+
+30.2.3 Bank guarantee amounting to Rupees 38.65 million (2017: Rupees 27.45 million) provided to various customers/institutions against supplies of
+ products.
+
+
+30.2.4 As of balance sheet date, aggregate credit limits (funded facilities) amounting Rupees 169 million (2017: Rupees 587 million) from commercial banks
+ remain unutilized.
+
+
+30.2.5 Commitments for rentals under Ijarah contracts as at June 30, 2018 are as follows:
+
+ 2018 2017
+ Note (Rupees '000')
+
+ Not later than one year 983 1,435
+ Later than one year but not later than ve years - 953
+ 983 2,388
+
+ 31 COST OF SALES
+
+ Fuel and power 663,304 519,527
+ Utilities 3,062 2,585
+ Consumable stores 37,692 26,468
+ Salaries, wages and other benets 31.1 74,375 64,523
+ Communication 973 636
+ Repairs and maintenance 34,147 28,900
+ Traveling, vehicle running and conveyance 9,241 6,679
+ Insurance 6,083 5,490
+ Depreciation 7.1.1 91,967 72,695
+ Staff welfare 8,746 9,192
+ Transportation 11,646 7,594
+ Security expense 2,562 2,226
+ Other overheads 36,468 24,178
+ Cost of goods manufactured 980,266 770,693
+ Finished goods
+ Opening stock 37,740 26,282
+ Purchases 486,236 476,603
+ Closing stock 12 (94,343) (37,740)
+ 429,633 465,145
+
+ 1,409,899 1,235,838
+
+ 31.1 Salaries, wages and other benets includes Rupees 3.74 million (2017: Rupees 3.43 million) in respect of retirement benets.
+
+ 2018 2017
+ Note (Rupees '000')
+ 32 DISTRIBUTION COST
+
+ Salaries, wages and other benets 32.1 55,181 44,337
+ Transportation charges 144,632 109,399
+ Traveling, boarding, lodging and conveyance 5,074 4,785
+ Rent, rates and taxes 1,352 1,840
+ Communication 785 822
+ Balance carried down 207,024 161,183
+
+
+Ghani Gases Limited 64
+----
+41 RELATED PARTIES
+
+ Related parties comprise of subsidiary and associated companies, directors of the Company, companies in which directors also hold directorship, related
+ companies, key management personnel and staff retirement benet funds. The Company in the normal course of business carries out transactions with
+ various related parties. Detail of related parties (with whom the Company has transacted) along with relationship and transactions with related parties,
+ other than those which have been disclosed elsewhere in these nancial statements, are as follows:
+
+41.1 Name and nature of relationship
+
+ a) Associates due to signicant inuence
+ Ghani Global Glass Limited - 25% shares held in the Company
+ b) Associates due to common directorship
+ Ghani Products (Private) Limited
+ Ghani Engineering (Private) Limited
+ Air Ghani (Private) Limited
+ Ghani Global Foods (Private) Limited
+
+ c) Subsidiary Company
+ Ghani Chemical Industries Limited - 95.33% shares held in the Company
+ d) Sponsors
+ Mr. Masroor Ahmad Khan - Director
+ Mr. Atique Ahmad Khan - Chief Executive Ofcer / Director
+ Haz Farooq Ahmad - Director
+ e) Others
+ Ghani Gases Employees' Provident Fund
+
+41.2 Transactions with related parties
+
+ 2018 2017
+ Nature of Relationship Nature of Transaction
+ (Rupees '000')
+
+ Associated Company
+ Services 12,000 12,000
+ Guarantee commission 2,600 2,600
+ Supplies 26,360 31,359
+ Ordinary share purchase of associated company - 450,000
+ Subsidiary Company
+ Equity Investment - 142,500
+ Prot on share deposit money 809 -
+ Others
+ Sponsors Loan received / (repaid) - net (407,050) 137,300
+ Provident fund trust Contribution to fund 22,041 17,527
+
+41.3 Sales, purchases and other transactions with related parties are carried out on commercial terms and conditions.
+
+ 42 PROVIDENT FUND RELATED DISCLOSURES
+
+ The following information is based on un-audited nancial statements of Ghani Gases Employees' Provident Fund as at June 30, 2018 (2017: Audited
+ nancial statements).
+
+ 2018 2017
+42.1 Information of Provident Fund Note (Rupees '000')
+
+ Size of the fund (total assets) 88,266 73,334
+ Cost of investments made 74,668 52,174
+ Fair value of investments made 73,963 53,586
+
+Ghani Gases Limited 68
+----
+The contractual cash ows relating to the above nancial liabilities have been determined on the basis of prot rates effective as at balance sheet dates.
+ The rates of prot have been disclosed in respective notes to the unconsolidated nancial statements.
+
+45.2 Capital risk management
+
+ The Company’s objectives when managing capital are to safeguard the Company’s ability to continue as a going concern in order to provide return for
+ shareholders and benets to other stakeholders and to maintain healthier capital ratios in order to support its business and maximize shareholders
+ value. The Company manages its capital structure and makes adjustments to it, in the light of changes in economic conditions. To maintain or adjust the
+ capital structure, the Company may adjust dividend payments to the shareholders, return on capital to shareholders or issue new shares.
+
+ No changes were made in the objectives, policies or processes from the previous period. The Company monitors capital using gearing ratio, which is
+ debt divided by equity plus net debt. Debt represents long term nancing including current portion obtained by the Company as referred to in notes 22
+ and 23. Total capital employed includes ‘total equity’ as shown in the balance sheet plus debt. The Company’s strategy, which was unchanged from last
+ period, was to maintain optimal capital structure in order to minimize cost of capital.
+
+ The gearing ratio as at year ended June 30, 2018 and June 30, 2017 is as follows:
+ 2018 2017
+ (Rupees '000')
+
+ Debt 22 & 23 1,088,636 1,270,117
+
+ Equity 2,738,471 2,987,816
+
+ Total capital employed 3,827,107 4,257,933
+
+ Gearing ratio 28.45% 29.83%
+
+ 46 SEGMENT INFORMATION
+
+46.1 The Company's reportable segments are based on the following product lines:
+
+ Industrial and Medical Gases
+ This segment covers business with large-scale industrial consumers, typically in the oil, chemical, food and beverage, metal, glass sectors and medical
+ customers in healthcare sectors. Gases and services are supplied as part of customer specic solutions. These range from supply by road tankers in
+ liqueed form. Gases for cutting and welding, hospital, laboratory applications and a variety of medical purposes are also distributed under pressure in
+ cylinders.
+
+ Industrial Chemicals
+ This segment covers business of trading of chemicals.
+
+46.2 Segment results are as follows:
+
+ June 30, 2018 June 30, 2017
+ Industrial and Industrial Industrial and Industrial
+ Medical Gases Chemicals Total Medical Gases Chemicals Total
+
+ (Rupees '000') (Rupees '000')
+
+Net sales 1,712,730 335,867 2,048,597 1,325,707 478,765 1,804,472
+Cost of sales (1,093,270) (316,629) (1,409,899) (806,765) (429,073) (1,235,838)
+Gross prot 619,460 19,238 638,698 518,942 49,692 568,634
+
+Distribution costs (223,572) (6,401) (229,973) (173,572) (6,421) (179,993)
+Administrative
+expenses (109,867) (5,782) (115,649) (111,271) (5,856) (117,127)
+ (333,439) (12,183) (345,622) (284,843) (12,277) (297,120)
+Segment prot 286,021 7,055 293,076 234,099 37,415 271,514
+Balance carried down 293,076 271,514
+
+
+ Annual Report 2018 75
+----
+June 30, 2018 June 30, 2017
+ Industrial and Industrial Industrial and Industrial
+ Medical Gases Chemicals Total Medical Gases Chemicals Total
+
+ (Rupees '000') (Rupees '000')
+
+Balance brought forward 293,076 271,514
+Unallocated corporate expenses
+Other operating expenses (28,984) (16,674)
+Other income 18,177 22,757
+ 282,269 277,597
+Finance costs (123,484) (96,513)
+Prot before taxation 158,785 181,084
+Taxation (1,080) (43,981)
+Prot after taxation 157,705 137,103
+
+ 46.3 Transfers between business segments are recorded at cost. There were no inter segment transfers during the year.
+
+ 46.4 The Company's customer base is diverse with no single customer accounting for more than 10% of the net sales.
+
+ 46.5 The segment assets and liabilities as at balance sheet date for the year ended are as follows:
+
+ June 30, 2018 June 30, 2017
+ Industrial and Industrial Industrial and Industrial
+ Medical Gases Chemicals Total Medical Gases Chemicals Total
+
+ (Rupees '000') (Rupees '000')
+
+Segment assets 5,016,672 135,879 5,152,551 4,495,784 234,732 4,730,516
+Unallocated assets 174,626 234,236
+Total assets 5,327,177 4,964,752
+
+Segment liabilities 2,544,393 40,835 2,585,228 1,945,166 986 1,946,152
+Unallocated liabilities 3,478 30,784
+Total liabilities 2,588,706 1,976,936
+
+ 46.6 All the non-current assets of the Company at reporting date are located in Pakistan.
+
+ 47 NUMBER OF EMPLOYEES Factory Others
+ 2018 2017 2018 2017
+ (Number) (Number)
+
+ Total number of employees at year end 181 188 126 115
+
+ Average number of employees during the year 188 179 121 110
+
+ 2018 2017
+ 48 PLANT CAPACITY AND ACTUAL PRODUCTION (Cubic Meter)
+
+ Industrial and medical gases
+ Production at normal capacity - gross 51,240,000 51,240,000
+ Production at normal capacity - net of normal losses 45,750,000 45,750,000
+ Actual production - net of normal losses 45,908,964 33,476,381
+
+ 48.1 The production for the period exceeded its installed capacity (production at normal capacity - net of normal losses) due to efcient utilization of
+ available resources, better air ow and reduction in losses.
+
+ 49 DISCLOSURE REQUIREMENTS FOR SHARIAH COMPLIANT COMPANIES
+
+ As per the requirements of the fourth schedule to the Companies Act, 2017, shariah compliant companies and the companies listed on Islamic
+ Index shall disclose the following:
+
+Ghani Gases Limited 76

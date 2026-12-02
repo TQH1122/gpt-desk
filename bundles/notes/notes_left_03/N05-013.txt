@@ -1,0 +1,800 @@
+Label: N05-013
+Company: Sapphire Fibres Limited
+Report year (YEAR): 2026
+
+UNCONSOLIDATED STATEMENT OF
+ FINANCIAL POSITION
+ As at June 30, 2026
+
+
+ 2026 2025
+ Note Rupees Rupees
+
+ Assets
+ Non current assets
+ Property, plant and equipment 4 25,104,420,699 18,751,510,700
+ Investment property 5 191,447,358 31,750,000
+ Intangible assets 6 170,830 1,359,690
+ Long term investments 7 32,375,984,675 26,277,068,175
+ Long term loans 8 164,000 307,500
+ Long term deposits 83,427,499 62,418,345
+ 57,755,615,061 45,124,414,410
+ Current assets
+ Stores, spare parts and loose tools 9 1,053,133,092 1,463,438,051
+ Stock-in-trade 10 23,687,425,241 17,843,165,165
+ Trade debts 11 10,805,317,792 5,727,987,477
+ Loans and advances 12 1,230,358,981 552,633,326
+ Trade deposits and short term prepayments 13 112,652,655 22,611,954
+ Short term investments 14 6,271,237,937 4,542,976,139
+ Other receivables 15 6,638,941,168 3,377,139,680
+ Tax refunds due from Government 16 4,923,328,296 3,443,354,018
+ Cash and bank balances 17 1,385,224,223 1,571,737,056
+ 56,107,619,385 38,545,042,866
+ Total assets 113,863,234,446 83,669,457,276
+
+ Equity and Liabilities
+ Share capital and reserves
+ Authorised capital
+ 35,000,000 ordinary shares of Rs. 10 each 350,000,000 350,000,000
+
+ Issued, subscribed and paid-up capital 18 248,712,080 206,718,750
+ Reserves 19 43,292,029,928 33,925,776,390
+ Unappropriated profit 21,952,268,185 16,481,623,884
+ Total equity 65,493,010,193 50,614,119,024
+ Non current liabilities
+ Long term liabilities 20 7,375,850,361 2,937,585,540
+ Staff retirement benefit - gratuity 21 1,309,948,214 884,975,148
+ Deferred taxation 22 1,066,794,145 757,016,380
+ 9,752,592,720 4,579,577,068
+ Current liabilities
+ Trade and other payables 23 9,152,750,518 5,611,957,303
+ Contract liabilities 494,100,457 392,431,444
+ Accrued mark-up / interest 24 449,553,658 292,509,097
+ Short term borrowings 25 24,390,406,331 16,388,909,053
+ Current portion of long term liabilities 1,361,294,220 973,030,232
+ Unclaimed dividend 10,283,106 8,634,411
+ Provision for taxation 2,759,243,243 4,808,289,644
+ 38,617,631,533 28,475,761,184
+ Total liabilities 48,370,224,253 33,055,338,252
+ Contingencies and commitments 26
+ Total equity and liabilities 113,863,234,446 83,669,457,276
+
+ The annexed notes form an integral part of these financial statements.
+
+
+
+
+ Chief Executive Officer Director Chief Financial Officer
+
+
+
+56 Sapphire Fibres Limited
+----
+NOTES TO THE UNCONSOLIDATED
+ FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED JUNE 30, 2026
+
+
+ 25.2 Facilities available for opening letters of credit and guarantees aggregate to Rs. 27,020 million (2025: Rs.
+ 25,235 million) out of which the amount remained unutilized at the year- end was Rs. 18,759.884 million
+ (2025: Rs. 18,356.172 million). These facilities are secured against lien on shipping documents, hypothecation
+ charge on current assets of the Company, cash margins and counter guarantee by the Company.
+
+ Abovementioned facilities are expiring on various dates upto September 30, 2027.
+
+ 25.3 These balances have arisen due to issuance of cheque in excess of available balance.
+
+ 26. CONTINGENCIES AND COMMITMENTS
+ 26.1 Contingencies
+ 26.1.1 Outstanding bank guarantees
+ Guarantees aggregating Rs. 1,952.055 million (2025: Rs. 1,650.968 million) have been issued by banks of the
+ Company to various Government institutions and Sui Northern Gas Pipeline Limited.
+
+ 2026 2025
+ Rupees Rupees
+
+
+ 26.2 Commitments
+ Commitments in respect of :
+ - letters of credit for capital expenditure 328,374,004 735,335,918
+
+ - letters of credit for purchase of raw materials
+ and stores, spare parts & chemicals 1,358,986,692 1,107,209,207
+
+ - capital expenditure other than letters of credit 244,139,939 165,887,117
+
+ - foreign & local bills discounted 2,173,718,036 2,729,105,481
+
+
+
+
+102 Sapphire Fibres Limited
+----
+NOTES TO THE UNCONSOLIDATED
+ FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED JUNE 30, 2026
+
+
+ 2026 2025
+ Note Rupees Rupees
+
+
+ 31.
+ OTHER INCOME
+ Income from financial assets
+ Dividend income from:
+ - related parties 4,033,291,774 17,478,261,098
+ - others 1,157,822,684 1,116,879,402
+ - mutual fund 2,423 –
+ 5,191,116,881 18,595,140,500
+ Interest income on bank deposits 35,797,573 27,137,585
+ Mark-up earned on loan to related parties 212,467,238 87,720,656
+ Mark-up earned on term finance certificates 18,077,377 9,633,421
+ 5,457,459,069 18,719,632,162
+ Income from assets other than financial assets
+ Gain on disposal of operating fixed assets 4.5 25,944,278 33,141,701
+ Loss on sale of store and spares (6,506,537) (4,890)
+ Scrap sales [Net of sales tax aggregating
+ Rs. 13.115 million (2025: Rs. 14.587 million)] 95,960,318 81,043,948
+ Exchange gain – 30,903,113
+ Realised gain on sale of investment in mutual fund 769,011 –
+ Unrealised gain on remeasurement of investment
+ in mutual fund 1,217,535
+ Rental income form building 13,500,000 –
+ 130,884,605 145,083,872
+ 5,588,343,674 18,864,716,034
+
+ 32.
+ OTHER EXPENSES
+ Auditors’ remuneration 32.1 8,947,028 5,970,375
+ Provision for doubtful tax refunds 16.1 69,905,973 51,346,284
+ Exchange loss on foreign currency account 7,183,026 –
+ 86,036,027 57,316,659
+
+ 32.1
+ Auditors’ remuneration
+ - statutory audit 3,131,000 2,846,000
+ - certification / special audit assignment 3,944,100 2,150,000
+ - half yearly review 388,000 353,165
+ - review of code of corporate governance review 127,000 115,000
+ - audit of retirement funds and
+ workers’ profit participation fund 362,500 190,500
+ - under / (over) provision 679,428 15,710
+ - out-of-pocket expenses 315,000 300,000
+ 8,947,028 5,970,375
+
+
+
+
+108 Sapphire Fibres Limited
+----
+NOTES TO THE UNCONSOLIDATED
+ FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED JUNE 30, 2026
+
+
+ Level 2: The fair value of financial instruments that are not traded in an active market is determined by using
+ valuation techniques. These valuation techniques maximize the use of observable market data
+ where it is available and rely as little as possible on entity-specific estimates. If all significant inputs
+ required to measure the fair value of an instrument are observable, the instrument is included in
+ Level 2.
+
+ Level 3: If one or more of the significant inputs is not based on observable market data, the instrument is
+ included in Level 3.
+
+ 39.3 Capital risk management
+ The Company’s objective when managing capital are to ensure the Company’s ability not only to continue as
+ a going concern but also to meet its requirements for expansion and enhancement of its business, maximize
+ return of shareholders and optimize benefits for other stakeholders to maintain an optimal capital structure
+ and to reduce the cost of capital.
+
+ In order to achieve the above objectives, the Company may adjust the amount of dividends paid to
+ shareholders, issue new shares through bonus or right issue or sell assets to reduce debts or raise debts, if
+ required.
+
+ Consistent with others in the industry, the Company monitors capital on the basis of the gearing ratio. It is
+ calculated as net debt divided by total capital. Net debt is calculated as total borrowings (long term finances
+ and short term borrowings as shown in the statement of financial position) less cash and bank balances.
+ Total equity includes all capital and reserves of the Company that are managed as capital. Total capital is
+ calculated as equity as shown in the statement of financial position plus net debt.
+
+ 2026 2025
+ Rupees Rupees
+
+
+ Total borrowings 24,383,013,357 16,388,391,164
+ Less: cash and bank balances 1,385,224,223 1,571,737,056
+ Net debt 22,997,789,134 14,816,654,108
+ Total equity 65,493,010,193 50,614,119,024
+ Total capital 88,490,799,327 65,430,773,132
+
+ Gearing ratio 26% 23%
+
+
+
+
+120 Sapphire Fibres Limited
+----
+NOTES TO THE UNCONSOLIDATED
+ FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED JUNE 30, 2026
+
+
+ 40. RECONCILIATION OF MOVEMENT OF LIABILITIES TO CASH FLOWS ARISING FROM FINANCIAL ACTIVITIES
+
+ Liabilities
+ Long term Short term Dividend
+ liabilities borrowings
+ Rupees
+
+
+ Balance as at July 01, 2025 3,910,615,772 16,388,909,053 8,634,411
+ Changes from financing activities
+ Finances repaid 4,826,528,809 8,001,497,278 –
+ Dividends paid – – (205,070,055)
+ Dividend declared – – 206,718,750
+
+ Total changes from financing cash flows 8,737,144,581 24,390,406,331 10,283,106
+ Other changes / adjustments – – –
+ Balance as at June 30, 2026 8,737,144,581 24,390,406,331 10,283,106
+
+ Balance as at July 01, 2024 4,879,134,573 8,117,354,325 8,072,375
+ Changes from financing activities
+ Finances repaid (968,518,801) 8,271,554,728 –
+ Dividend paid – – (206,156,714)
+ Dividend declared – – 206,718,750
+
+ Total changes from financing cash flows 3,910,615,772 16,388,909,053 8,634,411
+ Other changes – – –
+ Balance as at June 30, 2025 3,910,615,772 16,388,909,053 8,634,411
+
+ 
+ 2026 2025
+
+
+ 41. CAPACITY AND PRODUCTION
+
+ 41.1 Spinning units
+ Number of spindles installed 170,148 107,424
+ Number of spindles worked 151,920 95,110
+ Number of shifts worked per day 3 3
+ Total number of days worked 365 365
+ Installed capacity after conversion into 20’s count Lbs. 77,589,461 63,249,866
+ Actual production after conversion into 20’s count Lbs. 61,709,093 50,703,750
+
+
+
+
+122 Sapphire Fibres Limited
+----
+NOTES TO THE UNCONSOLIDATED
+FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2026
+
+
+41.1.1 Actual production varies due to maintenance / shut down and change in count pattern.
+
+ 
+ 2026 2025
+
+
+41.2 Dyeing
+ Fabric Dyeing Unit
+ Total number of days worked 305 353
+ Installed capacity Lbs. 14,550,360 14,550,360
+ Actual production Lbs. 6,905,326 13,493,965
+
+41.3 Knitting unit
+ Total number of days worked 303 360
+ Installed capacity Lbs. 13,812,315 13,812,315
+ Actual production Lbs. 3,632,750 5,547,645
+
+41.3.1 Low production is due to low demand.
+
+41.4 Stitching unit
+ Installed capacity Pcs. 9,600,000 9,600,000
+
+41.4.1 Sluggish sale in the international markets and higher fuel cost forced management to temporarily close its
+ stitching unit.
+
+ 
+ 2026 2025
+
+
+41.5 Denim unit
+ Total number of days worked 352 331
+ Installed capacity Mtrs. 20,400,000 20,400,000
+ Actual production Mtrs. 15,442,098 14,420,270
+
+41.6 Apparel unit
+ The plant capacity of apparel unit is indeterminable as it involves varying processes of manufacturing and
+ run length of order lots.
+
+
+
+
+Annual Report 2026 123
+----
+CONSOLIDATED STATEMENT OF
+ FINANCIAL POSITION
+ As at June 30, 2026
+
+
+ 2026 2025
+ Note Rupees Rupees
+
+ ASSETS
+ Non current assets
+ Property, plant and equipment 4 35,478,514,787 28,511,956,430
+ Investment property 5 31,750,000 31,750,000
+ Intangible assets 6 5,783,734 6,972,594
+ Long term investments 7 56,237,336,674 47,855,111,379
+ Long term loans 8 5,164,000 5,307,500
+ Long term deposits 85,357,299 64,348,145
+ 91,843,906,494 76,475,446,049
+ Current assets
+ Stores, spare parts and loose tools 9 1,078,079,595 1,476,118,503
+ Stock-in-trade 10 29,456,706,679 18,138,879,313
+ Trade debts 11 14,011,296,181 8,227,060,045
+ Loans and advances 12 1,343,179,082 574,310,900
+ Trade deposits and short term prepayments 13 197,792,975 91,743,747
+ Short term investments 14 12,231,637,700 10,944,936,762
+ Other receivables 15 3,580,753,227 3,568,664,530
+ Tax refunds due from Government 16 7,773,907,317 4,616,184,888
+ Cash and bank balances 17 2,169,852,609 2,273,772,406
+ 71,843,205,365 49,911,671,094
+ Total assets 163,687,111,859 126,387,117,143
+
+ Equity and Liabilities 
+ Share capital and reserves
+ Authorised capital
+ 35,000,000 ordinary shares of Rs.10 each 350,000,000 350,000,000
+
+ Issued, subscribed and paid-up capital 18 248,712,080 206,718,750
+ Reserves 19 44,229,119,819 34,161,769,460
+ Unappropriated profit 58,930,932,285 50,328,915,272
+ Equity attributable to shareholders of the Parent Company 103,408,764,184 84,697,403,482
+ Non-controlling interest 5,970,572,113 5,948,989,308
+ Total equity 109,379,336,297 90,646,392,790
+ Non current liabilities
+ Long term liabilities 20 7,375,850,361 2,937,585,540
+ Staff retirement benefit - gratuity 21 1,313,780,786 884,975,148
+ Deferred taxation 22 1,071,156,641 805,975,783
+ 9,760,787,788 4,628,536,471
+ Current liabilities
+ Trade and other payables 23 12,797,045,686 8,170,420,135
+ Contract liabilities 623,600,788 392,431,444
+ Accrued mark-up / interest 24 466,062,221 293,804,016
+ Short term borrowings 25 26,497,923,225 16,460,179,106
+ Current portion of long term liabilities 20 1,361,294,220 973,030,232
+ Unclaimed dividend 10,283,106 8,634,411
+ Provision for taxation 2,790,778,528 4,813,688,538
+ 44,546,987,774 31,112,187,882
+ Total liabilities 54,307,775,562 35,740,724,353
+ Contingencies and commitments 26 
+ Total equity and liabilities 163,687,111,859 126,387,117,143
+ 
+ The annexed notes form an integral part of these consolidated financial statements.
+
+
+
+
+ Chief Executive Officer Director Chief Financial Officer
+
+138
+----
+NOTES TO THE CONSOLIDATED
+ FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED JUNE 30, 2026
+
+
+ 7.1.1 Investment in RCSM represents 138,900 fully paid ordinary shares of Rs.10 each representing Nil (2025:
+ 1.35%) of RCSM’s issued, subscribed and paid–up capital as at June 30, 2025. RCSM was incorporated
+ on June 13, 1990 as a public limited company and its shares are quoted on Pakistan Stock Exchange. The
+ principal activity of RCSM is manufacturing and sale of yarn. Market value of the Group’s investment in
+ RCSM as at 2026 was Rs.Nil (2025: Rs..62.718 million). RCSM is an associate of the Group due to common
+ directorship. During the year, RCSM merged into the Holding Company.
+
+ 7.1.2 Investment in SFLL represents 411,769 (2025:10,199) fully paid ordinary shares of Rs.10 each representing
+ 43.92% (2025: 0.051%) of SFLL’s issued, subscribed and paid–up capital as at June 30, 2026. SFLL was
+ incorporated on April 26, 2010 as a public limited company. The main business of SFLL is to investment in
+ the shares of Related Parties. SFLL is an associate of the Group due to common directorship.
+
+ 7.1.3 Investment in SPGL represents 5,404,750 (2025: 2,824,500) fully paid ordinary shares of Rs.10 each
+ representing 33.73% (2025: 17.63%) of SPGL’s issued, subscribed and paid–up capital as at June 30, 2026.
+ SPGL was incorporated in Pakistan as a public limited company and is principally engaged in the business of
+ electric power generation and distribution. SPGL is an associate of the Group due to common directorship.
+
+ 7.1.4 Investment in SDL represents 14,100,000 (2025:10,000,000) fully paid ordinary shares of Rs.10 each
+ representing 7.7% (2025: 5.50%) of SDL’s issued, subscribed and paid–up capital as at June 30, 2026. SDL
+ was incorporated as a private limited company and is principally engaged in production and sale of milk and
+ milk products. SDL is an associate of the Group due to common directorship.
+
+
+
+
+ 7.1.5 Investment in TBCCL represents 59,251,500 fully paid ordinary shares of Rs.10 each representing 7.13%
+ (2025: 7.13%) of TBCCL’s issued, subscribed and paid–up capital as at June 30, 2026. The Parent Company
+ has pledged these shares through an Onshore Security Trustee under Share Pledge Group Agreement dated
+ May 08, 2018 as security against financing facilities advanced to TBCCL. TBCCL was incorporated as a
+ private limited company by shares and its principal business is to operate and maintain wind power plants
+ to generate and supply electricity. TBCCL is an associate of the Group due to common directorship.
+
+ 7.1.6 Investment in CPPL represents 5,047,489 (2025: 5,047,489) fully paid ordinary shares having face value
+ of PKR 10/– each representing 17.50% of CPPL ‘s issued, subscribed and paid–up capital as at June 30,
+ 2026. CPPL was incorporated as a private limited company and is principally engaged in marketing and
+ development of real estate projects. CPPL is an associate of the Group due to common directorship.
+
+ 7.1.7 The Group has made investment in ETL’s 27,938,200 fully paid ordinary shares of Rs.10 each representing
+ 33% (2025: 33%) of ETL’s issued, subscribed and paid–up capital as at June 30, 2026. ETL was incorporated
+ as a private limited company and its principal business is to undertake and develop power projects.
+
+ ETL has incurred loss for the year amounted Rs.0.712million (2025: Rs.16.860 million) and has accumulated
+ losses aggregated Rs.163.286 million (2025: Rs.156.434 million). Subsidiary Company’s – SEL share of loss
+ has been recognised upto the extant of cost of investment.
+
+
+
+
+174
+----
+NOTES TO THE CONSOLIDATED
+FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2026
+
+
+12.2 Amer Cotton Mills Limited (merged with the RCML on March 31, 2024) has filed a suit No.203 of 2011 against
+ Enshaa NLC Development (Private) Limited before the Honorable Sindh High Court, Sindh for recovery of
+ Rs.6.668 million being the amount of security deposit paid by the plaintiff to the defendant to establish
+ its interest in getting reservation for office space at Karachi Financial Tower and to recover the damages
+ amounting to Rs.10 million The matter is pending for hearing of applications. Based on the opinion of the
+ legal advisor of the Amer Cotton Mills Limited, the management expects a favorable outcome of the case.
+
+ 2026 2025
+ Note Rupees Rupees
+
+
+12.3. These include the following amounts
+ due from related parties:
+ Sapphire Finishing Mills Ltd. 736,320 736,320
+ Sapphire Power Generation Ltd. 6,000,000 –
+ Diamond Fabrics Limited 316,391 –
+ Sapphire Textile Mills Limited 2,478,000 –
+ 9,530,711 736,320
+
+13.
+ TRADE DEPOSITS AND SHORT TERM PREPAYMENTS
+ Security deposits – unsecured and considered good 58,879,631 3,167,922
+ Margin against letter of credit 41,570,624 9,020
+ Prepayments 97,342,720 88,566,805
+ 197,792,975 91,743,747
+
+14.
+ SHORT TERM INVESTMENTS
+ Mutual Fund – MCB Cash Management 14.1 5,667,978 –
+ Equity instruments 14.3 6,265,569,959 4,542,976,139
+ Term Deposit Receipts (TDRs) – 500,000,000
+ Investment in Mutual Funds – SECL 14.4 5,960,399,763 5,901,960,623
+ 12,231,637,700 10,944,936,762
+
+14.1
+ Investment in mutual fund – at FVTOPL
+ – MCB Cash Management Optimizer
+ Investment during the year 1,558,713.3983 units 167,100,000 –
+ Redeemed during the year 1,558,713.3983 units (167,869,010) –
+ Realised gain on redemption during the year 769,010
+ 1,592.06 units
+ Dividend received and re–invest during the year –
+ 23.6766 units 2,423
+ Capital gain tax refunded 175,687 –
+ Adjustment on re–measurement to fair value 454 –
+ Closing balance 1,740.46 units 178,564 –
+ – HBL Growth Fund – Class B
+ Book value of mutual fund of RCML
+ acquired upon merger (note 1.4) 123,750 units 4,272,333 –
+ Adjustment on re–measurement to fair value 1,217,081 –
+ Closing balance 123,750 units 5,489,414 –
+ 5,667,978 –
+
+
+
+
+ 183
+----
+NOTES TO THE CONSOLIDATED
+FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2026
+
+
+ Facilities available for opening letters of credit and guarantees aggregate to Rs.27,020 million (2025:
+ Rs.25,235 million) out of which the amount remained unutilized at the year– end was Rs.18,759.884 million
+ (2025: Rs.18,356.172 million). These facilities are secured against lien on shipping documents, hypothecation
+ charge on current assets of the Company, cash margins and counter guarantee by the Company.
+
+ Abovementioned facilities are expiring on various dates upto September 30, 2027.
+
+25.2 Murabaha and musharaka finance facilities available from various commercial banks amount to Rs 1,600
+ million (2025: Rs 2,200 million) to finance the procurement of multiple oils from fuel suppliers. Markup on
+ Murabaha is payable at maturity of the respective Murabaha transaction, while the markup on musharaka is
+ payable quarterly on the balance outstanding. The markup rate charged during the year on the outstanding
+ balance ranges from 11.00% to 12.39% (2025: 11.63% to 21.13%) per annum. The aggregate Murabaha and
+ musharaka facilities are secured against joint pari passu hypothecation charge over all present and future
+ fuel stock and energy payment receivables with Rs. 1,125 million and 20% margin and joint pari passu charge
+ over all present and future current assets with Rs 823.53 million and 15% Risk Margin.
+
+25.3 These balances have arisen due to issuance of cheque in excess of available balance.
+
+26. CONTINGENCIES AND COMMITMENTS
+26.1 Contingencies
+26.1.1 Guarantees aggregating Rs.3,993.838 million (2025: Rs.3,693.583 million) have been issued by banks of the
+ Group to various Government institutions and SNGPL.
+
+26.1.2 A cheque of Rs 15 million (2025: Rs 15 million) had been issued to the National Electric Power Regulatory
+ Authority (NEPRA) relating to an order issued by the NEPRA Appellate Tribunal (the ‘Tribunal’) dated March
+ 27, 2023. NEPRA imposed a fine of the aforesaid amount on the group vide an order dated February 13, 2023,
+ regarding a power system breakdown that occurred on January 9, 2021. NEPRA alleged that the company
+ failed to comply with the instructions from the National Power Control Centre (NPCC) and provisions of the
+ Grid Code during the aforesaid power system breakdown. The Subsidiary Company – SECL filed an appeal
+ with the Tribunal against the order which provided relief to the SECL and ordered to deposit a cheque of the
+ specified amount with the Registrar of NEPRA as a security. The encashment of the cheque is subject to the
+ final adjudication of the matter.
+
+ The Subsidiary Company – SECL maintains the belief that it did not violate the provisions of the Power
+ Purchase Agreement (PPA) and has meritorious grounds to believe that the impugned order issued by
+ NEPRA will be overturned in the Appellate Tribunal or a higher court. Consequently, no provision has been
+ made in these consolidated financial statements relating to this matter.
+
+26.1.3 During the year, Sui Northern Gas Pipelines Limited (“SNGPL”) raised RLNG price differential bills pursuant
+ to Oil and Gas Regulatory Authority (“OGRA”) notified RLNG sale prices for the prior period of April 2015
+ to June 2022, vide notifications dated 28 November 2025 and for the period July 2022 to March 2024 vide
+ notification dated 17 February 2026. As at June 30, 2026, the RLNG arrears as billed by SNGPL amounts
+ to Rs. 1,513.328 million (inclusive of sales tax) and late payment interest thereon amounting to Rs. 12.292
+ million.
+
+ The Subsidiary Company – SECL has challenged the SNGPL RLNG bills and above referred OGRA
+ determinations before the Honorable Lahore High Court (“LHC”). The LHC has granted interim relief by
+ suspending OGRA notifications.
+
+
+
+
+ 197
+----
+NOTES TO THE CONSOLIDATED
+FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2026
+
+
+ Valuation techniques used to determine fair values
+ Level 1: The fair value of financial instruments traded in active markets is based on quoted market prices at
+ the reporting date. A market is regarded as active if quoted prices are readily and regularly available
+ from an exchange, dealer, broker, industry group, pricing service, or regulatory agency, and those
+ prices represent actual and regularly occurring market transactions on an arm’s length basis. These
+ instruments are included in Level 1.
+
+ Level 2: The fair value of financial instruments that are not traded in an active market is determined by using
+ valuation techniques. These valuation techniques maximize the use of observable market data
+ where it is available and rely as little as possible on entity–specific estimates. If all significant inputs
+ required to measure the fair value of an instrument are observable, the instrument is included in
+ Level 2.
+
+ Level 3: If one or more of the significant inputs is not based on observable market data, the instrument is
+ included in Level 3.
+
+40.3 Capital risk management
+ The Group’s objective when managing capital are to ensure the Group’s ability not only to continue as a
+ going concern but also to meet its requirements for expansion and enhancement of its business, maximise
+ return of shareholders and optimize benefits for other stakeholders to maintain an optimal capital structure
+ and to reduce the cost of capital.
+
+ In order to achieve the above objectives, the Group may adjust the amount of dividends paid to shareholders,
+ issue new shares through bonus or right issue or sell assets to reduce debts or raise debts, if required.
+
+ Consistent with others in the industry, the Group monitors capital on the basis of the gearing ratio. It is
+ calculated as net debt divided by total capital. Net debt is calculated as total borrowings (long term finances
+ and short term borrowings as shown in the consolidated statement of financial position) less cash and
+ bank balances. Total equity includes all capital and reserves of the Group that are managed as capital. Total
+ capital is calculated as equity as shown in the statement of financial position plus net debt.
+
+
+ 2026 2025
+ Rupees Rupees
+
+
+ Total borrowings 35,235,067,806 20,370,794,878
+ Less: cash and bank balances 2,169,852,609 2,273,772,406
+ Net debt 33,065,215,197 18,097,022,472
+ Total equity 103,408,764,184 84,697,403,482
+ Total capital 136,473,979,381 102,794,425,954
+
+ Gearing ratio 24% 18%
+
+
+
+
+ 219
+----
+NOTES TO THE CONSOLIDATED
+ FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED JUNE 30, 2026
+
+
+ 40.4 Financial instrument by category
+
+ As at June 30, 2026 As at June 30, 2025 
+ Amortised At fair value At fair value Amortised At fair value At fair value
+ cost through FVTPL through OCI Total cost through FVTPL through OCI Total
+ Rupees
+
+
+ Financial assets as per
+ statement of financial
+ position
+ Long term investments – – 9,801,779,899 9,801,779,899 – – 6,775,127,355 6,775,127,355
+ Long term loans 5,164,000 – – 5,164,000 5,307,500 – – 5,307,500
+ Long term deposits 85,357,299 – – 85,357,299 64,348,145 – – 64,348,145
+ Trade debts 14,247,591,979 – – 14,247,591,979 8,472,335,852 – – 8,472,335,852
+ Loans and advances 11,356,953 – – 11,356,953 7,689,354 – – 7,689,354
+ Trade deposits 100,450,255 – – 100,450,255 3,176,942 – – 3,176,942
+ Short term investments – – 12,231,637,700 12,231,637,700 – – 4,542,976,139 4,542,976,139
+ Other receivables 860,915,832 – – 860,915,832 337,434,906 – – 337,434,906
+ Cash and bank balances 2,169,852,609 – – 2,169,852,609 2,273,772,406 – – 2,273,772,406
+ 17,480,688,927 – 22,033,417,599 39,514,106,526 11,164,065,105 – 11,318,103,494 22,482,168,599
+
+
+ Financial liabilities
+ measured at amortised cost
+ 2026 2025
+ Rupees Rupees
+
+
+ Financial liabilities as per statement of financial position
+ Long term finances and accrued mark–up 8,790,675,219 3,944,371,404
+ Trade and other payables 9,642,483,021 6,053,404,570
+ Unclaimed dividend 10,283,106 8,634,411
+ Short term borrowings and accrued mark–up 26,910,454,808 16,720,227,490
+ 45,353,896,154 26,726,637,875
+
+ 2026 2025
+ Rupees Rupees
+
+
+ 41. CAPACITY AND PRODUCTION
+
+ 41.1 Spinning units
+ Number of spindles installed 170,148 107,424
+ Number of spindles worked 151,920 95,110
+ Number of shifts worked per day 3 3
+ Total number of days worked 365 365
+ Installed capacity after conversion
+ into 20’s count Lbs. 77,589,461 63,249,866
+ Actual production after conversion
+ into 20’s count Lbs. 61,709,093 50,703,750
+
+ 41.1.1 Actual production varies due to maintenance / shut down and change in count pattern.
+
+
+
+
+220
+----
+NOTES TO THE CONSOLIDATED
+FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2026
+
+
+ 2026 2025
+ Rupees Rupees
+
+
+41.2 Dyeing
+ Fabric Dyeing Unit
+ Total number of days worked 305 353
+ Installed capacity Lbs. 14,550,360 14,550,360
+ Actual production Lbs. 6,905,326 13,493,965
+
+41.3 Knitting unit
+ Total number of days worked 303 360
+ Installed capacity Lbs. 13,812,315 13,812,315
+ Actual production Lbs. 3,632,750 5,547,645
+
+41.3.1 Low production is due to low demand.
+
+ 2026 2025
+ Rupees Rupees
+
+
+41.4 Stitching unit
+ Installed capacity Pcs. 9,600,000 9,600,000
+
+41.4.1 Sluggish sale in the international markets and higher fuel cost forced management to temporarily close its
+ stitching unit.
+
+ 2026 2025
+ Note Rupees Rupees
+
+
+41.5 Denim unit
+ Total number of days worked 352 331
+ Installed capacity Mtrs. 20,400,000 20,400,000
+ Actual production Mtrs. 15,442,098 16,507,382
+
+41.6 Apparel unit
+ The plant capacity of apparel unit is indeterminable as it involves varying processes of manufacturing and
+ run length of order lots.
+
+ 2026 2025
+ Rupees Rupees
+
+
+41.7 Power
+ De–rated capacity [based on
+ 8,760 hours ( 2024: 8,760 hours) MWH 1,778,135 1,795,820
+ Actual energy delivered MWH 151,911 268,927
+
+41.7.1 Output produced by the plant is dependent on the load demanded by NTDC and plant availability.
+
+
+
+
+ 221
+----
+PATTERN OF SHAREHOLDING
+AS AT 30 JUNE, 2026
+
+
+
+
+A) DIRECTORS, CHIEF EXECUTIVE OFFICER, THEIR SPOUSES AND MINOR CHILDREN
+
+
+ DIRECTORS & THEIR SPOUSES
+ Mr. Nadeem Abdullah 105,651
+ Mr. Amer Abdullah 88,544
+ Mr. Yousuf Abdullah 81,464
+ Mrs. Usma Yousuf 5,109
+ Mrs. Noshaba Nadeem 112,939
+ Mrs. Ambareen Amer 49,052
+ Mr. Shayan Abdullah 112,889
+ Mr. Muhammad Naeem Khan 500
+ Mr. Nadeem Arshad Elahi 525
+ Mr. Abdul Sattar 540
+ Mariam Chughtai 500
+
+ CHIEF EXECUTIVE OFFICER & HIS SPOUSE
+ Mr. Shahid Abdullah 51,078
+ Mrs. Shireen Shahid 73,274
+
+B) ASSOCIATED COMPANIES, UNDERTAKINGS AND RELATED PARTIES
+
+
+ Sapphire Textile Mills Limited. 172,025
+ Crystal Enterprises (Private) Limited 30,124
+ Sapphire Power Generation Limited 484,381
+ Salman Ismail (Pvt) Limited 24,117
+ Reliance Cotton Spinning Mills Limited 81
+ Sapphire Holding Limited 973,020
+ Synergy Holdings (Private) Limited 2,496,165
+ Resource Corporation (Private) Limited 2,514,596
+ ATMZ Company (Private) Limited 2,533,022
+ Channel Holdings (Private) Limited 2,477,743
+ Lavender (Pvt) Limited 2,404,525
+ Glitter (Pvt) Limited 2,422,951
+ Glory (Pvt) Limited 2,459,802
+ Acrylic (Pvt) Limited 2,441,372
+ SFL Corporation (Private) Limited 16,571
+ STM Corporation (Private) Limited 107,127
+ Nadeem Enterprises (Pvt) Ltd. 423
+ Yousuf Agencies (Pvt) Ltd 23,346
+ SFL Limited 14,421
+
+C) NIT & ICP
+
+
+ CDC Trustee NIT-Equity Market Opportunity Fund 11,500
+ CDC Trustee National Investment (UNIT) Trust 869,973
+
+
+
+
+ 229

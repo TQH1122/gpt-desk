@@ -1,0 +1,765 @@
+Label: N23-024
+Company: Pakistan Oilfields Limited
+Report year (YEAR): 2025
+
+AUDIT
+ COMMITTEE
+
+
+
+
+ GM ADV
+
+
+Reservoir Production Drilling Sales & Marketing Materials Commercial Human Internal Audit
+ Resource
+
+
+Consultant AGM AGM
+(Reservoir) (Production) (Sales &
+ Marketing)
+
+
+
+ Senior Senior
+ Manager Manager
+ (Materials) (Commercial)
+
+
+
+
+ Manager Manager
+ (Drilling) (Internal Audit)
+
+
+
+
+ AM
+ (Human Resource)
+----
+(Rupees millions unless otherwise stated)
+ 2020 2021 2022 2023 2024 2025
+KEY FINANCIAL RATIOS
+Investment / Market Ratios
+Earnings per share - basic 2 Rs 57.69 47.14 91.37 128.42 137.93 85.19
+Earnings per share - restated 3 Rs 57.69 47.14 91.37 128.42 137.93 85.19
+Price earning ratio Times 6.08 8.35 4.44 3.13 3.55 6.93
+Price to Book ratio Times 2.47 2.84 2.26 1.69 1.68 2.09
+Cash dividend yield % 13.22 13.43 17.51 19.81 21.31 13.89
+Cash dividend payout % 86.67 106.06 76.61 62.29 68.88 88.04
+Cash dividend cover % 115.38 94.29 130.52 160.53 145.19 113.59
+Cash dividend per share Rs 50.00 50.00 70.00 80.00 95.00 75.00
+Bonus shares % - - - - - -
+Market value / share at year end Rs 350.63 393.86 405.81 401.77 489.94 590.17
+Market value/share-high during the year Rs 486.00 443.00 424.90 460.00 521.00 699.00
+Market value/share-low during the year Rs 223.03 304.50 328.00 340.00 381.00 465.00
+Market value/share-average during the year Rs 374.43 392.19 378.67 405.21 438.01 575.76
+Break-up value (Net assets/shares) Rs 141.86 138.67 179.89 238.46 291.88 282.17
+Free Cash Flows (Rs millions) 16,526 17,746 23,336 23,386 19,757 17,438
+Economic value added (EVA) (Rs millions) 10,399 6,939 15,980 24,995 22,873 11,005
+Capital Structure Ratios
+Financial leverage ratio 4 % - - - - - -
+Weighted average cost of debt 4 % - - - - - -
+Debt: equity ratio 4 % - - - - - -
+Net Assets per share Rs 322.69 332.37 415.90 560.28 619.64 623.57
+Interest cover 4 Time - - - - - -
+Activity / Turnover Ratios
+Total assets turnover Time 0.42 0.39 0.49 0.44 0.39 0.32
+Fixed assets turnover Time 1.73 1.66 2.55 3.44 3.34 2.77
+Inventory turnover 1 Days - - - - - -
+Inventory turnover 1 Time - - - - - -
+No. of days in Receivables Days 82.58 75.88 60.83 67.97 90.35 128.52
+Debtors turnover Time 4.42 4.81 6.00 5.37 4.04 2.84
+No. of days in payables 1 Days - - - - - -
+Creditors turnover 1 Time - - - - - -
+Operating cycle 1 Time - - - - - -
+
+NON-FINANCIAL RATIOS
+% of plant availability1 % - - - - - -
+Customer satisfaction Index1 % - - - - - -
+Production per employee BOE 10,762 11,035 10,098 9,618 9,237 8,189
+Revenue per employee (Rs millions) 50 51 75 91 99 86
+Staff turnover ratio % 8.61 10.72 7.00 10.55 8.68 7.81
+Stores and spares as %age of assets % 4.91 4.94 4.87 3.78 4.14 5.28
+Maintenance cost as %age of operating expenses % 0.82 0.65 0.57 0.85 1.03 1.40
+Customer retention ratio1 % - - - - - -
+
+OTHER INFORMATION
+Contribution to national exchequer (Rs millions) 14,142 16,864 25,231 29,227 30,931 26,615
+Foreign exchange savings (US $ million) 320 344 538 420 423 394
+Market Capitalization (Rs millions) 99,528 111,799 115,191 114,044 139,072 167,523
+No. of Shareholders 7,090 7,597 7,858 8,372 9,124 13,117
+
+ Notes:
+ 1- Not applicable in view of the nature of the company's business. 3- Calculated on shares outstanding as at June 30, 2025.
+ 2- Calculated on shares outstanding as at June 30, of each year. 4- Not applicable as the Company does not have debt.
+
+
+
+
+ PAKISTAN OILFIELDS LIMITED 45
+----
+ANALYSIS OF PERFORMANCE
+ INDICATORS
+
+ Profitability ratio Economic Value Added (EVA)
+ The overall profitability (net profit and total shareholders’ Rs. in million
+ return) has seen decreasing trend mainly due to charging 2025 2024
+ of unsuccessful well cost to exploration cost and decline
+ Net profit after tax 24,181,657 39,151,511
+ in the sales value, mainly due to reduced quantities sold,
+ which were affected by enhanced pipeline pressures of the Invested capital 80,094,317 82,851,974
+ gas distribution company. Interest income also declined WACC 16.45% 19.65%
+ due to lower interest rates compared to the corresponding EVA 11,005 22,873
+ last year.
+
+ Total shareholders’ return decreased during the year due to The above outcomes in 2025 in EVA mainly decreased due
+ lower profits. to unsuccessful well cost charged to profit or loss account.
+ Due to enhanced pipeline pressures of the gas distribution
+ company, sales volume also reduced. Further, income on
+ Liquidity ratio
+ bank deposits also decreased due to lower markup rates
+ The overall liquidity ratio of POL is satisfactory and the during the year.
+ Company has sufficient cash and bank balances. In the
+ We strive to generate consistent returns for our valued
+ current year, net cash flows from operating activities are
+ shareholders. POL has history of paying good dividend to
+ positive. Decrease in ratio from the previous year is due to
+ its valued shareholders. POL shares are highly valued by
+ higher increase in Current liabilities (11.7%) as compared
+ investors and is considered as a blue-chip investment.
+ with Current assets (4.9%).
+
+
+ Activity / turnover ratios Free cash flows
+ Rs. in million
+ POL has seen effective utilization of its assets base to
+ generate high multiples of revenue consistently. The 2025 2024
+ Company’s debtor turnover ratio declines from 4.04 in 2024 Cash flows from
+ to 2.84 in 2025 mainly due to increased receivable from operating activities 23,521 32,443
+ SNGPL. Capital expenditure 6,084 12,686
+ Free cash flows 17,437 19,757
+ Investment / market ratios
+ POL strives to generate consistent returns for its valued The company reported a decline in total cash flows, which
+ shareholders and has history of paying good dividend to fell from Rs 32,443 million in 2024 to Rs 23,521 million in
+ its valued shareholders. POL shares are highly valued by 2025 i.e. 27.5% decrease. This indicates a reduced inflow
+ investors and is considered as a blue-chip investment. of operating cash during the year, potentially due to lower
+ Increase in share price, number of shareholders and revenues or higher operating costs. Despite the lower cash
+ market capitalization of the Company during the year is inflows in 2025, indicating the company is still generating
+ testament of shareholders’ trust in POL. healthy surplus cash after investments. Free cash flows
+ reflect sound financial management and a focus on
+ liquidity preservation during a year of weaker profitability.
+
+
+
+
+52 ANNUAL
+ REPORT 2025
+----
+ANNUAL FINANCIAL REVIEW
+ Analysis of Analysis of Statement of
+ Profit and Loss Financial Position
+ Sales Non-Current Assets
+ Net sales decreased by 12.5%. Volume variance is negative by Rs During the year, the additions to Property, Plant & Equipment were
+ 5,609 million and price variance is negative by Rs 2,565 million. Rs 3,194 million (June 2024 Rs 1,332 million). Development and
+ Price variance has two components, one is exchange rate, which decommissioning cost increased by Rs 2,613 million mainly due
+ is negative by Rs 631 million (average exchange parity for the year to addition at Makori Deep, Jhandial-2 side track and transfer of
+ decreased from Rs 283.51 to Rs 279.78 per US$) and the other is successful well Razgir-1 from Exploration & Evaluation assets
+ price variance which is negative by Rs 1,934 million. Sales volume of to Development cost. Further, amortization of development &
+ Crude, Gas and POLGAS decreased by 6%, 14% and 6% respectively, decommissioning cost for the year is Rs 2,205 million. Additions of
+ as compared to last year. Crude Oil price decreased by 12% while Rs 602 million in Exploration & evaluation mainly includes Balkassar
+ prices of Gas and POLGAS increased by 9% and 3% respectively, as Deep -1A, Razgir-1, Gurgalot and Bilitang.
+ compared to last year.
+ Non-Current Liabilities
+ Cost of sales Provision for deferred income tax decreased by Rs 2,459 million
+ Cost of sales decreased by 14% to Rs 17,137 million (June 30, 2024: mainly due to charging Balkassar Deep-1A and decrease in
+ Rs 19,897 million), mainly because of lower operating cost and decommissioning liability due to revision in estimates. Provision for
+ royalty decrease in expense during the year. decommissioning costs decreased by Rs 235 million mainly due to
+ revision in estimates by Rs 5,323 million. This decrease is offset by
+ Exploration costs increase of unwinding cost by Rs 4,283 million, exchange gain by Rs
+ 481 million and addition of new wells by Rs 325 million.
+ Exploration costs increased by 596% to Rs 11,180 million (June 30,
+ 2024: Rs 1,606 million) as in current year, well cost of Balkassar Deep
+ 1-A charged in exploration cost.
+ Analysis of Cash Flow
+ Other income Statement
+ Other income decreased by 12% to Rs 14,529 million (June 30, 2024:
+ Rs 16,574 million) mainly because of lower interest income due to
+ lower interest rate during the year. This decrease is offset by increase
+ Operating activities
+ in exchange gain (due to depreciation of Rupee against US$ (Rs. A total of Rs 106,694 million was available as cash and cash
+ 283.6 at June 30, 2025 vs Rs 278.3 at Jun 30, 2024) and dividend equivalents at the beginning of the year. Cash generated from
+ from investment in mutual funds. operations Rs 23,521 million (Jun 2024: Rs 32,443 million) decrease
+ of 27% mainly due to higher operating and exploration costs paid.
+
+ Taxation
+ Provision for current income tax increased by Rs 4,899 million mainly
+ Investing activities
+ because of reversal of provision in last year on the basis of favorable A total of Rs 4,632 million cash was generated from investing
+ decision of Supreme Court on depletion allowance. Further, decrease activities (Jun 2024: Rs 3,332 million) which consists outlay on
+ in deferred tax charge by Rs 7,224 million is mainly represented account of capital expenditure of Rs 6,084 million (Jun 2024: Rs
+ by charging Balkassar Deep-1A and decrease in decommissioning 12,686 million) and inflow of Rs 10,662 million (Jun 2024: Rs 15,969
+ liability due to revision in estimates. million) from investments and dividends.
+
+
+ Profit for the year Financing activities
+ Profit after tax increased by 38% to Rs 24,182 million (June 30, 2024: Cash outflow in financing activities related to payment of dividends
+ Rs 39,152 million) mainly due to lower sales, lower other income and was Rs 26,694 million (Jun 2024: Rs 33,569 million) and effect of
+ higher exploration cost. This decrease in profit is offset by decrease exchange rate changes is Rs 1,228 million (Jun 2024: Rs (1,775)
+ in amortization cost, provision for income tax and royalty expense. million). Cash and cash equivalents at the end of year were Rs
+ 109,381 million (Jun 2024: Rs 106,694 million).
+
+
+
+
+64 ANNUAL
+ REPORT 2025
+----
+STATEMENT OF FINANCIAL POSITION
+ As at June 30, 2025
+
+
+ 2025 2024
+ Note Rupees ('000)
+
+ SHARE CAPITAL AND RESERVES
+ Authorized capital 7 5,000,000 5,000,000
+ Issued, subscribed and paid up capital 7 2,838,551 2,838,551
+ Revenue reserves 8 77,255,766 80,013,423
+ 80,094,317 82,851,974
+
+ NON CURRENT LIABILITIES
+ Long term deposits 9 1,060,319 1,028,884
+ Deferred tax liability 10 7,046,574 9,505,111
+ Provisions 11 26,421,877 26,656,704
+ 34,528,770 37,190,699
+
+
+
+
+ CURRENT LIABILITIES AND PROVISIONS
+ Trade and other payables 12 49,402,831 46,129,775
+ Unclaimed dividend 581,130 309,120
+ Provision for income tax 12,396,177 9,407,068
+ 62,380,138 55,845,963
+ CONTINGENCIES AND COMMITMENTS 13
+ 177,003,225 175,888,636
+ The annexed notes 1 to 46 form an integral part of these financial statements.
+
+
+
+
+ Khalid Nafees Shuaib A. Malik Abdus Sattar
+ Chief Financial Officer Chief Executive Director
+
+
+
+136 ANNUAL
+ REPORT 2025
+----
+NOTES TO AND FORMING PART
+ OF THE FINANCIAL STATEMENTS
+ For the year ended June 30, 2025
+
+ 2025 2024
+ Rupees ('000)
+
+ 12. TRADE AND OTHER PAYABLES
+ Creditors 435,290 486,197
+ Due to related parties
+ Attock Hospital (Private) Limited 4,800 3,419
+ Attock Petroleum Limited 22,315 62,691
+ Attock Sahara Foundation 25 24
+ Attock Refinery Limited 17,134 22,392
+ National Refinery limited - 626
+ General Staff Provident Fund 213 265
+ Workers' Profit Participation Fund - note 12.1 1,587,244 2,794,539
+ Due to joint operating partners
+ The Attock Oil Company Limited 19,535 28,017
+ Others 2,381,216 3,200,564
+ Accrued liabilities 4,967,239 5,662,588
+ Contract liabilities - advances from customers 298,349 332,804
+ Royalty payable to Government of Pakistan 726,293 908,998
+ Excise duty payable 27,172 28,483
+ Petroleum levy payable 764 27,251
+ Workers' Welfare Fund payable 1,324,336 1,404,198
+ Liability for staff compensated absences 23,715 19,332
+ Other liabilities - note 12.2 37,567,191 31,147,387
+ 49,402,831 46,129,775
+ 12.1 Workers' Profit Participation Fund
+ Payable at beginning of the year 2,794,539 1,820,773
+ Amount allocated during the year 1,587,244 2,794,539
+ Amount paid to the Fund's trustees (2,794,539) (1,820,773)
+ Payable at end of the year 1,587,244 2,794,539
+ 12.2 This represents payment received from a customer on account of additional revenue and related
+ sales tax due to enhanced gas price incentive as explained in note 25.1.
+
+
+
+
+158 ANNUAL
+ REPORT 2025
+----
+NOTES TO AND FORMING PART
+OF THE FINANCIAL STATEMENTS
+For the year ended June 30, 2025
+
+13. CONTINGENCIES AND COMMITMENTS
+13.1 Contingencies:
+ There were no material contingencies which warrant disclosure as at June 30, 2025 (2024: Rs nil).
+ 2025 2024
+ Rupees ('000)
+13.2 Commitments:
+ Share in joint operations 23,398,725 16,498,572
+ Own fields - 118,738
+ Letter of credit issued by banks on behalf of the Company 537,928 283,632
+14. PROPERTY, PLANT AND EQUIPMENT
+ Operating assets - note 14.1 4,938,209 4,761,031
+ Capital work in progress - note 14.4 2,866,845 1,072,638
+ 7,805,054 5,833,669
+
+
+
+
+ PAKISTAN OILFIELDS LIMITED 159
+----
+NOTES TO AND FORMING PART
+OF THE FINANCIAL STATEMENTS
+For the year ended June 30, 2025
+
+ 2025 2024
+ Rupees ('000)
+
+22.2 The ageing analysis of other receivables from related parties
+ is as follows:
+ Upto 3 months 1,343,467 691,417
+ 3 to 6 months - -
+ More than 6 months - -
+ 1,343,467 691,417
+23. OTHER FINANCIAL ASSETS
+ Investments in mutual funds classified as fair value
+ through profit or loss - note 23.1 38,808,801 37,832,533
+
+ 2025 2024
+ Cost Fair Cost Fair
+23.1 Investments in mutual funds classified value value
+ as fair value through profit or loss at Rupees ('000)
+ June 30 include the following:
+ Quoted securities:
+ Money Market Funds 1,267,989 1,274,349 237,350 241,600
+ Income Funds 37,205,634 37,270,518 37,312,374 37,351,285
+ Shariah Compliant Money Market Fund 264,781 263,934 239,648 239,648
+ 38,738,404 38,808,801 37,789,372 37,832,533
+23.2 The fair value of securities is based on quoted market prices at the statement of financial position
+ date. The quoted market price used is the current bid price.
+
+
+
+
+ PAKISTAN OILFIELDS LIMITED 169
+----
+NOTES TO AND FORMING PART
+ OF THE FINANCIAL STATEMENTS
+ For the year ended June 30, 2025
+
+ Financial assets include Rs 109,278,141 thousand (2024: Rs 106,630,432 thousand) which are subject
+ to interest rate risk. Applicable interest rates for financial assets have been indicated in respective
+ notes.
+ If interest rates had been 1% higher / lower with all other variables held constant, profit after tax for
+ the year would have been Rs 658,521 thousand (2024: Rs 649,185 thousand) higher / lower, mainly
+ as a result of higher / lower interest income from these financial assets.
+ (iii) Price risk
+ Price risk represents the risk that the fair value or future cash flows of a financial instrument will
+ fluctuate because of changes in market prices (other than those arising from interest rate risk or
+ currency risk), whether those changes are caused by factors specific to the individual financial
+ instrument or its issuer, or factors affecting all similar instruments traded in the market.
+ The Company is exposed to equity securities price risk because of investments held by the Company
+ and classified on the statement of financial position as investments classified as fair value through
+ profit or loss. To manage its price risk arising from investments in equity securities, the Company
+ diversifies its portfolio. Diversification of the portfolio is done in accordance with the investment
+ policy of the Company.
+ Financial assets include Rs 38,808,801 thousand (2024: Rs 37,832,533 thousand) which are subject
+ to price risk.
+ If prices had been 1% higher / lower with all other variables held constant, profit after tax for the year
+ would have been Rs 291,066 thousand (2024: Rs 230,779 thousand) higher / lower, mainly as a result
+ of exposure to fluctuation in prices of these financial assets.
+ 37.3.2 Capital risk management
+ The Company’s objectives when managing capital are to ensure the Company’s ability not only to
+ continue as a going concern but also to meet its requirements for expansion and enhancement of its
+ business, maximize return of shareholders and optimize benefits for other stakeholders to maintain
+ an optimal capital structure and to reduce the cost of capital.
+ In order to achieve the above objectives, the Company may adjust the amount of dividends paid to
+ shareholders, issue new shares through bonus or right issue or sell assets to reduce debts or raise
+ debts, if required.
+ Consistent with others in the industry, the Company monitors capital on the basis of the gearing
+ ratio. The gearing ratio of the Company has always been low and the Company has mostly financed
+ its projects and business expansions through equity financing. Further, the Company is not subject
+ to externally imposed capital requirements.
+
+
+
+
+184 ANNUAL
+ REPORT 2025
+----
+NOTES TO AND FORMING PART
+ OF THE FINANCIAL STATEMENTS
+ For the year ended June 30, 2025
+
+ 2025 2024
+ Basis of Relationship Rupees ('000)
+ Attock Petroleum Limited (APL) 7.0175% share
+ Purchase of fuel and lubricants holding & common 746,931 2,110,053
+ Sale of solvent oil directorship 515,505 545,368
+ Rental income 2,011 1,400
+ Purchase of services 1,112 839
+ Purchase of goods 106,134 3,429
+ Reimbursement of expenses incurred
+ by POL on behalf of APL 39,519 41,368
+ Dividend received 261,927 218,272
+ Attock Information Technology (Private) Limited 10% share holding &
+ Purchase of services common directorship 89,711 81,987
+ Attock Cement Pakistan Limited Common
+ Reimbursment of expenses incurred by directorship
+ ACPL on behalf of POL 3,964 -
+ Reimbursment of expenses incurred by
+ POL on behalf of ACPL 112 -
+ Attock Hospital (Private) Limited Common
+ Purchase of medical services directorship 20,044 20,112
+ Attock Sahara Foundation Common
+ Purchase of services directorship 1,101 -
+ Other associated entities
+ Dividend paid 19,567 18,290
+ Other related parties
+ Remuneration of Chief Executive, Directors Honorarium & Key
+ Management Personnel including benefits & perquisites 310,401 217,239
+ Dividend paid to Key Management personnel 17,275 283,700
+ Contribution to staff retirement benefits plans
+ Management Staff Pension Fund and Gratuity Fund 143,080 123,728
+ Approved Contributory Provident Funds 48,856 40,606
+ Contribution to Workers' Profit Participation Fund 1,587,244 2,794,539
+
+ 41.2 Details of associated Company incorporated outside Pakistan with whom the Company had
+ entered into transaction or had agreements are as follows:
+ i) Name of undertaking The Attock Oil Company Limited
+ ii) Country of Incorporation United Kingdom
+ iii) Basis of association Parent Company
+ iv) Aggregate %age of shareholding 52.77%
+
+
+
+
+190 ANNUAL
+ REPORT 2025
+----
+NOTES TO AND FORMING PART
+OF THE FINANCIAL STATEMENTS
+For the year ended June 30, 2025
+
+ Working interest
+ Exploration licenses / Leases Location and address 2025 2024
+ District(s) Province(s) %
+
+ Operated by Pakistan Petroleum Limited
+ Adhi Mining Lease (72/Pakistan) Rawalpindi, Chakwal Punjab 11.00 11.00
+ Hisal (3372-23) Rawalpindi, Chakwal, Attock Punjab 25.00 25.00
+
+ Operated by Mari Energies Limited
+ Taung (2567-12) Jamshoro Sindh 40.00 40.00
+ Nareli (3068-9) Loralai, Sibi, Harnai Balochistan 30.40 32.00
+
+ * Pre-commerciality interest
+
+45. NON-ADJUSTING EVENT AFTER THE STATEMENT OF FINANCIAL POSITION DATE
+ The Board of Directors in its meeting held on August 11, 2025 has proposed a final dividend for the
+ year ended June 30, 2025 @ Rs 50 per share, amounting to Rs 14,192,755 thousand for approval of
+ the members in the Annual General Meeting to be held on October 15, 2025.
+46. GENERAL
+46.1 Capacity
+ Following is production from the Company’s fields including proportionate share from all operated
+ and non-operated joint ventures:
+ Product Unit 2025 2024
+ Crude Oil US Barrels 1,622,327 1,730,118
+ Gas Million Cubic Feet 19,362 22,548
+ LPG Metric Tonnes 48,607 50,280
+ Sulphur Metric Tonnes 560 614
+ Solvent Oil US Barrels 19,530 18,647
+ Considering the nature of the Company's business, information regarding installed capacity has no
+ relevance.
+46.2 Number of employees 2025 2024
+ Total number of employees as at June 30, 663 661
+ Total number of employees at fields as at June 30, 487 487
+ Average number of employees during the year 653 668
+ Average number of employees at fields during the year 481 492
+
+
+
+
+ PAKISTAN OILFIELDS LIMITED 193
+----
+CONSOLIDATED STATEMENT OF
+ FINANCIAL POSITION
+ As at June 30, 2025
+
+ 2025 2024
+ Note Rupees ('000)
+
+ SHARE CAPITAL AND RESERVES
+ Equity attributable to owners of POL
+ Authorised capital 7 5,000,000 5,000,000
+ Issued, subscribed and paid up capital 7 2,838,551 2,838,551
+ Capital reserves 8 2,082,504 2,080,985
+ Revenue reserves 9 77,793,974 81,814,076
+ Gain on remeasurement of investment at fair value
+ through Other Comprehensive Income (OCI) 3,531 3,706
+ 82,718,560 86,737,318
+ Non-Controlling Interest 106,458 112,830
+ 82,825,018 86,850,148
+ NON CURRENT LIABILITIES
+ Long term deposits 10 1,183,117 1,144,334
+ Deferred tax liability 11 8,062,123 10,396,826
+ Provisions 12 26,435,507 26,678,100
+ 35,680,747 38,219,260
+ CURRENT LIABILITIES AND PROVISIONS
+ Trade and other payables 13 49,451,440 46,193,503
+ Unclaimed dividend 581,130 309,120
+ Provision for income tax 12,405,082 9,418,032
+ 62,437,652 55,920,655
+ CONTINGENCIES AND COMMITMENTS 14
+ 180,943,417 180,990,063
+
+ The annexed notes 1 to 50 form an integral part of these consolidated financial statements.
+
+
+
+
+ Khalid Nafees Shuaib A. Malik Abdus Sattar
+ Chief Financial Officer Chief Executive Director
+
+
+
+206 ANNUAL
+ REPORT 2025
+----
+NOTES TO AND FORMING PART OF THE
+CONSOLIDATED FINANCIAL STATEMENTS
+For the year ended June 30, 2025
+
+14. CONTINGENCIES AND COMMITMENTS
+
+14.1 Contingencies
+
+14.1.1 POL
+
+ There were no material contingencies which warrant disclosure as at June 30, 2025 (2024: Rs nil).
+
+14.1.2 CAPGAS
+
+ In 2018, the Islamabad High Court held that the use of cylinders for the supply of LPG by the
+ Company did not attract the levy and charge of sales tax under Sales Tax Act, 1990 and consequently
+ the Company was not entitled to claim and adjust input tax amounting to Rs 5,644 thousand. The
+ Company has filed an appeal with the Supreme Court of Pakistan which is pending adjudication.
+ The management and legal advisor of the Company are confident that the matter will be decided
+ in favour of the Company. Accordingly, no provision has been made in the financial statements of
+ CAPGAS.
+
+14.2 Group's share in contingencies of associates
+ 2025 2024
+ Rupees ('000)
+
+ a) Claims not acknowledged as debt including claims in
+ respect of delayed payment charges by crude oil suppliers
+ and freight claims 1,395,000 1,340,000
+
+ b) Claims raised on certain Oil Marketing Companies (OMCs)
+ in respect of delayed payment charges not acknowledged
+ as debt by the OMCs 1,267,500 1,267,500
+
+ c) Corporate guarantees and indemnity bonds issued by
+ associates 1,024,321 1,021,822
+
+ d) Guarantees issued by bank on behalf of associates 512,516 417,804
+
+ e) Other contingencies based on financial statements of
+ associates 127,793 135,556
+
+ f) An associate has filed an Intra Court Appeal before Division Bench of Lahore High Court in
+ respect of report of Inquiry Commission constituted to probe shortage of Petroleum Products
+ in the Country. The Inquiry Commission held OGRA and OMCs responsible for Petroleum
+ Products shortage crises in the month of June, 2020. The associate is confident that it will be
+ able to defend its stance effectively in the Lahore High Court.
+
+
+
+
+ PAKISTAN OILFIELDS LIMITED 231
+----
+NOTES TO AND FORMING PART OF THE
+CONSOLIDATED FINANCIAL STATEMENTS
+For the year ended June 30, 2025
+
+ 2025 2024
+ Rupees ('000)
+
+24.2 The ageing analysis of receivable from related parties is as follows:
+ Upto 3 months 1,343,467 691,417
+ 3 to 6 months - -
+ More than 6 months - -
+ 1,343,467 691,417
+
+25. OTHER FINANCIAL ASSETS
+
+ Investments in mutual funds classified as fair value
+ through profit or loss - note 25.1 38,808,801 37,832,533
+
+25.1 Investments in mutual funds classified as fair value through profit or loss at June 30 include
+ the following:
+ 2025 2024
+ Cost Fair value Cost Fair value
+ Rupees ('000) Rupees ('000)
+
+ Quoted securities:
+
+ Money Market Funds 1,267,989 1,274,349 237,350 241,600
+ Income Funds 37,205,634 37,270,518 37,312,374 37,351,285
+ Shariah Compliant Money Market Fund 264,781 263,934 239,648 239,648
+ 38,738,404 38,808,801 37,789,372 37,832,533
+
+25.2 The fair value of securities is based on quoted market prices at the statement of financial position
+ date. The quoted market price used is the current bid price.
+26. SHORT TERM INVESTMENTS
+ This represents Treasury Bills carried at amortised cost with maturity of less than three months at
+ yield ranging from 11.21% to 19.99% (2024: 19.98% to 22.84%) per annum.
+
+
+
+
+ PAKISTAN OILFIELDS LIMITED 243
+----
+NOTES TO AND FORMING PART OF THE
+ CONSOLIDATED FINANCIAL STATEMENTS
+ For the year ended June 30, 2025
+
+ 2025 2024
+ Rupees ('000)
+
+ Other related parties
+ Remuneration of Chief Executive, Directors Honorarium & Key
+ Management personnel including benefits & perquisites 310,401 217,239
+ Dividend paid to key management personnel 17,275 283,700
+ Contribution to staff retirement benefits plans
+ Management Staff Pension Fund and Gratuity Fund 143,080 123,728
+ Approved Contributory Provident Funds 48,856 40,606
+ Contribution to Workers' Profit Participation Fund 1,591,760 2,800,599
+ 45.2 Details of associated Company incorporated outside Pakistan with whom the Company had
+ entered into transaction or had agreements are as follows:
+ i) Name of undertaking The Attock Oil Company Limited
+ ii) Country of Incorporation United Kingdom
+ iii) Basis of association Parent Company
+ iv) Aggregate %age of shareholding 52.77%
+ 46. CONTRIBUTORY PROVIDENT FUND
+ Investments out of provident fund have been made in accordance with the provisions of section 218
+ of the Companies Act, 2017 and the rules formulated for the purpose.
+
+
+
+
+268 ANNUAL
+ REPORT 2025
+----
+NOTES TO AND FORMING PART OF THE
+ CONSOLIDATED FINANCIAL STATEMENTS
+ For the year ended June 30, 2025
+
+ Working interest
+ Exploration licenses / Leases Location and address 2025 2024
+ District(s) Province(s) %
+
+ Operated by Orient Petroleum Inc
+ Bhangali D&P Lease (65/PAK/90) Rawalpindi Punjab 7.00 7.00
+ Dhurnal Mining Lease (59/Pakistan) Attock Punjab 5.00 5.00
+ Ratana D&P Lease (94/PAK/94) Attock Punjab 4.55 4.55
+
+ Operated by Pakistan Petroleum Limited
+ Adhi Mining Lease (72/Pakistan) Rawalpindi, Chakwal Punjab 11.00 11.00
+ Hisal (3372-23) Rawalpindi, Chakwal, Attock Punjab 25.00 25.00
+
+ Operated by Mari Energies Limited
+ Taung (2567-12) Jamshoro Sindh 40.00 40.00
+ Nareli (3068-9) Loralai, Sibi, Harnai Balochistan 30.40 32.00
+
+ * Pre-commerciality interest
+
+ 50. GENERAL
+ 50.1 Non-adjusting event after the statement of financial position date
+ The Board of Directors in its meeting held on August 11, 2025 has proposed a final dividend for the
+ year ended June 30, 2025 @ Rs 50 per share, amounting to Rs 14,192,755 thousand for approval of
+ the members in the Annual General Meeting to be held on October 15, 2025.
+ 50.2 Capacity
+ POL
+ Following is production from the Company’s fields including proportionate share from all operated
+ and non-operated joint ventures:
+ Product Unit 2025 2024
+ Crude Oil US Barrels 1,622,327 1,730,118
+ Gas Million Cubic Feet 19,362 22,548
+ LPG Metric Tonnes 48,607 50,280
+ Sulphur Metric Tonnes 560 614
+ Solvent Oil US Barrels 19,530 18,647
+ Considering the nature of the Company's business, information regarding installed capacity has no
+ relevance.
+ CAPGAS
+ Considering the nature of the Company's business, information regarding capacity has no relevance.
+ 50.3 Number of employees 2025 2024
+ Total number of employees as at June 30, 682 679
+ Total number of employees at fields as at June 30, 487 487
+ Average number of employees during the year 672 686
+ Average number of employees at fields during the year 481 492
+
+
+
+
+272 ANNUAL
+ REPORT 2025
+----
+CATEGORIES OF SHAREHOLDERS
+As at June 30, 2025
+
+
+ S.No. Categories of Shareholders No. of Shares Held Percentage
+ Shareholders (%)
+
+ 1 Directors and their spouse(s) and minor children
+ Mr. Laith G. Pharaon 1 200 * 0.00
+ Mr. Wael G. Pharaon 1 200 * 0.00
+ Mr. Shuaib A. Malik (Chairman & Chief Executive) 3 3,191,150 1.12
+ Mr. Abdus Sattar 1 200 * 0.00
+ Mr. Agha Sher Shah 2 1,001 0.00
+ Mr. Sajid Nawaz 1 200 * 0.00
+ Mr. Shamim Ahmad Khan 1 500 0.00
+ Mr. Babar Bashir Nawaz 1 145,000 0.05
+ Mrs. Mehnaz Babar
+ (Spouse of Mr. Babar Bashir Nawaz) 1 73,000 0.03
+ 2 Associated Companies, undertakings and
+ related parties 10 149,975,525 52.84
+ 3 NIT & ICP 2 347,782 0.12
+ 4 Banks Development Financial Institutions,
+ Non Banking Financial Institutions. 9 9,765,782 3.44
+ 5 Insurance Companies 15 34,206,716 12.05
+ 6 Modarabas and Mutual Funds 30 1,825,818 0.64
+ 7 General Public
+ a. Local 12,273 61,431,840 21.64
+ b. Foreign 476 765,375 0.27
+
+ 8 Foreign Companies 23 4,929,194 1.74
+ 9 Others 267 17,195,621 6.06
+ Total 13,117 283,855,104 100.00
+
+ * 200 shares shown against the name of each Director are held in trust.
+
+ Share holders holding 10% or more Shares Held Percentage
+ The Attock Oil Company Limited 149,794,518 52.77
+
+
+
+
+ PAKISTAN OILFIELDS LIMITED 279

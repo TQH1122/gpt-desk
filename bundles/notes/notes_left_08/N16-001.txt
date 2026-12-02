@@ -1,0 +1,94 @@
+Label: N16-001
+Company: Adam Sugar Mills Limited
+Report year (YEAR): 2025
+
+As at the reporting date, ten out of the fifteen cases remain pending before the NIRC, while all fifteen cases are
+pending adjudication before the Punjab Labour Appellate Tribunal No. II, Multan. Based on the opinion of the
+Company’s legal counsel, the Company has a good arguable case on merit and no adverse outcome is expected.
+Accordingly, no additional provision has been recognized in these financial statements in respect of these matters.
+
+23.2 Previously reported contingency, resolved during the year.
+
+23.2.1 As disclosed in the financial statements of the Company for the year ended 30 September 2024 (refer Note 22.1.5
+(2)), this matter was previously reported as a contingent liability, which stated that the Commissioner Inland
+Revenue had raised a demand alleging that the Company had claimed inadmissible input tax on certain
+construction-related goods, including cement, steel, paints, bricks, varnishes, and distempers, for the periods from
+July 2014 to June 2018 and July 2016 to November 2017, in violation of section 8(1)(h) and (i) of the Sales Tax
+Act, 1990.
+
+The matter originated with Order-in-Original No. 17/12/2020 & 19/12/2020 dated 29 June 2020 passed by the
+Deputy Commissioner Inland Revenue under section 11(2) of the Sales Tax Act, 1990, creating demands of Rs.
+10.063 million and Rs. 2.997 million, together with default surcharge and penalty. Being aggrieved, the Company
+filed appeals before the Commissioner Inland Revenue (Appeals), Hyderabad, who remanded the matters back to
+the DCIR for further proceedings. Following completion of the remanded proceedings, the DCIR revised the
+demands to Rs. 8.748 million and Rs. 2.997 million, along with default surcharge of Rs. 0.437 million and penalty
+of Rs. 0.150 million.
+The Company filed appeals before the CIR(A), Hyderabad, registered as Appeal Nos. 209 & 210 dated 31
+October 2022, which confirmed the DCIR’s orders and dismissed the appeals for being without legal merit. The :
+confirmed demands were Rs. 9.186 million for the tax period July 2016 to November 2017 and Rs. 3.147 million
+for the tax period July 2014 to June 2018, in accordance with SRO 450(1)/2013 dated 27 May 2013, which
+clarified that input tax is not admissible on goods not directly used in the manufacture of taxable goods.
+Being further aggrieved, the Company filed appeals before the Appellate Tribunal Inland Revenue (Special
+Division Bench), Karachi, registered as STA Nos. 10/KB/2023 and 11/KB/2023, which were dismissed on 1
+August 2024, confirming the CIR(A)’s orders and holding that the demands were legally valid under section 25(5)
+of the Sales Tax Act, 1990. The Company subsequently filed Reference Applications No. 149 & 150 of 2024
+before the Honourable High Court of Sindh, Karachi, which were dismissed on 2 October 2024, confirming that
+the goods in question were used for construction purposes and did not constitute raw materials for the production
+of taxable goods by the Company.
+Subsequently, the Company filed CPLA 1063-K & 1064-K of 2024 before the Supreme Court of Pakistan, which
+vide its order dated 8 May 2025, upheld the decisions of the lower forums and dismissed the petitions, confirming
+that the goods in question do not constitute raw material for taxable production in the Company’s operations.
+As a result of the final adjudication, the Company has recognized a provision of Rs. 12.333 million in these
+financial statements (refer Note 30).
+23.3 Commitments
+As of the reporting date, no material financial commitments were known to exist.
+2025 2024
+24. SALES REVENUE - net Note ———— Rupees —————
+Local sales 24.1 9,896,158,901 7,882,909,511
+Export sales 944,883,844 172,332,881
+10,841,042,745 8,055,242,392
+24.1 Local sales
+Sale of sugar 24.1.1 9,241,215,207 6,945,133,801
+Sale of by-products 24.1.2 654,943,694 937,775,710
+n 9,896,158,901 ———7,882,909,511 |
+----
+Effects on the statement of profit or loss
+For the year ended September 30, 2024
+As previously
+reported As restated Change
+sonoanoaonnn----------------- (Rupees) --------------------------
+Revenue - net 8,055,242,392 8,055,242,392 -
+Cost of sales (7,130,102,302) (7,130,102,302) =
+Gross profit 925,140,090 925,140,090 -
+Administrative expenses (198,307,409) (193,741,440) (4,565,969)
+Selling and distribution expenses 15,230,695 15,230,695 .
+213,538,104 208,972,135 4,565,969
+Operating profit 711,601,986 716,167,955 (4,565,969)
+Finance costs (561,243,026) (565,808,995) 4,565,969
+Other income 23,385,919 23,385,919 -
+Other operating expenses 33,178,867) (33,178,867) -
+(571,035,974) (575,601,943) 4,565,969
+Profit before levies and taxation 140,566,012 140,566,012 -
+Levies (34,028,673) (34,028,673) -
+Profit before taxation 106,537,339 106,537,339 -
+Taxation
+~ Current (93,015,589) (93,015,589) -
+- Prior year 3,115,838 3,115,838 -
+- Deferred 37,608,106 56,447,731 (18,839,625)
+(52,291,645) (33,452,020) (18,839,625)
+Profit after taxation 54,245,694 73,085,319 (18,839,625)
+Earning per share - basic and diluted 3.14 4.23 1,09
+42. GENERAL
+42.1 Plant capacity and actual production
+2025 2024
+Quantity No. of Days Quantity No. of Days
+(Metric Tons) (Metric Tons)
+Crushing capacity 2,400,000 150 2,400,000 150
+Cane crushed 651,341 TS: 684,186 104
+Production - sugar 57,442 115 69,369 104
+42.1.1 During the crushing season 2024-25, mill operated 115 days (2023-2024 : 104 days) out of 180 days, therefore the
+production capacity of the Company remained under utilized mainly due to non-availability of sugar cane.
+2025 2024
+42.2 Number of employees -------------- Number --------------
+Total number of employees as at the year end 493 485
+Average number of employees during the year 668 650

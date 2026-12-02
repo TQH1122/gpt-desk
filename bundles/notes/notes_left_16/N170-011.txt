@@ -1,0 +1,786 @@
+Label: N170-011
+Company: JSGCL
+Report year (YEAR): 2017
+
+Directors Report
+The Earnings per Share (EPS) of the Company for the year stood at Rs. 2.25 against EPS of Rs. 4.13 for the corresponding
+period last year, reflecting a decline of 45.5 percent. The decline in profitability is directly attributable to the significant
+lower volumes at the bourse during the last six months in the period under consideration. Further, the change in tax
+regime has also impacted the bottom line. These were all market related factors whereas the Company was once again
+able to increase its overall market share despite all challenges. Going forward, as the volumes at the bourse improves;
+the Company is poised to capitalize on the back of its growing market share.
+
+Moreover, the Company is focused on maintaining its growth momentum in the long run. Management is acutely
+monitoring its resources to reap the maximum benefits for its shareholders. This involves optimizing revenue generation
+from treasury management, core brokerage and fee based operations whilst at the same time rationalizing our cost
+base.
+
+Appropriation of Profits
+
+Profit for the year ended, along with distributable profit at year-end, has been appropriated as follows:
+ Year ended Year ended
+ December 31, 2017 December 31, 2016
+ .............. (PKR)...............
+ Un - appropriated profit brought forward 298,900,188 559,612,692
+ Profit after tax 85,529,703 171,035,496
+ Transactions with owners recognized directly
+ in equity
+ Amount paid in excess of face value of
+ 11,993,000 shares@ PKR 46 /share - (431,748,000)
+
+ Un - appropriated profit carried forward 384,429,891 298,900,188
+
+
+The Board of Directors of the Company has not proposed any distribution to shareholders for the year ended December
+31, 2017 on account of future liquidity requirements.
+
+Corporate Governance and Financial Reporting Framework
+
+The Directors confirm compliance with the Code of Corporate Governance ('the Code') for the following matters:
+
+ The financial statements, prepared by the management of the Company, present its state of affairs fairly, the result
+ of its operations, cash flows and changes in equity.
+
+ Proper books of account of the Company have been maintained.
+
+ Appropriate accounting policies have been consistently applied in preparation of financial statements and accounting
+ estimates are based on reasonable and prudent judgment.
+
+ International Financial Reporting Standards (IFRS), as applicable in Pakistan have been followed in preparation of
+ financial statements and any departures therefrom has been adequately disclosed and explained.
+
+ The system of internal control is sound in design and has been effectively implemented and monitored.
+
+ There are no significant doubts upon the Company's ability to continue as a going concern.
+
+ Reasons for significant deviation from the last year's operating results have been explained in the relevant section
+ of the Directors Report.
+
+
+
+
+ 30
+----
+Balance Sheet
+As at December 31, 2017
+ 2017 2016
+ Note ---------------------(Rupees)---------------------
+EQUITY AND LIABILITIES
+Share capital and reserves
+
+Authorised : 150,000,000 (December 31, 2016:
+ 150,000,000) ordinary shares of Rs.10 each 1,500,000,000 1,500,000,000
+
+
+
+
+Issued, subscribed and paid-up share capital 4 380,070,000 380,070,000
+Share premium 1,810,104,900 1,810,104,900
+Unrealised gain on revaluation of available-for-sale investments - net 26,811,763 66,427,871
+Unappropriated profit 384,429,891 298,900,188
+ 2,601,416,554 2,555,502,959
+
+
+
+
+LIABILITIES
+Current liabilities
+Creditors, accrued expenses and other liabilities 5 1,161,037,703 1,902,713,070
+
+
+
+
+ 3,762,454,257 4,458,216,029
+
+Contingencies and commitments 6
+
+
+
+
+The annexed notes 1 to 33 form an integral part of these financial statements.
+
+
+
+ Raja Abdullah Khan Muhammad Kamran Nasir Muhammad Umair Arif
+ Chairman Chief Executive Officer Chief Financial Officer
+
+
+
+ 48
+----
+Notes to the Financial Statements
+For the year ended December 31, 2017
+3.20 Operating segments
+
+ An operating segment is a component of the Company that engages in business activities from which it may earn revenues
+ and incur expenses, including revenues and expenses that relate to transactions with any of the Company's other components.
+ An operating segment's operating results are reviewed regularly by the Board of Directors and Chief Executive Officer to
+ make decisions about resources to be allocated to the segment and assess its performance, and for which discrete financial
+ information is available.
+
+ The operating segments of the Company are as follows:
+
+ Brokerage
+
+ The brokerage activities include services provided in respect of share brokerage, money market brokerage, forex brokerage,
+ commodity brokerage and share subscription commission.
+
+ Investment and treasury
+
+ It consists of capital market, money market investment and treasury functions. The activities include profit on bank deposit,
+ term deposit receipts, capital gains on equity and debt securities, mark-up income on margin financing, term finance
+ certificates and sukuks and dividend income.
+
+ Other operations
+
+ It consists of advisory and consultancy function.
+
+4. ISSUED, SUBSCRIBED AND PAID-UP SHARE CAPITAL
+
+ 2017 2016 2017 2016
+ Number of shares ----------------(Rupees)----------------
+
+ 20,009,700 20,009,700 Ordinary shares of Rs. 10
+ each fully paid in cash 200,097,000 200,097,000
+
+ 29,990,300 29,990,300 Ordinary shares of Rs. 10 each
+ issued as fully paid bonus shares 299,903,000 299,903,000
+ (11,993,000) (11,993,000) Buy back of 11,993,000 shares
+ having face value of Rs. 10 each (119,930,000) (119,930,000)
+ 38,007,000 38,007,000 380,070,000 380,070,000
+
+4.1 Parent company held 25,525,169 (2016: 25,525,169) ordinary shares of Rs.10 each at year end.
+
+4.2 There is only one class of ordinary shares.
+
+4.3 Pattern of shareholding
+
+ 2017 2016 2017 2016
+
+ Particulars / name of the
+ Number of shares Percentage of holding
+ shareholders
+
+ 25,525,169 25,525,169 JS Bank Limited 67.15% 67.15%
+ 10,166,832 10,166,832 Global Investment House, Kuwait 26.75% 26.75%
+ 1,735,823 1,721,223 Individuals 4.57% 4.53%
+ 340,323 340,323 Insurance Company 0.90% 0.90%
+ 238,853 253,453 Joint Stock Companies 0.63% 0.67%
+ 38,007,000 38,007,000 100% 100%
+
+
+ 61
+----
+Notes to the Financial Statements
+For the year ended December 31, 2017
+
+ 2017 2016
+ Note ---------------------(Rupees)---------------------
+5. CREDITORS, ACCRUED EXPENSES AND
+ OTHER LIABILITIES
+
+ Trade creditors 5.1 994,962,051 1,739,633,582
+ Accrued expenses 46,511,016 48,474,628
+ Provision for staff bonus 5.2 39,880,732 31,614,750
+ Unclaimed dividend 3,431,342 3,425,985
+ Provision for Workers' Welfare Fund 5.3 36,701,439 32,651,558
+ Unrealised loss on revaluation of future equity transactions - 14,172,626
+ Others 39,551,123 32,739,941
+ 5.4 1,161,037,703 1,902,713,070
+
+5.1 This includes payables to PSX and National Clearing Company of Pakistan Limited (NCCPL) amounting to Rs.1.488 million
+ (2016: Rs.1.085 million) and Rs. 300.118 million (2016: Rs. 663.562 million) respectively in respect of trading in securities,
+ settled subsequent to the year end.
+
+ 2017 2016
+ ---------------------(Rupees)---------------------
+5.2 Movement of provision for staff bonus is as follows:
+
+ Balance at the beginning of the year 31,614,750 41,045,950
+ Paid during the year (33,349,015) (30,231,200)
+ Charged during the year 41,614,997 20,800,000
+ Balance at the end of the year 39,880,732 31,614,750
+
+
+5.3 Prior to certain amendments made through the Finance Acts of 2006 and 2008, Worker Welfare Fund (WWF) was levied at
+ 2% of the total income assessable under the Income Tax Ordinance, 2001 excluding income falling under the Final Tax Regime
+ (FTR). Through Finance Act, 2008, an amendment was made in Section 4(5) of the WWF Ordinance, 1971 (the Ordinance)
+ whereby WWF liability is applicable at 2% of the higher of the profit before taxation as per the accounts or declared income
+ as per the income tax return.
+
+ Aggrieved by the amendments made through the Finance Act, 2008, certain stakeholders filed petition against the changes
+ in the Lahore High Court which struck down the aforementioned amendments to the WWF Ordinance in 2011. However,
+ the Honorable High Court of Sindh in the year 2013 did not accept the above arguments and declared the amendments
+ made through Finance Act as valid. Both these decisions were later challenged in the Honorable Supreme Court of Pakistan.
+
+ In 2016, the Honorable Supreme Court of Pakistan passed a judgment on November 10, 2016, declaring the insertion of
+ amendments introduced in the Finance Acts pertaining to Workers Welfare Fund as unlawful and thereby striking down
+ such amendments. However, a petition has been filed in the Honorable Supreme Court of Pakistan for the review of the
+ aforementioned judgement. In view of the said review petition, the Company has on conservative basis continued to maintain
+ provision against the Federal Workers' Welfare Fund as at the year end.
+
+ Further, in view of promulgation of Sindh Workers' Welfare Fund Act, 2014, wherein the financial institutions have also been
+ brought into definition of Industrial establishments, the Company has on the basis of the opinion of its legal / tax advisor
+ recognised a provision of Rs. 4.049 million (December 31, 2016: Rs. 4.878 million) for the year.
+
+5.4 Included herein is a sum of Rs. 14.368 million (2016: Rs. 144,611million) payable to related parties.
+
+
+ 62
+----
+Notes to the Financial Statements
+For the year ended December 31, 2017
+ 2017 2016
+ ---------------------(Rupees)---------------------
+
+6. CONTINGENCIES AND COMMITMENTS
+
+6.1 Contingencies
+
+ There are no outstanding contingencies as at December 31, 2017 (December 31, 2016: Nil) other than tax contingencies
+ disclosed in note 24 of these financial statements.
+
+
+6.2 Commitments
+ Net - future sale transactions of equity securities
+ entered into by the Company in respect of
+ which the settlement is outstanding 323,632,355 750,928,880
+
+ Bank Guarantee from a commercial bank in favor
+ of National Clearing Company of Pakistan Limited
+ expiring on May 31, 2018 400,000,000 -
+
+ Outstanding settlements against
+ margin financing contracts - net 4,528,519 (180,189,452)
+
+
+ 2017 2016
+ Note ---------------------(Rupees)---------------------
+
+7. PROPERTY AND EQUIPMENT
+
+ Property and equipment 7.1 72,418,722 65,654,048
+
+
+7.1 Property and equipment
+
+ 2017
+ Cost Rate Accumulated Depreciation Written down
+ As at Additions / As at (%) As at For the As at value as at
+ January 01, (disposals) December 31, January 01, year / December 31, December 31,
+ 2017 2017 2017 (disposals) 2017 2017
+ --------------------(Rupees)-------------------- --------------------------------(Rupees)--------------------------------
+
+Office equipment 94,766,336 9,545,978 103,619,429 25 69,190,663 12,460,433 81,092,360 22,527,069
+ (692,885) (558,736)
+Office furniture 24,006,240 7,849,918 31,856,158 10 14,727,738 2,253,298 16,981,036 14,875,122
+ - -
+Motor vehicles 53,235,418 14,737,325 67,972,743 20 22,435,545 10,520,667 32,956,212 35,016,531
+ - -
+ 172,007,994 32,133,221 203,448,330 106,353,946 25,234,398 131,029,608 72,418,722
+ (692,885) (558,736)
+
+
+
+
+ 63
+----
+Notes to the Financial Statements
+For the year ended December 31, 2017
+ 2016
+ Opening (Charge)/ Charge to other Closing
+ reversal to comprehensive
+ profit and loss income
+ account
+ -----------------------------------(Rupees)-----------------------------------
+ Taxable temporary difference
+ Revaluation of investments (3,051,458) 395,557 (16,529,110) (19,185,011)
+ Deductible temporary differences
+ Accelerated depreciation
+ for tax purposes 356,395 1,288,639 - 1,645,034
+ Difference in accounting and tax
+ base of intangible assets 212,813 (174,892) - 37,921
+ Provision for doubtful debts 119,411,067 1,584,329 - 120,995,396
+ 116,928,817 3,093,633 (16,529,110) 103,493,340
+
+
+ 2017 2016
+ Note ---------------------(Rupees)---------------------
+12. SHORT TERM INVESTMENTS
+ Financial asset at fair value through
+ profit or loss - held-for-trading
+ Quoted equity securities 12.1 322,414,005 746,234,904
+ Term finance / sukuk certificates - secured 12.2 17,677,751 33,090,538
+ Units of mutual fund 12.3 225,000,000 -
+ Available-for-sale 565,091,756 779,325,442
+ Privately placed term finance certificates - unsecured 12.4 - -
+ Unquoted equity securities - shares in PSX - 40,394,421
+ - 40,394,421
+ Advance against subscription of sukuk certificates 12.5 52,000,000 -
+ 617,091,756 819,719,863
+12.1 Quoted Equity Securities
+ Number of shares Name of Company Note 2017 2016
+ 2017 2016 Average Cost ---------Fair Value---------
+ -------------------------(Rupees)-------------------------
+ - 2,224,000 The Bank of Punjab - - 39,253,600
+ 353,500 304,500 Fauji Fertilizer Company Limited 27,414,810 27,965,385 31,780,665
+ 21,500 176,500 National Bank of Pakistan 1,045,200 1,044,040 13,218,085
+ - 300,000 Nishat Chunian Limited - - 18,729,000
+ Oil & Gas Development
+ 239,500 291,500 Company Limited 39,068,807 38,988,205 48,199,525
+ Pakistan State Oil
+ 263,500 132,500 Company Limited 12.1.1 78,352,156 77,234,485 57,532,828
+ - 940,000 TPL Corp Limited - - 16,572,200
+ 70,000 - United Bank Limited 12,600,740 13,157,900 -
+
+
+ 67
+----
+Notes to the Financial Statements
+For the year ended December 31, 2017
+ Number of shares Name of Company Note 2017 2016
+ 2017 2016 Average Cost ---------Fair Value---------
+ -------------------------(Rupees)-------------------------
+ 56,500 78,000 Attock Refinery Limited 13,062,222 13,227,780 33,173,400
+ D. G. Khan Cement
+ 118,000 380,000 Company Limited 14,917,468 15,778,960 84,257,400
+ 163,000 523,000 Engro Fertilizers Limited 10,747,356 11,038,360 35,553,540
+ - 14,500 Engro Foods Limited - - 2,783,130
+ 129,000 342,000 Engro Corporation Limited 35,776,669 35,442,750 108,102,780
+ 165,500 258,000 Fauji Cement Company Limited 4,132,480 4,139,155 11,630,640
+ 1,000 - International Steels Limited 100,217 106,465 -
+ - 126,500 Hascol Petroleum Limited - - 42,696,280
+ - 82,000 MCB Bank Limited - - 19,501,240
+ Maple Leaf Cement
+ 27,000 - Factory Limited 1,915,270 1,847,880 -
+ - 73,000 Nishat Mills Limited - - 11,115,710
+ 1,736,000 1,938,000 Pak Elektron Limited 87,437,094 82,442,640 138,140,640
+ - 7,000 Pakistan Petroleum Limited - - 1,317,260
+ - 57,000 Pakistan Oilfields Limited - - 30,473,340
+ - 94,012 Ghani Global Glass Limited - - 2,203,641
+ 326,570,489 322,414,005- 746,234,904
+ Unrealised loss on
+ remeasurement at fair value
+ through profit or loss (4,156,484) - -
+ 322,414,005 322,414,005 746,234,904
+12.1.1 This investment includes bonus shares having market value of Rs.1.3 million withheld by the investee company during
+ the period as issuance of bonus shares has been made taxable through Finance Act, 2017. Consequently, bonus shares
+ equivalent to 5% representing tax impact of the bonus announcement have been withheld by the investee company.
+ Upon payment of an amount equivalent to market value of 5% bonus shares, these shares were released by the investee
+ company subsequent to the year end.
+12.2 Term Finance / Sukuk Certificates - secured
+ Number of Certificates Name of term finance / sukuks certificates 2017 2016
+ 2017 2016 Average Cost ---------Fair Value---------
+ -------------------------(Rupees)-------------------------
+ Listed
+ Jahangir Siddiqui & Co.
+ 6,000 6,000 Limited VIII - related party 14,262,579 14,306,601 21,012,579
+ Engro Corporation Limited
+ - 1,635 Islamic - Rupiya Sukuk - I - - 8,565,610
+ Engro Corporation Limited
+ 597 597 Islamic - Rupiya Sukuk - II 3,512,349 3,371,150 3,512,349
+ 17,774,928 17,677,751 33,090,538
+ Unrealised loss on
+ remeasurement at fair value
+ through profit or loss (97,177) - -
+ 17,677,751 17,677,751 33,090,538
+
+
+ 68
+----
+Notes to the Financial Statements
+For the year ended December 31, 2017
+12.2.1 Significant terms and conditions of term finance / sukuk certificates outstanding at the year end are as follows:
+
+
+ Name of security Face Unredeemed Mark-up rate (per Maturity Rating
+ value face value/ annum)
+ (Rupees) redemption
+ value (Rupees)
+
+
+Listed debt securities - secured
+
+Jahangir Siddiqui & Co. 6 month
+ Limited VIII 5,000 2,375 kibor + 1.75% April 8, 2019 AA+
+
+Engro Corporation Limited
+ Islamic - Rupiya Sukuk - II 5,000 5,000 13.50% July 10, 2019 AA+
+
+ The term finance / sukuk certificates held by the Company are secured against pledged listed securities and first ranking
+ pari passu floating charge over all movable properties of the issuer.
+12.3 Units of Mutual Fund
+
+ Number of Units Name of Fund 2017 2016
+ 2017 2016 Average Cost ---------Fair Value---------
+ -------------------------(Rupees)-------------------------
+ 21,806,577 - ABL Cash Fund 225,000,000 225,000,000 -
+ 225,000,000 225,000,000 -
+
+
+
+
+12.4 Privately Placed Term Finance Certificates - Unsecured
+ 2017
+ Number of Mark-up Name of company Note Maturity date Cost
+ certificates rate (%) (Rupees)
+
+ 12 11.00% Azgard Nine Limited (Privately 12.4.1 October 19, 326,456,184
+ Placed Term Finance Certificates) 2020
+ Provision for impairment (326,456,184)
+ -
+
+ 2016 -
+
+12.4.1 Considering the financial position of the issuer, the Company has fully provided outstanding amount of the PPTFCs and
+ records mark-up / interest on receipt basis.
+
+12.5 This represents advance against subscription of sukuk certificates of Dawood Hercules Corporation Limited, having tenor
+ of five years and carrying mark-up at the rate of 1% plus 3 months KIBOR. Subsequent to year end, the units are allocated
+ into the CDC account of the Company.
+
+
+
+
+ 69
+----
+Notes to the Financial Statements
+For the year ended December 31, 2017
+ 2017 2016
+ Note ---------------------(Rupees)---------------------
+13. TRADE DEBTS
+
+ Purchase of shares on behalf of clients 460,617,505 834,677,831
+ Advisory services 6,588,070 5,362,467
+ Forex and fixed income commission 7,851,079 8,129,861
+ Commodity 86,542,169 74,777,094
+ 561,598,823 922,947,253
+ Considered doubtful 403,317,987 403,317,987
+ 964,916,810 1,326,265,240
+
+ Provision for doubtful debts 13.1 (403,317,987) (403,317,987)
+ 13.2 561,598,823 922,947,253
+
+13.1 Provision for doubtful debts
+ Balance at the beginning of the year 403,317,987 398,036,891
+ Charged during the year - 7,713,688
+ Reversed during the year - (2,432,592)
+ - 5,281,096
+ Balance at the end of the year 403,317,987 403,317,987
+13.2 Included herein is a sum of Rs. 2.448 million (2016: Rs. 26.368 million) receivable from related parties.
+
+13.3 Trade debts are recognised initially at invoice amount less provision for doubtful debts, if any. The aging analysis for
+ amount receivable from clients for more than five days is as follows:
+
+ Amount due from clients for more than 5 days - gross 665,538,483 675,311,728
+
+ Value of listed shares (collateral) after applying haircut on the basis of VAR 4,194,099,933 5,599,042,414
+
+ Amount receivable from clients exceeding the collateral held from such customers - -
+
+
+14. LOANS AND ADVANCES - considered good
+
+ Current maturity of long term loans - secured 10 5,661,708 4,573,798
+ Advances to staff 2,843,279 2,610,473
+ Advance for purchase of office - unsecured 2,500,000 2,500,000
+ Advance to suppliers 5,126,606 2,877,295
+ 16,131,593 12,561,566
+15. SHORT-TERM DEPOSITS AND PREPAYMENTS
+
+ Deposits 15.1 151,751,252 458,663,478
+ Prepayments
+ - Rent 15.2 28,927,410 1,461,894
+ - Others 3,566,706 1,811,266
+ 184,245,368 461,936,638
+
+
+
+
+ 70
+----
+Notes to the Financial Statements
+For the year ended December 31, 2017
+15.1 This includes Rs.132.072 million (2016: Rs. 417.565 million) given to NCCPL against ready and future exposure.
+
+15.2 Included herein is a sum of Rs. 27.317 million paid to a related party as prepaid rent for new office premises.
+ 2017 2016
+ Note ---------------------(Rupees)---------------------
+16. INTEREST AND MARK-UP ACCRUED
+
+ Accrued mark-up on margin finance 13,946,723 15,444,234
+ Accrued mark-up on term finance / sukuk certificates 912,828 1,077,221
+ Profit receivable on bank deposits 289,518 762,740
+ 15,149,069 17,284,195
+17. OTHER RECEIVABLES
+ Considered good
+ Unrealised gain on revaluation of future equity transactions 2,508,639 -
+ Dividend receivable 7,943,376 2,364,501
+ Others 17.1 11,265,346 7,635,145
+ 21,717,361 9,999,646
+ Sales tax paid on account of forex and advisory 16,009,999 16,009,999
+ Provision made against sales tax paid (16,009,999) (16,009,999)
+ 21,717,361 9,999,646
+
+17.1 Included herein is a sum of Rs. 3.423 million (2016: Rs. 3.526 million) receivable from related parties.
+ 2017 2016
+ Note ---------------------(Rupees)---------------------
+18. CASH AND BANK BALANCES
+ Cash with banks:
+ - Current accounts 2,339,843 2,205,408
+ - PLS accounts 18.1 1,675,931,092 1,045,321,975
+ 1,678,270,935 1,047,527,383
+ Cash in hand 259,000 224,000
+ 18.2 1,678,529,935 1,047,751,383
+18.1 Profit and loss / deposit accounts carry profit rates ranging from 3.75% to 6.25% (2016: 3.75% to 7%) per annum.
+
+18.2 These include balances with the Parent Company amounting to Rs. 1,664.91 million (2016: Rs. 1,034.23 million).
+
+18.3 Detail of customer assets held in designated bank accounts and CDC are as follows:
+ Customer assets held in the designated bank accounts 626,262,739 858,303,360
+ Customer assets held in the CDC 27,350,240,808 34,222,889,870
+18.4 Securities pledged with financial institutions 3,234,085,827 3,252,762,793
+
+ 2017 2016
+ Note ---------------------(Rupees)---------------------
+19. OPERATING REVENUE
+
+ Brokerage and operating income 19.1 529,365,028 450,954,113
+ Advisory and consultancy fee 6,485,215 13,003,681
+ 535,850,243 463,957,794
+
+
+ 71
+----
+Notes to the Financial Statements
+For the year ended December 31, 2017
+19.1 This includes brokerage income on equity amounting to Rs. 210.72 million (December 31, 2016: Rs. 137.53 million) and
+ Rs. 243.34 million (December 31, 2016: Rs. 231.53 million) earned from institutional and retail customers respectively.
+ 2017 2016
+ Note ---------------------(Rupees)---------------------
+20. CAPITAL GAIN ON SALE OF INVESTMENTS
+
+ Gain on sale of investment in open-end mutual funds 4,006 9,728
+ Gain on sale of quoted equity securities 6,758,358 48,950,590
+ Gain on sale of PSX shares 20.1 53,673,985 -
+ Gain on sale of term finance certificates / sukuk certificates 15,897,755 7,323,333
+ Gain on sale of government securities 2,522,250 604,386
+ 78,856,354 56,888,037
+
+20.1 This represents gain on sale of PSX shares, as fully disclosed in note 9.1 and 9.2.
+
+21. ADMINISTRATIVE AND OPERATING EXPENSES
+
+ Salaries and benefits 21.1 307,753,497 230,608,442
+ Contribution to provident fund 21.2 13,058,898 9,811,097
+ Fee for directors / committee meetings 26 2,000,000 900,000
+ Printing and stationery 3,014,193 2,526,743
+ Telephone, fax, telegram and postage 11,317,934 10,369,318
+ Amortisation of intangible assets 8.2 2,223,523 4,089,164
+ Rent, rates and taxes 66,390,469 51,065,469
+ Vehicle running expenses 12,201,246 9,485,667
+ Electricity, gas etc. 8,284,145 7,123,120
+ Legal and professional charges 13,061,691 21,071,686
+ Insurance 12,929,255 11,458,452
+ Newspaper and periodicals 353,117 328,999
+ Entertainment 1,630,883 1,700,024
+ Advertisement and business promotion 10,723,316 15,736,364
+ Office supplies 2,510,114 2,921,957
+ Depreciation expense 7.1 25,234,398 21,905,012
+ Auditors' remuneration 21.3 1,507,000 1,030,000
+ Fees and subscription 28,673,385 15,811,907
+ Conveyance and traveling 26,379,769 13,503,736
+ Repairs and maintenance 12,938,357 12,083,273
+ Computer expenses 9,164,914 6,161,981
+ PSX, Clearing House and CDC charges 48,716,318 35,325,421
+ Royalty 21.4 10,000,000 10,000,000
+ Contract and consultancy charges 4,050,000 3,605,000
+ Donation 21.5 200,000 -
+ Brokerage expenses 10,000 3,375
+ 634,326,422 498,626,207
+
+21.1 Number of employees at the end of the year 222 198
+
+ Average number of employees during the year 212 193
+
+
+ 72
+----
+Notes to the Financial Statements
+For the year ended December 31, 2017
+26. REMUNERATION OF CHIEF EXECUTIVE, DIRECTORS AND EXECUTIVES
+
+ The aggregate amount charged in the financial statements for remuneration, including certain benefits to the Chief Executive,
+ Directors and Executives of the Company is as follows:
+ Chief Executive Directors Executives
+ 2017 2016 2017 2016 2017 2016
+ ---------------------------------------------------------------(Rupees)---------------------------------------------------------------
+ Managerial remuneration 15,272,727 14,181,818 - - 136,909,612 98,239,033
+ Medical allowance - - - - 13,690,967 9,823,903
+ House rent allowance 1,374,545 1,276,364 - - - -
+ Utilities allowance 152,728 141,818 - - - -
+ Staff retirement benefits 1,120,000 1,040,000 - - 9,835,785 6,973,787
+ Medical 64,867 59,011 - - - -
+ Bonus 10,000,000 15,000,000 - - 12,242,475 12,617,750
+ Fees for attending meetings - - 2,000,000 900,000 - -
+
+ 27,984,867 31,699,011 2,000,000 900,000 172,678,839 127,654,473
+
+ Number of persons 1 1 7 7 97 78
+
+27. RELATED PARTY TRANSACTIONS
+
+ Related parties comprise of parent company, major shareholders, associated companies with or without common directors,
+ other companies with common directors, retirement benefit fund, directors, key management personnel and their close
+ family members. Contribution to defined contribution plan (provident fund) are made as per the terms of employment.
+ Remuneration of key management personnel are in accordance with their terms of engagements. Transactions with other
+ related parties are entered into at rates negotiated with them (agreed terms).
+
+ Details of transactions and balances at period end with related parties, other than those which have been disclosed elsewhere
+ in these financial statements, are as follows:
+ 2017 2016
+ Key management Associated Key management Associated
+ personnel of entities other personnel of entities other
+ entity and than parent entity and than parent
+ associate entities company associate entities company
+ ----------------------------------(Rupees)----------------------------------
+ Trade debts
+ Opening balance - 1,156,355 248 1,108,420
+ Invoiced during the year 249,290,939 2,909,356,145 13,097,409 3,093,052,144
+ Received during the year (249,123,469) (2,908,281,763) (13,097,657) (3,093,004,209)
+ Closing balance 167,470 2,230,737 - 1,156,355
+ Trade payable
+ Opening balance 267,986 141,150,723 220,817 1,026,130
+ Invoiced during the year 85,202,709 17,979,736,055 120,716,383 10,704,150,068
+ Paid during the year (85,426,857) (18,106,562,811) (120,669,214) (10,564,025,475)
+ Closing balance 43,838 14,323,967 267,986 141,150,723
+ Loans and advances
+ Opening balance 501,705 - 648,789 -
+ Disbursements during the year - - - -
+ Repayments during the year (501,705) - (147,084) -
+ Closing balance - - 501,705 -
+
+
+ 77
+----
+Notes to the Financial Statements
+For the year ended December 31, 2017
+ Transactions with other related parties 2017 2016
+ ---------------------(Rupees)---------------------
+ Nature of transactions Relationship
+ Royalty expense Key management personnel of the parent 10,000,000 10,000,000
+ Brokerage income Key management personnel 181,139 109,484
+ Capital gain on sale of sukuk
+ certificates Related party 10,000,000 -
+ Contributions to
+ staff provident fund Post - employment benefit plan 13,058,898 9,811,097
+ Director's Remuneration Key management personnel 2,000,000 900,000
+ Purchase of term finance
+ certificates Related party - 83,200,000
+ Sale of sukuk certificates Related Party 1,012,500,000 -
+
+ 2017
+ Brokerage Investment Other Total
+ and treasury operations
+ ----------------------------------(Rupees)----------------------------------
+28. OPERATING SEGMENTS
+
+ Segment revenues 529,365,028 348,487,315 17,512,897 895,365,240
+ Loss on remeasurement of investments - (4,253,661) - (4,253,661)
+ Administrative and operating expenses (352,157,453) (74,241,653) (180,469,395) (606,868,501)
+ Depreciation (13,827,900) (217,790) (11,188,708) (25,234,398)
+ Amortisation of intangible assets - - (2,223,523) (2,223,523)
+ Finance cost (21,244,241) (33,163,610) - (54,407,851)
+ 142,135,434 236,610,601 (176,368,729) 202,377,306
+ Gain on sale of property and equipment 116,751
+ Provision for Workers' Welfare Fund (4,049,881)
+ Taxation (112,914,473)
+ Profit after tax 85,529,703
+
+
+ Segment assets 1,539,085,361 2,100,928,991 122,439,905 3,762,454,257
+ Segment liabilities 1,025,280,095 - 135,757,608 1,161,037,703
+ Capital expenditure 25,777,690 125,019 6,230,512 32,133,221
+ Non cash items other
+ than depreciation and amortisation
+ - Loss on remeasurement of investments - (4,253,661) - (4,253,661)
+
+ - Gain on remeasurement of future equity
+ derivatives - 2,508,639 - 2,508,639
+
+ There were no major customer of the Company which derived 10 percent or more of the Company's revenue. All non-current
+ assets of the Company as at December 31, 2017 and December 31, 2016 are located and operating in Pakistan.
+
+
+ 79
+----
+Pattern of Shareholding
+for the year ended December 31, 2017
+
+ NO. SHARES
+
+1 Associated Companies, Undertakings and related parties
+
+ JS Bank Limited 1 25,525,169
+ Global Investment House 1 10,166,832
+ Jahangir Siddiqui Securities Services Limited 1 218,501
+ 3 35,910,502
+
+2 NIT and ICP Nil Nil
+
+3 Directors, CEO and their spouses and minor children
+
+ Mr. Abdul Hamid Mihrez 1 4
+ Mr. Junaid Imran 1 1
+ Mr. Ammar Talib Hajeyah 1 4
+ Mr. Muhammad Khalil Ur Rehman 1 1
+ Mr. Khurshid Hadi 1 1
+ Mr. Raja Abdullah Khan 1 1
+ Mr. Munir Hassan Taher 1 4
+ Mr. Muhammad Kamran Nasir 1 1
+ 8 17
+
+
+4 Executives Nil Nil
+
+5 Public Sector Companies and Corporations Nil Nil
+
+6 Banks Development Financial Institutions, Non-Banking Finance
+ Institutions, Insurance Companies, Modarabas
+ and Mutual Funds 1 340,323
+
+
+7 Joint Stock Companies & Others 17 20,352
+
+
+
+
+8 Individuals 1,009 1,735,806
+
+
+ TOTAL 1,038 38,007,000
+
+
+
+
+ 91
+----
+Pattern of Shareholding
+for the year ended December 31, 2017
+
+
+ Detail of shareholding 5% or more
+
+1 JS Bank Limited 25,525,169
+
+2 Global Investment House 10,166,832
+ 35,692,001
+
+
+ The Directors, CEO, COO, CFO, Head of Internal Audit, Company Secretary and their spouses and minor children had
+ reportedly carried out no trading in the shares of the Company during the year ended December 31, 2017.
+
+
+
+
+ 92

@@ -1,0 +1,843 @@
+Label: N15-003
+Company: Escorts Investment Bank Limited
+Report year (YEAR): 2025
+
+TABLE OF CONTENTS
+Corporate Information 05
+Notice for Calling of Annual General Meeting 06
+Notice for Calling of Annual General Meeting (Urdu) 11
+Chairman’s Review Report 15
+Chairman’s Review Report (Urdu) 16
+Director’s Report 17
+Director’s Report (Urdu) 21
+Financial Highlights 25
+Statement of Compliance with Code of
+Corporate Governance 26
+Independent Auditors’ Review Report on the
+Statement of Compliance 29
+Independent Auditors’ Report to the Members 31
+Statement of Financial Position 35
+Statement of Profit or Loss 36
+Statement of Comprehensive Income 37
+Statement of Changes in Equity 38
+Statement of Cash Flow 39
+Notes to the Financial Statements 40
+Pattern of Shareholding 76
+Ballot paper for voting through post 79
+Ballot paper for voting through post (Urdu) 81
+Standard request form for hard copies of annual audited accounts 83
+Form for video conference facility 84
+Consent form for electronic transmission of annual report and notice of AGM 85
+Jama Punji 86
+Form of Proxy 87
+Form of Proxy (Urdu) 89
+
+
+
+
+FINANCIAL CALENDER
+2024 2025
+1st Quarter results issued on October 28, 2024
+2nd Quarter results issued on February 24, 2025
+3rd Quarter results issued on April 30, 2025
+Recommendation of Annual Results by the BOD September 30, 2025
+30th AGM scheduled for approval of Annual Results October 28, 2025
+
+
+
+
+ ANNUAL REPORT 2025 01
+----
+DIRECTORS’
+REPORT
+ The Board of Directors of Escorts Investment Bank Limited (“Company”) is pleased to
+ present the Annual Report together with the Audited Financial Statements of the Company
+ for the year ended June 30, 2025 and independent auditor’s report thereon.
+
+ ECONOMIC REVIEW:
+
+ Pakistan’s economy in FY25 demonstrated modest yet encouraging progress, with GDP
+ increasing by 2.68% to $411 billion, up from 2.51% in FY24. The services sector, which
+ constitutes 58.4% of GDP, led growth with a 2.91% expansion, while the industrial sector
+ rose by 4.77% and agriculture by 0.56%. Per capita income increased significantly by 9.75%
+ to $1,824. Inflation pressures eased, with CPI inflation dropping to 4.7% during July–April
+ FY25 compared to 26.0% in the same period last year. The KIBOR rate declined to 11.3%,
+ while the average exchange rate stood at Rs.278.75 per US dollar. Fiscal consolidation
+ improved with the primary surplus reaching 3% of GDP. These macroeconomic
+ improvements provide cautious optimism for sustainable growth.
+
+ Looking forward, the economic environment is expected to improve with medium-term GDP
+ growth projected at 5.7%, declining inflation, and improved financial conditions. These
+ factors present opportunities for growth in the investment and financial services sector.
+ However, challenges remain, including regulatory complexities, taxation anomalies,
+ financial inclusion gaps, and limited availability of long-term funding for NBFCs and
+ Modarabas.
+
+ FINANCIAL RESULTS:
+
+ The financial results are as under:
+
+ Description Year ended
+ 2025 2024
+
+ Revenue 108,377,570 136,492,676
+ Loss before provision & taxation (55,908,521) (21,732,249)
+ Provisions (9,697,081) (3,973,753)
+ Taxation (2,798,000) 2,608,094
+ Loss after taxation (68,403,602) (23,097,908)
+ Earnings per share (0.50) (0.17)
+
+ The Company generated revenue of Rs.108.38 million, reflecting consistent business
+ activity despite a challenging economic environment, compared to last year’s income of
+ Rs.136.49 million. The higher loss of Rs.68.40 million, against Rs.23.10 million in FY24,
+ was primarily driven by prudent provisioning of Rs.9.70 million (FY24: Rs.3.97 million) and
+ taxation impact, which demonstrates the Company’s proactive risk management and
+ compliance discipline. While these measures temporarily widened the loss and earnings per
+ share stood at Rs.(0.50), they also strengthened the balance sheet and positioned the
+ Company to benefit from improving macroeconomic conditions, cost optimization, and
+ future growth opportunities. While FY25 reflects a difficult year, the proactive provisioning,
+ continued revenue generation, and compliance discipline are positive steps that safeguard
+ the Company’s long-term sustainability and prepare it for stronger performance when
+ market conditions improve.
+
+ Compliance with the minimum equity requirement under Regulation # 04 of NBFC
+ Regulations has been specifically elaborated under Note-1 to the financial statements.
+ However, the Company’s other important indicators like Capital Adequacy Ratio, liquidity
+ position and leverage ratios strongly reflect the Company’s ability to fulfill its obligations.
+ Hence, the accounts are prepared on going concern basis.
+ ANNUAL REPORT 2025 17
+----
+STATEMENT OF FINANCIAL POSITION
+AS AT JUNE 30, 2025
+
+ 30-Jun-25 30-Jun-24
+ Note Rupees Rupees
+ASSETS
+NON-CURRENT ASSETS
+Property and equipment 4 126,725,685 144,410,534
+Intangible assets 5 5,423,167 5,406,270
+Long term investments 6 24,546,125 24,546,125
+Long term finances 7 59,645,990 36,256,539
+Long term deposits 9 8,505,674 8,476,274
+Deferred tax asset - net 10 121,004,001 122,597,618
+ 345,850,642 341,693,360
+CURRENT ASSETS
+Current portion of non-current assets 11 63,490,068 39,012,851
+Short term investments 12 13,583,423 8,660,157
+Short term finances 13 100,059,308 116,866,350
+Short term advances 14 2,646,080 2,547,539
+Prepayments 15 3,901,440 2,673,314
+Interest receivable 16 18,698,125 14,115,324
+Other receivables 17 7,326,839 7,173,911
+Tax refunds due from the government 18 81,402,514 68,344,410
+Cash and bank balances 19 23,839,925 124,969,042
+ 314,947,722 384,362,898
+
+TOTAL ASSETS 660,798,364 726,056,258
+
+EQUITY AND LIABILITIES
+SHARE CAPITAL AND RESERVES
+Authorized share capital
+300,000,000 (2024: 300,000,000) ordinary shares of Rs. 10 each
+ 3,000,000,000 3,000,000,000
+
+Issued, subscribed and paid up capital 20 1,356,000,000 1,356,000,000
+Capital reserves 21 158,042,871 158,042,871
+Revenue reserve (1,027,549,311) (959,992,575)
+Revaluation surplus on property and equipment 22 16,090,452 16,937,318
+ 502,584,012 570,987,614
+LIABILITIES
+NON-CURRENT LIABILITIES
+Lease liabilities 23 27,222,097 35,298,792
+ 27,222,097 35,298,792
+CURRENT LIABILITIES
+Current portion of non-current liabilities 24 10,365,145 9,338,951
+Trade and other payables 25 117,037,073 107,003,743
+Unclaimed dividend 2,385,654 2,385,654
+Provision for taxation and tax levises 26 1,204,383 1,041,504
+ 130,992,255 119,769,852
+CONTINGENCIES AND COMMITMENTS 27 - -
+TOTAL EQUITY AND LIABILITIES 660,798,364 726,056,258
+The annexed notes from 1 to 49 form an integral part of these financial statements.
+
+
+
+
+ Cheif Executive Officer Chief Financial Officer Chairman
+
+
+ ANNUAL REPORT 2025 35
+----
+NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2025
+
+3.18 Borrowings cost
+
+ Borrowing costs are recognized as an expense in the period in which they are incurred except where such costs
+ are directly attributable to the acquisition, construction or production of a qualifying asset in which such costs
+ are capitalized as part of the cost of that asset.
+
+3.19 Foreign currency transactions and translations
+
+ Transactions in foreign currencies are accounted for in Pak rupees at the rates of exchange prevailing at the
+ date of transaction. Monetary assets and liabilities in foreign currencies are translated at rates of exchange
+ prevailing at the reporting date. Gains or losses on are charged to income.
+
+3.20 Earnings per share (EPS)
+ Basic EPS is calculated by dividing the profit and loss attributable to ordinary shareholders of the Company by
+ the weighted average number of ordinary shares outstanding during the year.
+
+ Diluted EPS is calculated by adjusting basic EPS by the weighted average number of ordinary shares that
+ would be issued on conversion of all dilutive potential ordinary shares into ordinary shares and post-tax effect of
+ changes in profit and loss attributable to ordinary shareholders of the Company that would result from
+ conversion of all dilutive potential ordinary shares into ordinary shares.
+
+3.21 Contingent liabilities
+
+ A contingent liability is disclosed when the Company has a possible obligation as a result of past events, whose
+ existence will be confirmed only by the occurrence or non-occurrence, of one or more uncertain future events
+ not wholly within the control of the Company; or the Company has a present legal or constructive obligation that
+ arises from past events, but it is not probable that an outflow of resources embodying economic benefits will be
+ required to settle the obligation, or the amount of the obligation cannot be measured with sufficient reliability.
+
+ 30-Jun-25 30-Jun-24
+ Note Rupees Rupees
+
+ 4 Property and equipment
+
+
+ Operating fixed assets - tangible 4.1 96,678,173 106,025,763
+ Right of use assets 4.2 29,551,850 37,889,109
+ Advances against purchase of assets 4.3 495,662 495,662
+ 126,725,685 144,410,534
+
+
+
+
+ ANNUAL REPORT 2025 49
+----
+NOTES TO THE FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED JUNE 30, 2025
+
+ 30-Jun-25 30-Jun-24
+ Note Rupees Rupees
+
+ 8 Net Investment in Lease Finances
+
+ Lease rental receivables 8.1 578,415 578,415
+ Add: Residual value 2,165,985 2,165,985
+ 2,744,400 2,744,400
+ Less: Unearned finance income 49,628 49,628
+ 2,694,772 2,694,772
+ Less: Allowance for expected credit losses 528,787 528,787
+ 2,165,985 2,165,985
+ Less: Current portion 11 2,165,985 2,165,985
+ - -
+ 8.1 Leases made by the Company were for a period of three to five years. Security deposits
+ obtained at the time of disbursement of lease facility ranged from 11% to 16% (2024: 11% to
+ 16%). The rate of return ranged from 15% to 17% per annum (2024: 15% to 17% per annum)
+ and penalty is charged in case of delayed payment.
+
+ As per Non-Banking Finance Companies and Notified Entities Regulations, 2008, the aggregate
+ net exposure in finance leases against which provision is required amounted to Rs. 0.529
+ million (2024: Rs. 0.529 million) at the end of current year.
+
+ 30-Jun-25 30-Jun-24
+ Note Rupees Rupees
+
+ 9 Long Term Deposits
+
+ Considered good
+ Related party 9.1 7,627,674 7,627,674
+ Others 878,000 848,600
+ 8,505,674 8,476,274
+ Considered doubtful
+ Others 330,350 330,350
+ Less: Allowance for expected credit losses 9.2 330,350 330,350
+ - -
+ 8,505,674 8,476,274
+ 9.1 This represents security deposit against leasehold branches located in Bahria Town all over
+ Pakistan being leased by the holding company i.e. Bahria Town (Private) Limited. This security
+ is adjustable against future rental expenditures.
+
+
+
+ 30-Jun-25 30-Jun-24
+ Note Rupees Rupees
+
+ 9.2 Allowance for expected credit losses
+
+ Opening balance 330,350 330,350
+ Charge for the year - -
+ Closing balance 330,350 330,350
+
+
+54 ANNUAL REPORT 2025
+----
+NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2025
+
+ 30-Jun-25 30-Jun-24
+ Note Rupees Rupees
+10.2 Movement in deferred tax asset - net
+ Opening balance 122,597,618 118,948,020
+ Recognized in statement of profit or loss 35 (1,593,617) 3,649,598
+ Recognized in other comprehensive income arising on
+ - -
+ revaluation surplus
+ 121,004,001 122,597,618
+ 11 Current Portion of Non-Current Assets
+ Long term finances 7 61,324,083 36,846,866
+ Net investment in lease finance 0 2,165,985 2,165,985
+ 63,490,068 39,012,851
+ 12 Short Term Investments
+ Fair value through profit or loss (FVTPL)
+ Mutual funds - 502.7993 (2024: 494.7811) units of Rs. 14.7076
+ 7,395 5,169
+ (2024: Rs. 10.4466) each
+ Shares - others 12.1 13,576,028 8,654,988
+ 13,583,423 8,660,157
+ 12.1 This represents investments in various listed companies' shares. Due to the changes in NBFC
+ Regulations in 2008, the Company had to conclude its brokerage business under the
+ Investment Finance Services License. The Company started the process of intimating its
+ brokerage clients to close their accounts with the Company in compliance with these
+ regulations. Most of the account holders have closed their accounts accordingly. Certain
+ accounts could not be transferred/closed because of non receipt of response from the holders
+ despite repeated reminders. The management has decided to record these in statement of
+ financial position as an asset and a corresponding liability of the same amount. These shares are
+ kept at fair value and the fair value gain or loss is parked in corresponding liabilities.
+
+ 30-Jun-25 30-Jun-24
+ 13 Short Term Finances Note Rupees Rupees
+ Other than related parties:
+ Micro Finance - Considered good 43,001,441 85,672,839
+ Micro Finance - Considered doubtful 41,524,036 29,713,549
+ Gold Finance 51,933,371 30,176,000
+ 136,458,848 145,562,388
+ Less: Allowance for expected credit losses 13.1 35,578,565 28,260,408
+ 100,880,283 117,301,980
+ Less: General provision for micro finance portfolio 13.2 820,975 435,630
+ 100,059,308 116,866,350
+ 13.1 Allowance for expected credit losses
+ Opening balance 28,260,408 26,005,126
+ Charge for the year 7,318,157 2,255,282
+ Closing balance 35,578,565 28,260,408
+ 13.2 Particulars of general provision for micro finance portfolio
+ Opening balance 435,630 457,177
+ Charge for the year 385,345 (21,547)
+ Closing balance 13.2.1 820,975 435,630
+
+ 13.2.1 This represents provision accounted for in accordance with Regulation 25A 'Creation of General
+ Provision against micro finance portfolio ' of Non Banking Finance Companies and Notified
+ Entities Regulations, 2008 at 0.5% of outstanding micro finance portfolio.
+ 13.3 These finances are secured to the extent disclosed in note 41.1 (a).
+
+ ANNUAL REPORT 2025 55
+----
+NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2025
+
+ j) For the tax year 2024, notice issued dated 25 March 2025 u/s 182(1)(17) imposing penalty of Rs.
+ 534,000/-. Being aggrieved by the order, the Company filed an appeal u/s 127 of the Ordinance on
+ May 27, 2025 before the Commissioner Inland Revenue (Appeals) which is pending for adjudication.
+ Therefore, no provision has been made in these financial statements.
+
+ 30-Jun-25 30-Jun-24
+ Note Rupees Rupees
+
+ 27.2 Commitments
+
+ ERP implementation 4,356,111 3,739,611
+
+ 28 Profit on Financing
+
+ Long term 34,062,010 26,184,590
+ Short term 50,348,513 44,926,620
+ 84,410,523 71,111,210
+
+ 29 Return on Investments
+
+ Amortized cost
+ - Treasury bills - 14,959,207
+ Fair value through profit or loss
+ - Mutual funds 2,226 2,102
+ Fair value through other comprehensive income
+ - Term finance certificates 4,227,064 5,873,842
+
+ 4,229,290 20,835,151
+
+ 30 Income from Fee and Commission
+ Documentation charges
+ House finance - 154,005
+ Micro finance 8,580,592 8,224,950
+ 8,580,592 8,378,955
+ This represents processing income received from house finance and micro finance customers.
+
+ 30-Jun-25 30-Jun-24
+ Note Rupees Rupees
+ 31 Other Income
+
+ Income from financial assets
+ Late payment charges 231,509 1,095,176
+ Broken period income 1,227,307 308,000
+ Early payment / termination charges 1,906,887 2,623,560
+ Miscellaneous income 83,504 13,148,711
+ Balance carried forward 3,449,207 17,175,447
+
+ 30-Jun-25 30-Jun-24
+ Note Rupees Rupees
+
+ Balance brought forward
+ Income from non - financial assets
+ Rental income - 833,250
+ Net (Loss) on sale of fixed assets (6,200) (688,518)
+ Remeasurement Of Lease Liability - 253,681
+ (6,200) 398,413
+ 3,443,007 17,573,860
+
+
+
+ ANNUAL REPORT 2025 61
+----
+NOTES TO THE FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED JUNE 30, 2025
+
+ 38 Transactions with Related Parties
+
+ The related parties and associated undertakings comprise, associated companies / undertakings, staff retirement funds,
+ directors and key management personnel. Transactions with related parties and associated undertakings other than
+ remuneration and benefits to key management personnel under the term of employment are as follows:
+
+ Transactions during the year
+
+ 2025 2024
+ Rupees Rupees
+ Related party Relationship Nature of transaction
+
+
+ Holding
+ Bahria Town (Private) Limited Utilities and maintenance expense - 511,644
+ Company
+
+ Associated
+ Bahria Grand Hotel and Resort Entertainment expense 74,251 -
+ Company
+
+ Other related
+ Employees Provident Fund Contribution for the year 1,601,604 1,764,385
+ party
+
+
+
+
+ Outstanding balance as at the year end
+
+
+
+ Trade and other payables 363,331 363,331
+ Holding
+ Bahria Town (Private) Limited Other receivable 836,550 836,550
+ Company
+ Security deposit against branches 7,627,674 7,627,674
+ Associated
+ Bahria Grand Hotel and Resort Entertainment expense - 11,600
+ Company
+ Other Related
+ Employees Provident Fund Payable - 299,459
+ Party
+
+ Basis of relationship with the company
+
+ Following are the related parties with whom the company had entered into transactions or have arrangement /
+ agreement in place.
+
+ Aggregate percentage (%) of
+ Company name Basis of association
+ shareholding in the Company
+
+ Bahria Town (Private) Limited Holding company 87.96%
+ Escorts Capital Limited Common control N/A
+ Bahria Grand Hotel and Resort Common control N/A
+ The Safari Club Common control N/A
+
+
+
+
+66 ANNUAL REPORT 2025
+----
+NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2025
+
+39 Remuneration of Chief Executive Officer, Directors and Executives
+
+ 2025
+ Chief
+ Non - Executive
+ Executive Executive Director Executives Total
+ Directors
+ Officer
+ …............ Rupees …............
+
+ Managerial remuneration 16,498,044 1,620,232 - 2,475,055 20,593,331
+ House rent allowance 16,498,044 1,620,232 - 2,475,055 20,593,331
+ Medical allowance 3,666,232 360,054 - 550,015 4,576,301
+ Meeting fee - - 1,950,000 - 1,950,000
+ Fuel allowance 267,904 707,252 - 861,198 1,836,354
+ Inflation allowance 600,000 239,088 - 22,549
+ Utilities - 48,000 - 15,000 63,000
+ Travelling & Hotling 4,277,226 - - - 4,277,226
+ Retirement benefits 4,390 159,052 - 253,225 416,667
+ 41,811,840 4,753,910 1,950,000 6,652,097 54,306,210
+ Number of persons 1 1 2 2 6
+
+
+
+ 2024
+ Chief
+ Non - Executive
+ Executive Executive Director Executives Total
+ Directors
+ Officer
+ …............ Rupees …............
+
+ Managerial remuneration 14,340,107 1,634,324 - 3,181,977 19,156,408
+ House rent allowance 14,340,107 1,634,313 - 3,181,977 19,156,397
+ Medical allowance 3,186,692 363,186 - 707,112 4,256,990
+ Meeting fee - - 900,000 - 900,000
+ Fuel allowance 466,016 948,761 - 1,620,768 3,035,545
+ Utilities - 48,000 - 36,000 84,000
+ Retirement benefits 3,650 148,495 283,338 435,483
+
+ 32,336,572 4,777,079 900,000 9,011,172 47,024,823
+ Number of persons 1 1 2 3 7
+
+
+
+ 39.1 No remuneration was paid to any non-executive director. Further, CEO and certain executives of the
+ Company are provided with Company maintained cars.
+
+ 39.2 An executive is defined as an employee, other than chief executive officer and directors, whose basic
+ salary in a year exceeds Rs. 1.2 million.
+
+
+
+
+ ANNUAL REPORT 2025 67
+----
+NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2025
+ Financing activities
+ Segment information
+ Class of business 2025 2024
+ Percentage
+ Chemical and pharmaceuticals 0.02 1.98
+ Agribusiness 0.14 5.72
+ Education - 1.45
+ Petroleum & oil fields - 2.76
+ Health care 1.92 3.81
+ Trading 7.76 6.43
+ Apparel and clothing 13.73 5.36
+ Manufacturing 1.32 2.37
+ Services 14.30 11.14
+ Electronics and electrical appliances 0.23 0.50
+ Production and transmission of energy 0.02 -
+ Food 0.38 0.60
+ Individuals 21.93 24.99
+ Engineering and construction - 5.07
+ Dairy product 26.79 23.86
+ Information technology 0.01 -
+ Financial institutions 0.03 -
+ Others 11.42 3.96
+ 100.00 100.00
+ Geographical segment
+ The Company has established an allowance for expected credit losses that represent its
+ estimate of expected losses in respect of financing and lease rental receivables. Aging of the
+ financing and lease rental receivables of the Company outstanding as at year end is as follows:
+ 2025 2024
+ Rupees Rupees
+ Not past due 217,793,857 228,084,318
+ Past due 0 - 90 days 5,198,014 4,892,239
+ Past due 91- 180 days 2,380,821 2,065,664
+ 180 days to 1 year 5,392,325 4,128,837
+ More than 1 year 72,511,747 23,858,092
+ 303,276,764 263,029,150
+ Less: Allowance for expected credit losses (80,081,398) (70,893,410)
+ 223,195,366 192,135,740
+
+ The management believes that the unimpaired balances that are past dues are still collectable in
+ full, based on historical payment behaviour. Further, certain receivables are secured by
+ hypothecation / mortgage of assets which can be called upon if the counter party is in default
+ under the terms of the agreement.
+ Collaterals held against term financing
+ Description 2025
+ Gross Collaterals Net exposure
+ Hypothecation Liquid
+ Mortgage
+ collaterals
+ Rupees Rupees Rupees
+
+ Long term finances (Note 8) 164,123,144 331,335,050 - - (167,211,906)
+ Short term finances 136,458,848 15,429,000 62,489,064 58,540,784
+
+41.1.1 It includes the properties valuing Rs. 331.335 million (2024: Rs. 260.708 million) that are on
+ mortgage through transfer of property in name of 'Escorts Investment Bank Limited'.
+
+ Description 2024
+ Gross Collaterals Net exposure
+ Hypothecation Liquid
+ Mortgage
+ collaterals
+ Rupees Rupees Rupees
+ Long term finances 114,771,990 260,706,478 - - (145,936,488)
+ Short term finances 145,562,388 15,429,000 42,060,845 88,072,543
+
+ ANNUAL REPORT 2025 71
+----
+NOTES TO THE FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED JUNE 30, 2025
+
+ 41.2 Financial instruments by categories
+ Financial assets as at June 30, 2025
+ At fair value
+ At fair value
+ At amortized through other
+ through profit Total
+ cost comprehensive
+ or loss
+ income
+ Note Rupees Rupees Rupees Rupees
+
+ Long term investments 6 - - 24,546,125 24,546,125
+ Long term finances 7 - 120,970,073 - 120,970,073
+ Long term deposit 9 - 8,505,674 - 8,505,674
+ Short term investments 12 13,583,423 - - 13,583,423
+ Short term finances 13 - 100,059,308 - 100,059,308
+ Short term advances 14 - 732,747 732,747
+ Interest receivable 16 - 18,698,125 - 18,698,125
+ Other receivables 17 - 977,267 - 977,267
+ Bank balances 19 - 23,839,925 - 23,839,925
+ 13,583,423 273,783,119 24,546,125 311,912,667
+
+
+ Financial assets as at June 30, 2024
+
+ At fair value
+ At fair value
+ At amortized through other
+ through profit Total
+ cost comprehensive
+ or loss
+ income
+ Rupees Rupees Rupees Rupees
+
+ Long term investments 6 - - 24,546,125 24,546,125
+ Long term finances 7 - 73,103,405 - 73,103,405
+ Long term deposit 10 - 8,476,274 - 8,476,274
+ Short term investments 12 8,660,157 - - 8,660,157
+ Short term finances 13 - 116,866,350 - 116,866,350
+ Short term advances 14 - 714,206 714,206
+ Interest receivable 16 - 14,115,324 - 14,115,324
+ Other receivables 17 - 905,737 - 905,737
+ Bank balances 19 - 123,430,633 - 123,430,633
+ 8,660,157 337,611,929 24,546,125 370,818,211
+
+ Financial liabilities at amortized cost 30-Jun-25 30-Jun-24
+ Note Rupees Rupees
+
+ Lease liabilities 23 35,421,257 42,471,758
+ Trade and other payables 25 116,807,762 105,719,664
+ 152,229,019 148,191,422
+
+ 42 Capital Risk Management
+
+ The Company's objective when managing capital are to safeguard the Company's ability to continue as a going concern
+ in order to provide returns for shareholders and benefit for other stake holders and to maintain an optimal capital
+ structure to reduce the cost of capital.
+ The Company manages its capital structure and makes adjustments to it in the light of changes in economic conditions.
+ To maintain or adjust the capital structure, the Company may adjust the dividend payment to shareholders or issue new
+ shares.
+
+74 ANNUAL REPORT 2025
+----
+NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2025
+
+ In line with the norms, the Company monitors capital on the basis of the gearing ratio. This ratio is calculated as net debt
+ divided by total capital. Net debt is calculated as total borrowings (including current and non current and excluding
+ sponsors' loans) less cash and cash equivalents. Total capital is calculated as equity as shown in the statement of
+ financial position plus net debt. As at the reporting date, the gearing ratio of the Company was worked out as under:
+
+ 30-Jun-25 30-Jun-24
+ Note Rupees Rupees
+
+ Debt 105,010,645 112,061,146
+ Cash and bank balances 23,839,925 124,969,042
+ Net debt 81,170,720 (12,907,896)
+ Total equity 486,493,560 554,050,296
+ Total capital employed 567,664,280 541,142,400
+ Gearing ratio (%) 16.68% -2.33%
+ 30-Jun-25 30-Jun-24
+ Note Rupees Rupees
+ 43 Provident Fund
+ The following information is based on the latest
+ (un-audited) financial statements of the Trust:
+
+ Size of the fund - total assets 9,902,072 9,163,395
+ Amount deposited in saving account 43.1 9,616,615 8,863,941
+ Percentage of deposits made 97% 97%
+ Fair value of deposits 9,616,615 8,863,941
+ 43.1 The break-up of fair value of deposits is:
+ 2025 2024
+ Rs. Percentage Rs. Percentage
+
+ Deposits in saving account 9,616,615 100% 8,863,941 100%
+ 9,616,615 100% 8,863,941 100%
+
+ Amount contributed in Provident Fund by the company and its employees have been deposited in a separate PLS
+ account opened in a Scheduled Bank in accordance with the provisions of section 218 of the Companies Act, 2017
+ and the rules formulated for the purpose. Rate of return ranges from 10.50% to 19.50% (2024: 19.50% to 20.5%) per
+ annum during the year.
+
+44 Fair Value Measurements
+ Fair value is the price that would be received so sell an asset or paid to transfer a liability in an orderly transaction
+ between market participants at the measurement date. Underlying the definition of fair value is the presumption that the
+ Company is going concern and there is no intention or requirements to curtail materially the scale of its operation or to
+ undertake a transaction on adverse terms.
+ The carrying values of all financial assets and liabilities reflected in the financial statements approximate to their fair values.
+ 44.1 Recognized Fair Value Measurements - Financial Assets
+ (i) Fair value hierarchy
+ Judgments and estimates are made in determining the fair values of the financial instruments that are
+ recognized and measured at fair value in these financial statements. To provide an indication about
+ the reliability of the inputs used in determining fair value, the Company has classified its financial
+ instruments into the following three levels. An explanation of each level follows underneath the table.
+ As at June 30, 2025 Level 1 Level 2 Level 3 Total
+ Rupees Rupees Rupees Rupees
+ Financial Assets
+ Long term investments 24,546,125 - - 24,546,125
+ Short term investments 13,583,423 - - 13,583,423
+ Total financial assets 38,129,548 - - 38,129,548
+
+ As at June 30, 2024 Level 1 Level 2 Level 3 Total
+ Rupees Rupees Rupees Rupees
+ Financial Assets
+ Long term investments 24,546,125 - - 24,546,125
+ Short term investments 8,660,157 - - 8,660,157
+ Total financial assets 33,206,282 - - 33,206,282
+
+
+ ANNUAL REPORT 2025 75
+----
+PATTERN OF SHAREHOLDING
+ AS ON 30 JUNE 2025
+
+ Shareholdings Total Number of Shares
+ Number of ShareHolders Percentage
+ From To Held
+ 172 1 - 100 3,899 0.00
+ 113 101 - 500 47,303 0.03
+ 116 501 - 1000 109,993 0.08
+ 190 1001 - 5000 518,473 0.38
+ 73 5001 - 10000 587,320 0.43
+ 27 10001 - 15000 345,527 0.25
+ 20 15001 - 20000 356,905 0.26
+ 24 20001 - 25000 544,832 0.40
+ 15 25001 - 30000 426,978 0.31
+ 9 30001 - 35000 288,491 0.21
+ 5 35001 - 40000 189,500 0.14
+ 1 40001 - 45000 40,500 0.03
+ 7 45001 - 50000 345,900 0.26
+ 1 50001 - 55000 50,500 0.04
+ 3 55001 - 60000 176,000 0.13
+ 2 60001 - 65000 126,000 0.09
+ 1 70001 - 75000 72,581 0.05
+ 1 75001 - 80000 78,828 0.06
+ 1 80001 - 85000 82,500 0.06
+ 1 90001 - 95000 93,157 0.07
+ 2 95001 - 100000 200,000 0.15
+ 2 105001 - 110000 213,957 0.16
+ 3 110001 - 115000 337,445 0.25
+ 2 115001 - 120000 236,967 0.17
+ 2 125001 - 130000 256,200 0.19
+ 1 145001 - 150000 150,000 0.11
+ 2 150001 - 155000 301,614 0.22
+ 2 155001 - 160000 315,000 0.23
+ 1 160001 - 165000 164,145 0.12
+ 1 165001 - 170000 170,000 0.13
+ 1 200001 - 205000 204,000 0.15
+ 1 225001 - 230000 226,000 0.17
+ 1 235001 - 240000 236,000 0.17
+ 1 245001 - 250000 249,836 0.18
+ 1 250001 - 255000 254,380 0.19
+ 1 255001 - 260000 255,500 0.19
+ 1 415001 - 420000 415,216 0.31
+ 1 420001 - 425000 424,500 0.31
+ 1 430001 - 435000 433,495 0.32
+ 1 520001 - 525000 524,187 0.39
+ 1 575001 - 580000 578,000 0.43
+ 1 660001 - 665000 663,500 0.49
+ 1 775001 - 780000 779,990 0.58
+ 1 780001 - 785000 783,000 0.58
+ 1 795001 - 800000 800,000 0.59
+ 1 800001 - 805000 804,207 0.59
+ 1 845001 - 850000 848,597 0.63
+ 1 1005001 - 1010000 1,010,000 0.74
+ 1 119275001 - 119280000 119,279,077 87.96
+ 819 135,600,000 100.00
+
+76 ANNUAL REPORT 2025
+----
+CATEGORIES OF SHAREHOLDING
+AS ON 30 JUNE 2025
+
+ DETAILED CATEGORIES OF SHAREHOLDERS
+ CATEGORIES OF SHAREHOLDERS Shares Held Percentage
+
+ Directors, Chief Executive Officer, and their spouse and minor children
+
+ 1 SABA RASHEED 10 0.0000
+ 2 MUHAMMAD RASHEED ALAM 10 0.0000
+ 20 0.0000
+ Associated Companies, Undertakings and Related Parties
+
+ 1 BAHRIA TOWN (PRIVATE) LIMITED. 119,279,077 87.9639
+ 119,279,077 87.9639
+
+ Banks, Development Financial Instituations, Non Banking Financial Instituations
+
+ 1 ESCORTS INVESTMENT BANK LIMITED 1,000 0.0007
+ 2 SALIM SOZER SECURITIES (PRIVATE) LIMITED 783,000 0.5774
+ 784,000 0.5782
+
+ Insurance Companies
+
+ 1 PROGRESSIVE INSURANCE COMPANY LIMITED 3,000 0.0022
+ 3,000 0.0022
+
+ General Public (Local)
+ 12,867,056 9.4890
+
+ Others
+
+ 1 KRONOSWISS (PRIVATE) LIMITED 30,748 0.0227
+ 2 PAKISTAN INDUSTRIAL AND COMMERCIAL LEASING LTD. 200 0.0001
+ 3 Crescent Standard Business Management (Pvt) Limite 1 0.0000
+ 30,949 0.0228
+
+ Joint Stock Companies
+
+ 1 MEGA SECURITIES (PVT) LTD 60 0.0000
+ 2 RAO SYSTEMS (PVT.) LTD. 78,828 0.0581
+ 3 MANAGEMENT AND EDUCATIONAL SERVICES (PRIVATE) LIMI 578,000 0.4263
+ 4 AZEE SECURITIES (PVT.) LTD 210 0.0002
+ 5 UHF CONSULTING (PRIVATE) LIMITED 1,010,000 0.7448
+ 6 NH SECURITIES (PVT) LIMITED. 5,000 0.0037
+ 7 UHF CONSULTING (PRIVATE) LIMITED 800,000 0.5900
+ 8 NCC - PRE SETTLEMENT DELIVERY ACCOUNT 5,300 0.0039
+ 9 SHAFFI SECURITIES (PVT) LIMITED 3,000 0.0022
+ 10 DARSON SECURITIES (PRIVATE) LIMITED 155,500 0.1147
+ 2,635,898 1.9439
+
+ Grand Total: 135,600,000 100.0000
+
+
+ ANNUAL REPORT 2025 77

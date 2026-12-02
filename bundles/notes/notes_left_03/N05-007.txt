@@ -1,0 +1,753 @@
+Label: N05-007
+Company: BankIslami Pakistan Limited
+Report year (YEAR): 2025
+
+Sheet. As on September 30, 2025, Islamic deposits stood at Rs. 9,850 billion depicting year
+on year growth of 29.7%. Total assets and financings (net) increased by 28.3% and 26.4%,
+respectively. Investments (net) also increased by 30.7%.
+
+Going forward, with interest rates flattening and a vulnerable external account leading
+to continued exchange controls, the banking sector is likely to observe a stagnation in
+core income. Operating efficiencies and non-fund income are likely to help the sector in
+maintaining and improving its bottom-line in the short term. However, in the medium to
+long term, banking sector would be the major beneficiary of economic growth through
+expansion of balance sheets.
+
+(Source: SBP – Economic Data, Publications and News Reports)
+
+Significant Transactions
+
+Alhamdulillah, the Bank has successfully concluded the year 2025, characterized by the
+disciplined execution of our strategic roadmap focused on sustainable growth and long-
+term value creation. A pivotal milestone this year was the launch of ‘aik’, Pakistan’s premier
+Islamic digital banking solution. By harmonizing Shariah principles with cutting-edge
+technology, ‘aik’ delivers a seamless, secure, and modern banking experience tailored for
+the tech-savvy demographic.
+
+In a significant move to diversify our revenue streams, the Bank incorporated BIPL Exchange
+Company (Private) Limited as a wholly owned subsidiary on August 08, 2025. This venture
+into foreign exchange and remittances strengthens our group presence and bolsters our
+capacity for long-term stakeholder value. Furthermore, the acquisition of a 32-storey landmark
+commercial tower in Clifton, Karachi, serves as a testament to our expanding operational
+footprint and our commitment to establishing a sophisticated corporate presence.
+
+Overview of Financial Performance
+
+Following are the key financial highlights for the year ended December 31, 2025:
+
+ Key Balance Sheet Numbers 2025 2024 Change %
+ ------ Rupees in 000 ------
+Deposits 660,183,339 559,177,932 18.06%
+Financing & related assets - net 291,750,609 296,097,250 -1.47%
+Investments – net 322,887,104 345,051,553 -6.42%
+Due to FI 14,613,108 87,662,161 -83.33%
+Due from FI 18,999,952 4,257,928 346.23%
+Net Assets 48,613,908 48,309,276 0.63%
+
+
+ Key Income and Expense Numbers 2025 2024 Change %
+ ------ Rupees in 000 ------
+Profit / return earned 74,234,782 112,800,697 -34.19%
+Profit / return expensed 38,583,707 66,414,069 -41.90%
+Net spread earned 35,651,075 46,386,628 -23.14%
+Fee, commission and other income 9,514,742 4,590,534 107.27%
+Total Income 45,165,817 50,977,162 -11.40%
+Operating Expenses 31,427,228 22,159,072 41.83%
+Profit before Taxation 13,963,505 25,529,701 -45.30%
+Profit after taxation 6,002,782 11,833,541 -49.27%
+Earnings per share (in rupees) 5.4142 10.6733 -49.27%
+
+
+
+ Annual Report 2025 31
+----
+SIX YEARS’ FINANCIAL AND
+NON-FINANCIAL SUMMARIES Rs. in Million
+
+ 2025 2024 2023 2022 2021 2020
+
+Profit and Loss Account
+
+Profit / return earned 74,235 112,801 92,756 46,345 23,235 25,744
+Profit / return expensed 38,584 66,414 52,573 25,943 12,303 13,255
+Net Spread earned 35,651 46,387 40,184 20,402 10,932 12,489
+Fee, commission, brokerage & exchange
+ 3,426 2,312 1,817 1,459 1,227 900
+Income
+Dividend and capital gains 5,708 2,108 1,254 1,456 798 625
+Other Income 381 171 240 684 94 111
+Total Other Income 9,515 4,591 3,311 3,599 2,119 1,635
+Total Income 45,166 50,977 43,494 24,001 13,052 14,124
+Operating Expenses 31,834 22,714 16,579 11,961 9,623 8,764
+Profit / (loss) before tax and provisions 13,332 28,263 26,915 12,041 3,429 5,360
+Provisions / (Reversal) (632) 2,734 6,391 3,812 32 2,601
+Profit before tax 13,964 25,530 20,523 8,228 3,397 2,759
+Profit after tax 6,003 11,834 11,045 4,440 2,131 1,703
+
+Statement of Financial Position
+
+Paid up capital - net 11,008 11,008 11,008 11,008 11,008 11,008
+Reserves 8,367 7,167 4,800 2,591 1,703 1,527
+Unappropriated profit 24,923 22,738 15,996 10,083 6,336 4,330
+Shareholders’ equity 44,298 40,913 31,804 23,682 19,047 16,865
+Surplus on revaluation of assets-net of tax 4,316 7,396 4,662 2,768 3,464 3,031
+Net Assets 48,614 48,309 36,466 26,450 22,511 19,895
+Total Assets 771,343 737,834 654,866 487,239 408,390 336,297
+Earning Assets 634,705 646,311 562,154 406,994 344,652 279,351
+Gross Financings 322,205 327,185 254,035 220,341 196,378 145,338
+Financings-net of provisions 291,751 296,018 230,194 201,328 181,176 130,162
+Non-performing Loans (NPLs) 21,985 24,267 22,891 19,873 17,077 17,529
+Investments - net 322,887 345,052 314,084 179,741 124,838 95,240
+Total Liabilities 722,729 689,525 618,400 460,789 385,879 316,402
+Deposits & other accounts 660,183 559,178 522,541 415,912 344,788 283,641
+Current & Saving Deposits (CASA) 470,305 367,339 324,951 278,211 180,768 137,799
+Borrowing 14,613 87,662 60,659 21,052 21,193 16,128
+Cost bearing Liabilities 399,453 442,275 404,111 280,239 209,132 173,397
+Contingencies and commitments 237,966 496,160 164,368 103,802 39,805 22,001
+
+
+
+Per Branch
+Deposits 1,160 1,036 1,188 1,095 1,014 827
+CASA 827 680 739 732 532 402
+Gross Advances 566 606 577 580 578 424
+
+Other Non-Financial Information
+No. of Branches Absolute 569 540 440 380 340 343
+Total No. of Employees Absolute 8,168 7,317 5,891 4,562 4,046 3,437
+
+
+
+
+ Annual Report 2025 93
+----
+Unconsolidated Statement of Financial Position 
+As At December 31, 2025
+ Note 2025 2024
+ -------- Rupees in '000 --------
+ASSETS
+
+Cash and balances with treasury banks 8 71,821,007 41,093,952
+Balances with other banks 9 1,067,562 982,664
+Due from financial institutions 10 18,999,952 4,257,928
+Investments 11 322,887,104 345,051,553
+Islamic financing, related assets and advances 12 291,750,609 296,097,250
+Property and equipment 13 25,405,457 15,102,917
+Right-of-use assets 14 5,655,325 4,314,535
+Intangible assets 15 4,694,747 4,050,161
+Deferred tax assets 16 4,404,883 -
+Other assets 17 24,656,232 26,883,065
+Total Assets 771,342,878 737,834,025
+
+LIABILITIES
+
+Bills payable 18 9,895,158 13,773,529
+Due to financial institutions 19 14,613,108 87,662,161
+Deposits and other accounts 20 660,183,339 559,177,932
+Lease liabilities 21 6,604,095 4,839,747
+Subordinated sukuk 22 3,000,000 3,000,000
+Deferred tax liabilities 16 - 1,384,914
+Other liabilities 23 28,433,270 19,686,466
+Total Liabilities 722,728,970 689,524,749
+
+NET ASSETS 48,613,908 48,309,276
+
+REPRESENTED BY
+
+Share capital - net 24 11,007,991 11,007,991
+Reserves 24 8,367,375 7,166,819
+Surplus on revaluation of assets 25 4,315,560 7,396,069
+Unappropriated profit 24,922,982 22,738,397
+ 48,613,908 48,309,276
+
+CONTINGENCIES AND COMMITMENTS 26
+
+
+The annexed notes 1 to 50 and annexures I and II form an integral part of these unconsolidated financial statements.
+
+
+
+
+ PRESIDENT / CHIEF FINANCIAL CHAIRMAN DIRECTOR DIRECTOR
+ CHIEF EXECUTIVE OFFICER
+ OFFICER
+
+ 102 Annual Report 2025
+----
+11.2.1 With the adoption of IFRS 9, fully provided equity securities related to amalgamated entity previously classified as available for sale have been designated to FVPL as of January 01,
+ 2024. Following is the break-up of such securities:
+
+ Name of Investee Company No. of shares held
+
+ Riverstone Consultancy (Private) Limited 3,985,000
+ New Horizon Exploration and Production Limited 61,600,000
+ Pakistan Export Finance Guarantee Agency Limited 568,044
+
+ During the year the Bank has disposed off 5,400,000 unquoted foreign equity securities of Evolvence Capital Limited.
+
+11.2.2 During the year, the Bank has written-off its investment in KASB Capital Limited (the Company), in which the Bank held 21.78% equity interest. The Company was inoperative since the
+ merger of defunct KASB bank with the Bank. The Company has been declared as defunct by Registrar of Companies, Mauritius.
+
+ 2025 2024
+ Cost / Cost /
+ Credit loss Surplus / Carrying Credit loss Surplus /
+11.3 Islamic Investments by segment Note Amortised Amortised Carrying Value
+ allowance (Deficit) Value allowance (Deficit)
+ cost cost
+ ------------------------------------------------------- Rupees in '000 -------------------------------------------------------
+ Federal Government securities:
+ Federal Government Shariah
+ Compliant Securities 312,555,038 - 2,181,201 314,736,239 299,226,475 - 11,799,026 311,025,501
+
+ Shares:
+ Listed companies 11.8.2.1 3,069,062 - 1,422,376 4,491,438 756,483 - 82,342 838,825
+
+ Non Government debt securities
+ Listed - - - - 30,535,747 - 347,003 30,882,750
+ Unlisted 2,347,409 (35,934) 40,714 2,352,189 2,323,070 (35,883) 10,470 2,297,657
+ 2,347,409 (35,934) 40,714 2,352,189 32,858,817 (35,883) 357,473 33,180,407
+ Mutual Funds
+ Listed companies 52,179 - 36,582 88,761 - - - -
+
+ Foreign securities
+ Equity securities 11.8.4.1 6,820 - 11,657 18,477 6,820 - - 6,820
+
+ Associate
+ Shakarganj Food Products Limited 11.10 627,942 (627,942) - - 627,942 (627,942) - -
+
+ Subsidiary
+ BIPL Exchange Company (Private) limited 11.9 1,200,000 - - 1,200,000 - - - -
+
+ 319,858,450 (663,876) 3,692,530 322,887,104 333,476,537 (663,825) 12,238,841 345,051,553
+
+
+11.4 Conventional Investments by segment
+
+ Shares:
+ Unlisted 11.8.2.2 591,680 (591,680) - - 591,680 (591,680) - -
+
+ Non Government debt securities
+ Unlisted 74,607 (74,607) - - 74,607 (74,607) - -
+
+ Foreign securities
+ Equity securities 11.8.4.1 - - - - - - - -
+
+ Associate
+ KASB Capital Limited 11.10 - - - - 41,867 (41,867) - -
+ KASB Funds Limited 11.10 432,302 (432,302) - - 432,302 (432,302) - -
+ 432,302 (432,302) - - 474,169 (474,169) - -
+ Subsidiary
+ My Solutions Corporation Limited 11.9 104,771 (104,771) - - 104,771 (104,771) - -
+
+ 1,203,360 (1,203,360) - - 1,245,227 (1,245,227) - -
+
+
+
+
+ Annual Report 2025 135
+----
+Note 2025 2024
+ ---------Rupees in '000---------
+26 CONTINGENCIES AND COMMITMENTS
+
+ - Guarantees 26.1 33,305,718 16,183,014
+ - Commitments 26.2 202,855,430 479,256,656
+ - Other contingent liabilities 26.3 1,805,266 720,593
+ 237,966,414 496,160,263
+26.1 Guarantees:
+ Performance guarantees 18,554,503 10,122,636
+ Other guarantees 14,751,215 6,060,378
+ 33,305,718 16,183,014
+
+26.2 Commitments:
+ Documentary credits and short-term trade-related transactions:
+ - letters of credit 34,642,731 23,754,604
+
+ Commitments in respect of:
+ - Shariah compliant alternative of forward foreign exchange contracts 26.2.1 85,352,408 174,461,152
+
+ Commitments for acquisition of:
+ - property and equipment 132,944 708,427
+ - intangible assets 2,413,124 78,609
+
+ Other commitments
+ - commitments in respect of financing 26.2.2 80,314,223 280,253,864
+ 202,855,430 479,256,656
+
+26.2.1 Commitments in respect of Shariah compliant alternative of
+ forward foreign exchange transactions
+ Purchase 49,789,168 96,427,628
+ Sale 35,563,240 78,033,524
+ 85,352,408 174,461,152
+
+26.2.2 The Bank makes commitments to extend shariah compliant Islamic financing (including to related parties) in the
+ normal course of its business but these being revocable commitments do not attract any significant penalty or
+ expense if the facility is unilaterally withdrawn.
+
+ Note 2025 2024
+26.3 Other contingent liabilities ---------Rupees in '000---------
+
+ Suit filed for recovery of alleged losses suffered, pending In the
+ High Court, which the Bank has not acknowledged as debt 26.3.1 1,804 1,804
+ Tax Contingencies 26.3.2 1,803,462 718,789
+ 1,805,266 720,593
+
+26.3.1 Suit filed for recovery of alleged losses suffered, pending in the High Court, which the Bank has not acknowledged
+ as debt.
+26.3.1.1 These are court cases, which represent counter claims filed by the borrowers, for restricting the Bank for disposal
+ of the financed assets, (such as mortgaged / leased / pledged assets, kept as security), as well as, the cases
+ where the Bank is pleaded as proforma defendant for defending its interest.
+
+
+
+
+ 160 Annual Report 2025
+----
+44 SEGMENT INFORMATION
+ Segment Details with respect to Business Activities 2025
+ Trading & Retail Commercial Support
+ Total
+ Sales Banking Banking Centre
+ ------------------------------- Rupees in '000 -----------------------------------
+ Profit & Loss
+ Net profit / return 37,085,023 (25,356,323) 24,577,484 (655,109) 35,651,075
+ Inter segment revenue - net (39,362,786) 59,366,361 (24,433,605) 4,430,030 -
+ Total other income 5,931,362 2,229,332 1,040,359 313,689 9,514,742
+ Total income 3,653,599 36,239,370 1,184,238 4,088,610 45,165,817
+ Segment direct expenses 292,680 17,376,268 983,513 13,181,506 31,833,967
+ Inter segment expense allocation 99,962 10,979,045 1,695,761 (12,774,768) -
+ Total expenses 392,642 28,355,313 2,679,274 406,738 31,833,967
+ Credit loss allowance (14,472) 115,593 (606,855) (125,921) (631,655)
+ Profit / (loss) before tax 3,275,429 7,768,464 (888,181) 3,807,793 13,963,505
+ Balance Sheet
+ Assets
+
+ Cash & Bank balances 1,067,562 71,821,007 - - 72,888,569
+ Investments 321,312,422 - 1,574,682 - 322,887,104
+ Net inter segment placements - 544,264,990 - 22,213,146 566,478,136
+ Due from financial institutions 18,999,952 - - - 18,999,952
+ Islamic financing and related assets - performing - 38,424,537 242,822,486 9,358,286 290,605,309
+ - non-performing - net - 594,924 392,021 158,355 1,145,300
+ Others - - - 64,816,644 64,816,644
+ Total Assets 341,379,936 655,105,458 244,789,189 96,546,431 1,337,821,014
+
+ Liabilities
+
+ Due to financial institutions 499,301 4,241,983 9,871,824 - 14,613,108
+ Subordinated sukuk - - - 3,000,000 3,000,000
+ Deposits & other accounts 9,319,864 650,863,475 - - 660,183,339
+ Net inter segment acceptances 331,560,771 - 234,917,365 - 566,478,136
+ Others - - - 44,932,523 44,932,523
+ Total liabilities 341,379,936 655,105,458 244,789,189 47,932,523 1,289,207,106
+ Equity - - -
+ Total Equity & liabilities 341,379,936 655,105,458 244,789,189
+
+ Contingencies & Commitments 85,352,408 - 67,948,449 84,665,557 237,966,414
+ 2024
+ Trading & Retail Commercial Support
+ Total
+ Sales Banking Banking Centre
+ ------------------------------- Rupees in '000 -----------------------------------
+ Profit & Loss
+
+ Net profit / return 60,688,427 (45,100,090) 31,865,533 (1,067,242) 46,386,628
+ Inter segment revenue - net (61,061,353) 88,553,885 (30,872,372) 3,379,840 -
+ Total other income 2,244,454 1,625,361 644,417 76,302 4,590,534
+ Total Income 1,871,528 45,079,156 1,637,578 2,388,900 50,977,162
+
+ Segment direct expenses 175,342 13,230,864 1,074,121 8,233,578 22,713,905
+ Inter segment expense allocation 130,814 6,091,004 1,456,927 (7,678,745) -
+ Total expenses 306,156 19,321,868 2,531,048 554,833 22,713,905
+ Credit loss allowance (249,440) 6,089 1,873,742 1,103,165 2,733,556
+ Profit / (loss) before tax 1,814,812 25,751,199 (2,767,212) 730,902 25,529,701
+
+
+
+
+ Annual Report 2025 177
+----
+2024
+ Trading & Retail Commercial Support
+ Total
+ Sales Banking Banking Centre
+ ------------------------------- Rupees in '000 -----------------------------------
+ Balance Sheet
+
+ Assets
+ Cash & Bank balances 982,664 41,093,952 - - 42,076,616
+ Investments 344,424,053 - 627,500 - 345,051,553
+ Net inter segment placements - 487,602,377 - 34,431,139 522,033,516
+ Due from financial institutions 4,257,928 - - - 4,257,928
+ Islamic financing and related assets - performing - 30,571,110 257,575,697 - 288,146,807
+ - non-performing - net - 1,089,318 649,010 6,212,115 7,950,443
+ Others - - - 50,350,678 50,350,678
+ Total Assets 349,664,645 560,356,757 258,852,207 90,993,932 1,259,867,541
+
+ Liabilities
+ Due to financial institutions 70,960,060 3,340,467 13,361,634 - 87,662,161
+ Subordinated sukuk - - - 3,000,000 3,000,000
+ Deposits & other accounts 2,161,642 557,016,290 - - 559,177,932
+ Net inter segment acceptances 276,542,943 - 245,490,573 - 522,033,516
+ Others - - - 39,684,656 39,684,656
+ Total liabilities 349,664,645 560,356,757 258,852,207 42,684,656 1,211,558,265
+ Equity - - - 48,309,276 48,309,276
+ Total Equity & liabilities 349,664,645 560,356,757 258,852,207 90,993,932 1,259,867,541
+
+ Contingencies & Commitments 174,461,152 - 39,937,618 281,761,493 496,160,263
+
+45 TRUST ACTIVITIES
+
+ Banks commonly act as trustees and in other fiduciary capacities that result in the holding or placing of assets
+ on behalf of individuals, trusts, retirement benefit plans and other institutions. These assets are not assets of the
+ Bank and, therefore, are not included in its balance sheet. Following is the list of assets held under trust:
+
+ Category Type No. of IPS account Face Value
+ 2025 2024 2025 2024
+ ------Rupees in '000-----
+
+ Insurance Companies Sukuks 4 4 145,000 145,000
+ Asset Management Companies Sukuks 30 30 1,954,630 1,954,630
+ Employee Funds / NGO's Sukuks 2 2 3,000 3,000
+ Individuals Sukuks 1 1 67,370 67,370
+ Others Sukuks 15 15 1,315,000 1,315,000
+ 52 52 3,485,000 3,485,000
+
+
+
+
+ 178 Annual Report 2025
+----
+46 RELATED PARTY TRANSACTIONS
+
+ The Bank has related party transactions with its parent, subsidies, associates, employee benefit plans, its directors and key management personnel.
+
+ The Bank enters into transactions with related parties in the ordinary course of business and on substantially the same terms as for comparable transactions with person of similar standing. Contributions to and accruals in respect
+ of staff retirement benefits and other benefit plans are made in accordance with the actuarial valuations / terms of the contribution plan. Remuneration to the executives / officers is determined in accordance with the terms of
+ their appointment.
+
+ Details of transactions with related parties during the period, other than those which have been disclosed elsewhere in these unconsolidated financial statements are as follows:
+
+ 2025 2024
+ Key Key
+ Other related Other related
+ Parent Directors management Subsidies Associates Parent Directors management Subsidies Associates
+ parties parties
+ personnel personnel
+ -------------------------------------------------------------------------------------- (Rupees in '000) ---------------------------------------------------------------------------------------
+ Investments
+ Opening balance - - - 104,771 1,102,111 - - - - 104,771 1,102,111 -
+ Investment made during the year - - - 1,200,000 - - - - - - - -
+ Investment written-off during the year - - - - (41,867) - - - - - - -
+ Adjustment - - - - - - - - - - - -
+ Closing balance - - - 1,304,771 1,060,244 - - - - 104,771 1,102,111 -
+
+ Credit loss allowance held against investments - - - (104,771) (1,060,244) - - - - (104,771) (1,102,111) -
+
+ Islamic financing and related assets
+ Opening balance - - 467,815 - 480,187 1,608,466 - - 422,999 - 480,187 248,878
+ Addition during the year - - 317,706 - - 1,186,187 - - 198,713 - 618,721 1,880,987
+ Repaid during the year - - (246,291) - (187) (2,338,596) - - (109,859) - (618,721) (521,399)
+ Transfer in / (out) - net - - 40,340 - - 287,660 - - (44,038) - - -
+ Closing balance - - 579,570 - 480,000 743,717 - - 467,815 - 480,187 1,608,466
+
+ Credit loss allowance held against
+ Islamic financing and related assets - - - - (480,000) - - - - - (480,187) -
+
+ Other assets
+ Profit receivable on financings - - 483 - - 37,625 - - 425 - - 17,902
+ Others - - - 74 - 12,564 - - - - - -
+
+ Due to financial institutions - net
+ Opening balance 2,000,000 - - - - - - - - - - -
+ Additions during the year 50,000,000 - - - - 500,000 141,000,000 - - - - -
+ Settled during the year (52,000,000) - - - - (500,000) (139,000,000) - - - - -
+ Transfer in / (out) - net - - - - - - - - - - - -
+ Closing balance - - - - - - 2,000,000 - - - - -
+
+ Subordinated sukuk
+ Opening balance - - 485 - - 143,465 - - 485 - - 1,120
+ Issued / purchased during the year - - - - - 3,565 - - - - - 143,585
+ Redemption / sold during the year - - - - - (3,705) - - - - - (1,240)
+ Transfer in / (out) - - (450) - - - - - - - - -
+ Closing balance - - 35 - - 143,325 - - 485 - - 143,465
+
+ Deposits and other accounts
+ Opening balance - 9,305 126,828 4 1,083 1,461,374 - 5,741 72,646 4 29,503 6,162,706
+ Received during the year - 511,609 1,429,392 2,344,407 805,834 125,111,029 - 1,067,531 1,259,126 - 2,120,383 55,109,096
+ Withdrawn during the year - (515,634) (1,400,579) (1,151,100) (804,807) (123,955,360) - (1,063,967) (1,148,229) - (2,148,803) (59,821,044)
+ Transfer in / (out) - net - (3,206) (98,709) - - 139,678 - - (56,715) - - 10,616
+ Closing balance - 2,074 56,932 1,193,311 2,110 2,756,721 - 9,305 126,828 4 1,083 1,461,374
+
+ Other Liabilities
+ Profit / return payable - 2 2,512 10,195 2 15,598 726 8 688 - 2 13,085
+ Other liabilities 459,000 - - - - 9,626 - - - - - 29,610
+ Unrealized loss on Shariah compliant alternative
+ of forward foreign exchange contracts - - - - - - 3,422 - - - - -
+ Meeting fee / remuneration payable - - - - - - - 400 - - - -
+
+ Contingencies and Commitments
+ Other contingencies - - - - - 900,000 3,220,639 - - - - -
+
+
+
+
+ Annual Report 2025 179
+----
+Credit risk by public / private sector Non-performing financing, Credit loss allowance held Credit loss allowance held
+ Gross Financing related assets and
+ advances Stage 1 Stage 2 Stage 3 Stage 1 Stage 2 Stage 3
+ 2025 2024 2025 2024 2025 2024
+ ---------------------------------------------------------- Rupees in ‘000 ----------------------------------------------------------
+ Public/ Government 49,877,492 16,591,140 - - - - - - - -
+ Private 272,327,683 310,593,670 21,984,604 24,266,758 3,123,208 941,448 20,894,631 2,761,225 468,780 22,246,512
+ 322,205,175 327,184,810 21,984,604 24,266,758 3,123,208 941,448 20,894,631 2,761,225 468,780 22,246,512
+
+48.1.4 Contingencies and Commitments 2025 2024
+ ------- Rupees in '000 -------
+ Credit risk by industry sector
+
+ Agriculture, Forestry, Hunting and Fishing 7,681,901 13,162,722
+ Mining and Quarrying - 4,452
+ Textile 47,432,218 94,496,145
+ Chemical and Pharmaceuticals 9,454,189 5,280,591
+ Cement 2,789,986 1,026,046
+ Sugar 5,036,911 40,339,390
+ Footwear and Leather garments 700,430 950,197
+ Automobile and transportation equipment 1,740,919 2,897,916
+ Education 2,020 131,781
+ Electronics and electrical appliances 5,589,852 2,839,639
+ Production and transmission of energy 5,415 1,503,641
+ Construction 12,654,937 5,062,332
+ Power (electricity), Gas, Water, Sanitary 1,267,621 6,454,004
+ Wholesale and Retail Trade 3,826,599 9,962,089
+ Exports / Imports 7,591,943 77,630,302
+ Transport, Storage and Communication 3,020,708 8,485,858
+ Financial 63,808,921 163,704,366
+ Services 17,681,883 16,085,211
+ Individuals 852,592 2,368,094
+ Food and beverages 5,979,166 7,082,198
+ Manufacturing 8,121,830 17,796,055
+ Packing and Paper products 5,098,517 3,501,639
+ Others 27,627,856 15,395,595
+ 237,966,414 496,160,263
+
+ Credit risk by public / private sector
+
+ Public/ Government 13,484,804 78,835,704
+ Private 224,481,610 417,324,559
+ 237,966,414 496,160,263
+
+48.1.5 Concentration of Financing
+ The bank’s top 10 exposures on the basis of total (funded and non-funded exposures) aggregated to Rs. 105,708
+ million (2024: Rs. 130,788 million) are as following:
+ 2025 2024
+ ------- Rupees in '000 -------
+
+ Funded 86,316,464 121,521,031
+ Non Funded 19,391,761 9,266,911
+ Total Exposure 105,708,225 130,787,942
+
+ The sanctioned limits against these top 10 exposures aggregated to Rs. 136,758 million (2024: Rs. 141,317 million).
+ For the purpose of this note, exposure means outstanding funded facilities and utilized non-funded facilities as at
+ the reporting date.
+
+
+
+ Annual Report 2025 185
+----
+46 RELATED PARTY TRANSACTIONS
+
+ The Holding Company has related party transactions with its parent, associates, employee benefit plans, its
+ directors and key management personnel.
+ The Holding Company enters into transactions with related parties in the ordinary course of business and on
+ substantially the same terms as for comparable transactions with person of similar standing. Contributions to
+ and accruals in respect of staff retirement benefits and other benefit plans are made in accordance with the
+ actuarial valuations / terms of the contribution plan. Remuneration to the executives / officers is determined in
+ accordance with the terms of their appointment.
+ Details of transactions with related parties during the period, other than those which have been disclosed
+ elsewhere in these consolidated financial statements are as follows:
+ 2025 2024
+ Key Key
+ Other related Other related
+ Parent Directors management Associates Parent Directors management Associates
+ parties parties
+ personnel personnel
+ -------------------------------------------------------------- (Rupees in '000) --------------------------------------------------------------
+ Investments
+ Opening balance - - - 1,597,601 - - - - 1,597,601 -
+ Investment made during the year - - - - - - - - - -
+ Investment written-off during the year - - - (41,867) - - - - - -
+ Adjustment - - - - - - - - - -
+ Closing balance - - - 1,555,734 - - - - 1,597,601 -
+
+ Credit loss allowance held against investments - - - (1,555,734) - - - - (1,597,601) -
+
+ Islamic financing and related assets
+ Opening balance - - 467,815 480,187 1,608,466 - - 422,999 480,187 248,878
+ Addition during the year - - 317,706 - 1,186,187 - - 198,713 618,721 1,880,987
+ Repaid during the year - - (246,291) (187) (2,338,596) - - (109,859) (618,721) (521,399)
+ Transfer in / (out) - net - - 40,340 - 287,660 - - (44,038) - -
+ Closing balance - - 579,570 480,000 743,717 - - 467,815 480,187 1,608,466
+
+ Credit loss allowance held against Islamic
+ - - - (480,000) - - - - (480,187) -
+ financing and related assets
+
+ Other assets
+ Profit receivable on financings - - 483 - 37,625 - - 425 - 17,902
+ Others - - - - 12,564 - - - - -
+
+ Due to financial institutions - net
+ Opening balance 2,000,000 - - - - - - - - -
+ Additions during the year 50,000,000 - - - 500,000 141,000,000 - - - -
+ Settled during the year (52,000,000) - - - (500,000) (139,000,000) - - - -
+ Transfer in / (out) - net - - - - - - - - - -
+ Closing balance - - - - - 2,000,000 - - - -
+
+ Subordinated sukuk
+ Opening balance - - 485 - 143,465 - - 485 - 1,120
+ Issued / purchased during the year - - - - 3,565 - - - - 143,585
+ Redemption / sold during the year - - - - (3,705) - - - - (1,240)
+ Transfer in / (out) - - (450) - - - - - - -
+ Closing balance - - 35 - 143,325 - - 485 - 143,465
+
+ Deposits and other accounts
+ Opening balance - 9,305 126,828 1,083 1,461,374 - 5,741 72,646 29,503 6,162,706
+ Received during the year - 511,609 1,429,392 805,834 125,111,029 - 1,067,531 1,259,126 2,120,383 55,109,096
+ Withdrawn during the year - (515,634) (1,400,579) (804,807) (123,955,360) - (1,063,967) (1,148,229) (2,148,803) (59,821,044)
+ Transfer in / (out) - net - (3,206) (98,709) - 139,678 - - (56,715) - 10,616
+ Closing balance - 2,074 56,932 2,110 2,756,721 - 9,305 126,828 1,083 1,461,374
+
+ Other Liabilities
+ Profit / return payable - 2 2,512 2 15,598 726 8 688 2 13,085
+ Other liabilities 459,000 - - - 9,626 - - - - 29,610
+ "Unrealized loss on Shariah compliant alternative of
+ - - - - - 3,422 - - - -
+ forward foreign exchange contracts"
+ Meeting fee / remuneration payable - - - - - - 400 - - -
+
+ Contingencies and Commitments
+ Other contingencies - - - - 900,000 3,220,639 - - - -
+
+
+
+
+ 290 Annual Report 2025
+----
+48.1.4 Contingencies and Commitments 2025 2024
+ ------- Rupees in '000 -------
+ Credit risk by industry sector
+
+ Agriculture, Forestry, Hunting and Fishing 7,681,901 13,162,722
+ Mining and Quarrying - 4,452
+ Textile 47,432,218 94,496,145
+ Chemical and Pharmaceuticals 9,454,189 5,280,591
+ Cement 2,789,986 1,026,046
+ Sugar 5,036,911 40,339,390
+ Footwear and Leather garments 700,430 950,197
+ Automobile and transportation equipment 1,740,919 2,897,916
+ Education 2,020 131,781
+ Electronics and electrical appliances 5,589,852 2,839,639
+ Production and transmission of energy 5,415 1,503,641
+ Construction 12,654,937 5,062,332
+ Power (electricity), Gas, Water, Sanitary 1,267,621 6,454,004
+ Wholesale and Retail Trade 3,826,599 9,962,089
+ Exports / Imports 7,591,943 77,630,302
+ Transport, Storage and Communication 3,020,708 8,485,858
+ Financial 63,808,921 163,704,366
+ Services 17,681,883 16,085,211
+ Individuals 852,592 2,368,094
+ Food and beverages 5,979,166 7,082,198
+ Manufacturing 8,121,830 17,796,055
+ Packing and Paper products 5,098,517 3,501,639
+ Others 27,627,856 15,395,595
+ 237,966,414 496,160,263
+
+ Credit risk by public / private sector
+
+ Public/ Government 13,484,804 78,835,704
+ Private 224,481,610 417,324,559
+ 237,966,414 496,160,263
+
+48.1.5 Concentration of Financing
+
+ The Holding Company top 10 exposures on the basis of total (funded and non-funded exposures) aggregated to
+ Rs. 105,708 million (2024: Rs. 130,788 million) are as following:
+
+ 2025 2024
+ ------- Rupees in '000 -------
+
+ Funded 86,316,464 121,521,031
+ Non Funded 19,391,761 9,266,911
+ Total Exposure 105,708,225 130,787,942
+
+ The sanctioned limits against these top 10 exposures aggregated to Rs. 136,758 million (2024: Rs. 141,317
+ million).
+ For the purpose of this note, exposure means outstanding funded facilities and utilized non-funded facilities as
+ at the reporting date.
+
+
+
+
+ 296 Annual Report 2025
+----
+Category Wise List of Shareholding
+As at December 31, 2025
+
+
+
+Categories of Shareholders Shareholders Shares Held Percentage
+
+DIRECTORS AND THEIR SPOUSE(S) AND MINOR CHILDREN
+SULEMAN LALANI 1 86,263 0.01
+SHAMSA SULEMAN 1 31,563 0.00
+HAIDER ALI HILALY 1 31,000 0.00
+SULAIMAN SADRUDDIN MEHDI 1 1,000 0.00
+SYED ALI HASHAM 1 501 0.00
+KALIM UR RAHMAN 1 500 0.00
+AKHTAR ABBAS 1 500 0.00
+SUB- TOTAL 7 151,327 0.01
+
+
+ASSOCIATED COMPANIES, UNDERTAKINGS AND RELATED PARTIES
+JS BANK LIMITED. 832,812,012 75.12
+ALI HUSSAIN 117,253,488 10.58
+SAJ CAPITAL MANAGEMENT LTD 21,597,754 1.95
+EFU GENERAL INSURANCE LIMITED 2,835,804 0.26
+SUB- TOTAL 4 974,499,058 87.90
+
+
+EXECUTIVES 2 39,467 0.00
+
+
+NIT AND ICP - - 0.00
+
+
+BANKS, DEVELOPMENT FINANCIAL INSTITUTIONS,
+NON-BANKING FINANCIAL INSTITUTIONS 2 3,190 0.00
+
+
+INSURANCE/TAKAFUL COMPANIES 2 257,835 0.02
+
+
+MODARABAS AND MUTUAL FUNDS 9 3,126,143 0.28
+
+
+GENERAL PUBLIC
+a. Local 25,826 113,355,987 10.22
+b. Foreign 551 3,505,099 0.32
+FOREIGN COMPANIES 2 634,820 0.06
+OTHERS 350 13,130,373 1.18
+
+
+Totals 26,755 1,108,703,299 100.00
+
+
+SHAREHOLDERS HOLDING 5% OR MORE Shares Held Percentage
+JS BANK LIMITED 832,812,012 75.12
+ALI HUSSAIN 117,253,488 10.58
+
+
+
+
+ Annual Report 2025 309

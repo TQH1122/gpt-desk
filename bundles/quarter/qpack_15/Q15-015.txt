@@ -1,0 +1,41 @@
+Label: Q15-015
+
+FILE r.pdf pages=27 ocr=False consolidated_statements=False
+===== PLS page 8 =====
+Condensed Interim Statement of
+Profit or Loss (Un-audited)
+For the Half Year ended June 30, 2026
+   Half year ended   Quarter ended
+   June 30,   June 30,   June 30,   June 30,
+   2026   2025   2026   2025
+   Note --------------------------- (Rupees in '000) --------------------------
+Sales - net   20 3,441,668   3,183,342   1,994,297   1,973,843
+Cost of sales   21 (2,428,199)   (2,158,121)   (1,426,729)   (1,336,558)
+Gross profit   1,013,469   1,025,221   567,568   637,285
+Selling and distribution
+ expenses   (750,801)   (664,180)   (456,348)   (427,525)
+Administrative expenses   (219,553)   (237,982)   (112,254)   (133,494)
+   (970,354)   (902,161)   (568,602)   (561,019)
+Other income   22,731   18,186   10,437   15,959
+Operating profit   65,846   141,246   9,403   92,225
+Other charges   (25,542)   (26,610)   (11,870)   (21,127)
+Financial charges   (33,129)   (47,824)   (16,741)   (23,858)
+   (58,671)   (74,434)   (28,611)   (44,985)
+Profit /(loss)before levy
+ and taxation   7,175   66,812   (19,208)   47,240
+Levy   22   (35,160)   -   (24,590)   1,310
+(Loss)/profit before tax   (27,985)   66,812   (43,798)   48,550
+Taxation
+Current - for the period   (8,313)   (49,627)   2,662   (34,742)
+Deferred   (9,424)   14,592   (5,924)   16,846
+   (17,737)   (35,035)   (3,262)   (17,896)
+(Loss)/Earning after tax
+ for the period   (45,722)   31,777   (47,060)   30,654
+(Loss) / Earnings per share -
+ basic and diluted (Rupees)   (7.47)   5.19   (7.69)   5.01
+The annexed notes from 1 to 29 form an integral part of these condensed interim financial
+statements.
+Chief Financial Officer   Chief Executive Officer   Director
+   07
+   Half Yearly Report June 30, 2026
+

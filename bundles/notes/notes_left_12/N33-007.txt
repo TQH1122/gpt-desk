@@ -1,0 +1,749 @@
+Label: N33-007
+Company: D.S. Industries Limited
+Report year (YEAR): 2025
+
+Annual Report June 30, 2025
+
+
+
+
+ CONTENTS
+ Company Information 2
+
+ Notice of Annual General Meeting 4
+
+ Directors' Report 5
+
+ Chairman Review Report 8
+
+ Financial Highlights 9
+
+ Statement of Compliance With Code of Corporate Governance 10
+
+ Auditors' Review Report on Corporate Governance 12
+
+ Auditors' Report to the Members 13
+
+ Statement of Financial Position 17
+
+ Statement of Profit or Loss 18
+
+ Statement of Comprehensive Income 19
+
+ Statement of Changes in Equity 20
+
+ Cash Flow Statement 21
+
+ Notes to the Financial Statements 22
+
+ Pattern of Shareholding
+
+ Directors' Report (Urdu language)
+
+ Form of Proxy
+
+
+
+
+ 01 D.S. INDUSTRIES LIMITED
+----
+Annual Report June 30, 2025
+ Member of
+
+
+
+ RIZWAN & COMPANY
+ Chartered Accountants
+ INDEPENDENT AUDITOR'S REPORT
+ Report on the Audit of the Financial Statements
+ A inial GLOBAL ®
+ An association of legally independent firms
+
+
+
+
+We have audited the annexed financial statements of D.S. INDUSTRIES LIMITED, which comprise the
+statement of financial position as at June 30, 2025, and the statement of profit or loss, the statement of
+comprehensive income, the statement of changes in equity, the statement of cash flows for the year then
+ended, and notes to the financial statements, including material accounting policy information and other
+explanatory information, and we state that we have obtained all the information and explanations which, to
+the best of our knowledge and belief, were necessary for the purposes of the audit.
+
+Except for the matter described in the Basis for Qualified Opinion section of our report, in our opinion and to
+the best of our information and according to the explanations given to us, the statement of financial position,
+the statement of profit or loss, the statement of comprehensive income, the statement of changes in equity
+and the statement of cash flows together with the notes forming part thereof conform with the accounting
+and reporting standards as applicable in Pakistan and give the information required by the Companies Act,
+2017 (XIX of 2017), in the manner so required and respectively give a true and fair view of the state of the
+company's affairs as at June 30, 2025 and of the profit, total comprehensive income, the changes in equity and
+its cash flows for the year then ended.
+
+Basis for Qualified Opinion
+
+We conducted our audit in accordance with International Standards on Auditing ['ISAs'] as applicable in
+Pakistan. Our responsibilities under those standards are further described in the Auditor's Responsibilities
+for the Audit of the Financial Statements section of our report. We are independent of the Company in
+accordance with the International Ethics Standards Board for Accountants' Code of Ethics for Professional
+Accountants as adopted by the Institute of Chartered Accountants of Pakistan ['the Code'] and we have
+fulfilled our other ethical responsibilities in accordance with the Code. We believe that the audit evidence we
+have obtained is sufficient and appropriate to provide a basis for our qualified opinion and after due
+verification we report that:
+
+a) The Company has recognized deferred tax asset amounting to Rs.68.922 million on unused losses.
+ The Company has history of losses and there is no convincing evidence that sufficient taxable profits
+ will be available in future against which these unused losses can be utilized by the Company. Had
+ the deferred tax asset not been recognized, the deferred tax asset as at June 30, 2025 would have been
+ lower and loss after tax for the year then ended would have been higher by Rs.68.922 million.
+
+Emphasis of Matter
+
+a) Material Uncertainty Relating to Going Concern
+
+ We draw attention to note 2.2 to the financial statements which explains that the Company has
+ incurred operating loss of Rs 13.45 million on its CMT activities and that the Company's revenue has
+ been facing a declining trend for the past few years. Further, the Company as at 30 June 2025 has
+ accumulated losses of Rs. 582.26 million. The Company has liquidated substantially all property,
+ plant and equipment. These factors indicate existence of material uncertainty that raises doubts
+ about the Company's ability to continue as a going concern and, therefore, that it may be unable to
+ realize its assets and discharge its liabilities in the normal course of business. However, these
+ financial statements have been prepared on going concern basis for reasons explained in note 2.2.
+
+Our report is not qualified in respect of the above matter.
+
+Key Audit Matters
+Key audit matters are those matters that, in our professional judgment, were of most significance in our audit
+of the financial statements of the current period. These matters were addressed in the context of our audit of
+the financial statements as a whole and, in forming our opinion thereon we do not provide a separate opinion
+on these matters. Following are the key audit matter(s):
+ .
+
+ 13 D.S. INDUSTRIES LIMITED
+----
+Annual Report June 30, 2025
+
+ Key audit matter How our audit addressed the key audit matter
+
+ a) Deferred Tax Asset We designed our audit procedures to be
+ responsive to this risk.
+ At June 30, 2025, the Company has recognized net We obtained an understanding of the process that
+ deferred tax assets of Rs. 70.41 million including management has implemented for accounting for
+ deferred tax asset on unused tax losses of Rs.68.92 deferred tax assets. We also evaluated the design
+ million. and tested the operating effectiveness of controls
+ in this area.
+ The recognition of deferred tax assets is based on We performed substantive audit procedures to
+ the assessment of whether it is probable that validate the deferred tax balances, which are
+ recorded with a consideration of enacted tax laws
+ sufficient taxable profit will be available in the as applicable in the jurisdiction in accordance with
+ future to utilize the reversal of deductible IFRS.
+ temporary differences, unused tax losses and
+ Our audit work on the valuation of deferred tax
+ unused tax credits before the unused tax losses assets, with the involvement of our tax specialists,
+ and unused tax credits expire. The analysis of the included:
+ utilization of the deferred tax assets was
+ significant to our audit as the amounts are - Validating the completeness and accuracy of
+ tax attributes;
+ material, the assessment process is judgmental
+ and is based on assumptions that are impacted by - Confirming the appropriate application of tax
+ expected future market conditions. rules for utilizing deferred t
+ ax assets, including expiry of those attributes;
+ We have determined that this area constitutes a
+ significant risk of material misstatement referred - Evaluating the Company's ability to generate
+ to note 13. sufficient taxable income to utilize deferred tax
+ assets. This evaluation takes into account the
+ Company's historical profitability and future
+ projections; and,
+ - Reviewing the adequacy of the disclosures
+ made by the company in accordance with IFRS.
+ b) Revenue recognition In addition, we assessed the Company's
+ accounting for compliance with IFRS. We have
+ The Company generates its revenue from CMT modified the report as we were unable to satisfy
+ ourselves with regard to recognition of deferred
+ income as the company has liquidated tax on available tax losses.
+ substantially all property, plant and equipment in
+ 2019.
+ Our audit procedures amongst others, included
+ the following:
+ During the year ended June 30, 2025, the Company
+ recognized an amount of Rs. 3.78 million as CMT - Obtained understanding of the internal
+ income which is the main source of income processes used to record CMT income;
+ necessary for company's ability to continue as - Performed test of detail procedures over actual
+ going concern. We therefore consider this as a key income earned during the year; and
+ audit matter.
+ - Assessed the adequacy of related disclosures in
+ the financial statements.
+
+
+Information other than the Financial Statements and Auditors Report thereon
+
+Management is responsible for the other information. The other information comprises the information
+included in the annual report, but does not include the financial statements of the Company and our
+auditor's report thereon.
+
+Our opinion on the financial statements does not cover the other information and we do not express any form
+of assurance conclusion thereon.
+
+ 14 D.S. INDUSTRIES LIMITED
+----
+Annual Report June 30, 2025
+
+ STATEMENT OF FINANCIAL POSITION
+ AS AT JUNE 30, 2025
+ 2025 2024
+ NOTE RUPEES
+ EQUITY AND LIABILITIES
+ SHARE CAPITAL AND RESERVES
+ Authorized share capital
+ 100,000,000 (2024: 100,000,000) ordinary
+ shares of Rupees 10 each 1,000,000,000 1,000,000,000
+ Issued, subscribed and paid up share capital 5 836,856,310 836,856,310
+ Discount on issue of shares 6 (82,899,709) (82,899,709)
+ Revaluation reserves 7 17,340,002 17,340,002
+ Accumulated losses (582,259,179) (587,505,152)
+ TOTAL EQUITY 189,037,424 183,791,451
+
+ NON-CURRENT LIABILITIES - -
+ CURRENT LIABILITIES
+ Trade and other payables 8 38,760,907 49,080,693
+ Short term borrowings 9 56,500,052 57,991,163
+ Unclaimed dividend 337,563 337,563
+ Provision for taxation 26 47,282 364,574
+ TOTAL LIABILITIES 95,645,803 107,773,992
+ CONTINGENCIES AND COMMITMENTS 10 - -
+ TOTAL EQUITY AND LIABILITIES 284,683,228 291,565,444
+ ASSETS
+ NON-CURRENT ASSETS
+ Property, plant and equipment 11 19,718,212 23,754,386
+ Long term investments 12 79,570,968 71,062,785
+ Deferred taxation 13 70,414,021 70,761,098
+ Long term deposits 14 4,535,239 4,535,239
+ 174,238,440 170,113,508
+ CURRENT ASSETS
+ Stock in trade 15 4,848,986 7,578,138
+ Trade receivables 16 - 178,755
+ Advances and other receivables 17 37,345,918 41,030,538
+ Advance income tax/income tax refundable 3,266,221 3,441,712
+ Bank balances 18 64,983,663 69,222,792
+ 110,444,788 121,451,936
+ TOTAL ASSETS 284,683,228 291,565,444
+ The annexed notes from1 to 45 form an integral part of these financial statements.
+
+
+
+
+ CHIEF FINANCIAL OFFICER DIRECTOR CHIEF EXECUTIVE
+
+ 17 D.S. INDUSTRIES LIMITED
+----
+Annual Report June 30, 2025
+
+ Fair values are categorized into different levels in a fair value hierarchy based on the
+ inputs used in the valuation techniques as follows.
+ - Level 1: quoted prices (unadjusted) in active markets for identical assets or liabilities.
+ - Level 2: inputs other than quoted prices included in Level 1 that are observable for the
+ asset or liability, either directly (i.e. as prices) or indirectly (i.e. derived from prices).
+ - Level 3: inputs for the asset or liability that are not based on observable market data
+ (unobservable inputs).
+ If the inputs used to measure the fair value of an asset or a liability fall into different
+ levels of the fair value hierarchy, then the fair value measurement is categorized in its
+ entirety in the same level of the fair value hierarchy as the lowest level input that is
+ significant to the entire measurement.
+ The Company recognizes transfers between levels of the fair value hierarchy at the end
+ of the reporting period during which the change has occurred.
+
+ 4.23 Related party transactions
+ All transactions with related parties are conducted on an arm's length basis, as defined
+ by accounting standards, except as explained in note 31.
+
+ 4.24 Other income
+ Other income (profit on bank deposits) is recognized on accrual basis.
+
+ 5 ISSUED, SUBSCRIBED AND PAID UP SHARE CAPITAL
+
+ 2025 2024 2025 2024
+ (NUMBER OF SHARES) RUPEES
+ Ordinary shares of Rupees 10/-
+ 53,685,631 53,685,631 536,856,310 536,856,310
+ each fully paid in cash
+ Ordinary shares of Rupees 10/-
+ 30,000,000 30,000,000 each issued as fully paid 300,000,000 300,000,000
+ bonus shares
+ 83,685,631 83,685,631 836,856,310 836,856,310
+
+ 5.1 Ordinary shares of the Company held by the related parties:
+ (NUMBER OF SHARES)
+
+ D.S. Textiles Limited 2,100,721 2,100,721
+ D.S. Apparel (Private) Limited 6,000 6,000
+ Ali Pervez Capital (Private) Limited 18 18
+ 2,106,739 2,106,739
+ 6 DISCOUNT ON ISSUE OF SHARES
+
+ This represents discount on issue of ordinary shares under section 84 and 86(1) of the
+ repealed Companies Ordinance, 1984 (now the Companies Act, 2017).
+
+36 D.S. INDUSTRIES LIMITED
+----
+Annual Report June 30, 2025
+
+ 2025 2024
+ RUPEES
+7 REVALUATION RESERVE
+
+ Revaluation reserve on freehold land 17,340,002 17,340,002
+ 17,340,002 17,340,002
+7.1 Revaluation of Land has been carried out on June 30, 2019, by independent valuers M/s
+ Excel Services & Engineering(Pvt) Ltd registered surveyors and valuation consultants on the
+ basis of market value. The current balance is related to the land as mentioned in note 12.1.
+ 2025 2024
+ NOTE RUPEES
+ 8 TRADE AND OTHER PAYABLES
+
+ Trade creditors 8,990,241 10,381,304
+ Accrued liabilities 2,895,246 4,969,049
+ Advances from customers 26,437,603 32,937,603
+ Workers' Welfare Fund 8.1 121,028 121,028
+ Workers' profit participation fund 8.2 - 104,581
+ Sales tax payable 13,384 221,924
+ Tax deducted at source 4,263 46,062
+ Gratuity payable 299,142 299,142
+ 38,760,907 49,080,693
+8.1 WORKERS WELFARE FUND
+ Opening balance 121,028 81,287
+ Charge for the year - 39,741
+ 121,028 121,028
+ Paid during the year - -
+ 121,028 121,028
+8.2 WORKERS' PROFIT PARTICIPATION FUND
+ Opening balance 104,581 199,152
+ Allocation for the year - 104,581
+ 104,581 303,733
+ Payment made during the year (104,581) (199,152)
+ - 104,581
+ 9 SHORT TERM BORROWINGS
+ These represent temporary loans obtained from related parties and are unsecured, interest
+ free and payable on demand. Details are as follows:
+ 2025 2024
+ RUPEES
+ From directors 11,755,017 13,436,128
+ From associated companies / undertakings 44,745,035 44,555,035
+ 56,500,052 57,991,163
+ 37 D.S. INDUSTRIES LIMITED
+----
+Annual Report June 30, 2025
+
+ 10 CONTINGENCIES AND COMMITMENTS
+ a) Contingencies
+
+ i) In September 2014, the Federal Government promulgated Gas Infrastructure Development
+ Cess ['GIDC'] Ordinance No. VI of 2014 to circumvent earlier decision of the Supreme Court
+ of Pakistan ['the SCP'] on the subject, where it had up held that the earlier introduction of
+ GIDC Act 2011 was unconstitutional and ultra vires on the ground, amongst others, that GIDC
+ was a 'Fee' and not a 'Tax' and the same suit was also filed against Federation of Pakistan,
+ OGRA, SSGC and SNGPL in different Honorable High Courts of Pakistan by Industry at
+ Large. In May 2015, the Government passed the GIDC Act, 2015 and the same was
+ challenged vide a writ petition in the Lahore High Court ['LHC'] including retrospective
+ treatment of the provisions of the GIDC Act, 2015. LHC decided this suit in favor of the
+ consumers. However, the Government filed an appeal in the SCP. The SCP has disposed off
+ the case on 13 August 2020 and instructed the gas distribution companies to recover the
+ outstanding amount in 24 equal installments only from those consumers who have already
+ passed the burden of GIDC cost to their customers. However, during the year 2021-22, the
+ Company paid the entire liability under protest. The managementand its legal counsel are of
+ the view that case will be decided in favor of the Company and once decided the payment
+ b) Commitments
+ There was no commitments of the Company as at 30 June 2025 (2024: Rupees Nil).
+----
+Annual Report June 30, 2025
+
+ 12 LONG TERM INVESTMENTS
+ These represent investments in ordinary shares of related parties. The details are as follows:
+ 2025 2024
+ NOTE RUPEES
+ Pervaiz Ahmad Consultancy Services Limited - Quoted
+ 61,550 (2024: 61,550) ordinary shares of Rs. 10 each 12.1 - -
+ Relationship: associate
+ Ownership Interest: 0.03% (2024: 0.03%)
+ Market value: Rs. 3.12 (2024: Rs. 1.91) per share
+ Pervez Ahmed Capital (Private) Limited - Unquoted
+ 7,727,000 (2024: 7,727,000) ordinary shares of Rs. 12.2 79,570,968 71,062,785
+ 10 each
+ Relationship: associate
+ Ownership Interest: 44.88% (2024: 44.88%)
+ 79,570,968 71,062,785
+ 12.1 Pervez Ahmed Consultancy Services Limited ['PACSL'] was incorporated in Pakistan on 08
+ June 2005 as a Single Member Company under the repealed Companies Ordinance, 1984 (now
+ Companies Act, 2017) and was later converted to Public Limited Company and listed on
+ Pakistan Stock Exchanges Limited. The Company was primarily a brokerage house engaged in
+ the shares brokerage and trading, consultancy services and underwriting. However, the
+ Company has amended its memorandum of association to change its principal activity to act as
+ consultants and advisors to individual, corporations, financial institutions, Government bodies
+ and departments, Companies, corporations and other entities. The registered office of the
+ Company is situated at 20-K Gulberg II, Lahore.
+ The investment has been accounted for by using equity method. Particulars of investment are as
+ follows: 2025 2024
+ PERCENTGE
+ Percentage of ownership interest 0.03 0.03
+ RUPEES
+ Cost of investment 3,412,243 3,412,243
+ Share of post acquisition losses (1,544,216) (1,546,641)
+ Share of post acquisition changes in equity (160,258) (160,258)
+ Accumulated impairment (1,707,769) (1,705,344)
+ - -
+ 12.1.1Extracts of financial statements of Pervez Ahmed Consultancy Services Limited
+ The assets and liabilities of Pervez Ahmed Consultancy Services Limited as at the reporting date
+ and related revenue and profit for the year then ended based on the audited financial statements
+ are as follows:
+ 2025 2024
+ RUPEES
+
+ Non current assets 91,883,400 82,275,444
+ Current assets 4,333,558 3,950,545
+ Non current liabilities - -
+ Current liabilities 650,410,398 648,503,507
+ Profit for the year 8,084,078 1,158,555
+ Share of profit 2,425 348
+
+40 D.S. INDUSTRIES LIMITED
+----
+Annual Report June 30, 2025
+
+ 31.2 Balances with related parties
+ Nature of relationship Nature of balance
+ Directors Short term borrowings 9 11,755,017 13,436,128
+ Associated companies Short term borrowings 9 44,745,035 44,555,035
+ Key management Short-term employee 8 299,142 299,142
+ personnel benefits payable
+ 32 CONTRACTS WITH CUSTOMERS
+ 32.1 Contract balances
+ The information about receivables and contract liabilities from contracts with customers are
+ as follows
+ Nature of Presented in financial 2025 2024
+ balance statements as
+ RUPEES
+
+ Receivables Trade receivables - 178,755
+ Contract
+ Advances from customers 26,437,603 32,937,603
+ liabilities
+ 32.2 Changes in contract liabilities
+ Significant changes in contract liabilities are as follows:
+ As at beginning of the year 32,937,603 42,937,603
+ Revenue recognized against contract liability as at - -
+ beginning of the year
+ Repaid during the year (6,500,000) (10,000,000)
+ Net increase due to cash received in excess of - -
+ revenue recognized
+ As at end of the year 26,437,603 32,937,603
+ 33 FINANCIAL INSTRUMENTS
+ The carrying amounts of the Company's financial instruments by class and category are as
+ follows:
+ 2025 2024
+ 33.1 Financial assets NOTE RUPEES
+ Financial assets at amortized cost
+ Long term deposits 14 4,535,239 4,535,239
+ Trade receivables 16 - 178,755
+ Advances to employees 17 1,529,419 1,323,862
+ Bank balances 18 64,983,663 69,222,792
+ 71,048,321 75,260,649
+ 33.2 Financial liabilities
+ Financial liabilities at amortized cost
+ Trade creditors 8 8,990,241 10,381,304
+ Accrued liabilities 8 2,895,246 4,969,049
+ Unclaimed dividend 337,563 337,563
+ Short term borrowings 9 56,500,052 57,991,163
+ 68,723,102 73,679,079
+48 D.S. INDUSTRIES LIMITED
+----
+Annual Report June 30, 2025
+ (d) Bank balances
+ The bankers of the Company have reasonably high credit ratings as determined by various
+ independent credit rating agencies. Due to long standing business relationships with these
+ counterparties and considering their strong financial standing, management does not expect
+ any credit loss. Therefore, no credit risk has been associated with these financial assets and
+ accordingly no loss allowance has been made.
+34.1.4 Concentrations of credit risk
+ There are no significant concentrations of credit risk, except for trade receivables. However,
+ there are no significant customers' accouts as at the reporting date.
+34.1.5 Collateral held
+ The Company does not hold any collateral to secure its financial assets.
+34.2 Liquidity risk
+ Liquidity risk is the risk that the Company will not be able to meet its financial obligations as
+ they fall due.
+34.2.1 Liquidity risk management
+ The Company's approach to managingliquidity risk is to ensure, as far as possible, that it will
+ always have sufficient liquidity to meet its liabilities when due, under both normal and
+ stressed conditions, without incurring unacceptable losses or risking damage to the
+ Company's reputation. The Company monitors cash flow requirements and produces cash
+ flow projections for the short and long term. Typically, the Company ensures that it has
+ sufficient cash on demand to meet expected operational cash flows, including servicing of
+ financial obligations. This includes maintenance of balance sheet liquidity ratios, debtors and
+ creditors concentration both in terms of overall funding mix and avoidance of undue reliance
+ on large individual customer. The Company has continued support of its sponsors and other
+ related parties in respect of any liquidity shortfalls.
+34.2.2 Exposure to liquidity risk
+ The following presents the Company’s remaining contractual maturity for its non-derivative
+ financial liabilities with agreed repayment periods. The analysis have been drawn up based
+ on the undiscounted cash flows of financial liabilities based on the earliest date on which the
+ Company can be required to pay and includes both interest and principal cash flows. To the
+ extent that interest flows are floating rate, the undiscounted amount is derived from interest
+ rate curves at the reporting date.
+ 2025
+ Carrying Contractua One One to More than
+ year or
+ amount l cash less three years three years
+ Rupees
+ Trade creditors 8,990,241 8,990,241 8,990,241 - -
+ Accrued liabilities 2,895,246 2,895,246 2,895,246 - -
+ Unclaimed dividend 337,563 337,563 337,563 - -
+ Short term borrowings 56,500,052 56,500,052 56,500,052 - -
+ 68,723,102 68,723,102 68,723,102 - -
+
+ 2024
+ Carrying Contractual One year or One to three More than
+ amount cash flows less years three years
+
+ Rupees
+
+ Trade creditors 10,381,304 10,381,304 10,381,304 - -
+ Accrued liabilities 4,969,049 4,969,049 4,969,049 - -
+ Unclaimed dividend 337,563 337,563 337,563 - -
+ Short term borrowings 57,991,163 57,991,163 57,991,163 - -
+ 73,679,079 73,679,079 73,679,079 - -
+
+ 51 D.S. INDUSTRIES LIMITED
+----
+Annual Report June 30, 2025
+
+ Unit 2025 2024
+ Total debt Rupees - -
+ Total equity Rupees 189,037,424 183,791,451
+ 189,037,424 183,791,451
+
+ Gearing % age 0.00% 0.00%
+ There were no changes in the Company's approach to capital managementduring the year.
+ The Company is not subject to any other externally imposed capital requirements, except
+ those, related to maintenanceof debt covenants, commonly imposed by the providers of debt
+ finances.
+36 FAIR VALUE MEASUREMENTS
+ The Company measures its land at fair value. The fair value hierarchy of financial instruments
+ measured at fair value and the information about how the fair values of these financial
+ instruments are determined are as follows:
+36.1 Recurring fair value measurements
+ For recurring fair value measurements, the fair value hierarchy and information about how the
+ fair values are determined is as follows:
+ 2025 2024
+ Rupees
+ Freehold land 18,785,000 18,785,000
+
+37 RESTRICTION ON TITLE AND ASSETS PLEDGED/MORTGAGED AS SECURITY
+ 2025 2024
+ Rupees
+ Mortgages and charges
+ Charge over current assets 140,000,000 140,000,000
+ Charge over operating fixed assets 408,000,000 408,000,000
+
+38 REMUNERATION OF CHIEF EXECUTIVE, DIRECTORS AND EXECUTIVES
+ No remuneration paid to any director of the company and there is no executive of the
+ company. The aggregate amount charged to profit or loss is in respect of chief executive of
+ the Company on account of managerial remuneration, allowances and perquisites are as
+ 2025 2024
+ Chief Exective
+ Rupees
+ Managerial remuneration 2,850,000 2,850,000
+ Allowances and perquisites - -
+ Post employment benefits - -
+ 2,850,000 2,850,000
+ Number of persons 1 1
+38.1 No meeting fee has been paid to any director to any director of the company during the year.
+ 39 SEGMENT INFORMATION
+39.1 The Company is a single reportable segment, all non-current assets of the Company are
+ situated in Pakistan and sales of the company have originated from Pakistan.
+ 53 D.S. INDUSTRIES LIMITED
+----
+Annual Report June 30, 2025
+
+
+ 39.2 Information about major customers 2025 2024
+ Rupees
+ Revenue derived from Call Courier 3,874,021 25,944,854
+
+ 40 PLANT CAPACITY AND ACTUAL PRODUCTION
+ The Company does not own any plant as of the balance sheet date. All production activities
+ are conducted on CMT basis.
+
+ 41 NUMBER OF EMPLOYEES 2025 2024
+ Numbers
+
+ Total number of employees 4 7
+ Average number of employees 6 9
+
+ 42 EVENTS AFTER THE REPORTING PERIOD
+ There are no significant events after the reporting period which may require adjustment of
+ and/or disclosure in these financial statements.
+
+ 43 RECOVERABLE AMOUNTS AND IMPAIRMENT
+ As at the reporting date, subject to the appropriateness of going concern assumption,
+ recoverable amounts of all assets/cash generatingunits are equal to or exceed their carrying
+ amounts, unless stated otherwise in these financial statements.
+
+ 44 DATE OF AUTHORIZATION FOR ISSUE
+ These financial statements were authorized for issue on 03.10.2025 by the Board of Directors
+ of the Company.
+
+ 45 GENERAL
+ Comparative figures have been rearranged and reclassified, where necessary, for the
+ purpose of comparison. However, there were no significant reclassifications during the year.
+
+
+
+
+ CHIEF FINANCIAL OFFICER DIRECTOR CHIEF EXECUTIVE
+
+54 D.S. INDUSTRIES LIMITED
+----
+Annual Report June 30, 2025
+
+ D S Industries Limited
+ Categories of Shareholders
+ As At June 30, 2025
+
+ Categories Numbers Shares Held Percentage
+
+Associated Companies & Related Parties
+
+D.S. Textiles Limited 1 2,100,721 2.510
+D.S. Apparel (Private) Limited 1 6,000 0.007
+Ali Pervez Capital (Private) Limited 1 18 0.000
+
+Chief Executive & Directors
+
+Mr. Ali Pervez Ahmad - Chief Executive 1 14,757,963 17.635
+Mrs. Rehana Pervez Ahmad 1 609,673 0.729
+Mrs. Ayesha Ahmed Mansoor 1 1,620,313 1.936
+Mr. Hassan Ibrahim Ahmad 1 33,667 0.040
+Mr. Suleman Ahmed 1 5,952,462 7.113
+Mr. Ghulam Abbas 1 1,000 0.001
+Mr. M. Nauman Naeem 1 1,000 0.001
+
+Banks, DFI and NBFI 4 71,749 0.086
+
+Mutual Funds 1 339,882 0.406
+
+General Public (Local) 1,598 48,081,665 57.455
+
+General Public (Foreign) 74 7,671,187 9.167
+
+Joint Stock Companies 16 2,354,281 2.813
+
+Others 2 84,050 0.100
+
+
+
+ Total 1705 83,685,631 100.000
+
+Detail of Shareholding of 5% and above. Shares Held Percentage
+
+Mr. Ali Pervez Ahmad - Chief Executive 14,757,963 17.635
+Mr. Suleman Ahmed - Executive Director 5,952,462 7.113
+Mr. Asif Aibani 4,596,951 5.493
+Mr. Muhammad Javed Aslam 5,525,010 6.602
+
+
+
+
+ 55 D.S. INDUSTRIES LIMITED
+----
+Annual Report June 30, 2025
+ D S Industries Limited
+ Pattern of Shareholding
+ As At June 30, 2025
+ Number of Shareholding Total Number of %age
+ Shareholders From To Shares Held
+
+
+ 246 1 100 7,166 0.009
+ 201 101 500 80,597 0.096
+ 234 501 1,000 222,460 0.266
+ 428 1,001 5,000 1,272,828 1.521
+ 175 5,001 10,000 1,447,739 1.730
+ 68 10,001 15,000 900,179 1.076
+ 50 15,001 20,000 938,276 1.121
+ 43 20,001 25,000 1,017,302 1.216
+ 29 25,001 30,000 819,661 0.979
+ 5 30,001 35,000 170,479 0.204
+ 11 35,001 40,000 424,690 0.507
+ 11 40,001 45,000 466,161 0.557
+ 38 45,001 50,000 1,882,271 2.249
+ 9 50,001 55,000 476,946 0.570
+ 11 55,001 60,000 637,417 0.762
+ 4 60,001 65,000 253,000 0.302
+ 10 65,001 70,000 688,628 0.823
+ 5 70,001 75,000 369,582 0.442
+ 6 75,001 80,000 460,014 0.550
+ 2 80,001 85,000 165,701 0.198
+ 3 85,001 90,000 270,000 0.323
+ 2 90,001 95,000 181,800 0.217
+ 15 95,001 100,000 1,497,000 1.789
+ 4 100,001 105,000 410,052 0.490
+ 5 105,001 110,000 539,599 0.645
+ 2 110,001 115,000 226,102 0.270
+ 4 115,001 120,000 471,988 0.564
+ 4 120,001 125,000 488,116 0.583
+ 4 125,001 130,000 515,797 0.616
+ 3 130,001 135,000 401,000 0.479
+ 2 135,001 140,000 280,000 0.335
+ 1 140,001 145,000 143,500 0.171
+ 3 145,001 150,000 441,562 0.528
+ 1 150,001 155,000 150,500 0.180
+ 1 165,001 170,000 170,000 0.203
+ 3 170,001 175,000 525,000 0.627
+ 1 175,001 180,000 180,000 0.215
+ 1 180,001 185,000 180,962 0.216
+ 3 185,001 190,000 569,946 0.681
+ 1 190,001 195,000 194,480 0.232
+ 8 195,001 200,000 1,600,000 1.912
+ 3 220,001 225,000 667,569 0.798
+ 1 230,001 235,000 234,670 0.280
+ 1 235,001 240,000 239,000 0.286
+ 2 245,001 250,000 498,000 0.595
+ 2 295,001 300,000 600,000 0.717
+ 1 310,001 315,000 312,322 0.373
+ 1 320,001 325,000 325,000 0.388
+ 1 330,001 335,000 332,000 0.397
+ 1 335,001 340,000 339,882 0.406
+ 1 345,001 350,000 350,000 0.418
+ 1 355,001 360,000 359,000 0.429
+ 1 380,001 385,000 383,500 0.458
+ 2 395,001 400,000 800,000 0.956
+ 1 410,001 415,000 413,522 0.494
+ 1 420,001 425,000 420,464 0.502
+ 1 480,001 485,000 481,655 0.576
+ 2 495,001 500,000 1,000,000 1.195
+ 1 580,001 585,000 582,250 0.696
+ 1 605,001 610,000 609,673 0.729
+ 1 645,001 650,000 650,000 0.777
+ 1 665,001 670,000 668,000 0.798
+ 3 695,001 700,000 2,100,000 2.509
+ 1 705,001 710,000 707,800 0.846
+ 1 825,001 830,000 827,032 0.988
+ 1 845,001 850,000 850,000 1.016
+ 1 1,015,001 1,020,000 1,016,397 1.215
+ 1 1,085,001 1,090,000 1,086,500 1.298
+ 1 1,180,001 1,185,000 1,182,247 1.413
+ 1 1,225,001 1,230,000 1,227,495 1.467
+ 1 1,495,001 1,500,000 1,497,938 1.790
+ 1 1,725,001 1,730,000 1,728,863 2.066
+ 1 1,995,001 2,000,000 2,000,000 2.390
+ 1 2,030,001 2,035,000 2,034,721 2.431
+ 1 2,100,001 2,105,000 2,105,000 2.515
+ 1 2,145,001 2,150,000 2,146,910 2.565
+ 1 4,595,001 4,600,000 4,596,951 5.493
+ 1 5,525,001 5,530,000 5,525,010 6.602
+ 1 5,885,001 5,890,000 5,889,796 7.038
+ 1 6,495,001 6,500,000 6,500,000 7.767
+ 1 8,255,001 8,260,000 8,257,963 9.868
+
+
+ 1705 83,685,631 100.000
+
+
+56 D.S. INDUSTRIES LIMITED

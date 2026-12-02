@@ -1,0 +1,474 @@
+Label: N33-013
+Company: IGI Life Insurance Limited
+Report year (YEAR): 2024
+
+Key Shareholding Information Independent Auditor’s Review Report
+ Shareholding Information as at December 31, 2024
+ required under reporting framework is as follows: To the members of IGI Life Insurance Limited
+ Number of Number of
+ Shareholder’s category
+ Shareholders shares held Review Report on the Statement of Compliance contained in Listed Companies
+ Associated Companies, Undertaking and Related Parties (Code of Corporate Governance) Regulations, 2019 and Code of Corporate
+ IGI HOLDINGS LIMITED 2 138,750,934 Governance for Insurers, 2016
+ M/S. IGI INSURANCE LIMITED (BONUS-SO) 3 2,292,387
+ TOTAL >> 5 141,043,321
+ We have reviewed the enclosed Statement of Compliance with the Listed Companies (Code of Corporate
+ Directors and their spouse
+ Governance) Regulations, 2019 and Code of Corporate Governance for Insurers, 2016 (both herein referred to as ‘the
+ Regulations’) prepared by the Board of Directors of IGI Life Insurance Limited (‘the Company’) for the year ended
+ SYED HYDER ALI 3 958,483
+ December 31, 2024 in accordance with the requirements of regulation 36 of the Listed Companies (Code of
+ MR. KHURRAM RAZA BAKHTAYARI 2 703
+ Corporate Governance) Regulations, 2019 and provisions of the Code of Corporate Governance for Insurers, 2016.
+ SYED YAWAR ALI 3 5,505
+ MR. MOHAMMAD KAMAL SYED 2 703
+ The responsibility for compliance with the Regulations is that of the Board of Directors of the Company. Our
+ MR. SHAMIM AHMAD KHAN 2 703
+ responsibility is to review whether the Statement of Compliance reflects the status of the Company’s compliance
+ MS. FARESA AHSAN 1 703
+ with the provisions of the Regulations and report if it does not and to highlight any non-compliance with the
+ MS. ZEHRA NAQVI 1 703
+ requirements of the Regulations. A review is limited primarily to inquiries of the Company’s personnel and review of
+ SYEDA NIGHAT ALI 1 507,056
+ various documents prepared by the Company to comply with the Regulations.
+ TOTAL >> 15 1,474,559
+
+ As a part of our audit of the financial statements we are required to obtain an understanding of the accounting and
+ General Public
+ internal control systems sufficient to plan the audit and develop an effective audit approach. We are not required to
+ LOCAL
+ consider whether the Board of Directors’ statement on internal control covers all risks and controls or to form an
+ TOTAL >> 808 384,505
+ opinion on the effectiveness of such internal controls, the Company’s corporate governance procedures and risks.
+
+ Executives The Regulations require the Company to place before the Audit Committee, and upon recommendation of the Audit
+ TOTAL >> - - Committee, place before the Board of Directors for their review and approval, its related party transactions and also
+ ensure compliance with the requirements of section 208 of the Companies Act, 2017. We are only required and have
+ Public Sector Companies and Corporations ensured compliance of this requirement to the extent of the approval of the related party transactions by the Board
+ TOTAL >> 1 8,456,373 of Directors upon recommendation of the Audit Committee.
+
+ Others Based on our review, nothing has come to our attention which causes us to believe that the Statement of
+ TOTAL >> 22 1,205,528 Compliance does not appropriately reflect the Company's compliance, in all material respects, with the
+ requirements contained in the Regulations as applicable to the Company for the year ended December 31, 2024.
+ Banks, Development Finance Institutions, Non-Banking Finance Institutions, Insurance Companies,
+ Takaful, Modaraba and Pension Funds
+ TOTAL >> 2 2,914
+
+
+ Shareholder Holding ten percent (10%) or more voting Rights in the Listed Company
+ IGI HOLDINGS LIMITED 1 141,043,321
+
+
+
+
+ Categories of Shareholding
+ A.F. Ferguson & Co.
+ as at December 31, 2024 Chartered Accountants
+ S. No. Shareholders Category No. of Shareholders No. of Shares Percentage Karachi
+
+ 1 15 1,474,559 0.86 Dated: April 7, 2025
+ 2 Associated Companies, Undertakings and Related Parties 5 141,043,321 82.69 UDIN: CR202410611yQAoS06c4
+ 3 NIT and ICP - - -
+ 4 Banks, Development Financial Institutions, Non-Banking Financial Institutions 3 8,459,287 4.96
+ 5 Insurance Companies - - -
+ 6 Modarabas and Mutual Funds - - -
+ 7 Share holders holding 10% 1 138,750,522 81.35
+ 8 General Public :
+ a. Local 808 18,384,505 10.78
+ b. Foreign - - -
+ 9 Others 22 1,205,528 0.71
+ Total (excluding : share holders holding 10%) 853 170,567,200 100.00
+
+
+
+
+50 IGI Life Insurance Limited
+ Annual Report 2024
+ IGI Life Insurance Limited
+ Annual Report 2024 51
+----
+19.10 Sensitivity analysis 21 NUMBER O F EMPL O YEES Note 2024 2023
+ 20 24 2023
+ Present value of defined Present value of defined Number of employees at the end of the year 166 178
+ Change in Change in
+ Particulars benefit obligation benefit obligation
+ assumption assumption
+ Average number of employees during the year 172 188
+ (%) Rupees in '000 (%) Rupees in '000
+
+ Discount rate +1% -92.67% (100,018) +1% -92.61% (87,335) 2024 2023
+ -1% 108.62% 117,225 -1% 108.70% 102,506 22 I NSUR ANC E / TAKAFUL / R EI NSUR ANC E / R ETAKAFUL PAYABL E ----------------(Rupees in '000)----------------
+
+ Salary increase rate +1% -108.91% (117,546) +1% -109.00% (102,785) Due to insurance / takaful contract holders 60,779 -
+ -1% 92.30% 99,617 -1% 92.25% 86,988 Due to other reinsurers 251,424 171,697
+ 312,203 171,697
+ The above sensitivity analysis are based on a change in an assumption while holding all other assumptions
+ constant. In practice, this is unlikely to occur, and changes in some of the assumptions may be correlated. 23 O THER C R EDI TO R S AND AC C R UAL S
+ When calculating the sensitivity of the defined benefit obligation to significant assumptions, same method
+ (present value of the defined benefit obligation calculated with the projected unit credit method at the end Commission payable 84,056 79,445
+ of the reporting period) has been applied as when calculating the gratuity liability. Payable to vendors 21,934 9,359
+ Withholding tax payable 10,874 14,430
+ 2024 P ercentag e 2023 Percentage Surrender payable 169,087 77,895
+ 19.11 Plan assets comprise of the following: (Rup ees ' 000) com p osition (Rupees '000) composition Experience refund payables 147,616 129,747
+ Payable to related parties 23.1 24,286 63,271
+ Cash and bank balances 13,956 14.85% 64,227 99.39%
+ Payable against claim administration services 175,832 139,126
+ Mutual funds 79,636 84.73% - 0.00%
+ Accrued expenses 273,261 232,510
+ Pakistan Investment Bonds 395 0.42% 395 0.61%
+ Unclaimed dividend 2,129 2,129
+ Fair value of plan assets 93,987 100.00% 64,622 100.00%
+ Payable to customer 206,979 159,145
+ Other liabilities 156,642 8,768
+ 19.12 As per the actuarial recommendations, the expected return on plan assets was taken as 12.25% (2023: 1,272,696 915,825
+ 14.75%), which is representative of yields on long-term government bonds.
+ 23.1 This represents amount payable in respect of expenses such as rent, salaries and utilities charged under
+ 19.13 Based on actuarial advice, the Company intends to charge an amount of Rs. 14.908 million in the financial
+ Group shared services arrangement.
+ statements for the year ending December 31, 2025.
+ Note 2024 2023
+ 19.14 The weighted average duration of defined benefit obligation is 10.27 years (2023: 9.43 years).
+ ----------------(Rupees in '000)----------------
+ 24 L EASE L I ABI L I TY AGAI NST R I GHT- O F- USE- ASSETS
+ 19.15 Expected maturity analysis of undiscounted defined benefit obligation for the gratuity scheme is as follows:
+
+ Lease liability against right-of-use assets - motor vehicle 24.1 7,342 27,450
+ At December 31, 2024 Less than Between Between Over
+ Total Lease liability against right-of-use assets - property 24.2 23,208 2,937
+ a year 1-2 Years 2-5 years 5 years
+ 30,550 30,387
+ --------------------------------- (Rupees in '000) ---------------------------------
+
+ Gratuity 6,055 7,327 28,277 2,397,670 2,439,329 Present value of minimum lease payments 30,550 30,387
+ Less: current portion (10,843) (20,780)
+ 19.16 5 year data on the deficit / (surplus) of the plan is as follows: 19,707 9,607
+
+ 2024 2023 2022 2021 2020 24.1 The Company has obtained leases of motor vehicles on lease for use by its employees as part of their
+ --------------------------------- (Rupees in '000) --------------------------------- employment benefits.
+ Present value of defined benefit obligation 107,925 94,301 78,704 71,197 59,557
+ 24.2 The Company has obtained property premises on lease for its branch operations.
+ Fair value of plan assets (93,987) (64,622) (49,443) (41,956) (35,100)
+ Deficit 13,938 29,679 29,261 29,241 24,457
+ 24.3 The interest rate used by the Company for unwinding of its lease liability against property and motor
+ vehicle ranges from 11.36% to 21.51% and 10.81% to 24.05% (2023: 11.36% and 8.05% to 17.98%), respectively.
+ 20 DEFI NED C O NTR I BUTI O N PL AN - PR O VI DENT FUND
+ 20 24 2023
+ The Company has set up a provident fund for its permanent employees and contributions were made by the
+ Company to the Fund in accordance with the requirements of Section 218 of the Companies Act, 2017. Present Present
+ Financial Financial
+ The total charge against provident fund for the year ended December 31, 2024 was Rs. 16.441 million value of Minimum value of Minimum
+ charges for charges for
+ (2023: Rs. 15.080 million). minimum lease minimum lease
+ future future
+ 2 0 2 4 Un-a udite d 2023 Audited lease payments lease payments
+ payments payments
+ % of the payment payment
+ Rupees in Rupees in % of the size
+ size of the ------------------------------------------------------------------------------- (Rupees in '000) ---------------------------------------------------------------------------
+ '000 '000 of the fund
+ fund
+ Not later than one year 10,843 (5,894) 16,737 20,780 (4,335) 25,115
+
+ Balances with banks 11,286 16.56% 50,365 87.92% Later than one year and not
+ Other assets 56,858 83.44% 6,919 12.08% later than five years 19,707 (5,933) 25,640 9,607 (2,777) 12,384
+ 68,144 100.00% 57,284 100.00% 30,550 (11,827) 42,377 30,387 (7,112) 37,499
+
+
+
+
+96 IGI Life Insurance Limited
+ Annual Report 2024
+ IGI Life Insurance Limited
+ Annual Report 2024 97
+----
+During the hearing conducted in December, 2020, the Honorable Sindh High Court observed that one of the grounds in the
+ 25 CONTINGENCIES AND COMMITMENTS petition is that "insurance" is a federal subject. On this basis, the Honourable Court was of the view that the Federation of
+ Pakistan ought to be made a party. The Honourable Court therefore directed to amend the title of the petition, impleading
+ 25.1 With effect from November 1, 2018, the Punjab Revenue Authority (PRA), withdrew the exemption on both, life and health the Federation as a Party, which has been duly done.
+ insurance, and subjected the same to the levy of Punjab Sales Tax (PST). Previously, the Sindh Revenue Board (SRB) had
+ withdrawn similar exemptions granted in Sindh. However, during 2019, the Sindh Revenue Board, vide notification no. SRB Subsequent to the year end, on January 14, 2025, the case was disposed of by the Honorable Sindh High Court, merely on
+ 3-4/5/2019 dated May 8, 2019, restored the exemption on both, life and health insurance business uptil June 30, 2019. technical grounds and without considering the merits of the arguments that forms the basis of the petition with a direction
+ to raise the grounds before the tax department. The Company is in the process of filing an appeal through the platform of
+ Insurance Association of Pakistan (IAP) in the Supreme Court.
+ Further, the SRB, vide its notifications SRB-3-4/16/2019, SRB-3-4/14/2020, SRB-3-4/17/2021 and SRB-3-4/1 9/2022
+ extended the exemption to health insurance upto June 30, 2023. For individual life insurance, the SRB prescribed a
+ reduced rate of 3% on gross premium written. The exemption to Group Life insurance lapsed on June 30, 2019. Hence, The legal advisors, in their opinion, have expressed the view that the Company has a reasonably strong case on the merits
+ Group Life Insurance was made taxable at the full rate of 13%. The SRB, however, vide its notification SRB-3-4/13/2020 of the petitions filed in the Honorable Lahore High Court and petition to be filed in Honorable Sindh High Court, against the
+ dated June 22, 2020, provided exemptions to Individual Life and Group Life Insurance subject to e-deposit of sales tax imposition of the provincial sales taxes on life and health insurance in the Punjab and on life insurance in Sindh.
+ payable thereon, as were provided or rendered during the period from July 1, 2019 till June 30, 2020. The Company,
+ however, has not availed this exemption.
+ Had the sales tax liability on life insurance and health insurance premium been recorded, the profit after tax would have
+ been lower by Rs. 962.889 million while sales tax liability as at December 31, 2024 would have been higher by Rs. 1,375.555
+ With effect from April 2, 2020, in Punjab, the Government of the Punjab (Finance department), as part of COVID relief, million.
+ amended Second Schedule to the Punjab Sales Tax on Services Act, 2012 and changed sales tax rates on health and life
+ insurance to 0% without input tax adjustment for the period from notification's effective date till June 30, 2020. This tax 25.2 There were no significant contingencies and commitments other than described above.
+ exemption is however retained only in case of Individual Health Insurance through the Punjab Finance Act, 2020 which is
+ effective from July 1, 2020. 2024 2023
+ ----------------(Rupees in '000)----------------
+ The Insurance Association of Pakistan (IAP) had taken up the matter extensively with PRA and SRB for restoration of the 26 NET PR EMI UM / C O NTR I BUTI O N R EVENUE
+ exemptions that were withdrawn, besides seeking legal advice. The legal advisors of the IAP/Company have confirmed the
+ contention of the Company that insurance is not a service, but infact, in sum and substance, a contingent contract under
+ Gross premiums / contribution:
+ which payment is made on the occurrence of an event, specified in the terms of contract or policy, and is thus a financial
+ Regular premium / contribution individual policies*
+ arrangement. Superior courts in foreign jurisdictions have held that insurance is not a service.
+ First year 1,168,150 1,229,648
+ Second year renewal 770,045 879,832
+ The legal advisors have also raised the important question of constitutionality of the levy of provincial sales tax on life
+ insurance, which is a Federal subject, and have expressed the view that under Article 142 of the Constitution of Pakistan, Subsequent year renewal 2,086,938 1,926,229
+ only those matters which are not enumerated in the Federal Legislative List, may be legislated upon by the provinces. In
+ their view, since the Federation has retained a legislative mandate over all laws relating to insurance, therefore, only the Single premium / contribution individual policies 6,287,881 1,832,790
+ Federation is entitled to levy any tax in relation to insurance business.
+ Group policies without cash value 3,179,961 2,123,106
+ Without prejudice to the main contentions as stated above, even otherwise, the legal advisors have expressed in their
+ opinions a further flaw in the context of the manner in which the entire premium payment, i.e. Gross Written Premium Total gross premiums / contribution 13,492,975 7,991,605
+ (GWP) is being charged to the levy of provincial sales tax. This is despite the fact that there are two distinct elements of
+ GWP (i) the amount allocated towards the policyholders' investment, which belongs to them and (ii) the difference
+ Less: reinsurance premium / contribution ceded
+ between the GWP charged and the investment amount allocated. Thus, in their view, if the entire GWP is subjected to
+ provincial sales tax, then this is akin to a direct tax on policyholders, in the nature of income tax, wealth tax, or capital value
+ On individual life first year business 43,389 43,407
+ tax, all of which fall exclusively within the domain of Federal Legislature. On individual life second year business 24,005 25,316
+ On individual life renewal business 72,858 64,844
+ Based 
+----
+2024 2023
+ - Fair value measurements using quoted price (unadjusted) in an active market for identical assets or liabilities (Level 1).
+ Sector Rupees in '000 % Rupees in '000 %
+
+
+ Banks 69,032 12.27% 44,488 18.00%
+ - Fair value measurements using inputs other than quoted prices included within level 1 that are observable for the asset
+ Insurance 1,317 0.23% 4,640 2.00%
+ or liability, either directly (i.e. as prices) or indirectly (i.e. derived from prices) (Level 2).
+ Textiles 14,872 2.64% 2,567 1.00%
+ Food and allied industries 46,215 8.21% 90,145 36.00%
+ - Fair value measurement using inputs for the asset or liability that are not based on observable market data (i.e.
+ Chemical and pharmaceuticals 31,600 5.62% 19,773 8.00%
+ unobservable inputs) (Level 3).
+ Technology & communication 96,018 17.06% 30,703 12.00%
+ Oil and gas 5,562 0.99% 13,124 5.00%
+ As at December 31, 2024, the Company held the following financial instruments measured at fair value:
+ Others 298,155 52.98% 45,544 18.00%
+ 562,771 100.00% 250,984 100.00%
+ As a t De c e m be r 31, 20 24
+ The age of premium due but unpaid at the reporting date is less than one year. Level 1 Level 2 Level 3
+ Financial assets carried at fair value --------------------------------------- (Rupees in '000)---------------------------------------
+ Amount due from other insurers / reinsurers / retakaful
+ Available-for-sale investments 293,084 34,348,355 -
+ The Company enters into re-insurance arrangements with re-insurers having sound credit ratings accorded by reputed
+ credit rating agencies. The Company is required to comply with the requirements of Circular No. 32 / 2009 dated 27
+ As at December 31, 2023
+ October 2009 issued by SECP which requires an insurance company to place at least 80% of their outward treaty
+ Level 1 Level 2 Level 3
+ cessions with reinsurers rated 'A' or above by Standard & Poors with the balance being placed with entities rated at least
+ 'BBB' by reputable ratings agency. All reinsurance assets relating to outward treaty cessions are with reinsurer with Financial assets carried at fair value --------------------------------------- (Rupees in '000)---------------------------------------
+ rating of "A" or above:
+ Available-for-sale investments - 23,478,133 -
+ Amounts due from
+ Rating reinsurers net of recoveries Item Valuation approach and input used
+ 20 24 2023 The fair value of Government securities is derived using PKRV rates. PKRV rate is
+ ------------------(Rupees in '000)-------------- average of the yield-to-maturity on government securities traded in the secondary
+ Government securities market and determined at the end of day. The yield-to-maturity on government
+ A or Above 57,369 55,077 securities is quoted by the six (06) brokerage houses keeping in view the yield-to-
+ maturity on government securities traded in the secondary market.
+ The age of amount due from other insurers / reinsurers at the reporting date is less than one year. The fair value of mutual funds is derived from using rates published on Mutual Funds
+ Mutual funds
+ Association of Pakistan.
+ In respect of the insurance and reinsurance assets, the Company takes in to account its past history / track record of
+ The fair value of term finance certificate is determined on the basis of closing market
+ recoveries and financial position of the counterparties while creating provision for impairment. Further, reinsurance Term finance certificates
+ prices quoted on the Pakistan Stock Exchange.
+ recoveries are made when corresponding liabilities are settled.
+
+ 42.2.2 Liquidity risk
+ The carrying value of the financial assets which are neither past due nor impaired are as under:
+
+ 20 24 2023
+ Liquidity risk is the risk that the Company will encounter difficulty in meeting its financial obligations as they fall due.
+ Liquidity risk arises because of the possibility that the Company could be required to pay its liabilities earlier than
+ ------------------(Rupees in '000)--------------
+ expected or difficulty in raising funds to meet commitments associated with financial liabilities as they fall due. The
+ Cash and bank 897,559 341,934 Company’s approach to managing liquidity is to ensure, as far as possible, that it will always have sufficient liquidity to
+ meet its liabilities when due, under both normal and stressed conditions, without incurring unacceptable losses or risking
+ Debt securities 293,084 299,990
+ damage to the Company's reputation. The Company ensures that it has sufficient cash on demand to meet expected
+ Loans secured against life insurance policies 194,406 195,945
+ operational requirements. The Company also manages this risk by investing in deposit accounts that can be readily
+ Insurance / takaful / reinsurance / retakaful receivables 620,140 306,061
+ encashed. The following are the contractual maturities of financial liabilities, including interest payments and excluding
+ Other loans and receivables 639,709 672,737
+ the impact of netting agreements:
+
+ The carrying value of the financial assets which are past due but not impaired are as under:
+ The following are the contractual maturities of financial liabilities:
+ Premiums / contribution due but unpaid 13,535 76,703
+
+ 2024 2023
+ 42.2.1.2 Fair value of financial instruments Contractual Contractual
+ Contractual Contractual
+ Carrying cash flows for Carrying cash flows for
+ Fair value is the price that would be received to sell an asset or paid to transfer a liability in an orderly transaction cash flows upto cash flows
+ Amount more than one Amount more than one
+ between market participants at the measurement date. one year upto one year
+ Non-derivative year year
+ financial liabilities --------------------------------------------------------------(Rupees in '000)--------------------------------------------------------------------
+ Underlying the definition of fair value is the presumption that the Company is a going concern without any intention or
+ requirement to curtail materially the scale of its 
+----
+WINDOW
+ 42.3 Financial instruments by category 20 24 2023
+ ----------------(Rupees in '000)----------------
+ Financial assets and financial liabilities
+
+ Financial assets
+ TAKAFUL
+ OPERATIONS
+ Amortised cost
+ Cash and bank 898,096 342,469
+ Loans secured against life insurance policies 194,406 195,945
+
+
+ FINANCIAL
+ Insurance / takaful / reinsurance / retakaful receivables 620,140 306,061
+ Other loans and receivables 639,709 533,611
+ 2,352,351 1,378,086
+
+
+ STATEMENTS
+ Investments - available for sale
+ Mutual funds 10,948,753 8,189,645
+ Government securities 23,399,602 14,988,498
+ Debt securities 293,084 299,990
+ 34,641,439 23,478,133
+ Financial liabilities
+
+ Amortised cost
+ Outstanding claims 642,465 570,344
+ Amount due to other insurers / reinsurers / retakaful 312,203 171,697
+ Other creditors and accruals 1,261,822 762,269
+ Lease liabilities against right-of-use-assets 30,550 30,387
+ 2,247,040 1,534,697
+
+ 43 CAPITAL MANAGEMENT
+
+ The Company’s goals and objectives when managing capital are:
+
+ - To comply with the minimum paid-up capital requirements as prescribed by SECP;
+ - To safeguard the Company’s ability to continue as a going concern so that it can continue to provide returns for
+ shareholders and benefits for the other stakeholders;
+ - To provide an adequate return to shareholders by pricing insurance contracts commensurately with the level of
+ risk;
+ - Maintain strong ratings and to protect the Company against unexpected events / losses; and
+ - To ensure a strong capital base so as to maintain investor, creditor and market confidence and to sustain future
+ development of the business.
+
+ As prescribed by SECP, the Company is required to maintain the minimum capital and to comply with the solvency
+ requirements both for Shareholders' and Statutory Funds in accordance with the Insurance Ordinance, 2000 and the
+ Insurance Rules, 2017 (previously the SEC (Insurance) Rules, 2002 as amended by S.R.O. 16 (1)/2012 dated January 9,
+ 2012), with which the Company is in compliance.
+
+ 44 GENERAL
+
+ All figures have been rounded off to the nearest of thousand, except otherwise stated.
+
+ 45 CORRESPONDING FIGURES
+
+ Corresponding figures has been rearranged or reclassified, wherever necessary. There has been no significant
+ reclassification during the year.
+
+
+ 46 DATE OF AUTHORISATION FOR ISSUE
+
+ These financial statements were authorised for issue on 20th March, 2025 by the Board of Directors of the Company.
+
+
+
+
+ Chairman Director Director Chief Executive Officer Chief Financial Officer
+
+
+
+
+128 IGI Life Insurance Limited
+ Annual Report 2024
+----
+2.3 Standards, interpretations of and amendments to the accounting and reporting standards that are not yet effective:
+ The following standards, amendments and interpretations of the accounting and reporting standards as applicable in
+ Pakistan will be effective for accounting periods beginning on or after January 1, 2025: (Un-audited)
+
+ For the year ended December, 31
+ Effective date
+ 10 NET C O NTR I BUTI O N R EVENUE 2024 2023
+ (period beginning on or after)
+ - - - - (Rupees in '000) - - - -
+ - IAS 21 - 'The effect of changes in foreign exchange rates' (amendments) January 1, 2025 Gross contribution:
+ - IFRS 9 - 'Financial Instruments' January 1, 2026 Regular contribution individual policies*
+ - IFRS 7 - 'Financial Instruments Disclosures' (amendments) January 1, 2026 First year 642,980 609,274
+ - IFRS 17 - 'Insurance Contracts' January 1, 2026 Second year renewal 1,072,097 985,010
+ - IFRS 18 - 'Presentation and Disclosures in Financial Statements' (amendments) January 1, 2027 Subsequent year renewal 361,122 485,002
+ Single contribution individual policies 538,739 480,800
+ IFRS 17 - 'Insurance contracts' has been notified by the IASB to be effective for annual periods beginning on or after January
+ Group policies without cash value 373,550 141,010
+ 1, 2023. However, the Securities and Exchange Commission of Pakistan through S.R.O. 1715 (1)/2023 has directed
+ companies engaged in insurance and reinsurance business for application of IFRS 17 for periods beginning on or after Total gross contribution 2,988,488 2,701,096
+ January 1, 2026.
+ Less: retakaful contribution ceded
+ The management is in the process of assessing the impact of these amendments on the financial statements of the On individual life first year business 17,604 16,493
+ On individual life second year business 13,449 18,639
+ Company.
+ On individual life renewal business 39,434 30,931
+ On single premium policies 44 124
+ 2.4 These financial statements are unaudited and are being submitted to shareholders in accordance with the Pakistan Stock
+ On group policies 15,939 5,974
+ Exchange Limited Regulations and section 237 of the Companies Act, 2017.
+ Commission from reinsurers (12,117) (8,915)
+ 74,354 63,246
+ 3 BASIS OF MEASUREMENT
+ Net contribution 2,914,134 2,637,850
+ These financial statements have been prepared on historical cost convention except for certain investments which are
+ carried at fair value and obligations in respect of defined benefit obligation is carried at present value. * Individual policies are those underwritten on an individual basis, and includes joint life policies underwritten as such.
+
+ 4 FUNCTIONAL AND PRESENTATION CURRENCY
+
+ Items included in these financial statements are measured using the currency of the primary economic environment in
+ which the Company operates. These financial statements are presented in Pakistani rupees, which is the Company's (Un-audited)
+ functional and presentation currency.
+ For the year ended December, 31
+ 5 MATERIAL ACCOUNTING POLICIES INFORMATION 2024 2023
+ 11 NET TAKAFUL BENEFI TS - - - - (Rupees in '000) - - - -
+ The significant accounting policies applied in the preparation of these financial statements are same as those applied in the
+ preparation of annual financial statements of the Company for the year ended December 31, 2024. Gross Claims
+ Claims under individual policies
+ 6 CRITICAL ACCOUNTING ESTIMATES AND JUDGMENTS By death 71,853 36,608
+ By surrender 1,183,916 929,452
+ In preparing these financial statements, the significant judgments made by management in applying the Company's Total gross individual policy claims 1,255,769 966,060
+ accounting policies and the key sources of estimating uncertainty were the same as those applied to the annual financial
+ statements for the year ended December 31, 2024. Claims under group policies
+ by death 70,950 18,025
+ by insured event other than death 141,637 53,689
+ 7 TAKAFUL FINANCIAL AND RISK MANAGEMENT
+ experience refund - -
+ The Company's takaful risk management objectives and policies are consistent with those disclosed in the Financial Total gross group policy claims 212,587 71,714
+ statements as at and for the years ended December 31, 2024.
+ Total gross policy claims 1,468,356 1,037,774
+
+ 8 TEMPORARY EXEMPTION FROM APPLICATION OF IFRS 9 Less: retakaful recoveries
+ On Individual life claims 35,843 16,797
+ As an takaful operator, the management has opted temporary exemption from the application of IFRS 9 as allowed by
+ On Group Life claims - 1,800
+ International Accounting Standards Board (IASB) for entities whose activities are predominantly connected with takaful. 35,843 18,597
+ Net takaful benefit expense 1,432,513 1,019,177
+ 9 CONTINGENCIES AND COMMITMENTS
+
+ The contingencies and commitments reported in the main financials of the Company also includes impacts of Window
+ Takaful Operations as at December 31, 2024. There were no other material contingencies and commitments as at
+ December 31, 2024.
+
+
+
+
+136 IGI Life Insurance Limited
+ Annual Report 2024
+ IGI Life Insurance Limited
+ Annual Report 2024 137

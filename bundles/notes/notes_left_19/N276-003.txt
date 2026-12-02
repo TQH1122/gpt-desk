@@ -1,0 +1,553 @@
+Label: N276-003
+Company: AKZO
+Report year (YEAR): 2013
+
+Contents
+
+
+
+Strategy 5 Financial statements 111 Index 207
+Chairman’s statement 6 Consolidated statement of income 112 Glossary 208
+Our businesses 8 Consolidated statement of comprehensive income 112 Financial calendar 210
+End-user segments 9 Consolidated balance sheet 113 History 211
+Strategy and targets 14 Consolidated statement of cash flows 114
+Risk management 22 Consolidated statement of changes in equity 115
+ Segment information 116
+Business performance 31 Notes to the Consolidated financial statements 117
+Decorative Paints 38 Company financial statements 155
+Performance Coatings 48 Other information 160
+Specialty Chemicals 60
+ Sustainability statements 163
+Our leadership 73 Consolidated sustainability statements 164
+Our Board of Management and Executive Committee 74 Value chain 171
+Statement of the Board of Management 76 Safety 180
+Supervisory Board Chairman’s statement 78 Employees 186
+Our Supervisory Board 79 Environment 191
+Report of the Supervisory Board 81 Independent assurance report 195
+
+
+Governance and compliance 87 Summaries 199
+Corporate governance statement 88 Financial summary 200
+Compliance and integrity management 97 Sustainability performance summary 204
+Remuneration report 101
+AkzoNobel on the capital markets 107
+
+
+
+
+ 3
+----
+2013 performance
+ Other indicators
+ Financial overview Revenue Revenue development in % versus 2012
+ 2013 revenue was down 5 percent, mainly due to adverse curren- • Revenue in Decorative Paints declined 3 percent
+ Increase Decrease
+ cy effects and divestments. Operating income was €958 million compared with 2012 due to adverse currency effects and
+ and included €61 million incidental results. Excluding these, divestments. Volumes were up 3 percent for the year with 2
+ operating income was €897 million (2012: €908 million excluding increases in all regions except Europe, which was flat +1% 0% -2%
+ impairment). Net debt was €769 million lower at €1,529 million overall, reflecting the difficult trading conditions 0 -5%
+ (2012: €2,298 million). The performance improvement program • Revenue in Performance Coatings declined 2 percent -4%
+ exceeded targets and has now successfully been completed, compared with the previous year, due to adverse -2
+ one year ahead of schedule. currencies and overall flat volumes, but with continued
+ variability between individual segments. Volumes were -4
+ Summary of financial outcomes down at the start of the year compared with 2012 –
+ reflecting the difficult trading conditions – but gradually -6
+ In € millions 2012 2013 ∆% Volume Price/mix Divestments Exchange Total
+ improved
+ Revenue 15,390 14,590 (5) rates
+ • It was a year of continued soft demand for Specialty
+ Operating income 908 1 958 6
+ Chemicals, with low activity being particularly evident in
+ ROS% 5.9 6.6
+ construction-related products, pulp bleaching and the Divestments
+ Invested capital 10,062 9,281 plastics industries. In addition to the general slowdown During 2013, several divestments were concluded:
+ ROI% 7.7 2 9.6 in demand, we had new plant start-ups and extended • The divestment of Decorative Paints North America. This
+ maintenance stops earlier in the year, which impacted business was reported as a discontinued operation. The
+ EBITDA 1,597 1,513 (5) production temporarily divestment resulted in a gain of €141 million and cash
+ Capital expenditures 826 666 inflows of €779 million
+ Net cash from operating activities 737 716 (3) Revenue in € millions • The divestment of Building Adhesives was completed on
+ Net debt 2,298 1,529 October 1, 2013, resulting in a gain of €198 million and
+ Decorative Paints Performance Coatings Specialty Chemicals
+ cash inflows of €247 million
+ Net income attributable to share- (2,092) 724
+ holders In addition, we concluded smaller divestments, such as the
+ 4,201 4,297 4,174
+ Earnings per share from total (8.82) 3.00 Primary Amides and Purate businesses, and agreed to sell
+ operations (in €)
+ 5,170
+ 5,702 5,571 the German stores in Decorative Paints in 2014. In 2012,
+ Adjusted earnings per share (in €) 2.55 2.62
+ Chemicals Pakistan was divested.
+ Number of employees 50,610 49,560
+ 5,335 5,543 4,949
+ 1
+ The goodwill impairment in 2012 numbers is excluded from operating income to present
+ comparable financial outcomes.
+ 
+
+ 2
+ With impairment of Decorative Paints excluded from invested capital for the full year: 2011 2012 2013
+ 8.9 percent.
+
+
+
+
+34 Business performance | AkzoNobel Report 2013
+----
+Segment information
+
+
+ Our Decorative Paints businesses supply a full range of interior industry and we serve a large range of customers including producers, can makers and vehicle bodyshops. Our Specialty
+ and exterior decoration and protection products for both the ship and yacht builders and architects, consumer electronics Chemicals products are used in a wide variety of everyday
+ professional and do-it-yourself markets. Our Performance and appliance companies, steel manufacturers, the products such as ice cream, soups, disinfectants, plastics,
+ Coatings businesses are represented in most markets of this construction industry, furniture makers, aircraft, bus and truck soaps, detergents, cosmetics, paper and asphalt.
+
+
+ Information per Business Area
+ Amortization and
+ Revenue from third parties Group revenue depreciation Incidentals Operating income ROS%
+ In € millions 2012 2013 2012 2013 2012 2013 2012 2013 2012 2013 2012 1 2013
+ Decorative Paints 4,246 4,131 4,297 4,174 (176) (162) (2,120) 198 (2,012) 398 2.2 9.5
+ Performance Coatings 5,635 5,532 5,702 5,571 (131) (138) – – 542 525 9.5 9.4
+ Specialty Chemicals 5,372 4,787 5,543 4,949 (306) (308) (24) (121) 500 297 9.0 6.0
+ Corporate and other 137 140 (152) (104) (12) (8) (26) (16) (228) (262) – –
+ Total 15,390 14,590 15,390 14,590 (625) (616) (2,170) 61 (1,198) 958 5.9 6.6
+
+
+ Invested capital Total assets Total liabilities Capital expenditures ROI%
+ In € millions 2012 2013 2012 2013 2012 2013 2012 2013 2012 1 2013
+ Decorative Paints 2,981 2,589 5,777 4,315 2,059 1,987 206 171 2.0 13.7
+ Performance Coatings 2,439 2,251 4,011 4,062 1,364 1,593 123 143 21.7 21.3
+ Specialty Chemicals 3,528 3,355 4,774 4,388 1,215 983 484 346 13.6 8.2
+ Corporate and other 1,114 1,086 2,345 3,095 6,610 5,430 13 6 – –
+ Assets held for sale – – 921 203 352 49 – – – –
+ Total 10,062 9,281 17,828 16,063 11,600 10,042 826 666 7.7 9.6
+
+
+
+ Regional information
+ Intangible assets and property,
+ Revenue by region of destination plant and equipment Invested capital Capital expenditures
+ In € millions 2012 2013 2012 2013 2012 2013 2012 2013
+ The Netherlands 745 765 880 834 1,175 1,174 110 94
+ Germany 1,258 1,176 507 523 747 725 69 87
+ Sweden 486 473 433 396 518 424 70 38
+ UK 901 887 1,006 1,021 1,342 1,286 68 74
+ Other European countries 3,647 3,531 1,269 910 1,588 1,223 85 66
+ US and Canada 2,294 2,155 1,081 1,002 1,748 1,730 70 62
+ Brazil 987 925 524 465 558 557 123 70
+ Other Latin American countries 636 628 84 74 170 140 16 13
+ China 1,621 1,643 1,610 1,563 1,364 1,295 135 104
+ India 371 353 152 138 122 116 16 17
+ Other Asian countries 1,716 1,380 570 481 525 461 55 23
+ Other regions 728 674 77 88 205 150 9 18
+ Total 15,390 14,590 8,193 7,495 10,062 9,281 826 666
+ 1
+ Excluding goodwill impairment.
+
+
+116 Financial statements | AkzoNobel Report 2013
+----
+Goodwill and other intangibles per segment
+
+ Brands with indefinite Other intangibles with finite
+ Goodwill useful lives useful lives Total intangibles
+ In € millions 2012 2013 2012 2013 2012 2013 2012 2013
+ Decorative Paints 17 22 1,881 1,785 398 319 2,296 2,126
+ Performance Coatings 686 663 – – 330 302 1,016 965
+ Specialty Chemicals 649 494 – – 493 321 1,142 815
+ Total 1,352 1,179 1,881 1,785 1,221 942 4,454 3,906
+
+
+
+
+ Average revenue growth rates per forecast period Other intangibles include licenses, know-how, intellectual For virtually all business units, a terminal value was calcu­
+ property rights and development cost. Both at year-end lated using a long-term average market growth rate that did
+ In % per year 2014-2018 2019-2023
+ 2012 and 2013, there were no purchase commitments not exceed 2 percent. The estimated pre-tax cash flows are
+ Decorative Paints 6.2 4.2
+ for individual intangible assets. No intangible assets were discounted to their present value using a pre-tax weighted
+ Performance Coatings 4.8 3.2
+ registered as security for bank loans. average cost of capital. The discount rates are determined
+ Specialty Chemicals 3.5 2.3
+ for each business unit and range from 7.7 percent to 13.5
+ Impairment percent, with a weighted average of 9.2 percent.
+ Goodwill and other intangibles with indefinite useful lives
+ are tested for impairment per business unit (one level A sensitivity test on growth assumptions as well as the
+ below segment level) in the fourth quarter or whenever an pre-tax weighted average cost of capital confirms comfor­
+ impairment trigger exists. table headroom in all businesses. As a result, no
+ impairment charge was recognized in relation to the
+ The impairment test is based on cash flow projections annual impairment test this year. As a result of classifying
+ of the five-year plan. The key assumptions used in the a business as held for sale in Specialty Chemicals, an
+ projections are: impairment charge of €139 million was recognized in
+ • Revenue growth: based on actual experience, analysis 2013.
+ of market growth and the expected market share
+ development In 2012, a non-cash impairment charge against our
+ • Margin development: based on actual experience Decorative Paints assets was recognized. In Europe,
+ and management’s long-term projections we recognized an impairment charge of €1,948 million
+ and in South America an amount of €158 million. The
+ Revenue growth and margin development projections are total of €2,106 million is disclosed on a separate line in
+ extrapolated beyond this five-year explicit forecast period the consolidated statement of income. The impairment
+ for another five years with reduced growth rates. of Decorative Paints North America of €372 million is
+ included in results from discontinued operations.
+
+
+
+
+132 Financial statements | AkzoNobel Report 2013
+----
+8 Note 8: Property, plant and equipment
+
+
+
+
+ Property, plant and equipment Capital expenditures
+ • In Decorative Paints, we are investing in high growth
+ Construction
+ Plant in progress Assets not markets and in creating efficiency in Europe
+ equipment and used in the • In Performance Coatings, we are investing in multiple
+ Buildings and Other prepayments production projects, with the largest being the increase in the
+ In € millions and land machinery equipment on projects process Total
+ production capacity of the Automotive and Aerospace
+ Balance at January 1, 2012 Coatings business in China to meet rising demand
+ Cost of acquisition 2,330 5,906 750 428 28 9,442 • In Specialty Chemicals, we are investing in facilities
+ Accumulated depreciation/impairment (1,087) (4,074) (556) – (20) (5,737) being built in Brazil as part of the Chemicals Island
+ Carrying value 1,243 1,832 194 428 8 3,705 concept with Suzano and Eldorado. The plant in Jupiá,
+ supplying the world’s largest pulp mill Eldorado, became
+ Movements in 2012 operational earlier in the year. We are also investing in
+ Acquisitions through business combinations 7 19 1 4 – 31 our chlorine plant in Frankfurt, Germany, to convert to
+ Transfer to assets held for sale (82) (88) – (15) (2) (187) membrane electrolysis technology
+ Divestments 5 (64) (5) (22) 1 (85)
+ Capital expenditures 1 62 327 91 371 1 852 Impairments
+ Transfer between categories 31 64 2 (100) 3 – In 2013, impairment charges have been recognized for an
+ Depreciation 1 (89) (345) (68) – (1) (503) amount of €67 million (2012: €34 million). The impairment
+ Impairment (10) (11) (6) (5) (2) (34) charges have been recognized in cost of sales and in
+ Changes in exchange rates (10) (14) 5 (21) – (40) other operating income. The impairment charges are
+ Total movements (86) (112) 20 212 – 34 related to restructuring activities, mainly in Europe.
+
+ Balance at December 31, 2012
+ Financial lease
+ Cost of acquisition 2,295 5,943 818 648 30 9,734
+ The carrying value of the property, plant and equipment
+ Accumulated depreciation/impairment (1,138) (4,223) (604) (8) (22) (5,995)
+ financed by hire purchase and leasing and not legally
+ Carrying value at year-end 2012 1,157 1,720 214 640 8 3,739
+ owned by the company was €51 million (2012: €52 million)
+ Movements in 2013 of which €46 million is related to buildings and land,
+ Acquisitions through business combinations 2 1 – – – 3 €1 million to plant equipment and machinery and €4
+ Transfer to assets held for sale (23) (24) (3) (1) – (51) million to other equipment.
+ Divestments (22) (33) (6) 3 (1) (59)
+ Capital expenditures 47 178 53 387 1 666
+ Transfer between categories 66 267 17 (351) 1 –
+ Depreciation (75) (321) (75) – (1) (472)
+ Impairment (30) (34) (2) (1) – (67)
+ Changes in exchange rates (57) (76) (1) (35) (1) (170)
+ Total movements (92) (42) (17) 2 (1) (150)
+
+ Balance at December 31, 2013
+ Cost of acquisition 2,214 5,963 797 646 60 9,680
+ Accumulated depreciation/impairment (1,149) (4,285) (600) (4) (53) (6,091)
+ Carrying value at year-end 2013 1,065 1,678 197 642 7 3,589
+
+1
+ Including Decorative Paints North America.
+
+
+
+
+ AkzoNobel Report 2013 | Financial statements 133
+----
+11 Note 11: Inventories 12 Note 12: Trade and other receivables
+
+
+
+
+Of the total carrying value of inventories at year-end 2013, Trade and other receivables Allowance for impairment of trade receivables
+€67 million is measured at net realizable value (2012:
+ In € millions 2012 2013 In € millions 2012 2013
+€50 million). In 2013, €31 million was recognized in the
+ Trade receivables 2,174 2,087 Opening balance 108 100
+statement of income for the write-down of inventories
+ Prepaid expenses 72 54 Additions charged to income 46 40
+(2012: €39 million), while €26 million of write-downs were
+ Tax receivables other than income tax 172 166 Release of unused amounts (18) (22)
+reversed (2012: €28 million). There are no inventories
+subject to retention of title clauses. Receivables from associates and 31 27 Acquisition (3) (1)
+ joint ventures Utilization (25) (19)
+ Forward exchange and commodity 16 15 Transfer to assets held for sale (6) (1)
+ contracts
+Inventories Currency exchange differences (2) (6)
+ Other receivables 233 187
+ Closing balance 100 91
+In € millions 2012 2013 Total 2,698 2,536
+Raw materials and supplies 520 430
+Work in progress 81 75
+ Trade receivables are presented net of an allowance for The addition to and release of the allowance for
+Finished products and goods for resale 944 921
+ impairment of €91 million (2012: €100 million). In 2013, impairment have been included in the statement of income
+Total 1,545 1,426
+ €40 million of impairment losses were recognized in the under selling expenses.
+ statement of income (2012: €46 million).
+ The maximum exposure to credit risk at the reporting
+ date is the carrying value of each class of receivables
+ Ageing of trade receivables mentioned above. We do not hold any collateral for
+ trade receivables. We do not have a significant customer
+ In € millions 2012 2013
+ concentration.
+ Performing accounts receivable 1,903 1,852
+ Past due accounts receivables
+ and not impaired
+ < 3 months 226 185
+ 3 – 6 months 11 8
+ > 6 months 3 4
+ Impaired accounts receivables 131 128
+ Allowance for impairment (100) (91)
+ Total trade receivables 2,174 2,086
+
+
+ With respect to the trade and other receivables that are
+ neither impaired nor past due, there are no indications
+ as of reporting date that the debtors will not meet their
+ payment obligations.
+
+
+
+
+ AkzoNobel Report 2013 | Financial statements 135
+----
+In addition to the expenses, administrative expenses are Cash flows
+ DBO at funded and unfunded pension plans
+ incurred, especially for the UK pension funds, of €12 In 2014, we expect to contribute €394 million to our
+ In € millions 2012 2013
+ million (2012: €11 million), which are included in operating defined benefit pension plans. This includes €96 million of
+ Wholly or partly funded plans 15,934 14,591
+ income. In addition, we directly incurred asset management regular pension contributions and €298 million for top-ups,
+ Unfunded plans 347 295
+ expenses of €6 million (2012: €5 million), which have been of which £25 million (€30 million) will be paid out of the
+ Total 16,281 14,886
+ included in other comprehensive income, as was the CPS escrow account (see explanation at the end of this
+ €1 million reduction of the restriction of asset recognition note). We expect to pay a further €23 million for other
+ in 2012. post-retirement benefit plans. No allowance is made for
+ any special one-off contributions that may arise in relation
+ Interest costs on DBO for both pensions and other to new de-risking opportunities, like for example the
+ post-retirement benefits together with the interest income pensioner settlement with MetLife in the US in 2013.
+ on plan assets comprise the net financing expenses on
+ post-retirement benefits of €21 million (2012: €3 million), The figures in the table below are the estimated future
+ see Note 4. benefit payments to be paid from the plans to beneficiaries
+ over the next ten years.
+
+ Plan assets Other post-
+ retirement
+ 2012 2013 In € millions Pensions benefits
+ In € millions Total % of total Total % of total 2014 892 23
+ Equities 2,328 15 1,824 13 2015 890 23
+ Debt - fixed interest government bonds 2,795 18 2,635 18 2016 898 23
+ Debt - index-linked government bonds 2,760 18 2,816 20 2017 904 23
+ Debt - corporate and other bonds 5,001 33 4,339 30 2018 911 22
+ Cash and cash equivalents 924 6 1,117 8 2019-2023 4,650 104
+ Other 1,570 10 1,517 11
+ Total 15,378 100 14,248 100
+
+
+
+ The equities and debt assets in the table above have drug benefits for retirees, as well as a federal subsidy
+ quoted prices in active markets, although most are held to sponsors of post-retirement healthcare plans, which
+ through funds comprised of such instruments which are both began on January 1, 2006. We have recognized
+ not actively traded themselves. Other plan assets include this reimbursement right as an asset under other financial
+ certain assets that are not quoted in active markets, such non-current assets, measured at fair value amounting
+ as real estate, insurance policies and private equity. Other to €2 million at year-end 2013 (year-end 2012:
+ assets included unquoted securities totalling €531 million €3 million).
+ (December 31, 2012: €557 million, of which €229 million is
+ invested in real estate (December 31, 2012: €249 million). Pension balances recorded under other financial
+ Plan assets did not directly include any of AkzoNobel’s non-current assets (December 31, 2013: €483 million;
+ own transferable financial instruments, nor any property December 31, 2012: €841 million) could be recognized
+ occupied by or assets used by the company. under IFRIC14 because economic benefits are available
+ in the form of future refunds from the plan or reductions in
+ In the US, the Medicare Prescription Drug Improvement future contributions to the plan, either during the life of the
+ and Modernization Act of 2003 introduced prescription plan or on the (final) settlement of the plan liabilities.
+
+
+140 Financial statements | AkzoNobel Report 2013
+----
+16 Note 16: Other provisions 17 Note 17: Long-term borrowings
+
+
+
+
+ Movements in other provisions Long-term borrowings
+
+ In € millions 2012 2013
+ Restructuring Environmental
+ Debt issued 3,289 2,458
+ In € millions of activities costs Other Total
+ Debt to credit institutions 10 48
+ Balance at January 1, 2013 184 424 489 1,097
+ Other borrowings 89 160
+ Additions made during the year 191 7 158 356
+ Total 3,388 2,666
+ Utilization (111) (48) (65) (224)
+ Amounts reversed during the year (26) (24) (17) (67)
+ Unwind of discount 1 (4) 8 5 The amounts due within one year are presented under
+ Acquisitions/divestments – (1) (4) (5) short-term borrowings. For details on the exposure to
+ Transfer to Liabilities held for sale – (8) (1) (9) interest rate and foreign currency risk, see Note 23. During
+ Changes in exchange rates (3) (17) (15) (35) 2013, the average effective interest rate on debt issued
+ Balance at December 31, 2013 236 329 553 1,118 was 5.3 percent (2012: 5.6 percent).
+
+
+ Non-current portion of provisions 75 283 343 701
+ Debt issued
+ Current portion of provisions 161 46 210 417
+ Balance at December 31, 2013 236 329 553 1,118 In € millions 2012 2013
+ 7 3/4 % 2008/14 (€825 million ) 823 –
+ 7 1/4 % 2009/15 (€621 million) 630 626
+ Provisions for restructuring of activities Other provisions
+ 8 % 2009/16 (£250 million) 305 299
+ Provisions for restructuring of activities comprise accruals Other provisions relate to a great variety of risks and
+ for certain employee benefits and for costs which are commitments, including provisions for claims, antitrust 4 % 2011/18 (€800 million) 792 793
+
+ directly associated with plans to exit or cease specific cases and other long-term employee benefits, such as 2 5/8 % 2012/22 (€750 million) 739 740
+
+ activities and closing down of facilities. For all restructuring long-service leave and jubilee payments. Other – –
+ provisions a detailed formal plan exists and the imple­ Total 3,289 2,458
+ men­tation of the plan has started or the plan has The majority of the cash outflows related to other
+ been announced before the balance sheet date. Most provisions are expected to be within one to five years. In
+ restructuring plans are expected to be completed within calculating the other provisions, a pre-tax discount rate Aggregated maturities of long-term borrowings
+ two years from the balance sheet date. of on average 3.5 percent has been used.
+ In € millions 2015 – 2018 After 2018
+ Debt issued 1,718 740
+ Provisions for environmental costs Current portion of provisions
+ Debt to credit institutions 22 26
+ For details on environmental exposures, see Note 20. Current portion of post-retirement benefit provisions
+ Other borrowings 119 41
+ (€184 million) and other provisions (€417 million) adds up
+ Total 1,859 807
+ to €601 million (2012: €455 million).
+
+
+
+
+144 Financial statements | AkzoNobel Report 2013
+----
+21 Note 21: Related party transactions 22 Note 22: Remuneration of the Supervisory Board
+ and the Board of Management
+
+
+
+
+We purchased and sold goods and services to various The members of the Supervisory Board and the Executive Supervisory Board members is not dependent on the
+related parties in which we hold a 50 percent or less Committee are considered key management personnel. results of the company.
+equity interest (associates and joint ventures). Such Total compensation to key management personnel
+transactions were conducted at arm’s length with terms amounted to €15.4 million (2012: €24.1 million), which We do not grant share-based compensation to our Super‑
+comparable with transactions with third parties. In 2013, includes €1.3 million related to the Dutch crisis tax visory Board members, neither do we provide loans. Travel
+a significant related party transaction was a €99 million (of which €0.9 million related to members of Board of expenses and facilities for members of the Supervisory
+gas supply (2012: €115 million) to Delesto, a joint venture Management). An amount of €7.0 million related to short- Board are borne by the company and reviewed by the
+of AkzoNobel and Essent. Delesto transforms gas into term employee benefits (2012: €10.4 million), €1.2 million Audit Committee. The shares in the company owned by
+steam and electricity. The steam is used in our production to post-employment benefits and other post-employment Supervisory Board members serve as a long-term
+processes and the electricity is sold to the market. compensation (2012: €1.5 million) and €5.8 million to investment in the company.
+ share-based compensation (2012: €8.1 million).
+During 2013, we considered the members of the Executive
+Committee and the Supervisory Board to be the key Supervisory Board Shares held by the members of the Supervisory
+management personnel as defined in IAS 24 “Related Members of the Supervisory Board receive a fixed Board
+parties”. For details on their remuneration, as well as on remune­ration: €100,000 for the Chairman, €60,000 for the Number of shares at year-end 2012 2013
+shares and options held by members of the Supervisory Deputy Chairman and €50,000 for the other members.
+ Karel Vuursteen 400 400
+Board or Board of Management, see Note 22. In the Members of committees receive an extra compensation.
+ Sari Baldauf – –
+ordinary course of business, we have transactions with Members living outside the Netherlands receive an
+ Uwe-Ernst Bufe 500 500
+various organizations with which certain of the members attendance fee dependent on the country of residence.
+ Dolf van den Brink 500 500
+of the Supervisory Board or Executive Committee are Members who are resident in the Netherlands do not
+ Peggy Bruzelius 500 500
+associated, but no related party transactions were effected receive an attendance fee except for meetings held
+ Antony Burgmans 500 500
+in 2013. Likewise, there have not been any transactions outside the Netherlands.
+ Peter Ellwood 500 500
+with members of the Supervisory Board or Executive
+ Louis Hughes 500 538
+Committee, any other senior management personnel or In accordance with the Articles of Association and good
+any family member of such persons. Also no loans have corporate governance practice, the remuneration of Ben Verwaayen – –
+
+been extended to members of the Supervisory Board
+or Executive Committee, any other senior management
+personnel or any family member of such persons. Supervisory Board
+ Total Committee Employer’s Total
+For related party transactions with pension funds, see remuneration Remuneration Attendance fee allowance fees charges remuneration
+Note 10 and 15. In € 2012 2013
+ Karel Vuursteen, Chairman 121,100 100,000 5,000 15,000 3,900 123,900
+ Sari Baldauf 1 52,400 50,000 17,500 10,000 – 77,500
+ Uwe-Ernst Bufe, Deputy Chairman 78,600 60,000 17,500 – – 77,500
+ Dolf van den Brink 72,500 50,000 5,000 20,000 – 75,000
+ Peggy Bruzelius 94,500 50,000 15,000 15,000 17,300 97,300
+ Antony Burgmans 67,500 50,000 5,000 15,000 – 70,000
+ Peter Ellwood 84,900 50,000 17,500 15,000 3,900 86,400
+ Louis Hughes 93,600 50,000 30,000 15,000 3,900 98,900
+ Ben Verwaayen 1 52,400 50,000 17,500 10,000 3,000 80,500
+ Total 717,500 510,000 130,000 115,000 32,000 787,000
+
+
+ 1
+ As of May, 2012.
+
+
+
+
+ AkzoNobel Report 2013 | Financial statements 147
+----
+14 Note 14: Energy
+
+
+
+
+ Energy use • In Stenungsund, Sweden, energy was saved by Our Renewable Energy Supply Strategy has three
+ Energy is important for all our operations, especially some optimizing the distillation section, resulting in a focus areas: protecting our current renewable share,
+ of our Specialty Chemicals businesses, because they use significant reduction of energy, over 10,000 tons less participating in cost effective, large energy ventures, and
+ energy as a major raw material for their products. Energy CO2 and more than €3 million in savings exploring commercially feasible on-site renewable energy
+ efficiency and carbon efficient energy use are therefore • In Ibbenbüren, Germany, a new burner now allows generation. Specific projects in progress include:
+ important metrics for our operations. us to use hydrogen (which was flared) as fuel for the • Investment in wind power in the Nordics as part-owner
+ production of steam, instead of natural gas of the VindIn consortium. Vindln already has 35 wind
+ Energy use in 1000*TJ • In Barcelona, a boiler for hot oil was upgraded with turbines in operation, with many more to come over the
+ Energy use better control and heat recovery, resulting in an energy next couple of years (1,000 GWh targeted annually)
+ GJ per ton production reduction of 15 percent and a cost reduction of €26,000 • A long-term power purchase agreement with the largest
+ • In Arnsberg, an innovative new chiller has reduced and most efficient biomass power plant in the Benelux
+ 250 7.5 energy use for cooling by more than 40 percent, and region
+ costs by €80,000 • A custom-built, two-kilometer long pipeline providing
+ 200 5.7 5.7 5.7 5.6 6
+ steam from a waste-to-energy plant to AkzoNobel’s salt
+ 150 4.5 Renewable energy site in Hengelo, the Netherlands
+ Renewable energy is an important aspect of the improve­
+ 100 3
+ 111
+ ments required to achieve our 2020 strategy carbon
+ 107 106 99
+ 50 1.5 footprint reduction. Our businesses have set themselves
+ ambitious targets to increase the share of renewable
+ 0 0 electricity and heat used in our operations – equivalent to
+ 2010 2011 2012 2013 45 percent renewable energy for AkzoNobel, a substantial
+ Energy use [TJ] is the sum of fuels, electricity, steam, hot water and other utilities increase from the 2012 level of 33 percent. In 2013,
+ (expressed as fuel equivalents).
+ 36 percent of the electricity and 12 percent of the heat
+ used on our sites came from renewable sources. This is
+ • Energy use per ton of production reduced slightly to 5.6 equivalent to 31 percent renewable energy, a drop from
+ GJ/ton. Absolute energy use was down 7 percent to 2012 due to a change in some supply contracts.
+ 99,000 TJ in line with lower production volumes
+ • The total costs of energy used in our production was
+ about €0.6 billion Total energy in % by source E
+ • The indicative monetary value of the energy savings is
+ €20 million
+ A Renewable energy 31 D
+ • Total energy consumption for Specialty Chemicals was A
+ 92,000 TJ; Performance Coatings 5,000 TJ and for B Natural gas 37
+ Decorative Paints 2,000 TJ C Coal 15
+ C
+ • More details about the energy sources can be found on D Nuclear 15
+ our website E Other fossil fuels 2
+
+
+ We use energy scans to identify savings opportunities in B
+ all our Business Areas. During 2013, a series of scans
+ was carried out, and the outcomes are being, or will be,
+ implemented. For example:
+
+
+192 Sustainability statements | AkzoNobel Report 2013

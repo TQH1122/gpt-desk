@@ -1,0 +1,855 @@
+Label: N170-015
+Company: JSGCL
+Report year (YEAR): 2011
+
+Annual Report 2011 23
+
+
+
+
+Balance Sheet As at 30 June 2011
+ Note 30 June 30 June Note 30 June 30 June
+ 2011 2010 2011 2010
+ ................(Rupees) ................ ................(Rupees)................
+
+CAPITAL AND RESERVES ASSETS
+
+Share capital Non current assets
+
+Authorised: Property and equipment 7 24,941,067 43,436,658
+150,000,000 (30 June 2010:
+150,000,000) ordinary shares Intangible assets 8 23,500,000 23,500,000
+of Rs. 10 each 1,500,000,000 1,500,000,000
+
+ Long term loans, advances
+Issued, subscribed and paid-up and deposits 9 8,223,874 5,369,026
+ share capital 4 500,000,000 500,000,000
+ Deferred taxation - net 10 141,586,220 114,337,587
+Share premium 1,810,104,900 1,810,104,900 198,251,161 186,643,271
+
+Unappropriated profit 285,228,007 446,107,206 Current assets
+
+Unrealised (loss) / gain on Short term investments 11 1,868,315,625 1,759,574,556
+ remeasurement of available for
+ sale investments at fair value 11.6.3 (69,493) 4,100,099 Trade debts - unsecured,
+ 2,595,263,414 2,760,312,205 considered good 12 157,221,996 351,209,537
+
+LIABILITIES Loans and advances -
+ considered good 13 7,701,435 7,855,218
+
+Current liabilities
+ Deposits and short term
+Creditors, accrued expenses prepayments 14 9,756,565 58,465,001
+ and other liabilities 5 194,892,528 196,529,065
+ Interest and markup accrued 15 19,313,483 6,163,159
+Provision for taxation 65,962,451 121,390,337
+ 260,854,979 317,919,402 Other receivables 16 10,525,803 33,769,492
+
+Contingencies and 6 Advance tax 63,944,065 111,592,889
+ Commitments
+ Cash and bank balances 17 521,088,260 562,958,484
+ 2,657,867,232 2,891,588,336
+
+
+ 2,856,118,393 3,078,231,607 2,856,118,393 3,078,231,607
+
+
+The annexed notes 1 to 30 form an integral part of these financial statements.
+
+
+
+
+Adil Matcheswala Muhammad Kamran Nasir
+Chairman / Director Chief Executive
+----
+Annual Report 2011 35
+
+
+
+
+ The operating segments of the Company are as follows:
+
+ Brokerage
+
+ It consists of equity brokerage, forex brokerage, money market brokerage, commodity brokerage and online trading
+ brokerage. The brokerage activities includes services provided in respect of share brokerage, brokerage on
+ continuous funding system, money market brokerage and share subscription commission.
+
+ Investment and treasury
+
+ It consists of capital market, money market investment and treasury functions. The activities includes profit on
+ bank deposit, term deposit receipts, capital gains on equity and debt securities, mark-up income on term finance
+ certificates and sukuks and dividend income.
+
+ Other operations
+
+ It consists of advisory and consultancy function.
+
+4. ISSUED, SUBSCRIBED AND PAID-UP SHARE CAPITAL
+
+ 30 June 30 June 30 June 30 June
+ 2011 2010 2011 2010
+ (Number of shares) (Rupees)
+
+ 20,009,700 20,009,700 Ordinary shares of Rs.10/- 200,097,000 200,097,000
+ each fully paid in cash
+
+ 29,990,300 29,990,300 Ordinary shares of Rs.10/- 299,903,000 299,903,000
+ issued as fully paid bonus
+ shares
+
+ 50,000,000 50,000,000 500,000,000 500,000,000
+
+5. CREDITORS, ACCRUED EXPENSES AND Note
+ OTHER LIABILITIES
+
+ Creditors for commodities and sale of shares on
+ behalf of clients 5.1 155,408,663 153,780,321
+ Accrued expenses 22,411,990 17,611,505
+ Provision for staff bonus 2,000,000 2,000,000
+ Unclaimed dividend 2,512,602 2,236,161
+ Retention money 40,600 40,600
+ Advance fee from client 3,276,971 6,043,182
+ Provision for Workers' Welfare Fund 2,506,958 7,136,029
+ Others 6,734,744 7,681,267
+ 194,892,528 196,529,065
+
+5.1 This includes payable to following related parties:
+
+ JS Bank Limited 70,407 73,093
+
+ Directors 53,837 21,251
+----
+36 Annual Report 2011
+
+
+
+
+ Note 30 June 30 June
+ 2011 2010
+ (Rupees)
+
+
+ Executives of the Company 42,049 -
+
+ EFU Life Assurance Limited 191,150 191,150
+
+ Global Investment House K.S.C.C Kuwait ('Global') 476,282 476,282
+
+ Unit Trust of Pakistan 74,056 *232,515
+
+ Jahangir Siddiqui & Company Limited *9,881,222 -
+
+ JS Income Fund 99,529 14,479
+
+ DCD Factors (Private) Limited - *99,529
+
+ JS Principal Secure Fund II *1,934,973 -
+
+ * These amounts were subsequently settled through T+2 settlement system.
+
+
+6. CONTINGENCIES AND COMMITMENTS
+
+ Contingencies:
+
+ A recovery suit was filed against the Company by the lessor of the previous Islamabad office vacated last year.
+ The lessor has demanded Rs. 6.5 million. Management considers that no amount would become payable under
+ the said claim. Accordingly, provision has not been made against the claim.
+
+ Commitments:
+
+ Future sale transactions of equity securities entered into by the Company
+ in respect of which the sale transactions have not been settled as at 30
+ June 2011 - 405,845,769
+
+
+ Bank guarantee in favour of Karachi Stock Exchange (Guarantee)
+ Limited from JS Bank Limited. The guarantee expires on 5 August 2011
+ and is secured against pledge of shares, listed TFC's, PIB's, T bills, cash
+ deposits and lien on Rupee plus Account No 109520 for Rs 40 Million 400,000,000 400,000,000
+
+
+7. PROPERTY AND EQUIPMENT
+
+ Property and equipment 7.1 24,941,067 43,436,658
+----
+Annual Report 2011 39
+
+
+
+
+10. DEFERRED TAXATION - net 2011
+ Opening (Charge) / Closing
+ reversal
+ ------------------------(Rupees)---------------------------
+ Taxable temporary difference
+ Accelerated depreciation for tax purposes (1,350,753) 1,307,391 (43,362)
+ Revaluation of investments (4,868,358) (1,132,411) (6,000,769)
+
+
+ Deductible temporary differences
+ Difference in accounting and tax base of
+ intangible assets 3,496 (3,496) -
+ Provision for doubtful debts 120,553,202 27,077,149 147,630,351
+ 114,337,587 27,248,633 141,586,220
+
+ 2010
+ Opening (Charge) / Closing
+ reversal
+ ------------------------(Rupees)--------------------------
+ Taxable temporary difference
+ Accelerated depreciation for tax purposes (3,159,167) 1,808,414 (1,350,753)
+ Revaluation of investments - (4,868,358) (4,868,358)
+ Deductible temporary difference
+ Difference in accounting and tax base of
+ intangible assets 133,011 (129,515) 3,496
+ Provision for doubtful debts 17,181,373 103,371,829 120,553,202
+ 14,155,217 100,182,370 114,337,587
+
+
+
+
+11. SHORT TERM INVESTMENTS
+ Note 30 June 30 June
+ Investments in marketable securities 'at fair value 2011 2010
+ through profit or loss - held for trading' (Rupees)
+
+ Quoted equity securities - 386,250,060
+ Units of mutual funds 11.1 708,570,947 477,547,609
+ Term finance certificates 11.2 305,046,849 71,886,925
+ Government securities 11.3 651,259,087 502,863,722
+ Engro Rupiya Certificates - unquoted 11.4 15,000,000 -
+ 1,679,876,883 1,438,548,316
+
+ Available for sale
+ Unlisted term finance certificates 11.5 56,000,000 106,000,000
+ Quoted preference shares of related parties 11.6 132,438,742 215,026,240
+ 1,868,315,625 1,759,574,556
+----
+40 Annual Report 2011
+
+
+
+11.1 Units of mutual funds
+
+ (Number of units) Name of fund 30 June 2011 30 June 2010
+ 30 June 30 June Average Fair Fair
+ 2011 2010 cost Value Value
+ -------------------(Rupees)-------------------
+ 385,514 805,268 MCB Cash Management Optimizer Fund 34,607,645 38,633,171 82,029,106
+ - 5,000,000 NIT Government Bond Fund - - 53,240,000
+ - 7,553,816 NIT Income Fund - - 78,135,162
+ 1,899,335 997,506 JS Cash Fund - related party 200,000,000 200,000,000 102,204,489
+ 1,078,760 1,083,293 Lakson Money Market Fund 100,000,000 108,932,332 111,324,959
+ 285,018 247,060 UBL Liquidity Plus Fund 25,628,919 28,562,283 25,425,363
+ - 2,451,629 NAFA Government Securities Liquid Fund - - 25,188,530
+ 2,491,521 - JS Principal Secure Fund I 250,000,000 292,355,095 -
+ 4,001,284 - ABL Cash Fund 40,000,000 40,088,065 -
+
+ 650,236,564 708,570,947 477,547,609
+ Unrealised gain on remeasurement
+ at fair value 58,334,383
+ 708,570,947
+
+11.2 Term finance certificates
+
+ (Number of units) Name of term finance certificates 30 June 2011 30 June 2010
+ 30 June 30 June Average Fair Fair
+ 2011 2010 cost Value Value
+ Note ---------------------(Rupees)---------------------
+ Listed
+ 2,000 5,000 Engro Fertilizers Limited III 11.2.1 9,811,245 9,616,768 24,509,250
+ - 800 Askari Bank Limited I - - 3,918,720
+ 3,000 - United Bank Limited III 11.2.2 15,122,7300 15,159,444 -
+ 10,000 - United Bank Limited IV 11.2.3 49,190,900 49,298,121 -
+ 6,900 - Pak Mobile Communications 11.2.4 32,257,500 32,479,749 -
+ 1,600 - Bank Al-Habib Limited 11.2.5 8,226,816 8,209,236 -
+
+ Unlisted
+ Engro Fertilizers Pakistan
+ - 9,740 Limited IV - - 43,458,955
+ 4,300 - Faysal Bank Limited 11.2.6 21,818,136 21,495,700 -
+ 510 - Engro Sukuk 11.2.7 2,556,375 2,550,000 -
+ 500 - Orix Leasing Pakistan Limited 11.2.8 50,000,000 50,000,000 -
+ Orix Leasing Pakistan
+ 190 - Limited Sukkuk 11.2.9 292,917 317,952 -
+ Engro Fertilizers Pakistan
+ 13,000 - Limited II 11.2.10 63,797,500 65,919,880 -
+ 10,000 - Bank Al-Habib 11.2.11 50,000,000 50,000,000 -
+
+ 303,074,119 305,046,849 71,886,925
+
+ Unrealised gain on remeasurement
+ at fair value 1,972,730
+ 305,046,849
+----
+Annual Report 2011 43
+
+
+
+
+11.6 Quoted preference shares of related parties
+
+ Number of shares Name of company Note 30 June 2011 30 June 2010
+ Average Fair Fair
+ 30 June 30 June
+ cost value value
+ 2011 2010
+ ------------------------------------(Rupees)------------------------------------
+
+
+ Pakistan International
+ Containers Terminal
+ 6,949,320 6,949,320 Limited - related party 11.6.1 69,493,200 69,423,707 73,593,299
+
+
+ Unrealised loss on
+ remeasurement (69,493)
+ 69,423,707 69,423,707 73,593,299
+
+ Azgard Nine Limited
+ 25,601,986 25,601,986 preference shares - related party 11.6.2 229,178,138 229,178,138 170,441,282
+
+ Impairment of
+ investment in
+ preference shares of
+ Azgard Nine
+ Limited (166,163,103) (166,163,103) (87,745,197)
+ 63,015,035 63,015,035 141,432,941
+ 132,438,742 132,438,742 215,026,240
+
+
+
+
+11.6.1 These are fully paid preference shares having issue price of Rs. 10 each and carrying dividend @ 10%
+ per annum payable annually in arrears on the issue price with a term of 7 years from the issue date
+ on 6 November 2005.
+
+11.6.2 These are partly convertible preference shares having issue price of Rs.10 each and carrying dividend
+ @ 8.95% per annum payable annually in arrears on the issue price with a term of 6 years from the issue
+ date of 24 September 2004. As per the original terms of the issue, 50% of the preference shares were
+ due for redemption at the end of the fifth year whereas remaining 50% were due for redemption at
+ the end of the sixth year (24 September 2010). As per the terms of the issue, if the issuer fails to redeem
+ the shares in the said manner, the entire amount of the face value of the shares together with the
+ dividend accured will be converted into ordinary shares of the Azgard Nine Limited at the option of
+ the shareholder at the end of the sixth year (completing on 24 September 2010).
+
+ Azgard Nine Limited did not comply with the original terms of the issue and issued draft revised terms
+ last year as per which 50% of the outstanding amount would be converted into ordinary shares of
+ Agritech Limited and the balance of 50% would be converted into ordinary shares of Azgard Nine
+ Limited. Azgard Nine Limited failed to comply with the revised terms also subsequently. Management
+ is currently considering various recourses at its disposal and on prudent basis determined provision
+ for impairment against these preference shares. 21,200,000 preference shares have been pledged
+ with JS Bank Limited against bank guarantee.
+----
+44 Annual Report 2011
+
+
+
+
+11.6.3 Movement of unrealised gain / (loss) is as follows:
+ Note 30 June 30 June
+ 2011 2010
+ -----------------(Rupees)----------------
+
+ Unrealised gain / (loss) at the beginning of the year 4,100,099 (34,416,500)
+ Gain / (loss) for the year (4,169,592) 38,516,599
+ Unrealised gain / (loss) at the end of the year (69,493) 4,100,099
+
+12. TRADE DEBTS - unsecured, considered good
+
+ Considered good
+
+ - Purchase of shares on behalf of clients 12.1 116,763,777 310,986,861
+ - Advisory services 12.2 152,295 21,723,650
+ - Forex and fixed income commission 9,639,487 13,950,002
+ - Commodity 30,666,437 4,549,024
+ 157,221,996 351,209,537
+ Considered doubtful or bad 421,801,004 414,985,205
+ 579,023,000 766,194,742
+
+ Provision for doubtful debts 12.3 (421,801,004) (414,985,205)
+ 157,221,996 351,209,537
+
+12.1 Amounts due from related parties at the year end were as follows:
+ 30 June 30 June
+ 2011 2010
+ -----------------(Rupees)----------------
+ Azgard Nine Limited 480,549 351,875
+ JS Bank Limited 96,604 463,702
+ Jahangir Siddiqui & Company Limited - *11,925,820
+ JS Investments Limited 14,085 13,966
+ Directors / executives and their spouses - 22,456
+ EFU General Insurance Limited *674,045 *1,350,380
+ EFU Life Assurance Limited - 3,613
+ JS Income Fund 58,490 201,739
+ Bank Islami Pakistan Limited 282,280 321,608
+ Unit Trust of Pakistan 975 147,182
+ JS Value Fund 22,690 -
+ ABAMCO Provident Fund 3,016 1,780
+ JS Large Capital Fund 87,654 *337,060
+ JS Aggressive Income Fund 1,625 -
+ JS Growth Fund 357,087 *157,071
+ Pakistan International Containers Terminal Limited - 886
+ JS Cash Fund 8,223 14,695
+ Agritech Limited - 34,848
+ JSCL staff provident fund 1,820 -
+
+ * These amounts were subsequently settled through T+2 settlement system.
+----
+Annual Report 2011 45
+
+
+
+
+12.2 It includes Rs. 21,723,650 receivable from Azgard Nine Limited, a related party. The Company has made a
+ provision against the entire amount during the year.
+
+12.3 Provision for doubtful debts Note 30 June 30 June
+ 2011 2010
+ -----------------(Rupees)----------------
+
+ Balance at the beginning of the year 414,985,205 49,089,637
+
+ Charged during the year 12.2 21,723,650 367,744,349
+ Reversed during the year (14,907,851) (1,848,781)
+ 6,815,799 365,895,568
+
+ Balance at the end of the year 421,801,004 414,985,205
+
+
+13. LOANS AND ADVANCES - considered good
+
+ Current maturity of long term loans - secured 9 1,618,136 763,376
+ Advances to staff 2,952,049 1,256,342
+ Advance for purchase of office - unsecured 2,500,000 2,500,000
+ Advance for purchase of cars 631,250 3,335,500
+ 7,701,435 7,855,218
+
+
+14. DEPOSITS AND SHORT TERM PREPAYMENTS
+
+ Deposits 14.1 7,158,783 50,000,000
+ Prepayments 2,597,782 8,465,001
+ 9,756,565 58,465,001
+
+14.1 This represents deposit with Karachi Stock Exchange (Guarantee) Limited against ready and
+ future exposure.
+
+15. INTEREST AND MARK-UP ACCRUED
+
+ Accrued markup on Pakistan investment bonds 4,931,507 -
+ Accrued markup on term finance certificates 12,406,599 5,873,633
+ Profit receivable on bank deposits 15.1 1,975,377 289,526
+ 19,313,483 6,163,159
+
+
+15.1 It includes profit receivable from JS Bank Limited amounting to Rs. 865,267 (30 June 2010: Rs.26,239).
+
+
+16. OTHER RECEIVABLES
+
+ Dividend receivable on preference shares
+ from related parties 15,541,989 15,541,989
+ Other receivables 16.1 3,576,483 2,105,628
+ Unrealised gain on derivatives 16.2 - 16,121,875
+ 19,118,472 33,769,492
+ Provision against doubtful receivables 16.3 (8,592,669) -
+ 10,525,803 33,769,492
+----
+46 Annual Report 2011
+
+
+
+
+16.1 This includes Rs. 269,049 (30 June 2010: Rs. 253,925) from Jahangir Siddiqui & Co Limited, Rs. 791,258 (30 June
+ 2010: Rs. 518,283) from JS Bank Limited, Rs. 47,667 (30 June 2010: Rs. 47,677) from JS Infocom Limited, Rs.Nil
+ from JS Investments Limited (30 June 2010: 1,088,069) and Rs. 43,678 (30 June 2010: Rs. 41,928) from JS Private
+ Equity on account of various expenses incurred on behalf of each other.
+
+16.2 This represents unrealised gain on revaluation of future sale contracts of equity securities entered into by the
+ Company.
+16.3 This represents dividend accrued on investment in preference shares of Azgard Nine Limited.
+
+
+ Note 30 June 30 June
+17. CASH AND BANK BALANCES 2011 2010
+ -----------------(Rupees)----------------
+ Cash with banks:
+ - Current accounts 4,943,407 3,213,775
+ - Profit and loss / deposit accounts 17.1 505,621,754 545,631,731
+ - Foreign currency deposit accounts 17.2 10,429,099 14,018,978
+ 520,994,260 562,864,484
+ Cash in hand 94,000 94,000
+ 521,088,260 562,958,484
+
+17.1 Profit and loss / deposit accounts carry profit ranging from 5% to 11.5% per annum (30 June 2010: 5% to 11%
+ per annum).
+
+17.2 Foreign currency deposit accounts carry profit ranging from 0.10% to 1% per annum (30 June 2010: 0.745% to
+ 3% per annum).
+
+18. OPERATING REVENUE
+
+ Brokerage and operating income 211,527,559 299,598,805
+ Advisory and consultancy fee 4,773,783 29,040,926
+ 216,301,342 328,639,731
+
+
+
+19. CAPITAL GAIN ON SALE OF INVESTMENTS
+
+
+ Gain on sale of investment in open ended mutual funds 25,386,367 12,180,293
+ (Loss) / gain on sale of ordinary shares - (354,386)
+ Gain on sale of investments - term finance certificates
+ and government securities 35,297,549 45,507,402
+ 60,683,916 57,333,309
+----
+Annual Report 2011 49
+
+
+
+
+ 30 June 30 June
+ 2011 2010
+ ---------------(Rupees)---------------
+24. EARNINGS / (LOSS) PER SHARE - basic and diluted
+
+ Profit / (loss) for the year after taxation 89,120,801 (77,356,587)
+
+ ---------------(Number)---------------
+
+ Weighted average number of ordinary shares outstanding
+ during the year 50,000,000 50,000,000
+
+ ---------------(Number)---------------
+
+ Earnings / (loss) per share - basic and diluted 1.78 (1.55)
+
+
+
+
+25. REMUNERATION OF CHIEF EXECUTIVE, DIRECTORS AND EXECUTIVES
+
+ The aggregate amount charged in the financial statements for remuneration, including certain benefits to the
+ chief executive, directors and executives of the Company is as follows:
+ Chief Executive Director Executives
+ 30 June 30 June 30 June 30 June 30 June 30 June
+ 2011 2010 2011 2010 2011 2010
+ -------------(Rupees)------------ -------------(Rupees)------------ -------------(Rupees)------------
+
+ Managerial remuneration 3,870,450 6,000,000 - - 17,396,858 17,526,900
+ House rent allowance 1,741,703 2,400,000 - - 6,958,743 7,010,760
+ Utilities allowance 193,523 600,000 - - 1,739,686 1,752,690
+ Staff retirement benefits 600,000 600,000 1,564,129 1,607,773
+ Medical 41,124 110,938 - - 206,788 201,937
+ Joining bonus - 750,000 - - - -
+ Fees for attending meetings - - 3,100,000 3,344,000 - -
+ 6,446,800 10,460,938 3,100,000 3,344,000 27,866,204 28,100,060
+
+ Number of persons 2 1 4 2 14 15
+
+
+
+25.1 The Company provides the chief executive and certain executives with the Company maintained cars as per
+ their terms of employment.
+
+
+26. RELATED PARTY TRANSACTIONS
+ Related parties comprise of major shareholders, associated companies with or without common directors, other
+ companies with common directors, retirement benefit fund, directors, key management personnel and their
+ close family members. Contribution to defined contribution plan (provident fund) are made as per the terms
+ of employment. Remuneration of key management personnel are in accordance with their terms of employment.
+ Transactions with other related parties are entered into at rates negotiated with them.
+
+ Details of transactions and balances at year end with related parties, other than and including those which have
+ been disclosed elsewhere in these financial statements, are as follows:
+----
+50 Annual Report 2011
+
+
+
+
+ 30 June 30 June
+ 2011 2010
+ -----------------(Rupees)-----------------
+
+ Brokerage and advisory income earned from:
+
+ - Directors 25,157 203,236
+
+ - Associated companies 18,097,425 61,891,901
+
+ - Related parties 4,791,367 23,818,090
+
+ - Key management - 302,998
+
+ Contribution to staff provident fund 3,427,801 3,534,696
+
+ Payment on account of expenses to associated companies 39,177,245 32,686,674
+
+ Royalty expense 10,000,000 10,000,000
+
+ Loans to executives 564,099 217,441
+
+ Dividend income on preference shares 6,949,320 23,894,946
+
+ Capital gain on sale of units of JS Income Fund - 5,171,058
+
+ Profit on PLS accounts and term deposit receipts 53,100,040 54,985,284
+
+ Mark-up on running finance and Bank Guarantee charges 4,665,000 3,598,071
+
+ Exchange gain on foreign currency deposit accounts 21,963 223,335
+
+ Investment made in preference shares - 38,219,246
+
+ Rent received from related parties 1,677,108 4,062,024
+
+ Cash at bank 366,098,142 240,840,512
+
+ Purchase of units of JS Cash Fund 200,000,000 100,000,000
+
+ Sale of units of JS Income Fund - 257,501,510
+
+ Purchase of membership card of National Commodity Exchange Limited
+ from Jahangir Siddiqui & Company Limited - 2,500,000
+
+ Advance for purchase of office at Hayat Regency paid to
+ Jahangir Siddiqui & Company Limited - 2,500,000
+
+ Purchase of investments from related parties 22,406,559,742 6,742,937,437
+
+ Sale of investments to related parties 14,527,847,723 4,250,678,490
+----
+Annual Report 2011 51
+
+
+
+
+ 30 June 2011
+27. OPERATING SEGMENTS Brokerage Investment and Other operations Total
+ treasury
+
+
+ Segment revenues 211,527,559 332,856,814 11,784,923 556,169,296
+ Intersegment revenues - - - -
+ Total segment revenues 211,527,559 332,856,814 11,784,923 556,169,296
+ Administrative and operating expenses (160,206,253) (28,640,835) (125,273,666) (314,120,754)
+ Depreciation (7,244,710) (390,228) (7,305,011) (14,939,949)
+ Amortisation of intangible assets - - - -
+ Impairment of investment in
+ preference shares - (78,417,906) - (78,417,906)
+ Impairment of dividend receivable - (8,592,669) - (8,592,669)
+ Provision for doubtful debts-net - (6,815,799) - (6,815,799)
+ Finance cost (4,386,703) - - (4,386,703)
+ 39,689,893 209,999,377 (120,793,754) 128,895,516
+ Provision for Workers' Welfare Fund (2,664,135)
+ Taxation (37,110,580)
+ Profit after tax 89,120,801
+
+ Segment assets 170,409,977 2,675,712,756 9,995,660 2,856,118,393
+
+ Segment liabilities 257,578,008 - 3,276,971 260,854,979
+
+ Capital expenditure 4,431,670 1,426,928 1,934,742 7,793,340
+
+ Non cash items other
+ than depreciation and amortisation
+ - Gain on remeasurement of investments - 60,007,688 - 60,007,688
+ - Impairment of investment in preference shares - (78,417,906) - (78,417,906)
+ - Impairment of dividend receivable - (8,592,669) - (8,592,669)
+
+
+ There were no major customer of the Company which formed part of 10 per cent or more of the Company's
+ revenue. All external customers of the Company are located in Pakistan. All non current assets of the Company
+ as at 30 June 2011 and 2010 were located and operating in Pakistan.
+ 30 June 2010
+ Brokerage Investment and Other operations Total
+ treasury
+
+
+ Segment revenues 411,066,156 320,299,962 29,040,926 760,407,044
+ Intersegment revenues - - - -
+ Total segment revenues 411,066,156 320,299,962 29,040,926 760,407,044
+ Administrative and operating expenses (271,814,629) (37,626,798) (26,960,314) (336,401,741)
+ Amortisation of intangible assets (36,651) - - (36,651)
+ Provision for doubtful debts (365,895,568) - - (365,895,568)
+ Impairment of investment in
+ preference shares - (87,745,197) - (87,745,197)
+ Finance cost (4,208,287) - - (4,208,287)
+ (230,888,979) 194,927,967 2,080,612 (33,880,400)
+ Provision for Workers' Welfare Fund (7,136,029)
+ Taxation (18,339,817)
+ Loss after tax (77,356,587)
+
+ Segment assets 678,920,734 2,363,225,280 36,085,593 3,078,231,607
+
+ Segment liabilities 311,876,220 - 6,043,182 317,919,402
+
+
+
+
+ Information about major customers
+ There were no major customer of the Company which formed part of 10 percent or more of the Company's
+ revenue.
+----
+54 Annual Report 2011
+
+
+
+
+28.1.4 Investment in debt securities
+
+ Exposure of the Company in term finance certificates according to credit ratings is as follows:
+
+ Term finance certificates
+ Credit rating 30 June 2011
+ Amount Percentage
+ (Rupees)
+
+ AA- 124,045,700 40.66%
+ AA 181,001,149 59.34%
+ 305,046,849 100.00%
+ Term finance certificates
+ Credit rating 30 June 2010
+ Amount Percentage
+ (Rupees)
+
+ AA- 3,918,720 5.45%
+ AA 67,968,205 94.55%
+ 71,886,925 100.00%
+28.1.5 Investment in units of mutual funds
+
+ The Company has investments in units of mutual funds have rating ranging from AA+ to A+ at reporting
+ date.
+
+28.1.6 Investment in preference shares
+
+ The Company has investments in preference shares of Pakistan International Container Terminals and Azgard
+ Nine Limited having rating of "A+" and "D" at reporting date.
+
+28.1.7 Impairment losses
+
+ The amount of impairment losses / (reversals) booked by the Company against trade debts and investments
+ is as follows:
+ 30 June 30 June
+ 2011 2010
+ -----------------(Rupees)----------------
+
+ Trade debtors - Equity transactions (14,907,851) 365,895,568
+ Trade debtors - Advisory receivables 21,723,650 -
+ Investment in preference shares 78,417,906 87,745,197
+ Impairment of dividend receivable 8,592,669 -
+ Total 93,826,374 453,640,765
+
+
+ The Company is doing its utmost to recover the amount from the clients and is confident that majority
+ of the amount would be recovered based on the past experience and the recovery efforts being
+ carried out by the Company. None of the financial assets were considered to be impaired, other than
+ as disclosed above.
+----
+Annual Report 2011 55
+
+
+
+
+ Concentration of credit risk
+
+ Concentration of credit risk exists when changes in economic or industry factors similarly affect
+ groups of counterparties whose aggregate credit exposure is significant in relation to the Company’s
+ total credit exposure. The Company's portfolio of financial instruments is broadly diversified and
+ transactions are entered into with diverse credit-worthy counterparties thereby mitigating any
+ significant concentrations of credit risk.
+
+ Details of the industrial sector analysis of the trade debts are as follows:
+
+
+ 30 June 2011 30 June 2010
+ (Rupees) % (Rupees) %
+
+
+ Textile 21,723,650 3.75% 21,152,585 2.764%
+ Services 11,159,788 1.93% 1,349,949 0.176%
+ Manufacturing 4,140,423 0.72% - 0.000%
+ Banking and financial institutions 71,525,304 12.35% 69,114,525 9.033%
+ Individuals 470,473,835 81.25% 673,546,691 88.026%
+
+ 579,023,000 100.00% 765,163,750 100.00%
+28.2 Liquidity risk
+
+ Liquidity risk is the risk that the Company will encounter difficulty in meeting its financial obligations associated
+ with its financial liabilities that are settled by delivering cash or another financial asset. Liquidity risk arises
+ because of the possibility that the Company could be required to pay its liabilities earlier than expected or
+ difficulty in raising funds to meet commitments associated with financial liabilities as they fall due. Prudent
+ liquidity risk management implies maintaining sufficient cash and marketable securities, the availability of
+ funding to an adequate amount of committed credit facilities and the ability to close out market positions due
+ to the dynamic nature of the business. The Company's treasury aims at maintaining flexibility in funding by
+ keeping committed credit lines available. The following are the contractual maturities of financial liabilities:
+
+ 2011
+ Carrying Contractual Six months Six to twelve One to two Two to
+ amount cash flows or less months years five years
+
+ --------------------------------------------(Rupees)---------------------------------------------
+ Financial liabilities
+ Creditors, accrued expenses
+ and other liabilities 192,385,570 192,385,570 192,385,570 - - -
+ 192,385,570 192,385,570 192,385,570 - - -
+
+ 2010
+ Carrying Contractual Six months Six to twelve One to two Two to
+ amount cash flows or less months years five years
+
+ --------------------------------------------(Rupees)---------------------------------------------
+ Financial liabilities
+ Creditors, accrued expenses
+ and other liabilities 189,393,036 189,393,036 189,393,036 - - -
+ 189,393,036 189,393,036 189,393,036 - - -
+
+
+ On the balance sheet date, the Company has cash and bank balances of Rs.521.088 million (30 June 2010:
+ Rs.562.958 million) as mentioned in note 17 and unutilised credit lines of Rs. 400 million (30 June 2010: Rs.
+ 1,950million) as mentioned in note 22.
+----
+Annual Report 2011 63
+
+
+
+
+ As at June 30, 2011
+
+ No. of Share No. of
+Serial No. Description Holders Shares Held
+
+ 1 Associated Companies, Undertakings and Related Parties
+ M/s Jahangir Siddiqui & Company Limited 1 21,734,826
+ Global Investment House 1 21,734,832
+
+ 2 43,469,658
+
+ 2 NIT and ICP Nil Nil
+
+ 3 List of Directors, CEO and their spouses and minor children
+ Mr. Adil Matcheswala 1 12,001
+ Mr. Aslam Khaliq 1 8,694
+ Mr. Ahsen Ahmed 1 1
+ Syed Nadir Shah 1 1
+ Mr.Shahid Hameed 1 4
+ Mr. Naief Abdullatif Sulaiman 1 4
+ Mr. Yousef SFA AlEbrahim 1 4
+ Mr. Muhammad Kamran Nasir 1 1
+ 8 20,710
+
+ 4 List of Executives Nil Nil
+
+ 5 Public Sector Companies and Corporations Nil Nil
+
+ 6 Banks Development Financial Institutions, Non-Banking Finance
+ Institutions, Insurance Companies, Modarabas and Mutual Funds 4 777,542
+
+ 7 Joint Stock Companies & Others 40 608,394
+
+ 8 Individuals 1168 4,764,599

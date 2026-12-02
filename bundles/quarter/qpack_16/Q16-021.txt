@@ -1,0 +1,43 @@
+Label: Q16-021
+
+FILE r.pdf pages=86 ocr=False consolidated_statements=False
+===== PLS page 41 =====
+ANNUAL REPORT 2026
+   NAGINA
+   NAGINA GROUP
+STATEMENT OF PROFIT OR LOSS AND OTHER COMPREHENSIVE INCOME
+FOR THE YEAR ENDED JUNE 30, 2026
+   2026   2025
+   Note   Rupees   Rupees
+Revenue from contracts with customers   25   17,543,549,274   18,191,084,239
+Cost of sales   26   (16,232,756,746)   (17,004,886,835)
+Gross profit   1,310,792,528   1,186,197,404
+Distribution cost   27   (297,007,064)   (345,469,953)
+Administrative expenses   28   (219,716,220)   (193,319,927)
+Other operating expenses   29   (44,348,338)   (29,560,040)
+   (561,071,622)   (568,349,920)
+Operating profit   749,720,906   617,847,484
+Other income   30   23,439,850   29,193,779
+Finance cost   31   (183,306,828)   (256,188,156)
+Profit before income tax, minimum
+   589,853,928   390,853,107
+tax differential and final tax
+Minimum tax differential   32.2   (108,924,547)   (52,277,034)
+Profit before income tax   480,929,381   338,576,073
+Provision for taxation   32   (219,262,997)   (247,453,533)
+Profit after taxation   261,666,384   91,122,541
+Other comprehensive income
+Items that will not be reclassified subsequently
+to statement of profit or loss:
+Remeasurement of post retirement benefits obligation   7.6   4,125,090   9,917,648
+Related tax impact including due to change in rate   (4,037,913)   (1,397,624)
+Fair value gain / (loss) on investment in equity instrument
+designated at FVTOCI   23.4   48,778,012   31,768,696
+Other comprehensive income   48,865,189   40,288,720
+Total comprehensive income for the year   310,531,573   131,411,261
+Earnings per share - basic and diluted   33   14.16   4.93
+The annexed notes from 1 to 45 form an integral part of these financial statements
+   Raza Ellahi Shaikh   Muhammad Tariq Sheikh   Haroon Shahzada Ellahi Shaikh
+Lahore: September 29, 2026   Chief Executive Officer   Chief Financial Officer   Director
+   40
+

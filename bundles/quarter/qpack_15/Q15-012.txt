@@ -1,0 +1,36 @@
+Label: Q15-012
+
+FILE r.pdf pages=44 ocr=False consolidated_statements=True
+===== PLC page 28 =====
+AGP LIMITED
+CONSOLIDATED CONDENSED INTERIM STATEMENT OF PROFIT OR LOSS
+FOR THE HALF YEAR ENDED 30 JUNE 2026 (UN-AUDITED)
+   Half Year ended   Quarter ended
+   30 June   30 June   30 June   30 June
+   2026   2025   2026   2025
+   Note   -------------------- (Rupees in ‘000) --------------------
+Revenue from contracts with customers   16   11,525,844   12,717,368   4,675,712   5,557,771
+Cost of sales   17   (4,674,280)   (5,337,911)   (1,815,469)   (2,301,770)
+Gross profit   6,851,564   7,379,457   2,860,243   3,256,001
+Administrative expenses   (444,902)   (432,285)   (198,071)   (218,972)
+Marketing and selling expenses   18   (3,493,455)   (3,431,137)   (1,659,946)   (1,703,438)
+Other expenses   (153,773)   (157,496)   (49,804)   (87,466)
+Other income   43,428   47,491   24,818   26,256
+Finance costs   19   (660,292)   (746,849)   (343,888)   (361,579)
+   (4,708,994)   (4,720,276)   (2,226,891)   (2,345,199)
+Profit before income tax and levies   2,142,570   2,659,181   633,352   910,802
+Levies   (29,561)   -   18,040   -
+Profit before income tax   2,113,009   2,659,181   651,392   910,802
+Current   (583,437)   (980,184)   (88,852)   (288,593)
+Deferred   23,938   13,487   23,938   13,487
+   (559,499)   (966,697)   (64,914)   (275,106)
+Net profit for the period   1,553,510   1,692,484   586,478   635,696
+Net profit for the period attributable to:
+Equity holders of the Holding Company   1,456,953   1,469,573   601,092   617,027
+Non-controlling interest   96,557   222,911   (14,614)   18,669
+   1,553,510   1,692,484   586,478   635,696
+Earnings per share - basic and diluted   20   Rs. 5.21   Rs. 5.25   Rs. 2.15   Rs. 2.20
+The annexed notes 1 to 28 form an integral part of these consolidated condensed interim financial statements.
+   Chief Financial Officer   Chief Executive Officer   Director
+ 26 | Strategize • Synergize • Succeed
+

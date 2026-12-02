@@ -1,0 +1,473 @@
+Label: N09-015
+Company: Tasdeeq Information Services Limited
+Report year (YEAR): 2025
+
+Responsibilities of Management and Board of Directors for the Financial Statements
+Management is responsible for the preparation and fair presentation of the financial statements in
+accordance with the accounting and reporting standards as applicable in Pakistan and the
+requirements of Companies Act, 2017(XIX of 2017) and for such internal control as management
+determines is necessary to enable the preparation of financial statements that are free from material
+misstatement, whether due to fraud or error.
+In preparing the financial statements, management is responsible for assessing the Company’s ability
+to continue as a going concern, disclosing, as applicable, matters related to going concern and using
+the going concern basis of accounting unless management either intends to liquidate the Company
+or to cease operations, or has no realistic alternative but to do so.
+Board of directors are responsible for overseeing the Company’s financial reporting process.
+Auditors’ Responsibilities for the Audit of the Financial Statements
+Our objectives are to obtain reasonable assurance about whether the financial statements as a whole
+are free from material misstatement, whether due to fraud or error, and to issue an auditors’ report
+that includes our opinion. Reasonable assurance is a high level of assurance, but is not a guarantee
+that an audit conducted in accordance with ISAs as applicable in Pakistan will always detect a
+material misstatement when it exists. Misstatements can arise from fraud or error and are considered
+material if, individually or in the aggregate, they could reasonably be expected to influence the
+economic decisions of users taken on the basis of these financial statements.
+As part of an audit in accordance with ISAs as applicable in Pakistan, we exercise professional
+judgment and maintain professional skepticism throughout the audit. We also:
+
+• Identify and assess the risks of material misstatement of the financial statements, whether due
+ to fraud or error, design and perform audit procedures responsive to those risks, and obtain audit
+ evidence that is sufficient and appropriate to provide a basis for our opinion. The risk of not
+ detecting a material misstatement resulting from fraud is higher than for one resulting from
+ error, as fraud may involve collusion, forgery, intentional omissions, misrepresentations, or the
+ override of internal control.
+
+• Obtain an understanding of internal control relevant to the audit in order to design audit
+ procedures that are appropriate in the circumstances, but not for the purpose of expressing an
+ opinion on the effectiveness of the Company’s internal control.
+
+• Evaluate the appropriateness of accounting policies used and the reasonableness of accounting
+ estimates and related disclosures made by management.
+
+• Conclude on the appropriateness of management’s use of the going concern basis of accounting
+ and, based on the audit evidence obtained, whether a material uncertainty exists related to
+ events or conditions that may cast significant doubt on the Company’s ability to continue as a
+ going concern. If we conclude that a material uncertainty exists, we are required to draw
+ attention in our auditors’ report to the related disclosures in the financial statements or, if such
+ disclosures are inadequate, to modify our opinion.
+
+
+
+
+ Page - 2
+----
+6.12 Staff retirement benefits
+
+ Defined benefit plan (Gratuity Fund)
+
+ The Company operates an un-funded gratuity scheme for all its permanent employees who have
+ attained retirement age, died or resigned during service period and have served for the minimum
+ qualification period. Provision is based on the actuarial valuation of the scheme carried out as at
+ December 31, 2025 using the Projected Unit Credit Method in accordance with IAS-19 "Employee
+ Benefits" and resulting vested portion of past service cost has been charged to income in the current
+ year. The remeasurement gains / losses as per actuarial valuation done at financial year end are
+ recognized immediately in other comprehensive income and all other expenses are recognized in
+ accordance with IAS 19 "Employee Benefits" in the consolidated statement of profit or loss account.
+
+6.13 Related party transactions
+
+ Transactions and contracts with related party are carried at agreed contractual terms approved by
+ Board of Directors.
+
+
+
+
+ Page - 13
+----
+2025 2024
+ Note Rupees Rupees
+11 TRADE DEBTS
+
+ Unsecured
+ Considered good 64,021,599 32,829,884
+ Less: Allowance for expected credit loss (ECL) 11.1 (4,650,380) (2,957,357)
+ 59,371,219 29,872,527
+
+11.1 Movement of expected credit loss is as follows:
+
+ Opening balance 2,957,357 2,801,250
+ Expected credit loss for the year 1,693,023 156,107
+ Closing balance 4,650,380 2,957,357
+
+12 ADVANCES, PREPAYMENTS AND OTHER
+ RECEIVABLES
+
+ Advances - unsecured, considered good
+ - to employees against expenses 12.1 417,392 271,420
+ Prepayments 12.2 7,715,901 18,753,084
+ Other receivables (related parties) - 5,342
+ 8,133,293 19,029,846
+
+12.1 This includes advances provided to employees to meet business expenses.
+
+12.2 This includes payment made against annual subscription and support for software and hardware.
+
+13 TAX DUE FROM GOVERNMENT
+
+ Advance tax
+ Advance income tax 913,586 829,791
+
+14 BANK BALANCES
+
+ Balance at banks
+ - current accounts 881,838 261,299
+ - savings accounts 14.1 6,577,237 3,140,925
+ 7,459,075 3,402,225
+
+14.1 These carry profit at the rate ranging from 11% to 13% (2024: 12% to 20%) per annum.
+
+15 SHARE CAPITAL
+
+15.1 Authorized share capital
+
+ 100,000,000 (December 31, 2024: 75,000,000) 1,000,000,000 750,000,000
+ ordinary shares of Rs. 10/- each
+
+ Page - 19
+----
+Final salary risk - The risk that the final salary at the time of cessation of service is greater than what
+ the Company has assumed. Since the benefit is calculated on the final salary (which will closely
+ reflect inflation and other macro-economic factors), the benefit amount increases as salary increases.
+
+ Discount rate fluctuation - The plan liabilities are calculated using a discount rate set with reference to
+ market yields on government bonds. A decrease in corporate bond yields will increase plan liabilities,
+ although this will be partially offset by an increase in the value of the current plans’ bond holdings.
+
+ Mortality risk - The risk that the actual mortality experience is different than the assumed mortality.
+ This effect is more pronounced in schemes where the age and service distribution is on the higher side.
+
+ Withdrawal risk - The risk of actual withdrawals experience is different from assumed withdrawal
+ probability. The significance of the withdrawal risk varies with the age, service and the entitled
+ benefits of the beneficiary.
+
+19 LEASE LIABILITY
+
+ The liability against assets represents lease of building. The amount of future payments for the period
+ in which the lease payments become due are as follows:
+ 2025 2024
+ Note Rupees Rupees
+
+ Opening balance 1,576,169 4,164,028
+ Add: Addition during the year 9,758,779 -
+ Less: Payments made during the year (3,335,700) (2,990,820)
+ Add: Interest expense for the year 472,610 402,961
+ Closing balance 8,471,858 1,576,169
+
+19.1 Maturity analysis of lease liability is as follows:
+
+ Up to 1 year 3,585,874 1,607,568
+ 1-2 years 5,851,888 -
+ 9,437,762 1,607,568
+ Less: Future finance cost (965,904) (31,399)
+ Present value of lease liability 8,471,858 1,576,169
+
+19.2 Total lease liability 8,471,858 1,576,169
+ Less: Current portion shown under current liabilities (2,926,573) (1,576,169)
+ Non current portion 5,545,285 -
+
+20 TRADE AND OTHER PAYABLES
+
+ Trade and other creditors 25,292,743 26,897,476
+ Accrued expenses 20.1 22,142,968 13,955,639
+ Withholding tax payable 7,668,999 6,516,207
+ Worker's Welfare Fund 20.2 1,421,366 -
+ Sales tax payable 9,443,909 8,957,307
+ Payable to related parties 20.3 23,693,631 28,885,284
+ 89,663,617 85,211,913
+
+ Page - 22
+----
+20.1 This includes Rs. Nil payable (2024: 1.150 million) to directors for attending board meetings during
+ the year.
+
+ 2025 2024
+ Note Rupees Rupees
+20.2 Workers' Welfare Fund
+
+ Balance as at January 01, - -
+ Add: Allocation for the year 1,421,366 -
+ Less: Payments made during the year - -
+ Balance as at December 31, 1,421,366 -
+
+20.3 This includes balances payable to following related parties against purchase of services and shared
+ expenses:
+
+ Tenx (Private) Limited 21,541,701 25,519,699
+ Pakistan Microfinance Network 91,594 1,529,095
+ Aequitas (Private) Limited 2,060,336 -
+ The Pakistan Credit Rating Agency Limited - 1,836,490
+ 23,693,631 28,885,284
+
+21 LOAN FROM ASSOCIATE - UNSECURED
+
+ Aequitas (Private) Limited 21.1 10,400,000 -
+
+21.1 The Company has obtained a short-term loan from Aequitas (Private) Limited, a related party, to meet
+ its short-term working capital requirements. The loan carries markup at the rate of one-month KIBOR
+ plus 3% per annum.
+
+21.2 The maximum outstanding balance at the end of any month is Rs. 18.700 million (2024: Rs. 2.750
+ million).
+
+22 ACCRUED MARKUP
+
+ Accrued markup 22.1 1,066,723 -
+
+22.1 This accrued markup is payable to Aequitas (Private) Limited (related party) in short term loan.
+
+23 CONTINGENCIES AND COMMITMENTS
+
+ There are no contingencies and commitments as at reporting date. (2024: Nil).
+
+24 REVENUE FROM CONTRACTS WITH
+ CUSTOMERS - NET
+
+ Gross revenue
+ Domestic 350,878,639 198,604,688
+ Export sales 11,172,417 12,067,179
+ 362,051,056 210,671,867
+ Less: sales tax (43,695,100) (25,916,586)
+ 318,355,956 184,755,281
+
+ Page - 23
+----
+33.3.2 Concentration risk
+
+ Concentration of credit risk exists when the changes in economic or industry factors similarly affect groups
+ of counterparties whose aggregate credit exposure is significant in relation to the Company's total credit
+ exposure. The Company's portfolio of financial assets is limited and is exposed to concentrations of credit
+ risk as the financial assets are held with a limited number of institutions.
+
+ 2025 2024
+ Rupees Rupees
+
+ Banking companies 7,459,075 3,402,225
+ Trade debts and other receivables 59,371,219 29,877,869
+ 66,830,294 33,280,094
+33.4 Liquidity risk
+
+ Liquidity risk is the risk that an entity will encounter difficulty in meeting obligations associated with
+ financial liabilities. Liabilities that are settled by delivering cash or another financial asset, or that such
+ obligations will have to be settled in a manner unfavorable to the Company. Prudent liquidity risk
+ management implies maintaining sufficient cash and marketable securities and availability of adequate
+ funds through committed credit facilities. The Company's approach to managing liquidity is to ensure, as
+ far as possible, that it will always have sufficient liquidity to meet its liabilities when due, under both
+ normal and stressed conditions. The Company finances its operations through equity, working capital loan
+ from related parties and maintain an appropriate level of bank balance to minimize risk.
+
+33.4.1 Exposure to liquidity risk
+
+ Contractual maturities of Financial liabilities
+
+ The following are the remaining contractual maturities of financial liabilities at the reporting date. The cash
+ flows are undiscounted.
+
+ Carrying Upto one year One to five Above five
+ On demand
+ amount or less years years
+ --------------------Rupees--------------------
+
+ Non-derivatives Financial liabilities
+ 2025
+ Lease liability 8,471,858 - 2,926,573 5,545,285 -
+ Loan from associate 10,400,000 - 10,400,000 - -
+ Trade and other payables 72,550,708 - 72,550,708 - -
+ 91,422,566 - 85,877,281 5,545,285 -
+
+ Non-derivatives Financial liabilities
+ 2024
+ Lease liability 1,576,169 - 1,576,169 - -
+ Trade and other payables 69,738,399 - 69,738,399 - -
+ 71,314,568 - 71,314,568 - -
+
+
+
+ Page - 29
+----
+The Company's objectives when managing capital are:
+
+i. to safeguard the Company's ability to continue as a going concern, so that it can continue to provide returns
+ for shareholders and benefits for other stakeholders, and
+
+ii. to provide an adequate return to shareholders.
+
+ The Company manages the capital structure in the context of economic conditions and the risk
+ characteristics of the underlying assets. In order to maintain or adjust the capital structure, the Company
+ may adjust the amount of dividends paid to shareholders, issue new shares, or sell assets to reduce debt.
+ The Company monitors capital on the basis of the gearing ratio. This ratio is calculated as net debt divided
+ by total capital employed. Net debt is calculated as total borrowings (including current and non-current
+ borrowings) less cash and bank balances. Total capital includes equity as shown in the statement of
+ financial position plus net debt. The gearing ratio is as follows:
+
+
+ 2025 2024
+ Rupees Rupees
+
+ Lease liability 8,471,858 1,576,169
+ Loan from an associate 10,400,000 -
+ Net debt 18,871,858 1,576,169
+ Total equity 593,911,465 536,151,297
+ Total capital employed 612,783,323 537,727,466
+ Gearing ratio 3.178% 0.294%
+
+
+
+
+ Page - 32
+----
+34 TRANSACTIONS AND BALANCES WITH RELATED PARTIES
+
+ The related parties comprise of directors of the Company, associated companies where directors have control. Detail of transactions with related parties, other than those which have been specifically disclosed
+ elsewhere in these financial statements are as follows:
+
+ December 31, 2025 December 31, 2024
+ Name of parties Nature of relationship Nature of transactions Transactions during the Closing Transactions during Closing
+ year balance the year balance
+ ------------------------------ Rupees--------------------------------
+ Purchase of services - - 46,740,750 -
+ Payments made against purchase of services - - 21,892,500 -
+ Software related costs incurred on behalf of the Company 2,478,395 - 8,155,055 -
+ Expenses incurred on behalf of the Company 2,511,631 - 5,613,722 -
+ Tenx (Private) Limited Associated Company Expenses incurred by the Company on behalf of Tenx 1,624,679 - 3,479,443 -
+ Advance against issue of shares 80,275,000 - 11,474,510 -
+ Shares issued 80,275,000 - 40,000,000 -
+ Sale of operating fixed assets 4,147,200 -
+ Payable - (21,541,701) - (143,889,530)
+ Expenses incurred on behalf of the Company 2,954,740 - 3,634,423 -
+ Expenses incurred by the Company on behalf of PACRA 209,187 - 1,136,411 -
+ The Pakistan Credit Rating Agency
+ Associated Company Markup on loan - - 221,145 -
+ Limited
+ Payments made by the Company 4,582,043 - 2,159,950 -
+ Payable - - - (1,836,490)
+ Shares issued 42,674,470 - 40,000,000 -
+ Advance against issue of shares 42,675,000 - - -
+ Expenses incurred on behalf of the Company 310,311 - 1,100,000 -
+ Aequitas (Private) Limited Associated Company
+ Reimbursement in respect of expenses 2,484,633 - 1,126,258 -
+ Mak-up on loan 1,066,723 - 3,550,175 -
+ Payable - (12,460,336) - (38,294,658)
+ Advance against issue of shares - (84) 3,073,084 (84)
+ 47 Ventures Investments Associated Company
+ Shares issued - - 3,073,000 -
+ Purchase of services 724,809 - 8,291,065 -
+ Payments made against purchase of services 2,162,310 - 10,505,240 -
+ Pakistan Microfinance Network Associated Company Advance against issue of shares 7,053,030 - - -
+ Shares issued 7,053,030 - - -
+ Payable - (91,594) - (1,529,095)
+ Directors/shareholders
+ Advance against issue of shares - - 12,000,000 -
+ Mumtaz Hussain CEO and Director
+ Shares issued - - 22,000,000 -
+ Advance against issue of shares 10,000,000 - 10,000,000 -
+ Masood Akbar Director
+ Shares issued 10,000,000 - 10,000,000 -
+ Advance against issue of shares - - 16,783,100 -
+ Mubashar Maqbool Shareholder
+ Shares issued - - 16,783,100 -
+ Sardar Ali Director Shares issued - - 446,860 -
+ Advance against issue of shares - - 20,100,000 (135,330)
+ Usman Haider Director Shares issued - - 27,697,040 -
+ Repayment of advance against issuance of shares 135,330
+
+
+
+
+ Page - 33
+----
+34.1 Basis of relationship with the company
+
+ In respect of associated companies incorporated inside Pakistan with whom the Company had entered into transaction during the financial year along with basis of relationship is as follows:
+
+
+
+ Name of related party Relationship Basis of Association Shareholdings Shareholdings
+
+
+ 2025 2024
+
+ Tenx (Private) Limited Associated Shareholder 25% 18%
+ The Pakistan Credit Rating
+ Common directorship Shareholder 13% 16%
+ Agency Limited
+ Aequitas (private) Limited Associated Shareholder 20% 19%
+ Pakistan Microfinance Network Common directorship Shareholder 0% 5%
+ Masood Akbar Director Shareholder 3% 2%
+ Usman Haider Director Shareholder 6% 7%
+
+34.2 The details of compensation paid to key management personnel are shown under the heading of "Remuneration of Chief Executive, Directors and Executive". There are no transactions with key management
+ personnel other than under their terms of employment except otherwise stated.
+
+34.3 Key management personnel are those persons having authority and responsibility for planning, directing and controlling the activities of the entity. The Company considers all members of its management team,
+ including the Chief Executive Officer and the Directors to be key management personnel.
+
+35 RECONCILIATION OF THE MOVEMENT OF LIABILITIES TO CASH FLOWS ARISING FROM FINANCING ACTIVITIES
+
+ Liabilities Equity
+ Advance against issue Total
+ Loan from Associate Lease liability Subordinated loan
+ of shares
+ --------------------------- Rupees ---------------------
+ As at December 31, 2025
+ Opening balance - 1,576,169 156,669,831 135,423 158,381,423
+ Non cashflows - 10,231,389 - (140,000,000) (129,768,611)
+ Cashflows - net 10,400,000 (3,335,700) - 156,669,831 139,864,577 (9,740,954)
+ Closing balance 10,400,000 8,471,858 - - 18,871,858
+
+ As at December 31, 2024
+ Opening balance - 4,164,028 - 102,387,829 106,551,857
+ Non cashflows - 402,961 - (160,000,000) (159,597,039)
+ Cashflows - net - (2,990,820) 156,669,831 57,747,594 211,426,605
+ Closing balance - 1,576,169 156,669,831 135,423 158,381,423
+
+
+
+
+ Page - 34
+----
+36 REMUNERATION OF CHIEF EXECUTIVE OFFICER, DIRECTORS AND EXECUTIVES
+
+ Chief Executive Officer Executives
+ 2025 2024 2025 2024
+ ----------------- Rupees -------------------
+
+ Managerial remuneration 21,000,000 21,000,000 99,821,346 98,312,983
+ Medical allowances 1,723,222 217,811 3,564,530 2,378,384
+ Reimbursements 1,112,176 608,402 1,571,915 2,015,943
+ 23,835,398 21,826,213 104,957,791 102,707,309
+
+ Number 1 1 26 29
+
+36.1 Executives includes employees other than chief executive and directors whose gross salary exceeds Rs. 1.2
+ million during the year.
+
+36.2 Managerial remuneration includes salaries and wages.
+
+36.3 Chief Executive is provided with a Company maintained car in accordance with the policy of the Company.
+
+36.4 Directors fee during the year amounted to a total of Rs. 1.125 million (December 31, 2024: Rs. 2.775 million)
+ for attending Board of Directors meeting.
+
+36.5 The Company has 8 (December 31, 2024: 8) Directors including Chief Executive. No remuneration is being
+ paid to any Director except Chief Executive officer.
+
+37 NUMBER OF EMPLOYEES 2025 2024
+
+ Number of employees as at December 31, 39 38
+
+ Average number of employees for the year 39 39
+
+38 CORRESPONDING FIGURES
+
+ Corresponding figures have been rearranged and reclassified, wherever necessary for the purpose of
+ comparison and better presentation. However, no significant reclassification has been made during
+ the year except as following:
+
+ Reclassified from: Reclassified to: Rupees
+
+ Statement of profit or loss
+
+ General and administrative expenses Cost of revenue 53,151,084
+
+ The adjustments for the above reclassification has also been made in the corresponding figures of the
+ statement of cash flows.
+ Page - 35

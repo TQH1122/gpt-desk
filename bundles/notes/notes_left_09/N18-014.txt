@@ -1,0 +1,969 @@
+Label: N18-014
+Company: Calcorp Limited
+Report year (YEAR): 2026
+
+DIRECTORS’ REPORT TO THE MEMBERS
+On behalf of the Board of Directors, we are pleased to present the Annual Report of ARM Green Industries Limited
+(formerly Calcorp Limited) (“the Company”), together with the audited financial statements for the year ended June
+30, 2026.
+
+PRINCIPAL ACTIVITIES AND OVERVIEW
+
+The Company was originally engaged in the business of vehicle plying for hire. During the year, the Company
+ completed its transition into a new line of business relating to the assembly and manufacturing of solar panels,
+inverters, batteries and related accessories, to be carried out through its wholly owned subsidiary, Helios Resol
+Technology (Private) Limited (“Helios”). As part of this transition, the shareholders of the Company approved the
+change of name of the Company from Calcorp Limited to ARM Green Industries Limited on January 22, 2026,
+together with corresponding amendments to the Object Clause of the Memorandum of Association and to the Articles
+of Association, to enable the new business. The Securities and Exchange Commission of Pakistan (SECP) has
+approved the change in name, the Object Clause and the Articles of Association of the Company.
+
+CORPORATE DEVELOPMENTS DURING THE YEAR
+
+• During the half year ended December 31, 2025, the Company acquired 100% of the shares of Helios Resol
+ Technology (Private) Limited, which was previously an associated company, in pursuance of the commenceme
+ of the Company's new business operations.
+• The acquisition and the related change in the nature of business were approved by the shareholders in the
+ Extraordinary General Meeting held for the purpose.
+• The name of the Company was changed from Calcorp Limited to ARM Green Industries Limited with effect from
+ January 22, 2026, following approval of the shareholders and the SECP.
+• The income from vehicle plying for hire, which represented the Company's income stream in the prior year, has
+ ceased following the change in the nature of the Company's business.
+
+FINANCIAL RESULTS
+
+A summary of the Company's financial results for the year ended June 30, 2026, as compared with the preceding
+year, is set out below:
+
+
+
+ 2026 2025
+ FOR THE YEAR ENDED JUNE 30 (Rupees) (Rupees)
+
+ Income from vehicle plying for hire - 10,489,9898
+ Cost of sales (313,848) -
+ Gross (loss) / profit (313,848) 10,489,989
+ Administrative and operating expenses (13,621,133) (10,680,534)
+ Financial charges (25,231) (1,725)
+ Other income 14,894,139 15,400,272
+ Profit before income tax 933,927 15,208,002
+ Income tax - current (5,168,634) (4,734,034)
+ (Loss) / profit after income tax (4,234,707) 10,473,968
+ (Loss) / earnings per share (0.39) 0.97
+
+
+
+
+ Annual Report 2026 / 14
+----
+UNCONSOLIDATED STATEMENT OF FINANCIAL POSITION
+AS AT JUNE 30, 2026
+
+ 2026 2025
+
+ASSETS Note - - - - - - Rupees - - - - - -
+
+Non-Current Assets
+Investment in subsidiary - at cost 5 100,000 -
+Loan receivable from subsidiary 6 290,000,000 -
+Long-term deposits and prepayments 7 25,000 25,000
+ 290,125,000 25,000
+
+Current Assets
+Interest receivable 8 13,887,121 -
+Cash and bank balances 9 13,816,534 312,570,726
+ 27,703,655 312,570,726
+
+TOTAL ASSETS 317,828,655 312,595,726
+
+
+LIABILITIES AND EQUITY
+
+Authorised Share Capital
+20,000,000 Ordinary shares of Rs. 10/‐ each 200,000,000 200,000,000
+
+Issued, subscribed and paid-up share capital 10 107,444,130 107,444,130
+Reserves 11 203,942,313 191,288,072
+ 311,386,443 298,732,202
+Current Liabilities
+Unclaimed dividend 625,215 625,215
+Taxation - net 2,341,860 11,642,397
+Accrued and other liabilities 12 3,475,137 1,595,912
+ 6,442,212 13,863,524
+
+CONTINGENCIES AND COMMITMENTS 13 - -
+
+TOTAL LIABILITIES AND EQUITY 317,828,655 312,595,726
+
+The annexed notes 1 to 30 form an integral part of these unconsolidated financial statements.
+
+
+
+
+ Director
+
+
+
+Annual Report 2026 / 35
+----
+NOTES TO THE UNCONSOLIDATED FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2026
+ 2026 2025
+10. ISSUED, SUBSCRIBED AND PAID-UP CAPITAL ---------------- Rupees --------------
+
+ Number of shares
+ 2026 2025
+
+ Ordinary shares of Rs.10/-
+ 10,744,413 10,744,413 each - Fully paid in cash 107,444,130 107,444,130
+
+ Number of shares
+10.1 Pattern of shareholding 2026 2025
+ Directors
+ Asif Ali 3,069,010 3,069,010
+ Muhammad Hanif Shaikh 2,976,856 2,976,856
+ Kashif Mumtaz 2,976,856 2,976,856
+ Abdul Majeed Ghaziani 1,000 1,000
+ Mehmood Abdul Razzak 400 -
+ Marium Shaikh 122 122
+ Aamir Abdullah 100 -
+
+ Others 249,569 221,934
+ Individuals 1,470,500 1,498,635
+
+ 10,744,413 10,744,413
+
+
+
+ 2026 2025
+ ---------------- Rupees --------------
+11. RESERVES
+ Revenue reserve
+ General reserves 48,540,340 48,540,340
+ Unappropriated proﬁt 155,401,973 142,747,732
+ 203,942,313 191,288,072
+12. ACCRUED AND OTHER LIABILITIES
+ Accrued expenses 2,401,526 1,268,194
+ SWWF payable 363,732 -
+ Taxes payable 709,879 327,718
+ 3,475,137 1,595,912
+
+13. CONTINGENCIES AND COMMITMENTS
+ As of balance sheet date, the Company does not have any material contingencies and commitments that are
+ required to be disclosed in these unconsolidated ﬁnancial statements.
+
+
+
+
+ Annual Report 2026 / 50
+----
+NOTES TO THE UNCONSOLIDATED FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2026
+ 2026 2025
+
+
+ Note - - - - - - - Rupees - - - - - - -
+14. INCOME FROM VEHICLE PLYING FOR HIRE
+ Rental - 20,917,200
+ Less: Cost of services
+ Vehicle service and maintenance-VPFH
+ Insurance 14.1 - 2,084,400
+ Depreciation - 8,342,811
+ - 10,427,211
+ - 10,489,989
+
+14.1 The insurance is managed through Optimus Limited (Former related party) and charged as reimbursement
+ expense as per agreement.
+
+
+15. OTHER INCOME
+
+ Interest income from subsidiary 15.1 13,887,121 -
+ Interest income 15.2 - 13,374,841
+ Return on bank deposit 14,133,873 2,025,431
+
+ 28,020,994 15,400,272
+
+15.1 This represents income earned on the loan receivable from the subsidiary (Helios Resol Technology
+ (Private) Limited), which was granted for a period of two years at an interest rate of KIBOR + 2% per annum.
+
+15.2 This represents interest income charged at the rate of 2025: Nil (2025: 3 Months Kibor + 3%) on overdue
+ balance of Optimus Limited, Former Parent as per the terms of agreement.
+
+16. ADMINISTRATIVE AND OPERATING EXPENSES
+ Salaries, allowances and beneﬁts 5,059,021 1,620,000
+ Rent - 1,082,678
+ Fees and subscription 24,875 607,674
+ Legal and professional charges 3,560,391 899,997
+ Auditors' remuneration 16.2 1,118,960 579,500
+ Travelling, conveyance and meeting charges
+ -Direct - 600,274
+ -Reimbursement expense - 835,666
+ Depreciation - 798,750
+ Telephone and postage expenses - 390
+ Entertainment expenses - 802,936
+ Utilities and communication - 1,440,320
+ Security guard services 1,134,000
+ Printing and stationary 48,676 -
+ Valuation Charges - 215,760
+ Miscellaneous expenses 700 62,589
+
+ 9,812,623 10,680,534
+
+
+
+Annual Report 2026 / 51
+----
+NOTES TO THE UNCONSOLIDATED FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2026
+ 2026 2025
+ Note ---------------- Rupees --------------
+
+
+16.1 Reimbursement of expenses
+ Salaries, allowances and beneﬁts - 1,620,000
+ Travelling and conveyance charges - 835,666
+ Rent - 1,082,678
+ Security guard services - 1,134,000
+ Utilities and communication - 1,440,320
+ Entertainment expenses - 802,936
+ - 6,915,600
+
+16.1.1 The Company entered into an agreement with the former related party Optimus Limited for sharing staff
+ and other ofﬁce expenses.
+
+ 2026 2025
+16.2 Auditors' remuneration ---------------- Rupees --------------
+
+ Audit fee standalone 375,000 333,500
+ Audit fee Consolidated 150,000
+ Half yearly audit / review 275,000 180,000
+ Code of corporate governance 50,000 30,000
+ Corporte compliance 140,000 -
+ Out of pocket expenses 50,000 36,000
+ Sales tax 78,960
+ 1,118,960 579,500
+17. OTHER EXPENSES
+ SWWF expense 363,732 -
+
+18. FINANCIAL CHARGES
+ Bank charges 21,764 1,725
+
+19. TAXATION
+
+19.1 This represents ﬁnal taxes paid under section 154A of Income Tax Ordinance (ITO, 2001) representing levy
+ in terms of requirements of IFRIC - 21 / IAS - 37.
+19.2 This represents portion of minimum tax paid under section 113, 233 & 153(1)(b) of Income Tax Ordinance
+ (ITO, 2001), representing levy in terms of requirements of IFRIC - 21 / IAS - 37.
+
+19.3 This represents current tax as speciﬁed under IAS-12 guidance issued by ICAP, after classifying portion of
+ minimum tax as levy.
+
+
+
+
+ Annual Report 2026 / 52
+----
+NOTES TO THE UNCONSOLIDATED FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2026
+ 2026 2025
+
+
+ Note - - - - - - - Rupees - - - - - - -
+
+19.4 Relationship between tax expense and accounting proﬁt
+
+ Proﬁt before income tax 17,822,875 15,208,002
+
+ Tax at the applicable rate 5,168,634 4,410,321
+
+ Tax effect of:
+ -Effect of accounting depreciation - 2,651,053
+ -Effect of tax gain on disposals - 8,255,808
+ -Deferred tax adjustment for prior years - (10,583,148)
+
+ Income tax expense 5,168,634 4,734,034
+
+ Effective rate 29% 31%
+
+
+
+ 2026 2025
+ Note - - - - - - - Rupees - - - - - - -
+
+20. BASIC AND DILUTED EARNINGS PER SHARE
+
+ Proﬁt for the year 12,654,241 10,473,968
+
+ - - - (Number of shares) - - -
+
+ Weighted average number of ordinary shares outstanding 10,744,413 10,744,413
+ during the year
+ - - - - - - - Rupees - - - - - - -
+
+ Basic and diluted earnings per share 1.18 0.97
+
+20.1 There are no dilutive potential ordinary shares outstanding as at June 30, 2026 and June 30, 2025.
+
+21. RELATED PARTY TRANSACTIONS
+
+ The related parties include the holding company, associated companies, and entities having directors in
+ common with the Company, Staff Provident Fund, directors and other key management personnel. Detail of
+ related parties with whom the Company has entered into transactions with or has arrangement / agreement
+ in place during the year along with relationship and transactions with related parties, other than those which
+ have been disclosed elsewhere in these unconsolidated ﬁnancial statements, are as follows:
+
+21.1 Name and nature of relationship
+
+a) Fully owned subsidiary
+ Helios Resol Technology (Private) Limited
+
+
+
+
+Annual Report 2026 / 53
+----
+NOTES TO THE UNCONSOLIDATED FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2026
+
+b) Transactions with related parties
+ Relationship 2026 2025
+ ---------------- Rupees --------------
+
+ Transactions with Related party during the year as
+ are follows:
+
+ Loan disbursed Subsidiary 290,000,000 -
+ Interest income Subsidiary 13,887,121 -
+ Rental services rendered Former parent - 20,917,200
+ Sale of motor vehicles Former parent - 146,536,146
+ Interest income Former parent - 13,374,841
+ Settlement of Receivables Former Parent - 167,664,091
+ Reimbursement expenses Former Parent - 6,915,600
+
+ Balances with related parties as at June 30 are as
+ follows:
+
+ Loan Receivable Subsidiary 290,000,000 -
+
+21.2 All the transactions with related parties are entered into at agreed terms duly approved by the Board of
+ Directors of the Company.
+
+22. REMUNERATION OF CHIEF EXECUTIVE, DIRECTORS AND EXECUTIVES
+
+ Chief Executive Directors Executives
+ 2026 2025 2026 2025 2026 2025
+ Fees - - - - - -
+ Managerial remuneration - - - - - -
+ Commission or bonus - - - - - -
+ Reimbursable expenses - - - - - -
+ Retirement beneﬁts - - - - - -
+ Other perquisites and beneﬁts - - - - - -
+ - - - - - -
+ Number of Persons 1 1 5 5 1 1
+
+22.1 The Chairman, CEO and Directors have neither charged any remuneration nor any other beneﬁts from the
+ Company.
+23. FINANCIAL RISK MANAGEMENT OBJECTIVES AND POLICIES
+ The Board of Directors of the Company has overall responsibility for the establishment and oversight of the
+ Company's risk management framework. The Company has exposure to the following risks from its use of
+ ﬁnancial instruments:
+ - Credit risk
+ - Liquidity risk
+ - Market risk
+
+
+
+
+ Annual Report 2026 / 54
+----
+NOTES TO THE UNCONSOLIDATED FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2026
+
+23.1 Credit risk
+
+ Credit risk is the risk that one party to a ﬁnancial instrument will cause a ﬁnancial loss for the other party by
+ failing to discharge an obligation.
+
+ 2026 2025
+ Maximum exposure to credit risk Note - - - - - - - Rupees - - - - - - -
+ As of the reporting date, the maximum exposure to credit risk
+ was as follows :
+
+ Loan receivable from subsidiary 290,000,000 -
+ Long-term deposits and prepayments 25,000 25,000
+ Interest receivable 13,887,121 -
+ Bank balances 9 13,814,716 1,193,436
+ 317,726,837 1,193,436
+
+ Note (a) - Credit risk exposure on bank balances
+ The Company's credit risk on liquid funds is limited because the counter parties are banks with reasonably
+ high credit ratings. As of the reporting date, the external credit ratings of the Company's bankers were as
+ follows:
+
+ Bank Short-term Long-term Rating 2026 2025
+ Rating Rating Agency - - - - - - - Rupees - - - - - - -
+
+ JS Bank A1+ AA PACRA 1,992,805 312,570,726
+ Bank Al Habib A1+ AAA PACRA 11,821,911 -
+
+23.2 Liquidity risk
+
+ Liquidity risk is the risk that the Company will encounter difﬁculty in meeting obligations associated with
+ ﬁnancial liabilities that are settled by delivering cash or another ﬁnancial asset. Liquidity risk arises because
+ of the possibility that the Company could be required to pay its liabilities earlier than expected or difﬁculty in
+ raising funds to meet commitments associated with ﬁnancial liabilities as they fall due. The Company’s
+ approach to managing liquidity is to ensure, as far as possible, that it will always have sufﬁcient liquidity to
+ meet its liabilities when due, under both normal and stressed conditions, without incurring unacceptable
+ losses or risking damage to the Company's reputation.
+
+ Following are the contractual maturities of ﬁnancial liabilities:
+
+ June 30, 2026
+ Over 3
+ Up to 3 months to Over 1 year over 5
+ Total
+ months 1 year to 5 years years
+
+ ----------------------------------------Rupees----------------------------------------
+
+ Financial assets
+ Loan receivable from subsidiary 290,000,000 - - 290,000,000 -
+ Long-term deposits 25,000 - - 25,000 -
+ Interest Receivable 13,887,121 - - 13,887,121 -
+ Cash and bank balances 13,816,534 13,816,534 - -
+ 317,728,655 13,816,534 - 303,912,121 -
+
+
+
+
+Annual Report 2026 / 55
+----
+CONSOLIDATED STATEMENT OF FINANCIAL POSITION
+AS AT JUNE 30, 2026
+
+ 2026 2025
+
+ASSETS Note - - - - - - Rupees - - - - - -
+
+Non-Current Assets
+Property, plant and equipment 4 22,952,449 -
+Capital work-in-progress 6 301,935,261 -
+Advance against purchase of plot 7 70,000,000 -
+Long-term deposits and prepayments 8 25,000 25,000
+Goodwill 9 3,439,020 -
+ 398,351,730 25,000
+
+Current Assets
+Stock-in-trade 10 14,211,089 -
+Advances, deposits, prepayments and other receivables 11 8,935,439 -
+Cash and bank balances 12 17,638,939 312,570,726
+ 40,785,467 312,570,726
+TOTAL ASSETS 439,137,197 312,595,726
+
+LIABILITIES AND EQUITY
+
+Authorised Share Capital
+20,000,000 ordinary shares of Rs. 10/‐ each 200,000,000 200,000,000
+
+Issued, subscribed and paid-up capital 13 107,444,130 107,444,130
+Reserves 14 187,053,365 191,288,072
+ 294,497,495 298,732,202
+Current Liabilities
+Unclaimed dividend 625,215 625,215
+Taxation - net 2,341,860 11,642,397
+Accrued and other liabilities 15 21,668,955 1,595,912
+Due to related parties 16 120,003,672 -
+ 144,639,702 13,863,524
+CONTINGENCIES AND COMMITMENTS 17 - -
+
+
+
+TOTAL LIABILITIES AND EQUITY 439,137,197 312,595,726
+
+The annexed notes 1 to 34 form an integral part of these consolidated financial statements.
+
+
+
+
+ Director
+
+
+
+Annual Report 2026 / 65
+----
+CONSOLIDATED STATEMENT OF CASH FLOWS
+FOR THE YEAR ENDED JUNE 30, 2026
+
+ 2026 2025
+
+ Note -------------- Rupees --------------
+
+CASH FLOWS FROM OPERATING ACTIVITIES
+Profit before income tax and levy 933,926 15,208,002
+Adjustments for non-cash items:
+Depreciation 4 192,877 9,141,561
+Financial charges 21 25,231 1,725
+Cash generated from operations before working capital changes 1,152,034 24,351,288
+Decrease / (increase) in current assets
+Deposits, prepayments and other receivables 8 (268,479) 129,825,841
+Stock-in-trade 10 (14,211,089) -
+Trade receivable - 25,602,255
+ (14,479,568) 155,428,096
+(Decrease) / increase in current liabilities
+Accrued and other liabilities 15 27,840,612 (4,363,417)
+Payable against purchases 16 44,080,571 -
+ 71,921,183 (4,363,417)
+
+Cash generated from operations 58,593,649 175,415,967
+Financial charges paid 21 (25,231) (1,725)
+Taxes paid (21,345,380) (9,507,936)
+Net cash (used in) / generated from operating activities 37,223,039 165,906,306
+
+CASH FLOWS FROM INVESTING ACTIVITIES
+Purchase of property, plant and equipment 4 (23,145,326) -
+Additions to capital work in progress (190,297,625) -
+Advance against purchase of plot 7 (35,000,000) -
+Net cash received on acquisition of subsidiary 40,970,761 -
+Proceeds from sale of property and equipment - 146,536,147
+Net cash (used in) / generated from investing activities (207,472,190) 146,536,147
+
+CASH FLOWS FROM FINANCING ACTIVITIES
+Loan repaid to related party (160,805,736) -
+Loan Received from Directors 39,023,101 -
+Loan Paid to Associate (2,900,000) -
+Net cash used in financing activities (124,682,635) -
+
+
+Net (decrease) / increase in cash and cash equivalents (294,931,787) 312,442,453
+Cash and cash equivalents at the beginning of the year 312,570,726 128,273
+Cash and cash equivalents at the end of year 12 17,638,939 312,570,726
+
+The annexed notes 1 to 34 form an integral part of these consolidated financial statements.
+
+
+
+
+ Director
+ Annual Report 2026 / 68
+----
+NOTES TO THE CONSOLIDATED FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2026
+
+
+ Significant management judgement is required to determine the amount of deferred tax that can be
+ recognised, based upon the likely timing and the level of future taxable profits. The management consider
+ tax consequences that would follow from the manner in which the entity expects, at the end of the reporting
+ period, to recover or settle the carrying amounts of its assets and liabilities.
+
+3.22 Earnings per share (EPS)
+ Basic EPS is calculated by dividing the profit or loss attributable to ordinary shareholders of the Company
+ by the weighted average number of ordinary shares outstanding during the year.
+ Diluted EPS is calculated by adjusting basic EPS with weighted average number of additional ordinary
+ shares that would be issued on conversion of all dilutive potential ordinary shares into ordinary shares and
+ post-tax effect of changes in profit or loss attributable to ordinary shareholders of the Company that would
+ result from conversion of all dilutive potential ordinary shares into ordinary shares.
+
+3.23 Dividend
+ Dividend to ordinary shareholders is recognized as a deduction from accumulated profit and as a liability in
+ the Company’s unconsolidated statement of financial position in the year in which the dividends are
+ approved by the Board of Directors or the Company’s shareholders, as the case may be.
+
+3.24 Transactions with related parties
+ Transactions and contracts with the related parties are carried out at an arm’s length price determined in
+ accordance with permissible method of pricing.
+
+4. PROPERTY, PLANT AND EQUIPMENT
+
+ COST ACCUMULATED DEPRECIATION W.D.V
+
+ As at Rate per
+ Additions / As at June As at Charge for As at June As at June
+ July 01, annum
+ (Disposals) 30, 2026 July 01, the year/ 30, 2025 30, 2026
+ 2025
+ 2025 (Disposal)
+
+ ---------------- (Rupees) ---------------- % ------------------ (Rupees) ------------------
+
+
+ Machinery - 23,145,326 23,145,326 10% - 192,877 192,877 22,952,449
+
+ 2026 - 23,145,326 23,145,326 - 192,877 192,877
+
+ 2025 - - - - - - -
+
+
+
+4.1 Allocation of the depreciation charge:
+
+ 2026 2025
+ ---------------- Rupees --------------
+
+ Cost of sales - Manufacturing expenses 100% 192,877 -
+ 192,877 -
+
+
+
+
+Annual Report 2026 / 81
+----
+NOTES TO THE CONSOLIDATED FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2026
+ 2026 2025
+ Note ---------------- Rupees --------------
+11. ADVANCES, DEPOSITS, PREPAYMENTS AND
+ OTHER RECEIVABLES
+ Other receivables 620,983 -
+ Advance tax 1,590,300 -
+ Sales tax receivable 6,724,156 -
+ 8,935,439 -
+12. CASH AND BANK BALANCES
+
+ Cash in hand 4,688 -
+
+ Cash at banks:
+ - saving accounts 12.1 17,623,798 312,570,387
+ - current accounts 10,453 339
+ 17,638,939 312,570,726
+
+12.1 Profit rates on deposit accounts range from 7,75% to 8% per annum (June 2025: from 7.29% to 20.50%
+ per annum).
+
+13. ISSUED, SUBSCRIBED AND PAID-UP CAPITAL
+ 2026 2025
+ Number of shares ---------------- Rupees --------------
+ 2026 2025
+
+ Ordinary shares of Rs.10/-
+ 10,744,413 10,744,413 each - Fully paid in cash 107,444,130 107,444,130
+
+
+ Number of shares
+13.1 Pattern of shareholding 2026 2025
+
+ Directors
+ Asif Ali 3,069,010 3,069,010
+ Muhammad Hanif Shaikh 2,976,856 2,976,856
+ Kashif Mumtaz 2,976,856 2,976,856
+ Abdul Majeed Ghaziani 1,000 1,000
+ Mehmood Abdul Razzak 400 -
+ Marium Shaikh 122 122
+ Aamir Abdullah 100 -
+
+ Others 249,569 221,934
+ Individuals 1,470,500 1,498,635
+
+ 10,744,413 10,744,413
+
+
+
+
+Annual Report 2026 / 85
+----
+NOTES TO THE CONSOLIDATED FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2026
+ 2026 2025
+ Note ---------------- Rupees --------------
+14. RESERVES
+ Revenue reserve
+ General reserves 48,540,340 48,540,340
+ Unappropriated proﬁt 138,513,025 142,747,732
+ 187,053,365 191,288,072
+15. ACCRUED AND OTHER LIABILITIES
+ Retention payable 15,349,218 -
+ Accrued expenses 5,246,126 1,268,194
+ SWWF payable 363,732 -
+ Taxes payable 709,879 327,718
+ 21,668,955 1,595,912
+
+16. DUE TO RELATED PARTIES
+ Due to:
+ - Directors 75,923,101 -
+ - Ecotrade (Private) Limited 44,080,571 -
+ 120,003,672 -
+
+17. CONTINGENCIES AND COMMITMENTS
+ As of balance sheet date, the Group does not have any material contingencies and commitments that are
+ required to be disclosed in these consolidated ﬁnancial statements.
+
+18. INCOME FROM VEHICLE PLYING FOR HIRE
+ Rentals - 20,917,200
+
+ Less: Cost of services
+ Vehicle service and maintenance-VPFH
+ Insurance 18.1 - 2,084,400
+ Depreciation - 8,342,811
+ - 10,427,211
+ - 10,489,989
+
+
+18.1 The insurance is managed through Optimus Limited (Former related party) and charged as reimbursement
+ expense as per agreement.
+
+19. COST OF SALES
+ LC opening charges 96,521 -
+ LC insurance charges 23,300 -
+ LC amendment charges 1,150 -
+ Depreciation 4 192,877 -
+ 313,848 -
+
+
+
+
+ Annual Report 2026 / 86
+----
+NOTES TO THE CONSOLIDATED FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2026
+ 2026 2025
+ Note ---------------- Rupees --------------
+20. ADMINISTRATIVE AND OPERATING EXPENSES
+ Salaries, allowances and beneﬁts 6,198,619 1,620,000
+ Rent - 1,082,678
+ Donation 23,300
+ Fees and subscription 24,875 607,674
+ Legal and professional charges 3,608,621 899,997
+ Auditors' remuneration 20.2 1,335,460 579,500
+ Maintenance charges 217,150
+ Factory expenses 1,800,000
+ Travelling, conveyance and meeting charges -
+ -Direct - 600,274
+ -Reimbursement expense - 835,666
+ Depreciation - 798,750
+ Telephone and postage expenses - 390
+ Entertainment expenses - 802,936
+ Utilities and communication - 1,440,320
+ Security guard services - 1,134,000
+ Printing and stationary 48,676 -
+ SWWF Expense 363,732 -
+ Valuation Charges - 215,760
+ Miscellaneous expenses 700 62,589
+ 13,621,133 10,680,534
+
+20.1 Reimbursement of expenses
+ Salaries, allowances and beneﬁts - 1,620,000
+ Travelling and conveyance charges - 835,666
+ Rent - 1,082,678
+ Security guard services - 1,134,000
+ Utilities and communication - 1,440,320
+ Entertainment expenses - 802,936
+ - 6,915,600
+20.1.1 The Company entered into an agreement with the former related party Optimus Limited for sharing staff and
+ other ofﬁce expenses.
+
+20.2 Auditors' remuneration
+ Audit fee standalone 475,000 333,500
+ Audit fee Consolidated 150,000
+ Half yearly audit / review 350,000 180,000
+ Code of corporate governance 50,000 30,000
+ Corporte compliance 140,000 -
+ Out of pocket expenses 69,000 36,000
+ Sales tax 101,460
+ 1,335,460 579,500
+
+21. FINANCE COST
+ Bank Charges 25,231 1,725
+
+
+
+
+Annual Report 2026 / 87
+----
+NOTES TO THE CONSOLIDATED FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2026
+
+
+24.1 There are no dilutive potential ordinary shares outstanding as at June 30, 2026 and June 30, 2025.
+
+25. RELATED PARTY TRANSACTIONS
+ The related parties include the holding company, associated companies, and entities having directors in
+ common with the Company, Staff Provident Fund, directors and other key management personnel. Detail of
+ related parties with whom the Company has entered into transactions with or has arrangement / agreement
+ in place during the year along with relationship and transactions with related parties, other than those which
+ have been disclosed elsewhere in these consolidated ﬁnancial statements, are as follows:
+
+25.1 Name and nature of relationship
+a) Associate Company due to common directorship
+ Asif Rice Mills
+ Ecotrade (Private) Limited
+
+b) Transactions with related parties
+ Relationship 2026 2025
+ ---------------- Rupees --------------
+
+ Transactions with Related party during the year as
+ are follows:
+
+ Rental services rendered Former parent - 20,917,200
+ Sale of motor vehicles Former parent - 146,536,146
+ Interest income Former parent - 13,374,841
+ Settlement of Receivables Former Parent - 167,664,091
+ Reimbursement expenses Former Parent - 6,915,600
+ Loan Received/(Paid) Associate (2,900,000) -
+ Purchase of Raw Material Associate 44,080,571 -
+ Loan Received/(Paid) Director 39,023,101 -
+
+ Balances with related parties as at June, 30 are as
+ follows:
+
+ Payable against Purchases Associate 44,080,571 -
+ Loan Payable Director 70,463,101 -
+ Loan Payable Director 5,460,000 -
+
+25.2 All the transactions with related parties are entered into at agreed terms duly approved by the Board of
+ Directors of the Company.
+
+
+
+
+Annual Report 2026 / 89
+----
+NOTES TO THE CONSOLIDATED FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2026
+
+
+ Bank Short-term Long-term Rating 2026 2025
+ Rating Rating Agency - - - - - - - Rupees - - - - - - -
+
+ JS Bank A1+ AA PACRA 1,992,805 312,570,726
+ Bank Al Habib A1+ AAA PACRA 15,624,305 1,193,436
+ Meezan Bank A1+ AAA VIS 17,141 -
+ UBL Al Ameen - AA+(F) VIS - -
+
+27.2 Liquidity risk
+ Liquidity risk is the risk that the Company will encounter difﬁculty in meeting obligations associated with
+ ﬁnancial liabilities that are settled by delivering cash or another ﬁnancial asset. Liquidity risk arises because
+ of the possibility that the Company could be required to pay its liabilities earlier than expected or difﬁculty in
+ raising funds to meet commitments associated with ﬁnancial liabilities as they fall due. The Company’s
+ approach to managing liquidity is to ensure, as far as possible, that it will always have sufﬁcient liquidity to
+ meet its liabilities when due, under both normal and stressed conditions, without incurring unacceptable
+ losses or risking damage to the Company's reputation.
+ Following are the contractual maturities of ﬁnancial liabilities:
+
+ June 30, 2026
+ Over 3
+ Up to 3 Over 1 year over 5
+ Total months to
+ months to 5 years years
+ 1 year
+ ----------------------------------------Rupees----------------------------------------
+ Financial assets
+ Long-term deposits 25,000 - - 25,000 -
+ Cash and bank balances 17,638,939 17,638,939 - - -
+ 17,663,939 17,638,939 - 25,000 -
+ Financial liabilities
+
+ Due to related parties 120,003,672 - 120,003,672 - -
+ Accrued and other liabilities 20,595,344 20,595,344 - - -
+ Unclaimed dividend 625,215 625,215 - - -
+ 141,224,231 21,220,559 120,003,672 - -
+
+ Net - ﬁnancial assets (123,560,292) (3,581,620) (120,003,672) 25,000 -
+
+
+
+
+Annual Report 2026 / 91
+----
+Pattern of shareholding - Form "34"
+Shareholders’ Statistics As at June 30, 2026
+
+ Number of Certiﬁcate Holding Total Certiﬁcate
+ Certiﬁcate Holders From To Held
+
+ 434 1 100 14,120
+ 132 101 500 38,934
+ 163 501 1000 107,041
+ 89 1001 5000 177,707
+ 9 5001 10000 62,567
+ 6 10001 15000 73,470
+ 6 15001 20000 110,722
+ 2 20001 25000 46,900
+ 2 25001 30000 57,317
+ 1 35001 40000 38,610
+ 1 50001 55000 55,000
+ 1 65001 70000 65,015
+ 1 90001 95000 90,500
+ 1 105001 110000 110,000
+ 1 170001 175000 174,226
+ 1 495001 500000 499,562
+ 2 2975001 2980000 5,953,712
+ 1 3065001 3070000 3,069,010
+
+ 853 10,744,413
+
+
+
+
+Annual Report 2026 / 97
+----
+Pattern of shareholding - Form "34"
+Shareholders’ Statistics As at June 30, 2026
+
+
+ Categories of Shareholders Shares Held Percentage
+ %
+
+ Directors
+ ASIF ALI 3,069,010
+ MUHAMAD HANIF SHAIKH 2,976,856
+ KASHIF MUMTAZ 2,976,856
+ ABDUL MAJEED GHAZIANI 1,000
+ MEHMOOD ABDUL RAZZAK 400
+ MARIUM SHAIKH 122
+ AAMIR ABDULLAH 100
+ Sub - Total 9,024,344 83.99
+
+
+
+ Others (Insurance,Joint Stock Companies, Brokrage
+ Houses, Employees Funds, Trustees, etc.)
+
+ DJM SECURITIES LIMITED 174,226
+ SALIM SOZER SECURITIES (PRIVATE) LIMITED 20,000
+ PYRAMID INVESTMENTS (PVT) LTD. 17,912
+ BEAMING INVEST & SECURITIES(PVT.) LTD. 17,900
+ ESCORTS INVESTMENT BANK LIMITED 11,800
+ NH SECURITIES (PVT) LIMITED. 3,150
+ GULF INSURANCE COMPANY LTD 1,175
+ PRUDENTIAL SECURITIES LIMITED 750
+ SARFRAZ MAHMOOD (PRIVATE) LTD 617
+ LSE FINANCIAL SERVICES LIMITED 587
+ S.H. BUKHARI SECURITIES (PVT) LIMITED 587
+ DR. ARSLAN RAZAQUE SECURITIES (PVT.) LIMITED 567
+ A. H. M. SECURITIES (PRIVATE) LIMITED 155
+ MAM SECURITIES (PVT) LIMITED 87
+ AZEE SECURITIES (PRIVATE) LIMITED 55
+ MAPLE LEAF CAPITAL LIMITED 1
+
+ Sub - Totals 249,569 2.32
+
+
+ Individual 1,470,500 13.69
+
+
+ 10,744,413 100.00
+
+
+
+
+ Annual Report 2026 / 98
+----
+Pattern of shareholding - Form "34"
+Shareholders’ Statistics As at June 30, 2026
+
+
+ SHAREHOLDERS HOLDING 5% OR MORE OF THE VOTING SHARES/INTRESTS IN THE COMPANY
+
+ Number of % of
+ Names
+ Shares Held Shareholding
+
+ ASIF ALI 3,069,010 28.56
+ MUHAMAD HANIF SHAIKH 2,976,856 27.71
+ KASHIF MUMTAZ 2,976,856 27.71
+
+
+
+
+Annual Report 2026 / 99

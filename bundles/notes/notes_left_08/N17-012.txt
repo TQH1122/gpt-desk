@@ -1,0 +1,827 @@
+Label: N17-012
+Company: Ahmad Hassan Textile Mills Limited
+Report year (YEAR): 2026
+
+Ahmad Hassan Textile Mills Limited
+
+
+CONTENTS
+
+VISION STATEMENT 3
+
+COMPANY PROFILE 4
+
+NOTICE OF ANNUAL GENERAL MEETING 5
+
+CHAIRMAN'S REVIEW 7
+
+DIRECTOR’S REPORT 8
+
+DIRECTOR’S REPORT (URDU) 12
+
+FIVE YEARS GROWTH AT GLANCE 16
+
+CODE OF CORPORATE GOVERNANCE
+- REVIEW REPORT 17
+- STATEMENT OF COMPLIANCE 18
+
+INDEPENDENT AUDITOR’S REPORT 21
+
+STATEMENT OF FINANCIAL POSITION 26
+
+STATEMENT OF PROFIT OR LOSS 27
+
+STATEMENT OF COMPREHENSIVE INCOME 28
+
+STATEMENT OF CHANGES IN EQUITY 29
+
+STATEMENT OF CASH FLOW 30
+
+NOTES TO THE FINANCIAL STATEMENTS 31
+
+PATTERN OF SHAREHOLDING 64
+
+CATEGORIES DETAIL 66
+
+GENDER PAY GAP 67
+
+JAMA PONJI 68
+
+FORM OF PROXY 69
+
+ELECTRONIC MANDATE FORM 70
+
+
+
+
+ 2
+----
+Ahmad Hassan Textile Mills Limited
+
+
+VISION
+
+ To be a world class and leading organization continuously providing high quality textile
+ products.
+
+MISSION
+
+ To be a model diversified textile organization exceeding expectations of all takeholders. We
+ will achieve this by utilizing best blend of state-of-the-art technologies, excellent business
+ processes, high performing people, and synergetic organizational culture.
+
+CORE VALUES
+
+ Our success will not be a matter of chance but of commitment to the following enduring
+ beliefs and values that are engrained in the way we think and take actions to pursue a
+ climate of excellence:
+
+ Integrity & Ethics: Integrity, honesty and high ethical, legal & safe standards are corner
+ stones of our business practices.
+
+ Quality: We pursue quality as a way of life. It is an attitude that affects everything we do for
+ relentless pursuit of excellence. Our aim is to achieve and sustain good reputation in both
+ domestic and international market by manufacturing quality fabric with organized training
+ and implementation of quality system as per our valued customers needs to ensure the
+ achievement of our aim.
+
+ Social Responsibility: We believe in respect for the community and preserving the
+ environment for our future generations and keeping National interests paramount in all our
+ action.
+
+ Learning & Innovations: We embrace lifelong learning and innovation as an essential
+ catalyst for our future success. We believe in continuous improvement and to seize
+ opportunities inherent in change to shape the future.
+
+ Team Work: We believe that competent and satisfied people are the company's heart,
+ muscle and soul. We savors flashes of genius in organization's life by reinforcing attitude of
+ teamwork and knowledge sharing based on mutual respect, trust and openness.
+
+ Empowerment : We flourish under and ecosystem of shared understanding founded on
+ the concept of empowerment, accountability and open communication in all directions.
+
+STRATEGIC PLAN
+
+ To achieve the above objectives, the Company has made strategic plans to enhance and
+ upgrade its installed capacity to maintain and expand its market. Further plans are to excel
+ in social responsibilities by implementing related projects and community developments.
+
+
+
+
+ 3
+----
+Five Years Growth at Glance (2022-2026)
+Particulars 2022 2023 2024 2025 2026
+OPERATIONAL PERFORMANCE:
+Weaving
+
+Number of Looms Installed 171 171 171 171 171
+Number of Looms Worked 159 159 159 159 159
+Installed Capacity after conversion into 60
+
+picks Sq. Meter (000) 59,824 59,824 59,824 59,824 59,824
+Actual Production after conversion into 60
+
+picks Sq. Meter (000) 43,172 35,106 33,644 46,387 44,647
+PROFIT AND LOSS:
+
+Net Sales Rs. (000) 5,545,460 4,327,095 5,626,432 5,419,332
+Cost of Sales Rs. (000) 5,207,001 3,957,515 5,196,675 5,044,284
+Gross Proﬁt Rs. (000) 338,459 369,580 306,630 429,757 375,048
+Operating ProﬁtRs. (000) 256,703 246,887 233,728 319,613 266,181
+Proﬁt /(loss) before Tax Rs. (000) 206,009 160,194 55,671 149,191 155,755
+Proﬁt /(loss) after Tax Rs. (000) 201,322 92,918 40,661 94,198 85,670
+BALANCE SHEET:
+
+Share Capital and
+
+Reserves Rs. (000)
+
+Shareholders Equity Rs. (000) 1,725,933 1,799,790 2,393,408 2,465,572
+Property Plant &
+
+Equipment Rs. (000) 1,691,678 1,636,465 2,377,006 2,334,550
+CurrentAssets Rs. (000) 1,851,899 1,694,766 2,049,693 2,250,043
+Current Liabilities Rs.(000) 1,457,429 1,199,104 1,472,187 1,616,594
+Long Term Liabilities Rs. (000) 309,426 281,684 299,437 590,992 516,166
+INVESTOR INFORMATION:
+
+Per Share (Rs.)
+
+Dividend announced (Rs per share) 2.25 0.75 0 1.50 0.75
+Earning/(Loss) Per Share 23.76 10.97 4.80 11.12 10.11
+FINANCIAL RATIOS:
+
+Gross Proﬁt Ratio (%) 6.10 8.54 6.04 7.64 6.92
+Net Proﬁt Ratio (%) 3.63 2.15 0.80 1.67 1.58
+Inventory Turnover (times) 4.66 2.80 4.02 4.72 4.14
+Fixed Assets Turnover (times) 3.28 2.64 2.98 2.37 2.32
+Total Assets Turnover (times) 1.75 1.29 3.04 2.54 2.36
+Return on Capital Employed (%) 0.10 0.56 0.14 0.16 0.22
+Debt to Equity Ratio (%) 1.06 0.86 1.13 0.26 0.33
+Current Ratio (%) 1.27 1.41 1.28 1.39 1.39
+Interest Coverage Ratio (times) 5.06 2.85 1.77 1.92 2.49
+----
+Ahmad Hassan Textile Mills Limited
+
+STATEMENT OF FINANCIAL POSITION 2026 2025
+AS AT JUNE 30, 2026 Rupees Rupees
+
+ ASSETS
+ Non Current Assets
+ Property, plant and equipment 5 2,334,550,112 2,377,006,297
+ Long term loans 6 - 15,448,012
+ Long term deposits 7 13,739,322 13,739,322
+
+ 2,348,289,434 2,406,193,631
+ Current Assets
+ Stores and spares 8 63,915,073 51,040,507
+ Stock in trade 9 1,309,194,735 1,124,897,157
+ Trade debts 10 382,883,953 442,847,252
+ Loans and advances 11 14,146,057 10,936,121
+ Advance tax 12 76,850,588 77,630,020
+ Due from Government 13 289,203,418 303,155,760
+ Short term investments 14 70,056 16,249,998
+ Other receivables 15 18,721,283 400,115
+ Cash and bank balances 16 95,057,845 22,535,912
+ 2,250,043,008 2,049,692,842
+
+ Total Assets 4,598,332,442 4,455,886,473
+
+ EQUITY AND LIABILITIES
+ Share Capital and Reserves
+ Authorized share capital:
+ 20,000,000 (2025: 20,000,000) ordinary shares of Rs. 10 each 20,000,000 20,000,000
+
+ Issued, subscribed and paid up capital 17 84,715,354 84,715,354
+ Share premium 18 32,746,284 32,746,284
+ Surplus on revaluation of property, plant
+ and equipment - net of deferred tax 19 844,327,029 884,620,129
+ Unappropriated proﬁt 1,441,283,086 1,328,126,155
+ Subordinated loans 20 62,500,000 62,500,000
+
+ Shareholders' Equity 2,465,571,753 2,392,707,922
+ Non Current Liabilities
+ Long term ﬁnancing 21 158,054,633 208,019,971
+ Lease liabilities 22 1,742,737 12,161,063
+ Deferred taxation 23 348,094,973 348,135,235
+ Staff retirement beneﬁts - gratuity 24 8,273,881 22,675,386
+ 516,166,224 590,991,655
+ Current Liabilities
+ Trade and other payables 25 835,528,687 940,300,474
+ Short term borrowings 26 524,300,480 282,222,750
+ Current portion of non-current liabilities 27 139,355,590 129,667,482
+ Accrued mark up 28 18,897,240 18,446,832
+ Gas infrastructure development cess 29 25,928,021 25,928,021
+ Unclaimed dividend 4,299,092 4,110,591
+ Provision for taxation 30 68,285,355 71,510,746
+ 1,616,594,465 1,472,186,896
+
+ Contingencies and Commitments 31 - -
+
+ 4,598,332,442 4,455,886,473
+
+ The annexed notes from 1 to 54 form an integral part of these ﬁnancial statements.
+
+ Sd/- Sd/- Sd/-
+ Chief Executive Director Chief Financial Officer
+ 26
+----
+Ahmad Hassan Textile Mills Limited
+
+Note 17
+Issued, Subscribed and Paid Up Capital
+
+ 2026 2025 2026 2025
+ Number of shares Rupees Rupees
+
+ 8,471,535 8,471,535 Ordinary shares of Rs. 10 each fully paid in cash 84,715,354 84,715,354
+
+17.1 No shares were cancelled or further issued during the year (2025: Nil).
+
+17.2 Shares held by related parties are as follows:
+
+ 2026 2025 2026 2025
+ (Percentage) (Percentage) (Number of Shares)
+
+ Directors 57.06% 57.06% 4,833,875 4,833,875
+
+17.3 There are no agreements with shareholders for any speciﬁc voting rights, board selection, rights of ﬁrst refusal and block voting etc.
+
+
+17.4 All ordinary shares rank equally with regard to residual assets of the Company. Ordinary shareholders are entitled to receive all
+ distributions including dividends and other entitlements in the form of bonus and right shares as and when declared by the Company.
+ Voting and other rights are in proportion to the shareholding.
+
+Note 18
+Share Premium
+ 2026 2025
+ Rupees Rupees
+
+This includes share premium received during the previous years as detailed below:
+Rs. 4 per share on 2,989,920 ordinary shares of Rs. 10 each issued during the year 2001 11,959,680 11,959,680
+Rs. 10 per share on 1,138,992 ordinary shares of Rs. 10 each issued during the year 2004 11,389,920 11,389,920
+Rs. 5 per share on 1,879,336 ordinary shares of Rs. 10 each issued during the year 2007 9,396,684 9,396,684
+ 32,746,284 32,746,284
+
+18.1 The Company has one class of ordinary shares which carry no right to ﬁxed income. The shareholders are entitled to receive dividends
+ as declared from time to time and are entitled to one vote per share at meetings of the Company. All shares rank equally with regard to
+ the Company's residual assets.
+
+Note 19
+Surplus on Revaluation of Property, Plant and Equipment
+ 2026 2025
+ Rupees Rupees
+Opening balance 1,213,775,029 567,331,692
+Addition during the year - 682,138,079
+On account of incremental depreciation
+ charged during the year (40,293,100) (25,343,267)
+Related deferred tax liability (16,457,745) (10,351,475)
+ (56,750,845) (35,694,742)
+As at June 30, 1,157,024,184 1,213,775,029
+
+Less: Related deferred tax liability
+Opening balance 329,154,900 59,280,848
+Addition during the year - 196,329,022
+Deferred tax liability on incremental depreciation (16,457,745) (10,351,475)
+Deferred tax due to rate change - 83,896,505
+ 312,697,155 329,154,900
+ 844,327,029 884,620,129
+
+19.1 Latest revaluation of property, plant and equipment was carried out as on February 17, 2025 by an independent valuer that resulted in
+ revaluation surplus of Rs. 485.809 million. The following basis were used for revaluation of property, plant and equipment:
+
+
+ Freehold land Market Value
+ Factory building Market Value / Depreciated Value
+ Residential building Market Value / Depreciated Value
+ Plant and machinery Market Value / Depreciated Value
+
+19.2 The surplus on revaluation of property, plant and equipment is not available for distribution to shareholders in accordance with Section
+ 241 of the Companies Act, 2017.
+
+19.3 Incremental depreciation charged on revaluedproperty, plant and equipment shall be transferred to retained earnings to record realization
+ of surplus to the extent of incremental depreciation. Incremental depreciation represents the difference between actual depreciation
+ based on revalued carrying amount of the asset and equivalent depreciation based on the original carrying amount of the asset.
+
+
+ 45
+----
+Ahmad Hassan Textile Mills Limited
+Note 26, Short Term Borrowing - Continued …
+
+26.3 Finance against packing credit facility available from a commercial bank under mark-up arrangement aggregates to Rs. 50 million (2025:
+ Rs. 50 million). The facility, during the current ﬁnancial year, carried mark-up at rates ranging from 12.03% to 21.83% (2025: 20.85% to
+ 22.53%) per annum, effectively. The facility is secured against lien over export bills drawn under letters of credit and export contracts,
+ including DP/DA arrangements, together with joint pari passu charge of Rs. 134 million over all present and future current assets of the
+ Company, inclusive of 25% margin, registered with SECP. The facility shall expire latest by March 31, 2027.
+
+
+26.4 Finance against import of merchandise facilities available from various commercial banks under mark-up arrangements aggregate to Rs.
+ 150 million (2025: Rs. 150 million). These ﬁnance facilities, during the current ﬁnancial year, carried mark-up at rates ranging from
+ 12.03% to 21.83% (2025: 20.85% to 22.53%) per annum, effectively. The aggregate ﬁnance facilities are secured against pledge of
+ imported stock, including yarn, lying in open and/or inside godowns at the Company's mill premises under the control of banks' approved
+ muccadams and an exclusive charge in favourof the bank, where applicable. These facilities shall be expiring on various dates, latest by
+ August 31, 2029
+
+Note 27
+Current Portion of Non-Current Liabilities
+ 2026 2025
+ Rupees Rupees
+
+Long term ﬁnancing 129,698,666 121,897,804
+Lease liabilities 9,656,924 7,769,678
+ 139,355,590 129,667,482
+
+Note 28
+Accrued Markup
+ 2026 2025
+ Rupees Rupees
+
+- Long term ﬁnancing 5,215,070 8,660,987
+- Short term borrowings 13,682,170 9,785,845
+ 18,897,240 18,446,832
+
+Note 29
+Gas Infrastructure Development Cess
+
+
+On August 13, 2020, the Supreme Court of Pakistan (SCP) through its order declared GIDC Act an intra vires to the constitution and directed all
+the industrial and commercial entities to pay the Cess that have become due up to July 31, 2020. However, as a concession, the same was
+allowed to be recovered in twenty four equal monthly instalments started from September 01, 2020. The Company has recognized a liability for
+GIDC on the amounts billed in accordance with applicable legal interpretations and accounting guidance. The matter is currently under litigation,
+and a stay has been granted
+
+Note 30
+Provision for Taxation
+ 2026 2025
+ Rupees Rupees
+
+Opening balance 71,510,746 62,831,865
+Add: provision made during the year
+- Current tax / Levy 67,656,022 70,881,413
+- Prior year adjustments 2,429,541 4,904
+Tax expense for the year 70,085,563 70,886,317
+Less: payments / adjustments made during the year (73,310,954) (62,207,436)
+ 68,285,355 71,510,746
+
+30.1 Income tax assessments of the Company have been ﬁnalized by the Income Tax Department or deemed to be assessed under section
+ 120 of the Income Tax Ordinance, 2001 (the Ordinance) upto tax year 2025.
+
+Note 31
+Contingencies and Commitments
+
+31.1 Contingencies
+
+ (i) In 2018, the Deputy Commissioner (DC) Punjab Revenue Authority issued a notice to the Company to explain the short deduction and
+ deposit of Sales Tax on Services for the period from March 2015 to June 2016. The notice concerned an impugned amount of Rs. 25.427
+ million. The Company explained the matter to the DC contesting that the notice was based on assumptions only. The DC did not accept
+ the arguments of the Company. The Company in 2018 challenged the notice in Lahore High Court which provided interim relief by
+ suspending the notice of PRA. The Company expects that the impugned notice shall be withdrawn and hence has not accounted for any
+ liability in these ﬁnancial statements in this regard. As at June 30, 2026, the case is pending before the Lahore High Court.
+
+
+ 51
+----
+Ahmad Hassan Textile Mills Limited
+
+Note 42
+Earnings per Share 2026 2025
+
+Proﬁt after taxation attributable to ordinary Rupees 85,669,707 94,197,757
+shareholders
+
+Weighted average number of ordinary shares outstanding
+ during the year Numbers 8,471,535 8,471,535
+
+Earnings per share Rupees 10.11 11.12
+ 42.1 Diluted Earnings per Share
+ There is no dilution effect on the earnings per share of the Company as the Company does not have any convertible instruments in issue
+ as at the reporting date (2025: Nil) which would have any effect on the earnings per share if the option to convert is exercised.
+Note 43
+Balances and Transactions with Related Parties
+Related parties comprise directors and key management personnel. The Company in the normal course of business carries out transactions
+with various related parties. The Company enters into transactions with related parties on the basis of mutually agreed terms. Signiﬁcant
+balances and transactions with related parties are as follows:
+Transactions during the year
+
+ Basis of Aggregate 2026 2025
+Related party Nature of Transaction
+ Relationship Shareholding Rupees Rupees
+
+Muhammad Haris Director 30.37% Remuneration Expense 5,550,000 4,950,000
+Mian Muhammad Javed Director 6.15% Remuneration Expense 5,325,000 4,950,000
+Muhammad Haris Director 30.37% Remuneration Paid (5,500,000) (4,950,000)
+Mian Muhammad Javed Director 6.15% Remuneration Paid (5,300,000) 4,950,000
+
+Balances Outstanding for the Year Ended
+
+Muhammad Haris Director 30.37% Remuneration 475,000 425,000
+Mian Muhammad Javed Director 6.15% Remuneration 450,000 425,000
+Muhammad Haris Director 30.37% Subordinated Loan 35,000,000 35,000,000
+Mian Muhammad Javed Director 6.15% Subordinated Loan 27,500,000 27,500,000
+
+Note 44
+Chief Executive's Ofﬁcer, Directors' and Executives' Remuneration
+Aggregate amounts charged in the ﬁnancial statements for the year as remuneration and beneﬁts to the Chief Executive Ofﬁcer, Directors and
+Executives of the Company are as follows:
+ 2026 2025
+
+ Chief Executive Chief Executive
+ Director Executives Director Executives
+ Ofﬁcer Ofﬁcer
+
+ Rupees Rupees Rupees Rupees Rupees Rupees
+
+Managerial remuneration 5,550,000 5,325,000 6,760,000 4,950,000 4,950,000 6,360,000
+Other beneﬁts 488,000 - - 705,000
+ 5,550,000 5,325,000 7,248,000 4,950,000 4,950,000 7,065,000
+
+Number of persons 1 1 4 1 1 3
+
+ 44.1 In addition to above, the Chief Executive Ofﬁcer, Directors, and Executives are provided with free use of the Company maintained
+ vehicles in accordance with the Company's policy.
+
+ 44.2 An Executive is deﬁned as an employee, other than the Chief Executive Ofﬁcer and Directors, whose basic salary exceeds Rs. 1.2
+ million in a ﬁnancial year.
+
+Note 45
+Plant Capacity and Production 2026 2025
+ UOM
+The production during the year is as follows:
+
+Fabric
+Number of looms installed 171 171
+Number of looms worked 159 159
+Installed capacity after
+conversion into 60 picks Sq Mtrs. 59,824,309 59,824,309
+Actual production of fabric after
+conversion into 60 picks Sq Mtrs. 44,646,616 46,386,677
+
+ 45.1 Reasons attributable to under utilization of optimal production capacity are mainly due to various factors such as maintenance of
+ machinery, power shutdown, demand etc.
+
+ 45.2 It is difﬁcult to describe precisely the production capacity in Weaving Mills since it ﬂuctuates widely depending on various factors such
+ as quality and count of yarn and the width and construction of fabric woven etc. It also varies according to the pattern of production
+ adopted in a particular year. Under utilization of capacities is due to various factors including availability of raw material and stoppages
+ due to repair and maintenance.
+
+
+ 56
+----
+Ahmad Hassan Textile Mills Limited
+
+Note 46
+Credit Facilities Available to the Company - Short Term Borrowings
+
+
+ 2026 2025
+ Available Limit Utilised Credit Unavailed Credit Available Limit Utilised Credit Unavailed credit
+ ---------- Rupees in million ---------
+Funded facilities
+Conventional mode of ﬁnance 1,200 524 676 1,125 282 843
+Unfunded facilities
+Letters of credits 350 243 107 265 256 9
+Letters of guarantees 103 92 11 103 94 9
+ 1,653 859 794 1,493 632 861
+Note 47
+Financial Risk Management
+47.1 Financial risk factors
+ The Company's activities expose it to a variety of ﬁnancial risks: market risk (including currency risk and interest rate risk), credit risk and
+ liquidity risk. The Company's overall risk management policies focus on the unpredictability of ﬁnancial markets and seek to minimize
+ potential adverse effects on the Company's ﬁnancial performance.
+
+ Risk management is carried out by the Board of Directors (the Board). The Company's ﬁnance department evaluates ﬁnancial risks based
+ on principles for overall risk management, as well as policies covering speciﬁc areas such as foreign exchange risk, interest rate risk,
+ credit risk and investment of excess liquidity providedby the board of directors. Risk management is actively reviewedto reﬂect changes
+ in market conditions
+ (a) Market risk
+ Market risk is the risk that the fair value of future cash ﬂows of a ﬁnancial instrument will ﬂuctuate because of changes in foreign currency,
+ interest rate, commodity price and equity price that will effect the Company's income or the value of its holdings of ﬁnancial instruments.
+ (i) Currency risk
+ Currency risk is the risk that the fair value or future cash ﬂows of a ﬁnancial instrument will ﬂuctuate because of changes in foreign
+ exchange rates. Currency risk arises mainly from future commercial transactions or receivables and payables that exist due to
+ transactions in foreign currencies.
+ The Company is exposed to foreign currency risk on import of plant & machinery, raw materials, stores & spares and export of goods
+ mainly denominated in U.S Dollars (US $), Euro (€) and Japanese Yen (JPY) . Currently, the Company's foreign exchange risk exposure
+ is restricted to the amounts receivable from / payable to foreign entities. As at the reporting date, the Company's exposure to currency
+ risk was as follows:
+ 2026
+ Rupees USD Euro JPY
+ On balance sheet:
+ Bills payable (25,728,000) - - -
+
+ Off balance sheet:
+ Outstanding commitments
+ against letters of credit 243,183,100 - - 141,965,636
+ 217,455,100 - - 141,965,636
+
+ 2025
+ Rupees USD Euro JPY
+ On balance sheet:
+ Foreign debtors 99,743,148 230,292 103,398 -
+ Bills payable (17,200,368) (60,616) - -
+
+ 82,542,780 169,676 103,398 -
+ Off balance sheet:
+ Outstanding commitments
+ against letters of guarantee 94,492,000 212,926 - -
+ Outstanding commitments
+ against letters of credit 256,000,000 902,171 - -
+
+ 177,034,780 382,602 103,398 -
+
+ 57
+----
+Ahmad Hassan Textile Mills Limited
+
+(b) Credit risk
+
+Credit risk represents the risk that one party to a ﬁnancial instrument will cause a ﬁnancial loss for the other party by failing to discharge
+an obligation.
+
+Credit risk of the Company arises from trade debts, trade deposits, other receivables, short term investments and bank balances. The
+management assesses the credit quality of the customers, taking into account their ﬁnancial position, past experience and other factors.
+The utilization of credit limits is regularly monitored. For banks and ﬁnancial institutions, only independently rated parties with a strong
+credit rating are accepted.
+
+Exposure to credit risk
+
+The Company exposure to credit risk is equal to the carrying amount of the ﬁnancial assets. The maximum exposure to credit risk as at
+the reporting date:
+
+ 2026 2025
+ Note Rupees in thousand
+
+Trade debts 10 382,884 442,847
+Long term loans 6 - 15,448
+Long term deposits 7 13,739 13,739
+Other receivables 15 8,141 114
+Short term investments 14 70 16,250
+Bank balances 16 94,672 22,200
+Loans and advances 11 1,308 10,936
+
+The aging of trade debts as at the reporting date is as follows:
+
+Not past due 368,353 430,000
+Past due less than 3 months 14,195 -
+Past due less than 6 months 294 -
+past due more than 6 months 42 12,847
+ 382,884 442,847
+
+The Company's exposure relating to credit risk relating to trade debt is disclosed in relevant notes to the ﬁnancial statement. There are no
+signiﬁcant trade debts that are past due as at the reporting date.
+
+Customer credit risk is managed by each business unit subject to the Company’s established policies, procedures and control relating to
+customer credit risk management. Credit quality of a customer is assessed based on an extensive credit rating scorecard and individual
+credit limits are deﬁned in accordance with this assessment. The Company believes that it is not exposed to major concentration of credit
+risk as its exposure is spread over a large number of counter parties.
+
+The Company evaluates the concentration of risk with respect to trade receivables as low, as its customers are operated in largely
+independent markets. The credit risk on liquid funds is limited because the counter parties are either banks (with reasonably high credit
+ratings) and trade receivables for which the exposure is spread over a large number of counter parties.
+
+The credit quality of ﬁnancial assets that are neither past due nor impaired can be assessed by reference to external credit ratings (if
+available) or to historical information about counterparty default rate:
+
+ Credit Rating Rating
+ 2026 2025
+ Short term Long term Agency
+ Rupees in thousand
+
+The Bank of Punjab AAA A1+ PACRA 13 13
+Askari Bank Limited AAA A1+ PACRA 10 -
+Bank Al Habib Limited A1+ AAA PACRA 15,043 17,491
+Bank Islami Pakistan Limited AA- A1 PACRA 20,008 80
+Bank Alfalah Limited AAA A1+ PACRA 3,369 35
+MCB Bank Limited AAA A1+ PACRA 5 5
+Soneri Bank Limited AA A1+ PACRA 11 11
+Dubai Islamic Bank Pakistan Limited AA A1+ VIS 3 1
+Faysal Bank Limited AA+ A1+ PACRA 34,214 11
+Habib Bank Limited AA+ - VIS 14,724 5
+Habib Metropolitan Bank Limited AAA A1+ PACRA 9 9
+Meezan Bank Limited AAA A1+ VIS 7,257 4,526
+United Bank Limited AAA A1+ VIS 1 4
+National Bank of Pakistan A1+ AAA PACRA 5 8
+ 94,672 22,199
+
+Due to the Company's long standing business relationships with these counterparties and after giving due consideration to their strong
+ﬁnancial standing, the management does not expect non-performance by these counter parties on their obligations to the Company.
+Accordingly, the credit risk is minimal.
+
+
+ 49
+----
+Ahmad Hassan Textile Mills Limited
+
+Note 49
+Capital Risk Management
+While managing capital, the objectives of the Company are to ensure that it continues to meet the going concern assumption, enhances
+shareholders' wealth and meets stakeholders' expectations. The Company ensures its sustainable growth viz. maintaining optimal capital
+structure, keeping its ﬁnance cost low, exercising the option of issuing right shares or repurchasing shares, if possible, selling surplus property,
+plant and equipment without affecting the optimal production and operating level and regulating its dividend payout thus maintaining smooth
+capital management.
+In line with others in the industry, the Company monitors capital on the basis of the gearing ratio. This ratio is calculated as net debt divided by
+total capital employed. Net debt is calculated as total borrowings less cash and cash equivalents. Total capital employed is calculated as
+equity as shown in the statement of ﬁnancial position plus net debt.
+ 2026 2025
+As at the reporting date, the gearing ratio of the Company was as under: Note Rupees in thousand
+
+Total borrowings 21, 27 & 26 812,054 612,141
+Cash and bank balances 16 (95,058) (22,536)
+Net debt 716,996 589,605
+Equity 2,465,572 2,392,708
+Total capital employed 3,182,568 2,982,313
+
+Gearing Ratio 22.53% 19.77%
+
+Note 50
+Operating Segments
+
+The ﬁnancial information has been prepared on the basis of a single reportable segment.
+
+50.1 The Company's revenue from external customers by geographical location is given as under:
+ 2026 2025
+ Percentage
+ Pakistan 96.23% 92%
+ Italy 2.00% 1.75%
+ Switzerland 0.08% 0%
+ USA 0.31% 1.98%
+ Portugal 0.38% 4.27%
+ China 1.00% 0%
+
+ 100% 100%
+
+50.2 There is no individual customer to whom sales are more than 10% of total revenue (2025: Nil)
+
+50.3 All non-current assets of the Company as at June 30, 2026 are located in Pakistan.
+
+Note 51
+Shariah Disclosures under Clause VII of Part I of Schedule IV of the Companies Act, 2017
+ 2026 2025
+ Note Rupees in thousand
+
+Financing obtain as per Islamic mode;
+ - Diminishing musharakah ﬁnancing - -
+ - Proﬁt Payable - -
+ - Short term borrowings 26 50,000 -
+ - Current portion of diminishing musharakah ﬁnancing - -
+Interest or mark-up accrued on any conventional loan or advance; 17,807 18,447
+Long-term and short-term Shariah compliant investments; - -
+Shariah-compliant bank deposits, bank balances, and TDRs; 16.1 61,482 4,619
+Revenue earned from a Shariah-Compliant business segment; - -
+Break-up of late payments or liquidated damages; - -
+Gain or loss or dividend earned on Shariah compliant investments or
+ share of proﬁt from Shariah-compliant associates; - -
+
+ 62
+----
+Ahmad Hassan Textile Mills Limited
+
+
+Pattern of Shareholding
+As on 30 Jun 2026
+
+ Number of Shareholdings To Total Number of Percentage
+ ShareHolde From Share Held of Total
+
+ 219 1 - 100 8,460 0.10
+ 406 101 - 500 183,200 2.16
+ 77 501 - 1000 50,021 0.59
+ 35 1001 - 5000 67,929 0.80
+ 2 5001 - 10000 11,040 0.13
+ 1 10001 - 15000 11,500 0.14
+ 1 60001 - 65000 64,000 0.76
+ 1 65001 - 70000 70,000 0.83
+ 2 80001 - 85000 164,339 1.94
+ 1 95001 - 100000 99,000 1.17
+ 1 205001 - 210000 210,000 2.48
+ 1 350001 - 355000 350,565 4.14
+ 1 365001 - 370000 368,000 4.34
+ 1 405001 - 410000 408,996 4.83
+ 1 500001 - 505000 501,739 5.92
+ 1 505001 - 510000 509,000 6.01
+ 1 520001 - 525000 521,400 6.15
+ 1 580001 - 585000 582,277 6.87
+ 1 800001 - 805000 804,540 9.50
+ 1 910001 - 915000 913,009 10.78
+ 1 2570001 - 2575000 2,572,520 30.37
+
+ 756 8,471,535 100.00
+
+
+
+
+ 64
+----
+Ahmad Hassan Textile Mills Limited
+
+
+Categories of Shareholders
+ As At 30-Jun-2026
+
+
+Code Category No Of Share Shares Held Per% of
+
+
+1 Directors/Sponsors 6 4,833,875 57.0602
+
+
+2 Financial Institutions 3 5,013 0.0592
+
+
+5 Joint Stock Companies 6 1,308 0.0154
+
+
+10 Individual 737 2,631,604 31.0641
+
+
+11 NIT & ICP 1 200 0.0024
+
+
+14 Mutual Fund 1 913,009 10.7774
+
+
+15 Pension Fund 1 83,593 0.9868
+
+
+17 Benevolent Fund 1 2,933 0.0346
+
+
+ Grand Total: 756 8,471,535 100.0000
+
+
+
+
+ 65
+----
+Ahmad Hassan Textile Mills Limited
+
+
+Categories of Shareholders as per Code of Corporate Governance
+ As At 30-Jun-2026
+
+ Shareholders Category Shares Held Percentage
+
+
+Directors, Chief Executive and their spouse(s) and minor children
+
+MIAN MUHAMMAD JAVED 521,400 6.1547
+MRS. SALMA JAVED 804,540 9.4970
+MR. MUHAMMAD HARIS 2,572,520 30.3666
+MR. NAZIR AHMAD KHAN 2,573 0.0304
+MR. HASEEB HARIS MUGHAL 582,277 6.8733
+MRS. BUSRA ALI 350,565 4.1382
+
+
+Associated Companies, undertaking and related Parties
+
+
+
+
+Benevolent Fund
+
+TRUSTEE NATIONAL BANK OF PAKISTAN EMP BENEVOLENT FUND TRUST 2,933 0.0346
+
+Financial Institutions
+
+NATIONAL BANK OF PAKISTAN 500 0.0059
+NATIONAL BANK OF PAKISTAN 4,000 0.0472
+NATIONAL BANK OF PAKISTAN 513 0.0061
+
+Joint Stock Companies
+
+ADAM LUBRICATS LIMITED. 500 0.0059
+PRUDENTIAL SECURITIES LIMITED 50 0.0006
+MAPLE LEAF CAPITAL LIMITED 1 0.0000
+CONTINENTAL CAPITAL MANAGEMENT (PVT) LTD 50 0.0006
+CAPITAL VISION SECURITIES PVT LIMITED 75 0.0009
+S.Z. SECURITIES (PRIVATE) LIMITED 632 0.0075
+
+
+NIT & ICP
+
+INVESTMENT CORP. OF PAKISTAN 200 0.0024
+CDC - TRUSTEE NATIONAL INVESTMET (UNIT) TRUST 913,009 10.7774
+
+
+Pension Fund
+
+TRUSTEE NATIONAL BANK OF PAKISTAN EMPLOYEES PENSION FUND 83,593 0.9868
+
+General Public
+
+Local 2,631,604 31.0641
+Foreign
+
+ 8,471,535 100
+
+Shareholders holding 10% or above
+
+MUHAMMAD HARIS 2,572,520 30.3666
+CDC - TRUSTEE NATIONAL INVESTMET (UNIT) TRUST 913,009 10.7774
+
+
+
+ 66

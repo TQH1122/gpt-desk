@@ -1,0 +1,664 @@
+Label: N33-024
+Company: Saif Power Limited
+Report year (YEAR): 2025
+
+Operational Analysis
+Comparison of Plant Operation For Year 2025 & 2024
+
+ Parameters Units 2025 2024
+
+ Plant Operation Hours on Gas Fuel Hrs. 1,569 1,165
+
+ Plant Operation Hours on HSD Fuel Hrs. - -
+
+ Utilization Factor % 12 9
+
+ Load Factor % 12 9
+
+ Complex Reliability Factor % 100 100
+
+ Complex Start up Reliability Factor % 100 100
+
+ Generation on HSD MWH - -
+
+ Generation on Gas MWH 195,407 147,542
+
+ Net Generation MWH 195,407 147,542
+
+ Period Hours Hrs. 8,760 8,784
+
+ Service Hours Hrs. 1,569 1,165
+
+ Standby Hours Hrs. 6,711 7,139
+
+ Available Hours Hrs. 8,280 8,304
+
+ Planned Outage Hours Hrs. 480 480
+
+ Unplanned Outage Hours Hrs. 21 26
+
+ Total Outage Hours Hrs. 501 506
+
+ Availability Factor % 94 94
+
+
+
+
+SPL 6
+----
+Key Financial and Operating Data of last five years is as follows:
+
+FOR THE YEAR ENDED DECEMBER 2025 2024 2023 2022 2021
+ Restated
+ ------------------------------Rupees in million-------------------------------
+
+ Turnover 9,189 8,061 19,044 22,870 16,394
+
+ Waiver of delay payment under the - 1,360 - - -
+ amendment agreement with GoP
+
+ Allowance for expected credit loss - 252 - - -
+ on financial assets
+
+ Net (loss) / profit (38) (272) 336 1,951 1,959
+
+ Property, Plant and Equipment 9,607 10,213 10,863 11,302 11,711
+
+ Investment in subsidiary - - - - 789
+
+ Net worth 10,411 10,825 12,166 13,867 16,552
+
+ Long term loan to associated 1,322 952 492 - -
+ company – net of expected credit
+ loss
+
+ Running finance facility to 1,459 1,571 - - -
+ associated Company – net of
+ expected credit loss
+
+ Short term borrowing 3,710 7,844 11,669 15,527 7,668
+
+ (Loss) / earnings per share – (in (0.10) (0.70) 0.87 5.05 5.07
+ rupees)
+
+ Dispatch level- (percentages) 11.95% 8.88% 24.61% 34.53% 41.90%
+
+ Capacity Made Available-GWHs 1,783 1,786 1,789 1,786 1,785
+
+DIVIDEND
+The Board has recommended a final dividend of 7.5 % (Rs. 0.75 per share) for the year ended
+December 31, 2025. Total dividend for the year is 17.5% (Rs. 1.75 per share) as compared to 12.5%
+(Rs. 1.25 per share) for previous year. The dividend was paid from the amount of capacity payments
+received from CPPA / GOP.
+CREDIT RATING
+PACRA’s rating for the Company is ‘AA-’ in the long term and ‘A1’ in the short term while the ‘Outlook’
+has been determined as ‘Stable’, which denotes a low expectation of credit risk and indicate adequate
+capacity for timely payment of financial obligations. There has been no change from last year.
+PENDING ISSUES
+(a) In the cases against Sui Northern Gas Pipelines Limited (SNGPL);
+• After issuance of revised RLNG fuel price tariff notifications from Oil and Gas Regulatory Authority
+(“OGRA”) on November 28, 2025 and February 17, 2026, SNGPL charged the Company RLNG
+actualization charges amounting to Rs. 1,575 million (inclusive of sales tax) covering the period
+ Annual Report 2025 11
+----
+REPORT OF THE BOARD OF DIRECTORS TO SHAREHOLDERS
+PATTERN OF SHAREHOLDING
+The statement of pattern of shareholding as on December 31, 2025 is enclosed with the report.
+AUDITORS
+The retiring auditors’ M/s KPMG Taseer Hadi & Co., Chartered Accountants, Islamabad retire and
+being eligible, have offered themselves for re-appointment for next term.
+FUTURE OUTLOOK
+The operating environment for Independent Power Producers (IPPs) remained challenging during the
+year, driven by lower capacity utilization and revisions in contractual arrangements affecting tariff
+structures. In this context, the Company remained focused on ensuring operational excellence through
+high plant reliability and disciplined financial management. Concurrently, targeted cost optimization
+initiatives were implemented to mitigate inflationary pressures. Enhancing cost efficiency will
+continue to be a key strategic priority for management going forward. The Company has successfully
+restructured its fixed costs, reducing them to a level that will further improve future cash flows and
+profitability.
+LOAN TO SAIF TEXTILE MILLS LIMITED (“STML”), an associated Company
+• Long Term Loan
+The Company has provided Long Term Loan facility to STML. Particulars of loan are detailed in note
+13.1.1 of these financial statements.
+During the year, upon request of STML, Board of Directors of the Company recommended the
+restructuring of long-term loan which was duly approved by the shareholders in the Extra Ordinary
+General Meeting held of September 26, 2026. Restructuring terms include the enhancement of long-
+term loan facility by an amount equal to Rs. 400 million, aggregating the long-term loan amount to
+Rs. 1,400 million. They also approved amendments to the existing terms and conditions including
+amendment in frequency of markup repayment from quarterly basis to annual basis effective October
+01, 2025 and extended the grace period for another one and half (1.5) years while maintaining the
+actual maturity of long-term loan.
+• Running Finance Facility
+The Company has also provided short-term running finance facility to STML which is renewable each
+year subject to approval from shareholders of the Company. Particulars of loan are detailed in note
+13.2.1 of these financial statements. Subsequent to the year-end, the Board of Directors in their
+meeting held on March 18, 2026 recommended renewal of this facility for a period of one year (i.e.,
+till April 15, 2027) subject to approval from shareholders in the up-coming Extra Ordinary General
+Meeting scheduled on April 15, 2026.
+In accordance with IFRS 09, during the year ended December 31, 2024, the Company had recognized
+an allowance for expected credit losses on financial assets. This provision reflects our commitment to
+prudent financial management and adherence to international accounting standards. This measure
+ensured that our financial statements accurately represent the potential risks associated with our
+financial assets, thereby maintaining the integrity and reliability of our financial reporting.
+During the year, STML has cleared all markup accrued on long term loan facility and running finance
+facility and the Company is confident that the measures taken by STML new management will
+eventually turn around STML into profitable entity.
+
+
+
+SPL 14
+----
+Pattern of Shareholding
+Saif Power Limited
+As at December 31, 2025
+CATEGORY OF SHAREHOLDER NO OF FOLIO SHARES PERCENTAGE
+
+DIRECTORS, CHIEF EXECUTIVE OFFICER,
+ AND THEIR SPOUSE AND MINOR CHILDREN 13 68,542,059 17.7352
+ASSOCIATED COMPANIES, UNDERTAKINGS
+ AND RELATED PARTIES 13 115,144,516 29.2378
+BANKS, DFI AND NBFI 4 29,802,996 7.7116
+INSURANCE COMPANIES 2 5,439,382 1.4074
+GENERAL PUBLIC (LOCAL) 6,958 79,966,810 20.6915
+GENERAL PUBLIC (FOREIGN) 539 11,222,917 2.9039
+OTHERS 35 76,353,099 19.7565
+TOTAL 7,564 386,471,779 100
+
+DIRECTORS, CHIEF EXECUTIVE OFFICER, AND THEIR SHARES PERCENTAGE
+SPOUSE AND MINOR CHILDREN
+
+Mr. HUMAYUN SAIFULLAH KHAN 21,672,210 5.6077
+Mr. JAVED SAIFULLAH KHAN 17,338,207 4.4863
+Mr. OSMAN SAIFULLAH KHAN 10,523,445 2.7230
+Mr. ASSAD SAIFULLAH KHAN 9,833,520 2.5444
+Mr. ASIF SAIFULLAH KHAN 7,000,313 1.8113
+Mr. KHALID SIDDIQ TIRMIZEY 1 0.0000
+Miss. SAIMA AKBAR KHATTAK 50 0.0000
+Mr. JEHANGIR SAIFULLAH KHAN 2,174,313 0.5625
+
+ 
+ASSOCIATED COMPANIES, UNDERTAKINGS AND RELATED PARTIES
+SAIF HOLDINGS LIMITED 88,909,517 23.0054
+SAIF TEXTILE MILLS LIMITED 100 0.0000
+Mrs. HOOR YOUSAFZAI 314 0.0000
+Mr. ANWAR SAIFULLAH KHAN 51,378 0.0133
+Mr. SALIM SAIFULLAH KHAN 9,340,000 2.4167
+Mr. IQBAL SAIFULLAH KHAN 672,207 0.0197
+Mr. FAISAL SAIFULLAH KHAN 7,000,000 1.8113
+Mr. HAIDER SAIFULLAH KHAN 7,000,000 1.8113
+Miss. SAHAR SAIFULLAH KHAN 2,170,000 0.0056
+Miss. JEHANNAZ SAIFULLAH KHAN 1,000 0.0003
+
+BANKS, DFI AND NBFI
+ALLIED BANK LIMITED 4,214,996 1.0906
+UNITED BANK LIMITED - TRADING PORTFOLIO 10,237,000 2.6488
+MCB BANK LIMITED – TREASURY 15,350,000 3.9718
+Z.A GHAFFAR SECURITIES (PRIVATE) LIMITED 1,000 0.0003
+
+INSURANCE COMPANIES
+UBL INSURERS LIMITED 503,500 0.1303
+ADAMJEE INSURANCE COMPANY LIMITED 4,935,882 1.2772
+ 
+GENERAL PUBLIC 
+GENERAL PUBLIC (LOCAL) 79,996,810 20.6915
+GENERAL PUBLIC (FOREIGN) 11,222,917 2.9039
+ 
+OTHERS (Joint Stock Companies, Charitable Trust, 
+Foreign Companies, various funds etc) 10,330,595 2.6731
+
+SHARE HOLDING MORE THEN TEN PERCENTAGE 
+SAIF HOLDINGS LIMITED 88,909,517 23.0054
+ORASTAR LIMITED 66,022,504 17.0834
+
+
+
+ Annual Report 2025 21
+----
+STATEMENT OF FINANCIAL POSITION
+As at December 31, 2025
+
+ Restated
+ 2025 2024
+ Note Rupees
+Share capital and reserves 
+ Share capital 4 3,864,717,790 3,864,717,790
+ Unappropriated profit - revenue reserve 6,125,956,582 6,661,258,398
+ Maintenance reserve 5 420,317,576 299,363,804
+ Total equity 10,410,991,948 10,825,339,992
+ 
+Liabilities 
+ Lease liabilities 6 28,133,663 62,103,243
+ Subordinated loan 9 643,819,937 -
+ Non-current liabilities 671,953,600 62,103,243
+ 
+ Trade and other payables 7 2,021,198,718 556,235,507
+ Short term borrowings 8 3,710,225,627 7,843,694,690
+ Current portion of subordinated loan 9 265,847,209 1,148,484,429
+ Unclaimed dividend 26,343,883 26,582,714
+ Current portion of lease liabilities 6 32,251,328 28,518,258
+ Current liabilities 6,055,866,765 9,603,515,598
+ 
+Total equity and liabilities 17,138,812,313 20,490,958,833
+ 
+Contingencies and commitments 10
+ 
+Assets 
+ Property, plant and equipment 11 9,606,757,423 10,212,779,928
+ Right of use assets 12 67,697,020 100,268,711
+ Long term loan 13 1,284,316,657 748,983,762
+ Non-current assets 10,958,771,100 11,062,032,401
+ 
+ Running finance facility 13 1,459,238,432 1,571,659,229
+ Current portion of long term loan 13 37,425,278 203,015,115
+ Inventory- high speed diesel 14 399,899,817 399,899,817
+ Trade and other receivables 15 3,450,602,673 7,103,249,234
+ Advances, deposits and prepayments 16 141,635,921 125,338,315
+ Advance income tax 17 61,281,653 22,540,381
+ Short term investments 18 618,497,965 -
+ Bank balances 19 11,459,474 3,224,341
+ Current assets 6,180,041,213 9,428,926,432
+ 
+Total assets 17,138,812,313 20,490,958,833
+ 
+The annexed notes from 1 to 38 form an integral part of these financial statements.
+
+
+
+
+ ----sd---- ----sd---- ----sd----
+ Chief Financial Officer Chief Executive Officer Director
+
+
+
+
+SPL 40
+----
+NOTES TO THE FINANCIAL STATEMENTS
+For the year ended December 31, 2025
+
+ Other
+
+ Pursuant to decisions of the Supreme Court of Pakistan related to discretionary beneficial ownership in an overseas
+ trusts on a prudent basis and in good faith transactions with "Orastar" have been disclosed in note 31 irrespective
+ of the absence of significant influence and the fact that the companies are not associated under the Companies
+ Act, 2017.
+
+2.5 Exemptions from applicability of accounting and reporting requirements
+
+2.5.1 IFRS 9 “Financial Instruments”
+
+ SECP through S.R.O 1177 (I)/2021 dated September 13, 2021 had notified that in respect of companies holding
+ financial assets due from the Government of Pakistan (GoP), the requirements contained in IFRS-9 with respect
+ to application of expected credit loss (ECL) model shall not be applicable till June 30, 2022 provided that such
+ companies shall follow relevant requirements of IAS-39 'Financial Instruments Recognition and measurement' in
+ respect of above referred financial assets during the exemption period. SECP has also clarified to certain companies
+ that financial assets due from GoP include those that are directly due from GoP and that are ultimately due from
+ GoP in consequence of circular debt. IFRS-9 introduces the ECL model, which replaces the incurred loss model
+ of IAS-39 whereby an allowance for doubtful debt was required only in circumstances where a loss event has
+ occurred. By contrast, the ECL model requires the Company to recognize an allowance for doubtful debt on all
+ financial assets measured at amortised cost, irrespective of whether a loss event has occurred. In accordance with
+ the exemption granted by SECP, ECL has not been assessed in respect of financial assets due directly/ ultimately
+ from GoP i.e. trade and other receivables from CPPA-G. Impact of ECL on financial assets not covered under
+ exemption has been included in these financial statements in their respective notes. During the year 2024, SECP
+ through S.R.O 1784(I)/2024, had extended the exemption till 31 December 2025.
+
+ Subsequent to the year end, SECP through S.R.O 25(I)/2026 dated January 06, 2026 has further extended the
+ exemption till December 31, 2026. The Company is in process of assessing the impact of this on the financial
+ statements.
+
+2.5.2 IFRS 16 “Leases”
+
+ Control of the Company’s plant due to purchase of total output by CPPA-G and other arrangement under the Power
+ Purchase Agreement (PPA) was classified as a lease under IFRIC 4 “Determining whether an Arrangement Contains
+ a Lease” which due to exemption available to the Company were not accounted for as a lease in prior years. After
+ applicability of IFRS-16, the Company's arrangement with CPPA-G falls under the definition of a lease as defined
+ in IFRS-16, however, the SECP through S.R.O 986(1)/2019 dated September 02, 2019 has extended the earlier
+ exemption from IFRIC-4 to all companies, which have entered into power purchase arrangements before January
+ 01, 2019. The Company signed its PPA with CPPA-G on April 30, 2007, accordingly, requirement of lease accounting
+ relating to the Company's arrangement with CPPA-G are not applicable to the Company. Had IFRS-16 been applied
+ on transactions with Power Purchaser, impact of financial statements would have been as follows:
+
+ 2025 2024
+ Rupees
+ De-recognition of property, plant and equipment (9,062,033,648) (9,691,310,398)
+ Recognition of lease debtor 2,983,891,270 3,376,573,410
+ De-recognition of trade debts (140,049,574) (519,706,192)
+ Decrease in unappropriated profit at January 01 (6,834,733,251) (2,062,005,655)
+ Increase / (decrease) in profit for the year 616,541,300 505,193,244
+ Increase / (decrease) in profit due to modification of lease - (5,277,920,841)
+ Decrease in unappropriated profit at December 31 (6,218,191,951) (6,834,733,251)
+
+ The estimated significant decrease in unappropriated profit is due to the effect of modification of lease consequent
+ to reduction in the guaranteed capacity for RoE component.
+
+2.5.3 Initial application of standards, amendments or interpretations to existing standards
+
+ The following amendments to existing standards are applicable to the company’s financial statements covering
+ annual periods, beginning on or after the following dates:
+
+ Annual Report 2025 47
+----
+NOTES TO THE FINANCIAL STATEMENTS
+For the year ended December 31, 2025
+
+ The lease liability is measured at amortized cost using the effective interest method. It is remeasured when there
+ is a change in future lease payments.
+
+ Payment associated with short-term and low value leases are recognized on straight line basis and charged to
+ profit or loss from the period.
+
+ The Company exercises judgements when determining the lease term of contract with renewal and termination
+ options. The Company determines the lease term as the non-cancellable term of the lease, together with any
+ periods covered by an option to extend the lease if it is reasonably certain to be exercised, or any periods covered
+ by an option to terminate the lease, if it is reasonably certain not to be exercised. The Company applies judgement
+ in evaluating whether it is reasonably certain whether or not to exercise the option to renew or terminate the
+ lease. That is, it considers all relevant factors that create an economic incentive for it to exercise either the renewal
+ or termination. After the commencement date, the Company reassesses the lease term if there is a significant
+ event or change in circumstances that is within its control and affects its ability to exercise or not to exercise the
+ option to renew or to terminate.
+
+
+ 2025 2024
+4 SHARE CAPITAL Rupees
+
+4.1 Authorised share capital
+
+ 405,000,000 (2024: 405,000,000) ordinary shares of Rs.10 each 4,050,000,000 4,050,000,000
+
+4.2 Issued, subscribed and paid-up capital
+
+ 386,471,779 (2024: 386,471,779) ordinary shares of
+ Rs.10 each fully paid in cash 3,864,717,790 3,864,717,790
+
+4.3 Saif Holdings Limited holds 88,909,517 i.e., 23.01% (December 31, 2024: 88,909,517 i.e., 23.01%) ordinary
+ shares of Rs.10 each at the reporting date. Further, 66,367,746 (December 31, 2024: 51,420,587) and
+ 26,239,312 (December 31, 2024: 57,063,852) ordinary shares of Rs. 10 each are held by directors and
+ related parties respectively. Orastar Limited holds 66,022,504 (December 31, 2024: 66,022,504) ordinary
+ shares of the Company.
+
+4.4 All ordinary shares rank equally with regard to the Company's residual assets. Holders of these shares
+ are entitled to dividends as declared from time to time and are entitled to one vote per share at general
+ meetings of the Company.
+
+5 MAINTENANCE RESERVE
+
+ Overhauls of the complex are at certain intervals based on Factored Fired Hours (operating hours) as per
+ terms and details of the O&M agreement. The amount of such overhauls has been calculated on the basis
+ of operating hours and such amount has been appropriated to Maintenance Reserve through statement
+ of changes in equity. After completion of specified Factored Fired Hours, an overhaul activity is conducted
+ resultantly the amount is transferred from maintenance reserve to retained earnings.
+
+ 2025 2024
+6 LEASE LIABILITIES Rupees
+
+ Lease liabilities 60,384,991 90,621,501
+ Less: current portion (32,251,328) (28,518,258)
+ Non current portion 28,133,663 62,103,243
+
+
+
+
+ Annual Report 2025 59
+----
+NOTES TO THE FINANCIAL STATEMENTS
+For the year ended December 31, 2025
+
+ - For the year ended 31 December 2025 Increase Decrease
+ Discount rate (1% movement) - Rupees 79,235,102 99,373,857
+ Future salary growth (1% movement) - Rupees 99,529,209 78,936,642
+ 
+ - For the year ended 31 December 2024 
+ Discount rate (1% movement) - Rupees 171,021,693 190,144,290
+ Future salary growth (1% movement) - Rupees 190,301,600 170,728,530
+ 
+ 2025 2024
+ Maturity analysis Rupees
+ Within one year 6,323,510 34,666,635
+ Two to five years 41,873,146 124,003,657
+ Six to ten years 50,296,178 48,465,764
+ More than ten years 1,383,673,905 1,530,270,515
+ Weighted average duration - in years 11 years 5 years
+ 
+ The Company manages the risks associated with its defined benefit gratuity plan through an asset–liability
+ matching strategy. The objective of this strategy is to reduce the volatility of the net defined benefit obligation
+ by aligning the characteristics of the plan assets with the nature and timing of the related liabilities.
+
+ In line with this approach, the gratuity fund primarily invests in fixed‑income instruments with maturities and
+ durations that are broadly aligned with the expected timing of future benefit payments as disclosed above. This
+ helps to reduce exposure to changes in interest rates, which is a key driver of movements in the present value
+ of the defined benefit obligation. The investment portfolio also emphasizes high‑quality, low‑risk instruments to
+ preserve capital and ensure liquidity for meeting benefit payments as they fall due. 
+ 
+ 2025 2024
+8 SHORT TERM BORROWINGS Note Rupees
+ 
+ 
+ From banking companies 
+ Working capital facilities - secured 8.1 2,066,951,054 5,162,505,305
+ Short term musharakah facilities - secured 8.2 1,536,891,602 2,369,592,193
+ 3,603,842,656 7,532,097,498
+ Markup accrued on short term borrowings 106,382,971 311,597,192
+ 3,710,225,627 7,843,694,690
+ 
+8.1 The Company has obtained working capital facilities amounting to Rs. 4.7 billion (2024: Rs. 9.16 billion) from
+ several commercial banks for meeting the working capital requirements, expiring on various dates during 2026.
+ Effective markup rates during the year on these facilities range between 11.77% to 14.31% (2024: 15.58% to
+ 23.12%) per annum with no floor or cap and are payable in arrears on quarterly basis. The facilities are secured
+ by way of mortgage charge on fuel stocks inventory and energy payment receivables up to Rs. 13.5 billion (2024:
+ Rs. 27.55 billion) and subordinated / ranking charge on all present and future fixed assets and properties of the
+ Company for an amount of Rs. 1.42 billion (2024: Rs. 1.21 billion). 
+ 
+8.2 The Company has obtained short term Islamic finance facilities from Islamic banks subject to a maximum limit
+ of Rs. 3 billion (2024: Rs. 5.8 billion). Effective variable markup rate during the year on these facilities ranges
+ between 11.67% to 16.69% (2024: 15.46% to 23.24%) per annum and are secured by pari passu / ranking charge
+ on fuel stock and energy purchase price receivables of the Company up to Rs. 7.73 billion (2024: Rs. 8.36 billion)
+ and subordinated / ranking charge on all present and future fixed assets and properties of the Company up to Rs.
+ 0.21 billion (2024: Rs. 0.42 billion).
+ 
+8.3 Letter of guarantee / credit 
+ 
+ Letter of guarantee / stand by letter of credit amounting to Rs.2 billion (2024: Rs. 2 billion) are available to the
+ Company which were fully utilized at the year end (2024: Rs. 2 billion). These facilities are secured against the
+ ranking charge over all present and future fixed assets amounting to Rs. 2.6 billion (2024: Rs. 2.85 billion). The
+ said guarantee is being issued in favour of Sui Northern Gas Pipeline Limited (SNGPL), a related party.
+
+
+
+ Annual Report 2025 63
+----
+NOTES TO THE FINANCIAL STATEMENTS
+For the year ended December 31, 2025
+
+ 2025 2024
+9 SUBORDINATED LOAN Note Rupees
+
+ Unsecured 
+ Balance at January 01, 1,148,484,429 1,652,979,811
+ Capitalization of exchange loss / (gain) during the year 9.1 3,808,380 (8,378,623)
+ Markup accrued during the year 43,246,484 25,599,162
+ Exchange loss charged to profit or loss 5,010,423 -
+ Gain on modification (74,402,693) -
+ Repayment during the year (216,479,877) (521,715,921)
+ Balance at December 31, 9.2 909,667,146 1,148,484,429
+ Less: Current portion (265,847,209) (1,148,484,429)
+ 643,819,937 -
+ 
+9.1 This represents remaining balance of US $ 862,278 (2024: US $ 1,437,125) from the original foreign
+ currency loan of US $ 8,946,353 obtained from Orastar Limited, incorporated under the laws of British
+ Virgin Island (BVI). The loan is duly registered with the State Bank of Pakistan (SBP). The loan carries
+ markup at the rate of 3 month's USD LIBOR plus 3% per annum and is payable in quarterly installments
+ in a period of six years starting from January 01, 2019 subject to availability of surplus funds for
+ distribution. As per loan agreement, the Company can also issue shares to Orastar Limited in lieu of
+ repayment on mutually agreed basis. Exchange loss on principal part of subordinated loan has been
+ capitalised in accordance with note 3.6(i). During the year, the Company and Orastar have mutually
+ agreed to reschedule the repayments and have registered the revised schedule with SBP on September
+ 11, 2025. As per the revised schedule, the Company will make the payments outstanding under the
+ loan in quarterly instalments starting from September 30, 2025 till March 31, 2027. Accordingly, the
+ impact of modification has been appropriately accounted for in these financial statements.
+
+9.2 This includes Rs. 667 million (December 31, 2024: Rs. 748 million) on account of markup accrued on
+ sub-ordinated loan at the end of the year. 
+ 
+10 CONTINGENCIES AND COMMITMENTS 
+ 
+10.1 Contingencies: 
+ 
+10.1.1 In 2014, the tax authorities raised sales tax demand of Rs. 1,498.51 million by partially disallowing
+ input sales tax for the tax periods 2010 to 2013 by apportioning the total claim to energy purchase
+ price and capacity purchase price, the latter being not subject to sales tax. On appeal filed by the
+ Company on 25 March 2014, the Appellate Tribunal Inland Revenue (ATIR) directed the taxation officer
+ to decide the matter in line with judgment of the Honorable High Court in parallel cases. Consequently,
+ at present, the aforesaid tax demand is no more payable. Tax Authorities, against the decision of
+ ATIR, filed reference application under section 47 of the Sales Tax Act, 1990 before the Honorable
+ Islamabad High Court on October 16, 2015. However, in case the matter is eventually resolved against
+ the Company, the tax payment will be claimable under the Power Purchase Agreement. Based on the
+ advice of the Company's tax consultants and decision of the Honorable Lahore High Court in a parallel
+ case, the Company’s management believes that the contention of tax department even after filing
+ of reference application does not commensurate with the related statutory provisions and the
+ issue is likely to be decided in favor of the Company. During the year, on application filed by
+ the tax department, the petition has been admitted in Honorable Islamabad High Court and is
+ awaiting adjudication at the year end.
+ 
+
+
+
+
+SPL 64
+----
+NOTES TO THE FINANCIAL STATEMENTS
+For the year ended December 31, 2025
+
+ 2025 2024
+ Rupees
+13.3 Movement in allowance for expected credit loss is as follows:
+ Balance at January 01, 252,451,511 -
+ Charge for the year: 
+ - on long term loan including markup accrued - 199,432,570
+ - on running finance facility including markup accrued 31,926,116 53,018,941
+ 31,926,116 252,451,511
+ Provision reversed during the year 
+ - on long term loan including markup accrued (83,767,056) -
+ - on running finance facility including markup accrued - -
+ (83,767,056) -
+ 
+ Balance at December 31, 200,610,571 252,451,511
+ 
+13.4 Movement in gross amounts of loan to associated company is as follows:
+ Gross Past due Allowance for Reversal of /(charges Amount due Net amount Maximum aggregate
+ Name of related party / amount due amount expected credit for) provision for
+ written off due amount outstanding
+ Nature of receivable doubtful receivables at any time during
+ loss / loan the year
+
+
+
+ - December 31, 2025
+
+ Saif Textile Mills Limited
+
+ - Long Term Loan 1,437,407,449 - (115,665,514) 83,767,056 - 1,321,741,935 1,644,862,001
+ - Running Finance Facility 1,544,183,489 418,482,216 (84,945,057) (31,926,116) - 1,459,238,432 1,842,682,772
+ 2,981,590,938 418,482,216 (200,610,571) 51,840,940 - 2,780,980,367 3,487,544,773
+
+
+ - December 31, 2024
+
+ Saif Textile Mills Limited
+
+ - Long Term Loan 1,151,431,447 111,986,716 (199,432,570) 199,432,570 - 951,998,877 1,151,431,447
+ - Running Finance Facility 1,624,678,170 106,050,621 (53,018,941) 53,018,941 - 1,571,659,229 1,660,768,849
+ 2,776,109,617 218,037,337 (252,451,511) 252,451,511 - 2,523,658,106 2,812,200,296
+
+
+14 INVENTORY - HIGH SPEED DIESEL
+
+ This represents high speed diesel stock acquired as backup fuel and is being valued at weighted average
+ cost basis. Restaed
+ 2025 2024
+15 TRADE AND OTHER RECEIVABLES Note Rupees
+ 
+ Trade receivables from Central Power Purchasing Agency (CPPA):
+ Receivable on account of periodic invoices - restated 2,453,142,373 7,714,143,739
+ Amount written off on delay payment interest 15.1 - (1,360,167,631)
+ 15.2 2,453,142,373 6,353,976,108
+ Receivable on account of pass through items 15.7 43,320,154 28,561,709
+ 2,496,462,527 6,382,537,817
+ Other receivables: 
+ Sales tax receivable - on account of energy invoices 946,925,378 719,677,574
+ Other Receivables 7,214,768 1,033,843
+ 954,140,146 720,711,417
+ 3,450,602,673 7,103,249,234
+15.1 Movement of provision against delay payment receivable from CPPA-G:
+ Balance at January 01, - -
+ Charge for the year - 1,360,167,631
+ Written off - (1,360,167,631)
+ Balance at December 31, - -
+
+
+
+ Annual Report 2025 69
+----
+NOTES TO THE FINANCIAL STATEMENTS
+For the year ended December 31, 2025
+
+ 2025 2024
+ Rupees
+34 CASH AND CASH EQUIVALENTS 
+ 
+ Bank balances 19 11,459,474 3,224,341
+ Short term investments 18 618,497,965 -
+ 629,957,439 3,224,341
+35 CAPACITY AND PRODUCTION 
+ 
+ Installed capacity based on hours 8,760 (2024: 8,760)
+ – Megawatt hours 1,786,228 1,786,228
+ 
+ Actual energy delivered – Megawatt hours 195,408 147,543
+ 
+ Output produced by the plant is dependent on the load demanded by NTDC. 
+ 2025 2024
+36 NUMBER OF EMPLOYEES Number
+ 
+ At year end 69 62
+ Average during the year 65 62
+ 
+37 RESTATEMENT OF COMPARATIVE FIGURES 
+ 
+ During the current year, the Company identified certain matters requiring restatements of comparative
+ figures in accordance with IAS 08 Accounting Policies, Changes in Accounting Estimates and Errors. The
+ impact of these restatements on prior year financial statements is explained below;
+ As previously Effect of Effect of Amount
+ Note reported reclassification restatement restated
+ Rupees
+ Statement of financial position - extracts
+
+ As at 31 December 2024
+
+ Current assets
+ Running finance facility (note 37.1) 13 1,422,405,811 149,253,418 - 1,571,659,229
+ Current portion of long term loan (note 37.1) 13 64,248,643 138,766,472 - 203,015,115
+ Markup receivable on loans to associated
+ company (note 37.1) 288,019,890 (288,019,890) - -
+ Trade and other receivables (note 37.2) 15 7,519,500,271 - (416,251,037) 7,103,249,234
+
+ Current liabilities
+ Short term borrowings (note 37.1) 8 7,532,097,498 311,597,192 - 7,843,694,690
+ Sub-ordinated loan (note 37.1) 9 400,425,023 748,059,406 - 1,148,484,429
+ Markup accrued (note 37.1) 1,059,656,598 (1,059,656,598) - -
+ Trade and other payables (note 37.2) 7 566,728,416 - (10,492,909) 556,235,507
+
+ Unappropriated profit - revenue reserve 7,067,016,526 - (405,758,128) 6,661,258,398
+
+ Statement of profit or loss - extracts
+ For the year ended 31 December 2024
+
+Revenue - net (note 37.2 & 37.4) 20 9,670,864,055 - (1,610,217,454) 8,060,646,601
+Gross profit 2,920,988,649 - (1,610,217,454) 1,310,771,195
+Other income (note 37.3 & 37.4) 22 528,589,981 352,190,909 1,204,459,326 2,085,240,216
+Finance cost (note 37.3) 24 (1,296,342,485) (352,190,909) - (1,648,533,394)
+ 
+Earning / (loss) per share 0.35 - (1.05) (0.70)
+
+
+
+SPL 86

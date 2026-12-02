@@ -1,0 +1,43 @@
+Label: Q15-008
+
+FILE r.pdf pages=74 ocr=False consolidated_statements=False
+===== PLS page 18 =====
+Adamjeelife | Half Yearly Report 2026
+Condensed Interim Statement of Profit or Loss (Un-audited)
+For The Half Year Ended June 30, 2026
+   For the half year ended   For the quarter ended
+   June 30,   June 30,   June 30,   June 30,
+   2026   2025   2026   2025
+   Note   ------------------------------- (Rupees in '000) ------------------------------
+Premium / contribution revenue   15,691,966   16,175,717   7,449,945   6,708,392
+Premium / contribution ceded to reinsurers /
+  (retakaful operators)   (284,611)   (434,771)   (124,371)   (254,785)
+Net premium / contribution revenue   19   15,407,355   15,740,946   7,325,574   6,453,607
+Investment income   20   5,747,954   6,066,848   2,879,576   3,199,418
+Net realised fair value (losses) / gains on financial assets   21   (94,455)   1,066,815   (256,559)   887,253
+Net fair value gains on financial assets at fair value
+ through profit or loss - unrealised   22   502,958   1,336,362   4,088,093   1,690,205
+Net rental income   1,575   1,500   787   750
+Net unrealised gain on investment property   42,200   27,500   42,200   27,500
+Other income   509,149   244,618   385,112   134,226
+   6,709,381   8,743,643   7,139,209   5,939,352
+Net Income   22,116,736   24,484,589   14,464,783   12,392,959
+Insurance / takaful benefits   23   (19,250,461) (15,670,067)   (9,273,753)   (8,148,904)
+Recoveries from reinsurers / retakaful operators   23   353,552   336,506   130,312   194,527
+Claims related expenses   (2,402)   (2,298)   (1,583)   (1,259)
+Net insurance / takaful benefits   (18,899,311) (15,335,859)   (9,145,024)   (7,955,636)
+Net change in insurance / takaful
+ liabilities (other than outstanding claims)   139,236   (5,787,309)   (3,431,292)   (2,522,300)
+Acquisition expenses   24   (1,894,328)   (1,691,138)   (949,135)   (803,177)
+Marketing and administration expenses   25   (797,471)   (686,615)   (436,690)   (345,942)
+Other expenses   (52,571)   (7,404)   (47,732)   (3,879)
+Total expenses   (2,605,134)   (8,172,466)   (4,864,849)   (3,675,298)
+Finance costs   (20,939)   (25,534)   (9,718)   (12,415)
+Results from operating activities   591,352   950,730   445,192   749,610
+Income tax expense   26   (164,119)   (370,729)   (109,251)   (292,533)
+Profit after tax for the year   427,233   580,001   335,941   457,077
+Earnings (after tax) per share - basic and diluted - Rupees   27   1.63   2.21   1.28   1.74
+The annexed notes 1 to 31 form an integral part of these condensed interim financial statements.
+   Umer Mansha   Ismail Arif Rafi
+17
+

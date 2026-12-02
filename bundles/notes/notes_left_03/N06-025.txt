@@ -1,0 +1,726 @@
+Label: N06-025
+Company: Ittehad Chemicals Limted
+Report year (YEAR): 2026
+
+50 Ittehad Chemicals Limited
+
+
+
+
+Statement of Financial Position
+as at 30 June, 2026
+ 2026 2025
+ Note ----- Rupees in thousand -----
+ASSETS
+ NON CURRENT ASSETS
+ Property, plant and equipment 7 9,407,252 8,639,175
+ Investment property 8 - 675,000
+ Long term investments 9 1,865,500 1,698,414
+ Long term deposits 10 64,884 64,799
+ 11,337,636 11,077,388
+ CURRENT ASSETS
+ Stores, spares and loose tools 11 837,660 677,857
+ Stock in trade 12 3,747,164 2,700,335
+ Trade debts 13 4,673,899 3,279,983
+ Loans, advances and other receivables 14 405,711 242,629
+ Trade deposits and short term prepayments 15 597,452 545,701
+ Tax refunds due from the Government 16 671,445 831,301
+ Taxation - net 17 300,619 277,704
+ Short term investments 18 - 12,200
+ Cash and bank balances 19 454,464 447,408
+ 11,688,414 9,015,118
+ Assets held of sale 20 102,273 -
+
+TOTAL ASSETS 23,128,323 20,092,506
+EQUITY AND LIABILITIES
+ SHARE CAPITAL AND RESERVES
+ Authorized share capital
+ (200,000,000 (2025: 200,000,000) ordinary shares of Rs. 10 each) 21.1 2,000,000 2,000,000
+
+ Issued, subscribed and paid up share capital 21.2 1,000,000 1,000,000
+ Capital reserves 22 170,555 170,555
+ Surplus on revaluation of freehold land 23 2,872,504 2,872,504
+ Revenue reserves - Unappropriated profit 7,437,974 6,190,552
+ Loan from directors 24 167,500 -
+ 11,648,533 10,233,611
+ NON CURRENT LIABILITIES
+ Long term financing 25 1,856,858 487,704
+ Deferred liabilities 26 756,801 819,495
+ Deferred grant 27 380 4,174
+ 2,614,039 1,311,373
+ CURRENT LIABILITIES
+ Trade and other payables 28 5,041,700 3,252,326
+ Contract liabilities 357,451 224,816
+ Unclaimed dividend 3,404 3,595
+ Markup accrued 29 108,383 87,590
+ Short term borrowings 30 2,571,984 4,534,076
+ Current portion of long term liabilities 31 782,829 445,119
+ 8,865,751 8,547,522
+TOTAL EQUITY AND LIABILITIES 23,128,323 20,092,506
+CONTINGENCIES AND COMMITMENTS 32
+The annexed notes from 1 to 57 form an integral part of these unconsolidated financial statements.
+
+
+
+
+Chief Executive Director Chief Financial Officer
+----
+66 Ittehad Chemicals Limited
+
+
+
+
+ 6.20 Related party transactions
+ Transactions and contracts with the related parties are based on the policy approved by the Board.
+ These prices are determined in accordance with the methods prescribed in the Companies Act,
+ 2017.
+
+ 6.21 Borrowing costs
+ Interest and commitment charges on long term loans are capitalized for the period up to the date
+ of commencement of commercial production of the respective plant and machinery acquired out of
+ the proceeds of such loans. All other interest and charges are treated as expenses during the year.
+
+ 6.22 Contingencies
+ A contingent liability is disclosed when the Company has a possible obligation as a result of past
+ events, existence of which will be confirmed only by the occurrence or non-occurrence of one or
+ more uncertain future events not wholly within the control of the Company; or the Company has a
+ present legal or constructive obligation that arises from past events, but it is not probable that an
+ outflow of resources embodying economic benefits will be required to settle the obligation, or the
+ amount of the obligation cannot be measured with sufficient reliability.
+ 6.23 Share capital
+ Share capital is classified as equity and recognized at the face value. Incremental costs, net of tax,
+ directly attributable to the issue of new shares are shown as a deduction in equity.
+
+ 6.24 Earnings per share
+ The Company presents basic and diluted earnings per share (EPS) data for its ordinary shares.
+ Basic EPS is calculated by dividing the profit or loss attributable to ordinary shareholders of the
+ Company by weighted average number of ordinary shares outstanding during the year. Diluted
+ EPS is determined by adjusting the profit or loss attributable to ordinary shareholders and the
+ weighted average number of ordinary shares outstanding for the effects of all dilutive potential
+ ordinary shares.
+
+ 6.25 Operating segment
+ Operating segments are reported in a manner consistent with the internal reporting provided to
+ the chief operating decision maker. The chief operating decision maker, who is responsible for
+ allocating resources and assessing the performance of operating segments, has been identified
+ as the Board of Directors, which makes strategic decisions. Management has determined that
+ the Company has a single reportable segment, as the Board of Directors views the Company’s
+ operations as one reportable segment.
+
+ 2026 2025
+ Note Rupees in thousand
+7 PROPERTY, PLANT AND EQUIPMENT
+ Operating fixed assets 7.1 8,236,066 8,311,619
+ Capital work in progress 7.9 1,171,186 327,556
+ 9,407,252 8,639,175
+----
+Annual Report 2026 83
+
+
+
+
+ 2026 2025
+ Note -------- Rupees in thousand --------
+31 CURRENT PORTION OF LONG TERM LIABILITIES
+ Long term financing 25 779,261 421,912
+ Deferred grant 27 3,568 23,207
+ 782,829 445,119
+32 CONTINGENCIES AND COMMITMENTS
+ 32.1 Contingent liabilities
+ a) Letters of guarantee outstanding as at June 30, 2026 were Rs. 548.224 million (2025: Rs. 552.440
+ million).
+
+ b) Guarantee against stand by letter of credit was amounting to Rs. 475 million (2025: Nil).
+
+ c) Corporate guarantees aggregating to Rs. 7,200 million (2025: Nil) to the banks against financing
+ facilities availed by ICL Power (Private) Limited.
+
+ d) The taxation authorities have amended the deemed assessment for the Tax Year 2010 by passing
+ an order u/s 122(5A) of the Income Tax Ordinance, 2001 creating, thereby, income tax demand of
+ Rs. 54.510 million. The Company filed an appeal before Commissioner Inland Revenue (Appeals)
+ who decided the case partially in favour of the Company while remanding back the remaining
+ issues for re-assessment. The Company as well as tax department filed an appeal against the
+ said order before Appellate Tribunal Inland Revenue. These cross appeals were decided through a
+ consolidated order without passing a speaking order. The consolidated order has been called back
+ by Honorable ATIR upon application for rectification filed before ATIR to pass revised speaking
+ order.The ATIR after re hearing of the case again proceeded to issue the same non speaking order
+ which has now been contested before double bench of the Honourable Lahore High Court, Lahore.
+ The Company expects a favourable outcome of the proceedings. However, if the case is decided
+ against the Company, it may result in maximum tax payable of Rs. 54.510 million (2025: Rs. 54.510
+ million).
+
+ e) The Company is facing claims, launched in the labour courts, pertaining to staff retirement benefits.
+ In the event of an adverse decision, the Company would be required to pay an amount of Rs.
+ 11.919 million (June 30, 2025: Rs. 7.083 million ) against these claims.
+
+ 32.2 Commitments
+ Commitments as on June 30, 2026 were as follows:
+
+ Against letters of credit amounting to Rs.3,016.584 million (June 30, 2025: Rs. 1,449.507 million).
+
+ Against purchase of land amounting to Rs. 1.639 million (June 30, 2025 Rs. 1.639 million).
+----
+Annual Report 2026 99
+
+
+
+
+50 CAPITAL RISK MANAGEMENT
+ The Board’s policy is to maintain a strong capital base so as to maintain investor, creditor and market
+ confidence and to sustain future development of the business. The Board of Directors monitor the return
+ on capital, which the Company defines as net profit after taxation divided by total shareholders’ equity.
+ The Board of Directors also monitor the level of dividend to ordinary shareholders. There were no changes
+ to the Company’s approach to capital management during the year and the Company is not subject to
+ externally imposed capital requirements.
+
+ The Company’s objectives when managing capital are:
+
+ (i) to safeguard the entity’s ability to continue as a going concern, so that it can continue to provide
+ returns for shareholders and benefits for other stakeholders; and
+ (ii) to provide an adequate return to shareholders.
+
+ The Company manages the capital structure in the context of economic conditions and the risk
+ characteristics of the underlying assets. In order to maintain or adjust the capital structure, the Company
+ may adjust the amount of dividends paid to shareholders, issue new shares, or sell assets to reduce debt.
+
+ The management at all times seeks to earn returns higher than its weighted average cost of capital, by
+ increasing efficiencies in operations, so as to increase profitability.
+
+ 2026 2025
+ -------- Rupees in thousand --------
+ The proportion of debt to equity at the year end was:
+
+ Total Borrowings 5,212,051 5,466,899
+ Total equity 11,648,533 10,233,611
+ Total capital 16,860,584 15,700,510
+ Gearing ratio 0.31 0.35
+
+51 REMUNERATION OF CHIEF EXECUTIVE, DIRECTORS AND EXECUTIVES
+ The aggregate amount charged in the unconsolidated financial statements for the year for remuneration,
+ including all benefits, to the Chief Executive, Directors and Executives of the Company are as follows:
+
+ Chief Executive Directors Executives
+ 2026 2025 2026 2025 2026 2025
+ --------------------------------------- Rupees in thousand ---------------------------------------
+
+ Managerial remuneration 8,272 8,272 7,936 7,936 207,136 176,633
+ House rent allowance 3,722 3,722 3,571 3,571 93,211 79,485
+ Medical expenses 414 414 397 397 10,357 8,832
+ Bonus (performance) 1,551 1,551 1,488 1,488 41,061 33,507
+ 13,959 13,959 13,392 13,392 351,765 298,457
+ Number of persons 1 1 1 1 126 111
+ 51.1 The Company also provides the Chief Executive and some of the Directors and Executives with
+ Company maintained cars and mobiles phones in accordance with their terms of employment.
+----
+100 Ittehad Chemicals Limited
+
+
+
+
+ 51.2 Aggregate amount charged in these unconsolidated financial statements in respect of Directors’
+ fee for attending Board, Human Resource and Remuneration Committee, Audit Committee and
+ Risk Management Committee meetings amounted to Rs. 1.830 million (2025: Rs. 2.97 million).
+ The Directors fees for attending Board, Human Resource and Remuneration Committee, Audit
+ Committee and Risk Management Committee meetings were paid as prescribed in Articles of
+ Association.
+
+ 51.3 Remuneration to Non-Executive Director relates to amount paid to attend meetings.
+
+52 CAPACITY AND PRODUCTION
+
+ Installed capacity (Tonnes) Actual production (Tonnes)
+ Reason for shortfall
+ 2026 2025 2026 2025
+
+ Caustic Soda Liquid 150,000 150,000 92,743 89,887
+ Caustic Soda Flakes 10,000 10,000 8,420 6,204
+ LABSA / SLES 70,000 70,000 39,618 30,368
+ Liquid Chlorine 13,200 13,200 5,780 5,323 Production strategy
+ Hydrochloric Acid 250,000 250,000 198,927 195,078 based on actual
+ Sodium Hypochlorite 49,500 49,500 38,185 38,690 demands.
+ Zinc Sulphate 600 600 8 15
+ Sodium Sulphate (anhydrous) 4,000 4,000 1,891 2,294
+ Calcium Chloride Prills 30,000 30,000 9,568 18,369
+ Humic Acid 120 120 - -
+
+ 2026 2025
+53 NUMBER OF EMPLOYEES
+ Number of employees at June 30, 686 694
+
+ Average number of employees during the year 690 703
+----
+110 Ittehad Chemicals Limited
+
+
+
+
+Consolidated Statement of Financial Position
+as at 30 June, 2026
+ 2026 2025
+ Note ----------- Rupees in thousand -----------
+ASSETS
+ NON CURRENT ASSETS
+ Property, plant and equipment
+ Intangible assets 7 14,459,081 10,367,004
+ Investment property 8 252 252
+ Long term investments 9 - 675,000
+ Long term deposits 10 - -
+ 11 66,521 66,436
+ 14,525,854 11,108,692
+ CURRENT ASSETS
+ Stores, spares and loose tools 12 837,660 698,318
+ Stock in trade 13 3,747,171 2,680,740
+ Trade debts 14 4,673,899 3,279,983
+ Loans, advances and other receivables 15 410,854 243,116
+ Trade deposits and short term prepayments 16 597,496 545,701
+ Tax refunds due from the Government 17 965,540 860,720
+ Taxation - net 18 330,742 277,704
+ Short term investments 19 - 12,200
+ Cash and bank balances 20 519,493 450,121
+ 12,082,855 9,048,603
+ Assets held for sale 21 102,273 -
+
+TOTAL ASSETS 26,710,982 20,157,295
+EQUITY AND LIABILITIES
+ SHARE CAPITAL AND RESERVES
+ Authorized share capital 22.1 2,000,000 2,000,000
+
+ Issued, subscribed and paid up share capital 22.2 1,000,000 1,000,000
+ Capital reserves 23 170,555 170,555
+ Surplus on revaluation of freehold land 24 2,872,504 2,872,504
+ Revenue reserves - Unappropriated profit 7,372,788 6,181,987
+ Loan from directors 25 167,500 -
+ 11,583,347 10,225,046
+ NON CURRENT LIABILITIES
+ Long term financing 26 5,187,734 487,704
+ Deferred liabilities 27 756,801 819,495
+ Deferred grant 28 380 4,174
+ 5,944,915 1,311,373
+
+ CURRENT LIABILITIES
+ Trade and other payables 29 5,151,417 3,324,670
+ Contract liabilities 357,451 224,816
+ Unclaimed dividend 3,404 3,595
+ Mark-up accrued 30 114,941 87,590
+ Short term borrowings 31 2,572,994 4,535,086
+ Current portion of long term liabilities 32 982,513 445,119
+ 9,182,720 8,620,876
+TOTAL EQUITY AND LIABILITIES 26,710,982 20,157,295
+CONTINGENCIES AND COMMITMENTS 33
+The annexed notes from 1 to 59 form an integral part of these consolidated financial statements.
+
+
+
+
+Chief Executive Director Chief Financial Officer
+----
+Annual Report 2026 127
+
+
+
+
+6.20 Revenue recognition
+ Revenue comprises the fair value for the sale of goods net of sales taxes and discounts. Revenue
+ from the sale of goods is recognized when control of the goods passes to customers and the
+ customers can direct the use of and substantially obtain all the benefits from the goods.
+
+ Revenue is recognized when specific criteria have been met for each of the Group’s activities as
+ described below:
+ Revenue from contracts with customers
+ Sale of goods
+ The Group is engaged in the business of manufacturing and selling caustic soda and other
+ allied chemicals, toll manufacturing, and trading. In toll manufacturing, the Group processes raw
+ materials provided by third parties, converting them into finished products as per the specifications
+ of the customer. Revenue from contracts with customers is recognized when control of the goods is
+ transferred to the customer at an amount that reflects the consideration to which the Group expects
+ to be entitled in exchange for those goods.
+
+ Revenue from sale of goods is recognized at a point when performance obligations are satisfied
+ coinciding with transfer of control of the asset to the customer, generally on delivery.
+
+ Contract liabilities
+ Contract liability is the obligation of the Group to transfer goods to a customer for which the Group
+ has received consideration from the customer. If a customer pays consideration before the Group
+ transfers goods, a contract liability is recognized when the payment is made. Contract liabilities are
+ recognized as revenue when the Group performs its performance obligations under the contract.
+ Other income
+ - Scrap sales are recognized on delivery to customers
+ - Return on deposits is accrued using effective interest rate.
+ - Dividend on equity investments is recognized as income when the right to receive payment
+ is established.
+6.21 Related party transactions
+ Transactions and contracts with the related parties are based on the policy approved by the Board.
+ These prices are determined in accordance with the methods prescribed in the Companies Act,
+ 2017.
+
+6.22 Borrowing costs
+ Interest and commitment charges on long term loans are capitalized for the period up to the date
+ of commencement of commercial production of the respective plant and machinery acquired out of
+ the proceeds of such loans. All other interest and charges are treated as expenses during the year.
+
+6.23 Contingencies
+ A contingent liability is disclosed when the Group has a possible obligation as a result of past
+ events, existence of which will be confirmed only by the occurrence or non-occurrence of one or
+ more uncertain future events not wholly within the control of the Group; or the Group has a present
+ legal or constructive obligation that arises from past events, but it is not probable that an outflow of
+ resources embodying economic benefits will be required to settle the obligation, or the amount of
+ the obligation cannot be measured with sufficient reliability.
+----
+144 Ittehad Chemicals Limited
+
+
+
+
+ 31.3 This represents a loan from a former director of the Group and is repayable at the discretion of the
+ Group.
+
+ 31.4 The amount represents interest free general purpose loan and is repayable within next 12 months.
+
+ 31.5 Financing/credit facilities available
+ At the reporting date, the following financing facilities had been negotiated and were available.
+
+ Aggregate facilities for opening of letters of credit and short term loan amounting to Rs. 10,985
+ million (2025: Rs. 8,495 million) are available to the Group.
+
+ 2026 2025
+ Note ---- Rupees in thousand ----
+32 CURRENT PORTION OF LONG TERM LIABILITIES
+ Long term financing 26 978,945 421,912
+ Deferred grant 28 3,568 23,207
+ 982,513 445,119
+
+33 CONTINGENCIES AND COMMITMENTS
+ 33.1 Contingent liabilities
+ a) Letters of guarantee outstanding as at June 30, 2026 were Rs. 548.224 million (2025: Rs. 552.440
+ million).
+
+ b) Guarantee against stand by letter of credit was amounting to Rs. 475 million (2025: Nil).
+
+ c) Corporate guarantees aggregating to Rs. 7,200 million (2025: Nil) to the banks against financing
+ facilities availed by ICL Power (Private) Limited.
+
+ d) The taxation authorities have amended the deemed assessment for the Tax Year 2010 by passing
+ an order u/s 122(5A) of the Income Tax Ordinance, 2001 creating, thereby, income tax demand of
+ Rs. 54.510 million. The Group filed an appeal before Commissioner Inland Revenue (Appeals) who
+ decided the case partially in favour of the Group while remanding back the remaining issues for
+ re-assessment. The Group as well as tax department filed an appeal against the said order before
+ Appellate Tribunal Inland Revenue. These cross appeals were decided through a consolidated
+ order without passing a speaking order. The consolidated order has been called back by Honorable
+ ATIR upon application for rectification filed before ATIR to pass revised speaking order.The ATIR
+ after re hearing of the case again proceeded to issue the same non speaking order which has now
+ been contested before double bench of the Honourable Lahore High Court, Lahore. The Group
+ expects a favourable outcome of the proceedings. However, if the case is decided against the
+ Group, it may result in maximum tax payable of Rs. 54.510 million (2025: Rs. 54.510 million).
+
+ e) The Group is facing claims, launched in the labour courts, pertaining to staff retirement benefits.
+ In the event of an adverse decision, the Group would be required to pay an amount of Rs. 11.919
+ million (June 30, 2025: Rs. 7.083 million ) against these claims.
+
+ 33.2 Commitments
+ Commitments as on June 30, 2026 were as follows:
+
+ Against letters of credit amounting to Rs. 3,652.674 million (June 30, 2025: Rs. 1,449.507 million)
+
+ Against purchase of land amounting to Rs. 1.639 million (June 30, 2025 Rs. 1.639 million).
+----
+152 Ittehad Chemicals Limited
+
+
+
+
+46 TRANSACTIONS WITH RELATED PARTIES INCLUDING ASSOCIATED UNDERTAKINGS
+ The related parties comprise of related group companies, local associated companies, staff retirement
+ funds, directors, associate persons and key management personnel. Transactions with related parties
+ and remuneration and benefits to key management personnel under the terms of their employment are as
+ follows except for those which are specifically disclosed elsewhere:
+
+ 2026 2025
+ ---- Rupees in thousand ----
+ 46.1 Transactions with related parties
+
+ Relation with the Company Nature of transaction
+ Associated Companies
+ Biostacks (Private) Limited Investment made 3,000 -
+ Share of loss on investment made (3,000) -
+
+ Ittehad Developers Loan - received - 130,000
+ Loan - repaid - 230,000
+
+ Loan from directors
+ Muhammad Siddique Khatri Interest free loan 37,500 -
+ Abdul Sattar Khatri Interest free loan 37,500 -
+ Waqas Siddiq Khatri Interest free loan 37,500 -
+ Suha Abdul Hai Interest free loan 17,500 -
+ Ahmed Mustafa Interest free loan 37,500 -
+
+ Other related party
+ Chemi Multifabrics Limited Marketing service charges 166,259 127,313
+ Farhana Abdul Sattar Khatri Interest free loan 20,000 -
+ (Ex-director)
+ Staff retirement fund Contribution to staff retirement 967 864
+ Directors and employees Remuneration to directors and key
+ management personnel 124,512 123,451
+
+ 46.2 Basis of relationship with the Company
+
+ Name of related party Relationship Basis of Association %
+
+ Chemi Multifabrics Limited Other related party Relatives of director -
+ Biostacks (Private) Limited Associated company 20% shareholding 20%
+ Ittehad Developers Associated undertaking Common directorship -
+
+ 46.3 Year end balance
+ Chemi Multifabrics Limited (Payable) 108,642 73,007
+ Loan from directors 167,500 -
+ Farhana Abdul Sattar Khatri - Ex Director (Short term borrowings) 20,000 -
+
+ 46.4 The details of compensation paid to key management personnel are shown under the heading of
+ “Remuneration of Chief Executive, Directors and Executive (Note 52)”. There are no transactions
+ with key management personnel other than under their terms of employment except otherwise
+ stated.
+
+ 46.5 Key management personnel are those persons having authority and responsibility for planning,
+ directing and controlling the activities of the entity. The Group considers all members of its
+ management team, including the Chief Executive Officer and the Directors to be key management
+ personnel.
+----
+160 Ittehad Chemicals Limited
+
+
+
+
+51 CAPITAL RISK MANAGEMENT
+ The Board’s policy is to maintain a strong capital base so as to maintain investor, creditor and market
+ confidence and to sustain future development of the business. The Board of Directors monitor the return
+ on capital, which the Group defines as net profit after taxation divided by total shareholders’ equity. The
+ Board of Directors also monitor the level of dividend to ordinary shareholders. There were no changes to
+ the Group’s approach to capital management during the year and the Group is not subject to externally
+ imposed capital requirements.
+
+ The Group’s objectives when managing capital are:
+
+ (i) to safeguard the entity’s ability to continue as a going concern, so that it can continue to provide
+ returns for shareholders and benefits for other stakeholders; and
+ (ii) to provide an adequate return to shareholders.
+
+ The Group manages the capital structure in the context of economic conditions and the risk characteristics
+ of the underlying assets. In order to maintain or adjust the capital structure, the Group may adjust the
+ amount of dividends paid to shareholders, issue new shares, or sell assets to reduce debt.
+
+ The management at all times seeks to earn returns higher than its weighted average cost of capital, by
+ increasing efficiencies in operations, so as to increase profitability.
+
+ 2026 2025
+ -------- Rupees in thousand --------
+ The proportion of debt to equity at the year end was:
+
+ Total Borrowings 8,743,621 5,467,909
+ Total equity 11,583,347 10,225,046
+ Total capital 20,326,968 15,692,955
+ Gearing ratio 0.43 0.35
+
+52 REMUNERATION OF CHIEF EXECUTIVE, DIRECTORS AND EXECUTIVES
+ The aggregate amount charged in the consolidated financial statements for the year for remuneration,
+ including all benefits, to the Chief Executive, Directors and Executives of the Group are as follows:
+
+ Chief Executive Directors Executives
+ 2026 2025 2026 2025 2026 2025
+ --------------------------------------- Rupees in thousand ---------------------------------------
+
+ Managerial remuneration 8,272 8,272 7,936 7,936 212,464 176,633
+ House rent allowance 3,722 3,722 3,571 3,571 95,609 79,485
+ Medical expenses 414 414 397 397 10,623 8,832
+ Bonus (performance) 1,551 1,551 1,488 1,488 41,784 33,507
+ 13,959 13,959 13,392 13,392 360,480 298,457
+ Number of persons 1 1 1 1 129 111
+----
+Annual Report 2026 161
+
+
+
+
+ 52.1 The Group also provides the Chief Executive and some of the Directors and Executives with Group
+ maintained cars and mobiles phones in accordance with their terms of employment.
+
+ 52.2 Aggregate amount charged in these consolidated financial statements in respect of Directors’
+ fee for attending Board, Human Resource and Remuneration Committee, Audit Committee and
+ Risk Management Committee meetings amounted to Rs. 1.83 million (2025: Rs. 2.97 million).
+ The Directors fees for attending Board, Human Resource and Remuneration Committee, Audit
+ Committee and Risk Management Committee meetings were paid as prescribed in Articles of
+ Association.
+
+ 52.3 Remuneration to Non-Executive Director relates to amount paid to attend meetings.
+
+53 CAPACITY AND PRODUCTION
+
+ Installed capacity (Tonnes) Actual production (Tonnes)
+ Reason for shortfall
+ 2026 2025 2026 2025
+
+ Caustic Soda Liquid 150,000 150,000 92,743 89,887
+ Caustic Soda Flakes 10,000 10,000 8,420 6,204
+ LABSA / SLES 70,000 70,000 39,618 30,368
+ Liquid Chlorine 13,200 13,200 5,780 5,323 Production strategy
+ Hydrochloric Acid 250,000 250,000 198,927 195,078 based on actual
+ Sodium Hypochlorite 49,500 49,500 38,185 38,690 demands.
+ Zinc Sulphate 600 600 8 15
+ Sodium Sulphate (anhydrous) 4,000 4,000 1,891 2,294
+ Calcium Chloride Prills 30,000 30,000 9,568 18,369
+ Humic Acid 120 120 - -
+
+
+ 2026 2025
+54 NUMBER OF EMPLOYEES
+ Number of employees at June 30, 690 695
+
+ Average number of employees during the year 693 703
+----
+Annual Report 2026 165
+
+
+
+
+Pattern of Shareholding
+as at 30 June 2026
+ Number of Shareholding Total Percentage of
+ Shareholders From To Shares Held Total Capital
+
+ 1 805001 810000 810,000 0.81
+ 1 920001 925000 924,641 0.92
+ 1 970001 975000 971,100 0.97
+ 1 995001 1000000 1,000,000 1.00
+ 1 1045001 1050000 1,050,000 1.05
+ 1 1060001 1065000 1,062,774 1.06
+ 1 1120001 1125000 1,120,047 1.12
+ 1 1130001 1135000 1,133,887 1.13
+ 1 1280001 1285000 1,280,451 1.28
+ 1 1365001 1370000 1,368,813 1.37
+ 1 1400001 1405000 1,402,367 1.40
+ 1 1420001 1425000 1,422,030 1.42
+ 1 1565001 1570000 1,567,220 1.57
+ 1 1700001 1705000 1,701,047 1.70
+ 1 1740001 1745000 1,744,984 1.74
+ 2 1775001 1780000 3,554,434 3.55
+ 1 1780001 1785000 1,784,778 1.78
+ 1 1865001 1870000 1,867,545 1.87
+ 1 2320001 2325000 2,323,000 2.32
+ 2 2475001 2480000 4,951,778 4.95
+ 1 2610001 2615000 2,614,412 2.61
+ 1 2615001 2620000 2,618,417 2.62
+ 1 3735001 3740000 3,738,552 3.74
+ 1 3795001 3800000 3,795,642 3.80
+ 1 3800001 3805000 3,801,329 3.80
+ 1 4035001 4040000 4,035,766 4.04
+ 1 4220001 4225000 4,223,047 4.22
+ 1 6535001 6540000 6,535,877 6.54
+ 1 13450001 13455000 13,451,752 13.45
+ 2,736 100,000,000 100.00
+----
+166 Ittehad Chemicals Limited
+
+
+
+
+Pattern of Shareholding
+as at 30 June 2026
+ Categories of shareholders Share held Percentage
+
+
+ Directors, Chief Executive Officer and their spouse and
+ minor children 24,015,514 24.0155%
+
+ Associated Companies, undertakings and related parties 0 0.0000%
+
+ NIT and ICP 0 0.0000%
+
+ Banks Development Financial Institutions, Non Banking Financial
+ Institutions 0 0.0000%
+
+ Insurance Companies 300,000 0.3000%
+
+ Modarabas and Mutual Funds 2,104,587 2.1046%
+
+ Shareholders holding 10% or more (Already included in
+ above Categories) 13,451,752 13.4518%
+
+ General Public
+ a- Local 72,723,290 72.7233%
+ b- Foreign 430 0.0004%
+
+ Others (to be specified)
+ 1 - Joint Stock Companies 651,659 0.6517%
+ 2 - Pension Funds 6,000 0.0060%
+ 3 - Foreign Companies 0 0.0000%
+ 4 - Others 198,520 0.1985%
+ Grand Total 100,000,000 100.0000%
+
+ Shareholders holding 10% or more 13,451,752 13.4518%
+----
+Annual Report 2026 167
+
+
+
+
+Pattern of Shareholding
+as at 30 June 2026
+
+Additional Information
+Categories of Shareholders
+
+ No. of Shares
+Sr. No. Name Percentage
+ Held
+
+Directors, Chief Executive Officer, and their spouse and minor children
+ 1 MR. MUHAMMAD SIDDIQ KHATRI 13,451,752 13.4518
+ 2 MR. ABDUL SATTAR KHATRI 1,779,220 1.7792
+ 3 MR. WAQAS SIDDIQ KHATRI 733,750 0.7338
+ 4 MR. AHMED MUSTAFA 3,801,329 3.8013
+ 5 MISS SUHA ABDUL HAI 2,618,417 2.6184
+ 6 MR. PERVAIZ AHMAD KHAN 505 0.0005
+ 7 MR. MUHAMMAD RIAZ 500 0.0005
+ 8 MRS. SABINA MEHTAB KHATRI 509,994 0.5100
+ 9 MRS. FARHANA ABDUL SATTAR KHATRI 1,120,047 1.1200
+
+Associated Companies, undertakings and related parties - -
+
+NIT and ICP - -
+
+Banks Development Financial Institutions, Non Banking Financial Institutions - -
+
+Insurance Companies
+ 1 E. F. U. GENERAL INSURANCE LIMITED 300,000 0.3000
+
+Modarabas and Mutual Funds
+ 1 CDC - TRUSTEE MEEZAN ISLAMIC FUND 83,451 0.0835
+ 2 CDC-TRUSTEE AL-AMEEN ISLAMIC RET. SAV. FUND-EQUITY SUB FUND 202,245 0.2022
+ 3 CDC - TRUSTEE UBL RETIREMENT SAVINGS FUND - EQUITY 194,647 0.1946
+ 4 CDC - TRUSTEE ALFALAH GHP DEDICATED EQUITY FUND 54,155 0.0542
+ 5 CDC - TRUSTEE UBL ASSET ALLOCATION FUND 199,400 0.1994
+ 6 CDC - TRUSTEE AL-AMEEN ISLAMIC ASSET ALLOCATION FUND 84,481 0.0845
+ 7 CDC - TRUSTEE BMA STOCK FUND 12,000 0.0120
+ 8 CDC - TRUSTEE FAYSAL ISLAMIC DEDICATED EQUITY FUND 4,400 0.0044
+ 9 CDC - TRUSTEE FAYSAL ISLAMIC STOCK FUND 113,000 0.1130
+ 10 CDC - TRUSTEE MEEZAN TAHAFFUZ PENSION FUND - EQUITY SUB FUND 432,044 0.4320
+ 11 CDC - TRUSTEE AL MEEZAN MUTUAL FUND 724,764 0.7248
+
+Share holders holding 10% or more (Already included in above categories)
+ 1 MR. MUHAMMAD SIDDIQ KHATRI 13,451,752 13.4518
+
+General Public
+ a. Local 72,723,290 72.7233
+ b. Foreign 430 0.0004
+
+Joint Stock Companies
+ 1 SIDDIQ LEATHER WORKS (PVT.) LIMITED 100,973 0.1010
+ 2 MRA SECURITIES LIMITED - MF 5,696 0.0057
+ 3 MOHAMMAD MUNIR MOHAMMAD AHMED KHANANI SECURITIES LTD 6,042 0.0060
+ 4 MOHAMMAD MUNIR MOHAMMAD AHMED KHANANI SECURITIES LTD 500,000 0.5000
+ 5 TS SECURITIES (PVT) LTD. 2,500 0.0025
+ 6 B & B SECURITIES (PRIVATE) LIMITED 1 0.0000
+ 7 MAPLE LEAF CAPITAL LIMITED 1 0.0000
+ 8 JS GLOBAL CAPITAL LIMITED 10 0.0000
+ 9 SOFCOM (PRIVATE) LIMITED 400 0.0004
+ 10 VALIKA TRADING HOUSE (PRIVATE) LIMITED 1,180 0.0012
+ 11 NH SECURITIES (PVT) LIMITED. 3,997 0.0040
+ 12 NATIONAL FERTILIZER CORPORATION OF PAKISTAN (PVT) LTD 30,859 0.0309

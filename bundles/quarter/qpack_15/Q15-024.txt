@@ -1,0 +1,50 @@
+Label: Q15-024
+
+FILE r.pdf pages=130 ocr=False consolidated_statements=True
+===== PLC page 107 =====
+NOTES TO THE CONSOLIDATED   NOTES TO THE CONSOLIDATED
+FINANCIAL STATEMENTS   FINANCIAL STATEMENTS
+For the year ended June 30, 2026   For the year ended June 30, 2026
+   43.2   Earnings per share - Diluted   2026   2025
+   No figures for diluted earnings per share have been presented as the Parent Company has not issued any instruments   Note   (Rupees ‘000) (Rupees ‘000)
+   carrying options which would have an impact on earnings per share when exercised.
+   SHARIAH DISCLOSURES UNDER CLAUSE VII OF PART I OF
+   46.
+   SCHEDULE IV OF THE COMPANIES ACT, 2017
+44.   RECONCILIATION OF MOVEMENT OF LIABILITIES TO CASH FLOWS ARISING FROM FINANCING ACTIVITIES
+   STATEMENT OF FINANCIAL POSITION - LIABILITY SIDE:
+   Balance as on   Non Cash   Balance as on
+   Cash Flows   Financing (long-term, short-term, or lease financing)
+   July 01, 2025   Changes   June 30, 2026
+   (Rupees ‘000)   obtained as per Islamic mode
+   Issued, subscribed and paid up share capital   14,017,095   -   -   14,017,095   Long term financing   25   15,694,334   18,138,353
+   Capital reserve - share premium   3,158,734   -   -   3,158,734   Short term borrowings   31   19,123,930   14,805,000
+   Long term financing   31,005,452   26,845   (6,296,067)   24,736,230
+   Interest or mark-up accrued on any conventional loan or advance   30   559,003   315,006
+   Lease liabilities   391,506   121,097   (212,018)   300,585
+   Short term borrowings   59,948,702   -   600,847   60,549,549   Statement of Financial Position - Asset Side:
+   Unclaimed dividend   3,112   4,205,128   (4,205,355)   2,885
+   Long-term and short-term Shariah compliant Investments
+   108,524,601   4,353,070   (10,112,593)   102,765,078
+   Long term investment   9   160,157   198,017
+   Balance as on   Non Cash   Balance as on
+   Cash Flows   Shariah-compliant bank deposits, bank balances, and TDRs
+   July 01, 2024   Changes   June 30, 2025
+   (Rupees ‘000)   Bank balances   20   31,159   26,894
+   Issued, subscribed and paid up share capital   14,017,095   -   -   14,017,095   STATEMENT OF PROFIT OR LOSS
+   Capital reserve - share premium   3,158,734   -   -   3,158,734
+   Long term financing   18,917,362   31,149   12,056,941   31,005,452   Revenue earned from a Shariah-compliant business segment   34   187,698,400   179,405,283
+   Lease liabilities   274,716   245,765   (128,975)   391,506   Break-up of late payments or liquidated damages   -   -
+   Short term borrowings   50,439,844   -   9,508,858   59,948,702   Gain or loss or dividend earned on Shariah compliant investments or
+   -   -
+   Unclaimed dividend   3,077   3,504,274   (3,504,239)   3,112   share of profit from Shariah-compliant associates
+   86,810,828   3,781,188   17,932,585   108,524,601   Profit earned from Shariah-compliant bank deposits,
+   -   -
+   bank balances, or TDRs
+   2026   2025   Exchange gain earned from actual currency   39   -   130,762
+45.   NUMBER OF EMPLOYEES   Exchange gains earned using conventional derivative financial instruments   2,697,889   288,794
+   Profit paid on Islamic mode of financing   40   2,518,088   3,156,998
+   Average number of employees during the year   39,137   37,299   Total Interest earned on any conventional loan or advance   -   -
+   Number of employees at end of the year   41,333   37,957
+   213
+

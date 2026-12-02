@@ -1,0 +1,712 @@
+Label: N108-010
+Company: KAPCO
+Report year (YEAR): 2017
+
+Annual Report
+
+
+
+
+Balance Sheet
+For the year ended june 30, 2017
+
+ 2017 2016
+ Note (Rupees in thousand)
+
+
+EQUITY AND LIABILITIES
+CAPITAL AND RESERVES
+Authorised capital
+ 3,600,000,000 (2016: 3,600,000,000) ordinary
+ shares of Rs 10 each 36,000,000 36,000,000
+Issued, subscribed and paid up capital
+ 880,253,228 (2016: 880,253,228) ordinary
+ shares of Rs 10 each 5 8,802,532 8,802,532
+Capital reserve 6 444,451 444,451
+Unappropriated profit 23,256,226 21,708,105
+ 32,503,209 30,955,088
+NON-CURRENT LIABILITIES
+Long term finances 7 – 386,195
+Liabilities against assets subject to finance lease 8 64,161 47,982
+Deferred liabilities 9 2,138,546 2,511,603
+ 2,202,707 2,945,780
+CURRENT LIABILITIES
+Current portion of long term liabilities 10 411,635 569,057
+Finances under mark-up arrangements - secured 11 46,133,174 41,346,145
+Trade and other payables 12 34,749,856 16,397,140
+ 81,294,665 58,312,342
+CONTINGENCIES AND COMMITMENTS 13 
+ 116,000,581 92,213,210
+
+
+
+The annexed notes 1 to 43 form an integral part of these financial statements. 
+ 
+
+
+
+
+Aftab Mahmood Butt
+Chief Executive
+
+
+60
+----
+2017
+
+
+
+
+2.2.3 Standards, amendments and interpretations to existing standards that are not yet effective but applicable / relevant
+ to the Company’s operations
+ - IFRIC 4, ‘Determining Whether an Arrangement Contains a Lease’ is applicable for annual periods beginning
+ on or after January 1, 2006, however, Securities and Exchange Commission of Pakistan (SECP) granted waiver
+ from the application of IFRIC 4 to all companies including power sector companies. This interpretation provides
+ guidance on determining whether arrangements that do not take the legal form of a lease should, nonetheless, be
+ accounted for as a lease in accordance with IAS 17, ‘Leases’.
+
+Consequently, the Company is not required to account for a portion of its Power Purchase Agreement (PPA) as a
+lease under IAS 17. If the Company were to follow IFRIC 4 and IAS 17, the effect on the financial statements would
+be as follows:
+ 2017 2016
+ (Rupees in thousand)
+
+ De-recognition of property, plant and equipment (10,753,978) (12,565,245)
+ Recognition of lease debtor 4,994,783 5,909,946
+ Decrease in deferred tax liability 725,880 2,297,192
+
+ Decrease in un-appropriated profit at the beginning of the year (4,358,107) (4,757,024)
+ (Decrease) / Increase in profit for the year (675,208) 398,917
+ Decrease in un-appropriated profit at the end of the year (5,033,315) (4,358,107)
+
+ - IFRS 2 (Amendment), ‘Share-based Payment – Group Cash-settled Share-based Payment Transactions’ effective
+ for annual periods beginning on or after January 1, 2010.
+
+ The International Accounting Standards Board (IASB) amended IFRS 2 whereby an entity receiving goods or
+ services is to apply this IFRS in accounting for group cash-settled share-based payment transactions in its financial
+ statements when that entity has no obligation to settle the share-based payment transaction.
+
+ On August 14, 2009, the Government of Pakistan (GOP) launched Benazir Employees’ Stock Option Scheme (“the
+ Scheme”) for employees of certain State Owned Enterprises (SOEs) and non-State Owned Enterprises where
+ GOP holds significant investment (non-SOEs). The Scheme is applicable to permanent and contractual employees
+ who were in employment of these entities, on the date of launch of the scheme, subject to completion of five years
+ vesting period by all contractual employees and by permanent employees in certain instances.
+
+ The Scheme provides for a cash payment to employees on retirement or termination based on the price of shares
+ of respective entities. To administer this scheme, GOP transferred 12% of its investment in such SOEs and non-
+ SOEs to a Trust Fund created for the purpose by each of such entities. The eligible employees would be allotted
+ units by each Trust Fund in proportion to their respective length of service. On retirement or termination such
+ employees would be entitled to receive such amounts from Trust Fund in exchange for the surrendered units as
+ would be determined based on market price for listed entities or breakup value for non-listed entities. The shares
+ relating to the surrendered units would be transferred back to GOP.
+
+ The Scheme also provides that 50% of dividend related to shares transferred to the respective Trust Fund would be
+ distributed amongst the unit-holder employees. The balance 50% dividend would be transferred by the respective
+ Trust Fund to Central Revolving Fund managed by the Privatization Commission of Pakistan for payment to
+ employees against surrendered units. The deficit, if any, in Trust Fund to meet the re-purchase commitments would
+ be met by GOP.
+
+
+ 67
+----
+Annual Report
+
+
+
+
+NOTES TO AND FORMING
+For the year ended june 30, 2017
+ PART OF THE FINANCIAL STATEMENTS
+4.2 Staff retirement benefits
+ The main features of the schemes operated by the Company for its employees are as follows:
+
+(a) The Company operates an approved funded defined benefit pension scheme for all employees with a qualifying
+ service period of ten years. Monthly contribution is made to the fund on the basis of actuarial recommendation. The
+ latest actuarial valuation was carried out as at June 30, 2017. The actual return on plan assets during the year is
+ Rs 364 million (2016: Rs 274 million). The actual return on plan assets represents the difference between the fair
+ value of plan assets at beginning of the year and end of the year after adjustments for contributions made by the
+ Company as reduced by benefits paid during the year.
+
+ The future contribution rate includes allowances for deficit and surplus. Projected unit credit method, using the
+ following significant assumptions, is used for valuation of the scheme:
+
+ - Discount rate: 9.25 percent per annum (2016: 9.00 percent per annum).
+ - Expected rate of increase in salary level: 8.75 percent per annum (2016: 8.50 percent per annum).
+ - Expected rate of increase in pension: 5.50 percent per annum (2016: 5.50 percent per annum).
+
+ Plan assets include long-term Government bonds, term finance certificates of financial institutions, investment in
+ mutual funds and term deposits with banks. Return on Government bonds and debt is at fixed and floating rates.
+
+ The expected expense for the next year ending June 30, 2018 is Rs 22 million as per actuarial valuation. As there is
+ asset in defined benefit plan as at June 30, 2017 so no contribution is required in next year ending June 30, 2018.
+
+(b) The Company also operates an approved funded contributory provident fund for all employees. Equal monthly
+ contributions are made by both the Company and the employees to the fund.
+
+(c) The Company provides medical facilities to its retired employees and eligible dependent family members along
+ with free electricity. Provisions are made annually to cover the obligation on the basis of actuarial valuation and are
+ charged to income. The latest actuarial valuation was carried out as at June 30, 2017.
+
+ Projected unit credit method, using the following significant assumptions, is used for valuation of these schemes:
+
+ - Discount rate: 9.25 percent per annum (2016: 9.00 percent per annum).
+ - Expected rate of increase in medical cost: 7.00 percent per annum (2016: 7.00 percent per annum).
+ - Expected rate of increase in electricity benefit: 9.25 percent per annum (2016: 9.00 percent per annum).
+
+ Retirement benefits are payable to all regular employees on completion of prescribed qualifying period of service
+ under these schemes.
+
+ The Company’s policy with regard to actuarial gains/losses is to immediately recognise all actuarial losses and
+ gains in other comprehensive income under IAS 19, ‘Employee benefits’.
+
+4.3 Property, plant and equipment
+ Property, plant and equipment except freehold land are stated at cost less accumulated depreciation and any
+ identified impairment loss. Freehold land is stated at cost less any identified impairment loss. Cost represents the
+ acquisition price of assets transferred to the Company in accordance with the Transfer Agreement signed between
+ WAPDA and the Company on June 26, 1996 based on a valuation by M/s Stone and Webster using depreciated
+ replacement cost basis.
+
+
+70
+----
+Annual Report
+
+
+
+
+NOTES TO AND FORMING
+For the year ended june 30, 2017
+ PART OF THE FINANCIAL STATEMENTS
+5. Issued, subscribed and paid up capital
+ 2017 2016 2017 2016
+ (Number of shares) (Rupees in thousand)
+
+ 253,000 253,000 Ordinary shares of Rs 10 each
+ fully paid in cash 2,530 2,530
+ 880,000,228 880,000,228 Ordinary shares of Rs 10 each
+ issued as fully paid for
+ consideration other than cash 8,800,002 8,800,002
+ 880,253,228 880,253,228 8,802,532 8,802,532
+
+5.1 There has been no movement in the ordinary share capital of the company.
+
+ Ordinary shares of the Company held by associated undertakings are as follows:
+ 
+ 2017 2016
+ (Number of share)
+
+ Pakistan Water and Power Development Authority (WAPDA) 354,311,133 354,311,133
+ KAPCO Employees Empowerment Trust
+ [Formed under Benazir Employees’ Stock Option Scheme (BESOS)] 48,252,429 48,252,429
+ 402,563,562 402,563,562
+
+6. Capital reserve
+ This represents the value of fuel stock taken over by the Company at the time of take over of Kot Addu Gas Turbine
+ Power Station from WAPDA. The value of stock was not included in the valuation of assets at the time of take over.
+
+ 2017 2016
+ Note (Rupees in thousand)
+
+7. Long term finances
+ Loan from related parties - unsecured 7.1 386,195 926,402
+ Less: Current maturity 386,195 540,207
+ – 386,195
+
+7.1 Loan from related parties - unsecured
+ Lender Currency Amount of Rate of Remaining Interest/
+ loan interest/ number of Mark-
+ outstanding mark-up installments up payable
+ (Rs in thousand) per annum
+
+ 2017
+ WAPDA PKR 386,195 14% 2 equal semi annual installments Semi annually
+ ending June 2018
+ 2016
+ WAPDA PKR 926,402 14% 4 semi annual installments Semi annually
+ ending June 2018
+76
+----
+2017
+
+
+
+
+12.1 Trade creditors include payable to Pakistan State Oil (PSO) amounting to Rs 16,899 million (2016: Rs 671 million)
+ and Sui Northern Gas Pipelines Limited (SNGPL) amounting to Rs 1,266 million (2016: Rs 82 million).
+
+12.2 This represents income tax differential payable to WAPDA in accordance with clause 6.7 and 6.15(a) of Part I of
+ Schedule 6 of Power Purchase Agreement (PPA) on account of difference in income tax rate as provided for in the
+ PPA and the current tax rate as applicable to the Company.
+
+12.3 Movement in Workers’ Welfare Fund is as follows:
+ 2017 2016
+ (Rupees in thousand)
+
+ Opening balance 296,849 312,660
+ Provision made during the year 310,290 296,849
+ 607,139 609,509
+Payment made during the year – (311,662)
+Adjustment 2,428 (998)
+ Closing balance 609,567 296,849
+
+13. Contingencies and commitments
+13.1 Contingencies
+(i) Income tax returns of the Company for tax years 2003 to 2007 were filed, wherein, only normal tax depreciation was
+ claimed. However, the aforesaid returns were revised thereby depreciation and initial allowance earlier claimed in
+ respect of assets in the original income tax returns for tax periods upto June 27, 2006 were not claimed being the
+ date upto which Company was exempt from levy of income tax.
+
+ Tax depreciation in income tax return for tax year 2008 was also claimed with resultant written down value carried
+ forward from tax year 2007, as computed in the revised return of income in accordance with position explained
+ above. Such return and revised returns for tax year 2003 to 2007 were amended by Tax Authorities by restoring
+ the earlier position and were also endorsed by Commissioner Inland Revenue (Appeals) [CIR(A)]. The Company
+ preferred appeal before Income Tax Appellate Tribunal (ITAT) [now Appellate Tribunal Inland Revenue (ATIR)]
+ against the decision of CIR(A) which was decided in Company’s favor in April 2012. No appeal was filed by the Tax
+ Department before High Court within the time stipulated under law.
+
+ Tax Department had filed miscellaneous application for rectification before ATIR which was decided against the
+ Company. Being aggrieved, the Company filed reference with the Honorable Lahore High Court (LHC) against this
+ order. The Honorable LHC granted interim relief to the Company and restrained Tax Department from passing any
+ order on the basis of aforementioned ATIR order.
+
+ The management is of the view that there are meritorious grounds available to defend the foregoing demands.
+ Consequently no provision for such demands has been made in these financial statements.
+
+(ii) The Tax Department issued a sales tax order against the Company for the financial period from June 2008 to June
+ 2013 and created a demand of Rs 10,102 million by apportioning input sales tax between Capacity invoices and
+ Energy invoices and allowed input sales tax allocated to Energy invoices only. The refund claims of the Company
+ during the period falling between the aforementioned period were also rejected by the Tax Authorities. Against the
+ foregoing order, the Company filed an appeal before CIR(A) which was partially decided against the Company.
+ However, CIR(A) instructed the Tax Department to rectify the demand by deleting the sales tax liability in respect
+
+
+ 81
+----
+2017
+
+
+
+
+ In case the liability materializes, the cumulative principal amount of WPPF for the years up to June 30, 2006 and for
+ the year ended June 30, 2017 would amount to Rs 4,167 million (2016: Rs 3,463 million). If it is established that
+ the scheme is applicable to the Company and the Company is liable to pay contribution to the Workers’ Welfare
+ Fund, then these amounts would be recoverable from WAPDA as a pass-through item under the provisions of
+ Power Purchase Agreement.
+
+(iv) WAPDA had raised invoices for liquidated damages to the Company for the years ended June 30, 2009 through
+ 2016 (after taking into account forced outage allowance stipulated under the terms of Power Purchase Agreement)
+ on account of short supply of electricity by the Company, which was due to cash flow constraints of the Company
+ as a result of default by WAPDA in making timely payments. Liquidated damages invoiced to the Company amount
+ to Rs 27,898 million (2016: Rs 27,872 million). Estimated amount of liquidated damages (including un-invoiced
+ liquidated damages till June 30, 2017) are not expected to exceed Rs 27,681 million as at June 30, 2017 (2016:
+ Rs 27,681 million) based on the best estimate of the management of the Company.
+
+ The Company disputes and rejects any claim on account of liquidated damages that may be raised by WAPDA
+ on the premise that its failure to dispatch electricity was due to WAPDA’s non-payment of dues on timely basis to
+ the Company and consequential inability of the Company to make timely payments to its fuel supplier (PSO) that
+ resulted in inadequate level of electricity production owing to shortage of fuel. In this regard, the Company has
+ initiated the dispute resolution procedures specified in the Power Purchase Agreement.
+
+ According to legal advice available with the Company, there are adequate grounds to defend any claim by WAPDA
+ for such liquidated damages since these conditions were imposed on the Company due to circumstances beyond
+ its control. The ultimate outcome of the matter cannot presently be determined, and consequently no provision for
+ such liquidated damages has been made in these financial statements.
+
+(v) The Company has provided bank guarantees in favor of following:
+
+ - Sui Northern Gas Pipelines Limited on account of payment of dues against gas sales etc., amounting to Rs 1,030
+ million (2016: Rs 4,504 million);
+
+ - Punjab Power Development Board on account of Coal Project amounting to Nil (2016: Rs 65 million); and
+
+ - Suppliers on account of equipment hired for use, amounting to Rs 1 million (2016: Nil).
+
+13.2 Commitments
+
+(i) Contracts for capital expenditure are Rs 139 million (2016: Rs 428 million).
+
+(ii) Letters of credit other than for capital expenditure are Rs 316 million (2016: Rs 392 million). 
+ 
+
+
+
+
+ 83
+----
+17
+ 20
+
+
+
+
+ 2017 2016
+ Note (Rupees in thousand)
+
+19. Post retirement benefits
+ Pension 19.1 58,876 3,467
+
+19.1 Pension
+ The amounts recognised in the balance sheet are as follows:
+
+ Fair value of plan assets 2,939,808 2,625,082
+ Present value of defined benefit obligation (2,880,932) (2,621,615)
+ Asset as at June 30 58,876 3,467
+
+ Asset / (liability) as at July 1 3,467 (154,029)
+ Charge to profit and loss account (62,196) (91,431)
+ Contribution paid by the Company 39,753 245,410
+ Remeasurement gains recognised in other comprehensive income 77,852 3,517
+ Asset as at June 30 58,876 3,467
+
+ The movement in the present value of defined benefit
+ obligation is as follows:
+
+ Present value of defined benefit obligation as at July 1 2,621,615 2,350,904
+ Current service cost 72,638 72,508
+ Interest cost for the year 233,835 245,916
+ Benefits paid during the year (89,453) (90,971)
+ Remeasurement losses on obligation 42,297 43,258
+ Present value of defined benefit obligation as at June 30 2,880,932 2,621,615
+
+ The movement in fair value of plan assets is as follows:
+
+ Fair value as at July 1 2,625,082 2,196,875
+ Expected return on plan assets 244,277 226,993
+ Contribution paid by the Company 39,753 245,410
+ Benefits paid during the year (89,453) (90,971)
+ Remeasurement gains on plan assets 120,149 46,775
+ Fair value as at June 30 2,939,808 2,625,082
+
+
+
+ Plan assets are comprised as follows:
+ Mutual funds 62% 41%
+ Interest bearing instruments 35% 46%
+ Other 3% 13%
+ 100% 100%
+
+
+
+
+ 87
+----
+17
+ 20
+
+
+
+
+ 2017 2016
+ Note (Rupees in thousand)
+
+21. Stock-in-trade
+ Furnace oil 5,205,488 2,692,820
+ Diesel 697,911 442,007
+ Coal 11,003 –
+ 5,914,402 3,134,827
+22. Trade debts
+ Trade debts 22.1 90,221,227 69,599,531
+ Less: Provision for doubtful debts 22.2 234,063 222,741
+ 89,987,164 69,376,790
+
+22.1These are considered good except Rs 234 million (2016: Rs 223 million) which are considered doubtful. Trade
+ debts include an overdue amount of Rs 76,896 million (2016: Rs 58,646 million) receivable from WAPDA. The
+ trade debts are secured by a guarantee from the Government of Pakistan under the Facilitation Agreement. These
+ are in the normal course of business and are interest free, however, a penal mark-up of SBP discount rate plus
+ 4 percent per annum is charged in case the amounts are not paid within due dates. Aging analysis of trade
+ receivables is given in note 40.1(b).
+ 2017 2016
+ Note (Rupees in thousand)
+
+22.2 Provision for doubtful debts
+ Opening balance as at July 1 222,741 176,901
+ Add: Provision for the year 12,044 45,840
+ 234,785 222,741
+Less: Trade debts written off against provision 722 –
+ Closing balance as at June 30 234,063 222,741
+
+23. Loans, advances, deposits, prepayments and other receivables
+ Loans to employees - considered good 8,851 8,271
+ Advances to suppliers - considered good 23.1 53,794 50,208
+ Sales tax claims recoverable from Government 23.2 3,085,171 774,921
+ Income tax - refundable 275,542 –
+ Prepayments 5,376 27,661
+ Claims recoverable from WAPDA as pass through items:
+ Workers’ Welfare Fund 609,566 296,848
+ Workers’ Profit Participation Fund – 684,164
+ 23.3 609,566 981,012
+ Security deposits 23.4 7,041 6,171
+ Refundable from Workers’ Profit Participation Fund 23.5 – 836
+ Advance for coal expansion project 23.6 – 111,967
+ Insurance claim receivable - net of provision:
+ Insurance claim receivable 94,274 94,274
+ Less: Provision for insurance claim receivable 23.7 (18,481) (94,274)
+ 75,793 –
+Other receivables 35,926 22,453
+ 4,157,060 1,983,500
+
+
+
+ 89
+----
+Annual Report
+
+
+
+
+NOTES TO AND FORMING
+For the year ended june 30, 2017
+ PART OF THE FINANCIAL STATEMENTS
+23.1 Advances to suppliers include amounts due from WAPDA amounting to Rs 1 million (2016: Rs 21 million). These
+ are in the normal course of business and are interest free.
+
+23.2 Sales tax recoverable includes an amount of Rs 1,191 million against which Sales Tax Refund Payment Order
+ (RPO) has been issued to KAPCO by FBR and filed sales tax refund of Rs 724 million which has been deferred by
+ the Tax Department.
+
+23.3 This represents amount provided for Workers’ Welfare Fund pertaining to financial year ended June 30, 2016 and
+ June 30, 2017, which will be paid to Taxation authorities and invoiced to WAPDA upon adjudication of case pending
+ before Honorable Supreme Court of Pakistan regarding applicability of Workers’ Welfare Fund being contested by
+ another company. Under section 14.2(a) of Part III of Schedule 6 to the Power Purchase Agreement (PPA) with
+ WAPDA, payments to Workers’ Welfare Fund and Workers’ Profit Participation Fund are recoverable from WAPDA
+ as pass through items.
+
+23.4 All the security deposits are non-interest bearing.
+ 2017 2016
+ (Rupees in thousand)
+
+23.5 Workers’ Profit Participation Fund
+ Opening (refundable) / payable as at July 1 (836) 44,384
+ Add: Reversal / provision for the year 836 684,164
+ – 728,548
+Less: Payments made during the year – 729,384
+ Closing payable / (refundable) as at June 30 – (836)
+
+23.6The Company initiated coal expansion project during year ended June 30, 2014 under the initiatives of Punjab
+ Power Development Board (PPDB). For this purpose, a special purpose vehicle was incorporated under the name
+ of KAPCO Energy (Private) Limited (KEPL) on April 30, 2014. The share capital of KEPL was not subscribed uptil
+ June 30, 2017. The ultimate outcome of the coal project is not certain as the Government of Pakistan (GoP) has
+ changed its policy with respect to construction of new power projects on imported fuel, therefore, the development
+ cost incurred on the coal expansion project has been charged off.
+ 2017 2016
+ Note (Rupees in thousand)
+
+23.7 Provision for insurance claim
+ Opening balance as at July 1 94,274 –
+ Add: Provision for the year – 94,274
+ 94,274 94,274
+Less: Reversal of provision 23.7.1 (75,793) –
+ Closing balance as at June 30 18,481 94,274
+
+23.7.1 During the year, the Company reversed provision for insurance claim receivable pursuant to acceptance of
+ insurance claim by the insurance company amounting Rs 76 million.
+
+
+
+
+90
+----
+2017
+
+
+
+
+ 2017 2016
+ Note (Rupees in thousand)
+
+24. Cash and bank balances
+ At banks on:
+ - Current accounts 223,219 219,340
+ - Savings accounts 406,206 378,100
+ 24.1 629,425 597,440
+ In hand 293 210
+ 629,718 597,650
+
+24.1 Included in these are total restricted funds of Rs 47 million (2016: Rs 35 million) held by banks under lien as margin
+ against letters of credit. The balances in savings accounts are placed under markup arrangements and bear
+ markup ranging from 4.0 percent to 5.5 percent (2016: 4.5 percent to 6 percent) per annum.
+
+24.2Included in bank balance is an amount of Rs 0.006 million (2016: Nil) placed in Al Baraka Bank (Pakistan) Limited
+ under an arrangement permissible under Shariah.
+ 2017 2016
+ Note (Rupees in thousand)
+
+25. Sales
+ Energy purchase price 75,345,365 55,868,258
+ Sales tax (11,321,795) (9,340,707)
+ Net energy purchase price 64,023,570 46,527,551
+ Capacity purchase price 17,823,411 17,650,838
+ 81,846,981 64,178,389
+
+26. Cost of sales
+ Fuel cost 62,063,351 44,821,350
+ Salaries, wages and benefits 26.1 1,543,934 1,456,392
+ Plant maintenance 26.3 299,357 263,143
+ Gas turbines overhauls 26.3 902,393 666,627
+ Repair and renewals 26.3 452,043 1,356,313
+ Depreciation on property, plant and equipment 14.1 2,237,888 2,186,370
+ Amortization on intangible assets 15.1 4,689 4,857
+ Liquidated damages 2,608 –
+ Provision for store obsolescence 20.3 160,362 15,409
+ 67,666,625 50,770,461
+
+
+
+
+ 91
+----
+Annual Report
+
+
+
+
+NOTES TO AND FORMING
+For the year ended june 30, 2017
+ PART OF THE FINANCIAL STATEMENTS
+ 2017 2016
+ Note (Rupees in thousand)
+
+29. Other income
+ Income from financial assets
+ Income on bank deposits 24.1 22,093 22,816
+ Interest on loans to employees 2,860 2,856
+ Interest on late payment - WAPDA 4,824,635 3,942,032
+ 4,849,588 3,967,704
+Income from non-financial assets
+ Profit on disposal of property, plant and equipment 3,896 1,561
+ Colony electricity 6,318 5,309
+ Provisions and unclaimed balances written back 75,793 19,039
+ Scrap sales 35,445 11,103
+ House rent recovery 10,694 10,681
+ Others 9,504 25,316
+ 141,650 73,009
+ 4,991,238 4,040,713
+30. Finance cost
+ Interest and mark up including commitment charges on
+ - long term loan from WAPDA - unsecured 109,960 185,589
+ - finances under markup arrangements - secured 2,854,340 2,569,185
+ - credit supplies of raw material 1,423,797 419,719
+ - liabilities against assets subject to finance lease 4,494 6,040
+ Exchange loss 1,305 14,549
+ Bank and other charges 31,046 41,651
+ 4,424,942 3,236,733
+
+31. Taxation
+ Current tax
+ - Current year 5,042,433 4,988,044
+ - Prior year (423) 225
+ 5,042,010 4,988,269
+Deferred tax (415,954) (376,040)
+ 4,626,056 4,612,229
+
+
+
+
+94
+----
+Annual Report
+
+
+
+
+NOTES TO AND FORMING
+For the year ended june 30, 2017
+ PART OF THE FINANCIAL STATEMENTS
+33. Transactions with related parties
+ The related parties comprise associated undertakings, key management personnel and post retirement benefit
+ plans. The Company in the normal course of business carries out transactions with various related parties. Amounts
+ due to/from related parties are shown under payables and receivables and remuneration of the key management
+ personnel is disclosed in note 32. Other significant transactions with related parties are as follows:
+
+ 2017 2016
+ Relationship with the Company Nature of transaction (Rupees in thousand)
+
+ i. Associated undertakings Sale of goods and electricity 81,846,981 64,178,389
+ Interest expense 109,960 185,589
+ Interest income on late payment 4,824,635 3,942,032
+ Bad debts written off 763 6,414
+ Provision for doubtful debts 12,044 45,840
+ Dividend paid 3,643,200 3,623,072
+ Purchase of services 1,000 1,402
+ ii. Post retirement benefit plans Expense charged 177,255 218,073
+
+ Sale and purchase transactions with related parties are carried out on mutually agreed terms.
+
+34. Non-adjusting events after the balance sheet date
+34.1 The Board of Directors of the Company have proposed a final dividend for the year ended June 30, 2017 of Rs 4.75
+ (2016: Rs 4.75) per share amounting to Rs 4,181 million (2016: Rs 4,181 million) at their meeting held on August
+ 22, 2017 for approval of members at the Annual General Meeting to be held on October 19, 2017. These financial
+ statements do not reflect this dividend payable.
+
+34.2 Subsequent to the year end, the Company has submitted a bid to acquire 172,582,000 ordinary shares (constituting
+ 14.91%) of Hub Power Company Limited (“HUBCO”) which are being offered by Dawood Hercules Corporation
+ Limited (“DHCL”) and an additional 28,502,105 ordinary shares (constituting 2.46%) of HUBCO being offered by
+ some other shareholders. The outcome of the bid is not presently known.
+
+ 2017 2016
+ MWh MWh
+
+35. Capacity and production
+ Annual dependable capacity [based on 8,760 hours (2016: 8,784 hours)] 11,756,064 11,788,128
+ Actual energy delivered 7,334,896 6,582,630
+
+ Capacity for the power plant taking into account all the planned scheduled outages is 10,631,395 MWh (2016:
+ 10,583,936 MWh). Actual energy delivered by the plant is dependent on the load demanded by WAPDA and the
+ plant availability.
+
+36. Rates of exchange
+ Liabilities in foreign currencies as on June 30, 2017 have been translated into Rupees at USD 0.9528 (2016: USD
+ 0.9551), EURO 0.8354 (2016: EURO 0.8598), GBP 0.7356 (2016: GBP 0.7123) and YEN 106.9862 (2016: YEN
+ 98.1740) equal to Rs 100.
+
+
+
+
+96
+----
+Annual Report
+
+
+
+
+NOTES TO AND FORMING
+For the year ended june 30, 2017
+ PART OF THE FINANCIAL STATEMENTS
+ The following are the contractual maturities of financial liabilities as at June 30, 2016:
+
+ Carrying Less than One to five More than
+ amount one year years five years
+ (Rupees in thousand)
+
+ Long term loan - unsecured 926,402 540,207 386,195 –
+ Liabilities against assets subject
+ to finance lease 76,832 28,850 47,982 –
+ Finances under mark-up
+ arrangements - secured 41,346,145 41,346,145 – –
+ Trade and other payables 15,841,712 15,841,712 – –
+ 58,191,091 57,756,914 434,177 –
+
+40.2 Fair values of financial assets and liabilities
+ Fair value is the price that would be received to sell an asset or paid to transfer a liability in an orderly transaction
+ between market participants at measurement date. Underlying the definition of fair value is the presumption that
+ the Company is a going concern without any intention or requirement to curtail materially the scale of its operations
+ or to undertake a transaction on adverse terms. The carrying values of all financial assets and liabilities reflected
+ in these financial statements approximate their fair values. Fair value is determined on the basis of objective
+ evidence at each reporting date.
+
+ Specific valuation techniques used to value financial instruments include: 
+ 
+ - Quoted prices (unadjusted) in active markets for identical assets or liabilities (level 1). 
+ 
+ - Inputs other than quoted prices included within level 1 that are observable for the asset or liability, either directly
+ (that is, as prices) or indirectly (that is, derived from prices) (level 2). 
+ 
+ - Inputs for the asset or liability that are not based on observable market data (that is, unobservable inputs)
+ (level 3).
+ 
+ As of reporting date, there were no Level 1, 2 or 3 assets or liabilities during prior or current year.
+
+
+
+
+102

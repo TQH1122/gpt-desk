@@ -1,0 +1,505 @@
+Label: N09-011
+Company: Worldcall Telecom Limited
+Report year (YEAR): 2025
+
+Worldcall achieved a significant milestone through services sales for its technology stack. Worldcall re-purposed and
+customized its Hyperledger® based blockchain platform including web and app services for telecom network sharing.
+The unique solution would be instrumental in promoting shared economy for the UK based client. The delivery of
+software platform offers additional avenues of revenue for Worldcall moving forward. Skill-set developed would also be
+an asset for other client engagements.
+WorldCall Telecom Limited was awarded the 19th Consumers Choice Award on 27 November 2025 in the category of
+“Best Affordable Broadband Service.” This recognition reflects the Company's continued focus on delivering reliable,
+high-quality, and cost-effective broadband solutions to its customers. The award acknowledges the consistent efforts of
+the management and employees in maintaining service standards and enhancing customer satisfaction. The Company
+appreciates the continued trust and support of its customers, which remains central to its commitment to providing
+dependable connectivity and value-driven services.
+Network Transformation and Digital Expansion Strategy WorldCall is implementing a structured transformation plan
+to strengthen its fiber network and expand digital connectivity. The roadmap focuses on a phased FTTH rollout across
+key urban clusters to improve speed, reliability, user experience, and ARPU. Legacy HFC users are being migrated
+through cost-efficient infrastructure reuse, supported by collaboration with SWITCH Fiber to enhance last-mile access
+and regional reach. The Company is also pursuing cross-sector partnerships to accelerate network coverage and
+introduce bundled digital services. These initiatives align with GlobalTech Corporation's broader strategic programs,
+including Center of Excellence (CoE). Collectively, this roadmap reinforces WorldCall's financial sustainability and
+strategic role as a digital bridge for fintech, AI, enterprise automation, and other technology-driven solutions.
+WTL's proven track record of rising from the ashes under the guided leadership of our resilient management ensures that
+we are here to stay and we have not only survived but thrived whichever adversity that has come our way.
+CADNZ:
+The Company in coordination with other partners has finalized Go-to-Market (GTM) plans for its CADNZ product. CADNZ
+is a 360-degree Customer Relationship Management solution with integrated Customer Contact Center specifically
+tailored for the banking and financial sector. It provides system automation interface for financial institutions for their
+digital lending platform needs. All aspects of non-core banking software would be covered by this application. This
+product has huge potential in United States (USA) with small and mid-sized banks and credit unions as primary market.
+The product is modular and in future can be tailored / customized for other possible markets in Europe, UK and Middle
+East. Client engagement has started and on successful sales the Company stands to gain revenues from technology
+assets. The Company continues its investments in software for commercial activation.
+AUDITORS' REPORT
+The External Auditors have given their unqualified opinion on the financial statements of the parent company, on
+standalone basis, for the year ended December 31, 2025 wherein they have given a 'Material Uncertainty relating to
+Going Concern' para on going concern indicating that the Company has accumulated losses of Rs. 19,014.141 million
+and current liabilities exceeds current assets by Rs. 8,254.085 million. These conditions, along with other factors like
+declining revenue and contingencies and commitments as mentioned in note 2.2 to the financial statements, indicate the
+existence of a material uncertainty that may cast significant doubt about the Company's ability to continue as a going
+concern.
+The Company's management however has carried out a going concern assessment of the Company and believes that
+the going concern assumption used for the preparation of these financial statements is appropriate.
+STATEMENT ON CORPORATE AND FINANCIAL REPORTING FRAMEWORK
+In compliance with the provisions of the Listing Regulations of Pakistan Stock Exchange, the Board members are
+pleased to place the following statements on record:
+?The financial statements for the year ended December 31, 2025 present fairly the state of affairs, the results of the
+ operations, cash flow and changes in equity;
+?Proper books of accounts have been maintained;
+?Appropriate accounting policies have been consistently applied in preparation of financial statements for the year
+ ended December 31, 2025 and accounting estimates are based on reasonable and prudent judgment;
+?International Financial Reporting Standards (IFRS), as applicable in Pakistan, have been followed in preparation of
+ financial statements;
+?The systems of internal control are sound in design and has been effectively implemented and monitored;
+?There has been no material departure from the best practices of corporate governance, as detailed in listing
+ regulations as on December 31, 2025;
+
+
+ 52 ANNUAL REPORT 2025
+----
+INDEPENDENT AUDITOR'S REPORT TO THE MEMBERS OF WORLDCALL TELECOM LIMITED
+ REPORT ON THE AUDIT OF THE FINANCIAL STATEMENTS
+We have audited the annexed financial statements of WorldCall Telecom Limited (the Company), which comprise the statement of financial
+position as at December 31, 2025, and the statement of profit or loss, the statement of comprehensive income, the statement of changes in
+equity, the statement of cash flows for the year then ended and notes to the financial statements, including material accounting policy information
+and other explanatory information, and we state that we have obtained all the information and explanations which, to the best of our knowledge
+and belief, were necessary for the purposes of the audit.
+In our opinion and to the best of our information and according to the explanations given to us, the statement of financial position, the statement
+of profit or loss, the statement of comprehensive income, the statement of changes in equity and the statement of cash flows together with the
+notes forming part thereof conform with the accounting and reporting standards as applicable in Pakistan and give the information required by
+the Companies Act, 2017 (XIX of 2017), in the manner so required and respectively give a true and fair view of the state of the Company's affairs
+as at December 31, 2025 and of the loss and other comprehensive income, the changes in equity and its cash flows for the year then ended.
+Basis for Opinion
+We conducted our audit in accordance with International Standards on Auditing (ISAs) as applicable in Pakistan. Our responsibilities under
+those standards are further described in the Auditor's Responsibilities for the Audit of the Financial Statements section of our report. We are
+independent of the Company in accordance with the International Ethics Standards Board for Accountants' Code of Ethics for Professional
+Accountants as adopted by the Institute of Chartered Accountants of Pakistan (the Code) and we have fulfilled our other ethical responsibilities in
+accordance with the Code. We believe that the audit evidence we have obtained is sufficient and appropriate to provide a basis for our opinion.
+Material Uncertainty Relating to Going Concern
+We draw attention to Note 2.2 in the annexed financial statements, which states that the company has incurred a loss after taxation of Rs. 456.019
+million during the year ended December 31, 2025 (2024: Rs. 1,358.609 million) which includes the impact of write back of liabilities for Rs.
+400.802 million (2024: 57.646 million). As at December 31, 2025, the accumulated loss of the Company stands at Rs 19,014.141 million. (2024:
+Rs. 18,763.413 million) and its current liabilities exceed current assets by Rs. 8,254.085 million (2024: RS. 8,267.772 million).
+These conditions along with contingencies and commitments as mentioned in note 20, indicate the existence of material uncertainty that cast
+significant doubt about the Company's ability to continue as a going concern and therefore, it may be unable to realize its assets and discharge
+its liabilities in the normal course of business. Our opinion is not modified in respect of this matter.
+Emphasis of Matter Paragraph
+We draw attention to note 27 to the accompanying financial statements, wherein the Company recognize deferred tax asset of Rs. 1,651.370
+million, the realization of which would depend on generation of sufficient profits in the future as projected by the management. Our opinion is not
+modified in respect of this matter.
+Key Audit Matter(s)
+Key audit matters are those matters that, in our professional judgment, were of most significance in our audit of the financial statements of the
+current year. These matters were addressed in the context of our audit of the financial statements as a whole, and in forming our opinion thereon,
+and we do not provide a separate opinion on these matters.
+In addition to the matter described in the Material Uncertainty Related to Going Concern section and Emphasis of Matter paragraph, we have
+determined the matters described below to be the key audit matters to be communicated in our report.
+Following are the Key audit matter(s):
+
+ Sr. No. Key Audit Matter(s) How the matter was addressed in our audit
+ 01. Revenue Recognition Our audit procedures to assess the recognition of revenue amongst
+ others, include the following:
+ The Company has reported revenue amounting to Rs.
+ · Obtained an understanding of the process relating to
+ 5,991.182 million for the year ended December 31, 2025. For
+ recognition of revenue and testing the design, implementation
+ details refer note 37 to the financial statements. and operating effectiveness of key internal controls over
+ There is a risk around the accuracy and completeness of recording of revenue;
+ revenue recorded. The complex billing system involves · Compared a sample of transactions comprising of various
+ processing a large volume of data making it inherent industry revenue streams recorded during the year with relevant
+ risk. underlying supporting documents and cash receipt where
+ applicable;
+ We identified recognition of revenue as a key audit matter · We evaluated the relevant IT systems and the design of
+ because; controls, and tested the operating effectiveness of controls
+ (I) revenue is one of the key performance indicators of the over the;
+ Company · Captured and recording of revenue transactions;
+ (ii) it gives rise to an inherent risk that revenue could be authorization of rate changes and the input of this information
+ subject to misstatement to meet expectations or targets to the billing systems- and calculation of amounts billed to
+ and customers;
+ · We also tested a sample of customer bills and checked these
+ (iii) recognition and measurement of revenue and contract to cash received from customers;
+ related assets may involve significant judgement as per · Assessing the appropriateness of accounting policies for
+ IFRS-15 “Revenue from Contracts with Custo
+----
+STATEMENT OF FINANCIAL POSITION AS AT DECEMBER 31, 2025
+ December 31, 2025 December 31, 2024
+ Note -----------(Rupees in '000)-----------
+SHARE CAPITAL AND RESERVES
+Authorized share capital 29,000,000 29,000,000
+Ordinary share capital 5 14,124,134 14,124,134
+Preference share capital 6 890,665 890,665
+Dividend on preference shares 7 320,329 320,329
+Capital reserves 8 272,796 233,279
+Accumulated loss (19,014,141) (18,763,413)
+Surplus on revaluation of fixed assets 9 3,035,276 3,237,162
+ (370,941) 42,156
+NON-CURRENT LIABILITIES
+Term finance certificates 10 - 252,764
+Long term financing 11 174,958 321,928
+Sponsor's loan 12 2,854,998 2,491,848
+License fee payable 13 45,513 45,513
+Post employment benefits 14 197,613 188,527
+Lease liabilities 15 133,215 177,079
+ 3,406,297 3,477,659
+CURRENT LIABILITIES
+Trade and other payables 16 7,438,652 7,505,354
+Accrued mark up 17 1,655,911 1,624,317
+Current and overdue portion of non-current liabilities 18 2,178,729 1,847,296
+Short term borrowings 19 32,745 108,805
+Unclaimed dividend 1,807 1,807
+Provision for taxation - net 75,000 312,908
+ 11,382,844 11,400,487
+Contingencies and Commitments 20 - -
+TOTAL EQUITY AND LIABILITIES 14,418,200 14,920,302
+
+Property, plant and equipment 21 6,206,931 6,594,144
+Right of use assets 22 3,217,213 3,412,141
+Intangible assets 23 139,400 57,540
+Investment properties 24 65,400 59,400
+Long term investment 25 - -
+Long term trade receivable 26 - -
+Deferred taxation 27 1,651,370 1,655,250
+Long term deposits 28 9,127 9,112
+ 11,289,441 11,787,587
+CURRENT ASSETS
+Stores and spares 29 . 23,404 22,997
+Stock-in-trade 30 210,858 210,858
+Trade debts 31 1,243,150 1,118,108
+Loans and advances 32 566,711 622,998
+Deposits and prepayments 33 781,997 745,673
+Short term investments 34 59,627 41,922
+Other receivables 35 221,827 270,726
+Cash and bank balances 36 21,185 99,433
+ 3,128,759 3,132,715
+TOTAL ASSETS 14,418,200 14,920,302
+
+The annexed notes from 1 to 55 form an integral part of these financial statements.
+
+
+
+
+CHIEF EXECUTIVE OFFICER DIRECTOR CHIEF FINANCIAL OFFICER
+
+
+ 72 ANNUAL REPORT 2025
+----
+NOTES TO AND FORMING PART OF THE FINANCIAL STATEMENTS
+Note 1 FOR THE YEAR ENDED DECEMBER 31, 2025
+The Company and its Operations
+1.1 Worldcall Telecom Limited ("the Company") is a public limited Company incorporated in Pakistan on March 15, 2001 under the
+ repealed Companies Ordinance, 1984 (now the Companies Act, 2017). Its shares are quoted on Pakistan Stock Exchange. The
+ Company commenced its operations on December 01, 2004 and is engaged in providing Long Distance & International ("LDI")
+ services in Pakistan; re-broadcasting international/national satellite/terrestrial wireless and cable television and radio signals;
+ interactive communication and to establish, maintain and operate the licensed telephony services. The Company is domiciled in
+ Pakistan and its registered office cum principal place of business is situated at Plot # 112-113, Block S, Quaid e Azam Industrial
+ Estate Kot Lakhpat Lahore.
+1.1.1 Worldcall Services (Pvt.) Limited is the Parent Company. Global Tech Corporation (GTC) owned 100% shares of both M/s
+ Worldcall Services (Pvt.) Ltd and Ferret Consulting FZC and after the consummation of the contemplated transaction GTC has
+ become ultimate holding Company. The ultimate beneficial ownership remains unchanged. GTC is registered in USA and its
+ principal office is situated at 3550 Barron Way Suite 13a. Reno. NV 89511.
+1.2 Geographical location and address of all business units of the Company are as follows:
+ Business unit Address
+ Main Offices Plot # 112-113, Block S, Quid-e-Azam Industrial Estate, Kot Lakh Pat, Lahore.
+ Y-194/1, Commercial Phase-III, DHA, Lahore.
+ Ali Tower, 105-BII, MM Alam Road, Lahore.
+ Regional
+ Shop # 35,34, J-I Market, WAPDA Town, Lahore.
+ offices
+ Suite No. 302-304, 3rd floor, The Plaza, G-7, Block-9, Clifton, Karachi
+ House # 81, FG Colony, Hassan Garhi Shami Road, Peshawar.
+ Warehouse Plot # 112-113 Block-S, Quaid-e-Azam Industrial Estate, Kot Lakhpat, Lahore.
+ Office # 315, Plot # G-7,The Plaza, Block-9, Clifton, Karachi.
+ Plot # 112-113 Block-S, Quaid-e-Azam Industrial Estate, Kot Lakh Pat, Lahore.
+ Headends
+ P-1410-11-B, People's Colony-1, Faisalabad.
+ Plot # 321, St # 04, Sector I-9/3, Islamabad.
+Note 2
+Basis of Preparation
+2.1 Statement of compliance
+ These financial statements have been prepared in accordance with the accounting and reporting standards as applicable in
+ Pakistan. The accounting and reporting standards applicable in Pakistan comprise of:
+ - IFRS Accounting Standards issued by the International Accounting Standards Board (IASB) as notified under the
+ Companies Act, 2017; and
+ - Provisions of, directives and notifications issued under the Companies Act, 2017.
+ Where provisions of, directives and notifications issued under the Companies Act, 2017 differ from the IFRS Accounting
+ Standards, the provisions of directives, and notifications issued under the Companies Act, 2017 have been followed.
+ The financial statements provide comparative information in respect of the previous year. These financial statements are the
+ separate financial statements of the Company in which investment in subsidiary is reported on the basis of cost less impairment
+ losses, if any. In addition to these separate financial statements, the Company also prepares consolidated financial statements.
+2.2 Going concern assumption
+2.2.1 The Company has incurred a net loss of Rs. 456.019 million during the year ended December 31, 2025 (2024: Rs. 1,358.609
+ million). As at December 31, 2025, the accumulated loss of the Company stands at Rs. 19,014.141 million (December 31, 2024:
+ Rs. 18,763.413 million) and its current liabilities exceed its current assets by Rs. 8,254.085 million (December 31, 2024: Rs.
+ 8,267.772 million). Further, the Company’s telecommunication licenses to provide Long Distance &Int'l (LDI) &Fixed Local
+ loop(FLL) services expired in July 2024,and as of the reporting date, the matter concerning renewal of FLL Licenses is
+ pending before the Honorable Islamabad High Court, however, PTA has renewed the LDI License subject to certain conditions,
+ some of them have been assailed by the Company before the Sindh High Court at Karachi, whereas remaining has been
+ fulfilled. The Honorable Court has restrained the PTA from taking coercive measures against the Company. The matter is
+ pending adjudication. These conditions, in conjunction with contingencies and commitments as mentioned in note 20, indicate
+ the existence of material uncertainty that cast significant doubt about the Company's ability to continue as a going concern and
+ therefore, it may be unable to realize its assets and discharge its liabilities in the normal course of business.
+
+2.2.2 Net Liabilities Position - Risk Mitigation
+ As mentioned above, there is a net current liability position of approximately Rs. 8.603 billion as on the reporting date, which has
+ the following major components:
+ Description Note Rs in million
+ Short term Borrowings 2.2.2.1 33
+ Pakistan Telecommunication Authority (PTA) 2.2.2.2 2,401
+ Claims of Parties Challenged 2.2.2.3 562
+ Contract liabilities 2.2.2.4 1,030
+ Provision for taxation 2.2.2.5 75
+ 4,101
+ The management believes that certain balances included in the above amounts do not represent immediately payable liabilities
+ as detailed below:
+
+
+ 77 ANNUAL REPORT 2025
+----
+INDEPENDENT AUDITORS' REPORT
+ TO THE MEMBERS OF WORLDCALL TELECOM LIMITED
+ REPORT ON THE AUDIT OF THE CONSOLIDATED FINANCIAL STATEMENTS
+Opinion
+We have audited the annexed consolidated financial statements of WorldCall Telecom Limited and its subsidiary (the Group), which comprise
+the consolidated statement of financial position as at December 31,2025, and the consolidated statement of profit or loss, the consolidated
+statement of comprehensive income, the consolidated statement of changes in equity, the consolidated statement of cash flows for the year
+then ended, and notes to the consolidated financial statements, including material accounting policy information and other explanatory
+information.
+In our opinion, consolidated financial statements give a true and fair view of the consolidated financial position of the group as at December 31,
+2025 and of its consolidated financial performance and its consolidated cash flows for the year then ended in accordance with the accounting
+and reporting standards as applicable in Pakistan.
+Basis for Opinion
+We conducted our audit in accordance with International Standards on Auditing (ISAs) as applicable in Pakistan. Our responsibilities under
+those standards are further described in the Auditor's Responsibilities for the Audit of the Consolidated Financial Statements section of our
+report. We are independent of the Group in accordance with the International Ethics Standards Board for Accountants' Code of Ethics for
+Professional Accountants as adopted by the Institute of Chartered Accountants of Pakistan (the Code) and we have fulfilled our other ethical
+responsibilities in accordance with the Code. We believe that the audit evidence we have obtained is sufficient and appropriate to provide a basis
+for our opinion.
+Material Uncertainty relating to Going Concern
+We draw attention to Note 2.2 in the annexed consolidated financial statements, which states that the Group has incurred a loss after taxation of
+Rs. 459.293 million during the year ended December 31, 2025 (2024: Rs. 1,363.938 million) which includes the impact of write back of liabilities
+for Rs. 400.802 million (2024: Rs. 57.646 million). As at December 31, 2025, the accumulated loss of the Group stands at Rs. 19,050.713 million
+(2024: Rs. 18,796.711 million) and its current liabilities exceed its current assets by Rs. 8,291.023 million (2024: Rs. 8,301.733 million). These
+conditions along with contingencies and commitments as mentioned in note 20, indicate the existence of material uncertainties that cast
+significant doubt about the Group's ability to continue as a going concern and therefore, it may be unable to realize its assets and discharge its
+liabilities in the normal course of business. Our opinion is not modified in respect of this matter.
+Emphasis of Matter Paragraph
+We draw attention to note 26 to the accompanying financial statements, wherein the Group recognize deferred tax asset of Rs. 1,651.370 million,
+the realization of which would depend on generation of sufficient profits in the future as projected by the management. Our opinion is not
+modified in respect of this matter.
+Key Audit Matter(s)
+Key audit matters are those matters that, in our professional judgement, were of most significance in our audit of the Consolidated financial
+statements of the current period. These matters were addressed in the context of our audit of the consolidated financial statements as a whole,
+and in forming our opinion thereon, and we do not provide a separate opinion on these matters.
+In addition to the matter described in the Material Uncertainty Related to Going Concern section and Emphasis of Matter paragraph, we have
+determined the matters described below to be the key audit matters to be communicated in our report.
+Following are the Key audit matter(s):
+
+Sr. No. Key Audit Matter(s) How the matter was addressed in our audit
+ 01. Revenue Recognition Our audit procedures to assess the recognition of revenue
+ ·
+ The Group has reported revenue amounting to Rs. 5,991.182 amongst others, include the following:
+ million for the year ended December 31, 2025 for details refer Obtaining an understanding of the process relating to
+ ·
+ note 36 to the financial statements. recognition of revenue and testing the design, implementation
+ and operating effectiveness of key internal controls over
+ recording of revenue.
+ There is a risk around the accuracy and completeness of
+ Comparing a sample of transactions comprising of various
+ ·
+ revenue recorded. The complex billing system that involves
+ revenue streams recorded during the year with relevant
+ processing a large volume of data making it inherent industry underlying supporting documents and cash receipt where
+ risk. applicable.
+ We identified recognition of revenue as a key audit matter We evaluated the relevant IT systems and the design of
+ ·
+ because; controls, and tested the operating effectiveness of controls
+ (i) revenue is one of the key performance indicators of the over the:
+ Company o capturing and recording of revenue transactions;
+ o authorization of rate changes and the input of this
+ (ii) it gives rise to an inherent risk that revenue could be information to the billing systems- and
+ subject to misstatement to meet expectations or targets o calculation of amounts billed to customers.
+ and We also tested a sample of customer bills and checked these to
+ ·
+ (iii) recognition and measurement of revenue and contract cash received from customers.
+ related assets may involve significant judgement as per Assessing the appropriateness of accounting policies for
+ ·
+ IFRS-15 “Revenue from Contracts with Customers'”. revenue recognition and relevant contract assets and liabilities
+ for compliance with applicable financial reporting framework
+ including their correct application to the amounts recognized
+ during the year
+ Inspecting journal entries relating to revenue recognized
+ ·
+ during the year and the corresponding underlying
+ documentation f
+----
+CONSOLIDATED STATEMENT OF FINANCIAL POSITION AS AT DECEMBER 31, 2025
+ December 31, 2025 December 31, 2024
+ Note -----------(Rupees in '000)-----------
+SHARE CAPITAL AND RESERVES
+Authorized share capital 29,000,000 29,000,000
+
+Ordinary share capital 5 14,124,134 14,124,134
+Preference share capital 6 890,665 890,665
+Dividend on preference shares 7 320,329 320,329
+Capital reserves 8 272,796 233,279
+Accumulated loss (19,050,713) (18,796,711)
+Surplus on revaluation of fixed assets 9 3,035,276 3,237,162
+ (407,513) 8,858
+NON-CURRENT LIABILITIES
+Term finance certificates 10 - 252,764
+Long term financing 11 174,958 321,928
+Sponsor's loan 12 2,854,998 2,491,848
+License fee payable 13 45,513 45,513
+Post employment benefits 14 197,613 188,527
+Lease liabilities 15 133,215 177,079
+ 3,406,297 3,477,659
+CURRENT LIABILITIES
+Trade and other payables 16 7,441,075 7,507,776
+Accrued mark up 17 1,655,911 1,624,317
+Current and overdue portion of non-current liabilities 18 2,178,729 1,847,296
+Short term borrowings 19 32,745 108,805
+Unclaimed dividend 1,807 1,807
+Provision for taxation - net 74,967 312,876
+ 11,385,234 11,402,877
+Contingencies and Commitments 20 - -
+
+TOTAL EQUITY AND LIABILITIES 14,384,018 14,889,394
+
+Property, plant and equipment 21 6,207,297 6,594,807
+Right of use assets 22 3,217,213 3,412,141
+Intangible assets 23 139,400 57,540
+Investment properties 24 65,400 59,400
+Long term trade receivable 25 - -
+Deferred taxation 26 1,651,370 1,655,250
+Long term deposits 27 9,127 9,112
+CURRENT ASSETS 11,289,807 11,788,250
+Stores and spares 28 23,404 22,997
+Stock-in-trade 29 210,858 210,858
+Trade debts 30 1,243,348 1,118,306
+Loans and advances 31 566,747 623,035
+Deposits and prepayments 32 781,997 745,673
+Short term investments 33 59,628 41,922
+Other receivables 34 187,027 238,903
+Cash and bank balances 35 21,202 99,450
+ 3,094,211 3,101,144
+TOTAL ASSETS 14,384,018 14,889,394
+The annexed notes from 1 to 54 form an integral part of these financial statements.
+
+
+
+
+CHIEF EXECUTIVE OFFICER DIRECTOR CHIEF FINANCIAL OFFICER
+
+
+ 138 ANNUAL REPORT 2025
+----
+PATTERN OF SHAREHOLDING
+ AS AT 31 DECEMBER 2025
+
+ Incorporation Number : 0042200 OF 15-03-2001
+
+ NO. OF SHAREHOLDING TOTAL
+SHAREHOLDERS FROM TO SHARES HELD
+ 3410 1 - 100 119,239
+ 3108 101 - 500 1,087,035
+ 4702 501 - 1,000 3,603,278
+ 6601 1,001 - 5,000 18,982,616
+ 2845 5,001 - 10,000 23,338,687
+ 5778 10,001 - 50,000 154,956,803
+ 2223 50,001 - 100,000 177,846,601
+ 2912 100,001 - 500,000 694,851,253
+ 610 500,001 - 1,000,000 459,425,419
+ 568 1,000,001 - 5,000,000 1,188,840,758
+ 89 5,000,001 - 15,000,000 695,842,323
+ 12 15,000,001 - 50,000,000 328,146,456
+ 5 50,000,001 - 100,000,000 358,220,000
+ 2 776,410,001 - 776,415,000 877,028,718
+ 32865 Total 4,982,289,186
+
+Categories of Shareholders Shares held Percentage
+
+Directors, Chief Executive Officer and 255,339 0.01%
+their spouses and minor children
+
+
+Associated Companies, Undertakings 877,465,261 17.61%
+and Related parties
+
+NIT and ICP - 0.00%
+
+Banks, 15,979,393 0.32%
+
+Insurance Companies 325,707 0.01%
+
+Modarabas and Mutual Funds 7,492,000 0.15%
+
+* Shareholders holding 10% or more 854,914,152 17.16%
+
+General Public
+a. Local 3,371,793,568 67.68%
+b. Foreign 255,631,584 5.13%
+
+Others
+ - Joint Stock Companies 453,209,403 9.10%
+ - Foreign Companies 136,931 0.00%
+Total * 4,982,289,186 100.00%
+
+* Note:- Total is except for shareholders holding 10% or more as some of the
+ shareholders are reflected in more than one category.
+
+
+ 200 ANNUAL REPORT 2025
+----
+WORLDCALL TELECOM LIMITED "(The Company)"
+The Companies Act 2017, Companies Regulations, 2024 [ Section 227(2)(f) and Regulation 30 ]
+ PATTERN OF SHAREHOLDING UNDER CODE OF CORPORATE GOVERNANCE
+ AS ON 31 DECEMBER 2025
+
+CATEGORIES OF SHAREHOLDERS SHAREHOLDERS SHARES HELD PERCENTAGE
+Directors, Chief Executive Officer and their Spouse & Minor Children
+Mr. Mehdi Mohamed Jawad Abdullah Al Abduwani 1 20,000 0.00%
+Mr. Syed Salman Ali Shah 1 9,000 0.00%
+Mr. Muhammad Shoaib 2 222,689 0.00%
+Mr. Babar Ali Syed 1 650 0.00%
+Mr. Muhammad Azhar Saeed 1 500 0.00%
+Mrs. Hina Babar 1 1,000 0.00%
+Mr. Mubasher Lucman 1 500 0.00%
+Mr. Tariq Hasan 1 500 0.00%
+Mr. Abbas Raza 1 500 0.00%
+
+Associated Companies, Undertaking and Related Parties
+Worldcall Services (Pvt.) Limited 2 854,914,152 17.16%
+Ferret Consulting F.Z.C. 2 19,293,176 0.39%
+GlobalTech World (Pvt.) Limited 1 2,923,889 0.06%
+AMB Management Consultants (Pvt.) Limited 1 334,044 0.01%
+
+
+Mutual Funds 2 4,317,000 0.09%
+
+
+Public Sector Companies and Corporations - - 0.00%
+
+Banks, Development Financial Institutions, Non-Banking, Finance 9 15,979,393 0.32%
+Companies
+Insurance Companies 3 325,707 0.01%
+Modarabas 1 3,175,000 0.06%
+
+Executives 2 275,000 0.01%
+
+General Public
+ - Local 30818 3,371,518,568 67.67%
+ - Foreign 1889 255,631,584 5.13%
+Others
+ - Joint Stock Companies 124 453,209,403 9.10%
+ - Foreign Companies 1 136,931 0.00%
+ 32865 4,982,289,186 100.00%
+Shareholders holding 10% or more voting rights in the Company
+WorldCall Services (Pvt.) Limited 2 854,914,152 17.16%
+
+*There was no trading in the shares of the company by Directors, their spouses and minor children.
+
+
+
+
+ 201 ANNUAL REPORT 2025

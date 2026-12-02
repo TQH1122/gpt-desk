@@ -1,0 +1,1018 @@
+Label: N03-022
+Company: The Searle Company Limited
+Report year (YEAR): 2026
+
+Notice of 61th Annual General Meeting
+
+ Party-wise details of such related party transactions are given below:
+
+ Name of Related Party Transactions during the year 2026
+ (Rs. in 000)
+ Corporate service charges 145,200
+ Rent income 22,572
+ International Brands (Private) Limited Income from provision of amenities 15,789
+ Expenses paid by the parent 766
+ Expenses paid by the Company 11,797
+ Revenue 384,392
+ Rent income 5,415
+ Purchases 60,652
+ Income from provision of amenities 3,169
+ IBL Healthcare Limited
+ Payments made on behalf of the Company 1,082
+ Reimbursement of expenses 110,000
+ Royalty 51,000
+ Others 385
+ Advances against equity investment 3,800,000
+ Searle Biosciences (Private) Limited
+ Advance against financial assistance 218,000
+ Revenue 298,115
+ Purchases 63,217
+ Searle Biopharma (Private) Limited Material loan obtained 97,645
+ Reimbursement of expenses 38,513
+ Sale of brands 3,900,000
+ Searle Pharmaceuticals (Private) Limited Advance against financial assistance 144,168
+ Stellar Ventures (Private) Limited Advance against financial assistance 75,050
+ Prime Health (Private) Limited Service charges 7,806
+ Revenue 9,535
+ Salaries 4,549
+ Material loan 8,435
+ Searle IV Solutions (Private) Limited
+ Rent for warehouse 6,502
+ Stock claim 10,765
+ Processing charges 817,413
+ Advance against financial assistance 801,400
+
+
+
+
+60 ANNUAL REPORT 2026
+----
+Notice of 61th Annual General Meeting
+ Name of Related Party Transactions during the year 2026
+ (Rs. in 000)
+ Revenue 25,219,696
+ Rent income 10,232
+ Income from provision of amenities 4,904
+ Inventory claims 1,023,608
+IBL Operations (Private) Limited Discounts claimed 1,171,749
+ Purchases 1,158
+ Expenses paid on behalf of the Company 364,747
+ Sale of vehicles 2,600
+ Purchase of asset 3,628
+United Brands Limited Expenses paid on behalf of the Company 50
+ Rent income 2,984
+ Income from provision of amenities 1,535
+IBL Unisys (Private) Limited IT services 86,637
+ Purchases of IT hardware 12,674
+ Reimbursement of expenses 3,600
+ Office expenses 1,509
+ Carriage and duties services 12,457
+IBL Logistics (Private) Limited Expenses paid on behalf of the Company 526
+ Advance against transportation charges 8,017
+ Rent income 6,816
+ Income from provision of amenities 58,932
+ Architectural & interior designing services 150
+United Retail (Private) Limited Purchases 6,283
+ Expenses paid on behalf of the Company 18,352
+ Purchases of computer equipments 127
+ Advance against supplies 497
+ Rent income 39,473
+ Income from provision of amenities 88,322
+Universal Retail (Private) Limited
+ Purchases 1,798
+ Architectural & interior designing services 2,000
+Multinet (Private) Limited Internet services 1,548
+Karachi Relief Trust Donations 16,600
+Rashid Abdullah Foundation Donations 3,500
+The Citizen Foundation Donations 44,000
+Indus Hospital & Health Network Donations 10,000
+Searle Pakistan Limited (Provident Fund) Interest repayments 2,620
+Staff retirement benefits: Contributions to provident fund 280,503
+ Salaries and other employee benefits 412,432
+ Contributions to provident fund 37,244
+Key management compensation:
+ Advances given 29,100
+ Advances adjusted 10,075
+
+
+ ANNUAL REPORT 2026 61
+----
+UNCONSOLIDATED STATEMENT OF FINANCIAL POSITION
+As at June 30, 2026
+
+
+ Note 2026 2025
+ASSETS Rupees ‘000
+
+Non-current assets
+ Property, plant and equipment 4 8,299,183 7,632,409
+ Right-of-use assets 5 31,110 40,770
+ Investment properties–at cost 6 2,844,578 2,923,493
+ Intangible assets 7 326 12,131
+ Deferred tax asset 8 174,816 1,214,703
+ Long-term investments–subsidiaries 9 12,348,318 9,666,718
+ Long-term loans and deposits 10 7,404 7,457
+ 23,705,735 21,497,681
+Current assets
+ Inventories 11 5,233,605 3,717,103
+ Trade receivables 12 9,594,900 9,487,605
+ Loans and advances 13 3,763,780 2,027,914
+ Trade deposits and short-term prepayments 14 302,327 204,026
+ Other receivables 15 3,142,522 5,261,130
+ Short-term investment–at amortised cost 16 400,000 100,000
+ Taxation–payments less provisions 1,841,792 1,985,688
+ Refunds due from government–sales tax 224,193 254,262
+ Cash and bank balances 17 1,574,996 140,211
+ 26,078,115 23,177,939
+
+Total assets 49,783,850 44,675,620
+
+EQUITY AND LIABILITIES
+
+EQUITY
+
+Share capital
+ Issued, subscribed and paid-up capital 18 5,882,186 5,114,945
+Capital reserves
+ Share premium 9,085,133 9,085,133
+ Revaluation surplus on property, plant and equipment 19 4,873,315 4,582,517
+Revenue reserves
+ General reserve 20 280,251 280,251
+ Unappropriated profit 14,679,707 11,176,837
+Total equity 34,800,592 30,239,683
+
+LIABILITIES
+
+Non-current liabilities
+
+ Employee benefit obligations 21 58,506 58,380
+ Long-term borrowings 22 125,892 46,067
+ Lease liabilities 23 43,470 57,514
+ 227,868 161,961
+Current liabilities
+
+ Trade and other payables 24 6,456,216 6,102,229
+ Short-term borrowings 25 8,034,445 7,910,150
+ Contract liabilities 26 32,186 31,030
+ Unpaid dividend 27 181,909 182,340
+ Unclaimed dividend 36,590 36,827
+ Current portion of lease liabilities 23 14,044 11,400
+ 14,755,390 14,273,976
+Total liabilities 14,983,258 14,435,937
+
+Contingencies and commitments 28
+
+Total equity and liabilities 49,783,850 44,675,620
+
+The annexed notes from 1 to 50 form an integral part of these unconsolidated financial statements.
+
+
+
+
+ Chief Executive Director Chief Financial Officer
+
+ ANNUAL REPORT 2026 99
+----
+Notes to and forming part of the Unconsolidated Financial Statements
+For the year ended June 30, 2026
+
+
+
+
+4.5 The revaluation of leasehold land, building on leasehold land, plant and machinery, vehicles and air-
+ conditioning systems was carried out by an independent valuer, KGT (Private) Limited on June 30,
+ 2026. The previous valuation was carried out by the same valuer on June 30, 2025.
+
+
+4.6 This includes owner occupied portion of investment property (One IBL Center) being used by the
+ Company. The owner occupied portion has been determined on the basis of total covered area
+ occupied by the Company i.e. 20,184 square fts (2025: 20,184 square fts), in terms of percentage
+ 13.91% (2025: 13.91%). The net book value of the owner occupied portion is Rs. 299.22 million
+ (2025: Rs. 303.71 million), having a fair value of Rs. 1,508.46 million (2025: Rs. 1,475.87 million).
+
+
+4.7 This includes purchase of office equipment from the related parties–IBL Unisys (Private) Limited and
+ United Retail (Private) Limited amounting to Rs. 8.45 million (2025: Rs. 0.41 million) and Rs. 0.13
+ million (2025: Rs.Nil) respectively.
+ 2026 2025
+ Rupees ‘000
+
+
+4.8 Depreciation for the year has been allocated as follows:
+
+
+ Cost of sales 491,968 411,620
+ Distributions cost 41,593 30,861
+ Administrative expenses 116,627 79,059
+ 650,188 521,540
+
+
+4.9 Had there been no revaluation of leasehold land, building on leasehold land, plant and machinery,
+ vehicles and air-conditioning systems, cost and written down value of revalued assets would have
+ been as follows:
+
+ Leasehold Building on Plant and Air- Vehicles Total
+ land leasehold machinery conditioning
+ land systems
+ ——————————- Rupees ‘000 ——————————-
+
+
+ Cost 604,681 914,842 1,969,999 331,590 156,163 3,977,275
+ Accumulated depreciation – (391,518) (1,359,325) (212,995) (23,585) (1,987,423)
+
+ NBV as at June 30, 2026 604,681 523,324 610,674 118,595 132,578 1,989,852
+
+ NBV as at June 30, 2025 591,637 515,113 695,281 140,452 5,468 1,947,951
+
+
+
+
+ ANNUAL REPORT 2026 119
+----
+Notes to and forming part of the Unconsolidated Financial Statements
+For the year ended June 30, 2026
+
+
+
+
+4.13 Capital work-in-progress–at cost
+
+ Balance Additions Transfers Balance Balance Additions Transfers Balance
+ as at during to as at as at during the to as at
+ July 1, the year operating June 30, July 1, year operating June 30,
+ 2025 assets 2026 2024 assets 2025
+ ————————————— Rupees ‘000 —————————————
+
+Civil works 72,507 35,699 (50,830) 57,376 80,274 20,677 (28,444) 72,507
+
+Plant, machinery and
+ 276,594 437,221 (266,080) 447,735 286,132 146,794 (156,332) 276,594
+ others–note 4.13.1
+ 349,101 472,920 (316,910) 505,111 366,406 167,471 (184,776) 349,101
+
+Advances against
+ 300 – – 300 300 – – 300
+purchase of land
+Advances to suppliers 50,131 – (5,867) 44,264 50,131 – – 50,131
+
+ 399,532 472,920 (322,777) 549,675 416,837 167,471 (184,776) 399,532
+
+
+4.13.1 It includes plant and machinery amounting to Rs. 405.53 million (2025: Rs. 254.20 million) that
+ has not commissioned yet. It also includes plant and machinery purchased from a related party
+ Searle Biopharma (Private) Limited amounting to Rs. 18.95 million (2025: Rs.18.95 million) and air
+ conditioner purchased from a related party IBL Operations (Private) Limited amounting to Rs. 3.63
+ million (2025 : Nil).
+
+
+ 2026 2025
+5. RIGHT-OF-USE ASSETS Rupees ‘000
+
+
+ Plant and machinery
+ Balance as at July 01 40,770 50,430
+ Depreciation for the year–note 5.1 (9,660) (9,660)
+ Closing as at June 30–note 5.2 31,110 40,770
+
+
+
+
+5.1 Depreciation expense on right-of-use assets has been charged to cost of sales.
+
+
+5.2 The Company has lease contracts of plant and machinery relating to SA Pharma and MyPlan located
+ in Lahore, which is used for the purpose of manufacturing of pharmaceutical products. Leases of
+ such plants have a lease term of 10 and 11 years ending on March 31, 2029 and October 31, 2030
+ respectively.
+
+
+
+
+ ANNUAL REPORT 2026 121
+----
+Notes to and forming part of the Unconsolidated Financial Statements
+ For the year ended June 30, 2026
+
+
+
+
+ 2026 2025
+ 10. LONG-TERM LOANS AND DEPOSITS Rupees ‘000
+
+
+ Long term deposits–note 10.1 7,396 7,396
+ Long term loans–considered good–note 10.2 70 151
+ Less: Current portion of long term loans
+ –shown under loans and advances–note 13 (62) (90)
+ 7,404 7,457
+
+
+ 10.1 These are security deposits held with K-Electric Limited and do not carry any mark up arrangement.
+
+
+ 10.2 This represents interest-free loans given to employees other than executives provided for a period of
+ 3.5 years. These are secured against provident fund balances of respective employees.
+
+
+ 2026 2025
+ 11. INVENTORIES Rupees ‘000
+
+
+ Raw materials 2,575,461 1,839,814
+ Packing materials 1,077,958 1,018,092
+ Stores and spares 186,696 176,983
+ Work-in-process 366,945 237,333
+ Finished goods 1,026,545 444,881
+ 5,233,605 3,717,103
+
+
+ 11.1 Inventories include inventory in transit amounting to Rs. 500.85 million (2025: Rs. 707.97 million).
+
+
+ 11.2 Inventories include inventory held by third parties amounting to Rs. 932.94 million (2025: Rs. 575.87
+ million).
+
+
+ 2026 2025
+ 12. TRADE RECEIVABLES Rupees ‘000
+
+
+ - Due from related parties, unsecured–note 12.2 to 12.5 7,570,261 7,390,351
+ - Export receivables–note 12.6 608,210 844,040
+ - Others, unsecured 1,619,930 1,451,771
+ 9,798,401 9,686,162
+ Less: Allowance for expected credit loss–note 12.8 (203,501) (198,557)
+ 9,594,900 9,487,605
+
+
+
+
+130 ANNUAL REPORT 2026
+----
+Notes to and forming part of the Unconsolidated Financial Statements
+For the year ended June 30, 2026
+
+
+
+
+12.1 As at June 30, 2026, the age analysis of receivables other than related parties is as follows:
+ 2026 2025
+ Rupees ‘000
+
+
+ Not yet due 1,452,660 1,780,045
+ Past due but not yet impaired
+ –1 to 30 days 155,386 27,312
+ –30 to 90 days 222,062 126,749
+ –90 to 180 days 110,340 108,969
+ –180 to 365 days 88,422 17,206
+ –older than 365 days 199,270 235,530
+ 2,228,140 2,295,811
+
+
+12.2 Due from related parties, unsecured
+ Subsidiary companies
+ - Searle Biosciences (Private) Limited 361,798 361,798
+ - IBL HealthCare Limited 125,901 81,732
+ - Searle Biopharma (Private) Limited 297,200 –
+ - Searle IV Solutions (Private) Limited 11,251 –
+ Associated companies
+ - IBL Operations (Private) Limited–note 12.7 6,755,734 6,927,927
+ - United Brands Limited 18,377 18,894
+ 7,570,261 7,390,351
+
+
+12.3 The maximum amounts due from related parties at the end of any month during the year are as
+ follows:
+ 2026 2025
+ Rupees ‘000
+ Subsidiary companies
+ - Searle Biosciences (Private) Limited 361,798 368,928
+ - IBL HealthCare Limited 264,258 153,220
+ - Searle Biopharma (Private) Limited 297,200 –
+ - Searle IV Solutions (Private) Limited 11,251 –
+
+
+ Associated companies
+ IBL Operations (Private) Limited 11,786,094 15,596,808
+ IBL Logistics (Private) Limited – 83,630
+ United Brands Limited 18,377 18,894
+
+
+
+
+ ANNUAL REPORT 2026 131
+----
+Notes to and forming part of the Unconsolidated Financial Statements
+ For the year ended June 30, 2026
+
+
+
+
+ 12.4 These are stated net of amount payable from the following parties:
+ 2026 2025
+ Rupees ‘000
+
+
+ IBL Operations (Private) Limited 1,221,116 102,984
+ Searle Biopharma (Private) Limited 3,895 –
+ 1,225,011 102,984
+
+
+ 12.5 As at June 30, 2026, the age analysis of these related parties is as follows:
+
+
+ 2026 2025
+ Rupees ‘000
+
+
+ Not yet due 3,901,708 5,161,867
+ Past due but not yet impaired
+ –1 to 30 days 2,341,243 1,847,792
+ –30 to 90 days 947,135 18,894
+ –90 to 180 days – –
+ –180 to 365 days 16,529 –
+ –older than 365 days 363,646 361,798
+ 7,570,261 7,390,351
+
+
+ 12.6 Out of total export receivables amounting to Rs. 608.21 million (2025: 844.04 million), receivables
+ amounting to Rs. 507.61 million (2025: 548.97 million) are secured against export letters of credit,
+ whereas receivables amounting to Rs. 100.6 million (2025: 295.07 million) are unsecured.
+
+
+ 12.7 The Competition Commission of Pakistan (CCP) through its order dated September 13, 2007
+ instructed the Company to reduce terms of trade credit with IBL Operations (Private) Limited,
+ an associated concern, re-negotiate the offered rate of commission and conduct audit of the
+ transactions. The Company had filed a counter case in Honourable High Court of Sindh to revert
+ the order. However during 2024, Honourable High Court of Sindh through its order dated June 07,
+ 2024, had dismissed the Company’s appeal against the aforesaid matter. During the prior year, the
+ Company has filed an appeal in Honourable Supreme Court of Pakistan vide Appeal No. 3933 of
+ 2024 which is currently pending adjudication. Based on the opinion of its legal advisor, the Company
+ believes that it has a strong case and the matter is likely to be decided in favour of the Company.
+
+
+
+
+132 ANNUAL REPORT 2026
+----
+Notes to and forming part of the Unconsolidated Financial Statements
+For the year ended June 30, 2026
+
+
+
+
+ 2026 2025
+12.8 Allowance for expected credit loss Rupees ‘000
+
+
+ Balance at beginning of the year 198,557 185,323
+ Provision during the year–note 33 4,944 13,234
+ Balance at end of the year 203,501 198,557
+
+
+
+
+13. LOANS AND ADVANCES – considered good
+
+
+ Advance to:
+
+
+ Secured
+ –employees for business operations –note 13.1 286,138 112,694
+ –employees against salary–note 13.1 30,084 13,475
+
+
+ Unsecured
+
+
+ –suppliers–note 13.2 479,215 292,834
+ –against imports 230,220 117,892
+ –related party–note 13.3 to 13.6 2,738,061 1,490,929
+ 3,763,718 2,027,824
+
+
+ Current portion of long-term
+ loans to employees–note 10 62 90
+ 3,763,780 2,027,914
+
+
+
+13.1 These advances are for business operations and will be adjusted against submission of actual
+ expenses. Advances against salary are repayable on monthly basis. The maximum aggregate
+ amount of these advances outstanding at any time during the year was Rs. 320.54 million (2025:
+ Rs. 303.36 million).
+
+
+
+
+ ANNUAL REPORT 2026 133
+----
+Notes to and forming part of the Unconsolidated Financial Statements
+ For the year ended June 30, 2026
+
+
+
+
+ 13.2 Advance to supplier is adjustable with respect to inventory and services received from the respective
+ vendors.
+
+
+ 2026 2025
+ 13.3 Due from related parties, unsecured Rupees ‘000
+
+
+ Subsidiary companies
+
+
+ - Searle Biosciences (Private) Limited 1,004,394 786,394
+ - Searle IV Solutions (Private) Limited 1,300,745 499,345
+ - Searle Pharmaceuticals (Private) Limited 144,168 –
+ - Stellar Ventures (Private) Limited 280,240 205,190
+ Associated companies
+ - United Retail (Private) Limited 497 –
+ - IBL Logistics (Private) Limited 8,017 –
+ 2,738,061 1,490,929
+
+
+ 13.4 The maximum amounts outstanding from related parties at the end of any month during the year
+ are as follows:
+
+
+ 2026 2025
+ Subsidiary companies Rupees ‘000
+
+
+ - Searle Biosciences (Private) Limited 1,004,394 891,589
+ - Searle IV Solutions (Private) Limited 1,300,745 641,510
+ - Stellar Ventures (Private) Limited 280,240 211,577
+ - Searle Pharmaceuticals (Private) Limited 144,168 –
+ - Prime Health (Private) Limited – 3,000
+
+
+ Associated companies
+
+
+ - Universal Ventures (Private) Limited – 4,468
+ - IBL Logistics (Private) Limited 21,000 –
+ - United Retail (Private) Limited 497 –
+
+
+
+
+134 ANNUAL REPORT 2026
+----
+Notes to and forming part of the Unconsolidated Financial Statements
+For the year ended June 30, 2026
+
+
+
+13.5 As at June 30, 2026 the age analysis of advances from related parties are as follows:
+
+
+ 2026 2025
+ Rupees ‘000
+
+
+ –1 to 30 days 192,135 –
+ –30 to 90 days 526,553 51,613
+ –90 to 180 days 266,200 464,122
+ –180 to 365 days 647,007 3,152
+ –older than 365 days 1,106,166 972,042
+ 2,738,061 1,490,929
+
+
+13.6 On June 03, 2025, the Company received an order from SECP imposing penalty amounting to
+ Rs. 4.5 million, disregarding the appeal of the Company that advances to subsidiaries–other than
+ the normal course of business are not subject to any interest and formal arrangement. However,
+ the Company has filed a suit against the above order in the Honourable High Court of Sindh and
+ based on the legal opinion, the management is confident that ultimate decision of the case will be
+ in favor of the Company, hence no penalty has been accrued and paid in these unconsolidated
+ financial statements. Further, based on the advice of legal counsel, no interest has been accrued on
+ advances to 100% owned subsidiaries.
+
+
+ 2026 2025
+14. TRADE DEPOSITS AND Rupees ‘000
+ SHORT-TERM PREPAYMENTS
+
+
+ Deposits
+ Trade deposits–note 14.1 280,214 176,067
+ Less: Provision for doubtful deposits (2,640) (2,640)
+ 277,574 173,427
+
+
+ Prepayments 24,753 30,599
+ 302,327 204,026
+
+
+14.1 This includes deposits made to institutions for tender deposit amounting to Rs. 244.76 million
+ (2025: Rs. 140.61 million).
+
+
+
+
+ ANNUAL REPORT 2026 135
+----
+Notes to and forming part of the Unconsolidated Financial Statements
+ For the year ended June 30, 2026
+
+
+ 15. OTHER RECEIVABLES 2026 2025
+ Rupees ‘000
+ Receivables from related parties
+ Due from subsidiary companies–note 15.1
+ - IBL Healthcare Limited against:
+ Royalty–note 15.6 35,279 54,587
+ - Searle Biosciences (Private) Limited against:
+ Facility management fee–note 34.7 220,000 220,000
+ Expenses–note 15.4 171,052 171,052
+ - Searle Biopharma (Private) Limited against:
+ Expenses–note 15.7 99,963 3,680
+ Sale of brands–note 34.7 200,000 –
+ - Searle IV Solutions (Private) Limited against:
+ Expenses–note 15.4 73,081 60,097
+ - IBL Frontier Markets (Private) Limited against:
+ Rental income – 52,873
+ 799,375 562,289
+ Due from parent company & associated
+ companies note–15.2
+
+ - International Brands (Private) Limited against:
+ Expenses–notes 15.4 & 15.5 306,091 213,798
+ Rental income – 24,133
+ Group relief–note A1503 – 58,040
+ - IBL Operations (Private) Limited against
+ Expenses–note 15.4 1,848 8,857
+ Rental income 666 6,619
+ - IBL Unisys (Private) Limited against:
+ Rental income – 776
+ Expenses–note 15.4 – 1,116
+ - United Brands Limited:
+ Expenses–note 15.4 50 –
+ - IBL Logistics (Private) Limited against:
+ Expenses–note 15.4 252 –
+ - Universal Ventures (Private) Limited against:
+ Sale of subsidiary–note 15.10 86,452 86,452
+
+ 395,359 399,791
+ Due from other related parties note–15.2
+ - United Retail (Private) Limited against:
+ Rental income–note 34.3 14,216 7,400
+ Expenses 116,390 67,786
+ - Universal Retail (Private) Limited against:
+ Rental income–note 34.3 55,836 35,624
+ Expenses 187,749 140,631
+ 374,191 251,441
+ Surplus arising under retirement benefit fund–note 15.9 5,250 5,250
+
+ Receivables from other than related parties
+ Others, considered good–note 15.11 1,568,347 4,042,359
+
+ 3,142,522 5,261,130
+
+
+
+
+136 ANNUAL REPORT 2026
+----
+Notes to and forming part of the Unconsolidated Financial Statements
+For the year ended June 30, 2026
+
+
+
+
+15.1 These are settled in the ordinary course of business without any defined payment terms. The
+ maximum aggregate amount outstanding at the end of any month during the year are as follows:
+
+ 2026 2025
+ Rupees ‘000
+
+
+ IBL Healthcare Limited 70,233 50,527
+ Searle Biosciences (Private) Limited 391,052 398,182
+ Searle Biopharma (Private) Limited 299,963 29,724
+ Searle IV Solutions (Private) Limited 73,081 60,097
+ IBL Frontier Markets (Private) Limited 50,623 52,873
+
+
+15.2 The maximum aggregate amount outstanding at the end of any month during the year from parent
+ company, associated companies and other related parties are as follows:
+
+
+ 2026 2025
+ Rupees ‘000
+
+
+ IBL Operations (Private) Limited 26,453 8,423
+ International Brands (Private) Limited 379,618 98,434
+ IBL Unisys (Private) Limited 2,621 91,739
+ IBL Logistics (Private) Limited 252 85,322
+ United Retail (Private) Limited 130,606 75,186
+ Universal Retail (Private) Limited 274,857 267,520
+ Universal Ventures (Private) Limited 86,452 86,452
+ United Brands Limited 50 –
+
+
+15.3 The age analysis of these related parties is as follows:
+ 2026 2025
+ Rupees ‘000
+
+
+ Not yet due 367,173 102,205
+ Past due but not yet impaired
+ –1 to 30 days 19,693 18,004
+ –30 to 90 days 63,624 52,478
+ –90 to 180 days 37,315 84,730
+ –180 to 365 days 441,392 201,411
+ –older than 365 days 639,728 754,693
+ 1,568,925 1,213,521
+
+
+
+
+ ANNUAL REPORT 2026 137
+----
+Notes to and forming part of the Unconsolidated Financial Statements
+For the year ended June 30, 2026
+
+
+
+
+19.1 The revaluation surplus on property, plant and equipment is a capital reserve and is not available for
+ distribution to the Company in accordance with section 241 of the Companies Act, 2017.
+
+20. GENERAL RESERVE
+
+ General reserve is maintained for fulfilling various business needs including meeting contingencies,
+ offsetting future losses and enhancing the working capital.
+
+ 2026 2025
+21. EMPLOYEE BENEFIT OBLIGATIONS Rupees ‘000
+
+ Staff retirement gratuity–unfunded–note 21.1 58,506 58,380
+
+21.1 General description
+
+ As stated in note 3.1.1, the Company operates unfunded gratuity scheme for eligible employees.
+ The scheme defines an amount of gratuity benefit that an employee will receive on retirement subject
+ to minimum service under the scheme. The latest actuarial valuation was carried out as at June 30,
+ 2026 using the Projected Unit Credit (PUC) Method.
+
+21.2 Risk on account of defined benefit plan
+
+ The Company faces the following risks on account of defined benefit plans:
+
+ Final salary risk–The risk that the final salary at the time of cessation of service is greater than what
+ the Company has assumed. Since the benefit is calculated on the final salary, the benefit amount
+ would also increase proportionately.
+
+ Discount rate fluctuation–The plan liabilities are calculated using a discount rate set with reference to
+ corporate bond yields. A decrease in corporate bond yields will increase plan liabilities, although this
+ will be partially offset by an increase in the value of the current plans’ bond holdings.
+
+ 2026 2025
+21.3 Statement of financial position reconciliation Rupees ‘000
+
+ Present value of defined benefit obligation 58,506 58,380
+
+21.4 Movement in the present value of
+ defined benefit obligation
+
+ Obligation as at July 1 58,380 57,838
+ Current service cost–note 21.5 2,566 2,463
+ Interest cost–note 21.5 6,565 7,815
+ Benefits paid–note 21.7 (5,019) (9,754)
+ Remeasurements on obligation–note 21.6 (3,986) 18
+
+ Obligation as at June 30 58,506 58,380
+
+
+
+
+ ANNUAL REPORT 2026 141
+----
+Notes to and forming part of the Unconsolidated Financial Statements
+For the year ended June 30, 2026
+
+
+
+
+ * From December 31, 2025, Multinet (Private) Limited, Karachi Relief Trust, Indus Valley School
+ of Art and Architecture and Indus Hospital & Health Network ceased to be a related party of the
+ Company as Adnan Asdar Ali resigned from the Board of Directors.
+
+45. PLANT CAPACITY AND ACTUAL PRODUCTION
+
+
+ The capacity and production of the Company’s plant are indeterminable as these are multi-product
+ and involve varying processes of manufacture.
+
+
+46. SHARIAH DISCLOSURES
+ (under clause VII of Part I of Fourth Schedule of the Companies Act, 2017)
+
+
+ The requirement of Shariah Disclosures given in section VII of Fourth schedule of the Companies
+ Act, 2017 are as under except for clause (vi) to (viii) and (x), which are zero / not applicable:
+
+
+
+
+ Disclosures in relation to the statement 2026 2025
+ of financial position–Liability
+ Rupees ‘000
+ - Short-term financing as per
+ Islamic mode–note 25
+ 5,937,522 6,114,944
+ - Long-term financing as per Islamic
+ mode–note 22
+ 162,280 60,370
+ - Mark-up accrued on Conventional
+ loan–note 24
+ 50,044 48,258
+ - Mark-up accrued on Islamic loan–note 24 176,683 171,347
+
+
+ Disclosures in relation to the statement
+ of financial position–Assets
+
+
+
+ - Shariah-compliant long-term investments–
+ subsidiaries–note 9 12,348,318 9,666,718
+ - Shariah-compliant short term investment–
+ subsidiaries–note 16 400,000 –
+ - Shariah-compliant bank balances–note 17 16,279 3,471
+
+
+
+ ANNUAL REPORT 2026 173
+----
+Notes to and forming part of the Unconsolidated Financial Statements
+ For the year ended June 30, 2026
+
+
+
+
+ 47.3 Capital risk management
+
+ The Company’s objectives when managing capital are to safeguard company’s ability to continue
+ as a going concern in order to provide returns for shareholders and benefit for other stakeholders
+ and to maintain an optimal capital structure to reduce the cost of capital. The Company finances its
+ operations through equity, borrowings and management of working capital with a view to maintain
+ an appropriate mix between various sources of finance to minimise risk.
+
+ The debt to capital ratio are as follows:
+ 2026 2025
+ Rupees ‘000
+
+ Total borrowings 8,160,337 7,956,217
+ Cash and bank–note 17 (1,574,996) (140,211)
+ Net debt 6,585,341 7,816,006
+
+ Equity 34,800,592 30,239,683
+
+ Total capital 41,385,933 38,055,689
+
+ Debt to capital ratio 16% 21%
+
+
+
+
+182 ANNUAL REPORT 2026
+----
+CONSOLIDATED STATEMENT OF FINANCIAL POSITION
+As at June 30, 2026
+ Note 2026 2025
+ASSETS Rupees ‘000
+ Non-current assets
+ Property, plant and equipment 4 12,120,277 11,149,935
+ Right-of-use assets 5 31,110 43,830
+ Investment properties - at cost 6 6,198,518 6,277,433
+ Intangible assets 7 2,996,300 4,006,006
+ Long-term loans and advances 8 8 61
+ Long-term deposits 9 21,431 12,744
+ Deferred tax asset 21 220,889 1,616,811
+ 21,588,533 23,106,820
+ Current assets
+ Inventories 10 7,532,554 5,253,512
+ Trade receivables 11 12,348,039 11,600,590
+ Loans and advances 12 1,742,694 746,726
+ Trade deposits and short-term prepayments 13 465,593 319,216
+ Other receivables 14 2,858,288 5,029,809
+ Short-term investment at amortised cost 15 400,000 100,000
+ Taxation - payments less provision 1,805,713 2,059,124
+ Tax refunds due from Government - sales tax 245,452 317,038
+ Cash and bank balances 16 2,474,924 398,751
+ 29,873,257 25,824,766
+
+
+Total assets 51,461,790 48,931,586
+
+EQUITY AND LIABILITIES
+
+EQUITY
+Share capital
+ Issued, subscribed and paid-up capital 17 5,882,186 5,114,945
+Capital reserves
+ Share premium 9,085,133 9,085,133
+ Revaluation surplus on property, plant and equipment 18 6,793,804 6,178,180
+Revenue reserves
+ General reserve 19 280,251 280,251
+ Unappropriated profit 11,387,399 11,430,588
+ Attributable to owners of The Searle Company Limited - Parent
+ Company 33,428,773 32,089,097
+ Non-controlling interests 51 913,860 803,687
+Total equity 34,342,633 32,892,784
+
+LIABILITIES
+
+Non-current liabilities
+ Long-term borrowings 20 127,410 46,067
+ Employee benefit obligations 22 58,506 58,380
+ Lease liabilities 23 43,470 57,514
+ 229,386 161,961
+Current liabilities
+ Trade and other payables 24 8,588,301 7,695,075
+ Short term borrowings 25 7,852,994 7,857,916
+ Contract liabilities 26 194,872 71,577
+ Unpaid dividend 27 195,928 196,363
+ Unclaimed dividend 43,632 43,884
+ Current portion of lease liabilities 23 14,044 12,026
+
+ 16,889,771 15,876,841
+
+Total liabilities 17,119,157 16,038,802
+
+Contingencies and commitments 28
+
+Total equity and liabilities 51,461,790 48,931,586
+
+The annexed notes from 1 to 53 form an integral part of these consolidated financial statements.
+
+
+
+
+ Chief Executive Director Chief Financial Officer
+
+ ANNUAL REPORT 2026 217
+----
+Pattern of Shareholding
+As at June 30, 2026
+ Number of Shares
+Sr. No. Categories of Shareholders Percentage
+ Shareholders Held
+
+ 1 Directors, Chief Executive Officer, their Spouse(s) and Minor Children
+ MR. ARSHAD ANIS 1 31,742 0.01
+ MR. TAHIR AHMED 1 25,821 0.00
+ MR. MUNIS ABDULLAH 1 295,292 0.05
+ MR. S. NADEEM AHMED 1 7,912 0.00
+ MR. ZUBAIR RAZZAK PALWALA 2 266,831 0.05
+ MS. SHAISTA KHALIQ REHMAN 2 221,566 0.04
+ MS. AMEENA SAIYID 1 567 0.00
+ 9 849,731 0.14
+
+ 2 Associated Companies, undertakings and related parties
+ INTERNATIONAL BRANDS (PRIVATE) LIMITED 2 294,301,290 50.03
+ IBL OPERATIONS (PRIVATE) LIMITED 1 124,533 0.02
+ TRUSTEE SEARLE PAKISTAN LIMITED PROVIDENT FUND 1 242,887 0.04
+ UNITED BRANDS LIMITED STAFF PROVIDENT FUND 1 8,797 0.00
+ IBL OPERATIONS (PRIVATE) LIMITED STAFF PROVIDENT FUND 1 85,987 0.01
+ MR. M. SAJID HUSSAIN 1 44 0.00
+ 7 294,763,538 50.11
+
+ 3 National Investment Trust & Industrial Corporation of Pakistan - - -
+ 4 Banks Development Financial Institutions, Non-Banking Financial Institutions 15 31,584,603 5.37
+ 5 Insurance Companies 17 2,248,156 0.38
+ 6 Modarabas and Mutual Funds 61 18,408,676 3.13
+
+
+ 7 General Public
+ a. Local 30,122 156,424,780 26.59
+ b. Foreign 1,258 10,477,336 1.78
+
+ 8 Foreign Companies 25 14,591,439 2.48
+
+
+ 9 Others
+ Trust and Funds 77 37,054,492 6.30
+ Joint Stock Companies 174 21,815,836 3.71
+
+
+ Totals 31,765 588,218,587 100.00
+
+
+ 10 Shareholders holding 10% or more shares Shares Held Percentage
+ *INTERNATIONAL BRANDS LIMITED 307,801,776 52.33
+
+ * This includes 13,500,486 shares which are freezed in lieu of 5% & 10% withholding tax under section 236M & 236Z of the Income Tax
+ Ordinance, 2001. The Shareholder has filed a petition against such provision and the case is pending before the Hon’ble High Court.
+
+
+
+
+ ANNUAL REPORT 2026 321

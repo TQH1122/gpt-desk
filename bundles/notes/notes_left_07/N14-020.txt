@@ -1,0 +1,220 @@
+Label: N14-020
+Company: Merit Packaging Limited
+Report year (YEAR): 2026
+
+(Un-audited) (Audited)
+ September 30, June 30,
+7.1 Movement in capital work in progress is as follows:
+ 2026 2026
+ Rupees in thousands
+ Opening balance - 11,949
+ Additions during the period /year (at cost) 1,193 28,471
+ 1,193 40,420
+ Transferred to operating fixed assets during the period / year (1,193) (40,420)
+ Closing balance - - 
+
+8 TRADE DEBTS
+ Unsecured - considered good
+ Due from associated companies 100,353 143,589
+ Others 528,424 598,693
+ 628,777 742,282
+ Unsecured - considered doubtful
+ Others 55,177 55,177
+ Allowance for expected credit losses (55,177) (55,177)
+ 628,777 742,282
+9 OTHER RECEIVABLES
+ Unsecured-considered good
+ Receivable from gratuity fund 18,271 20,058
+ Others 1,451 1,158
+ 19,722 21,216
+10 CASH AND BANK BALANCES
+ Cash in hand 48 520
+ Cash at bank - current & saving account
+ Islamic 1,911 3,737
+ Conventional 1,006 6,091
+ 2,917 9,828
+ 2,965 10,348
+11 CONTINGENCIES AND COMMITMENT
+ During the financial year 2026, the Company entered into an agreement for the sale of Gravure division for the
+ consideration of Rs. 1 billion. The Company received a Show Cause Notice on January 13, 2026 for the recovery
+ of Sales Tax on disposal of Gravure division. The Company replied to the Show Cause Notice however, the Deputy
+ Commissioner IR passed an adverse order against the Company on September 30, 2026. Subsequent to the period
+ end, the Company filed an appeal against the order to the Commissioner (Appeals) on October 27, 2026. The total
+ amount of exposure is Rs. 180 million. Based on the advice of the Company’s tax advisor, management expects a
+ favorable outcome and, accordingly, no provision has been recognized in the condensed interim financial statments.
+
+ September 30,
+12 SALES - NET 2026 2025
+ 
+ Rupees in thousands
+ Gross Sales 
+ Local Sales 941,433 1,093,864
+ Export Sales - 17,701
+ 941,433 1,111,565
+ Less:
+ Sales tax (147,720) (168,611)
+ Sales return (5,916) (6,216)
+ (153,636) (174,827)
+ 787,797 936,738
+
+ September 30,
+13 (LOSS) / EARNING PER SHARE - BASIC AND DILUTED 
+ 2026 2025
+ 
+ (Loss) / earning for the period (Rupees in thouands) (41,246) 471,996
+ Weighted average number of ordinary shares (in thousands) 199,958 199,958
+ (Loss) / earnings per share (Rupees) (0.21) 2.36
+
+
+
+
+ 1st QUARTER FINANCIAL YEAR 2027 11
+----
+September 30,
+ Note 2026 2025
+ 14 CASH (USED IN) / GENERATED FROM OPERATIONS
+ Rupees in thousands
+ (Loss) / profit before taxation (31,399) 483,776
+ Adjustment for non-cash and other items:
+ Financial charges 18,289 34,530
+ Depreciation 46,457 49,360
+ Amortization - 23
+ Profit on saving accounts (134) (336)
+ Profit on disposal of property, plant and equipment (85) (505,719)
+ 64,527 (422,142)
+ Profit before working capital changes 33,128 61,634
+ Working capital changes 14.1 45,310 (274,868)
+ 78,438 (213,234)
+ 14.1 Working capital changes
+
+ Decrease / (increase) in current assets:
+ Stores and spares 1,723 (15,947)
+ Stock-in-trade (12,881) (66,650)
+ Trade debts 113,505 153,129
+ Loans and advances (33,039) (23,492)
+ Trade deposits and short term prepayments 13,647 (8,612)
+ Other receivables 1,494 (203,180)
+ Tax refund due from Government authorities (13,842) (37,165)
+ 70,607 (201,917)
+ Increase / (decrease) in current liabilities:
+ Trade and other payables (25,297) (72,951)
+ 45,310 (274,868)
+ 15 TRANSACTIONS WITH RELATED PARTIES
+
+ 15.1 The related parties comprise of related group companies, local associated companies, staff retirement funds, directors
+ and key management personnel. Transactions with related parties and remuneration and benefits to key management
+ personnel under the terms of their employment are as follows:
+
+ September 30,
+ 2026 2025
+ Nature of Transactions Nature of Relationship Rupees in thousands
+
+ Sales of Goods, Services &
+ Reimbursement of expenses
+ Century Paper & Board Mills Ltd Associated Company 597,038 779,634
+ Colgate-Palmolive (Pakistan) Limited Associated Company 88,698 213,339
+ Caraway (Private) Limited Associated Company 85 626
+
+ Purchase of goods, services &
+ Reimbursements of expenses
+ Century Paper & Board Mills Ltd. Associated Company 25,461 26,384
+ Century Insurance Company Limited Associated Company 8,984 20,084
+ Cyber Internet Services (Private) Ltd Associated Company 931 518
+ Hasanali And Gulbanoo Lakhani Foundation Associated Company 126 100
+ Princeton Travels (Private) Limited Associated Company 131 108
+ SIZA Services (Private) Limited. Associated Company 10,490 10,360
+ SIZA Private Limited Associated Company 6,196 5,873
+ Premier Fashions (Private) Ltd Associated Company 1,549 1,468
+
+ Others
+ Contribution To Staff Retirement Benefit Plan Employees Fund 1,801 2,788
+ Key Management Personnel (KMP) Key Management Personnel 8,530 7,917
+
+
+
+
+12 MERIT PACKAGING LIMITED
+----
+September 30,
+ 2026 2025
+15.2 Period / year end balances: Rupees in thousands
+ 
+ Receivable from associated companies 100,353 389,497
+ Payable to associated companies 852,006 862,739
+ Sub-ordinated loan 250,000 250,000
+ 
+15.3 The above transactions with related parties are in the normal course of business, at contracted rates as per duly
+ approved by the Board of Directors.
+
+16 FAIR VALUE MEASUREMENT OF FINANCIAL INSTRUMENTS 
+ 
+
+ Fair value is the price that would be received to sell an asset or paid to transfer a liability in an orderly transactions
+ between market participants at the measurement date.
+ 
+
+ Underlying the definition of fair value is the presumption that the Company is a going concern and there is no intention
+ or requirement to curtail materially the scale of its operations or to undertake a transaction on adverse terms.
+ 
+
+ A financial instrument is regarded as quoted in an active market if quoted prices are readily and regularly available from
+ an exchange dealer, broker, industry group, pricing service or regulatory agency, and those prices represent actual and
+ regularly occurring market transactions on an arm’s length basis.
+ 
+
+ IFRS 13 ‘Fair Value Measurement’ requires the Company to classify fair value measurements and fair value hierarchy
+ that reflects the significance of the inputs used in making the measurements of fair value hierarchy has the following
+ levels:
+ 
+
+ Level 1: quoted prices (unadjusted) in active markets for identical assets or liabilities.
+ 
+
+ Level 2: inputs other than quoted prices included within level 1 that are observable for the asset either directly or
+ derived from prices.
+ 
+
+ Level 3: inputs for the asset or liability that are not based on observable market data (unadjusted) inputs.
+ 
+
+ There are no transfers during the reporting period.
+ 
+
+ As of the reporting date, none of the financial instruments of the Company are carried at fair value.
+ 
+
+ The carrying values of all other financial assets and liabilities reflected in the financial statements approximate their fair 
+ values.
+
+17 FINANCIAL RISK MANAGEMENT OBJECTIVES AND POLICIES 
+ 
+
+ The Company’s financial risk management objective and policies are consistent with that disclosed in the annual
+ audited financial statements for the year ended June 30, 2026.
+
+18 CORRESPONDING FIGURES
+ 
+
+ Corresponding figures have been rearranged and reclassified, wherever necessary for the purpose of comparison and
+ better presentation.
+
+19. GENERAL
+ 
+
+ Amounts have been rounded off to the nearest thousand of rupees unless otherwise stated.
+
+20 DATE OF AUTHORIZATION FOR ISSUE
+ 
+
+ These condensed interim financial statements were authorized for issue on October 29, 2026 by the Board of Directors
+ of the Company.
+
+
+
+
+ Sabir Imtiaz Farrukh Shauket Ansari Umair Ahmed
+ Chief Executive Officer Director Chief Financial Officer
+
+
+
+ 1st QUARTER FINANCIAL YEAR 2027 13

@@ -1,0 +1,667 @@
+Label: N13-008
+Company: S.S.Oil Mills Limited
+Report year (YEAR): 2025
+
+S.S.OIL MILLS LTD
+
+
+
+ TABLE OF CONTENTS
+ COMPANY INFORMATION 2
+
+ NOTICE OF ANNUAL GENERAL MEETING 3
+
+ CHAIRMAN’S REVIEW 8
+
+ DIRECTOR’S REPORT 9
+
+ GRAPHICAL ANALYSIS 16
+
+ STATEMENT OF COMPLIANCE WITH THE CODE OF
+ CORPORATE GOVERNANCE 17
+
+ GENDER PAY GAP STATEMENT 21
+
+ AUDITOR’S REPORT 22
+
+ AUDITORS’S REVIEW ON COMPLIANCE OF CODE
+ OF CORPORATE GOVERNANCE 27
+
+ STATEMENT OF FINANCIAL POSITION 28
+
+ STATEMENT OF PROFIT OR LOSS 29
+
+ STATEMENT OF COMPREHENSIVE INCOME 30
+
+ STATEMENT OF CASH FLOWS 31
+
+ STATEMENT OF CHANGES IN EQUITY 32
+
+ NOTES TO THE FINANCIAL STATEMENTS 33
+
+ PATTERN OF SHAREHOLDINGS 59
+
+ FORM OF PROXY 61
+
+
+
+ Page | 1
+----
+CHAIRMAN’S REVIEW
+I would like to take this opportunity to express my views in the enclosed Chairman Review
+for the year ended June 30, 2025 as required under the section 192(4) of Companies Act,
+2017 on overall performance and effectiveness of the board of S.S Oil Mills Limited in
+achieving its objectives.
+
+
+The primary drivers of this profit growth are manifold. The profit is mainly attributable to
+positive impact of Rupee/US$ parity in oil and meal prices, coupled with decrease in
+finance cost due to favorable interest rates and effective funds management. Throughout
+the year, we remained focused on our core activities of extraction of oil and meal. We give
+thanks to the tireless efforts of our team, was connected to the production line.
+
+
+Our Board of Directors, comprising of seven individuals, including two independent
+directors, three non-executive directors, and two executive directors, brings a wealth of
+diverse experience from fields such as Oil extraction, finance, corporate sectors, and
+regulations. Their collective expertise has been instrumental in guiding our strategic
+direction, fulfilling fiduciary responsibilities, and ensuring compliance with legal and
+regulatory requirements.
+
+
+Our commitment to professionalism and ethical conduct remains unwavering, as
+demonstrated by our annual performance evaluation mechanism. This mechanism,
+encompassing the Board, its members, and its committees, reflects the effectiveness of our
+governance practices and paves the way for continuous improvement.
+
+
+I extend heartfelt gratitude to our dedicated management and non-management staff,
+regulatory authorities, and Government officials for their unwavering support, without which
+our achievements would not be possible. To our shareholders, your continued faith and
+support fuel our drive for success
+
+
+
+
+Lahore: (SHAHARYAR ALI KHAN)
+October 06, 2025 Chairman
+
+
+ Page | 8
+----
+DIRECTOR’S REPORT TO THE MEMBERS
+ The Directors of the Company have pleasure in presenting Annual Report and the
+ Audited Financial Statements of the Company for the year ended June 30, 2025.
+
+ 1. Financial Results
+ The company achieved the following operating results during the year under
+ review.
+ 2025 2024
+ Rs. ‘000’ Rs. ‘000’
+ Profit/ (Loss) Before Taxation 295,120 (91,870)
+ Taxation (44,486) (31,129)
+ Profit/ (Loss) After Taxation 250,633 (122,999)
+ E.P.S. Basic and Diluted 44.29 (21.74)
+
+ 2. Review of Operations
+ During the year under review total production of Washed Oil was 7,620 M.Tons, Meal
+ and Soap was 30,900 M. Tons as compared to last year’s Washed Oil were 5,734
+ M.Tons, Meal & Soap 13,978 M.Tons respectively.
+
+ Sales for the year of Washed Oil were 6,814 M.Tons & Meal and Soap 30,829 M. Tons
+ as compared to last year’s 6,491 /- M.Tons & 12,859 /- M.Tons respectively.
+
+ During the period under review our sales have increased by 73.00% due to removal
+ of ban on import of GMO seeds and availability of GMO Seeds in international
+ market. Keeping in view all the economic and general obstacles and increase in
+ availability of seeds in international market and decrease in KIBOR rate, the
+ management is quite happy to earn net profit of Rs. 250.633/- Million.
+
+ 3. Summary of Key Operating and Financial Data of Seven Years
+ Summary of key operating and financial results for last seven years is included in the financial
+ results for the year under review.
+
+
+ 2019 2020 2021 2022 2023 2024 2025
+Sales 3,890,162,788 5,011,834,462 8,037,744,886 10,562,344,900 6,230,793,595 4,516,347,175 7,828,869,536
+
+Cost of Goods Sold 3,660,642,454 4,693,181,200 7,397,082,598 9,837,456,566 5,652,457,396 4,283,584,013 7,249,378,131
+
+Gross Profit 229,520,334 318,653,262 640,662,288 724,888,334 578,336,199 232,763,162 579,491,405
+
+Operating Profit 186,778,177 277,174,710 593,827,214 661,562,045 527,765,585 177,276,319 494,387,413
+
+Profit/(Loss) Before Tax 43,678,950 80,240,851 441,479,875 419,328,759 354,201,672 (91,870,061) 295,119,698
+
+Profit/(Loss) After Tax 13,134,221 28,626,093 311,573,875 219,927,582 134,337,010 (122,999,156) 250,632,661
+
+Paid Up Capital 56,584,000 56,584,000 56,584,000 56,584,000 56,584,000 56,584,000 56,584,000
+
+Current Assets 1,707,629,660 2,319,975,059 2,467,126,327 2,986,390,670 1,810,960,209 2,404,562,100 2,424,300,519
+
+Current Liabilities 1,366,839,956 1,942,834,131 1,804,649,972 2,098,364,401 668,498,380 1,370,881,353 1,173,514,768
+
+
+
+ Page | 9
+----
+S. S. OIL MILLS LIMITED
+STATEMENT OF FINANCIAL POSITION
+AS AT JUNE 30, 2025 Restated
+ 30-Jun-25 30-Jun-24
+ Note
+ Rupees Rupees
+
+
+SHARE CAPITAL AND RESERVES
+Authorised
+7,000,000 Ordinary Shares of Rs. 10 each 70,000,000 70,000,000
+
+Issued, Subscribed and Paid up 5 56,584,000 56,584,000
+Accumulated Profit 1,488,693,121 1,209,030,441
+Surplus on Revaluation of Fixed Assets - Net of Deferred Tax 6 627,147,543 434,770,954
+ 2,172,424,664 1,700,385,395
+NON-CURRENT LIABILITIES
+Long Term Loan 7 34,174,460 40,974,476
+Lease Liabilities 8 - -
+
+DEFERRED LIABILITIES 30 192,571,264 166,375,878
+
+CURRENT LIABILITIES
+Creditors, Accrued and other Liabilities 9 132,302,235 75,831,665
+Markup Accrued 13,120,422 32,815,387
+Current Portion of Long Term Liabilities 6,800,016 9,531,266
+Short Term Borrowings 10 996,707,854 1,228,118,793
+Loan from Directors and Associates 11 20,837,014 20,837,014
+Unpaid Dividend 12 3,747,228 3,747,228
+ 1,173,514,768 1,370,881,353
+Contingencies and Commitments 13 - -
+ 3,572,685,157 3,278,617,102
+
+NON-CURRENT ASSETS
+Property, Plant, and Equipment 14 1,113,040,987 855,711,351
+Long Term Deposits 15 35,343,650 18,343,650
+ 1,148,384,638 874,055,002
+CURRENT ASSETS
+Stores & Spares 16 37,792,902 38,647,549
+Stocks in Trade 17 1,048,182,441 1,315,376,963
+Trade Debtors 18 977,626,896 783,790,233
+Advances, Deposits, Prepayments and Other Receivables 19 140,266,206 214,947,915
+Cash and Bank Balances 20 220,432,074 51,799,439
+ 2,424,300,519 2,404,562,100
+
+ 3,572,685,157 3,278,617,102
+
+
+
+The annexed notes 1 to 42 form an integral part of these financial statements.
+
+
+
+ Chief Executive Director Chief Financial Officer
+Lahore
+October 06, 2025
+----
+S S OIL MILLS LIMITED
+NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2025
+ b) Standard, amendments to published accounting and reporting standards and interpretations that are not yet effective and have not
+ been early adopted by the Company
+ There are certain new standards and certain amendments to the accounting and reporting standards that will become mandatory for the Company's
+ annual accounting periods beginning on or after July 1, 2026. However, these will not have any significant impact on the financial reporting of the
+ Company and, therefore, have not been disclosed in these financial statements.
+
+ 3 Use of estimates and judgments
+
+ The preparation of financial statements in conformity with the accounting and reporting standards requires the use of certain critical accounting
+ estimates. It also requires management to exercise its judgment in the process of applying the Company’s accounting policies. Estimates and
+ judgments are continually evaluated and are based on historic experience and other factors, including expectation of future events that are believed
+ to be reasonable under the circumstances. In the process of applying the Company’s accounting policies, the management has made the following
+ estimates and judgments which are significant to the financial statements:
+ Note
+ - assumptions and estimates used in determining the recoverable amount, residual values and useful lives of operating fixed assets 14.4
+ - assumptions and estimates used in determining lease term and incremental borrowing rate of right-of-use assets and corresponding lease
+ 4.1(b)
+ liabilities.
+ Note
+ - assumptions and estimates used in determining the provision for slow moving and obsolete stores, spares and loose tools.
+ - assumptions and estimates used in calculating the provision for impairment for trade debts. 18
+ - assumptions and estimates used in determination of deferred tax. 30.0
+ - assumptions and estimates used for valuation of present value of defined benefit obligation. 30.2
+
+ - assumptions and estimates used in disclosure and assessment of provision for contingencies and commitments. 13
+
+
+ - assumptions and estimates used in writing down items of inventories to their net realizable value
+ - assumptions and estimates used in impairment loss of Goodwill
+
+ Estimates and judgments are continually evaluated and are based on historical experience and other factors, including expectation of future
+ events that are believed to be reasonable under the circumstances.
+ 4 Material accounting policy information.
+
+ 4.1 Tangible Fixed Assets and Depreciation:
+ (a) owned
+ Building, Plant and machinery are stated at revalued amount less accumulated depreciation. Freehold land is carried at revalued amounts.
+ All other operating assets are stated at cost less accumulated deprecation except capital work-in-progress which is stated at cost.
+ Borrowing costs during the erection period are capitalized as part of historical cost of the related assets.
+ Depreciation is charged on operating assets applying reducing balance method to write off the cost over remaining useful life of assets.
+ Rates of depreciation are stated in Note No. 14.
+
+ Maintenance and repairs are charged to statement of profit or loss as and when incurred. Major renewals and improvements are capitalized
+ and the assets so replaced, if any, are written off. Gains and losses on disposal of assets, if any are included in the profit and loss amount
+ currently.
+ Depreciation is charged on from the month in which an asset is acquired or capitalized while no depreciation is charged from the month in
+ An item of property, plant and equipment is derecognized upon disposal or when no future economic benefits are expected from its use or
+ disposal. Gains and losses on disposals are determined by comparing proceeds with carrying amount of the relevant assets. These are
+ included in profit or loss.
+
+ (b) Lease
+ Right of Use Assets
+ The right-of-use asset is measured at cost, as the amount equal to initially measured lease liability adjusted for lease prepayments made at
+ or before the commencement date, initial direct cost incurred less any lease incentives received.
+
+ The right-of-use asset is subsequently depreciated using straight line method from the date of recognition to the earlier of the end of useful
+ life of the right-of-use asset or the end of the lease term. The estimated useful lives of the right-of-use assets are determined on the same
+ basis as those of property and equipment. In addition, the right-of-use asset is periodically reduced by the impairment losses, if any, and
+ adjusted for certain remeasurement of the lease liability.
+ Lease Liability
+ The lease liability was measured upon initial recognition at the present value of the future lease payments over the lease term, discounted
+ with the specific incremental borrowing rate.
+----
+S S OIL MILLS LIMITED
+NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2025
+ 4.7 Taxation
+ - Current
+ The charge for current taxation is based on taxable income at the current tax rates after taking into account applicable tax credits and
+ rebates, if any. The charge for current tax also includes adjustments, where considered necessary, to provision for taxation made in
+ previous years arising from assumptions from assessments framed during the year for such years.
+ - Deferred
+ Deferred tax is accounted for using the Balance Sheet Method liability method in respect of all temporary differences arising from
+ differences between the carrying amount of assets and liabilities in the financial statements and the corresponding tax basis used in
+ computation of the taxable profit. Deferred tax liabilities are generally recognized for all taxable temporary differences and deferred tax
+ assets, as required by IAS 12(Income Taxes) are recognized.
+
+ 4.8 Related Party Transactions
+ All transactions involving related parties arising in the normal course of business are conducted at arm's length at normal commercial rates
+ on the same terms and conditions as third party transactions using valuation modes, as admissible, except in extremely rare circumstances
+ where, subject to the approval of the board of directors, it is in the interest of the Company to do so.
+
+ 4.9 Revenue Recognition:
+ Revenue is recognized in accordance by applying the following steps:
+ i) Identify the contract with a customer
+ ii) Identify the performance obligation in the contract
+ iii) Determine the transaction price of the contract
+ iv) Allocate the transaction price to each of the separate performance obligations in the contract
+ v) Recognize the revenue when (or as) the entity satisfies a performance obligation
+ Revenue is recognized at a point in time, when the Company satisfies performance obligations by transferring the promised goods to its
+ customers.
+
+ Profit on bank balances are recognized on a time proportion basis on the on the principal amount outstanding and at the applicable rate.
+
+ Revenue from Contract with Customers
+ Sale of Goods
+ Sale of goods is recognized when the Company has transferred control of the products to the customers and there is no unfulfilled obligation
+ that could affect the customer’s acceptance of the products.
+ Contract assets
+ Contract assets arise when the Company performs its performance obligations by transferring goods to a customer before the customer
+ pays its consideration or before payment is due.
+
+ 4.10 Contract liabilities
+ Contract liability is the obligation of the Company to transfer goods to a customer for which the Company has received consideration from
+ the customer. If a customer pays consideration before the Company transfers goods, a contract liability is recognized when the payment is
+ made. Contract liabilities are recognized as revenue when the Company performs its performance obligations under the contract.
+
+ 4.11 Foreign Currency Translations.
+ Foreign currency transactions are recorded at the official exchange rate applicable at the transaction date. Monetary assets and liabilities
+ are translated into rupees using official exchange rates applicable at the statement of financial position date. All gains and losses on
+ settlement and transaction at year-end are recognized in the income statement.
+
+ 4.12 Trade Debts and other receivables
+ These are classified at amortized cost and are initially recognized when they are originated and measured at fair value of consideration
+ receivable. These assets are written off when there is no reasonable expectation of recovery. Actual credit loss experience over past years
+ is used to base the calculation of expected credit loss.
+ 4.13 Borrowings and Borrowings Costs
+
+ Borrowings are recognized initially at fair value, net of transaction costs incurred. Borrowing costs are recognized as an expense in the
+ period in which these are incurred except to the extent of borrowing costs that are directly attributable to the acquisition, construction or
+ production of a qualifying asset. Such borrowing costs, if any, are capitalized as part of the cost of that asset.
+----
+S.S.OIL MILLS LIMITED
+NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2025
+ 11 Loan From Director's Associates 11.1 20,837,014 20,837,014
+
+ 20,837,014 20,837,014
+
+ 11.1 This amount represents interest free loan received from director's associates and repayable on demand.
+
+ 12 Unpaid Dividend
+
+ This amount represents dividend of various shareholders pending due to compliance of SRO # 831(I)/2012 dated July 05, 2012.
+
+ 13 Contingencies and Commitments
+ 13.1 Contingencies
+ NIL
+
+ 13.2 Commitments
+ a) The company has commitments against letter of credit issued in the normal course of business amounting to Rs. 696,323,980/-
+ ($2,451,845/-) (2024 Rs. 739,194,400/-($2,639,980/-) in favour of foreign suppliers for raw material.
+
+ b) Letter of Guarantee issued in favour of SNGPL Rs. 21.00 million (2024: SNGPL Rs. 21.00 million).
+ c) Letter of Guarantee issued in favour of Director Excise and Taxation (ETO) Rs. 17.00 million) (2024: Nil)
+
+ 14 Operating Fixed Assets
+ Owned assets 14.1&14.2 1,113,040,987 854,052,676
+ Right of use assets (ROU) - note 14.5 - 1,658,675
+ 1,113,040,987 855,711,351
+ (As per fixed assets schedule attached.) 14.4
+
+ 14.1 No asset was sold to Chief Executive, Directors, Executives and Shareholders during the year.
+ 14.2 These represents the value of Fixed Assets subsequent to revaluation on 30th June 2025 through an independent evaluator M/s.
+ Asif Associates Pvt. Ltd.
+ 14.3 Forced sale value as per revaluation report as of June 30, 2025.
+ Asset Class Forced Sale
+ Land Value
+ 101,490,000
+ Building 255,902,360
+ Machinery 503,768,800
+----
+S.S.OIL MILLS LIMITED
+NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2025
+ Restated
+
+ 30-Jun-25 30-Jun-24
+ Rupees Rupees
+ 14.5 Right of use assets
+ Balance at the beginning of the year 1,658,675 2,073,344
+ Addition During the Year - -
+ Depreciation for the year (82,934) (414,669)
+ Transfer to Owned Asset (1,575,741) -
+ Balance at end of the year - 1,658,675
+ 15 Long Term Deposits
+
+
+ LESCO (WAPDA) 1,218,650 1,218,650
+ LETTER OF GUARANTEE MARGIN 19,100,000 2,100,000
+ SECURITY DEPOSIT - CDC 25,000 25,000
+ ADVANCE TO RELATED PARTY 34.1 15,000,000 15,000,000
+ 35,343,650 18,343,650
+ 16 Stores and Spares
+ There are no stores and spares held for specific capitalization. 37,792,902 38,647,549
+
+ 17 Stock in Trade
+
+ Raw Material - Seed 172,035,876 960,657,746
+ Finished Goods 365,328,354 249,124,118
+ Stock in Transit 510,818,211 105,595,099
+
+ 1,048,182,441 1,315,376,963
+ 18 Trade Debtors
+ Due from related Parties 18.1 & 18.2 540,806,642 360,660,071
+ Others 449,779,570 423,130,162
+ Allowance for expected credit loss 18.3 (12,959,316)
+ 18.4 977,626,896 783,790,233
+ 18.1 Due from related parties
+ S.S Feed Mills Pvt Ltd 540,806,642 360,660,071
+ 18.2 Aggregate maximum outstanding balance of trade debts due from related parties at the end of any month during the year was
+ Rs. 625,383,880/- (2024: Rs. 407,133,320/- ).
+
+ 18.3 Allowance for expected credit loss
+ Balance at beginning of the year - -
+ Charge for the year 12,959,316 -
+ Balance at end of the year 12,959,316 -
+
+
+
+ 18.4 These are unsecured but considered good
+ 18.5 As of June 30, 2025, trade debts due from related parties of Rs Nil (2024: Rs Nil) were past due but not impaired.
+
+ 19 Advances, Deposits, Prepayments and Other Receivables
+
+ Advances:
+ Employees 40,000 77,000
+ Suppliers/Contractors 8,160,229 6,672,353
+
+ Prepayments
+ Advance Against Import 5,671,813 9,651,101
+ Sales Tax Advance 39,027,107 171,775,228
+ Income Tax - Net 87,367,058 26,772,233
+ 140,266,206 214,947,915
+----
+It is not expected that the cash flows included in the maturity analysis could occur significantly earlier or at significantly different amounts.
+
+ c) Market Risk
+
+ Market risk is the risk that the value of the financial instrument may fluctuate as a result of changes in market interest rates or the market price due
+ to change in credit rating of the issuer or the instrument, change in market sentiments, speculative activities, supply and demand of securities and
+ liquidity in the market. The Company incurs financial liabilities to manage its market risk. All such activities are carried out with the approval of the
+ Board. The Company is exposed to interest rate risk, currency risk and market price risk.
+ i) Interest rate risk
+
+ Interest rate risk represents the risk that the fair value or future cash flows of a financial instrument will fluctuate because of changes in market
+ interest rates. The Company has no long term interest bearing financial assets whose fair value or future cash flows will fluctuate because of
+ changes in market interest rates. Financial liabilities include balances of Rs 1037.682 million (2024: Rs 1278.624 million) , which are subject to
+ interest rate risk. Applicable interest rates for liabilities have been indicated in respective notes.
+
+ Sensitivity analysis
+ At June 30, 2025, if interest rates had been 1% higher/lower with all other variables held constant, profit after tax for the year would have been Rs
+ 10.38 million (2024: Rs 12.79 million) higher/lower, mainly as a result of higher/lower interest income/expense from these financial assets and
+ liabilities.
+
+ ii) Price risk
+ Price risk represents the risk that the fair value or future cash flows of a financial instrument will fluctuate because of changes in market prices
+ (other than those arising from interest rate risk or currency risk), whether those changes are caused by factors specific to the individual financial
+ instrument or its issuer, or factors affecting all similar financial instruments traded in the market.
+
+ At the year end the Company is not exposed to price risk since there are no financial instruments, whose fair value or future cash flows will
+ fluctuate because of changes in market prices.
+
+ ii) Currency risk
+ Currency risk is the risk that the fair value or future cash flows of a financial instrument will fluctuate because of changes in foreign exchange
+ rates. Currency risk arises mainly from future commercial transactions and payables that exist due to ransactions in foreign currencies. Company
+ is not exposed to currency risk as at year end.
+
+ 31.4 Capital risk management
+
+ The Company is to maintain a strong capital base so as to maintain investor, creditor and market confidence and to sustain future development of
+
+ the business. The Board of Directors monitors the return on capital and the level of dividend to ordinary shareholders. There was no change to the
+
+ Company’s approach to the capital management during the year and the company is not subject to externally imposed capital requirement.
+
+32 Fair value of financial assets:-
+ The company does not have any financial assets which qualify for the following levels.
+ Level 1: The fair value of financial instruments traded in active markets (Such as publicly traded derivatives, and trading and available for sale
+ securities) is based on quoted market prices at the end of reporting period. The quoted market price used for financial assets held by the company
+ is the current bid price. These instruments are included in Level 1.
+
+ Level 2: The fair value of financial instruments that are not traded in an active market (For example, over the counter derivatives) is determined
+ using valuation techniques which maximize the use of observable market data and rely as little as possible on entity specific estimates. If all the
+ significant inputs required to fair value an instrument is observable, the instrument is included in level 2.
+
+ Level 3: If one or more of the significant inputs is not based on observable market data, the instrument is included in level 3. This is the case for
+ unlisted equity securitie
+
+33 REMUNERATION Of Chief Executive, Directors and Executives
+ Chief Executive Directors ( Non Executive) Executives
+ 2025 2024 2025 2024 2025 2024
+ No. of Persons 1 1 1 1 1 1
+ Remuneration 1,206,000 1,206,000 1,206,000 1,206,000 2,142,000 1,206,000
+ House Rent 540,000 540,000 540,000 540,000 765,000 540,000
+ Utilities 54,000 54,000 54,000 54,000 153,000 54,000
+ 1,800,000 1,800,000 1,800,000 1,800,000 3,060,000 1,800,000
+
+ 33.1 Chief Executive is also provided with free use of company maintained car and reimbursement of residential utility bills.
+ 33.2 An executive is defined as an employee, other than the chief executive and directors, whose basic salary exceeds Rs. 1.2 million in a financial year.
+----
+34 TRANSACTION WITH RELATED PARTIES
+
+ Aggregate transactions with related parties, other than remuneration to the chief executive, directors and executives of the Company under their terms of
+ employment disclosed in note 33, were as follows:
+
+ 30-Jun-25 30-Jun-24
+ Related Parties Basis of Association Rupees Rupees
+
+ 1 Standard Spinning Mills (Pvt) Ltd Commom Directorship 15,000,000 15,000,000
+ Advance Given to SSML
+
+ 2 S.S Feed Mills Private Limited Commom Directorship
+ Associate shareholding
+ in the Company -
+ Sale of Goods 1,648,029,745 1,432,064,906
+
+ 3 Sikandar Commodities Private Limited Commom Directorship
+ Associate shareholding
+ in the Company 14.61%
+ Company's shareholding in
+ the associate -
+ Dividend paid - -
+
+35 LIABILITIES ARISING FROM FINANCING ACTIVITIES
+ Short Term
+ Long Term Loan Lease Liabilities Total
+ Borrowings
+ ----------------------Rsupees-----------------------
+
+ As at 30 June 2024 50,233,492 - 1,228,118,793 1,278,352,285
+
+ Changes from financing activities
+ Repayments during the year (9,259,016) (272,250) (231,410,940) (240,942,205)
+ Acquisition during the year - - -
+
+ Total changes from financing activities (9,259,016) (272,250) (231,410,940) (240,942,205)
+
+ Other changes
+ Additions / new lease - - - -
+ Interest expense - 50,700 - 50,700
+
+ As at 30 June 2025 40,974,476 - 996,707,854 1,037,682,330
+
+36 OPERATING SEGMENT
+ The Company's chief decision maker reviews the Company's performance on single segment accordingly the financial information has been prepared on
+ basis of single reportable segment.
+
+36.1 Sales to the single party represents 27% of the total sales of the company.
+
+36.2 All assets of the Company as at 30 June 2025 are located in Pakistan.
+
+37 PLANT CAPACITY AND ACTUAL PRODUTION
+ 2025 2024
+ Assessed Assessed Actual
+ Actual Production
+ Capacity Capacity Production
+
+ Seed Crushing M. Tons 120,000 42,108 90,000 20,469
+ 120,000 42,108 90,000 20,469
+
+ Under utilization of capacity is mostly attributable to over all economic recession in country.
+
+38 SUBSEQUENT EVENT
+
+ The Board of Directors of the Company have proposed a final dividend for the year ended June 30, 2025 of Rs NIL (2024: Rs NIL) per share at their
+ meeting held on October 05, 2025 for approval of members at the Annual General Meeting to be held on October 28, 2025. These financial statements do
+ not reflect this dividend payable.
+----
+FORM 20 S.S. Oil Mills Limited
+ THE COMPANIES ACT, 2017 Categories of Shareholding required under Code of Coprorate Governance (CCG)
+ (Section 227(2)(f)) As on June 30, 2024
+ PATTERN OF SHAREHOLDING
+
+ Sr. No. Name No. of Percentage
+ Shares Held
+1.1 Name of the Company S.S. Oil Mills Limited Associated Companies, Undertakings and Related Parties (Name Wise Detail):
+ 1 SIKANDAR COMMODITIES (PVT) LIMITED. 826,500 14.6066%
+2.1. Pattern of holding of the shares held by the shareholders as at 30-06-2025
+ Mutual Funds (Name Wise Detail)
+ ------Shareholdings------ 1 CDC - TRUSTEE ALFALAH GHP ALPHA FUND (CDC) 50,240 0.8879%
+2.2 No. of Shareholders From To Total Shares Held 2 CDC- TRUSTEE FAYSAL STOCK FUND (CDC) 13,031 0.2303%
+
+ 293 1 100 11,853 Directors and their Spouse and Minor Children (Name Wise Detail):
+ 681 101 500 309,252 1 NAWABZADA SHAHZAD ALI KHAN 1,501,800 26.5411%
+ 33 501 1,000 28,766 2 NAWABZADA SHAHARYAR ALI KHAN 1,469,200 25.9649%
+ 39 1,001 5,000 90,291 3 MRS. SHAMIM SHAFQUAT 1,000 0.0177%
+ 12 5,001 10,000 95,409 4 MR. HASSAN JAVED 9,500 0.1679%
+ 6 10,001 15,000 81,031 5 MR. WAJAHAT ALI KHAN 500 0.0088%
+ 3 15,001 20,000 52,225 6 MR. SIKANDAR ALI KHAN 500 0.0088%
+ 4 20,001 25,000 91,000 7 MR. JAVAID UMAR 500 0.0088%
+ 3 35,001 40,000 37,000
+ 2 40,001 45,000 124,282
+ 1 45,001 50,000 104,903 Public Sector Companies & Corporations: - -
+ 1 95,001 100,000 100,000
+ 1 100,001 105,000 77,000 Banks, Development Finance Institutions, Non Banking Finance 18,100 0.3199%
+ 1 110,001 115,000 195,088 Companies, Insurance Companies, Takaful, Modarabas and Pension Funds:
+ 1 505,001 510,000 505,300
+ 1 780,001 785,000 784,000 Shareholders holding five percent or more voting intrest in the listed company (Name Wise Detail)
+ 1 1,465,001 1,470,000 1,469,200
+ 1 1,500,001 1,505,000 1,501,800
+ 1,084 5,658,400 1 NAWABZADA SHAHZAD ALI KHAN 1,501,800 26.5411%
+ 2 NAWABZADA SHAHAYRAR ALI KHAN 1,469,200 25.9649%
+ 3 SIKANDAR COMMODOTIES (PVT) LIMITED. 826,500 14.6066%
+ 4 MR. NABI BUKSH (CDC) 505,300 8.9301%
+
+2.3 Categories of Shareholders Shares Held Percentage All trades in the shares of the listed company, carried out by its Directors, Executives and their
+ spouses and minor children shall also be disclosed:
+2.3.1 Directors, Chief Executive Officer, 2,983,000 52.7181%
+ and their spouse and minor children S.No NAME SALE PURCHASE
+ NIL
+2.3.2 Associated Companies, 826,500 14.6066%
+ undertakings and related
+ parties. (Parent Company)
+
+2.3.3 NIT and ICP 0 0.0000%
+
+2.3.4 Banks Development 18,100 0.3199%
+ Financial Institutions, Non
+ Banking Financial Institutions.
+
+2.3.5 Insurance Companies 0 0.0000%
+
+2.3.6 Modarabas and Mutual 63,271 1.1182%
+ Funds
+
+2.3.7 Shareholders holding 10% 3,797,500 67.1126%
+ or more
+
+2.3.8 General Public
+ a. Local 1,502,252 26.5491%
+ b. Foreign 0 0.0000%
+
+2.3.9 Others (to be specified)
+- Joint Stock Companies 201,577 3.5624%
+- Foreign Companies 63,700 1.1258%
+
+
+Signature of
+Company Secretary
+
+Name of Signatory
+
+Designation
+
+NIC Number
+
+Date 30 06 2025
+
+
+
+
+ Page | 54
+----
+OUR MISSION
+
+
+OUR MISSION IS TO STRENGHTEN THE ECONOMY BY
+CURTAILING THE IMPORT OF VALUE ADDED EDIBLE OIL
+BY PRODUCING HEALTH CONSCIOUS EDIBLE OIL IN THE
+COUNTRY.
+
+
+
+ OUR VISION
+
+
+
+TOWARDS SELF-RELIANCE IN THE PRODUCTION OF
+EDIBLE OIL IN 5 YEARS.

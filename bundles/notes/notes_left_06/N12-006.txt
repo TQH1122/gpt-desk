@@ -1,0 +1,563 @@
+Label: N12-006
+Company: MACPAC Films Limited
+Report year (YEAR): 2026
+
+04 CORPORATE
+ GOVERNANCE ANNUAL REPORT
+
+
+
+
+EVALUATION OF BOARD DIRECTORS’ REPORT TO
+PERFORMANCE THE SHAREHOLDERS
+This year the Board had a third-party evaluation done by a law ﬁrm specialising in corporate Dear Members,
+governance, the Legal and Governance Advisory (Lga.com.pk)
+ The Directors of your Company are pleased to present their Report and Audited Financial Statements
+Scope of the Board Evaluation of the Company for the year ended June 30, 2026.
+
+The evaluation covered board level performance and structural processes: Economic Overview
+
+• Evaluation Groups: It reviewed the performance of the full Board, the Chairman's leadership, During the year under review, the global geopolitical environment also remained challenging,
+ individual directors (via self-assessments and peer evaluations), the Board Audit Committee, and particularly following the escalation of tensions and conﬂict involving the United States and Iran. The
+ the HR & Remuneration Committee. resulting disruption to regional trade ﬂows, energy markets, freight costs, and supply chains created
+ additional uncertainty for manufacturing and packaging industries. For the packaging sector, these
+• Evaluation Areas: The assessment was structured around ten critical pillars: developments had a direct and indirect impact on the availability and pricing of key raw materials,
+ • Board skills mix and composition gaps energy, transportation, and other operating inputs.
+ • Strategic planning processes and formal oversight
+ • Governance framework and legal compliance Pakistan’s macroeconomic environment showed signs of gradual stabilization, supported by ﬁscal
+ • Risk management infrastructure (including frameworks and risk registers) consolidation, improved external inﬂows, and continued engagement with international ﬁnancial
+ • Internal audit and ﬁnancial oversight functions institutions. Inﬂation moderated to 11.1% in June 2026, while the State Bank of Pakistan maintained
+ • Adherence to the Code of Conduct the policy rate at 11.5%. Nevertheless, businesses continued to face challenges arising from elevated
+ • Stakeholder transparency and disclosure practices energy and fuel costs, volatility in international commodity prices, and geopolitical uncertainties.
+ • Regulatory awareness
+ • Committee effectiveness Operating and Financial Performance
+ • Chairperson leadership
+
+• Results and Future Plans: Production
+
+ The evaluation adjudged the Board and the groups evaluated as satisfactory against the evaluation Tons
+
+ areas. Certain areas were agreed for enhanced focus. These will be actioned with regular updates 20,000
+ During the year under review, the
+ by the Board. 15,000
+ 16,127 17,102 Company produced 10,569 metric tons of
+ BOPP and 5,558 metric tons of CPP,
+ 10,000 compared with 11,508 metric tons and
+ 5,594 metric tons, respectively, in the
+
+
+
+
+ 10,569
+
+
+
+
+ 11,508
+ 5,558
+
+
+
+
+ 5,594
+ 5,000
+ previous year.
+ -
+ FY 26 FY 25
+
+ BOPP CPP
+
+
+
+ Overall production volume declined by 5.7%, primarily due to planned maintenance activities
+ undertaken to enhance long-term operational reliability and efficiency, together with an increased
+ focus on the production of value-added products. Despite the reduction in production volumes, the
+ Company maintained a capacity utilization level of 73.3%, compared with 77.7% in FY 2025.
+
+ The Company successfully maintained operational continuity despite considerable volatility in the
+ availability and cost of key raw materials, particularly Homo, as well as rising fuel and energy prices.
+ Through proactive procurement planning, diversified sourcing, inventory management, and close
+ coordination with suppliers, management was able to mitigate supply-chain risks and support
+ uninterrupted operations.
+
+
+108 MACPAC FILMS LIMITED Annual Report 2026 109
+----
+06 PERFORMANCE AND
+ POSITION FINANCIAL ANNUAL REPORT
+
+
+
+
+MARKET SHARE STATEMENT OF
+OF MACFL VALUE ADDED
+Macpac Films Ltd. (MACFL) holds a notable position in the local ﬂexible packaging industry, 2026 2025
+ % %
+speciﬁcally in the production of BOPP (Biaxially Oriented Polypropylene) and CPP (Cast PKR In ‘000’ PKR In ‘000’
+Polypropylene) ﬁlms.
+ :($/7+*(1(5$7('
+During the year, the Company achieved a market share of approximately 6% in BOPP ﬁlms and 9%
+ *URVV6DOHV5HYHQXHV 7,982,547 7,122,861
+in CPP ﬁlms, based on total estimated industry capacity. The Company continues to focus on
+ Bought-in-material and services    
+strengthening its market presence through operational efﬁciency, consistent product quality, and
+ 2,575,072 100.0% 2,283,407 100.0%
+customer-centric service.
+ :($/7+',675,%87,21
+
+ To Employees
+ 6DODULHVEHQHߔWVDQGRWKHUFRVWV 818,208 31.8% 688,823 30.2%
+
+ To Government
+ Income tax, sales tax, excise duty and others 1,336,157 51.9% 1,167,103 51.1%
+
+ To Society
+ 'RQDWLRQWRZDUGVHGXFDWLRQKHDOWKDQGHQYLURQPHQW 4,745 0.2% 3,980 0.2%
+
+ To Providers of Capital
+ Dividend to shareholders - 0.0% 74,126 3.2%
+ 0DUNXS,QWHUHVWH[SHQVHVRQERUURZHGIXQGV 138,274 5.4% 109,624 4.8%
+
+ To Company
+ 'HSUHFLDWLRQDPRUWL]DWLRQUHWDLQHGSURߔW VXUSOXV 277,688 10.8% 239,750 10.5%
+ 2,575,072 100.0% 2,283,407 100%
+
+
+
+ WEALTH DISTRIBUTION - 2026 WEALTH DISTRIBUTION - 2025
+ (PERCENTAGE) (PERCENTAGE)
+ 11% 10.5%
+ 5% 8.0% 30.2%
+
+ 0%
+ 32% 0.2%
+
+
+
+
+ 52%
+ 51.1%
+ To Employees To Government To Society To Providers of Capital To Company
+
+
+
+
+194 MACPAC FILMS LIMITED Annual Report 2026 195
+----
+12 FINANCIAL
+ STATEMENTS ANNUAL REPORT
+
+
+
+Statement of Financial Position Statement of Profit or Loss
+As at June 30, 2026 For the year ended June 30, 2026
+ 2026 2025
+ Note ---------------------- (Rupees) --------------------- 2026 2025
+ASSETS Note --------------- (Rupees) ----------------
+
+NON-CURRENT ASSETS Revenue from contracts with customers - net 30 6,725,593,866 5,994,617,391
+Property, plant and equipment 9 2,511,208,215 2,358,472,441
+Intangible assets 10 9,334,444 13,501,671 Cost of sales 31 (5,778,574,962) (5,312,319,539)
+Long-term deposits 11 32,175,100 29,516,490
+ 2,552,717,759 2,401,490,602 Gross profit 947,018,904 682,297,852
+CURRENT ASSETS
+Inventories 12 1,394,533,016 1,235,718,099
+Stores and spares 156,049,580 120,313,493
+ Administrative expenses 32 (462,841,960) (367,410,672)
+Trade receivables - net 13 1,452,841,599 1,025,180,289
+Loans and advances 14 110,767,100 35,718,329 Marketing and distribution expenses 33 (222,129,470) (176,265,711)
+Short-term deposits, prepayments and other receivables 15 155,381,782 152,820,721
+Taxation - net 16 229,177,534 184,120,839 Other operating expenses 34 (14,394,889) (21,989,492)
+Short term investment 17 48,524,062 48,524,062
+Cash and bank balances 18 189,120,174 65,091,237 Impairment (charge) / reversal on trade receivables 13.1 (6,063,446) 21,135,569
+ 3,736,394,847 2,867,487,069
+
+TOTAL ASSETS 6,289,112,606 5,268,977,671 Operating profit 241,589,139 137,767,546
+EQUITY AND LIABILITIES Finance costs 35 (138,273,604) (109,624,271)
+SHARE CAPITAL AND RESERVES
+AUTHORISED SHARE CAPITAL
+ Other income 36 105,776,527 87,433,603
+70,000,000 (June 30, 2025: 70,000,000) ordinary shares
+ of Rs.10/- each 700,000,000 700,000,000 Profit before income taxes and levies 209,092,062 115,576,878
+
+Issued, subscribed and paid-up capital 19 593,011,500 593,011,500 Taxation - levies 37 (13,590,005) (48,754,100)
+Share premium 20 173,566,620 173,566,620
+Revenue reserves 20 745,042,437 654,990,615 Profit before income taxes 195,502,057 66,822,778
+Surplus on revaluation of property, plant and equipment 20 823,040,000 823,040,000
+ 2,334,660,557 2,244,608,735
+NON-CURRENT LIABILITIES
+ Taxation - income taxes 37 (64,809,433) 18,461,056
+Diminishing musharika arrangement 21 153,804,066 204,769,570
+Lease liabilities 22 59,193,238 36,878,962 Profit after taxation 130,692,624 85,283,834
+Deferred tax liability 23 95,375,770 111,109,528
+Employee benefits obligations 24 237,676,887 183,756,913 Earnings per share - basic and diluted 38 2.20 1.44
+ 546,049,961 536,514,973
+CURRENT LIABILITIES The annexed notes from 1 to 51 form an integral part of these financial statements.
+Trade and other payables 25 2,303,455,207 1,555,757,833
+Contract liabilities 26 101,121,498 172,942,125
+Short-term borrowings - secured 27 681,494,191 472,647,025
+Unclaimed dividend 1,371,135 1,569,189
+Current portion of liabilities 28 320,960,057 284,937,791
+ 3,408,402,088 2,487,853,963
+TOTAL LIABILITIES 3,954,452,049 3,024,368,936
+CONTINGENCIES AND COMMITMENTS 29
+TOTAL EQUITY AND LIABILITIES 6,289,112,606 5,268,977,671
+The annexed notes from 1 to 51 form an integral part of these financial statements.
+
+
+
+
+Chief Executive Officer Director Chief Financial Officer Chief Executive Officer Director Chief Financial Officer
+
+240 MACPAC FILMS LIMITED Annual Report 2026 241
+----
+12 FINANCIAL
+ STATEMENTS ANNUAL REPORT
+
+
+
+Notes to the Financial Statements Notes to the Financial Statements
+For the year ended June 30, 2026 For the year ended June 30, 2026
+15.2 The related parties from whom the maximum amount outstanding at any time during the year 18.1 As at 30 June 2026, the mark-up rates on savings accounts ranged from 2.47% to 2.78% per
+ calculated by reference to month-end balances are as under: annum (2025: 2.78% to 4.78% per annum). 
+ 
+ 2026 2025 18.2 The above figures of cash and bank balances represents the amount of cash and cash
+ (Rupees) equivalents shown in the statement of cash flows at the end of the year. 
+ 
+ Mac Business Solution (Private) Limited 6,752,755 6,746,201 19 ISSUED, SUBSCRIBED AND PAID-UP CAPITAL
+ TGA Sustainability (Private) Limited 16,409,165 14,244,737
+ Authorised share capital
+15.2.1 Aging of related parties as at the reporting date in other receivables:
+ 2026 2025 2026 2025
+ Past due but not impaired (Number of Shares) (Rupees)
+ Neither past > 30 days > 60 days >90 days >180 days
+ >270 days upto
+ due nor upto 60 upto 90 upto 180 upto 270 >360 days
+ 360 Days
+ Total impaired Days days Days Days 70,000,000 70,000,000 Ordinary shares of Rs. 10 each 700,000,000 700,000,000
+ --------------------------------------------------------------------------- (Rupees) ---------------------------------------------------------------------------
+
+ Related parties Issued, subscribed and paid up share capital
+ Mac Business Solution (Private) Limited 6,752,755 5,003,445 3,784 377,378 1,368,148 - - -
+ TGA Sustainability (Private) Limited 16,409,165 15,084,420 11,767 234,134 1,078,844 - - - 2026 2025 Fully paid ordinary shares of 2026 2025
+ 2026 23,161,920 20,087,865 15,551 611,512 2,446,992 - - - (Number of Shares) Rs. 10/- each (Rupees)
+ Past due but not impaired
+ Neither past > 30 days > 60 days >90 days upto
+ >180 days
+ >270 days upto
+ 25,986,000 25,986,000 - Issued for cash 259,860,000 259,860,000
+ due nor upto 60 upto 90 days upto 270 >360 days
+ Total impaired Days
+ 180 Days
+ Days
+ 360 Days 12,900,000 12,900,000 - Issued as fully paid bonus shares 129,000,000 129,000,000
+ --------------------------------------------------------------------------- (Rupees) --------------------------------------------------------------------------
+ - 20,415,150 20,415,150 - Issued as right shares at a premium 204,151,500 204,151,500
+ 59,301,150 59,301,150 593,011,500 593,011,500
+ Related parties
+
+ Mac Business Solution (Private) Limited
+ TGA Sustainability (Private) Limited
+ 4,753,715
+ 14,244,737
+ -
+ 1,726,064
+ -
+ -
+ -
+ -
+ -
+ -
+ 564,375
+ -
+ 4,189,340
+ 11,139,982
+ -
+ 1,378,691
+ 19.1 The shareholders are entitled to receive all distributions including dividends and other
+ 2025 18,998,452 1,726,064 - - - 564,375 15,329,322 1,378,691 entitlements in the form of cash, bonus and right shares as and when declared by the Company.
+ All shares carry one vote per share without restriction.
+15.3
+ This includes Rs. 71.98 million (2025: Rs. 80.67 million) in respect of supplier rebates receivable,
+ which are to be settled in cash, and Rs. 13.80 million in respect of an insurance claim receivable 2026 2025
+ relating to stores and spares destroyed in a fire. Note (Rupees)
+ 20 RESERVES
+16 TAXATION - NET 
+ Capital reserve
+ Tax contingencies are disclosed in Note 29 to these financial statements. Share premium 173,566,620 173,566,620
+ Surplus on revaluation of property, plant and
+17 SHORT TERM INVESTMENT equipment 9.2 823,040,000 823,040,000
+ 
+ This represents Shariah compliant investments in term deposit receipts (TDRs) amounting to Revenue reserve
+ Rs. 48.52 million, maturing on March 31, 2027, at a rate of 8.5% to 10.5% (2025: Rs. 48.52 Unappropriated profit 745,042,437 654,990,615
+ million at a rate of 6.4% to 9.9%). These TDRs are submitted as bank guarantee to SSGC being 1,741,649,057 1,651,597,235
+ a security deposit.
+
+ 2026 2025 21 DIMINISHING MUSHARIKA ARRANGEMENT
+18 CASH AND BANK BALANCES Note (Rupees)
+ Outstanding 21.1 - 21.3 218,026,212 244,386,968
+ Cash in hand 3,518,818 2,362,457 Current portion 28 (64,222,146) (39,617,398)
+ Cash at banks 18.1 185,601,356 62,728,780 Long Term 153,804,066 204,769,570
+ 189,120,174 65,091,237
+
+
+272 MACPAC FILMS LIMITED Annual Report 2026 273
+----
+12 FINANCIAL
+ STATEMENTS ANNUAL REPORT
+
+
+
+Notes to the Financial Statements Notes to the Financial Statements
+For the year ended June 30, 2026 For the year ended June 30, 2026
+
+ 2026 2025 27.2 This represents short term import finance facility having limit of Rs. 1,000 million (2025: Rs. 500
+25.1 This includes balances due to related parties Note (Rupees) million) which are available from various banks for the purpose of meeting import requirements.
+ which are as follows: At June 30, 2026, total facility availed was Rs. 67.27 million (2025: Rs. Nil) payable in 6 months.
+ These carry mark-up rate of 6 Months KIBOR + 1.75% per annum on local currency facility. At
+ Mac Business Solution (Private) Limited 5,848,263 6,476,724 June 30, 2026, mark-up payable on these borrowings amounted to Rs. 0.37 million.
+ TGA Sustainability (Private) Limited 360,420 257,325 
+ Toyo Packaging (Private) Limited 5,922,143 6,086,896 27.3 Total short-term facilities available under mark-up arrangements amounted to Rs. 2,250 million
+ 12,130,826 12,820,945 (2025: Rs. 1,250 million), of which Rs. 1,578.23 million (2025: Rs. 785.15 million) remained
+ unavailed at the year end. These facilities, including guarantees mentioned in the note 29.2.3
+25.2 Workers’ profits participation fund respectively are secured by joint pari passu charges of Rs. 1,001 million over the current assets,
+ Rs. 660 million over the plant and machinery, and Rs. 340 million over the leasehold land and
+ Opening balance 219,449,060 216,384,616 building of the Company.
+ Charge for the year 34 10,431,079 6,207,136
+ Interest on workers’ profits participation fund 35 7,423,461 12,894,156 2026 2025
+ Paid during the year (29,855,894) (16,036,848) 28 CURRENT PORTION OF LIABILITIES Note (Rupees)
+ Closing balance 207,447,706 219,449,060
+ Diminishing musharika arrangement 21 64,222,146 39,617,398
+25.3 Workers’ welfare fund Lease liabilities 22.1 24,069,471 12,651,953
+ Provision for Gas Infrastructure Development Cess 28.1 232,668,440 232,668,440
+ Opening balance 38,140,398 35,781,616 320,960,057 284,937,791
+ Charge for the year 34 3,963,810 2,358,782
+ Paid during the year (9,151,379) - 28.1 In accordance with the Gas Infrastructure Development Cess Act, 2011 (the “GIDC Act, 2011”),
+ Closing balance 32,952,829 38,140,398 the Company was required to pay GIDC to the applicable gas supplier, as specified in the First
+ Schedule and at the rates prescribed in the Second Schedule to the GIDC Act, 2011. On August
+26 CONTRACT LIABILITIES 13, 2020, the Supreme Court of Pakistan (SCP) delivered a judgement directing recovery of
+ all arrears of Cess that had accrued up to July 31, 2020, payable in twenty-four equal monthly
+ Contract liabilities amounting to Rs. 172.94 million as of the beginning of the year have been installments commencing August 01, 2020, without any component of late payment surcharge.
+ recognized as revenue during the year ended June 30, 2026. Accordingly, the Company recorded the full provision based on the amounts charged by SSGC
+ on account of GIDC. The Company subsequently filed a stay petition before the High Court of
+ 2026 2025 Sindh to restrain SSGC from recovering the GIDC amount, which was granted to the Company
+ Note (Rupees) in 2020.
+
+27 SHORT-TERM BORROWINGS - SECURED 29 CONTINGENCIES AND COMMITMENTS 
+ 
+ Istisna arrangement 27.1 & 27.3 604,500,011 464,849,991 29.1 Contingencies 
+ Murabaha arrangement 27.2 & 27.3 67,267,199 - 
+ Accrued mark up 27.1 & 27.2 9,726,981 7,797,034 29.1.1 In August 2015, Sui Southern Gas Company Limited (SSGC) increased rates of natural gas
+ 681,494,191 472,647,025 on the basis of notification dated August 31, 2015 issued by Oil and Gas Regulatory Authority
+ (OGRA) whereby prices for natural gas for industrial sector have increased from Rs. 488 to
+27.1 This represents short term finance facility having limit of Rs. 1,250 million (2025: Rs. 750 million) Rs. 600 per MMBTU whereas those for the captive power sector have been increased from
+ which are available from various banks for the purpose of meeting import requirements. At Rs. 573 to Rs. 600 per MMBTU and the Company falls in the category of captive power. The
+ June 30, 2026, total facility availed was Rs. 604.50 million (2025: 464.85 million) payable in 3 Company challenged the OGRA notification and filed writ petition in the HCS in Suit No. 2419
+ to 6 months. These carry mark-up rate of 6 Months KIBOR plus spread of 1.75% to 2.5% per of 2015. Thereafter, High Court Sindh (HCS) vide its order dated May 18, 2016, decided the
+ annum (2025: 6 months KIBOR plus spread of 2.5% per annum) on local currency facility. At case in Company’s favor and concluded that the OGRA notification lacks the sanctity of law
+ June 30, 2026, mark-up payable on these borrowings amounted to Rs. 9.35 million (2025: Rs. and it cannot be validated in terms of Section 7 and 8 of the Oil and Gas Regulatory Authority
+ 7.8 million). Ordinance 2002. SSGC filed an appeal in the HCS which was dismissed on August 15, 2017.
+ Subsequently, SSGC has taken the matter to the Supreme Court of Pakistan and filed petition
+ to appeal against the order dated August 15, 2017. 
+ 
+
+278 MACPAC FILMS LIMITED Annual Report 2026 279
+----
+12 FINANCIAL
+ STATEMENTS ANNUAL REPORT
+
+
+
+Notes to the Financial Statements Notes to the Financial Statements
+For the year ended June 30, 2026 For the year ended June 30, 2026
+
+29.1.7 During the year ended 30 June 2022, the Company received a show cause notice under the opinion of legal counsel, the likelihood of an unfavorable outcome is considered remote.
+ Section 122(9) of the Ordinance, whereby the Income Tax Assessment framed under Section Accordingly, no provision has been recognized in these financial statements.
+ 120 was proposed to be amended in terms of Section 122(5A) of the Ordinance. The Company
+ submitted a legal response and filed complete responses against the aforesaid show cause 2026 2025
+ notice. However, an amended assessment order under Section 122(5A) dated February 29, 29.2 Commitments Note (Rupees)
+ 2024 was passed by the Additional Commissioner, whereby a tax demand of Rs. 50.06 million
+ was established. The Company has filed an appeal before the Commissioner Inland Revenue
+ Post dated cheques deposited 29.2.1 66,731,975 -
+ (Appeals) [CIRA] against the aforesaid order, which is pending adjudication. Accordingly, based
+ on the advice of its tax consultants, the Company has not recognized any provision in respect Outstanding bank guarantees 29.2.2 70,624,112 50,774,062
+ of the aforesaid matter in these financial statements. Outstanding letters of credit 29.2.3 542,919,100 894,560,890
+ 
+29.1.8 The Company filed a Suit No. 798 of 2016 before the High Court of Sindh and impugned the 29.2.1 These have been deposited with SSGC as security against the contingency disclosed in note
+ insertion of Tariff Heading 9830.0000 in the Second Schedule to the Sindh Sales Tax on Services 29.1.11 to these financial statements.
+ Act, 2011 through the Finance Act, 2013 and subsequent show cause notice dated December 
+ 03, 2015 issued by the Sindh Revenue Board on the basis of this tariff heading and said heading 29.2.2 These include bank guarantees issued by Islamic banks in favor of SSGC and K-Electric
+ reads “Services provided in the matter of manufacturing or processing for others on toll basis”. Limited. 
+ The High Court of Sindh granted an ad interim order in favour of the Company, which is still 
+ in operation. The suit is still pending before the High Court of Sindh and the Company has a 29.2.3 The facilities for letters of credit from various banks amount to Rs. 1,261.49 million (2025: Rs.
+ reasonable probability of success in this suit. Therefore, the Company based on advice of its 895 million).
+ tax consultants has not made any provision in these financial statements. 
+ 
+29.1.9 The Company had filed five appeals before the Commissioner Appeal Sindh Revenue Board 2026 2025
+ (CASRB), Karachi against four Orders dated November 16, 2023 in respect of the year 2017, 30 REVENUE FROM CONTRACTS WITH Note (Rupees)
+ 2021, 2022 and 2023 and one Order dated November 23, 2023 pertain to the year 2018 whereby CUSTOMERS- NET
+ SWWF demand of Rs.25.18 million had been established by the Deputy Commissioner-SRB,
+ Karachi. All aforesaid five appeals are pending before the Commissioner Appeal Sindh Revenue Gross sales
+ Board. The Company had made payment of 10% of demand in compliance with the appellate - Local 7,964,971,792 7,090,720,224
+ order passed by the Appellate Tribunal SRB to obtain stay against recovery of impugned - Exports 17,574,856 32,141,275
+ demand of SWWF. Therefore, the Company based on advice of its tax consultant anticipates 7,982,546,648 7,122,861,499
+ favorable outcome of aforesaid appeals. Hence, no provision has been made in these financial
+ statements.
+ Less: Sales tax (1,256,952,782) (1,128,244,108)
+ 
+29.1.10 In the year 2017, a sales tax audit for the tax years 2012–2014 of the Company was selected, 6,725,593,866 5,994,617,391
+ and an order was passed by the Deputy Commissioner Inland Revenue dated October 23, 2017
+ for a demand of Rs. 3.78 million against the Company. An appeal against the above order was 31 COST OF SALES
+ filed before the Commissioner Inland Revenue (Appeals-II) [CIR-A] by the Company, and during
+ the year, CIR-A set aside the issues pertaining to sales tax amounting to Rs. 0.77 million and Raw material consumed 3,746,437,979 3,353,239,805
+ deleted the sales tax demand of Rs. 0.90 million together with the related default surcharge, and Salaries, wages and other benefits 31.1 472,454,879 416,558,842
+ forwarded the same for further examination to the Deputy Commissioner Inland Revenue, while Oil and lubricants / diesel 19,107,157 13,934,774
+ the Company had already paid the aforesaid demand of Rs. 0.83 million together with related
+ penalty of Rs. 0.04 million into the Government Treasury. Packing material consumed 138,542,509 123,480,752
+ Consumable stores 121,619,252 94,502,987
+ Since then, no sales tax demand stands payable as at June 30, 2026, unless re-examined or Repairs and maintenance 19,526,766 17,973,878
+ reassessed by the DCIR as per the direction of CIR-A. Therefore, the Company, based on the Vehicle running and maintenance 24,071,451 14,680,518
+ advice of its tax consultants, has not made any provision in these financial statements. Utilities 997,948,086 955,888,734
+ 
+29.1.11 The Company, together with other captive power producers, has filed a constitutional petition
+ before the High Court of Islamabad (“the Court”) challenging the Off the Grid (Captive Power
+ Plants) Levy Act, 2025 and related notifications, on grounds including unlawful delegation of
+ taxing power and improper enactment as a Money Bill. The Court has admitted the petition
+ and granted interim relief dated May 5, 2026 restraining coercive action, conditional upon
+ the Company providing post-dated cheques to SSGC for the disputed amounts. Based on
+
+
+282 MACPAC FILMS LIMITED Annual Report 2026 283
+----
+12 FINANCIAL
+ STATEMENTS ANNUAL REPORT
+
+
+
+Notes to the Financial Statements Notes to the Financial Statements
+For the year ended June 30, 2026 For the year ended June 30, 2026
+
+ 2026 2025 Chief Executive Director Executives
+ 2026 2025 2026 2025 2026 2025
+ (Rupees)
+ ------------- (Rupees) ------------- ------------- (Rupees) ------------- ------------- (Rupees) -------------
+37.4 Reconciliation of current tax charge charged
+ as per tax laws for the year, with current tax Remuneration 42,159,009 39,460,727 42,615,357 22,113,263 181,228,709 154,248,219
+ recognised in the profit and loss account, Medical allowance 5,362,406 4,680,000 3,850,030 1,284,869 6,426,558 7,051,535
+ is as follows:
+ Gratuity 2,691,000 2,340,000 2,997,720 1,406,497 10,436,741 10,758,659
+ Current tax liability for the year as per applicable tax laws 89,644,229 69,688,380 Other perquisites
+ Portion of current tax liability as per tax laws, representing (Motor vehicle
+ maintenance etc.) 3,496,883 1,460,071 3,655,086 2,306,818 22,957,569 24,648,812
+ income tax under IAS 12 (76,054,224) (20,934,280)
+ Portion of current tax computed as per tax laws, representing 53,709,298 47,940,798 53,118,193 27,111,447 221,049,577 196,707,225
+ levy in terms of requirements of IFRIC 21 / IAS 37 (13,590,005) (48,754,100) Number of
+ Difference - - person(s) 1 1 2 1 43* 34
+
+ *During this fiscal year, with effect from 31 December 2025, Mr Shahzaib Tariq resigned as
+ Chief Financial Officer and Mr Muhammad Asim was appointed in his place.
+ 
+38 EARNING PER SHARE - BASIC AND DILUTED Executive means an employee, other than chief executive and directors, whose basic salary
+ exceeds Rs. 1,200,000 in a financial year. 
+ Profit attributable to ordinary shareholders 130,692,624 85,283,834 
+ In addition, the Chief Executive, Directors and certain executives are also provided with use of
+ the Company’s maintained cars and other benefits in accordance with their terms of employment
+ (Number of shares)
+ for official use. 
+ Weighted average number of ordinary shares outstanding 
+ during the year 59,301,150 59,301,150 No remuneration has been paid to non executive directors during the year except as disclosed
+ in note 39.1. 
+ (Rupees)
+ 39.1
+ Aggregate amount charged in the financial statements for fees to non-executive directors is Rs.
+ Earnings per share - basic and diluted 2.20 1.44 4.44 million (2025: Rs. 4.61 million) against attending the board meetings. 
+ 
+ 40 TRANSACTIONS WITH RELATED PARTIES 
+ There were no convertible dilutive potential ordinary shares outstanding as at June 30, 2026 
+ and June 30, 2025. The related parties of the Company comprise of associated companies, major shareholders,
+ directors and key management personnel. The Company in the normal course of business
+39 REMUNERATION OF CHIEF EXECUTIVE, DIRECTORS AND OTHER EXECUTIVES carries out transactions with various related parties as per agreed rates. All the transactions
+ with related parties are entered into at agreed terms duly approved by the Board of Directors of
+ The aggregate amount charged in these financial statements for the period in respect of the Company. The transactions with related parties other than those disclosed elsewhere in the
+ remuneration and benefits to the Chief Executive, Directors and Executives of the Company financial statements are as follows:
+ were as follows:
+ 2026 2025
+ (Rupees)
+ Key Management Personnel
+
+ Common Directorship
+
+ Toyo Packaging (Private) Limited
+ Shared expenses charged - net 218,202 -
+ Purchases 1,759,657 -
+ Payments 1,706,209 -
+ Sales 248,144,317 230,913,702
+ Receipts 215,665,877 231,862,382
+
+
+288 MACPAC FILMS LIMITED Annual Report 2026 289
+----
+13 SHAREHOLDERS
+ INFORMATION ANNUAL REPORT
+
+
+
+
+PATTERN OF PATTERN OF
+SHAREHOLDING SHAREHOLDING
+AS AT JUNE 30, 2026 AS AT JUNE 30, 2026
+
+ SHARE HOLDERS HOLDING 10% OR MORE SHARES HELD PERCENTAGE
+ CATEGORIES OF SHAREHOLDERS SHAREHOLDERS SHARES HELD PERCENTAGE
+ MR. SHARIQ MAQBOOL ELAHI 9,185,678 15.49
+ Government of Pakistan
+ EHTESHAM MAQBOOL ELAHI 9,867,708 16.64
+ 0
+ 0 - - MR. HABIB ELAHI 9,185,765 15.49
+ Directors, Chief Executive Officer and NAEEM ALI MOHAMMAD MUNSHI 6,008,783 10.13
+ their spouse(s) and minor children
+ MR. SHARIQ MAQBOOL ELAHI 4 9,185,678 15.49
+ EHTESHAM MAQBOOL ELAHI 3 9,867,708 16.64
+
+ SHAREHOLDER
+ NAEEM ALI MUHAMMAD MUNSHI 2 6,008,783 10.13
+ SHABBIR HAMZA KHANDWALA 1 500 0.00
+ NAJMUL HASSAN
+ INFORMATION
+ 1 900 0.00
+ FAHAD MUNSHI 1 500 0.00
+ HAFSA ABBASY 1 500 0.00
+
+ Associated Companies, undertakings Registered Office
+ and related parties - - -
+ Plot No. 44-C, Block-6, P.E.C.H.S., Main Shares of Macpac Films Limited are
+ Executive 2 9,185,765.00 15.49 Razi Road, Karachi. listed on Pakistan Stock Exchange
+ NIT & ICP - - - Email: info@macpacfilms.com
+ Banks Development Financial
+ Institutions, Non Banking Financial
+ Stock Code Contact Info
+ Financial Institutions. 1 6,500 0.01
+
+ Insurance Companies 0 - - The stock code for dealing in equity shares of Email: company.secretary@macpacfilms.com
+ Macpac Films Limited at PSX is 'MACFL' Tel: +92-21-111-MFL-111
+ Modarabas and Mutual Funds 0 - -
+
+ Shares Registrar
+ General Public
+ a. Local 1585 21,117,166 35.61
+ CDC Share Registrar Services Limited
+ b. Foreign 37 261,440 0.44
+ CDC House, 99–B, Block B, S.M.C.H.S.,
+ OTHERS 15 3,665,710 6.18
+ Main Shahra-e-Faisal, Karachi-74400
+ Tel: Customer Support Services (Toll Free)
+ 0800-CDCPL (23275)
+ Total 1653 59,301,150 100.00
+ Fax: (92-21) 34326034
+ Email: info@cdcpak.com
+ Website: www.cdcpakistan.com
+
+
+
+
+306 MACPAC FILMS LIMITED Annual Report 2026 307

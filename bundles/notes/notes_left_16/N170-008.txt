@@ -1,0 +1,835 @@
+Label: N170-008
+Company: JSGCL
+Report year (YEAR): 2020
+
+CORPORATE CULTURE
+ AND CORE VALUES
+
+
+
+
+ Quality Innovation
+We strive for best We anticipate
+ quality services change, create
+ for our clients new products and
+ solutions for our
+ customers
+
+
+
+
+ Value
+ Our Success is
+ incremental value
+ Responsibility for our clients and
+ shareholders.
+ Consistently delivering
+ our commitment.
+
+
+
+
+ JS GLOBAL ANNUAL REPORT 2020 05
+----
+DIRECTORS’ REPORT
+Monetary impacts of significant P&L items on the Company’s bottom-line are highlighted as under:
+
+The Company earned operating revenue amounting to PKR 613 million relative to PKR 370 million in the corresponding period
+prior year, thus clocking the increase of 66%.
+
+On the cost front, the Company incurred PKR 560 million (down 2% YoY) for the said year in respect of administrative and
+operating expenses. The Company is successfully executing its cost controlling policy as evident from the figures.
+
+The increase in profitability is directly attributable to the significantly increased volumes at the bourse during the period under
+consideration. These were market related factors whereas the Company was once again able to maintain its overall market share
+despite all challenges. Going forward, as the volumes at the bourse improves; the Company is poised to capitalize on the back
+of its growing market share.
+
+Moreover, the Company is focused on maintaining its growth momentum in the long run. The management is acutely monitoring
+its resources to reap the maximum benefits for its shareholders. This involves optimizing revenue generation from treasury
+management, core brokerage and fee based operations whilst at the same time rationalizing our cost base.
+
+Appropriation of Profits
+
+Profit for the year ended, along with distributable profit at year-end, has been appropriated as follows:
+
+
+
+ Year ended Year ended
+ December 31, 2020 December 31, 2019
+ --------------- Rupees ---------------
+Un-appropriated profit brought forward 112,367,591 400,369,198
+Distribution of profits through buy back of shares - (335,250,000)
+Profit after tax 206,954,372 47,248,393
+Un-appropriated profit carried forward 319,321,963 112,367,591
+
+Other Comprehensive Income
+Un realized gain on revaluation of investments at fair value through
+other comprehensive income - net 11,441,759 5,510,021
+
+
+The Board of Directors of the Company has not proposed any distribution to shareholders for the year ended December 31, 2020
+on account of future liquidity requirements.
+
+Corporate Governance and Financial Reporting Framework
+
+The Directors confirm compliance for the following matters:
+
+• The financial statements, prepared by the management of the Company, present its state of affairs fairly, the result of
+ its operations, cash flows and changes in equity.
+• Proper books of account of the Company have been maintained.
+• Appropriate accounting policies have been consistently applied in preparation of financial statements and accounting
+ estimates are based on reasonable and prudent judgment.
+• International Financial Reporting Standards (IFRS), as applicable in Pakistan have been followed in preparation of
+ financial statements and any departures therefrom has been adequately disclosed and explained.
+• The system of internal control is sound in design and has been effectively implemented and monitored.
+• There are no significant doubts upon the Company’s ability to continue as a going concern.
+• The Company has not defaulted in payment of any debt liability during the year.
+• Reasons for significant deviation from the last year’s operating results have been explained in the relevant section of
+ the Directors Report.
+
+
+
+
+ JS GLOBAL ANNUAL REPORT 2020 62
+----
+STATEMENT OF FINANCIAL POSITION
+AS AT DECEMBER 31, 2020
+
+
+ 2020 2019
+ Note ------------- (Rupees) ------------
+EQUITY AND LIABILITIES
+
+Share capital and reserves
+Authorised capital:
+ 150,000,000
+ (December 31, 2019:
+ 150,000,000) ordinary
+ shares of Rs.10 each 1,500,000,000 1,500,000,000
+
+
+Issued, subscribed and
+ paid-up share capital 4 305,570,000 305,570,000
+Share premium 1,810,104,900 1,810,104,900
+Unrealised gain on revaluation
+ of investments at fair value through
+ other comprehensive income - net 11,441,759 5,510,021
+Unappropriated profit 319,321,963 112,367,591
+ 2,446,438,622 2,233,552,512
+
+
+LIABILITIES
+
+Non-current liabilities
+Deferred liability 5 1,839,560 -
+Long-term financing 6 37,270,010 -
+Liability against assets
+ subject to finance lease 7 16,644,533 227,454,320
+ 55,754,103 227,454,320
+
+Current liabilities
+Creditors, accrued expenses
+ and other liabilities 8 2,807,080,542 1,602,615,025
+Unclaimed dividend 3,361,843 3,361,843
+Current maturity of
+ long-term financing 69,585,524
+Current maturity of liability against
+ assets subject to finance lease 8,510,261 24,870,804
+ 2,888,538,170 1,630,847,672
+
+ 5,390,730,895 4,091,854,504
+
+Contingencies and 9
+ commitments
+
+The annexed notes 1 to 38 form an integral part of these financial statements.
+
+
+
+
+ Director Cheif Executive Officer Cheif FInanacial Officer
+
+
+
+
+ JS GLOBAL JS GLOBAL ANNUAL REPORT 2020 88
+----
+NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED DECEMBER 31, 2020
+
+
+3.16
+ Operating segments 
+ 
+ An operating segment is a component of the Company that engages in business activities from which it may
+ earn revenues and incur expenses, including revenues and expenses that relate to transactions with any of the
+ Company’s other components. An operating segment’s operating results are reviewed regularly by the Board of
+ Directors and Chief Executive Officer to make decisions about resources to be allocated to the segment and assess
+ its performance, and for which discrete financial information is available. 
+ 
+ The operating segments of the Company are as follows: 
+ 
+ Brokerage 
+ 
+ The brokerage activities include services provided in respect of share brokerage, money market brokerage, forex
+ brokerage, commodity brokerage and share subscription commission. 
+ 
+ Investment and treasury 
+ 
+ It consists of capital market, money market investment and treasury functions. The activities include profit / mark-
+ up on bank deposit, term deposit receipts, capital gains on equity and debt securities, mark-up income on margin
+ financing and term finance certificates and profit on sukuks and dividend income. 
+ 
+ Other operations 
+ 
+ It consists of advisory and consultancy function.
+
+4. ISSUED, SUBSCRIBED AND PAID-UP SHARE CAPITAL
+ 
+ 2020 2019 2020 2019
+ (Number of shares) ------------- (Rupees) -------------
+ Ordinary shares of Rs.10
+ 20,009,700 20,009,700 each fully paid in cash 200,097,000 200,097,000
+
+ Ordinary shares of Rs.10 each
+ 29,990,300 29,990,300 issued as bonus shares 299,903,000 299,903,000
+
+ First buy back of 11,993,000 shares
+ (11,993,000) (11,993,000) having face value of Rs.10 each (119,930,000) (119,930,000)
+
+ Second buy back of 7,450,000 shares
+ (7,450,000) (7,450,000) having face value of Rs.10 each (74,500,000) (74,500,000)
+ 30,557,000 30,557,000 305,570,000 305,570,000
+
+4.1 The Parent company held 25,525,169 (2019: 25,525,169) ordinary shares of Rs.10 each at year end. 
+ 
+4.2 Voting rights, board selection, right of first refusal and block voting are in proportion to the respective. 
+ 
+
+
+
+
+ JS GLOBAL JS GLOBAL ANNUAL REPORT 2020 105
+----
+NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED DECEMBER 31, 2020
+
+
+
+8. CREDITORS, ACCRUED EXPENSES AND
+ OTHER LIABILITIES
+
+ Trade creditors 8.1 2,353,304,413 1,384,491,188
+ Accrued expenses 62,576,919 41,646,010
+ Staff Provident Fund 8.2 2,149,526 2,372,570
+ Current portion of Government Grant 5 4,669,470 -
+ Provision for staff bonus 8.3 36,117,950 17,000,000
+ Provision for Sindh Workers' Welfare Fund 35,088,229 29,177,754
+ Others 8.4 313,174,035 127,927,503
+ 2,807,080,542 1,602,615,025
+
+8.1 This includes payable to Pakistan Stock Exchange Limited (PSX) and National Clearing Company of Pakistan Limited
+ (NCCPL) amounting to Rs.0.311 (2019: Rs.0.131) million and Rs.216.417 (2019: Rs.327.858) million respectively in
+ respect of trading in securities settled subsequent to the year end.
+
+8.2 Investments out of Provident fund have been made in compliance with the Provisions of section 218 of the Act and
+ the rules formulated for this purpose.
+ 
+ 2020 2019
+ ------------- (Rupees) -------------
+8.3 Movement in provision for staff bonus is as follows:
+
+ Balance at the beginning of the year 17,000,000 20,780,276
+ Paid during the year (13,882,050) (14,896,558)
+ Charged during the year 33,000,000 11,116,282
+ Balance at the end of the year 36,117,950 17,000,000
+
+8.4 This includes tax withheld on capital gain of customers amounting to Rs. 84.673 million. During the current year, the
+ NCCPL through it’s circular no. NCCPL/CM/December 20/12 Dated December 1, 2020 has deferred the payment of
+ tax on capital gain collected on behalf of customers. 
+ 
+9. CONTINGENCIES AND COMMITMENTS
+ 
+9.1 Contingencies 
+ 
+ There are no outstanding contingencies as at December 31, 2020 other than those disclosed in note 28 of these
+ financial statements. 
+
+
+
+
+ JS GLOBAL JS GLOBAL ANNUAL REPORT 2020 107
+----
+NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED DECEMBER 31, 2020
+
+
+ 2020 2019
+ Note ------------- (Rupees) -------------
+9.2 Commitments
+
+ Future sale transactions of equity securities
+ entered into by the Company in respect of
+ which the settlement is outstanding - net 201,052,200 493,102,995
+
+ Bank Guarantee from a commercial bank in favor
+ of National Clearing Company of Pakistan Limited
+ expiring on May 24, 2021 400,000,000 400,000,000
+
+ Outstanding settlements against
+ margin financing contracts - net 57,411,186 5,304,801
+
+10. PROPERTY AND EQUIPMENT
+
+ Operating assets 10.1 874,531,953 262,065,267
+ Right-of-use assets 10.2 21,045,354 256,391,283
+ 895,577,307 518,456,550
+
+10.1 Operating assets
+ 2020
+ Cost Accumulated Depreciation Written down
+ As at As at As at Charge for the As at value as at
+ January 01, Additions / December 31, Rate January 01, year / December 31, December 31,
+ 2020 (disposals) 2020 (%) 2020 (disposals) 2020 2020
+ -------------------- (Rupees) -------------------- -------------------------------- (Rupees) --------------------------------
+ 
+ Building on leasehold land (note 10.1.1) - 639,421,535 639,421,535 2.5 - 3,995,516 3,995,516 635,426,019
+ - -
+ 
+ Office equipment 129,695,922 3,068,165 131,828,142 25 & 33 105,047,348 12,581,279 116,703,735 15,124,407
+ (935,945) (924,892)
+ Office furniture 49,157,579 572,586 49,375,165 10 15,883,856 4,163,025 19,691,885 29,683,280
+ (355,000) (354,996)
+ Leasehold improvements 196,148,414 19,503,277 215,651,691 10 14,711,130 21,004,181 35,715,311 179,936,380
+ - -
+
+ Motor vehicles 52,628,820 - 48,911,603 20 29,923,134 8,343,817 34,549,736 14,361,867
+ (3,717,217) (3,717,215)
+ 427,630,735 662,565,563 1,085,188,136 165,565,468 50,087,818 210,656,183 874,531,953
+ (5,008,162) (4,997,103)
+
+ 2019
+ Cost Accumulated Depreciation Written down
+ As at As at As at Charge for the As at value as at
+ January 01, Additions / December 31, Rate January 01, year / December 31, December 31,
+ 2019 (disposals) 2019 (%) 2019 (disposals) 2019 2019
+ -------------------- (Rupees) -------------------- -------------------------------- (Rupees) --------------------------------
+
+ Office equipment 105,174,630 27,451,292 129,695,922 25 & 33 93,520,892 14,289,148 105,047,348 24,648,574
+ (2,930,000) (2,762,692)
+
+ Office furniture 25,857,538 23,300,041 49,157,579 10 12,115,500 3,768,356 15,883,856 33,273,723
+ - -
+
+ Leasehold improvements - 196,148,414 196,148,414 10 - 14,711,130 14,711,130 181,437,284
+ - -
+ Motor vehicles 64,474,880 - 52,628,820 20 29,351,739 10,562,501 29,923,134 22,705,686
+ (11,846,060) (9,991,106)
+ 195,507,048 246,899,747 427,630,735 134,988,131 43,331,135 165,565,468 262,065,267
+ (14,776,060) (12,753,798)
+
+
+
+
+ JS GLOBAL JS GLOBAL ANNUAL REPORT 2020 108
+----
+NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED DECEMBER 31, 2020
+
+
+
+10.1.1 During the year, the Company purchased three floors in a building from JS Lands (Private) Limited (a related party),
+ the approval of which was given by the shareholders in their meeting held on April 22, 2020. Up until the date of
+ purchase, these floors were accounted for under IFRS 16 ‘Leases’, as they were in the use of the Company under
+ a rental arrangement. The Company had to modify the lease contract pursuant to the aforementioned shareholders’
+ approval and consequent to the lease modification, the right of use asset and corresponding lease liability earlier
+ recorded had been reduced by Rs.206.165 million and Rs.225.932 million respectively. As a result, the Company
+ recorded a gain on lease modification amounting to Rs.19.797 million in other operating income (refer note 26).
+ 
+10.1.2 Disposal of Operating assets
+
+ Accumulated Written Proceeds / Gain on
+ Cost depreciation down value settlement disposal
+
+ December 31, 2020 5,008,162 (4,997,103) 11,059 3,869,473 3,858,414
+
+ December 31, 2019 14,776,060 (12,753,798) 2,022,262 11,582,286 9,560,024
+
+10.1.3 Operating assets include items having an aggregate cost of Rs.114.633 million (2019: Rs. 101.175 million) which
+ have been fully depreciated. and still in use of the Company. 
+ 
+10.1.4 The details of Company’s immovable operating assets is as under:
+ 
+ Covered area
+ (square feet)
+
+ 14th, 16th and 17th Floor, The Centre, Plot No. 28, SB-5, Abdullah Haroon Road, Saddar, Karachi, Pakistan 29,025
+ 
+ 2020 2019
+ Note ------------- (Rupees) ------------
+10.2 Right-of-use assets
+
+ As at January 01 256,391,283 313,161,074
+ Additions - -
+ Depreciation (26,894,521) (40,760,243)
+ Deletion 10.1.1 (208,451,408) (16,009,548)
+ 21,045,354 256,391,283
+ 
+ 2020 2019
+ Note ------------- (Rupees) ------------
+11. INVESTMENT PROPERTY
+
+ Opening balanceV - -
+ Additions 11.1 & 11.2 127,303,650 -
+ Depreciation (799,103) -
+ Closing balance 126,504,547 -
+
+11.1 On the acquisition of the building from JS Lands (Private) Limited (refer note 10.1.1) the Company vis-à-vis rented
+ out a portion of the property to JS Investments Limited, a related party, under a rental arrangement. 
+ 
+11.2 Investment property comprises of 5,805 square feet of 16th Floor, The Centre, Plot No. 28, SB-5, Abdullah Haroon
+ Road, Saddar, Karachi, Pakistan, the fair value of which has been determined on the basis of valuations carried out
+ by independent professional valuers as of December 31, 2020 which amounts to Rs. 131.580 million (2019: nil). The
+ valuations were carried out on the basis of market intelligence, indexation of the original cost, year of construction
+ and present condition and location.
+
+ JS GLOBAL JS GLOBAL ANNUAL REPORT 2020 109
+----
+NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED DECEMBER 31, 2020
+
+
+
+ 2020 2019
+ Note ------------- (Rupees) ------------
+13. LONG TERM INVESTMENTS
+
+ Classified as 'at fair value through Other Comprehensive Income'
+
+ Shares of PSX - at cost
+ (2019: 2,202,953 shares) 23,060,884 23,060,884
+
+ Term finance certificates and Sukuks - at cost 13.1 106,871,667 112,100,000
+ 129,932,551 135,160,884
+
+ Surplus on revaluation - net 13.2 10,309,414 4,003,982
+
+ Current maturity 16 (28,066,667) (29,066,667)
+
+ Advance against subscription of sukuk certificate - 20,000,000
+
+ 112,175,298 130,098,199
+ 
+13.1 Term finance certificates and sukuks
+
+ Number of Carrying value
+ Certificates Name of term finance certificates and Note 2020 2019
+ 2020 2019 sukuks ------------- (Rupees) ------------
+
+ Listed 13.1.1
+ Jahangir Siddiqui & Co. Limited XI -
+ 3,000 3,000 related party 12,500,000 15,000,000
+ Dawood Hercules Corporation Limited -
+ 520 520 Sukuk - I 31,200,000 41,600,000
+ Dawood Hercules Corporation Limited -
+ 600 600 Sukuk - II 42,000,000 54,000,000
+ BYCO Petroleum Pakistan Limited -
+ 20 20 Sukuk 13.1.3 1,166,667 1,500,000
+ Bank Islami Pakistan Limited -
+ 4,001 - Ehad Sukuk 13.1.4 20,005,000 -
+ 106,871,667 112,100,000
+
+13.1.1 Significant terms and conditions of term finance certificates outstanding at the year end are as follows:
+ 
+
+
+
+
+ JS GLOBAL JS GLOBAL ANNUAL REPORT 2020 111
+----
+NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED DECEMBER 31, 2020
+
+
+ Unredeemed
+ Face Value face value Mark-up rate
+ Name of security per Per (per annum) Maturity Rating
+ Certificates Certificates
+ -------- (Rupees) --------
+
+ Listed debt securities - secured (note 13.1.2)
+
+ Jahangir Siddiqui & Co. -
+ Limited term finance certificate XI - 6 months
+ related party 5,000 4,167 KIBOR +1.40% March 6, 2023 AA+
+
+ Dawood Hercules -
+ Corporation Limited 3 months
+ Sukuk - I 100,000 60,000 KIBOR +1.00% November 16, 2022 AA
+
+ Dawood Hercules -
+ Corporation Limited 3 months
+ Sukuk - II 100,000 70,000 KIBOR +1.00% March 01, 2023 AA
+
+ BYCO Petroleum -
+ Pakistan Limited 3 months
+ Sukuk 100,000 58,333 KIBOR +1.05% January 18, 2023 AAA
+
+ Listed Debt Security - unsecured
+
+ Bank Islami -
+ Pakistan Limited 3 months
+ Ehad Sukuk 5,000 5,000 KIBOR +2.75% Perpetual A-
+
+
+13.1.2 These term finance certificates and sukuks held by the Company are secured against either marketable securities
+ of the issuer or a charge on the shares of the issuer’s core investments inclusive of 50% margin or a ranking charge
+ over present and future fixed assets of the issuer with a 25% margin. The maximum aggregate amount of term
+ finance certificates and sukuk loans due from related party at the end of any month during the year was Rs.12.500
+ million (2019: Rs.15) million. 
+ 
+13.1.3 During the year, the issuer has proposed rescheduling which was resulted in a grace period of July 2020 to July 2021
+ and has extended the tenure of debt security from 5 years to 6 years. 
+ 
+13.1.4 This is measured at its initial purchase price as the market value is not available. 
+ 
+13.2 Movement of surplus on revaluation of investments classified as at fair value through Other Comprehensive Income
+ is as follows:
+ 
+ 2020 2019
+ ------------- (Rupees) ------------
+
+ Balance at the beginning of the year 4,003,982 6,838,434
+ Surplus / (deficit) on revaluation of investments
+ during the year 6,305,432 (2,834,452)
+ Balance at the end of the year 10,309,414 4,003,982
+
+
+ 
+
+
+ JS GLOBAL JS GLOBAL ANNUAL REPORT 2020 112
+----
+NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED DECEMBER 31, 2020
+
+
+ 2020 2019
+ Note ------------- (Rupees) ------------
+14. LONG TERM LOANS, ADVANCES AND DEPOSITS - considered good
+
+ Long term loans - secured
+
+ - Executives 14.1 10,489,176 10,127,309
+ - Employees 11,490,557 8,455,226
+ 14.2 21,979,733 18,582,535
+ Current maturity 18 (6,978,180) (7,026,401)
+ 15,001,553 11,556,134
+
+ Advance for purchase of office 2,500,000 2,500,000
+ Security deposits 14.3 14,987,268 18,422,468
+ 32,488,821 32,478,602
+14.1 Reconciliation of carrying amount of loans to executives are as follows:
+
+ Balance at the beginning of the year 10,127,309 5,307,367
+ Disbursements 4,332,000 7,837,000
+ Repayments (3,970,133) (3,017,058)
+ Balance at the end of the year 10,489,176 10,127,309
+ 
+14.2 Loan to executives and employees are given for purchase of house, home appliances and other personal goods at
+ variable interest rates per annum in accordance with the Company’s policy and terms of employment. The loans are
+ repayable over a period of two to ten years and are secured against their final settlement. 
+ 
+14.3 This includes Rs.1.55 (2019: Rs.1.55) million deposited with PSX, Rs.1.05 (2019: Rs.1.05) million with NCCPL,
+ Rs.0.20 (2019: Rs.0.20) million with Central Depository Company of Pakistan Limited (CDC), Rs.10.42 (2019:
+ Rs.10.42) million with Pakistan Mercantile Exchange Limited (PMEX) and Nil (2019: Rs.3.035) million with JS Lands
+ (Private) limited (related party).
+ 
+
+
+
+
+ JS GLOBAL JS GLOBAL ANNUAL REPORT 2020 113
+----
+NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED DECEMBER 31, 2020
+
+
+16.3 Privately Placed Term Finance Certificates (PPTFCs) - Unsecured
+
+ Number of Mark-up Cost
+ certificates rate (%) Name of company Note Maturity date (Rupees)
+
+ 12 11 Azgard Nine Limited (Privately 16.3.1 October 19, 326,456,184
+ Placed Term Finance Certificates) 2020
+ Provision for impairment (326,456,184)
+ -
+ 
+16.3.1 Considering the financial position of the issuer, the Company has fully provided outstanding amount of the PPTFCs
+ and records mark-up on receipt basis. 
+ 
+16.4 This represents advance against subscription of right shares of The Searle Company Limited (the investee company).
+ These shares were released by the investee company subsequent to the year end.
+ 
+ 2020 2019
+ Note ------------- (Rupees) ------------
+17. TRADE DEBTS
+ Considered good
+ Purchase of shares on behalf of clients 982,592,995 459,764,044
+ Advisory services 5,671,699 2,799,786
+ Forex and fixed income commission 4,610,898 7,887,494
+ Commodity 104,421,054 45,258,434
+ 1,097,296,646 515,709,758
+ Considered doubtful 409,285,717 409,285,717
+ 1,506,582,363 924,995,475
+
+ Allowance for expected credit losses 17.1 (409,285,717) (409,285,717)
+ 17.2 1,097,296,646 515,709,758
+17.1 Movement during the year is as follows:
+
+ Balance at beginning of the year
+ Impact of adoption of IFRS-9 409,285,717 403,317,987
+ Balance at beginning of the year - adjusted - 5,967,730
+ Provision recognised during the year 409,285,717 409,285,717
+ Reversal due to recoveries during the year - -
+ Balance at the end of the year - -
+ 409,285,717 409,285,717
+ 
+17.2 Included herein is a sum of Rs. 101.696 (2019: Rs. 215.397) million receivable from related parties.
+ 
+ 2020 2019
+ Note ------------- (Rupees) ------------
+18. LOANS AND ADVANCES - considered good
+
+ Current maturity of long term loans - secured 14 6,978,180 7,026,401
+ Advances to staff 7,413,030 3,962,796
+ Advances to suppliers 7,036,070 6,978,799
+ 21,427,280 17,967,996
+
+ 
+
+
+
+
+ JS GLOBAL JS GLOBAL ANNUAL REPORT 2020 118
+----
+NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED DECEMBER 31, 2020
+
+
+ 2020 2019
+ Note ------------- (Rupees) ------------
+19. SHORT-TERM DEPOSITS AND PREPAYMENTS
+
+ Deposits 19.1 564,181,917 543,335,326
+ Prepayments 5,250,334 9,540,755
+ 569,432,251 552,876,081
+
+19.1 This includes Rs. 561.382 (2019: Rs. 540.535) million given to NCCPL against ready and future exposure.
+
+ 2020 2019
+ Note ------------- (Rupees) ------------
+20. INTEREST AND MARK-UP ACCRUED
+
+ Accrued mark-up on margin finance 5,146,280 12,133,320
+ Accrued mark-up on term finance / sukuk certificates 1,181,018 2,435,978
+ Interest receivable on bank deposits 46,320 383,825
+ 6,373,618 14,953,123
+
+21. OTHER RECEIVABLES
+
+ Unrealised gain on revaluation of future equity transactions - 90,189
+ Dividend receivable 1,102,500 -
+ Sales tax paid on account of forex and advisory 16,009,999 16,009,999
+ Others 21.1 21,174,271 11,909,393
+ 38,286,770 28,009,581
+ Provision made against sales tax paid and others 21.2 (23,701,185) (23,701,185)
+ 21.3 14,585,585 4,308,396
+
+21.1 This includes an amount of Rs. 9.511 million equivalent to USD 75,000 previously advanced to Saudi National
+ Technology Group Company Limited (the vendor) situated in Riyadh, Kingdom of Saudi Arabia, for the acquisition
+ of software. Due to inability of the vendor to perform in accordance with the contract, the vendor agreed with the
+ Company for reimbursement of said amount which was received fully subsequent to year end.
+
+21.2 The movement in provision during the year is as follows: 
+
+ 2020 2019
+ ------------- (Rupees) ------------
+
+ Balance at beginning of the year 23,701,185 16,009,999
+ Impact of adoption of IFRS-9 - 7,691,186
+ Balance at beginning of the year - adjusted 23,701,185 23,701,185
+ Provision recognised during the year - -
+ Reversal due to recoveries during the year - -
+ Balance at the end of the year 23,701,185 23,701,185
+ 
+21.3 Included herein is a sum of Rs.1.616 (2019: Rs.1.607) million receivable from related parties.
+
+
+
+
+ JS GLOBAL JS GLOBAL ANNUAL REPORT 2020 119
+----
+NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED DECEMBER 31, 2020
+
+
+30. REMUNERATION OF CHIEF EXECUTIVE, DIRECTORS AND EXECUTIVES 
+ 
+ The aggregate amount charged in the financial statements for remuneration, including certain benefits to the Chief
+ Executive Officer, Directors and Executives of the Company is as follows: 
+ 
+ Chief Executive Directors Executives
+ 2020 2019 2020 2019 2020 2019
+ Note ------------------------------------------------------ (Rupees) ----------------------------------------------
+
+ Managerial remuneration 30.1 24,315,161 26,670,978 - - 117,431,472 115,679,206
+ Medical allowance - - - - 9,357,372 9,331,053
+ House rent allowance 1,268,177 1,580,722 - - - -
+ Utilities allowance 140,911 175,633 - - - -
+ Staff retirement benefits 1,387,999 1,296,000 - - 6,862,073 6,389,821
+ Medical 155,152 289,005 - - - -
+ Fees for attending meetings - - 2,250,000 2,700,000 - -
+ 27,267,400 30,012,338 2,250,000 2,700,000 133,650,917 131,400,080
+
+ Number of persons 1 1 7 7 36 35
+
+30.1 Managerial remuneration includes Rs.13.763 (2019: Rs.9.670) million charged in the statement of profit or loss in
+ respect of bonus to chief executive Officer and executives of the Company. 
+ 
+31. RELATED PARTY TRANSACTIONS 
+ 
+31.1 Following are the name of associated companies, related parties and associated undertakings with whom the
+ Company had entered into transactions or had agreements in place during the year:
+
+ Aggregate shareholding by
+ Name of Related parties Relationship related parties in the Company
+
+ JS Bank Limited Parent company 83.53%
+ Trustee - Future Trust Group Company 5.95%
+ The Eastern Express Company (Private) Limited Group Company 2.81%
+ Jahangir Siddiqui & Co. Limited Ultimate parent company 0.00%
+
+
+ Aggregate shareholding by
+ Name of Related parties Relationship related parties in the Company
+
+ EFU Life Assurance Limited Major shareholding of ultimate parent company 1.11%
+ Mr. Jahangir Siddiqui Controlling person 0.03%
+ EFU General Insurance Limited Major shareholding of ultimate parent company 0.00%
+ JS Bank Limited - Staff Gratuity Fund Post Employment Benefit plan of parent company 0.00%
+ Jahangir Siddiqui & Sons Limited Major shareholding of controlling person 0.00%
+ JS Global Capital Limited - Staff Provident Fund Post Employment Benefit plan of company 0.00%
+ Energy Infrastructure Holding (Private) Limited Group Company 0.00%
+ Jahangir Siddiqui Securities Services Limited Major shareholding of controlling person 0.00%
+ JS Lands Private Limited Major shareholding of controlling person 0.00%
+ Mr. Muhammad Kamran Nasir Key Management Personnel of company 0.00%
+ Mr. Tanzeel ur Rehman Key Management Personnel of company 0.00%
+ Mr. Syed Faran Haider Rizvi Key Management Personnel of company 0.00%
+ Mr. Khalilullah Usmani Key Management Personnel of company 0.00%
+
+
+
+
+ JS GLOBAL JS GLOBAL ANNUAL REPORT 2020 126
+----
+NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED DECEMBER 31, 2020
+
+
+ 2020 2019
+ ------------- (Rupees) ------------
+ Transactions with other related parties
+ Nature of transactions
+ Royalty expense 15,000,000 15,000,000
+ Brokerage expense - 454,535
+ Insurance expense 10,584,385 14,412,319
+ Insurance claim 132,473 1,900,000
+ Purchase of Pakistan investment bonds 514,936,022 -
+ Sale of term finance certificates 49,893,880 1,313,762,758
+ Capital gain on sale of term finance certificates 344,800 1,229,597
+ Purchase of sukuk certificates - 20,000,000
+ Sale of sukuk certificates 1,439,131,260 4,774,037,224
+ Mark-up on sukuk certificates - 128,668
+ Capital gain on sale of sukuk certificates 8,697,900 6,499,413
+ Contributions to staff provident fund 13,277,075 13,295,814
+
+
+ 2020
+ Investment Other
+ Brokerage and treasury operations Total
+ ---------------------------------- (Rupees) ----------------------------------
+ OPERATING SEGMENTS
+ Segment revenues 581,874,101 200,313,503 53,337,746 835,525,350
+ Gain on revaluation of investments - 12,981,099 - 12,981,099
+ Administrative and operating expenses
+ (other than depreciation and amortization) (276,078,594) (45,245,934) (160,619,503) (481,944,031)
+ Depreciation (27,638,397) (16,338,238) (33,804,807) (77,781,442)
+ Amortisation of intangible assets - (2,000) (288) (2,288)
+ Finance cost (16,910,732) - - (16,910,732)
+ 261,246,378 151,708,430 (141,086,852) 271,867,956
+ Gain on sale of operating assets 3,858,414
+ Gain on modification of lease agreement 19,797,365
+ Provision for Sindh Workers' Welfare Fund (5,910,475)
+ Taxation (82,658,888)
+ Profit after tax 206,954,372
+
+ Segment assets 3,540,349,468 1,208,619,047 641,762,379 5,390,730,894
+
+ Segment liabilities 2,394,762,840 - 549,529,432 2,944,292,272
+
+ Capital expenditure 637,236,134 8,767,582 16,561,847 662,565,563
+
+ Non cash items other
+ than depreciation and amortisation
+ -Gain on revaluation of investments - 12,981,099 - 12,981,099
+
+ -Loss on revaluation of future equity transactions - (12,329,287) - (12,329,287)
+ 
+
+
+
+ JS GLOBAL JS GLOBAL ANNUAL REPORT 2020 130
+----
+PATTERN OF SHAREHOLGING
+as at December 31, 2020
+
+Categories of Shareholders Shareholders Shares Held Percentage
+
+Directors and their spouse(s) and minor children
+Mr. Muhammad Kamran Nasir 1 1 0.00%
+Mr. Abdul Hamid Mihrez 1 4 0.00%
+Mr. Munir Hassan Tahir 1 4 0.00%
+Mr. Muhammad Yousuf Amanullah 1 1 0.00%
+Mr. Shahab Anwar Khawaja 1 1 0.00%
+Ms. Shireen Raza 1 1 0.00%
+Mr. Iftikhar Ahmed Rao 1 1 0.00%
+Mr. Khusro Iqbal Mumtaz 1 1 0.00%
+
+Associated Companies, undertakings and related parties
+JS Bank Limited 1 25,525,169 83.53%
+Mr. Jahangir Siddiqui 1 8,944 0.03%
+Mr. Mahboob Ahmed 1 2,658 0.01%
+The Eastern Express Company (Private) Limited 1 858,551 2.81%
+Trustee - Future Trust 1 1,819,500 5.95%
+
+Executives - - 0.00%
+
+Banks, development finance institutions, non-banking finance companies, 1 340,323 1.11%
+insurance companies, takaful, modarabas and pension funds
+
+Mutual Fund - - 0.00%
+
+General Public - Local 906 1,931,372 6.32%
+
+Foreign Investors - - 0.00%
+
+Others including Joint Stock Companies 25 70,469 0.23%
+
+ Total 945 30,557,000 100%
+
+
+
+
+ JS GLOBAL ANNUAL REPORT 2020 143

@@ -1,0 +1,645 @@
+Label: N15-011
+Company: HBL Investment Fund
+Report year (YEAR): 2026
+
+HBL Pension Fund
+Statement Of Assets And Liabilities
+AS AT JUNE 30, 2026
+
+
+ June 30, 2026 June 30, 2025
+ Money Money
+ Equity Debt Equity Debt
+ Market Total Market Total
+ Sub-Fund Sub-Fund Sub-Fund Sub-Fund
+ Sub-Fund Sub-Fund
+Assets Note ------------------------------Rupees in '000--------------------------------
+
+ Balances with banks 5 3,832 436,767 271,727 712,326 5,464 41,029 634,277 680,770
+ Investments 6 578,646 1,104,103 1,889,127 3,571,876 231,980 987,950 915,642 2,135,572
+ Dividend and profit receivable 7 672 33,614 12,360 46,646 632 25,665 3,234 29,531
+ Advance Deposits and other receivable 8 2,703 1,030 577 4,310 2,683 447 217 3,347
+Total assets 585,853 1,575,514 2,173,791 4,335,158 240,759 1,055,091 1,553,370 2,849,220
+Liabilities
+
+ Payable to the HBL Asset Management Limited - Pension Fund Manager 9 535 1,666 1,964 4,165 212 1,164 1,648 3,024
+ Payable to the Central Depository Company of Pakistan Limited - Trustee 10 57 154 209 420 25 120 169 314
+ Annual fee payable to the Securities and Exchange Commission
+ of Pakistan 11 160 561 688 1,409 64 391 498 953
+ Payable against purchase of Securities - - - - 2,861 - - 2,861
+ Accrued expenses and other liabilities 12 3,155 1,232 1,554 5,941 4,544 1,054 1,470 7,068
+Total liabilities 3,907 3,613 4,415 11,935 7,706 2,729 3,785 14,220
+Net assets 581,946 1,571,901 2,169,376 4,323,223 233,053 1,052,362 1,549,585 2,835,000
+
+PARTICIPANT'S SUB FUNDS (AS PER SATEMENT ATTACHED) 581,946 1,571,901 2,169,376 4,323,223 233,053 1,052,362 1,549,585 2,835,000
+
+CONTINGENCIES AND COMMITMENTS 13
+
+Number of units in issue 15 548,379 3,540,429 5,827,599 287,683 2,593,895 4,557,888
+
+Net assets value per unit 1,061.2110 443.9863 372.2589 810.1039 405.7070 339.9787
+
+The annexed notes from 1 to 28 form an integral part of these financial statements.
+
+
+
+
+ For HBL Asset Management Limited
+ (Management Company)
+
+
+
+ Chief Financial Officer Chief Executive Officer Director
+ 16
+----
+The Fund is also exempt from the provisions of section 113 (minimum tax) under clause 11A of Part IV of the Second Schedule to the Income Tax Ordinance, 2001.
+
+4.5 Earnings / (loss) per unit
+
+ Earnings / (loss) per unit (EPU) is calculated by dividing the net income / (loss) for the year of the Fund by the weighted average number of units outstanding during the year. Earnings / (loss) per unit has not been
+ disclosed as, in the opinion of the management, the determination of cumulative weighted average number of outstanding units for calculating EPU is not practicable.
+
+4.6 Net asset value per unit
+
+ The net asset value (NAV) per unit, as disclosed on the Statement of Assets and Liabilities, is calculated by dividing the net assets of the Fund by the number of units in circulation as at the year end.
+
+4.7 Unit holders' fund
+
+ Unit holders' fund representing the units issued by the Fund, is carried at the net asset value representing the investors' right to a residual interest in the Fund assets.
+
+4.8 Issuance and redemption of units
+
+ Units issued are recorded at the offer price, determined by the Pension Fund Manager for the applications received by the distributors / Pension Fund Manager during business hours on that day. The offer price
+ represents the net assets value per unit as of the close of the business day plus the allowable sales load, provision for transaction costs and any provision for duties and charges, if applicable. The sales load, if applicable,
+ is payable to the Pension Fund Manager.
+
+ Units redeemed are recorded at the redemption price, applicable to units for which the distributors / Pension Fund Manager receive redemption applications during business hours of that day. The redemption price
+ represents the net assets value per unit as of the close of the business day less any back-end load, any duties, taxes, charges on redemption and any provision for transaction costs, if applicable.
+
+4.9 Revenue recognition
+
+ - Realised gains / (losses) arising on sale of investments are included in the Income Statement on the date at which the transaction takes place.
+ - Income from government securities and debt securities is recognized on a time proportion basis using effective interest rate method. -
+ - Unrealized gains / losses arising on re-measurement of investments classified as 'financial assets at fair value through profit or loss' are included in the income statement in the period in which they arise.
+ - Profit on balances with banks is recognised on time proportion basis.
+ - Dividend income from equity securities is recognised when the right to receive the dividend is established.
+
+4.10 Expenses
+
+ All expenses chargeable to the Fund including remuneration of the Pension Fund Manager, Trustee and annual fee of SECP are recognized in income statement on an accrual basis.
+
+4.11 Distributions
+
+ Distribution to the unit holders are recognised upon declaration and approval by the Board of Directors of the Pension Fund Manager. Based on Mutual Funds Association of Pakistan's (MUFAP) guidelines duly
+ consented by the SECP, distribution for the year also includes portion of income already paid on units redeemed during the year.
+
+ Distributions declared subsequent to reporting date are considered as non-adjusting events and are recognised in the financial statements of the year in which such distributions are declared and approved by the
+ Board of Directors of the Pension Fund Manager.
+
+ The rate of distribution is adjusted with effect of refund of capital, if any, based on the period of investment made during the year. Resultantly, the rate of distribution per unit may vary depending on the period of
+ investment.
+
+ June 30, 2026 June 30, 2025
+ Equity Debt Money Equity Debt Money
+ Market Total Market Total
+ Sub-Fund Sub-Fund Sub-Fund Sub-Fund
+ Sub-Fund Sub-Fund
+5 Balances with banks Note ------------------------------------------------ Rupees in '000 ------------------------------------------------
+
+ Saving accounts 5.1 3,832 436,767 271,727 712,326 5,464 41,029 634,277 680,770
+ 3,832 436,767 271,727 712,326 5,464 41,029 634,277 680,770
+ 27
+----
+5.1 This includes balances of Rs. 1.242 million, Rs. 421.605 million & Rs. 267.572 million (June 30, 2025: Rs. 2.054 million, Rs. 32.160 million & Rs. 632.88 million) of equity sub-fund, debt sub-fund and money market
+ sub-fund respectively placed with Habib Bank Limited (a related party), during the year these accounts carried profit at the rates ranging between 9% to 11.5% (2025: 9% to 21.15%) respectively. During the year,
+ other savings accounts of the Fund carried profit at the rates ranging between 8.00% to 11.5% (2025: 10.75% to 20.5%) per annum.
+
+ June 30, 2026 June 30,2025
+ Equity Debt Money Equity Debt Money
+ Total
+ Market Total Market
+ Sub-Fund Sub-Fund Sub-Fund Sub-Fund
+ Sub-Fund Sub-Fund
+
+6 INVESTMENTS Note --------------------------------------------- Rupees in '000 -------------------------------------------
+
+ At fair value through profit or loss
+ Listed equity securities 6.1 578,646 - - 578,646 231,980 - - 231,980
+
+ Government securities:
+ Market Treasury Bills 6.2.1 - 264,293 1,626,661 1,890,954 - 311,482 915,642 1,227,124
+ Pakistan Investment Bond 6.2.2 - 615,069 97,466 712,535 - 435,541 - 435,541
+
+ Term Finance Certificate and Sukuk Bonds 6.2.3 224,741 165,000 389,741 240,927 - 240,927
+ 578,646 1,104,103 1,889,127 3,571,876 231,980 987,950 915,642 2,135,572
+
+6.1 Fair value through profit or loss Listed securities - Equity Sub-Fund
+
+6.1 Held by Equity Sub-Fund
+
+ Market value as a
+ percentage of
+ Unrealized
+ As at Carrying Market Net
+ Purchases Bonus Sales As at (diminution)
+ July 1, value as value as assets of Investments
+ Name of the investee company during the during the during the June 30, /appreciation
+ 2025 at June at June the sub of sub fund
+ year year year 2026 as at June
+ 30, 2026 30, 2026 fund
+ 30,2026
+
+ ---------------------- (Number of shares) ---------------------- -----------(Rupees '000)----------- ----------- (%) -----------
+ Commercial Banks
+ Askari Bank Limited 140,000 177,000 211,000 106,000 11,425 11,684 259 2.01% 2.02%
+ Faysal Bank Limited -(6.1.1) 840 142,000 87,000 55,840 5,015 5,542 527 0.95% 0.96%
+ MCB Bank Limited - 12,000 - 12,000 4,423 4,866 443 0.84% 0.84%
+ Meezan Bank Limited - 65,300 20,600 44,700 21,495 23,086 1,591 3.97% 3.99%
+ United Bank Limited - 146,100 72,400 73,700 33,209 32,993 (216) 5.67% 5.70%
+ Bank Al-Habib Limited - 4,000 4,000 - - - - 0.00% 0.00%
+ Bank Alfalah Ltd - 384,800 23,200 361,600 21,152 20,492 (660) 3.52% 3.54%
+ Habib Bank Limited (a related party) 26,500 119,600 47,100 99,000 29,566 28,929 (637) 4.97% 5.00%
+ Samba Bank Limited - 250,000 250,000 - - - - 0.00% 0.00%
+ Allied Bank Limited - 26,500 26,500 - - - - 0.00% 0.00%
+ National Bank of Pakistan - 150,000 55,850 94,150 18,760 18,689 (71) 3.21% 3.23%
+ The Bank of Punjab (6.1.2) - 455,000 85,000 370,000 12,240 12,983 743 2.23% 2.24%
+ 167,340 1,932,300 882,650 1,216,990 157,285 159,264 1,979 27.37% 27.52%
+ INV. BANKS / INV. COS. / SECURITIES COS.
+ Engro Holdings 37,078 67,650 22,500 82,228 21,244 23,659 2,415 4.07% 4.09%
+ Arif Habib Limited 14,500 - 14,500 - - - - 0.00% 0.00%
+ 51,578 67,650 37,000 82,228 21,244 23,659 2,415 4.07% 4.09%
+
+ 28
+----
+Based on the Trust Deed, the tariff structure applicable to the Fund as at June 30, 2026 is as follows:
+
+ Net assets Tariff per annum
+ Up to Rs. 1,000 million Rs. 0.3 million or 0.15% of NAV, whichever is higher
+ Exceeding Rs. 1,000 million up to Rs. 3,000 million Rs. 1.5 million plus 0.10% of NAV exceeding Rs. 1,000 million
+ Exceeding Rs. 3,000 million up to Rs. 6,000 million Rs. 3.5 million plus 0.08% of NAV exceeding Rs, 3,000 million
+ Exceeding Rs. 6,000 million Rs. 5.9 million plus 0.06% of NAV exceeding Rs. 6,000 million
+
+10.2 The Sindh Government has levied Sindh Sales Tax (SST) at the rate of 15% (June 30, 2025: 15%) on the remuneration of the Pension Fund Manager through Sinclh Sales Tax on Services Act, 2011.
+
+ June 30, 2026 June 30, 2025
+ Money Money
+ Equity Debt Equity Debt
+ Market Total Market Total
+ Sub-Fund Sub-Fund Sub-Fund Sub-Fund
+ Sub-Fund Sub-Fund
+11. PAYABLE TO SECURITIES AND EXCHANGE ---------------------Rupees in '000--------------------- ---------------------Rupees in '000---------------------
+ COMMISSION OF PAKISTAN
+
+ Annual fee payable 160 561 688 1,409 64 391 498 953
+ 160 561 688 1,409 64 391 498 953
+
+11.1 This represents annual fee payable to Securities and Exchange Commission of Pakistan in accordance with the Rule 36 of the VPS Rules whereby the Fund is required to pay SECP an amount equal to one twenty-
+ fifth of 1% (June 30, 2025: one ne twenty-fifth of 1%) of average annual net asset value of each of the sub-fund.
+
+ June 30, 2026 June 30, 2025
+ Money Money
+ Equity Debt Equity Debt
+ Market Total Market Total
+ Sub-Fund Sub-Fund Sub-Fund Sub-Fund
+ Sub-Fund Sub-Fund
+12. ACCRUED EXPENSES AND OTHER LIABILITIES ---------------------Rupees in '000--------------------- ---------------------Rupees in '000---------------------
+
+ Auditors' remuneration 176 90 169 435 126 73 149 348
+ Payable against redemption of units - - - - 350 - - 350
+ Payable against conversion of units 1,260 1,260 -
+ Payable to National Clearing Company of Pakistan 43 - - 43 31 - - 31
+ Payable to Asset Management Company - - - - 2,500 - - 2,500
+ Federal Excise Duty Payable on Remuneration of - 12.1
+ Pension Fund Manager 763 878 835 2,476 763 878 835 2,476
+ Withholding Tax Payable 17 22 41 80 18 14 86 118
+ Brokerage Payable 652 3 16 671 582 2 5 589
+ Sales Load Payable to Pension Fund Manager 61 81 396 538 38 77 369 484
+ Others 183 158 97 438 136 10 26 172
+ 3,155 1,232 1,554 5,941 4,544 1,054 1,470 7,068
+
+12.1 As per the requirement of the Finance Act, 2013, Federal Excise Duty (FED) at the rate of 16% on the remuneration of the Pension Fund Manager has been applied effective from June 13, 2013. The Pension Fund
+ Manager is of the view that since the remuneration is already subject to the provincial sales tax, further levy of FED results in double taxation, which does not appear to be the spirit of the law, hence, a petition
+ was collectively filed by the MUFAP along-with CDC with the Sindh High Court (SHC) on September 04, 2013. While disposing the above petition through order dated June 30, 2016, the SHC declared the said
+ provisions to be ultra vires and as a result no FED is payable with effect from July 01, 2011. However, the tax authorities subsequently filed appeal against the decision of the SHC in the Supreme Court of Pakistan,
+ which is pending for the decision.
+
+ The Finance Act, 2016 excluded the mutual funds from the levy of FED with effect from July 01, 2016. therefore, no provision was charged during the year ended June 30, 2026.
+
+13. CONTINGENCIES AND COMMITMENTS
+
+ There were no contingencies and commitments as at June 30, 2026 (2025 : Nil)
+ 39
+----
+HBL Islamic Pension Fund
+Condensed Interim Statement Of Assets And Liabilities
+AS AT JUNE 30, 2026
+
+
+ June 30, 2026 June 30, 2025
+ Money Money
+ Equity Debt Equity Debt
+ Market Total Market Total
+ Sub-Fund Sub-Fund Sub-Fund Sub-Fund
+ Fund Fund
+ASSETS Note ------------------------------------------------------------- (Rupees in '000) -------------------------------------------------------------
+
+ Balances with banks 5 22,156 440,915 742,168 1,205,239 17,946 98,727 248,438 365,111
+ Investments 6 643,946 331,261 693,898 1,669,105 343,516 426,957 875,496 1,645,969
+ Dividend and profit receivable 7 204 14,271 16,588 31,063 47 9,598 8,699 18,344
+ Advances, deposits and other receivables 8 2,735 337 454 3,526 2,733 351 455 3,539
+TOTAL ASSETS 669,041 786,784 1,453,108 2,908,933 364,242 535,633 1,133,088 2,032,963
+
+LIABILITIES
+
+ Payable to HBL Asset Management Limited - Pension Fund Manager 9 569 541 994 2,104 322 367 721 1,411
+ Payable to Central Depository Company of Pakistan Limited - Trustee 10 67 85 156 308 40 62 122 224
+ Payable to the Securities and Exchange Commission of Pakistan 11 192 261 497 950 99 177 337 613
+ Accrued expenses and other liabilities 12 19,993 744 868 21,605 17,579 912 632 19,123
+TOTAL LIABILITIES 20,821 1,631 2,515 24,967 18,040 1,518 1,812 21,370
+NET ASSETS 648,220 785,153 1,450,593 2,883,966 346,202 534,115 1,131,276 2,011,593
+
+PARTICIPANTS' SUB-FUNDS
+ (as per statement attached) 648,220 785,153 1,450,593 2,883,966 346,202 534,115 1,131,276 2,011,593
+
+CONTINGENCIES AND COMMITMENTS 13 -------------------------------------------------------------Units -------------------------------------------------------------
+
+NUMBER OF UNITS IN ISSUE 14 526,163 2,301,343 4,488,675 7,316,181 370,972 1,708,486 3,814,213 5,893,671
+
+ ------------------------------------------------------------- Rupees -------------------------------------------------------------
+NET ASSET VALUE PER UNIT 1,231.9734 341.1714 323.1671 933.2287 312.6248 296.5948
+
+The annexed notes from 1 to 26 form an integral part of these financial statements.
+
+
+
+
+ For HBL Asset Management Limited
+ (Management Company)
+
+
+
+ Chief Financial Officer Chief Executive Officer Director
+ 62
+----
+June 30, 2026 June 30, 2025
+ Money Money
+ Equity Debt Equity Debt
+ Market Total Market Total
+ Sub-Fund Sub-Fund Sub-Fund Sub-Fund
+ Sub-Fund Sub-Fund
+12. ACCRUED EXPENSES AND OTHER LIABILITIES Note ------------------------------------------------------------ (Rupees in '000) ------------------------------------------------------------
+
+ Auditor's remuneration 142 88 152 382 68 95 68 231
+ Federal excise duty 12.1 - 383 383 880 488 383 1,751
+ Payable against redemption of units - - - - - - - -
+ Payable against purchase of investment 17,438 - - 17,438 10,950 - - 10,950
+ Other payable 2,413 656 332 3,401 3,181 329 181 3,691
+ Payable to Pension Fund Manager - - - - 2,500 - - 2,500
+ 19,993 744 868 21,604 17,579 912 632 19,123
+
+12.1 FEDERAL EXCISE DUTY
+
+ As per the requirement of the Finance Act, 2013, Federal Excise Duty (FED) at the rate of 16% on the remuneration of the Pension Fund Manager has been applied effective from June 13, 2013. The Pension Fund
+ Manager is of the view that since the remuneration is already subject to the provincial sales tax, further levy of FED results in double taxation, which does not appear to be the spirit of the law, hence, a petition was
+ collectively filed by the MUFAP along-with CDC with the Sindh High Court (SHC) on September 04, 2013. While disposing the above petition through order dated June 30, 2016, the SHC declared the said provisions
+ to be ultra vires and as a result no FED is payable with effect from July 01, 2011. However, the tax authorities subsequently filed appeal against the decision of the SHC in the Supreme Court of Pakistan, which is
+ pending for the decision.
+
+ The Finance Act, 2016 excluded the mutual funds from the levy of FED with effect from July 01, 2016. therefore, no provision was charged during the year ended June 30, 2026.
+
+13. CONTINGENCIES AND COMMITMENTS
+
+ There were no contingencies and commitments outstanding as at June 30, 2026 (2025: Nil).
+
+14 NUMBER OF UNITS IN ISSUE
+
+ June 30, 2026 June 30, 2025
+ Money Money
+ Particulars Equity Debt Equity Debt
+ Market Total Market Total
+ Sub-Fund Sub-Fund Sub-Fund Sub-Fund
+ Sub-Fund Sub-Fund
+
+ Beginning of the year 370,972 1,708,486 3,814,213 5,893,670 295,280 1,369,573 2,499,200 4,164,053
+ Units issued during the year 466,451 1,603,582 2,509,093 4,579,126 403,116 1,348,000 3,246,084 4,997,200
+ Units redeemed during the year (311,260) (1,010,725) (1,834,630) (3,156,615) (327,424) (1,009,087) (1,931,071) (3,267,582)
+ Total units in issue at the end of the year 526,163 2,301,343 4,488,675 7,316,181 370,972 1,708,486 3,814,213 5,893,671
+
+15. AUDITOR'S REMUNERATION
+ Statutory audit fee 131 159 294 584 76 110 77 263
+ Sales tax 12 14 26 51 6 9 6 21
+ Out of pocket expenses 13 16 29 59 8 11 8 27
+ 156 189 349 695 90 130 91 311
+ 171 202 325 698
+ 15 13 (24) 4
+
+16. TAXATION
+
+ The income of the fund is exempt from tax under clause 57 (3) (viii) of Part I of the Second Schedule to the Income Tax Ordinance, 2001. Further, the Fund is also exepmt from the provisions of sec 113 (Minimum
+ tax) under clause 11A of Part IV of the Second Schedule to the Income Tax Ordinance, 2001.
+ 81
+----
+HBL KPK Pension Fund
+STATEMENT OF ASSETS AND LIABILITIES
+AS AT JUNE 31, 2026
+
+
+ June 30, 2026 June 30, 2025
+ Money Equity Money Equity
+ Debt Equity Debt Equity
+ market Index Total market Index Total
+ Sub-Fund Sub-Fund Sub-Fund Sub-Fund Sub-Fund Sub-Fund Sub-Fund Sub-Fund
+ASSETS Note ---------------------------------------------------------------- Rupees in "000" ----------------------------------------------------------------
+
+ Balances with bank 5 11,335 624 648 648 13,254 287 624 648 648 2,206
+ Investments 6 76,386 - - - 76,386 58,688 - - - 58,688
+ Preliminary expenses and flotation costs 7 241 - - - 241 330 - - - 330
+ Advances, Deposits and Other Receivables 8 351 - - - 351 354 - - - 354
+ Receivable from the HBL Asset management Company- Pension Fund Manager - - - - - 24 - - - 24
+ Profit/Mark-up receivable 9 438 - - - 438 36 - - - 36
+TOTAL ASSETS 88,751 624 648 648 90,670 59,719 624 648 648 61,638
+
+LIABILITIES
+
+ Payable to the HBL Asset Management Limited - Pension Fund Manager 10 - - - - - 460 - - - 460
+ Payable to the Central Depository Company of Pakistan Limited - Trustee 11 - - - - - 7 - - - 7
+ Annual fee payable to the Securities and Exchange Commission of
+ Pakistan 12 29 - - - 29 20 - - - 20
+ Accrued expenses and other liabilities 13 270 124 148 148 690 110 124 148 148 530
+TOTAL LIABILITIES 299 124 148 148 719 597 124 148 148 1,017
+NET ASSETS 88,452 500 500 500 89,952 59,122 500 500 500 60,622
+
+PARTICIPANTS' SUB FUNDS (AS PER STATEMENT
+OF MOVEMENT IN PARTICIPANTS' SUB FUNDS) 88,452 500 500 500 89,952 59,090 500 500 500 60,590
+
+CONTINGENCIES & COMMITMENTS 14
+ --------------- (Number of units) --------------- --------------- (Number of units) ---------------
+Number of units in issue 16 633,738 5,000 5,000 5,000 466,879 5,000 5,000 5,000
+ ----------------------- (Rupees) ----------------------- ----------------------- (Rupees) -----------------------
+Net assets value per unit 139.5721 100.0000 100.0000 100.0000 126.5634 100.0000 100.0000 100.0000
+
+The annexed notes from 1 to 30 form an integral part of these financial statements.
+
+
+
+
+ For HBL Asset Management Limited
+ (Management Company)
+
+
+
+ Chief Financial Officer Chief Executive Officer Director
+ 99
+----
+14 CONTINGENCIES AND COMMITMENTS
+
+ There were no contingencies and commitments outstanding as at June 30, 2026 (June 30, 2025 : Nil).
+
+15 CONTRIBUTION TABLE
+
+ Contribution (net of front end fee) received during the period.
+
+ June 30, 2026 June 30, 2025
+ Money Equity Money Equity
+ Debt Equity Debt Equity
+ Market Index Total Market Index Total
+ Sub-Fund Sub-Fund Sub-Fund Sub-Fund
+ Sub-Fund Sub-Fund Sub-Fund Sub-Fund
+
+ (Rupees (Rupees (Rupees (Rupees (Rupees (Rupees (Rupees (Rupees (Rupees (Rupees
+ From: (Units) (Units) (Units) (Units) (Units) (Units) (Units) (Units) (Units) (Units)
+ in "000") in "000") in "000") in "000") in "000") in "000") in "000") in "000") in "000") in "000")
+
+
+ Individuals 166,859 22,234 - - - - - - 166,859 22,234 128,590 15,151 - - - - - - 128,590 15,151
+ HBL Asset Management Limited - Pension Fund Manager
+ - Sponsor - - - - - - - - - - - - - - - - - - - -
+
+16 NUMBER OF UNITS IN ISSUE
+
+ June 30, 2026 June 30, 2025
+ Money Equity Money Equity
+ Debt Equity Debt Equity
+ Market Index Total Market Index Total
+ Sub-Fund Sub-Fund Sub-Fund Sub-Fund
+ Sub-Fund Sub-Fund Sub-Fund Sub-Fund
+16 NUMBER OF UNITS IN ISSUE ------------------------------------------------------------------- (Number of units) -------------------------------------------------------------------
+
+ Total units outstanding at beginning
+ of the period 466,879 5,000 5,000 5,000 481,879 338,289 5,000 5,000 5,000 353,289
+ Units issued during the period 166,859 - - - 166,859 128,590 - - - 128,590
+ Units redeemed during the period - - - - - - - - - -
+ Total units in issue at the end of the period 633,738 5,000 5,000 5,000 648,738 466,879 5,000 5,000 5,000 481,879
+
+ June 30, 2026 June 30, 2025
+ Money Equity Money Equity
+ Debt Equity Debt Equity
+ Market Index Total Market Index Total
+ Sub-Fund Sub-Fund Sub-Fund Sub-Fund
+ Sub-Fund Sub-Fund Sub-Fund Sub-Fund
+17 AUDITOR'S REMUNERATION ----------------------------------------------------- Rupees in "000"----------------------------------------------------
+
+ Annual audit fee 431 - - - 72 - - -
+ Out-of-Pocket Expense 43 - - - 14
+ Fee for half yearly review 34 - - - 58 - - -
+ 508 - - - 144 - - -
+
+18 BASIS OF ALLOCATION OF EXPENSES TO EACH SUB-FUND
+
+18.1 Remuneration to the Pension Fund Manager and remuneration to the Trustee is allocated to each sub-fund on the basis of net assets of the sub-fund.
+
+18.2 Formation Cost shall be divided equally among all the sub-funds operative.
+ 115
+----
+HBL KPK Islamic Pension Fund
+STATEMENT OF ASSETS AND LIABILITIES
+AS AT JUNE 31, 2026
+
+
+ June 30, 2026 June 30, 2025
+ Equity Money Equity Money
+ Equity Debt Equity Debt
+ Index Market Total Index Market Total
+ Sub Fund Sub-Fund Sub Fund Sub-Fund
+ Sub-Fund Sub-Fund Sub-Fund Sub-Fund
+ASSETS Note ------------------------------------------------------------- Rupees in '000' -------------------------------------------------------------
+
+ Balances with bank 5 547 547 547 20,268 21,909 547 547 547 920 2,561
+ Investments 6 - - - 76,984 76,984 - - - 57,168 57,168
+ Profit and other receivable 7 8 8 8 1,094 1,118 8 8 8 628 652
+ Preliminary expenses and floatation costs 8 - - - 241 241 - - - 331 331
+ Receivable from the HBL Asset Management Limited - Pension Fund Manager - - - - - - - - 204 204
+ Deposits 9 - - - 100 100 - - - 100 100
+TOTAL ASSETS 555 555 555 98,687 100,352 555 555 555 59,351 61,016
+
+LIABILITIES
+
+ Payable to the HBL Asset Management Limited - Pension Fund Manager 10 - - - - - - - - 460 460
+ Payable to the Central Depository Company of Pakistan - Trustee 11 - - - - - - - - 7 7
+ Annual fee payable to the Securities and Exchange Commission of Pakistan 12 - - - 30 30 - - - 20 20
+ Accrued expenses and other liabilities 13 55 55 55 75 240 55 55 55 105 270
+TOTAL LIABILITIES 55 55 55 106 271 55 55 55 592 757
+
+NET ASSETS 500 500 500 98,581 100,081 500 500 500 58,759 60,259
+
+PARTICIPANTS' SUB FUNDS (AS PER STATEMENT OF MOVEMENT IN PARTICIPANTS' SUB
+FUNDS) 500 500 500 98,581 100,081 500 500 500 58,759 60,259
+
+CONTINGENCIES AND COMMITMENTS 14
+ ------------------------------------------------- Number of units -------------------------------------------------
+Number of units in issue 15 5,000 5,000 5,000 725,548 5,000 5,000 5,000 469,392
+
+ ------------------------------------------------------------- Rupees in '000' -------------------------------------------------------------
+
+Net assets value per unit 100.0000 100.0000 100.0000 135.8705 100.0000 100.0000 100.0000 125.1803
+
+The annexed notes from 1 to 28 form an integral part of these financial statements.
+
+
+
+
+ For HBL Asset Management Limited
+ (Management Company)
+
+
+
+ Chief Financial Officer Chief Executive Officer Director
+ 132
+----
+HBL Punjab Pension Fund
+STATEMENT OF ASSETS AND LIABILITIES
+AS AT JUNE 30, 2026
+
+
+ 2026
+ Equity Equity Index Debt Money Market
+ Total
+ Sub Fund Sub Fund Sub Fund Sub Fund
+ Note ------------------------------------- (Rupees) -------------------------------------
+Assets
+ Balances with banks 5 - - - 511,826 511,826
+ Profit receivable on saving account - - - 304 304
+Total assets - - - 512,130 512,130
+
+Liabilities
+ Payable to Central Depository Company of Pakistan Limited - Trustee 6 - - - - -
+ Payable to the Securities and Exchange Commission of Pakistan 7 - - - 63 63
+Total liabilities - - - 63 63
+
+Net assets - - - 512,067 512,067
+
+Participant' sub funds
+ (as per statement attached) - - 512,067 512,067
+
+Contingencies and Commitments 8
+ -------------------------------------Units -------------------------------------
+Number of units in issue 9 - - - 5,000 5,000
+
+ -------------------------------------(Rupees) -------------------------------------
+Net asset value per unit - - - 102.4127 102.4127
+
+The annexed notes from 1 to 20 form an integral part of these financial statements.
+
+
+
+
+ For HBL Asset Management Limited
+ (Management Company)
+
+
+
+ Chief Financial Officer Chief Executive Officer Director
+ 159
+----
+4.9 Transactions with related parties / connected persons
+
+ Transactions with connected persons are carried in the normal course of business, at contracted rates and terms determined in accordance with market rates.
+
+ Remuneration to the Pension Fund Manager and the Trustee is determined in accordance with the provisions of NBFC Regulations and the Trust Deed respectively.
+
+
+ 2026
+ Equity
+ Equity Sub Debt Sub
+ Index Sub Money Market Total
+ Fund Fund
+ Fund Sub Fund
+
+5 BALANCES WITH BANKS Note -------------------(Rupees)-------------------
+
+ Saving account 5.1 - - - 511,826 511,826
+
+
+5.1 These carries mark-up at the rates ranging between 8% to 11 % per annum for all sub funds. This represent balances held with Bank of punjab.
+
+6 PAYABLE TO CENTRAL DEPOSITORY COMPANY OF PAKISTAN LIMITED - TRUSTEE
+
+6.1 The remuneration payable to the Central Depository Company of Pakistan Limited (CDC) is borne by the Pension Fund Manager.
+
+
+ 2026
+ Equity
+ Equity Sub Debt Sub
+ Index Sub Money Market Total
+ Fund Fund
+ Fund Sub Fund
+
+7 PAYABLE TO THE SECURITIES AND EXCHANGE Note -------------------(Rupees)-------------------
+ COMMISSION OF PAKISTAN
+ Annual fee payable 7.1 - - - 63 63
+
+
+7.1 This represents annual fee payable to SECP in accordance with Regulation 62 of the NBFC Regulations, whereby the Fund is required to pay SECP an amount at the rate of 0.075% of the average daily net assets of the
+ Fund.
+
+8 CONTINGENCIES AND COMMITMENTS
+
+ There were no contingencies and commitments outstanding as at June 30, 2026.
+
+
+ 2026
+ Money
+ Equity Sub Equity Index Debt Sub
+ Market Sub Total
+ Fund Sub Fund Fund
+ Fund
+9 NUMBER OF UNITS IN ISSUE ------------------(Rupees)------------------
+ Beginning of the period - - - - -
+ Add: Units issued during the period - - - 5,000 5,000
+ Less: Units redeemed during the period - - - - -
+ Total units in issue at the end of the period - - - 5,000 5,000
+
+
+
+
+ 169
+----
+HBL Punjab Islamic Pension Fund
+STATEMENT OF ASSETS AND LIABILITIES
+AS AT JUNE 30, 2026
+ 2026
+ Equity Equity Index Debt Money Market
+ Total
+ Sub Fund Sub Fund Sub Fund Sub Fund
+ Note ----------------------- (Rupees) -----------------------
+Assets
+ Balances with banks 5 - - - 500,000 500,000
+ Profit receivable on saving account - - - 12,126 12,126
+Total assets - - - 512,126 512,126
+Liabilities
+ Payable to Central Depository Company of Pakistan Limited - Trustee 6 - - - - -
+ Payable to the Securities and Exchange Commission of Pakistan 7 - - - 62 62
+Total liabilities - - - 62 62
+Net assets - - - 512,064 512,064
+Participant' sub funds
+ (as per statement attached) - - 512,064 512,064
+Contingencies and Commitments 8
+ -----------------------Units -----------------------
+Number of units in issue 9 - - - 5,000 5,000
+ -----------------------(Rupees) -----------------------
+Net asset value per unit - - - 102.4132 102.4132
+The annexed notes from 1 to 20 form an integral part of these financial statements.
+ For HBL Asset Management Limited
+ (Management Company)
+ Chief Financial Officer Chief Executive Officer Director
+ 180

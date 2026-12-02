@@ -1,0 +1,702 @@
+Label: N08-002
+Company: TPL Trakker Limited
+Report year (YEAR): 2025
+
+Horizontal Analysis Balance Sheet
+
+ 2025 2024 2023 2022 2021
+ Rupees Variance % Rupees Variance % Rupees Variance % Rupees Variance % Rupees Variance %
+
+
+Fixed Assets 531,463,307 -17% 639,407,615 -16% 759,130,427 3% 736,172,722 -34% 1,118,248,281 6%
+Right-of-use assets 216,595,232 82% 118,763,714 48% 80,436,222 -32% 118,591,439 10% 107,974,195 49%
+Intangible Assets 1,272,473,994 3% 1,233,597,446 4% 1,189,783,563 -44% 2,140,841,064 0% 2,131,271,500 0%
+Long-term investments 1,354,589,164 8% 1,249,342,212 80% 694,552,732 257% 194,552,732 0% 194,552,732 129%
+Long term advances and deposits 821,097,508 0% 824,066,319 0% 823,982,510 100% 38,171,559 0% 26,400,581 0%
+Deferred tax asset 164,055,746 -3% 169,667,928 23% 138,256,544 -30% 198,197,600 232% 59,673,043 -6%
+Stock-in-trade 309,552,266 33% 232,156,408 -31% 334,168,757 -10% 369,984,768 -12% 420,445,073 71%
+Trade debts 329,040,438 -42% 565,130,495 -39% 933,018,925 14% 819,745,922 -27% 1,123,767,028 10%
+Loans, advances, deposits and prepayments 95,455,211 -9% 104,695,705 18% 88,357,145 -10% 97,741,395 -14% 113,043,777 -43%
+Due from related parties 383,982,915 -18% 469,827,212 -33% 699,973,089 -24% 915,409,731 -39% 1,493,574,743 39%
+Accrued mark-up 409,985,578 -12% 463,709,975 -4% 482,530,361 36% 355,675,133 22% 291,255,846 127%
+Cash and bank balances 125,830,518 -21% 159,547,889 27% 125,525,834 5% 120,014,072 -9% 132,203,982 588%
+TOTAL ASSETS 6,014,121,877 6,229,912,918 6,349,716,109 6,105,098,137 7,212,410,781
+ 
+ 
+Issued, subscribed and paid-up capital 1,872,630,930 0% 1,872,630,930 0% 1,872,630,930 0% 1,872,630,930 0% 1,872,630,930 55%
+Capital reserves 202,650,046 0% 202,650,046 0% 202,650,046 0% 202,650,046 -13% 232,690,046 58%
+Revenue reserve 67,030,612 -51% 136,978,212 6911% 1,953,782 -96% 44,227,795 -123% (189,432,169) 131%
+Other components of equity 270,038,234 -8% 295,018,671 0% 295,018,671 279% 77,760,820 -79% 362,683,585 28%
+Long-term financing 17,063,061 -92% 223,450,484 -53% 476,140,219 -38% 769,301,702 -27% 1,049,650,530 167%
+Lease liabilities 166,858,961 157% 64,935,780 47% 44,286,102 -51% 89,833,930 10% 81,889,252 210%
+Long-term loans - 0% - 0% - 0% - -100% 68,367,855 -70%
+Trade and other payables 1,239,603,256 -4% 1,296,264,856 4% 1,249,496,630 31% 956,879,838 -19% 1,185,175,012 41%
+Contract liabilities 288,598,284 -10% 319,276,557 19% 268,472,832 29% 207,366,040 44% 144,433,117 9%
+Short-term borrowings 1,010,984,296 6% 953,365,554 -13% 1,094,784,500 14% 963,803,429 -26% 1,298,460,853 -48%
+Current portion of non-current liabilities 304,316,575 -14% 355,840,777 5% 337,632,046 -17% 405,261,087 -46% 753,189,884 185%
+Government grant - 0% - 0% - 0% - -100% 797,103 -55%
+Due to related parties 335,540,242 13% 296,615,623 -12% 335,365,141 -19% 414,753,666 85% 224,422,893 370%
+Accrued mark-up 178,409,269 38% 129,370,833 20% 107,845,033 49% 72,529,878 -25% 96,437,639 -31%
+Taxation - net 60,398,111 -28% 83,514,595 32% 63,440,177 126% 28,098,976 -9% 31,014,251 127%
+TOTAL EQUITY AND LIABILITIES 6,014,121,877 6,229,912,918 6,349,716,109 6,105,098,137 7,212,410,781
+
+
+
+
+ Annual Report | 2024-25 32
+----
+Vertical Analysis Balance Sheet
+
+ 2025 2024 2023 2022 2021
+ Rupees Variance % Rupees Variance % Rupees Variance % Rupees Variance % Rupees Variance %
+
+
+Fixed Assets 531,463,307 8.84% 639,407,615 10.26% 759,130,427 11.96% 736,172,722 12.06% 1,118,248,281 15.50%
+Right-of-use assets 216,595,232 3.60% 118,763,714 1.91% 80,436,222 1.27% 118,591,439 1.94% 107,974,195 1.50%
+Intangible Assets 1,272,473,994 21.16% 1,233,597,446 19.80% 1,189,783,563 18.74% 2,140,841,064 35.07% 2,131,271,500 29.55%
+Long-term investments 1,354,589,164 22.52% 1,249,342,212 20.05% 694,552,732 10.94% 194,552,732 3.19% 194,552,732 2.70%
+Long term advances and deposits 821,097,508 13.65% 824,066,319 13.23% 823,982,510 12.98% 38,171,559 0.63% 26,400,581 0.37%
+Deferred tax asset 164,055,746 2.73% 169,667,928 2.72% 138,256,544 2.18% 198,197,600 3.25% 59,673,043 0.83%
+Stock-in-trade 309,552,266 5.15% 232,156,408 3.73% 334,168,757 5.26% 369,984,768 6.06% 420,445,073 5.83%
+Trade debts 329,040,438 5.47% 565,130,495 9.07% 933,018,925 14.69% 819,745,922 13.43% 1,123,767,028 15.58%
+Loans, advances, deposits and prepayments 95,455,211 1.59% 104,695,705 1.68% 88,357,145 1.39% 97,741,395 1.60% 113,043,777 1.57%
+Due from related parties 383,982,915 6.38% 469,827,212 7.54% 699,973,089 11.02% 915,409,731 14.99% 1,493,574,743 20.71%
+Accrued mark-up 409,985,578 6.82% 463,709,975 7.44% 482,530,361 7.60% 355,675,133 5.83% 291,255,846 4.04%
+Taxation - net - 0.00% - 0.00% - 0.00% - 0.00% - 0.00%
+Cash and bank balances 125,830,518 2.09% 159,547,889 2.56% 125,525,834 1.98% 120,014,072 1.97% 132,203,982 1.83%
+TOTAL ASSETS 6,014,121,877 100% 6,229,912,918 100% 6,349,716,109 100% 6,105,098,137 100% 7,212,410,781 100%
+ 
+ 
+Issued, subscribed and paid-up capital 1,872,630,930 31.14% 1,872,630,930 30.06% 1,872,630,930 29.49% 1,872,630,930 30.67% 1,872,630,930 25.96%
+Capital reserves 202,650,046 3.37% 202,650,046 3.25% 202,650,046 3.19% 202,650,046 3.32% 232,690,046 3.23%
+Revenue reserve 67,030,612 1.11% 136,978,212 2.20% 1,953,782 0.03% 44,227,795 0.72% (189,432,169) -2.63%
+Other components of equity 270,038,234 4.49% 295,018,671 4.74% 295,018,671 4.65% 77,760,820 1.27% 362,683,585 5.03%
+Long-term financing 17,063,061 0.28% 223,450,484 3.59% 476,140,219 7.50% 769,301,702 12.60% 1,049,650,530 14.55%
+Lease liabilities 166,858,961 2.77% 64,935,780 1.04% 44,286,102 0.70% 89,833,930 1.47% 81,889,252 1.14%
+Long-term loans - 0.00% - 0.00% - 0.00% - 0.00% 68,367,855 0.95%
+Trade and other payables 1,239,603,256 20.61% 1,296,264,856 20.81% 1,249,496,630 19.68% 956,879,838 15.67% 1,185,175,012 16.43%
+Contract liabilities 288,598,284 4.80% 319,276,557 5.12% 268,472,832 4.23% 207,366,040 3.40% 144,433,117 2.00%
+Short-term borrowings 1,010,984,296 16.81% 953,365,554 15.30% 1,094,784,500 17.24% 963,803,429 15.79% 1,298,460,853 18.00%
+Current portion of non-current liabilities 304,316,575 5.06% 355,840,777 5.71% 337,632,046 5.32% 405,261,087 6.64% 753,189,884 10.44%
+Government grant - 0.00% - 0.00% - 0.00% - 0.00% 797,103 0.01%
+Due to related parties 335,540,242 5.58% 296,615,623 4.76% 335,365,141 5.28% 414,753,666 6.79% 224,422,893 3.11%
+Accrued mark-up 178,409,269 2.97% 129,370,833 2.08% 107,845,033 1.70% 72,529,878 1.19% 96,437,639 1.34%
+Taxation - net 60,398,111 1.00% 83,514,595 1.34% 63,440,177 1.00% 28,098,976 0.46% 31,014,251 0.43%
+TOTAL EQUITY AND LIABILITIES 6,014,121,877 100% 6,229,912,918 100% 6,349,716,109 100% 6,105,098,137 100% 7,212,410,781 100%
+
+
+
+
+ Annual Report | 2024-25 34
+----
+Cash Flow Analysis
+ 2025 2024 2023 2022 2021
+
+CASH FLOWS FROM OPERATING ACTIVITIES
+ Proﬁt / (Loss) before taxation (14,367,744) 189,998,605 1,118,300 86,474,288 (86,296,709)
+ Adjustment for non-cash items:
+ Depreciation 244,246,468 269,510,698 270,238,776 319,130,570 323,378,207
+ Amortisation 640,992 640,992 3,823,731 15,635,790 22,557,366
+ Allowance for ECL 30,664,705 24,904,789 4,560,252 4,025,029 (4,814,014)
+ Exchange loss / (gain) 6,232,429 (4,590,773) 44,675,853 15,422,317 (3,173,759)
+ Finance costs 337,244,651 518,950,940 535,751,382 311,535,697 389,542,836
+ (Gain) / loss on sale of property and equipment (22,820,014) 1,859,738 (6,589,536) (44,636,606) (39,300)
+ Reversal of Deferred Tax asset on surplus of revaluation of PPE - - - 2,642,191 -
+ Amortization of government grant - - (797,103) (5,950,600) (10,472,666)
+ Share based payment - - - (30,040,000) 30,040,000
+ 596,209,231 811,276,384 851,663,355 587,764,388 747,018,670
+
+
+ Working capital changes:
+ Stock-in-trade (150,880,886) 65,384,253 (124,939,759) (144,402,615) (259,608,692)
+ Trade debts 227,373,850 226,496,494 (168,130,072) 299,996,077 (96,080,017)
+ Loans, advances, deposits and prepayments 9,240,494 (16,338,560) 9,384,250 15,302,382 85,625,178
+ Due from related parties 75,613,781 (52,496,550) 265,733,459 578,165,012 (421,890,685)
+ Accrued mark-up 42,006,413 (136,839,520) (126,855,228) (64,419,287) (162,811,212)
+ Trade and other payables (14,355,953) 117,907,938 262,232,073 (233,298,713) 354,755,761
+ Contract liabilities (30,678,273) 39,917,413 46,815,658 52,514,145 (1,287,059)
+ Due to related parties 38,924,619 (38,749,518) (79,388,525) 190,330,773 176,649,930
+ 197,244,045 205,281,950 84,851,856 694,187,774 (324,646,796)
+
+
+ Finance costs paid (267,283,904) (532,149,699) (489,044,764) (320,045,485) (413,001,954)
+ Income tax paid (62,880,883) (66,311,141) (36,849,178) (33,441,300) (44,045,779)
+ Long term advances and deposits - net 3,937,622 (83,809) (12,024,370) (11,505,079) (26,846,688)
+
+ Net cash generated from operating activities 452,858,368 608,012,289 399,715,199 1,003,434,586 (147,819,256)
+
+CASH FLOWS FROM INVESTING ACTIVITIES
+ Additions to property and equipment - net (25,798,550) (47,786,408) (92,458,162) 123,177,106 (193,253,321)
+ Additions to intangible assets (39,517,540) (44,454,875) (42,336,567) (25,205,354) (15,440,133)
+ Long-term loans - (83,809) (1,367,779) (265,899) 464,185
+ Investment made (140,430,666) - - - -
+ Net cash used in investing activities (205,746,756) (92,325,092) (136,162,508) 97,705,853 (208,229,269)
+
+CASH FLOWS FROM FINANCING ACTIVITIES
+ Long term ﬁnancing - net (245,125,566) (252,977,757) (58,595,756) (84,761,115) (70,205,689)
+ Proceeds from issuance of ordinary shares - - - - 801,846,000
+ Long-term loans – net - - (55,760,703) (137,097,578) (122,331,194)
+ Lease liabilities repaid (93,322,159) (87,352,249) (274,665,541) (556,814,232) 1,127,280,639
+ Share issuance cost - - - - (64,484,030)
+ Short term borrowings - net 6,475,041 (79,155,039) 103,714,267 (39,252,365) (1,158,215,437)
+ Net cash used in ﬁnancing activities (331,972,684) (419,485,045) (285,307,733) (817,925,290) 513,890,289
+
+Net (decrease) / increase in cash and cash equivalents during the year (84,861,072) 96,202,152 (21,755,042) 283,215,149 157,841,764
+Cash and cash equivalents at the beginning of the year (572,557,066) (668,759,218) (647,004,176) (930,219,325) (1,088,061,089)
+Cash and cash equivalents transferred under the scheme - - - - -
+Cash and cash equivalents at the end of the year (657,418,138) (572,557,066) (668,759,218) (647,004,176) (930,219,325)
+
+
+
+
+ Annual Report | 2024-25 36
+----
+ADDITIONAL INFORMATION
+
+ Associated Companies, Undertaking and Related Parties No of shares held
+ (name wise details) (June 30, 2025)
+
+ TPL CORP LIMITED 117,942,588
+ TPL HOLDINGS (PRIVATE) LIMITED 660,000
+ TPL DIRECT INSURANCE LIMITED EMPLOYEES PROVIDENT FUND 250,000
+ Modarabas, Mutual and other Funds (name wise details)
+ CDC - TRUSTEE HBL GROWTH FUND 15,621,787
+ ENGRO CONNECT (PRIVATE) LIMITED 8,333,000
+ CDC - TRUSTEE HBL INVESTMENT FUND 5,774,000
+ CDC - TRUSTEE HBL EQUITY FUND 3,752,000
+ WESTBURY (PRIVATE) LTD 3,037,101
+ GROWTH SECURITIES (PRIVATE) LIMITED - MF 2,500,000
+ SUMYA BUILDERS & DEVELOPERS 2,235,099
+ CDC - TRUSTEE AKD OPPORTUNITY FUND 1,667,000
+ CDC - TRUSTEE HBL - STOCK FUND 1,498,000
+ BULK MANAGEMENT PAKISTAN (PVT.) LTD. 1,162,811
+ CDC - TRUSTEE HBL ISLAMIC EQUITY FUND 898,000
+ CDC-TRUSTEE HBL ISLAMIC STOCK FUND 656,000
+ CDC - TRUSTEE HBL ISLAMIC ASSET ALLOCATION FUND 513,500
+ MULTILINE SECURITIES LIMITED 405,000
+ CDC - TRUSTEE HBL IPF EQUITY SUB FUND 172,899
+ CDC - TRUSTEE HBL MULTI - ASSET FUND 153,475
+ RIVIERA SPORTSWEAR PVT LTD 150,000
+ CDC - TRUSTEE HBL PF EQUITY SUB FUND 140,000
+ NCC - PRE SETTLEMENT DELIVERY ACCOUNT 59,300
+ BAYAN VENTURES (PRIVATE) LIMITED 17,066
+ FIRST ALNOOR MODARABA 15,000
+ PEARL SECURITIES LIMITED - MF 10,000
+ Directors, CEO and their Spouse and Minor Children (name wise details) and their Shareholdings.
+ Following directors are the non-executive directors of the Company as of June 30, 2025 Shares
+ Mr. Jameel Yusuf 1
+ Mr. Muhammad Riaz 1
+ Mr. Imran Husain -
+ Following directors is the independent director of the Company as of June 30, 2025.
+ Ms. Nausheen Javed Amjad -
+ Following directors are the executive directors of the Company as of June 30, 2025.
+ Mr. Amjad Waqar -
+ Brigadier (R) Muhammad Tahir Chaudhry 1
+ Details of trading in the shares by the directors, CEO, CFO, Company Secretary, and their
+ spouses and minor Children
+ NONE OF DIRECTORS, CEO, COMPANY SECRETARY, AND THEIR SPOUSES AND MINOR CHILDREN
+ HAS TRADED IN THE SHARES OF THE COMPANY DURING THE YEAR.
+
+
+
+
+ Annual Report | 2024-25 46
+----
+Unconsolidated Statement of Financial Position
+ As at June 30, 2025
+
+
+ 2025 2024
+ Note Rupees
+
+ ASSETS
+ NON-CURRENT ASSETS
+ Property and equipment 6 531,463,307 639,407,615
+ Right-of-use assets 7 216,595,232 118,763,714
+ Intangible assets 8 1,272,473,994 1,233,597,446
+ Long-term investments 9 1,354,589,164 1,249,342,212
+ Long term advances and deposits 10 821,097,508 824,066,319
+ Deferred tax asset 11 164,055,746 169,667,928
+ 4,360,274,951 4,234,845,234
+
+ CURRENT ASSETS
+ Stock-in-trade 12 309,552,266 232,156,408
+ Trade debts 13 329,040,438 565,130,495
+ Loans, advances, deposits and prepayments 95,455,211 104,695,705
+ Due from related parties 14 383,982,915 469,827,212
+ Accrued mark-up 15 409,985,578 463,709,975
+ Cash and bank balances 16 125,830,518 159,547,889
+ 1,653,846,926 1,995,067,684
+ TOTAL ASSETS 6,014,121,877 6,229,912,918
+
+ EQUITY AND LIABILITIES
+ SHARE CAPITAL AND RESERVES
+ Authorized share capital
+ 285,000,000 ordinary shares of Rs.10/- each 2,850,000,000 2,850,000,000
+
+ Issued, subscribed and paid-up capital 17 1,872,630,930 1,872,630,930
+ Capital reserves 202,650,046 202,650,046
+ Revenue reserve 67,030,612 136,978,212
+ Other component of equity 270,038,234 295,018,671
+ 2,412,349,822 2,507,277,859
+
+ NON-CURRENT LIABILITIES
+ Long-term ﬁnancing 18 17,063,061 223,450,484
+ Lease liabilities 19 166,858,961 64,935,780
+ 183,922,022 288,386,264
+
+ CURRENT LIABILITIES
+ Trade and other payables 20 1,239,603,256 1,296,264,856
+ Contract liabilities 21 288,598,284 319,276,557
+ Short-term borrowings 22 1,010,984,296 953,365,554
+ Current portion of non-current liabilities 23 304,316,575 355,840,777
+ Due to related parties 24 335,540,242 296,615,623
+ Accrued mark-up 25 178,409,269 129,370,833
+ Taxation - net 60,398,111 83,514,595
+ 3,417,850,033 3,434,248,795
+ TOTAL EQUITY AND LIABILITIES 6,014,121,877 6,229,912,918
+
+ CONTINGENCIES AND COMMITMENTS 26
+
+ The annexed notes from 1 to 48 form an integral part of these unconsolidated ﬁnancial statements.
+
+
+
+
+ CHIEF EXECUTIVE OFFICER CHIEF FINANCIAL OFFICER DIRECTOR
+
+
+
+65 Annual Report | 2024-25
+----
+Unconsolidated Statement of Cash Flows
+For the year ended June 30, 2025
+
+
+ 2025 2024
+ Note Rupees
+
+CASH FLOWS FROM OPERATING ACTIVITIES
+
+(Loss) / proﬁt before income tax and levies (14,367,744) 189,998,605
+
+Adjustment for non-cash items:
+Depreciation 6.1 & 7.1 244,246,468 269,510,698
+Amortisation 8.1 640,992 640,992
+Allowance for ECL 32 30,664,705 24,904,789
+Exchange loss / (gain) 32 6,232,429 (4,590,773)
+Finance costs 33 337,244,651 518,950,940
+(Gain) / loss on sale of property and equipment 34 (22,820,014) 1,859,738
+ 596,209,231 811,276,384
+
+Working capital changes:
+Stock-in-trade (150,880,886) 65,384,253
+Trade debts 227,373,850 226,496,494
+Loans, advances, deposits and prepayments 9,240,494 (16,338,560)
+Due from related parties 75,613,781 (52,496,550)
+Accrued mark-up 42,006,413 (136,839,520)
+Trade and other payables (14,355,953) 117,907,938
+Contract liabilities (30,678,273) 39,917,413
+Due to related parties 38,924,619 (38,749,518)
+ 197,244,046 205,281,950
+
+Finance costs paid (267,283,904) (532,149,699)
+Income tax paid (62,880,883) (66,311,141)
+Long term advances and deposits - net 3,937,622 (83,809)
+
+Net cash generated from operating activities 452,858,368 608,012,289
+
+CASH FLOWS FROM INVESTING ACTIVITIES
+
+Additions to property and equipment - net (25,798,550) (47,786,408)
+Additions to intangible assets (39,517,540) (44,454,875)
+Investment made (140,430,666) -
+Net cash used in investing activities (205,746,756) (92,241,283)
+
+CASH FLOWS FROM FINANCING ACTIVITIES
+
+Long term ﬁnancing - net (245,125,566) (252,977,757)
+Lease liabilities repaid (93,322,159) (87,352,249)
+Short term borrowings - net 6,475,041 (79,155,039)
+Net cash used in ﬁnancing activities (331,972,684) (419,485,045)
+
+Net (decrease) / increase in cash and cash equivalents during the year (84,861,072) 96,285,962
+
+Cash and cash equivalents at beginning of the year (572,557,066) (668,843,028)
+
+Cash and cash equivalents at end of the year 37 (657,418,138) (572,557,066)
+
+The annexed notes from 1 to 48 form an integral part of these unconsolidated ﬁnancial statements.
+
+
+
+
+ CHIEF EXECUTIVE OFFICER CHIEF FINANCIAL OFFICER DIRECTOR
+
+
+
+ Annual Report | 2024-25 68
+----
+Notes to the Unconsolidated Financial Statements
+ For the year ended June 30, 2025
+
+ 1 LEGAL STATUS AND OPERATIONS
+
+ 1.1 TPL Trakker Limited (the Company) was incorporated in Pakistan as a private limited company on 27 December 2016 under
+ the repealed Companies Ordinance, 1984 [now Companies Act, 2017 (the Act)]. Subsequently in 2018, the Company had
+ changed its status from private limited company to public company and was listed on the Pakistan Stock Exchange Limited.
+ The principal activity of the Company include installation and sale of tracking devices, vehicle tracking and ﬂeet
+ management services. TPL Corp Limited and TPL Holding (Private) Limited are the parent and ultimate parent company
+ respectively of the Company at the reporting date.
+
+ 1.2 The geographical location of business units of the company are as under:
+
+ Business Units Address
+
+ Head Ofﬁce Plot No. 1, Sector #24, near Shan Chowrangi, Korangi Industrial Area, Karachi.
+
+ Regional Ofﬁce Plot # 463, Airline Main Boulevard,Airline Housing Society, near Khayaban-e-Jinnah Road, Lahore.
+
+ Regional Ofﬁce CBC Building Plot No 12-A, Second Floor (East Side), G-8 Markaz, Islamabad.
+
+ Regional Ofﬁce "24 C, 1st Floor Chenab Market Madina Town, Opposite Noor pharma, Susan Road, Faisalabad”
+
+ Regional Ofﬁce House no 68, street no 08,Basti Ehal Pur, Near Govt Girls Primary School Old Duniya Pur Road Multan
+
+ Regional Ofﬁce 2nd Floor, Plot # 15/5, Railway Cooperative Housing Society, Main Auto Bhan Road Latifabad,
+ Hyderabad.
+
+ 1.3 At the time of listing, the Company received Rs. 801.846 million by issuing 66.82 million ordinary shares under Initial Public
+ Offering (IPO). Since, the IPO was bridged by issuance of a short-term commercial paper, the proceeds of IPO paid off the
+ commercial paper, the funds of which has been utilised as follows:
+
+ Disclosed in Utilization till
+ prospectus date
+
+ Rupees
+
+
+ Procurement of CSD Devices 322,983,288 195,317,891
+ Infrastructure cost: IT capital expenditure 94,782,420 109,790,990
+ Digital Mapping cost: Computer Equipment 80,000,000 64,112,110
+ Working Capital: Video Vehicle Telematics and Genset Monitoring Devices 100,914,000 101,135,507
+ Servicing cost: Finance cost / discount on par 89,954,292 89,902,179
+ Payment due to the Parent Company 113,212,000 113,212,000
+ 801,846,000 673,470,677
+
+
+ 1.4 These ﬁnancial statements are the separate ﬁnancial statements of the Company, in which investments in subsidiaries and
+ associates are carried at fair value.
+
+ 2 BASIS OF PREPARATION
+
+ 2.1 Statement of compliance
+
+ These unconsolidated ﬁnancial statements have been prepared in accordance with the accounting and reporting
+ standards as applicable in Pakistan. The accounting and reporting standards applicable in Pakistan comprise of:
+
+ - International Financial Reporting Standards (IFRSs) issued by the International Accounting Standards Board (IASB) as
+ notiﬁed under the Act;
+
+ - Islamic Financial and Accounting standards (IFAS) issued by the Institute of Chartered Accountants of Pakistan and;
+
+ - Provisions of and directives issued under the Act.
+
+ Where provisions of and directives issued under the Act differ from IFRSs or IFAs, the provisions of and directives issued under
+ the Act have been followed.
+
+ 2.2 Basis of measurement
+
+ These unconsolidated ﬁnancial statements have been prepared under the historical cost convention unless stated
+ otherwise.
+
+
+69 Annual Report | 2024-25
+----
+Notes to the Unconsolidated Financial Statements
+ For the year ended June 30, 2025
+
+
+ 2025 2024
+ Note Rupees
+ 23 CURRENT PORTION OF NON-CURRENT LIABILITIES
+
+ Long-term ﬁnancing 18 247,508,508 282,347,786
+ Lease liabilities 19 56,808,067 73,492,991
+ 304,316,575 355,840,777
+
+
+ 24 DUE TO RELATED PARTIES - unsecured
+
+ TPL Insurance Limited 296,417,017 292,088,839
+ TPL Corp Limited 38,648,145 2,478,576
+ TPL Security Services (Private) Limited 475,080 2,048,208
+ 24.1 335,540,242 296,615,623
+
+
+ 24.1 Represent interest free current account balances, repayble on demand except for TPL Insurance (Private) Limited which
+ carry mark-up at the rate of one year KIBOR plus 3.5% per annum.
+
+
+ 2025 2024
+ 25 ACCRUED MARK-UP Rupees
+
+ Accrued markup on:
+ Long-term ﬁnancing 5,604,785 195,985
+ Short-term ﬁnancing 164,764,987 123,929,688
+ Due to related parties - TPL Corp Limited 8,039,497 5,245,160
+ 178,409,269 129,370,833
+
+
+ 26 CONTINGENCIES AND COMMITMENTS
+
+ 26.1 Contingencies
+
+ 26.1.1 The Company is defending various suits ﬁled against it in various courts in Pakistan for sums, aggregating to Rs.
+ 13.279 million, related to its business operations. The Company, in view of a legal advice, expects a favorable
+ outcome, accordingly, no provision has been made in these unconsolidated ﬁnancial statements.
+
+ 26.1.2 During the year ended 2023, The Deputy Commissioner, Inland Revenue has passed an Order-in-Original u/s 11 (2) of
+ the Sales Tax Act, 1990, where the difference between sales revenue as declared in ﬁnancial statements for the year
+ ended 30 June 2017 and the returns ﬁled by the company for the same tax periods was made taxable, after
+ considering reconciliation submitted by the Company and has raised tax demand of Rs. 56.869 million. However, the
+ Company has ﬁled an appeal to Commission Appeals (CIR-A) against the aforesaid order, whose hearing is afﬁxed
+ after the reporting year. The Company, in view of a legal advice, expects a favorable outcome, accordingly, no
+ provision has been made in these unconsolidated ﬁnancial statements.
+
+ 26.2 Commitments
+
+ 26.2.1 The Company has entered into Ijarah agreements for vehicles with commercial banks. Aggregate commitments for
+ these Ijarah arrangements as at 30 June 2025 are as follows:
+
+
+ 2025 2024
+ Rupees
+
+
+ Not later than one year 12,925,332 32,837,976
+ Later than one year but not later than ﬁve years - 5,472,996
+ 12,925,332 38,310,972
+
+ 26.2.2 Guarantees issued by banks on behalf of the Company 21,398,200 25,618,130
+
+
+
+83 Annual Report | 2024-25
+----
+Notes to the Unconsolidated Financial Statements
+ For the year ended June 30, 2025
+
+ 38 REMUNERATION OF CHIEF EXECUTIVE OFFICER, DIRECTORS AND EXECUTIVES
+
+ The aggregate amounts charged in these unconsolidated ﬁnancial statements for the year are as follows:
+
+
+ Chief Executive Directors Other Executives
+ 2025 - 2024 2025 2024 2025 2024
+ -
+ Managerial remuneration 35,600,000 36,606,413 - - 187,681,152 256,485,004
+ Meeting fee - - 1,800,000 1,760,000 - -
+ Retirement beneﬁts 1,827,497 1,438,938 - - 8,359,776 11,497,057
+
+ 37,427,497 38,045,351 1,800,000 1,760,000 196,040,928 267,982,061
+
+ Number of persons 1 1 5 7 34 47
+
+
+
+ 39 TRANSACTIONS WITH RELATED PARTIES
+
+ Related parties comprise of ultimate parent company, parent company, subsidiary company, companies where directors
+ hold common directorship, key management personnel and their close family members and staff retirement beneﬁt funds.
+ Transactions and balances with related parties other than those disclosed elsewhere in these unconsolidated ﬁnancial
+ statements are as follows:
+
+
+
+ 2025 2024
+ Parent Company Rupees
+
+ TPL Corp Limited – [TPLC]
+ Expenses incurred by the Company on behalf of TPLC 2,126,438 3,062,904
+
+ Expenses incurred on behalf of the Company by TPLC 25,300,674 35,738,090
+
+ Subsidiary companies
+
+ Astra Location Services (Private) Limited [ALS]
+ Expenses incurred by the Company on behalf of ALS 39,175,795 114,402,259
+
+ Services acquired by the Company from ALS 2,099,476 9,179,709
+
+ Expenses incurred by ALS on behalf of the Company 9,948,214 -
+
+ TPL Security Services (Private) Limited [TSS]
+ Expenses incurred by the Company on behalf of TSS 1,573,128 3,398,602
+
+ Services acquired by the Company from TSS - 11,368,728
+
+
+ Associated companies
+
+ TPL Properties Limited [TPLP]
+ Expenses incurred by the Company on behalf of TPLP 2,320,056 12,932,577
+
+ TPL Insurance Limited [TIL]
+ Sales 132,142,851 122,979,355
+
+ Expenses incurred by the Company on behalf of TIL 17,292,144 47,159,474
+
+ Expenses incurred by TIL on behalf of the Company 10,349,776 16,430,673
+
+ TPL Life Insurance Limited [TPL Life]
+ Expenses incurred by the Company on behalf of TPL Life 153,501 -
+
+ Services acquired by the Company from TPL Life 5,807,096 6,024,749
+
+
+
+87 Annual Report | 2024-25
+----
+Consolidated Statement of Financial Position
+ As at June 30, 2025
+
+
+ 2025 2024
+ Note Rupees
+
+ ASSETS
+ NON-CURRENT ASSETS
+ Property and equipment 6 538,515,093 732,309,773
+ Right-of-use assets 7 216,595,232 118,763,714
+ Intangible assets 8 2,361,081,067 2,565,992,941
+ Long-term investments 9 736,036,898 -
+ Long term advances and deposits 48,188,706 51,157,517
+ Deferred tax asset 10 251,549,270 290,168,512
+ 4,151,966,266 3,758,392,457
+ CURRENT ASSETS
+ Stock-in-trade 11 309,552,268 278,381,452
+ Trade debts 12 460,063,546 742,189,695
+ Loans, advances, deposits and prepayments 107,397,514 133,772,356
+ Due from related parties 13 187,365,137 303,043,248
+ Accrued mark-up 14 409,985,578 463,709,975
+ Cash and bank balances 15 135,816,775 185,950,488
+ 1,610,180,818 2,107,047,214
+ TOTAL ASSETS 5,762,147,084 5,865,439,671
+
+ EQUITY AND LIABILITIES
+ SHARE CAPITAL AND RESERVES
+ Authorized share capital
+ 285,000,000 ordinary shares of Rs.10/- each 2,850,000,000 2,850,000,000
+
+ Issued, subscribed and paid-up capital 16 1,872,630,930 1,872,630,930
+ Capital reserves 202,650,046 202,650,046
+ Revenue reserve (330,434,668) (132,921,286)
+ Other components of equity - (117,060,957)
+ 1,744,846,308 1,825,298,733
+ Non-controlling interest - (515,651,290)
+ 1,744,846,308 1,309,647,443
+
+ NON-CURRENT LIABILITIES
+ Long-term ﬁnancing 17 18,306,179 534,459,413
+ Lease liabilities 18 166,858,961 64,935,780
+ Deferred liability - staff gratuity 14,965,613 45,424,119
+ 200,130,753 644,819,312
+
+ CURRENT LIABILITIES
+ Trade and other payables 19 1,475,007,237 1,656,666,253
+ Contract liabilities 20 288,598,283 361,799,117
+ Short-term borrowings 21 1,034,701,094 977,082,351
+ Current portion of non-current liabilities 22 307,056,933 390,214,999
+ Due to related parties 23 446,010,411 304,461,312
+ Accrued mark-up 24 202,437,221 134,821,077
+ T axation - net 63,358,844 85,927,807
+ 3,817,170,023 3,910,972,916
+
+ TOTAL EQUITY AND LIABILITIES 5,762,147,084 5,865,439,671
+
+ CONTINGENCIES AND COMMITMENTS 25
+
+ The annexed notes from 1 to 47 form an integral part of these consolidated ﬁnancial statements.
+
+
+
+
+ CHIEF EXECUTIVE OFFICER CHIEF FINANCIAL OFFICER DIRECTOR
+
+
+
+97 Annual Report | 2024-25
+----
+Notes to the Consolidated Financial Statements
+For the year ended June 30, 2025
+
+21.1 Represent ﬁnancing facilities from various ﬁnancial institutions having an aggregate limit of Rs. 75 million. They carry mark-
+ up ranging from 3 months KIBOR plus 2.5% and are secured against ﬁrst pari passu hypothecation charge over all present
+ and future stock-in-trade and receivables, pledge of shares of associated companies and personal guarantee of director.
+
+21.2 Represents payroll ﬁnancing facility from a non-banking ﬁnancial institution carrying mark-up rate of 22% per annum
+ payable monthly.
+
+21.3 Represent facilities obtained from various conventional banks amounting to Rs. 795 million. These facilities carry mark-up
+ from 3 months KIBOR plus spread ranging from 1.5% to 5% per annum. are secured against ﬁrst pari passu hypothecation
+ charge over all present and future stock-in-trade and receivables, pledge of shares of associated companies, personal
+ guarantee of director and cash collateral of Rs. 100 million under Islamic bank deposits in the name of TPL Insurance Limited.
+
+
+
+ 2025 2024
+ Note Rupees
+
+
+22 CURRENT PORTION OF NON-CURRENT LIABILITIES
+
+ Long-term ﬁnancing 17 250,248,866 316,722,008
+ Lease liabilities 18 56,808,067 73,492,991
+ 307,056,933 390,214,999
+
+23 DUE TO RELATED PARTIES - unsecured
+
+ Parent Company:
+ - TPL Corp Limited 139,790,047 5,672,736
+
+ Associates:
+ - TPL Insurance Limited 303,504,282 295,476,368
+ - TPL Life Insurance Limited 2,716,082 -
+ - TPL Security Services (Private) Limited - 3,312,208
+ 23.1 446,010,411 304,461,312
+
+
+23.1 Represent interest free current account balances, repayble on demand except for TPL Insurance (Private) Limited which
+ carry mark-up at the rate of 1 year KIBOR plus 3.5% per annum.
+
+
+ 2025 2024
+ Rupees
+24 ACCRUED MARK-UP
+
+ Long-term ﬁnancing 5,604,785 195,985
+ Short-term borrowings 188,792,939 129,379,932
+ Due to related parties - TPL Corp Limited 8,039,497 5,245,160
+ 202,437,221 134,821,077
+
+
+25. CONTINGENCIES AND COMMITMENTS
+
+25.1 Contingencies
+
+ 25.1.1 The Group is defending various suits ﬁled against it in various courts in Pakistan for sums, aggregating to Rs. 13.279
+ million, related to its business operations. The Group, in view of a legal advice, expects a favorable outcome,
+ accordingly, no provision has been made in these unconsolidated ﬁnancial statements.
+
+ 25.1.2 During the year ended 2023, The Deputy Commissioner, Inland Revenue has passed an Order-in-Original u/s 11 (2) of
+ the Sales Tax Act, 1990, where the difference between sales revenue as declared in ﬁnancial statements for the year
+ ended 30 June 2017 and the returns ﬁled by the Group for the same tax periods was made taxable, after considering
+ reconciliation submitted by the Group and has raised tax demand of Rs. 56.869 million. However, the Group has ﬁled
+ an appeal to Commission Appeals (CIR-A) against the aforesaid order, whose hearing is afﬁxed after the reporting
+ year. The Group, in view of a legal advice, expects a favorable outcome, accordingly, no provision has been made in
+ these unconsolidated ﬁnancial statements.
+
+
+
+ Annual Report | 2024-25 116

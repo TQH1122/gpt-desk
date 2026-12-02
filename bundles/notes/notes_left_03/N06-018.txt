@@ -1,0 +1,732 @@
+Label: N06-018
+Company: Ferozsons Laboratories Limited
+Report year (YEAR): 2026
+
+Ferozsons Laboratories Limited
+ Unconsolidated Statement of Financial Position
+ As at 30 June 2026
+ 2026 2025 2026 2025
+ EQUITY AND LIABILITIES Note Rupees Rupees ASSETS Note Rupees Rupees
+
+ Share capital and reserves Non current assets
+ Authorized share capital Property, plant and equipment 17 6,220,666,959 6,322,793,986
+ 150,000,000 (2025: 150,000,000) ordinary Intangible assets 18 7,584,586 23,644,069
+
+
+
+
+84 | Annual Report 2026
+ shares of Rs. 10 each 1,500,000,000 1,500,000,000 Long term investments - related parties 19 467,642,219 428,536,102
+ Long term deposits 79,424,695 30,987,166
+ 43,469,052 239,079,786 6,775,318,459 6,805,961,323
+ Issued, subscribed and paid up capital 5 434,690,520 434,690,520
+ Capital reserve 6 321,843 321,843
+ Revaluation surplus on property,
+ plant and equipment 7 2,917,104,790 3,043,578,504 Current assets
+ Accumulated profit 6,538,966,843 5,886,718,190
+ 9,891,083,996 9,365,309,057 Stores, spare parts and loose tools 20 308,227,126 110,979,476
+ Stock in trade 21 5,720,530,458 4,925,439,120
+ Non current liabilities Trade debts 22 2,206,607,637 2,097,262,852
+ Loans and advances 23 161,848,720 158,050,821
+ Long term loans - secured 8 90,440,194 113,085,333 Deposits and prepayments 24 97,843,011 194,490,091
+ Long term musharaka - secured 9 112,670,085 167,505,671 Other receivables 25 79,267,105 238,552,201
+ Deferred grant 10 20,795,560 33,181,577 Advance income tax - net 340,519,929 398,675,869
+ Deferred taxation 11 812,670,935 978,568,188 Short term investments 26 - 402,631,388
+ 1,036,576,774 1,292,340,769 Cash and bank balances 27 361,118,010 345,584,088
+ 9,275,961,996 8,871,665,906
+ Current liabilities
+ Current portion of:
+ - Long term loans - secured 8 22,682,618 20,649,201
+ - Long term musharaka - secured 9 52,942,068 47,046,072
+ - Deferred grant 10 12,348,541 14,381,958
+ Trade and other payables 12 2,280,583,557 2,224,133,875
+ Contract liabilities 13 205,967,874 319,467,819
+ Short term borrowings - secured 14 2,359,497,936 2,218,996,474
+ Unclaimed dividend 105,054,541 99,116,101
+ Accrued mark-up 15 84,542,550 76,185,903
+ 5,123,619,685 5,019,977,403
+
+ 16,051,280,455 15,677,627,229 16,051,280,455 15,677,627,229
+
+ Contingencies and commitments 16
+
+ The annexed notes from 1 to 48 form an integral part of these unconsolidated financial statements.
+
+
+
+
+ _____________________ _____________________ ______________
+ Chief Executive Officer Chief Financial Officer Director
+----
+4.20 Contingencies
+
+ A contingent liability is disclosed when:
+
+ - There is a possible obligation that arises from past events and whose existence will be
+ confirmed only by the occurrence or non-occurrence of one or more uncertain future
+ events not wholly within the control of the Company; or
+
+ - There is a present obligation that arises from past events but it is not probable that an
+ outflow of resources embodying economic benefits will be required to settle the
+ obligation or the amount of the obligation cannot be measured with sufficient reliability.
+
+ 4.21 Borrowing costs
+
+ Borrowing costs directly attributable to the acquisition, construction or production of qualifying
+ assets, which are assets that necessarily take a substantial period of time to get ready for
+ their intended use or sale, are added to the cost of those assets, until such time as the assets
+ are substantially ready for their intended use or sale. Investment income earned on the
+ temporary investment of specific borrowings pending their expenditure on qualifying asset is
+ deducted from the borrowing costs eligible for capitalization. All other borrowing costs are
+ recognized in the statement of profit or loss as incurred.
+
+ 4.22 Operating segment
+
+ An operating segment is a component of the Company that engages in business activities
+ from which it may earn revenues and incur expenses including revenues and expenses that
+ relate to transactions with any of the Company's other components. The Company has
+ determined that the Chief Executive Officer of the Company, is the chief operating decision
+ maker in accordance with the requirements of IFRS 8 "Operating Segments". The Company
+ is primarily engaged in the imports, manufacture and sale of pharmaceutical products and
+ medical devices which is its only operating segment.
+
+ 2026 2025
+ Rupees Rupees
+
+5 Issued, subscribed and paid up capital
+
+ 1,441,952 (2025: 1,441,952) ordinary shares of Rs. 10
+ each fully paid in cash 14,419,520 14,419,520
+
+ 119,600 (2025: 119,600) ordinary shares of Rs. 10 each
+ issued in lieu of NWF Industries Limited and Sargodha Oil
+ and Flour Mills Limited since merged
+ 1,196,000 1,196,000
+
+ 41,907,500 (2025: 41,907,500) ordinary shares of Rs. 10
+ each issued as fully paid bonus shares 419,075,000 419,075,000
+ 434,690,520 434,690,520
+
+ 5.1 KFW Factors (Private) Limited, an associated company holds 11,933,194 (2025: 11,933,194)
+ ordinary shares of Rs. 10 each of the Company, representing 27.45% (2025: 27.45%) of the
+ equity held.
+
+
+
+
+ Annual Report 2026 | 105
+----
+16.1.2.2 Under Shariah compliant arrangements
+
+ The Company has facility i.e. letter of guarantee of Rs. 275 million (2025: Rs. 275 million)
+ available from Islamic bank. The amount utilized at 30 June 2026 was Rs. 4.49 million (2025:
+ Rs. 4.49 million).
+
+ 16.1.2.3 Guarantees issued by the Company on behalf of the Subsidiary
+
+ The Company has approved limit for cross corporate guarantees in favor of lenders / financial
+ institutions of the subsidiary company up to Rs. 3,500 million (2025: Rs. 3,500 million) for a
+ tenor of 10 years. Out of this approved limit, corporate guarantees amounting to Rs. 2,925
+ million (2025: Rs. 2,925 million) for a tenor of 10 years have been provided to banks /
+ financial institutions till date.
+
+ 16.2 Commitments
+
+ 16.2.1 Letter of credits
+
+ 16.2.1.1 Under Mark up arrangements
+
+ Out of the aggregate facility of Rs. 3,650 million (2025: Rs. 3,950 million) for opening letters
+ of credit, the amount utilized as at 30 June 2026 for capital expenditure was Rs. Nil (2025:
+ Rs. 310.93 million) and for other than capital expenditure was Rs. 460.82 million (2025:
+ Rs.192.29 million). These facilities are secured by either joint pari passu charge over present
+ and future current assets of the Company with 25% margin over plant and machinery and lien
+ over the import documents (2025: joint pari passu charge over present and future current
+ assets of the Company with 25% margin over plant and machinery, lien on investments
+ placed with HBL mutual funds and lien over the import documents).
+
+ 16.2.1.2 Under Shariah compliant arrangements
+
+ The Company has facilities i.e. letters of credit of Rs. 2,500 million (2025: Rs. 2,500 million)
+ available from Islamic banks. The amount utilized as at 30 June 2026 for capital expenditure
+ was Rs. Nil (2025: Rs. Nil) and for other than capital expenditure was Rs. 191.52 million
+ (2025: Rs. 290.13 million). These facilities are secured by either joint pari passu charge over
+ all present and future current assets and plant and machinery of the Company with 25%
+ margin and lien over import documents (2025:joint pari passu charge over present and future
+ current assets of the Company with 25% margin over plant and machinery and lien over
+ import documents).
+
+ 16.2.2 Under Shariah compliant arrangements – Ijarah Commitments
+
+ The Company has entered into Ijarah arrangements for vehicles with various Islamic banks.
+ Aggregate commitments for these Ijarah arrangements as at 30 June 2026, are as follows:
+
+ 2026 2025
+ Note Rupees Rupees
+
+ Future payments under Ijarah:
+
+ Not later than one year 147,832,154 55,128,345
+ Later than one year but not later than five years 483,827,477 216,086,563
+ Later than five years - -
+ 631,659,631 271,214,908
+
+17 Property, plant and equipment
+
+ Operating fixed assets 17.1 6,053,763,781 6,287,263,660
+ Capital work in progress 17.6 166,903,178 35,530,326
+ 6,220,666,959 6,322,793,986
+
+ Annual Report 2026 | 113
+----
+2026 2025
+ 17.6 Capital work in progress Note Rupees Rupees
+ The movement in capital work in progress
+ is as follows:
+
+ Balance as at 01 July 35,530,326 192,549,371
+ Additions during the year 139,529,084 80,571,814
+ Less: Transfers to operating fixed assets
+ during the year 17.1.2 (8,156,232) (237,590,859)
+ Balance as at 30 June 17.6.1 166,903,178 35,530,326
+
+ 17.6.1 Capital work in progress comprises of:
+
+ Building, civil works & others 164,504,677 27,374,094
+ Vehicles 2,398,501 6,631,795
+ Furniture and fittings - 700,089
+ Office equipment - 824,348
+ 166,903,178 35,530,326
+
+18 Intangible assets
+
+ 18.1 Computer softwares and software
+ license fees
+ Cost
+
+ Balance as at 01 July 75,045,479 75,045,479
+ Addition during the year 8,054,830 -
+ Balance as at 30 June 18.1.1 83,100,309 75,045,479
+
+ Amortisation
+
+ Balance as at 01 July 51,401,410 34,560,253
+ Amortisation for the year 30 24,114,313 16,841,157
+ Balance as at 30 June 75,515,723 51,401,410
+
+ Net book value 7,584,586 23,644,069
+
+ 18.1.1 These include fully amortised assets amounting to Rs. 75.05 million (2025: Rs. 14.54 million).
+ Intangibles are amortised at 33% (2025: 33%) on straight line basis.
+
+ 2026 2025
+19 Long term investments - related parties Note Rupees Rupees
+
+ Related parties - at cost
+
+ Farmacia (Partnership firm / Subsidiary):
+ Capital held: 98% (2025: 98%) 19.1 315,642,259 276,536,142
+ Managing Partner - Osman Khalid Waheed
+
+ BF Biosciences Limited (Listed subsidiary):
+ 88,333,334 (2025: 88,333,334) fully paid
+ ordinary shares of Rs. 3 each (2025: Rs. 3 each) 19.2 151,999,960 151,999,960
+ Equity held: 57.36% (2025: 57.36%)
+ Chief Executive Officer - Mr. Muhammad Farhan Rafiq
+ 467,642,219 428,536,102
+
+
+
+
+ Annual Report 2026 | 117
+----
+Actual production
+ 2026 2025
+40 Plant capacity and production ---------Packs--------
+
+ Tablets and capsules 52,614,674 50,749,855
+ Ointments 4,423,079 4,401,874
+ Liquid and others 4,810,480 5,330,305
+ 61,848,233 60,482,034
+
+
+ The production capacity of the Company's plant cannot be determined, as it is a multi-product production facility with varying
+ manufacturing processes.
+
+ Total employees
+41 Number of employees 2026 2025
+
+ Total number of employees as at 30 June 1,676 1,556
+
+ Average number of employees during the year 1,616 1,521
+
+42 Reconciliation of movement of liabilities to cash flows arising from financing activities
+
+ 2026
+ Liabilities
+ Short term
+ Unclaimed Accrued mark Long term loans Total
+ borrowings -
+ dividend up and musharaka
+ secured
+ - - - - - - - - - - - - - - - - - - - - - - - - Rupees - - - - - - - - - - - - - - - - - - - - - - - -
+
+Balance as at 01 July 2025 1,685,882,949 99,116,101 76,185,903 395,849,812 2,257,034,765
+
+Changes from financing cash flows
+
+Long term loan and musharaka received - - - - -
+Long term loans and musharaka repaid - - - (83,970,746) (83,970,746)
+Finance cost paid - - (310,152,626) - (310,152,626)
+Dividends paid - (167,937,768) - - (167,937,768)
+Short term borrowing-net (54,946,907) - - - (54,946,907)
+Total changes from financing cash flows (54,946,907) (167,937,768) (310,152,626) (83,970,746) (617,008,047)
+
+Non-cash changes
+
+Dividend approved - 173,876,208 - - 173,876,208
+Interest / markup expense - - 318,509,273 - 318,509,273
+Total non-cash changes - 173,876,208 318,509,273 - 492,385,481
+
+Closing as at 30 June 2026 1,630,936,042 105,054,541 84,542,550 311,879,066 2,132,412,199
+
+ 2025
+ Liabilities
+ Short term
+ Unclaimed Long term loans Total
+ borrowings - Accrued mark up
+ dividend and musharaka
+ secured
+ - - - - - - - - - - - - - - - - - - - - - - - - Rupees - - - - - - - - - - - - - - - - - - - - - - - -
+
+Balance as at 01 July 2024 1,299,797,789 96,507,363 172,315,348 350,182,072 1,918,802,572
+
+Changes from financing cash flows
+
+Long term loan and musharaka received - - - 122,376,620 122,376,620
+Long term loan and musharaka repaid - - - (76,708,880) (76,708,880)
+Finance cost paid - - (548,947,175) - (548,947,175)
+Dividends paid - (127,798,418) - - (127,798,418)
+Short term borrowing-net 386,085,160 386,085,160
+Total changes from financing cash flows 386,085,160 (127,798,418) (548,947,175) 45,667,740 (244,992,693)
+
+Non-cash changes
+
+Dividend approved - 130,407,156 - - 130,407,156
+Interest / markup expense - - 452,817,730 - 452,817,730
+Total non-cash changes - 130,407,156 452,817,730 - 583,224,886
+Closing as at 30 June 2025 1,685,882,949 99,116,101 76,185,903 395,849,812 2,257,034,765
+
+
+
+
+ Annual Report 2026 | 129
+----
+Ferozsons Laboratories Limited
+ Consolidated Statement of Financial Position
+ As at 30 June 2026
+ 2026 2025 2026 2025
+ EQUITY AND LIABILITIES Note Rupees Rupees ASSETS Note Rupees Rupees
+
+ Share capital and reserves Non current assets
+
+ Authorized share capital Property, plant and equipment 17 11,704,502,496 11,556,822,174
+ 150,000,000 (2025: 150,000,000) ordinary Intangible assets 18 14,814,296 27,627,559
+ shares of Rs. 10 each 1,500,000,000 1,500,000,000 Investment property 19 79,371,992 79,371,992
+
+
+
+
+148 | Annual Report 2026
+ Long term deposits 174,110,693 42,835,216
+ 11,972,799,477 11,706,656,941
+ Issued, subscribed and paid up capital 5 434,690,520 434,690,520
+ Capital reserve 6 321,843 321,843
+ Revaluation surplus on property, plant and equipment 7 3,404,206,035 3,543,841,204 Current assets
+ Accumulated profits 9,399,799,749 8,396,342,572
+ Equity attributable to owners of the Company 13,239,018,147 12,375,196,139 Stores, spare parts and loose tools 20 422,573,402 205,910,578
+ Stock in trade 21 8,679,913,062 6,600,503,373
+ Non-controlling interests 2,346,760,603 2,091,492,320 Trade debts 22 2,589,356,784 2,301,227,364
+ 15,585,778,750 14,466,688,459 Loans and advances - considered good 23 393,170,755 255,608,821
+ Deposits and prepayments 24 116,742,432 284,042,284
+ Non current liabilities Other receivables - considered good 25 127,408,091 285,309,001
+ Advance income tax - net 566,818,857 612,129,972
+ Long term loans - secured 8 1,090,689,604 1,418,820,425 Short term investments 26 410,955,733 1,661,032,001
+ Long term musharaka - secured 9 157,972,146 229,111,824 Cash and bank balances 27 642,112,846 692,527,117
+ Deferred grant 10 237,645,928 351,552,962 13,949,051,962 12,898,290,511
+ Deferred taxation 11 1,407,448,208 1,486,659,972
+ 2,893,755,886 3,486,145,183
+ Current liabilities
+
+ Trade and other payables 12 3,868,182,978 3,346,868,600
+ Current portion of:
+ - Long term loans - secured 8 348,719,483 334,669,603
+ - Long term musharaka - secured 9 68,974,178 61,075,146
+ - Deferred grant 10 114,440,499 128,490,379
+ Contract liabilities 13 252,293,371 340,839,485
+ Short term borrowings - secured 14 2,585,394,483 2,248,359,022
+ Unclaimed dividend 105,054,541 99,116,101
+ Accrued mark-up 15 99,257,270 92,695,474
+ 7,442,316,803 6,652,113,810
+ Contingencies and commitments 16
+ 25,921,851,439 24,604,947,452 25,921,851,439 24,604,947,452
+
+
+ The annexed notes from 1 to 51 form an integral part of these consolidated financial statements.
+
+
+
+
+ _____________________ ___________________________ ________________
+ Chief Executive Officer Chief Financial Officer Director
+----
+Subsidiary Company - BF Biosciences Limited
+
+ The Company has short term borrowing facilities i.e. Running Musharakah available from
+ various Islamic banks under profit arrangements having aggregate sanctioned limit of Rs.
+ 1,200 million (2025: Rs. 900 million). These facilities carry profit rates of one to three
+ months KIBOR plus 0.15% to 0.25% (2025: one to three months KIBOR plus 0.15% to
+ 0.25%) per annum on the outstanding balances.
+
+ These facilities can interchangeably be utilized as non-funded facilities. The aggregate short
+ term borrowings are secured by pari passu charge of Rs. 1,600 million (2025: Rs. 1,200
+ million) over present and future current assets and plant and machinery of the Company.
+ These facilities are renewable latest by 30 November 2026.
+
+
+ 2026 2025
+15 Accrued mark-up Rupees Rupees
+
+ Long term loans - secured
+
+ Conventional Interest / mark-up based loans 8,762,581 16,673,068
+ Islamic mode of financing 1,290,414 2,986,115
+ 10,052,995 19,659,183
+ Short term borrowings - secured
+
+ Conventional Interest / mark-up based loans 32,698,618 27,946,678
+ Islamic mode of financing 56,505,657 45,089,613
+ 89,204,275 73,036,291
+ 99,257,270 92,695,474
+
+16 Contingencies and commitments
+
+ 16.1 Contingencies
+
+ 16.1.1 Tax Contingencies
+
+ Holding Company
+
+ 16.1.1.1 In April 2019 the ACIR issued notice to the Company u/s 122(9) of Income Tax Ordinance,
+ 2001 for Tax Year 2017. The proceedings were concluded in December 2020 and an order
+ was issued amounting to Rs. 84,319,918 on various contentions, which mainly includes
+ WHT implications on cost of sales purchases, amortization of expenses related to
+ conference, seminars & trainings and promotional expenses. The Company had filed an
+ appeal against this demand before Commissioner Appeals who partially decided the matter
+ in favor of the Company and remanded back the remaining matters for fresh consideration.
+ The Company had filed an appeal against this order before the Appellate Tribunal Inland
+ Revenue, which was subsequently decided in the favor of the Company. The Department
+ filed reference against this order with Islamabad High Court which is pending adjudication.
+ Management is confident that the eventual outcome of the matter will be decided in favor of
+ the Company.
+
+ 16.1.1.2 The Additional Commissioner Inland Revenue (ACIR) issued an order for Tax Year 2020
+ under section 122(5A) of the Income Tax Ordinance, 2001 on May 17, 2023, increasing the
+ tax liability by Rs.68,568,159 on various contentions, which mainly includes discounts on
+ sales, amortisation of expenses related to conferences, seminars & trainings, advertisement
+ expenses, amount added u/s 18(1)d and u/s 23 of ITO, 2001.
+
+
+
+
+ Annual Report 2026 | 177
+----
+16.1.2.2 Under Shariah compliant arrangements
+
+ The Company has facility i.e. letter of guarantee of Rs. 275 million (2025: Rs. 275 million)
+ available from Islamic bank. The amount utilized at 30 June 2026 was Rs. 4.49 million
+ (2025: Rs. 4.49 million).
+
+16.1.2.3 Guarantees issued by the Company on behalf of the Subsidiary
+
+ The Company has approved limit for cross corporate guarantees in favor of lenders /
+ financial institutions of the subsidiary company up to Rs. 3,500 million (2025: Rs. 3,500
+ million) for a tenor of 10 years. Out of this approved limit, corporate guarantees amounting
+ to Rs. 2,925 million (2025: Rs. 2,925 million) for a tenor of 10 years have been provided to
+ banks / financial institutions till date.
+
+ Subsidiary Company
+
+16.1.2.4 Under Mark up arrangements
+
+ Out of the aggregate facilities of Rs. 185 million (2025: Rs. 185 million) for letters of
+ guarantee (which is the sublimit of running finance and letters of credit), the amount utilized
+ as at 30 June 2026 was Rs. 172.83 million (2025: Rs. 120.98 million).
+
+16.1.2.5 Under Shariah compliant arrangements
+
+ The Company has facilities i.e. letters of guarantee of Rs. 150 million (2025: Rs. 150 million)
+ available from various Islamic banks, the amount utilized as at 30 June 2026 was Rs. Nil
+ (2025: Rs. Nil).
+
+16.2 Commitments
+
+16.2.1 Holding Company
+
+16.2.1.1 Letter of credits
+
+16.2.1.1.1 Under Mark up arrangements
+
+ Out of the aggregate facility of Rs. 3,650 million (2025: Rs. 3,950 million) for opening letters
+ of credit, the amount utilized as at 30 June 2026 for capital expenditure was Rs. Nil (2025:
+ Rs. 310.93 million) and for other than capital expenditure was Rs. 460.82 million (2025:
+ Rs.192.29 million). These facilities are secured by either joint pari passu charge over
+ present and future current assets of the Company with 25% margin over plant and
+ machinery and lien over the import documents (2025: joint pari passu charge over present
+ and future current assets of the Company with 25% margin over plant and machinery, lien
+ on investments placed with HBL mutual funds and lien over the import documents).
+
+
+
+16.2.1.1.2 Under Shariah compliant arrangements
+
+ The Company have facilities i.e. letters of credit of Rs. 2,500 million (2025: Rs. 2,500
+ million) available from Islamic banks. The amount utilized as at 30 June 2026 for capital
+ expenditure was Rs. Nil (2025: Rs. Nil) and for other than capital expenditure was Rs.
+ 191.52 million (2025: Rs. 290.13 million). These facilities are secured by either joint pari
+ passu charge over all present and future current assets and plant and machinery of the
+ Company with 25% margin and lien over import documents (2025:joint pari passu charge
+ over present and future current assets of the Company with 25% margin over plant and
+ machinery and lien over import documents).
+
+
+
+
+ Annual Report 2026 | 181
+----
+2026 2025
+37 Earnings per share - Basic and diluted
+
+Profit for the year after taxation attributable
+ to equity holders of the Holding Company Rupees 978,579,797 776,541,200
+
+Weighted average number of ordinary shares Numbers 43,469,052 43,469,052
+
+Basic and diluted earnings per share Rupees 22.51 17.86
+
+ 37.1 There is no dilutive effect on the basic earnings per share as the Holding Company has no
+ commitment for such potentially issuable shares which has any dilutive effect.
+
+38 Remuneration of Chief Executive, Directors and Executives
+
+ 2026
+ Chief Non-Executive Executives
+ Executive Directors
+ ---------------------Rupees---------------------
+
+ Managerial remuneration 44,815,588 - 645,849,809
+ Utilities and house rent 24,648,577 - 427,220,550
+ Medical / Travelling reimbursements 1,700,133 108,450 106,709,405
+ Leave fare assistance 4,288,680 - 61,603,582
+ Bonus 7,524,000 - 137,532,193
+ Contribution to provident fund 4,481,558 - 58,320,721
+ Meeting Fee 1,000,000 8,500,000 -
+ 88,458,536 8,608,450 1,437,236,260
+
+ Numbers 2 13 222
+
+ 2025
+ Chief Non-Executive Executives
+ Executive Directors
+ ---------------------Rupees---------------------
+
+ Managerial remuneration 29,125,161 - 411,754,617
+ Utilities and house rent 16,018,843 - 278,063,288
+ Medical / Travelling reimbursements 829,881 87,000 75,096,597
+ Leave fare assistance - - 39,026,735
+ Bonus 9,405,000 - 119,167,306
+ Contribution to provident fund 2,912,516 - 39,153,859
+ Meeting Fee 810,000 6,000,000 3,350,000
+ 59,101,401 6,087,000 965,612,402
+
+ Numbers 2 12 165
+
+ In addition, the Chief Executive of the Holding Company and Subsidiary Company and some
+ executives are allowed free use of the Group's vehicles.
+
+ The Holding Company has 6 (2025: 6) non executive directors. Non executive directors are not paid
+ any remuneration or benefits other than the meeting fee and reimbursement of expenses. Furthermore,
+ the Group has paid Rs. 8.50 million (2025: Rs. 6 million) in lieu of meeting fee and Rs. 0.108 million
+ (2025: 0.087 million) against reimbursement of expenses.
+
+
+
+
+194 | Annual Report 2026
+----
+Actual production
+ 2026 2025
+ 40 Plant capacity and production ---------Packs--------
+
+ Tablets and capsules 52,614,674 50,749,855
+ Ointments 4,423,079 4,401,874
+ Liquid and others 11,005,257 8,364,311
+ 68,043,010 63,516,040
+
+ The production capacities of plants of the Holding Company and subsidiary company cannot be determined, as they are multi-product production facilities with varying manufacturing processes.
+
+
+
+
+196 | Annual Report 2026
+ 41 Number of employees 2026 2025
+
+ Total number of employees as at 30 June 2551 2114
+ Average number of employees during the year 2434 2006
+
+ 42 Reconciliation of movement of liabilities to cash flows arising from financing activities
+
+ 2026
+ Liabilities
+
+ Short term Subscription Long term loans
+ Unclaimed Accrued Total
+ borrowings - money received and musharaka-
+ dividend mark-up
+ secured against IPO secured
+
+ -------------------------------------------------------------- Rupees -------------------------------------------------------------------
+ Balance as at 01 July 2025 99,116,101 1,693,211,685 - 92,695,474 2,523,720,339 4,408,743,599
+
+ Changes from financing cash flows
+
+ Long term loan repaid - - - - (442,037,855) (442,037,855)
+ Musharaka paid - - - - (63,240,646) (63,240,646)
+ Finance cost paid - - - (411,502,362) - (411,502,362)
+ Dividend paid (167,937,768) - - - - (167,937,768)
+ Short term borrowing-net - 151,264,882 - - - 151,264,882
+ Total changes from financing cash flows (167,937,768) 151,264,882 - (411,502,362) (505,278,501) (933,453,749)
+
+ Non-cash changes
+ Dividend approved 173,876,208 - - - - 173,876,208
+ Interest / markup expense - - - 418,064,158 - 418,064,158
+
+ Total non-cash changes 173,876,208 - - 418,064,158 - 591,940,366
+
+ Closing as at 30 June 2026 105,054,541 1,844,476,567 - 99,257,270 2,018,441,838 4,067,230,216
+----
+The Group is exposed to price risk at the reporting date whose fair value or future cash flows are affected by changes in market
+ prices.
+
+ Sensitivity analysis
+
+ The table below summarizes the Group’s money market price risk as of 30 June 2026 and 2025 and shows the effects of a
+ hypothetical 10% increase and a 10% decrease in market prices as at the year end. The selected hypothetical change does not
+ reflect what could be considered to be the best or worst case scenarios. However, money market investments are considered risk
+ free.
+
+
+ Estimated fair Hypothetical
+ Fair Hypothetical price value after increase (decrease)
+ value change hypothetical in profit / (loss)
+ change in prices before tax
+ 2026 --------------------------------------------------Rupees--------------------------------------------------
+ Short term investments
+ Investments at fair value through 10% increase 452,051,306 41,095,573
+ 410,955,733
+ profit or loss 10% decrease 369,860,160 (41,095,573)
+
+ Hypothetical
+ Estimated fair value
+ Fair Hypothetical price increase (decrease)
+ after hypothetical
+ value change in profit / (loss)
+ change in prices
+ before tax
+ 2025 --------------------------------------------------Rupees--------------------------------------------------
+ Short term investments
+ Investments at fair value through 10% increase 1,827,135,201 166,103,200
+ 1,661,032,001
+ profit or loss 10% decrease 1,494,928,801 (166,103,200)
+
+ 45.4 Fair value of financial instruments
+
+ The price that would be received to sell an asset or paid to transfer a liability in an orderly transaction between market participants at
+ the measurement date. The carrying value of all financial assets and liabilities on the balance sheet approximate to their fair value.
+
+
+ Underlying the definition of fair value is the presumption that the Group is a going concern without any intention or requirement to
+ curtail materially the scale of its operations or to undertake a transaction on adverse terms.
+
+ The fair value of financial assets and liabilities traded in active markets i.e. listed equity shares are based on the quoted market
+ prices at the close of trading on the period end date. The quoted market prices used for financial assets held by the Group are the
+ current bid price.
+
+ A financial instrument is regarded as quoted in an active market if quoted prices are readily and regularly available from an exchange
+ dealer, broker, industry group, pricing service, or regulatory agency, and those prices represent actual and regularly occurring market
+ transactions on an arm's length basis.
+
+ 45.4.2 Valuation of financial instruments
+
+ IFRS 13 'Fair Value Measurement' requires the Group to classify fair value measurements and fair value hierarchy that reflects the
+ significance of the inputs used in making the measurements of fair value hierarchy has the following levels:
+
+ Level 1: Quoted market price (unadjusted) in an active market.
+
+ Level 2: Valuation techniques based on observable inputs.
+
+ Level 3: Valuation techniques using significant unobservable inputs. This category includes all instruments where the valuation
+ technique includes inputs not based on observable data
+
+ Fair values of financial assets that are traded in active markets are based on quoted market prices. For all other financial instruments
+ the Group determines fair values using valuation techniques.
+
+ Valuation techniques used by the Group include discounted cash flow model. Assumptions and inputs used in valuation techniques
+ include risk-free rates, bond and equity prices, foreign currency exchange rates, equity and equity index prices. The objective of
+ valuation techniques is to arrive at a fair value determination that reflects the price of the financial instrument at the reporting date that
+ would have been determined by market participants acting at arm’s length.
+
+ Valuation models for valuing securities for which there is no active market requires significant unobservable inputs and a higher
+ degree of management judgement and estimation in the determination of fair value. Management judgement and estimation are
+ usually required for selection of the appropriate valuation model to be used, determination of expected future cash flows on the
+ financial instrument being valued and selection of appropriate discount rates, etc.
+
+ The fair value of financial instruments traded in active markets is based on Net Asset Values (NAVs) of the units of the mutual funds
+ at the reporting date. A market is regarded as active when it is a market in which transactions for the asset or liability take place with
+ sufficient frequency and volume to provide pricing information on an on going basis.
+
+
+
+
+204 | Annual Report 2026
+----
+PATTERN OF SHAREHOLDING AS AT 30 JUNE 2026
+
+ Shareholding
+ No. of Shareholders Total Shares held
+ From To
+ 1 480,001 485,000 480,200
+ 1 505,001 510,000 507,873
+ 1 515,001 520,000 517,126
+ 1 520,001 525,000 521,731
+ 1 550,001 555,000 554,335
+ 1 590,001 595,000 591,808
+ 2 625,001 630,000 1,256,192
+ 1 705,001 710,000 706,458
+ 1 825,001 830,000 827,396
+ 1 895,001 900,000 895,016
+ 1 935,001 940,000 937,939
+ 1 990,001 995,000 990,071
+ 1 1,300,001 1,305,000 1,303,104
+ 1 1,330,001 1,335,000 1,330,707
+ 1 1,845,001 1,850,000 1,845,817
+ 1 2,030,001 2,035,000 2,031,126
+ 1 2,325,001 2,330,000 2,325,254
+ 1 2,460,001 2,465,000 2,464,808
+ 1 11,805,001 11,810,000 11,809,854
+ 3,862 43,469,052
+
+
+
+
+ Annual Report 2026 | 213

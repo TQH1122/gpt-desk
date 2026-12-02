@@ -1,0 +1,302 @@
+Label: N16-019
+Company: Next Capital Limited
+Report year (YEAR): 2026
+
+Contents
+01 Company Information ......................................................................................................................................... 3
+02 Notice of Annual General Meeting ..................................................................................................................... 5
+03 Financial Highlights ............................................................................................................................................. 9
+04 Chairperson's Review ........................................................................................................................................ 10
+05 Directors' Report ............................................................................................................................................... 11
+06 Review Report on the Statement of Compliance.............................................................................................. 15
+07 Statement of Compliance ................................................................................................................................. 17
+08 Independent Auditor's Report to the Members on the Unconsolidated Financial Statements ....................... 22
+09 Unconsolidated Statement of Financial Position .............................................................................................. 27
+10 Unconsolidated Statement of Profit or Loss ..................................................................................................... 28
+11 Unconsolidated Statement of Comprehensive Income .................................................................................... 29
+12 Unconsolidated Statement of Cash Flows ........................................................................................................ 30
+13 Unconsolidated Statement of Changes in Equity.............................................................................................. 31
+14 Notes to the Unconsolidated Financial Statements ......................................................................................... 32
+15 Independent Auditor's Report to the Members on the Consolidated Financial Statements ........................... 70
+16 Consolidated Statement of Financial Position .................................................................................................. 75
+17 Consolidated Statement of Profit or Loss ......................................................................................................... 76
+18 Consolidated Statement of Comprehensive Income ........................................................................................ 77
+19 Consolidated Statement of Cash Flows ............................................................................................................ 78
+20 Consolidated Statement of Changes in Equity .................................................................................................. 79
+21 Notes to the Consolidated Financial Statements .............................................................................................. 80
+22 Pattern of Shareholding .................................................................................................................................. 116
+23 Proxy Form ...................................................................................................................................................... 117
+Directors' Report (Urdu) ........................................................................................................................................... 119
+Proxy Form (Urdu) .................................................................................................................................................... 123
+
+
+
+
+Next Capital Limited | Annual Report 2026 2
+----
+Balance sheet. Cash and bank balances rose to Rs. 1,026.0mn (FY25: Rs. 425.0mn), mostly reflecting higher client
+balances. Short-term borrowing fell to Rs. 90.0mn (FY25: Rs. 150.0mn), and we obtained a Rs. 60.0mn long-term
+facility to strengthen trading capacity.
+
+FINQALAB
+
+Finqalab had a defining year; it has passed 80,000 sign-ups since launch. Its client base grew 3.9x in FY26. Its users
+are young, with an average age of ~30 years, and many are investing for the first time: the segment that will shape
+Pakistan's capital market over the next decade.
+
+In Sep-2025, the platform and its intellectual property were transferred to Finqalab Technologies (Private) Limited,
+so that it can be managed with its own focus on technology initiatives while NCL continues to provide the brokerage
+infrastructure behind it. As of the date of this report, the Company holds 60.0% of Finqalab.
+
+Product delivery accelerated. Main launches under Finqalab during the year included:
+
+ • FinBot: an in-app AI assistant that answers investors’ support queries instantly
+ • Portfolio Analytics: a clear view of holdings, performance, and returns
+ • FinQueue: facilitating multi-session orders
+ • Market by Price: live order-book depth showing buy and sell volumes at each price level
+
+Under development are FinSight, a market insights tool; an IPO Intelligence Platform; a Research Portal; a voice
+assistant; and further tools to help investors make better decisions. We are also working to add new asset classes.
+Together, these reinforce Finqalab's position as a technology-driven investment platform, giving users a single place
+to access and manage a growing range of investments with sophisticated guiding tools.
+
+OUTLOOK
+
+We entered FY27 with good momentum while staying alert to inflation and a tighter monetary stance. Valuations
+remain reasonable and retail participation continues to deepen. Our FY27 priorities are:
+
+ • Scale Finqalab: convert a growing user base into active, long-term investors
+ • Broaden distribution: digital partnerships, including introduction of new asset classes
+ • Advisory: convert the pipeline into closed mandates and build recurring business
+ • Control: maintain strong risk management and compliance as the business grows
+
+STATUTORY DISCLOSURES
+
+Compliance Statement:
+
+The directors confirm that:
+ a) The financial statements, prepared by the management of the Company, present fairly its state of affairs,
+ the results of its operations, cash flows, and changes in equity.
+ b) Proper books of account of the Company have been maintained.
+ c) Appropriate accounting policies have been consistently applied in preparing the financial statements, and
+ accounting estimates are based on reasonable and prudent judgment. The restatement of prior-year
+ figures is explained in note 4 to the financial statements.
+ d) International Financial Reporting Standards, as applicable in Pakistan, and the Companies Act, 2017 have
+ been followed in preparing the financial statements.
+ e) The system of internal control is sound in design and has been effectively implemented and monitored by
+ the Audit Committee.
+
+
+Next Capital Limited | Annual Report 2026 12
+----
+f) The Company is financially sound, and there are no significant doubts about its ability to continue as a
+ going concern.
+ g) There has been no material departure from best practices of corporate governance, as set out in the Listed
+ Companies (Code of Corporate Governance) Regulations, 2019.
+ h) Key operating and financial data for the last six years appears after the notice of the AGM.
+ i) No dividend has been announced for the year ended 30-Jun-2026.
+ j) There are no statutory payments on account of taxes, duties, levies and charges outstanding as at 30-Jun-
+ 2026, other than those disclosed in the financial statements.
+ k) All material changes and commitments affecting the financial position of the Company between the
+ balance sheet date and the date of this report have been disclosed in this report.
+ l) Four directors have obtained training under the Directors' Training Program and one is exempt.
+ m) The Directors, CFO, CEO, Company Secretary, Head of Internal Audit, and their spouses and minor children
+ did not carry out any transaction in the shares of the Company during the year, except those disclosed to
+ the Pakistan Stock Exchange.
+
+Composition of the Board: As of the date of this report, the Board comprises 7 elected directors and a CEO; details
+of elected directors are as follows:
+ • 6 male and 1 female
+ • 2 independent, 3 non-executive and 2 executive
+
+Meetings of the Board of Directors for the year ended June 30, 2026:
+
+ Name Designation Attendance
+ Hanna Khan Chairperson, Non-Executive Director 4
+ Muhammad Najam Ali Vice Chairman, Executive Director 4
+ Muhammad Zulqarnain Mahmood Khan Executive Director 4
+ Malik Khurram Shahzad Non-Executive Director 4
+ Hasan Shahnawaz Non-Executive Director 4
+ Afzal Haq Independent Director 4
+ Usama Meher Ellahi Independent Director 1
+ Humaira Asad Chief Executive Officer 4
+
+Committees of the Board: The Board has the following committees:
+
+ Usama Meher Ellahi, Chairperson, Independent, Non-Executive Director
+ Audit Committee Hanna Khan, Member, Non-Executive Director
+ Hasan Shahnawaz, Member, Non-Executive Director
+ Afzal Haq, Chairperson, Independent, Non-Executive Director
+ Human Resource and
+ Hanna Khan, Member, Non-Executive Director
+ Remuneration Committee
+ Muhammad Zulqarnain Mahmood Khan, Member, Executive Director
+ Humaira Asad, Chairperson, CEO
+ Risk Management
+ M. Najam Ali, Member, Vice Chairman
+ Committee
+ M. Zulqarnain Mahmood Khan, Member, Non-Executive Director
+
+During FY26 the Board met 4 times, the Audit Committee 4 times and the Human Resource and Remuneration
+Committee 1 time.
+
+Directors' remuneration: The Board of Directors has transparent procedures for remuneration of directors in
+accordance with the Companies Act, 2017 and the Listed Companies (Code of Corporate Governance) Regulations,
+2019. Under the policy approved by the Board, non-executive and independent directors are paid a fee for attending
+meetings of the Board and its committees. The fee is set at a level that is commensurate with their responsibilities
+
+
+Next Capital Limited | Annual Report 2026 13
+----
+and does not compromise their independence. Details of directors' remuneration are given in note 33.2 to the
+financial statements.
+
+Related party transactions: All related party transactions were reviewed and recommended by the Audit
+Committee and approved by the Board and/or shareholders (where applicable) and are disclosed in the financial
+statements.
+
+Subsidiary: Finqalab Technologies (Private) Limited, in which the Company holds 60.0%, is consolidated in the
+consolidated financial statements.
+
+Auditors: Grant Thornton Anjum Rahman, Chartered Accountants, retire and being eligible, offer themselves for
+reappointment. On the Audit Committee's recommendation, the Board proposes their reappointment for FY27.
+
+Pattern of shareholding: The pattern of shareholding as at 30-Jun-2026 is annexed.
+
+Credit rating: On 21-Jan-2026, VIS Credit Rating Company Limited reaffirmed the Company's entity ratings at 'A-
+/A2' (A Minus/A Two), with a 'Stable' outlook. VIS defines this rating as indicating good credit quality, with adequate
+protection factors; risk factors may vary with changes in the economy.
+
+Corporate social responsibility: The Company is committed to acting responsibly towards its clients, employees and
+the communities in which it operates. We see financial literacy as our most direct contribution to society. Through
+Finqalab Academy, we publish free educational content on investing via digital channels. This aims to help first-time
+investors make informed decisions and achieve upward mobility.
+
+Principal risks and uncertainties: The Company's main risks are market risk, from lower trading volumes in weaker
+markets; credit risk, on client receivables and margin exposures; operational and technology risk, arising from
+greater reliance on digital platforms; and regulatory risk. The Board manages these through approved risk
+management policies, client exposure limits, system controls and continuous compliance monitoring.
+
+Sustainability and diversity: The Board oversees environmental, social and governance risks as part of the
+Company's overall risk framework. As a financial services business, the Company's direct environmental impact is
+limited, and its digital-first model reduces its use of paper and physical infrastructure. The Company promotes
+diversity, equity and inclusion through equal opportunity hiring and an anti-harassment policy. The Board includes
+one female elected director, and the Chief Executive Officer is also a woman.
+
+Subsequent events: No material events affecting the financial statements have occurred between the reporting
+date and the date of this report.
+
+ACKNOWLEDGEMENT
+
+The Board thanks our clients for their trust and our employees for their commitment through a year of rapid growth.
+We are also grateful to SECP, PSX, NCCPL and CDC for their guidance and support.
+
+For and on behalf of the Board of Directors
+
+
+
+
+Humaira Asad Najam Ali
+Chief Executive Officer Vice Chairman
+
+Karachi | 05-Oct-2026
+
+
+
+Next Capital Limited | Annual Report 2026 14
+----
+next |
+q capila
+NEXT CAPITAL LIMITED
+NOTES TO THE CONSOLIDATED FINANCIAL STATEMENTS
+FOR THE YEAR ENDED JUNE 30, 2026
+2026 2025
+19. LONG TERM LOANS Note sroceectescnnnnne RUP CCS aannanennnnnnnnnn =
+Long term borrowing - secured 19.1 60,000,000 -
+19.4 This represents a long-term financing facility amounting to Rs. 60 million (June 30, 2025: Nil) obtained from Sindh bank
+during the current year through restructuring of a portion of the previously approved running finance limit. The facility is
+repayable over a period of three years in accordance with the agreed repayment schedule. It carries mark-up at the rate of 3
+month KIBOR plus 3.5%, payable quarterly. The facility is secured by a charge over the Group's present and future assets.
+(Restated) (Restated)
+2026 2025 2024
+20. TRADE AND OTHER PAYABLES Note ssecscnscscnsensnsnnennenes RUPEES meeemenneeecencnnnntenennenen
+Payable to clients 953,867,994 463,315,003 198,598,674
+Accrued expenses 10,486,279 1,330,707 114,845
+‘Tax deducted at source 18,724,200 6,981,002 4,268,412
+IPS accounts 5,792,711 1,565,457 17,328,540
+Payable to auditors 3,900,000 1,517,400 1,377,000
+Accrued markup 2,626,747 2,517,811 8,479,253
+Payable to NCCPL 1,104,540 - 9,067,484
+Provision for Workers Welfare Fund 20.1 6,968,413 5,293,657 4,531,009
+Provision for levies 4,306,323 3,066,727 2,043,559
+Accrued salaries and other expenses 545,444 1,765,714 1,415,307
+Commission payable 5,479,332 - -
+Unidentified deposits 11,544,317 2,720,874 3,923,099
+Other payables 2,129,978 1,475,012 11,298,016
+1,027,476,278 491,549,364 262,445,198
+(Restated)
+2026 2025
+20.1 Provision for Workers Welfare Fund Note moccocencnomennne RUPOCS =2-2-22+----------
+Opening 5,293,657 4,531,009
+Add: charge during the year 1,674,756 762,648
+Less: paid during the year - -
+Closing 6,968,413 5,293,657
+21, DUE TO RELATED PARTY
+Payable to Director 286,370 -
+Commission to Director 4,655,905 -
+7.8% share of profit to Director 2,989,328 -
+5% share of profit to Chief Executive Officer 1,948,171 -
+9,879,774 :
+22. SHORT TERM BORROWING - SECURED
+Short term running finance - secured 22.1 96,000,000 150,000,000
+22.1 Running finance facility of Rs. 90 million (2025: Rs. 150 million) has been obtained by the Group from Sindh Bank having
+expiry on October 31, 2026 and is secured against charge over present and future current assets of the Group. The mark-up
+on the facility is payable quarterly at 3 month KIBOR plus 3.5% (2025: 3 month KIBOR plus 3.5%).
+Cy ety
+Next Capital Limited | Annual Report 2026 102
+----
+22 Pattern of Shareholding
+ As at June 30, 2026
+
+
+
+
+ Categories of Shareholders
+ Shareholders Shares Held Percentage
+Name
+
+MUHAMMAD NAJAM ALI Director 15,645,836 27.48%
+HANNA KHAN Director 4,606,310 8.09%
+MUHAMMAD ZULQARNAIN
+ Director 9,005,908 15.82%
+MAHMOOD KHAN
+AFZAL HAQ Director 1 0.000%
+MALIK KHURRAM SHAHZAD Director 1,265 0.002%
+HASAN SHAHNAWAZ Director 2,846 0.005%
+ Chief Executive
+HUMAIRA ASAD 1,000 0.002%
+ Officer
+SYED IRTAZA ALI Children 5,175 0.01%
+Associated companies, undertakings and related parties Not Applicable 0 0.00%
+Public Sector Companies and Corporations Others 0 0.00%
+Banks, Development Finance Institutions, Non-Banking Finance
+Companies, Insurance Companies, Takaful, Modarabas and Not Applicable 8,928,394 15.68%
+Pension Funds
+Others Not Applicable 18,728,265 32.90%
+Total 56,925,000 100.00%
+
+
+
+Shareholders Holding 5% or More
+ Name Shares Held Percentage
+ MUHAMMAD NAJAM ALI 15,645,836 27.48%
+ MUHAMMAD ZULQARNAIN MAHMOOD KHAN 9,005,908 15.82%
+ ADNAN AFRIDI 5,691,867 9.99%
+ MCB BANK LIMITED - TREASURY 5,516,032 9.69%
+ HANNA KHAN 4,606,310 8.09%
+ MAPLE LEAF CEMENT FACTORY LTD 4,269,375 7.50%
+
+
+
+
+Next Capital Limited | Annual Report 2026 116

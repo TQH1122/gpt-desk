@@ -1,0 +1,784 @@
+Label: N152-015
+Company: DCL
+Report year (YEAR): 2017
+
+Directors Report
+The Board of Directors of Dewan Farooque Motors Limited is pleased to present its annual report
+along with the Company's audited financial statements for the year ended June 30, 2017 and
+welcomes you to the 19th Annual General Meeting.
+
+Financial Overview
+
+The summary of financial performance for the year, along with the comparative figures of financial
+year 2016 is as follows:
+
+ Year ended Year ended
+ June 30, 2017 June 30, 2016
+
+ ------(Rupees in thousand)------
+
+Gross Sales 97,771 23,827
+Gross (loss) (151,455) (130,742)
+Operating (loss) (200,179) (204,149)
+Net (loss) after tax (13,212) (43,060)
+
+Year under review:
+
+Overall automobile sector sales in the passenger car and LCV segment for FY17 has shown a
+nominal decline3% when compared with the last year, the total units sold being 209,585. The
+decline in growth than last year is due to the conclusion of the 'Apna Rozgar Scheme'. Adjusting
+for the last year's volume under the Apna Rozgar Scheme, the segment has shown a positive growth.
+ Recovering economy, better law and order situation and availability of Banks car financing at lower
+interest rate are the main factors behind the increase in volumes particularly the passenger car
+segment. The new ADP 2016-2021 is highly beneficial to the industry. New players are entering
+into the Pakistan market which will bring healthy competition. With the improved economic indicators
+and the successful completion of CPEC entailing to enhanced road network, it is expected that the
+automobile sales volumes will increase.
+.
+Due to non-availability of banking lines, the production activity of the Company during the year
+remained suspended resulting in unabsorbed fixed and other cost which ultimately contributed to
+the financial loss of the Company. The company is operating under tough conditions due to the
+aforesaid reason and making best endeavors to survive. To overcome the current financial situation,
+the Company is taking various countermeasures and has taken up the matter with the banks. The
+proposal for re-profiling of Company's debts is expected to be completed in the near future and
+the operations of the Company will be normalized. The details of overdue loans from the banks and
+other financial institutions/leasing companies have been disclosed in the notes to the accounts.
+During the year under review the Company has entered into an agreement with Daehan-Dewan
+Motor Company (Pvt.) Ltd for manufacture of vehicles under toll manufacturing arrangement. The
+requisite approval is pending with the Government. The production is expected to start soon after
+the receipt of approval.
+
+The Auditors have qualified the report due to significance of the matter as referred in Para (a) and
+(b) of the Auditors Report. The Management has explained the status of the matter in respective
+notes to the financial statements. The Management is fully confident that the company would be
+able to, finalize the financial restructuring with the lenders and will come out of current situation.
+
+We humbly and gratefully bow our heads before Almighty Allah, the most Gracious and most
+Merciful, who has rewarded and blessed your Company with His Innumerable bounties in these
+difficult times.
+
+ IF YE GIVE THANKS, I WILL GIVE YOU MORE (AL-QURAN)
+
+ ANNUAL REPORT 2017 09
+----
+Balance Sheet
+As At June 30, 2017
+ Note June 30, June 30,
+ 2017 2016
+ASSETS ----------(Rs. in '000)----------
+NON-CURRENT ASSETS
+
+ Property, Plant and Equipment 3 1,075,925 1,158,584
+ Long-term deposits (with leasing companies) - 36,000
+ Investment 4 1,188,527 1,012,246
+
+CURRENT ASSETS
+
+ Stores and spares 5 62,798 63,914
+ Stock-in-trade 6 63,574 95,907
+ Trade debts - considered good 7 46,840 22,859
+ Short term loans to associated undertakings - considered good 8 154,879 154,879
+ Advances, deposits, prepayments and other
+ receivables- considered good 9 783,790 786,406
+ Taxation - net 10 24,702 22,066
+ Cash and bank balances 11 123,680 138,609
+
+ 1,260,263 1,284,640
+
+TOTAL ASSETS 3,524,715 3,491,470
+
+EQUITY AND LIABILITIES
+
+SHARE CAPITAL AND RESERVES
+
+ Share Capital
+
+ Authorized
+
+ 150,000,000 (2016: 150,000,000)
+ Ordinary shares of Rs.10 each 1,500,000 1,500,000
+
+ Issued, subscribed and paid-up 12 1,387,353 1,087,353
+ Advance against issue of share capital 12.2 - 300,000
+ Reserves (3,426,248) (3,413,036)
+
+ (2,038,895) (2,025,683)
+NON-CURRENT LIABILITIES
+ Long term loans - secured 13 - -
+ Liabilities against assets subject to finance lease 14 - -
+ Long term security deposits 16,700 16,700
+ Deferred Liabilities 15 4,514 4,514
+
+CURRENT LIABILITIES
+
+ Loan from director 16 116,067 -
+ Trade and other payables 17 2,306,052 2,291,766
+ Short term finances-secured 18 1,978,024 1,986,171
+ Current maturity of long term loans 1,142,253 1,179,429
+ Current maturity of liabilities against assets
+ subject to finance lease 14 - 38,573
+ 5,542,396 5,495,939
+
+CONTINGENCIES AND COMMITMENTS 19
+
+TOTAL EQUITY AND LIABILITIES 3,524,715 3,491,470
+
+The annexed notes from 1 to 36 form an integral part of these financial statements.
+
+
+
+
+ Dewan Muhammad Yousuf Farooqui Haroon Iqbal
+ Chief Executive Director
+
+ ANNUAL REPORT 2017 21
+----
+Notes To The Financial Statements
+ For The Year Ended June 30, 2017
+
+ 1 THE COMPANY AND ITS OPERATIONS
+
+ Dewan Farooque Motors Limited was incorporated in Pakistan on December 28, 1998 as a
+ public limited company. The shares of the company are quoted on all the Pakistan stock
+ exchanges in Pakistan. The registered office of the Company is situated at 7th floor, Block 'A',
+ Finance and Trade Centre, Off - Shahrah-e-Faisal, Karachi, while its manufacturing facilities is
+ situated at Jilianabad, Budhu Talpur, District Sajawal, Sindh.
+
+ The principal activity of the Company is the assembly, progressive manufacturing and sale of
+ vehicles in Pakistan.
+
+ The Company commenced commercial production through the interim facility from January 01,
+ 2000. The main facility came into commercial operation from January 01, 2001.
+
+ During the year the company entered into Toll manufaturing agreement dated August 01, 2016
+ with Dehan-Dewan Motor Company (pvt) Ltd (a Related Party ) to manufacture the vehicles on
+ Toll manufacturing basis.
+
+ 1.1 GOING CONCERN ASSUMPTION
+
+ The company has incurred a loss after taxation of Rs. 13.212 million during the year
+ ended June 30, 2017. As of that date it has accumulated losses of Rs.3.426 billion and
+ its current liabilities exceeded its current asset by Rs. 4.282 billion. Furthermore, the
+ company has not provided markup on its borrowings from banks and financial institutions
+ amounting to Rs.4.724 billion. The working capital constraints resulted in closure of
+ production activities leading to gross loss situation. The Company suspended its production
+ from November 2010 till August 2013 and against closed the production since March
+ 2014 . Further, the company has been unable to ensure timely repayments of debts due
+ to liquidity problems and the short term facilities have not been renewed by banks/financial
+ institutions. Following course the lenders have gone into litigation for repayment of liabilities
+ through attachment and sale of Company's hypothecated /mortgaged properties. as
+ disclosed in note 18.4 to the financial statements. The restructuring proposal submitted by
+ the company to lenders is in the process of negotiation and is expected to be approved
+ in near future.These conditions indicates the existence of material uncertainity, which may
+ cast significant doubt about company ability to continue as going concern.
+
+ These financial statements have been prepared on going concern assumption because the
+ above conditions are temporary and would reverse. The management is confident that the
+ outcome will be positive as the company is negotiating reprofiling of the debt with all the
+ lenders and is expected to be finalized in due course. Accordingly, the company has
+ approached its lenders for the restructuring of its entire debt in the following manner:
+
+ a) All the debt obligations of the company be converted into interest bearing long term loan
+ in proportion to their respective current exposures;
+
+ b) Principal to be repaid in 10 years inclusive of 1 year grace period.
+
+ c) Mark-up payable as on December 31, 2008 to be frozen and paid quarterly over a period
+ of three years commencing after 3 months from the restructuring date.
+
+
+
+26 ANNUAL REPORT 2017
+----
+Notes To The Financial Statements
+ For The Year Ended June 30, 2017
+
+ 3.2 Depreciation charge for the period has been allocated as follows:
+ Note June 30, June 30,
+ 2017 2016
+ ------(Rs. in '000)------
+
+ Cost of goods manufactured 20.1 71,915 78,430
+ Distribution expenses 21 4,133 4,507
+ Administration and general expenses 22 6,613 7,213
+
+ 82,661 90,150
+
+
+ Note June 30, June 30,
+ 2017 2016
+ ------(Rs. in '000)------
+ 4. INVESTMENT
+
+ Investment in Ordinary shares of
+ Dewan Cement Limited (DCL) - Related party
+
+ 65,375,455 ordinary shares of Rs. 10 each
+ (2016: 65,375,455 ordinary shares of Rs. 10 each) 4.1 804,131 804,131
+
+ Share of Profit 384,396 208,115
+
+ 1,188,527 1,012,246
+
+ Fair value as per Market price Qouted in
+ Pakisatn stock Exchange 1,319,276 946,636
+
+ Market value (Rupees per share) 20.18 14.48
+
+ Percentage of equity held 13.50% 13.50%
+
+ 4.1 The summaries financial information of the associates over which the company exercises
+ significant influence based on audited financial statements for the year ended June 30,
+ 2017 are as follows:
+ Note June 30, June 30,
+ 2017 2016
+ ------(Rs. in '000)------
+
+ Total Assets 30,110,357 25,434,769
+
+ Total Liabilities 13,844,070 12,311,559
+
+ Revenues 12,856,279 12,879,095
+
+ Profit after tax 1,305,791 1,499,941
+
+ Accumulated Profit up to June 30 3,203,880 1,611,402
+
+38 ANNUAL REPORT 2017 35
+----
+Notes To The Financial Statements
+ For The Year Ended June 30, 2017
+
+ Note June 30, June 30,
+ 2017 2016
+
+ 5. STORES AND SPARES ------(Rs. in '000)------
+
+ Stores 18,944 19,448
+ Spares 48,918 49,530
+ 67,862 68,978
+ Less : Provision for obsolesence / slow moving stocks (5,064) (5,064)
+ 62,798 63,914
+
+ 6. STOCK-IN-TRADE
+
+ Manufacturing stock
+ Raw materials and components 144,225 144,225
+ Finished goods 2,980 3,742
+ 147,205 147,967
+ Trading stock
+ Trading stock (including in transit of
+ Rs. Nil (2016 Rs 2.540 Million)) 28,328 59,899
+
+ Less : Provision for obsolesence / slow moving stocks (111,959) (111,959)
+ 63,574 95,907
+
+ 7. TRADE DEBTS - Considered good 46,840 22,860
+
+ It includes a sum of Rs.26.487 Million (2016: Nil)
+ receivable from related party
+
+ 8 SHORT TERM LOANS TO ASSOCIATED
+ UNDERTAKINGS - Considered good
+
+ Dewan Automotive Engineering Limited 8.1 154,879 154,879
+ 154,879 154,879
+
+ 8.1 The company has charged markup on loans to associated undertakings carrying markup
+ @1% above the borrowing of the company. At the end of the period these loans carries
+ markup at the rate of 7.14% ( 2016: 7.05%) per annum.
+
+
+
+36 ANNUAL REPORT 2017 39
+----
+Notes To The Financial Statements
+ For The Year Ended June 30, 2017
+
+ 12. ISSUED, SUBSCRIBED AND PAID-UP-CAPITAL
+ June 30, June 30,
+ 2017 2016 Note 2017 2016
+ (No of Shares in 000) ------(Rs. in '000)------
+
+ 135,065 105,065 Ordinary shares of Rs.10/- each fully paid in cash 1,350,651 1,050,651
+
+ 3,670 3,670 Ordinary shares of Rs.10/- each, issued as fully
+ paid bonus shares 36,702 36,702
+ 138,735 108,735 1,387,353 1,087,353
+
+ 12.1 13,650,000 (2016: 13,650,000) shares are held by Related party
+
+ 12.2 During the year the Company has issued Shares to Director of the Company as per approval granted by
+ Securities and Exchange Commission of Pakistan.
+
+ 13. LONG TERM LOANS - secured
+
+ From banking companies and other financial institutions
+
+ Allied Bank Limited - I 13.1 71,429 71,429
+ Saudi Pak Agricultural and Investment Company - I 13.2 90,000 90,000
+ National Bank of Pakistan 13.3 62,500 62,500
+ NIB Bank ( formerly PICIC) 13.4 110,000 110,000
+ Pak Oman Investment Company Limited 13.5 45,324 82,500
+ Saudi Pak Agricultural and Investment Company - II 13.6 63,000 63,000
+ Summit Limited 13.7 700,000 700,000
+ 1,142,253 1,179,429
+
+ Less:- Current portion shown under current liabilities 13.8 1,142,253 1,179,429
+ - -
+
+
+ 13.1 The loan carries mark up at the base rate plus 2.5% per annum. Base rate has been defined
+ as average rate of ASK SIDE of the six months KIBOR. Base rate will be set at the last business
+ day before the installment date for the immediately preceding installment. Presently markup
+ on the finance works out to 14.51% ( 2016 : 14.51 %) per annum.
+
+ The loan was rescheduled during the year and is to be paid in seven equal monthly installments
+ commencing from June 29, 2008 and ending on December 31, 2008.
+
+ This loan is secured by way of parri passu charge over all present and future fixed assets
+ including land, building, plant and machinery of the Company.
+
+ 13.2 The loan carries mark up at the base rate plus 3.00% per annum. Base rate has been defined
+ as average ASK rate of the six months KIBOR. Base rate will be set on the last day of preceding
+ quarter. Presently markup on the finance works out to 15.01% (2016: 15.01%) per annum.
+
+
+38 ANNUAL REPORT 2017 41
+----
+Notes To The Financial Statements
+ For The Year Ended June 30, 2017
+
+ 17.1.1 The breakup of fair value of investments is:
+ June 30, 2017 June 30, 2016
+ ------ (Unaudited) ------
+ (Rs. in '000) (%) (Rs. in '000) (%)
+
+ Term Deposit Certificates 40,000 67 30,000 45
+ Money Market Fund 937 2 - -
+ Bank balance 18,334 31 35,990 55
+ Total 59,271 100 65,990 100
+
+ 17.1.2 Investments of provident fund have been made in accordance with the provisions of
+ section 227 of the Companies Ordinance, 1984 and the rules formulated for this purpose.
+
+ June 30, June 30,
+ 2017 2016
+ ------(Rs. in '000)------
+ 18. SHORT TERM FINANCES - SECURED
+
+ Under mark-up / profit arrangements 1,978,024 1,986,171
+
+ The facilities for short term finances under markup / profit arrangements available from various
+ banks amounted to Rs. 2,255 (2016: Rs.2,255) million.
+
+ The rate of markup / profit ranges from 8.74% to 20% (2016: 8.74% to 20.00%) per annum.
+
+ The facilities are secured by way of pari passu charge against hypothecation of the companys
+ stock in trade and book debts and are generally for a period of one year, renewable at the
+ end of the period.
+
+ Since the company is in litigation with banks confirmations from most of them have not been
+ received.
+
+ 19. CONTINGENCIES AND COMMITMENTS
+
+ Contingencies
+
+ 19.1 The company, in the past, received demand notices from the Customs Authorities claiming
+ short recovery of Rs. 344.587 million in aggregate on account of custom duties, sales
+ tax and income tax on royalty paid to Hyundai Motor Company (HMC) and Kia Motor
+ Corporation (KMC), taking the view that the royalty pertains to the imported CKD kits
+ as opposed to company view that the same is independent of the import of CKD kits and
+ relates to the local manufacturing of the motor vehicles.
+
+ During the year ended June 30, 2008, the Custom, Excise and Sales Tax Appellate
+ Tribunal has decided the case in company's favor resulting in reversal of demand to the
+ extent of Rs.257.487 million. Against the decision of Custom, Excise and Sales Tax
+ Appellate Tribunal, the Custom Authorities have filed an appeal before the High Court
+ of Sindh which is pending for hearing. It is expected that the decision will be in favour
+ of the Company. The company also expect a similar decision against the cases for the
+ balance amount of Rs.87.1 million, as the facts of the cases and questions of law involved
+ are identical.
+
+42 ANNUAL REPORT 2017 45
+----
+Notes To The Financial Statements
+ For The Year Ended June 30, 2017
+ 19.2 Sales tax Appeal against order in orignal no. 31/2004 dated 28-2-2004 in respect of
+ demand of Rs 3.2 million filed before commissioner Inland Revenue (Appeal I) Karachi
+ has been decided in favor of the company as per order passed as per STA/35/LTU/2013
+ dated 17-6-2013 by CIR (Appeals-I) Karachi. The Commissioner Inland Revenue, Zone
+ I, LTU, Karachi has filed appeal before the Appellate Tribunal Inland Revenue, Karachi
+ against the order No. STA-35/LTU/2013 dated 17-6-2013 and is pending for adjudication.
+ 19.3 Letter of guarantees issued by the banks amounting to Rs. 250.336 (2016: Rs. 250.336)
+ million.
+ 19.4 In respect of liabilities towards banks / financial institutions disclosed in note 13,17 and
+ 18 to the financial statements, the banks /financial institutions have filed suits in Honorable
+ High Court of Sindh at Karachi for recovery of their liabilities through attachment and
+ sale of Companys hypothecated / mortgaged properties. The aggregate suits amount
+ is Rs. 6.884 billion.
+ The management has disputed the claim and is strongly contesting the cases. The
+ management has filed counter claims alleging that the banks claims are highly exaggerated
+ as they have charged markup on markup and other levies higher than the rate of markup
+ agreed and other charges in violation of State Bank of Pakistan rules and all other
+ applicable laws of Pakistan. The management is hopeful that the decision will be in favor
+ of the company and the base less suits shall be rejected by the concerned courts. Since
+ all the cases are pending before Honorable Courts therefore the ultimate outcome cannot
+ be established at this stage.
+ Commitments
+ 19.5 Capital expenditure commitments outstanding amounts to Rs. Nil (2016: Nil ).
+ 19.6 Commitments in respect of letters of credit other than for capital expenditure amounts to
+ Rs. Nil (2016: Nil).
+ 20 OPERATING RESULTS
+ Manufacturing Trading Total
+ Note June 30, June 30, June 30, June 30, June 30, June 30,
+ 2017 2016 2017 2016 2017 2016
+ ------------------------------------------------( Rs. in '000 )---------------------------------------------------
+ Sales 959 22,203 96,812 1,624 97,771 23,827
+ Sales tax 139 3,226 13,095 260 13,234 3,486
+ Commission and discounts 20 540 - - 20 540
+ 159 3,766 13,095 260 13,254 4,026
+
+ Net sales 800 18,437 83,717 1,364 84,517 19,801
+
+ Cost of sales
+ Opening stock 3,742 17,931 57,359 28,869 61,101 46,800
+ Cost of goods manufactured 20.1 157,745 135,217 - - 157,745 135,217
+ Purchases - - 48,434 29,627 48,434 29,627
+ Closing stock (2,980) (3,742) (28,328) (57,359) (31,308) (61,101)
+ 158,507 149,406 77,465 1,137 235,972 150,543
+ Gross (loss) / profit (157,707) (130,969) 6,252 227 (151,455) (130,742)
+
+ Distribution expenses 21 182 36,543 19,081 2,703 19,263 39,244
+ Administration and general expenses 22 279 31,810 29,182 2,353 29,461 34,163
+ 461 68,353 48,263 5,056 48,724 73,407
+ Operating (Loss) (158,168) (199,322) (42,011) (4,829) (200,179) (204,149)
+
+
+46 ANNUAL REPORT 2017 43
+----
+Notes To The Financial Statements
+ For The Year Ended June 30, 2017
+ June 30, June 30,
+ 2017 2016
+ ------(Rs. in '000)------
+ 27. CASH AND CASH EQUIVALENTS
+
+ Cash and bank balances 123,680 138,609
+ Short term finances (1,978,024) (1,986,171)
+ (1,854,345) (1,847,562)
+
+ 28. REMUNERATION OF CHIEF EXECUTIVE, DIRECTORS AND EXECUTIVES
+ The aggregate amount charged in the accounts for the remuneration to the Chief Executive,
+ Director and Executives are as follows:
+ June 30, 2017 June 30, 2016
+ Chief Chief
+ Executive Director Executives Executive Director Executives
+ ------------------------------------ Rs. in '000' ------------------------------------
+ Managerial remuneration - 8,665 5,818 - 4,436 19,835
+ Bonus - -
+ House rent, utilities and other benefits - 2,915 1,433 - 2,219 6,793
+ Retirement benefits - 440 215 - 109 1,025
+ Medical - - - - - -
+ Leave passage / assistance - - - - - -
+ - 12,020 7,466 - 6,764 27,653
+
+ No. of persons 1 3 4 1 2 10
+
+ The remuneration paid to the three directors of the company, are executive directors.
+ The chief executive, directors and certain executives of the company are provided free use of company maintained cars.
+
+ 29. TRANSACTIONS WITH ASSOCIATED UNDERTAKINGS / RELATED PARTIES
+ The related parties and associate undertakings comprise associated companies, staff retirement
+ funds, directors and key management personnel. Transactions with related parties and associated
+ undertakings, other than remuneration and benefits to key management personnel disclosed
+ in the respective notes, are as follows:
+ June 30, June 30,
+ 2017 2016
+ ------(Rs. in '000)------
+ Sales 96,768 42
+ Markup charged for the period on short term
+ loans to associated undertakings 11,034 25,813
+ Amount received against markup on short term
+ loans to associated undertakings 11,837 5,000
+ Loan received / transferred to Advance
+ Against Share Capital from Director - (36,198)
+ Loan recovered / settled from associated undertaking - 584,105
+ Loan from Director 116,067 -
+ Advance Against Share Capital - 263,802
+ Share Against Loan Settlement - 524,446
+ Provident Fund 1,154 1,497
+ Transactions with associated undertakings and related parties are undertaken on an arm's
+ length basis.
+50 ANNUAL REPORT 2017
+----
+Notes To The Financial Statements
+For The Year Ended June 30, 2017
+
+30. PLANT CAPACITY AND PRODUCTION
+
+ Capacity of the plant on single shift basis is 10,000 (2016:10,000) units. Production during
+ the year from the facility is Nil (2016: Nil) units. The production for the year remained suspended
+ due to freezing of working capital limits by banks.
+31. FINANCIAL INSTRUMENTS BY CATEGORY
+ As at June 30, 2017
+ Derivatives
+ Loans and used for Total
+ receivables hedging
+ ----------------------- Rs. in '000' -----------------------
+ Assets
+ Trade debts 46,840 - 46,840
+ Other receivables 748,851 - 748,851
+ Cash and bank balance 123,680 - 123,680
+ 919,371 - 919,371
+
+ As at June 30, 2017
+ Liabilities at fair Financial
+ value through liabilities at Total
+ profit or loss amortized cost
+ ----------------------- Rs. in '000' -----------------------
+ Liabilities
+ Trade and other payables - 2,304,232 2,304,232
+ - 2,304,232 2,304,232
+
+ As at June 30, 2016
+ Derivatives
+ Loans and used for Total
+ receivables hedging
+ ----------------------- Rs. in '000' -----------------------
+ Assets
+ Deposits 36,000 - 36,000
+ Trade debts 22,859 - 22,859
+ Other receivables 749,653 - 749,653
+ Cash and bank balance 138,609 - 138,609
+ 947,121 - 947,121
+
+ As at June 30, 2016
+ Liabilities at fair Financial
+ value through liabilities at Total
+ profit or loss amortized cost
+ ----------------------- Rs. in '000' -----------------------
+ Liabilities
+ Trade and other payables - 2,289,762 2,289,762
+ - 2,289,762 2,289,762
+
+ ANNUAL REPORT 2017 51
+----
+Notes To The Financial Statements
+ For The Year Ended June 30, 2017
+
+ Interest / Markup bearing Non-Interest / Markup bearing Total
+ Interest/ Maturity upto Maturity after Maturity upto Maturity after June 30,
+ mark-up rate one year one year Sub-total one year one year Sub-total 2017
+ % -------------------------------------------------------(Rupees in 000)-------------------------------------------------------
+ ON-BALANCE SHEET FINANCIAL INSTRUMENTS
+
+ June 30, 2017
+ FINANCIAL ASSETS
+ Trade debts - - - 46,840 - 46,840 46,840
+ Loans to associated undertakings 7.11% 154,879 - 154,879 - - - 154,879
+ Advances, deposits and other receivables - - - 772,385 - 772,385 772,385
+ Investment 804,131 - 804,131 804,131
+ Cash and bank balances - - - 123,680 - 123,680 123,680
+ 154,879 - 154,879 1,747,036 - 1,747,036 1,901,915
+
+ FINANCIAL LIABILITIES
+ Long term loans 14.51-16.01 1,142,253 - 1,142,253 - - - 1,142,253
+ Long term deposits - - - - 16,700 16,700 16,700
+ Trade and other payables - - - 2,304,232 - 2,304,232 2,304,232
+ Short term finances 8.74-20.00 1,978,024 - 1,978,024 - - - 1,978,024
+ 3,120,277 - 3,120,277 2,304,232 16,700 2,320,932 5,441,209
+
+ OFF-BALANCE SHEET FINANCIAL INSTRUMENTS
+ Commitment in respect of letters of credit - - - - - - -
+ Outstanding bank guarantee - - - 233,336 17,000 250,336 250,336
+ - - - 233,336 17,000 250,336 250,336
+
+ Interest / Markup bearing Non-Interest / Markup bearing Total
+ Interest/ Maturity upto Maturity after Maturity upto Maturity after June 30,
+ mark-up rate one year one year Sub-total one year one year Sub-total 2016
+ % -------------------------------------------------------(Rupees in 000)-------------------------------------------------------
+ ON-BALANCE SHEET FINANCIAL INSTRUMENTS
+
+ June 30, 2016
+ FINANCIAL ASSETS
+ Trade debts - - - 22,859 - 22,859 22,859
+ Loans to associated undertakings 7.05 154,879 - 154,879 - - - 154,879
+ Advances, deposits and other receivables - - - 778,248 - 778,248 778,248
+ Investment 946,636 946,636 946,636
+ Cash and bank balances - - - 138,609 - 138,609 138,609
+ 154,879 - 154,879 1,886,352 - 1,886,352 2,041,231
+
+ FINANCIAL LIABILITIES
+ Long term loans 14.51-16.01 1,179,429 - 1,179,429 - - - 1,179,429
+ Long term deposits - - - - 16,700 16,700 16,700
+ Trade and other payables - - - 2,289,762 - 2,289,762 2,289,762
+ Short term finances 8.74-20.00 1,986,171 - 1,986,171 - - - 1,986,171
+ 3,165,600 - 3,165,600 2,289,762 16,700 2,306,462 5,472,062
+
+ OFF-BALANCE SHEET FINANCIAL INSTRUMENTS
+ Commitment in respect of letters of credit - - - - - - -
+ Outstanding bank guarantee - - - 233,336 17,000 250,336 250,336
+ - - - 233,336 17,000 250,336 250,336
+
+
+50 ANNUAL REPORT 2017 53
+----
+Pattern of Shareholding under Regulation 37(xx)(i) of the Code of Corporate Governance
+as at June 30, 2017
+
+
+ Number of Number of Shares % of
+ Sr # Categories of Shareholders
+ Shareholders held Shareholding
+
+ 1. Associated Companies 1 13,650,000 9.84%
+ 2. NIT and ICP 0.00%
+ 3. Directors, CEO, their Spouses & Minor Children 9 63,879,268 46.04%
+ 4. Executives 0.00%
+ 5. Public Sector Companies & Corporations 83 8,072,672 5.82%
+ 6. Banks, Development Finance lnstitutions, Non-Banking Finance
+ Companies, Insurance Companies, Modarbas & Mutual Funds 11 650,680 0.47%
+ 7. Individuals 6,412 52,482,622 37.83%
+ TOTAL 6,516 138,735,242 100.00%
+
+ DETAILS OF CATEGORIES OF SHAREHOLDERS
+
+
+ Number of Number of Shares % of
+ Sr # Names
+ Shareholders held Shareholding
+
+1. Associated Companies
+1.1 Dewan Sugar Mills Limited 1 13,650,000 9.84%
+ 1 13,650,000 9.84%
+
+ 2. NIT and ICP - - -
+
+ 3. Directors, CEO, their Spouses & Minor Children
+ Directors and CEO
+3.1 Dewan Muhammad Yousuf Farooqui 2 63,403,768 45.70%
+3.2 Mr. Haroon Iqbal 1 500 0.00%
+3.3 Mr. Aziz ul Haq 1 500 0.00%
+3.4 Mr. Waseem-ul-Haque Ansari 1 500 0.00%
+3.5 Mr. Syed Muhammad Anwar 1 500 0.00%
+3.6 Mr. Muhammad Naeemuddin Malik 1 500 0.00%
+3.7 Mr. Muhammad Saleem Baig 1 500 0.00%
+ 8 63,406,768 45.70%
+ Spouses of Directors and CEO
+3.8 Mrs. Hina Yousuf 1 472,500 0.34%
+ 1 472,500 0.34%
+ Minor Children of Directors and CEO - - -
+
+ SHAREHOLDERS HOLDING 5% OR MORE OF THE VOTING SHARES/ INTERESTS IN THE COMPANY
+
+ Number of Number of Shares % of
+ Sr # Names
+ Shareholders held Shareholding
+
+
+ 1 Dewan Muhammad Yousuf Farooqui 2 63,403,768 45.70%
+ 2 Dewan Sugar Mills Limited 1 13,650,000 9.84%
+
+ DETAILS OF TRADING IN THE SHARES OF THE COMPANY BY DIRECTORS, CEO, CFO, COMPANY SECRETARY,
+ THEIR SPOUSES AND MINOR CHILDREN
+
+
+ During the year under review, none of the CEO, CFO, Directors, Company Secretary, their spouses
+ and minor children have traded in the shares of the Company.
+
+
+
+
+ ANNUAL REPORT 2017 55
+----
+Form 34
+ THE COMPANIES ORDINANCE, 1984
+ (Section 236(1) and 464)
+ PATTERN OF SHAREHOLDING
+ 1. Incorporation Number 0039756
+
+ 2. Name of the Company DEWAN FAROOQUE MOTORS LIMITED
+
+ 3. Pattern of holding of the shares
+ held by the Shareholders as at 3 0 . 0 6 . 2 0 17
+ Number of Total Shares
+ 4. Shareholders Shareholdings held
+ 454 1 - 100 Shares 13,978
+ 1047 101 - 500 Shares 481,545
+ 1545 501 - 1,000 Shares 1,312,472
+ 2132 1,001 - 5,000 Shares 6,088,259
+ 595 5,001 - 10,000 Shares 4,806,025
+ 330 10,001 - 20,000 Shares 4,963,277
+ 138 20,001 - 30,000 Shares 3,496,076
+ 47 30,001 - 40,000 Shares 1,684,500
+ 64 40,001 - 50,000 Shares 3,050,799
+ 20 50,001 - 60,000 Shares 1,118,900
+ 11 60,001 - 70,000 Shares 730,000
+ 18 70,001 - 80,000 Shares 1,387,500
+ 12 80,001 - 90,000 Shares 1,034,500
+ 18 90,001 - 100,000 Shares 1,786,792
+ 9 100,001 - 120,000 Shares 983,606
+ 12 120,001 - 140,000 Shares 1,560,590
+ 16 140,001 - 160,000 Shares 2,430,550
+ 2 160,001 - 180,000 Shares 343,500
+ 5 180,001 - 200,000 Shares 969,007
+ 5 200,001 - 220,000 Shares 1,030,000
+ 2 220,001 - 240,000 Shares 459,000
+ 4 240,001 - 260,000 Shares 1,011,182
+ 1 260,001 - 280,000 Shares 269,500
+ 4 280,001 - 300,000 Shares 1,174,000
+ 1 300,001 - 320,000 Shares 302,000
+ 2 320,001 - 340,000 Shares 661,500
+ 1 340,001 - 450,000 Shares 445,000
+ 3 450,001 - 500,000 Shares 1,417,500
+ 2 500,001 - 550,000 Shares 1,035,500
+ 1 550,001 - 650,000 Shares 602,500
+ 1 650,001 - 700,000 Shares 700,000
+ 1 700,001 - 750,000 Shares 704,234
+ 2 750,001 - 800,000 Shares 1,590,000
+ 1 800,001 - 850,000 Shares 841,000
+ 1 850,001 - 950,000 Shares 940,000
+ 1 950,001 - 1,100,000 Shares 1,100,000
+ 1 1,100,001 - 1,300,000 Shares 1,228,500
+ 1 1,300,001 - 1,400,000 Shares 1,365,000
+ 1 1,400,001 - 2,000,000 Shares 1,800,000
+ 1 2,000,001 - 2,500,000 Shares 2,257,500
+ 1 2,500,001 - 3,000,000 Shares 2,505,682
+ 1 3,000,001 - 14,000,000 Shares 13,650,000
+ 1 14,000,001 - 25,000,000 Shares 24,341,393
+ 1 25,000,001 - 40,000,000 Shares 39,062,375
+ 6,516 TOTAL 138,735,242
+
+
+
+
+56 ANNUAL REPORT 2017
+----
+Form 34
+THE COMPANIES ORDINANCE, 1984
+(Section 236(1) and 464)
+PATTERN OF SHAREHOLDING
+
+
+
+5. Categories of Shareholders Shares held Percentage
+
+5.1 Directors, Chief Executive Officer, their spouses and minor children 63,879,268 46.04%
+5.2 Associated Companies, undertakings and related parties 13,650,000 9.84%
+5.3 NIT and ICP - 0.00%
+5.4 Banks, Development Financial Institutions, Non-Banking Finance Companies 643,050 0.46%
+5.5 Insurance Companies - 0.00%
+5.6 Modarabas and Mutual Funds 7,630 0.01%
+5.7 Shareholders holding 5% 77,053,768 55.54%
+5.8 General Public
+ a. Local 52,473,472 37.82%
+ b. Foreign 9,150 0.01%
+5.9 Others (Joint Stock Companies, Brokrage Houses, Employees Funds & Trustees) 8,072,672 5.82%
+ 215,789,010 156%
+
+
+
+
+ ANNUAL REPORT 2017 57

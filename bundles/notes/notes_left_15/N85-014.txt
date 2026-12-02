@@ -1,0 +1,878 @@
+Label: N85-014
+Company: JVDC
+Report year (YEAR): 2019
+
+Content
+03 Company Information
+06 Vision and Mission
+07 Core Values and Code of Conduct
+09 Board of Directors
+17 Notice of 57th Annual General Meeting
+21 Chairman’s Review Report
+23 Director’s Report
+31 Performance Review Report
+35 Independent Auditor’s Review Report on the Statement of Compliance
+ contained in Code of Corporate Governance
+36 Statement of Compliance with Listed Companies
+ (Code of Corporate Governance Regulations, 2017)
+38 Independent Auditor’s Report to the Members
+43 Statement of Financial Position
+44 Statement of Profit or Loss
+45 Statement of Comprehensive Income
+46 Statement of Changes in Equity
+47 Statement of Cash Flow
+48 Notes to the Financial Statements
+85 Pattern of Shareholding
+87 Electronic Credit Mandate (Mandatory)
+ Form of Proxy
+ Director Report (Urdu)
+----
+Statement of Financial Position
+As At June 30, 2019
+
+
+ 2019 2018
+ Note --------Rupees in '000--------
+
+ASSETS
+
+NON-CURRENT ASSETS
+Property, plant and equipment 6 5,343,609 1,835,507
+Investment properties 7 55,000 -
+Long-term deposits 8 8,268 7,575
+Deferred tax assets - net 9 17,991 31,704
+ 5,424,868 1,874,786
+
+CURRENT ASSETS
+Development properties 10 18,036,047 16,703,021
+Trade debts 11 789,495 1,469,913
+Loans and advances 12 954,336 668,383
+Trade deposits, prepayments and other receivables 13 21,577 17,957
+Cash and bank balances 14 56,751 106,428
+ 19,858,206 18,965,702
+TOTAL ASSETS 25,283,074 20,840,488
+
+EQUITY AND LIABILITIES
+
+SHARE CAPITAL AND RESERVES
+Share capital
+Authorised
+390,000,000 (2018: 290,000,000) ordinary
+ shares of Rs.10/- each 3,900,000 2,900,000
+
+Issued, subscribed and paid-up capital 15 2,885,304 2,671,254
+Capital reserves 16 3,393,056 3,392,570
+Revenue reserves 16 2,330,440 1,968,800
+Revaluation surplus on free-hold land 17 8,675,613 5,802,648
+ 17,284,413 13,835,272
+
+NON-CURRENT LIABILITIES
+Long-term financing 18 3,563,112 866,250
+Deferred liability - gratuity 19 33,804 24,191
+ 3,596,916 890,441
+
+CURRENT LIABILITIES
+Trade and other payables 20 521,337 2,109,979
+Preference shares 21 510 1,320
+Accrued mark-up 22 171,565 67,172
+Contract liabilities 23 1,840,634 1,170,612
+Short-term borrowings 24 1,485,603 2,365,856
+Current maturity of non-current liabilities 345,417 381,987
+Taxation - net 32,564 13,630
+Unpaid preference dividend 60 157
+Unclaimed dividend 4,055 4,062
+ 4,401,745 6,114,775
+
+CONTINGENCIES AND COMMITMENTS 25
+
+TOTAL EQUITY AND LIABILITIES 25,283,074 20,840,488
+
+The annexed notes from 1 to 40 form an integral part of these financial statements.
+
+
+
+
+ Chief Executive Chief Financial Officer Director
+
+
+ 43 Javedan Corporation Limited
+----
+Notes To The Financial Statements 
+For The Year Ended June 30, 2019
+
+10.1
+ The land under development properties having an area of 351.96 acre has been mortgaged/pledeged with various financial
+ institutions against financing facilities obtained (note 18).
+ 
+ 2019 2018
+ Note ----(Rupees in ‘000)----
+
+11 TRADE DEBTS
+
+ Secured, considered good
+
+ Receivable against sales of plots and bungalows 11.3 543,482 1,217,772
+ Receivable against development charges incurred:
+ - billed 11.1 138,002 123,623
+ - un-billed 11.2 108,011 128,518
+ 246,013 252,141
+
+ 789,495 1,469,913
+
+11.1 Represents development cost billed to customers as per the terms of their sale agreement. 
+
+11.2 Represents development cost incurred but not billed to customers as of reporting date, however the same will be billed to
+ the respective customers in accordance with the terms of the sale contract.
+ 
+11.3 As of June 30, 2019 and 2018, the ageing analysis of unimpaired trade debts are as follows:
+
+ Past due but not impaired
+ Neither
+ past due > 30 days
+ nor upto 120 > 121 days 180 days and
+ Total impaired days upto 180 days above
+ ---------------------------- (Rupees) ------------------------------
+Receivable against sales of plots and
+bungalows:
+ Related parties
+ - Abdul Qadir 2,233 2,233 - - -
+ - Arif Habib Limited 495 - - - 495
+ 2,728 2,233 - - 495
+ Other than related parties 540,754 - 157,887 229,743 153,124
+ 543,482 2,233 157,887 229,743 153,619
+Receivable against development
+charges incurred:
+
+ Related parties
+ Billed
+ - Nida Ahsan 129 129 - - -
+ - Arif Habib Limited 833 833 - - -
+ - Abdul Ghani 7,935 7,935 - - -
+ - Nooriabad Spinning Mills (Pvt) Ltd 349 349 - - -
+
+ Unbilled
+ - Arif Habib 13,185 13,185 - - -
+ - Haji Abdul Ghani 2,173 2,173 - - -
+ 24,603 24,603 - - -
+
+ Other than related parties - billed
+ and unbilled 221,409 83,407 138,002 - -
+ 246,013 108,011 138,002 - -
+
+ 2019 789,495 110,244 295,889 229,743 153,619
+
+
+ 63 Javedan Corporation Limited
+----
+Notes To The Financial Statements 
+For The Year Ended June 30, 2019
+
+
+
+ Past due but not impaired
+ Neither
+ past due > 30 days
+ nor upto 120 > 121 days 180 days and
+ Total impaired days upto 180 days above
+ ---------------------------- (Rupees) ------------------------------
+ Receivable against sales of plots and
+ bungalows:
+
+ Related parties 424,021 424,021 - - -
+ - Abdul Ghani 180,950 180,950 - - -
+ - Nida Ahsan 1,696 1,696 - - -
+ - Arif Habib Limited 606,667 606,667 - - -
+ 611,105 - 535,729 75,376 -
+ Other than related parties 1,217,772 606,667 535,729 75,376 -
+
+ Receivable against development
+ charges incurred:
+
+ Related parties
+ Billed
+ - Arif Habib 1,070 1,070 - - -
+ - Nida Ahsan 72 72 - - -
+ - Arif Habib Limited 655 655 - - -
+ - Abdul Ghani 8,890 8,890 - - -
+ - Nooriabad Spinning Mills (Pvt) Ltd 350 350 - - -
+
+ Unbilled
+ - Arif Habib 8,367 8,367 - - -
+ - Haji Abdul Ghani 49,772 49,772 - - -
+ 69,176 69,176 - - -
+ Other than related parties - billed
+ and unbilled 182,965 61,489 121,476 - -
+ 252,141 130,665 121,476 - -
+
+ 2018 1,469,913 737,332 657,205 75,376 -
+
+
+11.4 The maximum amount outstanding at any time during the year calculated by reference to month end balances are as 
+ follows: 
+ 2019 2018
+ ----(Rupees in ‘000)----
+
+ Haji Abdul Ghani 10,108 482,683
+ Nida Ahsan 129 181,022
+ Arif Habib 13,185 9,437
+ Arif Habib Limited 833 2,351
+ Nooriabad Spinning Mills (Pvt.) Ltd 349 349
+
+
+
+
+ Annual Report 2019 64
+----
+Notes To The Financial Statements 
+For The Year Ended June 30, 2019
+
+ 2019 2018
+ Note ----(Rupees in ‘000)----
+
+12 LOANS AND ADVANCES - Considered good
+
+ Loans - Secured
+ Executives 12.2 6,548 2,716
+ Employees 4,866 1,832
+ 12.1 11,414 4,548
+ Advances - Unsecured
+ Suppliers 76,022 86,150
+ Contractors 100,626 99,597
+ Employees for expenses 6,274 9,873
+ Purchase of land 12.3 760,000 468,215
+ 942,922 663,835
+ 954,336 668,383
+
+12.1 Represents interest free loans given to employees for the purchase of vehicles in accordance with the terms of the
+ employment. These loans are repayable over the period of months and are secured against staff gratuity fund.
+ 
+ 2019 2018
+12.2 The movement in loans to executives are as follows: Note ----(Rupees in ‘000)----
+
+ Balance as of 01 July 2,716 928
+ Loans obtained during the year 12,481 6,550
+ Adjusted during the year (8,649) (4,762)
+ Balances as of 30 June 6,548 2,716
+
+12.3 Represents advances (as partial payments) given for purchase of various land under the terms of agreement agreed
+ between parties.
+
+ 2019 2018
+13 TRADE DEPOSITS, PREPAYMENTS AND OTHER RECEIVABLES ----(Rupees in ‘000)----
+ Trade deposits - Unsecured
+ Considered good
+ - Security deposit with Sindh Building Control Authority 3,345 3,345
+ - Others 12,390 421
+ 15,735 3,766
+ Considered doubtful
+ - Guarantee margin 225 225
+ - Contractors 2,679 2,679
+ 2,904 2,904
+ Allowances for expected credit losses (2,904) (2,904)
+ 15,735 3,766
+ Prepayments
+ Rent 1,655 924
+ Insurance 294 828
+ Others 2,593 1,620
+ 4,542 3,372
+ Other receivables - Unsecured
+ Sales tax refundable - considered doubtful 4,703 4,703
+ Excise duty refundable - considered good 574 574
+ Others - considered good 726 10,245
+ 6,003 15,522
+ Allowances for expected credit losses (4,703) (4,703)
+ 21,577 17,957
+
+13.1 Included herein Rs. 12.3 million deposited with Honorable High Court of Sindh in respect of labor case pending adjudication.
+ 
+13.2 Included herein receivables from the following related parties in respect of sponsorship fee: 
+ 
+
+
+
+
+ 65 Javedan Corporation Limited
+----
+Notes To The Financial Statements 
+For The Year Ended June 30, 2019
+
+ 2019 2018
+ ----(Rupees in ‘000)----
+ - Fatima Fertilizer Company Limited
+ - Power Cement Limited - 7,000
+ - Aisha Steel Mills Limited - 1,500
+ - International Builders and Developers (Private) Limited - 1,000
+ - Arif Habib Limited 34 34
+ - 104
+ 34 9,638
+
+13.3 These are neither past due nor impaired and are outstanding for less than 30 days, except for amount receivable from
+ International Builders and Developers (Private) Limited of Rs. 0.034 million which are past due but not impaired and
+ outstanding for more than a year. 
+ 
+13.4 The maximum amount outstanding from related parties at any time during the year calculated by reference to month end
+ balances are as follows:
+ 
+ 2019 2018
+ Note ----(Rupees in ‘000)----
+
+ - Fatima Fertilizer Company Limited
+ - Power Cement Limited - 7,000
+ - Aisha Steel Mills Limited - 1,500
+ - International Builders and Developers (Private) Limited - 1,000
+ - Arif Habib Limited 34 34
+ - 104
+ 34 9,638
+14 CASH AND BANK BALANCES
+
+
+ Cash in hand 6,929 7,077
+ Cheques in hand 19,198 82,353
+ Cash at banks in:
+ - current accounts 3,945 3,311
+ - deposit accounts 14.1 26,679 13,687
+ 30,624 16,998
+ 56,751 106,428
+
+14.1 These carry markup at the rate ranging between 7% to 10% per annum (2018: 5.5% to 7% per annum).
+
+15 ISSUED, SUBSCRIBED AND PAID-UP CAPITAL
+
+ 2019 2018 2019 2018
+ ------- Number of Shares ------- ------- Number of Shares -------
+ Ordinary shares of Rs.10 each
+ 8,600,000 8,600,000 Issued for cash 86,000 86,000
+
+ 47,200,000 47,200,000 Issued under the financial restructuring
+ arrangement 472,000 472,000
+
+
+ Bonus shares issued:
+ 200,000 200,000 Opening 2,000 2,000
+ 21,372,605 - Issued during the year 213,726 -
+ 21,572,605 200,000 Closing 215,726 2,000
+
+ (54,268,643) (54,268,643) Shares cancelled due to merger (542,686) (542,686)
+
+ 27,332,729 27,332,729 Shares issued in lieu of merger 273,327 273,327
+
+ Right shares issued:
+ 176,432,216 87,390,414 Opening 1,764,322 873,904
+ - 89,041,802 Issued during the year - 890,418
+ 176,432,216 176,432,216 Closing 1,764,322 1,764,322
+
+ 61,661,453 61,629,104 Shares issued on conversion 616,615 616,291
+ from preference shares
+ 288,530,360 267,125,406 2,885,304 2,671,254
+
+
+
+
+ Annual Report 2019 66
+----
+Notes To The Financial Statements 
+For The Year Ended June 30, 2019
+
+15.1 The holding of related parties / major shareholders of the Company holding ordinary shares as at June 30, 2019 are as
+ follows:
+
+ 2019 2018 2019 2018
+ --------% holding-------- ----(Rupees in ‘000)----
+
+ Haji Abdul Ghani 14% 14% 415,736 368,276
+ Arif Habib Corporation Limited 7% 9% 202,694 249,350
+ Arif Habib Equity (Private) Limited 29% 29% 827,600 766,297
+ 1,446,030 1,383,923
+
+15.2 The ordinary share holders are entitled to receive all distributions including dividends and other entitlements in the form of
+ bonus and right shares, as and when declared by the Company. All shares carry one vote per share without restriction.
+
+15.3 Movement in shares issued on conversion of preference share capital is 2019 2018
+ as below: Note ----Number of Shares----
+
+ Opening 61,629,104 40,596,528
+ Shares issued on conversion of preference shares during the year 32,349 21,032,576
+ Closing 61,661,453 61,629,104
+
+ 2019 2018
+16 RESERVES Note ----(Rupees in ‘000)----
+
+ Capital reserves
+ Tax holiday reserve 16.1 11,966 11,966
+ Share premium 16.2 3,381,090 3,380,604
+ 3,393,056 3,392,570
+ Revenue reserve
+ General reserves 16.3 63,500 63,500
+ Un-appropriated profit 2,266,940 1,905,300
+ 2,330,440 1,968,800
+ 5,723,496 5,361,370
+ 
+16.1 This reserve was created under Section 15BB of the repealed Income Tax Act, 1922. Under the aforesaid section, the
+ Company was required to set aside a fixed percentage of the tax exempted, due to tax holidays, as a reserve not distributable
+ to the shareholders. 
+
+16.2 This reserve can only be utilised by the Company for the purpose specified in Section 81 of the Companies Act, 2017.
+ 
+16.3 Represents reserve created out of profit up to the period 1994-1995 for future contingencies and dividends.
+
+ 2019 2018
+17 REVALUATION SURPLUS ON FREE-HOLD LAND Note ----(Rupees in ‘000)----
+
+ Balance as at July 01
+ Development properties 4,734,306 5,080,286
+ Property, plant and equipment 1,068,342 1,068,342
+ 5,802,648 6,148,628
+ Surplus arising on revaluation of free-hold land during the year 3,057,091 -
+ Transfer to unappropriated profit on sale of development
+ properties during the year (184,126) (345,980)
+ Balance as at June 30 8,675,613 5,802,648
+
+ Represented by:
+ Development properties 4,470,037 4,734,306
+ Property, plant and equipment 6.1.1 4,205,576 1,068,342
+ 8,675,613 5,802,648
+
+
+
+
+ 67 Javedan Corporation Limited
+----
+Notes To The Financial Statements 
+For The Year Ended June 30, 2019
+
+
+ 2019 2018
+ Note ----(Rupees in ‘000)----
+20 TRADE AND OTHER PAYABLES
+
+ Creditors 20.1 88,873 66,236
+ Accrued liabilities 66,654 103,326
+ Retention money 100,097 79,770
+ Withholding tax payable 8,047 15,662
+ Other payables:
+ - on cancellation of plots 7,881 8,812
+ - on repurchase of land 20.2 249,785 1,836,173
+ 521,337 2,109,979
+
+20.1 Included herein amount payable to the following related parties:
+
+ Safemix Concrete Limited 3,274 1,753
+ Power Cement Limited 8,288 27,799
+ Arif Habib Dolmen REIT Management Limited 2,977 2,977
+ 14,539 32,529
+ 
+20.2 Included herein Rs. 249.78 million and Rs. Nil (2018: Rs.1,556 million and Rs. 161.995 million) against the repurchase of
+ commercial land payable to Arif Habib Equity (Private) Limited and Haji Abdul Ghani respectively, (related parties). 
+ 
+21 PREFERENCE SHARES 
+ 
+21.1 Issued, subscribed and paid-up preference shares 
+ 
+ 2019 2018 2019 2018
+ ------- Number of Shares ------- --------Rupees in '000--------
+
+ 45,150,200 45,150,200 12% Redeemable, cumulative and convertible
+ preference shares of Rs.10 each 451,502 451,502
+ (45,099,200) (45,018,200) Shares cancelled on conversion into
+ ordinary shares (450,992) (450,182)
+ 51,000 132,000 510 1,320
+
+21.2 The preference shares are convertible into ordinary shares at conversion price of 80% of the weighted average of closing
+ price of the ordinary share (adjusted for any bonus or right shares announced by the Company subsequent to the issue)
+ quoted in the daily quotation of Pakistan Stock Exchange Limited during the three months immediately prior to the relevant
+ conversion date in a ratio to be determined by dividing the aggregate face value of the preference shares plus any
+ accumulated dividends and/or accrued dividend by the conversion price. 
+ 
+ - The shares were issued under the provision of Section 86 of the repealed Companies Ordinance, 1984 (the repealed
+ Ordinance) read with Section 90 of the repealed Ordinance and the Companies Share Capital (Variation in Rights and
+ Privileges) Rules, 2000. 
+ 
+ - The financial capital of the Company and the issue of the shares were duly approved by the shareholders of the
+ Company at the Extraordinary General Meeting held on May 07, 2011 and return of allotment of shares was filed under
+ Section 73(1) of the repealed Ordinance. 
+ 
+ - Dividend on the shares is appropriation of profit both under the repealed ordinance (now Act) and the tax laws. 
+ 
+ - The preference shareholders have the right to convert these shares into ordinary shares. 
+ 
+21.3 During the year, 81,000 (2018: 45,018,200) preference shares were converted into 32,349 (2018: 21,032,576) ordinary
+ shares at conversion price of 80% of the weighted average closing price of the ordinary shares quoted in the daily quotation
+ of Pakistan Stock Exchange Limited during the three months immediately prior to the relevant conversion date in a ratio of
+ aggregate face value of the preference shares plus accumulated dividends thereon to conversion price. 
+ 
+
+
+
+
+ 71 Javedan Corporation Limited
+----
+Notes To The Financial Statements 
+For The Year Ended June 30, 2019
+
+ 2019 2018
+ Note ----(Rupees in ‘000)----
+22 ACCRUED MARK-UP
+
+ Accrued markup on :
+ Long-term financing 109,807 17,438
+ Short-term borrowings 22.1 61,758 49,734
+ 171,565 67,172
+
+22.1 This includes markup payable to Arif Habib Corporation Limited - a related party amounting to Rs. 38.79 million (2018: Rs.
+ 28.967 million).
+
+ 2019 2018
+ Note ----(Rupees in ‘000)----
+23 CONTRACT LIABILITIES
+
+ Advance from customers 23.1 1,256,407 676,176
+ Liability against performance obligation 23.2 584,227 494,436
+ 1,840,634 1,170,612
+23.1 Advance from customers
+
+ Advance against:
+ - plots and bungalows 23.1.1 488,187 598,934
+ - flat sites and commercial 23.1.1 768,220 -
+ - development charges incurred - 77,242
+ 1,256,407 676,176
+
+23.1.1 Represents advance received in respect of plots, bungalows and appartments, as per respective payment plans on which
+ sales have not been recognized, since such transactions do not meet the recognition criteria. Included herein advance
+ received from the following related parties:
+
+ 2019 2018
+ Note ----(Rupees in ‘000)----
+
+ Arif Habib Equity (Pvt) Limited 360,100 -
+ Haji Abdul Ghani 199,892 -
+ Nida Ahsan - 33,330
+ Arif Habib - 8,038
+ Arif Habib Limited - 53,880
+ 559,992 95,248
+ 
+23.2 Liability against performance obligation 
+ 
+ Represents portion of development charges received from customers against which the Company is obliged to incur
+ development charges in future.
+
+ 2019 2018
+ Note ----(Rupees in ‘000)----
+
+24 SHORT-TERM BORROWINGS
+
+ From related parties - unsecured
+ Arif Habib Corporation Limited 24.1 10,067 1,468,000
+
+ Other than related parties
+ Musharakah arrangement 24.2 300,000 300,000
+ Running finance under mark-up arrangements 24.3 1,175,536 597,856
+ 1,475,536 897,856
+
+ 1,485,603 2,365,856
+ 
+
+ Annual Report 2019 72
+----
+Notes To The Financial Statements 
+For The Year Ended June 30, 2019
+
+ e) The Company has filed constitutional petition before the Honorable High Court of Sindh (SHC) vide Constitutional
+ Petition No. 2564 of 2014 dated May 15, 2014 challenging vires of Workers Welfare Ordinance, 1971. SHC has admitted
+ constitutional petition for regular hearing and issued interim stayorder from recovery of Workers’ Welfare Fund (WWF)
+ impugned demand by Federal Board of Revenue for the tax year 2013. The management, based on the opinion of the
+ tax advisor, is expecting favourable outcome on the said matter. Accordingly, no liability for WWF since 2014 to 2019
+ has been accounted for in these financial statements having an aggregate impact of Rs.111.686 million. 
+ 
+ f) The Company has filed a constitutional petition D-4971 of 2017 dated July 28, 2017 in Honorable High Court of
+ Sindh (SHC) against imposition of tax on undistributed profits under Section 5A of Income Tax Ordinance, 2001. The
+ management is confident of the favourable outcome of this petition, as stay has been granted on similar petitions filed
+ by other companies. Although, the Company has complied with the requirements related to distribution of profits for the
+ years but the petition in this regarding is still pending before SHC. 
+
+ g) Through Finance Act 2015, super tax on listed companies having income equal to or exceeding Rs. 500 million was
+ introduced at the rate of 3%. Being aggrieved, the Company had filed a case before Honourable High Court of Sindh
+ (SHC) and obtained stay order for not taking any coercieve action against the Company. Accordingly, no provision of
+ super tax relating to the years 2017 to 2019 for an aggregate amount of Rs. 88.53 million has been recorded in these
+ financial statements. 
+ 
+ Legal and other contingencies 
+ 
+ h) As at June 30, 2019, several cases were filed against the Company before various court of laws relating to title /
+ possession / encroachment of land, claims, settlements of dues, etc, the amount of which cannot be determined. The
+ management, based on the opinion of the legal counsel expects that the outcome of all these cases will be in favour of
+ the Company, as they have a reasonable defense in the cases filed. Accordingly, no provision has been made in these
+ financial statements. 
+ 
+25.1.2 Former business 
+ 
+ As at June 30, 2019, there are several cases aggregating to Rs. 580.55 million which were filed on former Javedan Cement
+ Limited (now Javedan Corporation Limited) relating to their former business (i.e. cement business operation) before various
+ court of laws, which majorly pertains to the gross annual rental value, trade license fee, excise duty, title / possession /
+ encroachment of leasehold land for mining purpose allotted to the Company, etc., which are still pending for decision at
+ various forum. The management, based on the opinion of the legal counsels, expects that the outcome of all these cases
+ will be in favour of the Company, as they have a reasonable defense in the cases filed. Accordingly, no provision has been
+ made in these financial statements. 
+ 
+25.1.3 Guarantees issued by the commercial banks on behalf of the Company amounting to Rs. 212.960 million (2018: Rs. 12.960
+ million). 
+
+ 2019 2018
+25.2 Commitments Note --- Rupees in '000 ---
+
+ Capital commitments 1,391,673 1,589,007
+ Ijarah rentals 25.2.1 7,647 4,000
+ 
+ 
+25.2.1 The Company has various ijarah agreements with a financial institution in respect of purchase of vehicles for a period upto
+ four years and are payable in monthly installments latest by February 2022 and July 2024. Taxes and repairs are to be borne
+ by the Company (lessee), however, major repairs and insurance costs are to be borne by the lessors. These payments are
+ secured against promissory notes in favor of the lessors for the entire amount of the ijarah rentals and security deposits of
+ Rs. 1.07 million. Future minimal rentals payable under ijarah agreements as at reporting date are as follows:
+ 2019 2018
+ --- Rupees in '000 ---
+
+ Not later than one year 2,615 1,220
+ Later than one year but not later than five years 5,032 2,780
+ 7,647 4,000
+ 
+
+
+
+
+ Annual Report 2019 74
+----
+Notes To The Financial Statements 
+For The Year Ended June 30, 2019
+
+
+ 2019 2018
+ --- Rupees in '000 ---
+31 OTHER INCOME
+
+ Income from financial assets
+ Mark-up on saving accounts 1,807 1,654
+
+ Income from non-financial assets
+ Income from cancellation of bookings 2,571 3,121
+ Gain on disposal of property, plant and equipment 743 1,255
+ Transfer fees from plots and bungalows 64,960 16,907
+ Sponsorship income - 8,500
+ Income from cricket ground 7,115 8,031
+ Rental income from investment properties 3,680 -
+ Remeasurement gain on investment properties 14,709 -
+ Others 12,689 3,235
+ 106,467 41,049
+ 108,274 42,703
+
+32 TAXATION
+
+ Current 113,589 30,865
+ Prior (11,251) -
+ Deferred 14,246 365,999
+ 116,584 396,864
+ 
+32.1 Contingencies related to tax matters are disclosed in note 25.1.1 to these financial statements.
+
+ 2019 2018
+ --- Rupees in '000 ---
+
+32.2 Tax reconciliation with accounting profit is as follows:
+
+ Profit before taxation 696,464 1,100,577
+
+ Tax at the rate of 29% (2018: 30%) 201,975 330,173
+ Tax effect of income subject to lower tax rate - 30,865
+ Tax effect of change in tax rate 1,057 25,621
+ Prior year tax (11,251) -
+ Tax effect of minimum tax adjustment (75,058) -
+ Others (138) 10,205
+ 116,584 396,864
+
+ Average rate of tax 17% 36%
+ 
+
+
+
+
+ 77 Javedan Corporation Limited
+----
+Notes To The Financial Statements 
+For The Year Ended June 30, 2019
+
+
+ 2019 2018
+33 EARNINGS PER SHARE --- Rupees in '000 ---
+ Restated
+ Basic
+
+ Profit after tax (Rupees in '000) 579,880 703,713
+ Weighted average number of ordinary shares 288,519,475 227,119,716
+ Earnings per share - (In Rupees) 2.01 3.10
+
+ Diluted
+
+ Profit attributable to ordinary shareholders (Rupees in '000) 579,845 644,669
+ Weighted average number of ordinary shares in issue 288,519,475 227,119,716
+ Adjustment for conversion of convertible preference share 22,602.69 48,068.00
+ Weighted average number of ordinary shares for diluted
+ earning per share 288,542,078 227,167,783.64
+ Earnings per share - (In Rupees) 2.01 2.84
+
+33.1 During the year, the Company issued 8% bonus shares (i.e. 8 ordinary shares for every 100 ordinary shares held), which
+ has resulted in restatement of basic and diluted earnings per share for the year ended June 30, 2018. 
+ 
+34 REMUNERATION OF CHIEF EXECUTIVE, DIRECTORS AND EXECUTIVES 
+
+ Aggregate amounts charged in the financial statements are as follows:
+ 
+ Chief Executive Directors Executives
+ 2019 2018 2019 2018 2019 2018
+ -------------- Rupees in ‘000 -----------------
+
+ Managerial remuneration 10,287 8,127 - - 40,550 30,185
+ Medical expenses 1,029 813 - - 4,055 3,019
+ Allowances 760 1,270 - - 8,505 7,195
+ Bonus 745 655 - - 2,683 2,325
+ Retirement benefits 984 820 - - 3,532 2,454
+ 13,805 11,685 - - 59,325 45,178
+
+ Number of Persons 1 1 - - 19 15
+ 
+34.1 No remuneration is paid / payable to the directors of the Company for current and prior years, other than those disclosed in
+ note 34.3 to these financial statements. 
+
+34.2 In addition, the Chief Executive and certain executives of the Company have also been provided with Company’s owned
+ and maintained cars in accordance with their entitlements as per rules of the Company. 
+ 
+34.3 During the year, the Company has paid Rs. 0.42 million (2018: Rs. 0.44 million) to a non-executive Director on account of
+ board meeting fees. 
+
+35 FINANCIAL RISK MANAGEMENT OBJECTIVES AND POLICIES
+
+ The Company finances its operations through equity, borrowings and management of working capital with a view of
+ maintaining and appropriate mix between various sources of finance to minimize risks. Taken as a whole, the Company is
+
+
+
+
+ Annual Report 2019 78
+----
+Notes To The Financial Statements 
+For The Year Ended June 30, 2019
+
+
+ 2019 2018
+ Note --- Rupees in '000 ---
+
+ Key management personnel
+
+ Arif Habib - Director
+ Repurchase of commercial land - 407,824
+ Payments made against the repurchase of commercial land - 407,824
+ Sale of plots and bungalows 12,156 -
+ Advance received against subscription of right issue - 179,443
+ Dividend paid 9,152 25,635
+
+
+ Abdul Qadir - Director
+ Advance received against subscription of right issue - 2
+ Sale of plots 3,400 -
+ Receipt against sale of plots 1,400 -
+
+ Samad A. Habib - Chief Executive
+ Advance received against subscription of right issue - 611
+
+ Other key management personnel (note 36.2)
+ Salaries and other benefits 18,076 16,310
+ Post employment benefits 1,483 1,187
+
+ Close family member
+
+ *Kashif Habib
+ Sale of plots and bungalows - 3,946
+ Receipt against sale of plots and bungalows - 3,946
+ Advance received against subscription of right issue - 47,910
+ Dividend paid 2,443 6,844
+
+ Nida Ahsan
+ Sale of plots and bungalows 54,514 310,552
+ Receipt against sale of plots and bungalows - 129,602
+ Cancellation of sales during the year 26 200,000 148,123
+
+ Post employment benefit plan
+ Gratuity fund trust - contribution paid during the year 19 2,588 1,320
+ * He served as a director of the company uptill June 29, 2019 
+
+36.1 All transactions with related parties are entered into at agreed terms duly approved by the Board of Directors of the
+ Company. The outstanding receivable and payable balances as of June 30, 2019 and 2018 are disclosed in their respective
+ notes to these financial statements. 
+ 
+36.2 Comparative figures have been restated to reflect changes in the definition of key management personnel as per Companies
+ (Related Party Transactions and Maintenance of Related Records) Regulations, 2018. 
+ 
+37 INFORMATION ABOUT OPERATING SEGMENTS 
+ 
+ For management purposes, the activities of the Company are organised into one operating segment i.e. development
+ of real estate. The Company operates in the said reportable operating segment based on the nature of products, risks
+ and returns, organisational and management structure and internal financial reporting systems. Accordingly, the figures
+ reported in these financial statements are related to the Company’s only reportable segment. 
+ 
+ Gross turnover of the Company is generated from customers located in Pakistan only. 
+ 
+ Non-current assets of the Company are confined within Pakistan and consist of property, plant and equipment, long-term
+ deposits and investment properties. 
+ 
+ Revenue from any single customer does not comprises more than 10 percent of the Company’s overall revenue related to
+ sale of land and bunglows. 
+
+
+
+ 83 Javedan Corporation Limited
+----
+Pattern of share holding
+Category wise list of shareholders
+As at June 30, 2019
+ Categories of Shareholders Shareholders Shares Held Percentage
+
+Directors and their spouse(s) and minor children
+ABDUS SAMAD 1 56,529 0.02
+MOHAMMAD KASHIF 1 4,435,103 1.54
+HASSAN AYUB 1 7 0.00
+ABDUL QADIR 1 162 0.00
+MUHAMMAD SIDDIQ KHOKHAR 3058 1 71 0.00
+ARIF HABIB 1 16,611,276 5.76
+
+Associated Companies, undertakings and related parties
+ARIF HABIB CORPORATION LIMITED 1 20,269,408 7.03
+ARIF HABIB EQUITY (PVT) LIMITED 2 82,760,046 28.68
+
+Executives 1 13,713 0.00
+
+
+Public Sector Companies and Corporations 2 14,747 0.01
+
+
+Banks, development finance institutions, non-banking finance companies,
+insurance companies, takaful, modarabas and pension funds 8 21,124,358 7.32
+
+
+Mutual Funds
+CDC - TRUSTEE AKD OPPORTUNITY FUND 1 7,563,520 2.62
+MCBFSL - TRUSTEE AKD ISLAMIC STOCK FUND 1 895,400 0.31
+
+General Public
+a. Local 3023 112,196,776 38.89
+Foreign Investors 2 444,800 0.15
+Others 38 22,144,444 7.67
+ Totals 3085 288,530,360 100.00
+
+
+
+
+ Share holders holding 5% or more Shares Held Percentage
+ARIF HABIB EQUITY (PVT) LTD 82,760,046 28.68
+ARIF HABIB CORPORATION LIMITED 20,269,408 7.03
+ABDUL GHANI 36,835,163 12.77
+SUMMIT BANK LIMITED 17,474,693 6.06
+ARIF HABIB 16,611,276 5.76
+SHUNAID QURESHI 19,030,486 6.60

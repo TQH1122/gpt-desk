@@ -1,0 +1,735 @@
+Label: N05-004
+Company: Adamjee Insurance Company Limited
+Report year (YEAR): 2025
+
+128 2025
+ ANNUAL REPORT
+
+
+
+
+ OWNERSHIP / SHAREHOLDING STRUCTURE
+
+ Directors
+ 0.03%
+ Chief Execu ve Oﬃcer
+
+ Execu ves / Execu ves' Spouses
+ 29.40%
+ Associated Companies, Undertakings &
+ Related Par es
+
+ 40.32% NIT & ICP
+
+ Banks, DFIs and NBFIs
+
+ Insurance Companies
+
+ Modaraba and Mutual Funds
+ 21.75%
+ 5.41% 1.70% General Public
+ 1.39%
+ Others
+
+
+
+ CATEGORIES OF SHAREHOLDERS Number of Shares Stake %
+
+
+ Directors 94,205 0.03
+ Chief Executive Oﬃcer 7,073 0.00
+ Executives / Executives' Spouses 104 -
+ Associated Companies, Undertakings & Related Parties 141,117,892 40.32
+ NIT & ICP - -
+ Banks, DFIs and NBFIs 5,967,544 1.70
+ Insurance Companies 4,875,076 1.39
+ Modaraba and Mutual Funds 18,931,261 5.41
+ General Public 76,113,871 21.75
+ Others 102,892,974 29.40
+ 350,000,000 100.00
+
+
+
+
+adamjeeinsurance.com
+----
+190 2025
+ ANNUAL REPORT
+
+
+
+
+ Further, the Insurance Ordinance requires the non-life (2024: Rs. 2,658 million) in income taxes, demonstrating its
+ insurance companies to assess and maintain a premium commitment to contributing to the national exchequer.
+ de ciency reserve (PDR) for each class of business, where The Company also incurred employee bene t costs of Rs.
+ the unearned premium liability for any class of business is 3,318 million (2024: Rs. 2,748 million), re ecting a 21%
+ not adequate to meet the expected future liability, after increase. This increase underscores the Company's strong
+ re-insurance, for claims and other expenses, including resolve to invest in its employees, create new jobs, and
+ reinsurance expense, commissions, and other retain staﬀ by rewarding performance. Additionally, the
+ underwriting expenses, expected to be incurred after the Company made donations totaling Rs. 1.75 million (2024:
+ reporting date in respect of the policies in force at the Rs. 3.5 million), highlighting its dedication to enhancing
+ reporting date, in that class of business. For this purpose, healthcare facilities and providing state-of-the-art services
+ premium de ciency reserve is determined by to the people of the country.
+ independent actuaries in compliance of the requirement
+ of Insurance Ordinance. No provision for PDR has been
+ made as the unearned premium reserve for each class of Group structure and Performance
+ business as at the year end is adequate to meet the review
+ expected future liability after reinsurance from claims and
+ other expenses, expected to be incurred after the The consolidated nancial statements (i.e. the Group)
+ reporting date in respect of policies in force at reporting comprise of Adamjee Insurance Company Limited ('the
+ date. Parent Company') and Adamjee Life Assurance Company
+ Limited ('the Subsidiary Company'). Equity of the
+ In addition to the above mentioned requirements Subsidiary Company held by the Parent Company is
+ pertaining to operations Inside Pakistan, the Company is 89.499% (2024: 89.99%). The Parent Company is engaged
+ also fully compliant to certain additional local actuarial in general insurance business while the Subsidiary
+ valuation requirements for its operations being conducted Company is engaged in life insurance business.
+ in U.A.E.
+ Over the past year, the Group has achieved exceptional
+ Information about Business Segment growth in pro tability, with pro t after tax rising by 16% to
+ Rs. 5,764 million (2024: Rs. 4,953 million), resulting in an
+ EPS of Rs. 15.93 (2024: Rs. 13.71). The Subsidiary Company
+ Information about business segments is disclosed in the
+ has reported a 15% decrease in pro t after tax, amounting
+ nancial statements in accordance with the requirements
+ Rs. 1,314 million (2024: Rs. 1,554 million) and an EPS of Rs.
+ of the applicable reporting framework, as speci ed in the
+ 5.01 (2024: Rs. 5.92). The Subsidiary Company
+ Insurance Rules, 2017. Information regarding ve lines of
+ demonstrated a 17% growth in net premium/contribution
+ business—Fire and Property Damage, Marine, Aviation
+ revenue, amounting to Rs. 35,430 million (2024: Rs. 30,285
+ and Transport, Motor, Accident and Health, and
+ million), re ecting the Management’s commitment to a
+ Miscellaneous—has been separately disclosed. If the
+ growth-focused strategy and stringent operational
+ business included in the Miscellaneous category
+ oversight.
+ constitutes 10% or more, separate disclosure is required.
+ The Company reviews the premium amounts written for
+ In addition, the Subsidiary Company distributed a 20%
+ its business products to ensure they are below the 10%
+ dividend (Rs. 2 per share) this year, totalling Rs. 512.5
+ threshold, thereby ensuring compliance with nancial
+ million, compared to last year's 20% dividend (Rs. 2 per
+ reporting requirements.
+ share) of Rs. 500 million. With the Subsidiary Company
+ listed on PSX, this increased dividend payout enhances
+ Information on Company’s investor con dence, ensuring adequate returns and added
+ value to their investments. The dividend payout has also
+ contribution to the National Exchequer improved to 39% for the current year compared to 32%
+ and the Economy last year, balancing regulatory requirements, capital
+ retention for growth, and shareholder expectations.
+ During the year, the Company incurred Rs. 3,222 million
+
+
+
+
+adamjeeinsurance.com
+----
+ANNUAL REPORT
+ 2025 241
+ Notes to the Unconsolidated
+ Unconsolidated Statement ofFinancial
+ FinancialStatements
+ Position
+ Forat
+ As the
+ 31year ended 31
+ December December 2025
+ 2025
+ 2025 2024 2023
+ Note
+---------------------------------------------------------------------------------------------------------------------------------------------- Rupees in thousand --------------------------------------
+ (Restated) (Restated)
+ ASSETS
+ Property and equipment 5 4,484,725 4,234,751 4,191,853
+ Intangible assets 6 200,807 148,272 115,974
+ Investment properties 7 3,703,511 3,343,498 2,914,435
+ Investment in subsidiary 8 2,223,110 2,396,166 2,396,166
+ Investments
+ Equity securities 9 42,956,396 36,876,497 24,865,243
+ Debt securities 10 9,264,527 4,527,260 1,774,347
+ Term deposits 11 19,489,155 11,281,778 7,003,102
+ Loans and other receivables 12 1,210,300 1,763,936 1,124,695
+ Insurance / reinsurance receivables 13 7,244,625 7,992,721 7,555,082
+ Reinsurance recoveries against outstanding claims 15,595,938 15,361,295 20,601,648
+ Salvage recoveries accrued 592,776 400,039 300,921
+ Deferred commission expense / acquisition cost 29 4,709,982 3,116,714 2,133,671
+ Prepayments 14 5,792,350 8,575,791 8,452,203
+ Bank deposits subject to encumbrances 15 4,746,983 3,040,688 3,129,193
+ Cash and bank 16 5,888,736 3,982,563 2,123,583
+ 128,103,921 107,041,969 88,682,116
+ Total assets of Window Takaful Operations -
+ Operator's Fund and Participants' Takaful Fund 17 6,203,138 5,453,830 3,964,778
+ TOTAL ASSETS 134,307,059 112,495,799 92,646,894
+
+ EQUITY AND LIABILITIES
+ Capital and reserves attributable to the Company's equity holders
+ Ordinary share capital 18 3,500,000 3,500,000 3,500,000
+ Reserves 19 19,243,865 14,941,400 7,963,751
+ Unappropriated proﬁt 26,071,003 22,183,838 19,156,318
+ Total equity 48,814,868 40,625,238 30,620,069
+ Surplus on revaluation of ﬁxed assets 30,566 30,390 30,754
+ LIABILITIES
+ Underwriting provisions
+ Outstanding claims including IBNR 28 27,477,462 24,345,048 26,395,403
+ Unearned premium reserves 27 30,898,217 24,971,654 19,343,851
+ Unearned reinsurance commission 29 396,196 439,530 507,332
+ Retirement beneﬁt obligations 20 271,805 192,073 175,627
+ Deferred taxation 21 11,808,630 8,602,150 3,692,563
+ Premium received in advance 1,011,611 1,130,715 785,284
+ Insurance / reinsurance payables 22 4,420,186 3,739,632 3,952,563
+ Lease liabilities 23 39,295 31,693 38,475
+ Other creditors and accruals 24 3,624,005 3,452,617 3,406,567
+ Deposits against cash margin 25 438,864 436,620 462,374
+ Taxation - provision less payments 449,355 354,188 230,426
+ 80,835,626 67,695,920 58,990,465
+ Total liabilities of Window Takaful Operations -
+ Operator's Fund and Participants' Takaful Fund 17 4,625,999 4,144,251 3,005,606
+ TOTAL EQUITY AND LIABILITIES 134,307,059 112,495,799 92,646,894
+ CONTINGENCIES AND COMMITMENTS 26
+ The annexed notes 1 to 50 form an integral part of these unconsolidated ﬁnancial statements.
+
+
+
+
+ Umer Mansha Shaikh Muhammad Jawed Imran Maqbool Muhammad Asim Nagi Muhammad Ali Zeb
+ Chairman Director Director Chief Financial Officer Managing Director &
+ Chief Executive Officer
+
+ adamjeeinsurance.com
+----
+ANNUAL REPORT
+ 2025 267
+ Notes to the Unconsolidated Financial Statements
+ For the year ended 31 December 2025
+ 9 INVESTMENT IN EQUITY SECURITIES
+ Available-for-sale
+ 2025 2024
+ Impairment / Carrying Impairment / Carrying
+ Cost Cost
+ provision value provision value
+------------------------------------------------------------------------------------------------------ Rupees in thousand -------------------------------------------------------
+ Related parties
+
+ Listed shares (Note 9.2) 10,508,545 (32,988) 10,475,557 10,508,545 (32,988) 10,475,557
+ Unlisted shares (Note 9.3) 2,882,316 - 2,882,316 2,882,316 - 2,882,316
+ 13,390,861 (32,988) 13,357,873 13,390,861 (32,988) 13,357,873
+ Unrealized gain 18,296,639 12,836,610
+ 31,654,512 26,194,483
+ Others
+
+ Listed shares (Note 9.4) 4,217,980 (1,102,894) 3,115,086 5,029,126 (1,673,103) 3,356,023
+ Mutual funds (Note 9.5) 48,860 (16,366) 32,494 769,926 (16,366) 753,560
+ NIT units (Note 9.6) 161 - 161 161 - 161
+ 4,267,001 (1,119,260) 3,147,741 5,799,213 (1,689,469) 4,109,744
+ Unrealized gain 8,154,143 6,572,270
+ 11,301,884 10,682,014
+
+ Total investments available-for-sale 17,657,862 (1,152,248) 42,956,396 19,190,074 (1,722,457) 36,876,497
+
+ 2025 2024
+------------------------------------------------------------------------------------------------------------------------------------ Rupees in thousand --------------------------
+ 9.1 Movement of impairment / provision
+
+ Opening balance 1,722,457 1,988,261
+ Movement during the year (570,209) (265,804)
+ Closing balance 1,152,248 1,722,457
+
+ 9.2 Listed shares - related parties
+
+ Face value No. of shares Cost Market value
+ (Rupees) 2025 2024 2025 2024 2025 2024
+ Company's name
+------------------------------------------------------------------------------------------------------------------------------- Rupees in thousand ------------------------------
+
+ Commercial bank
+ MCB Bank Limited (Note 9.2.2) 10 59,225,639 59,225,639 9,631,648 9,631,648 22,469,023 16,660,172
+ Equity held 4.998% (2024: 4.998%)
+
+ Textile composite
+ Nishat Mills Limited 10 2,050 2,050 144 144 362 220
+ Equity held 0.001% (2024: 0.001%)
+
+ Power generation & distribution
+ Pakgen Power Limited 10 25,631,181 25,631,181 355,448 355,448 1,562,477 2,540,050
+ Equity held 6.889% (2024: 6.889%)
+
+ Lalpir Power Limited 10 27,348,388 27,348,388 371,516 371,516 664,292 594,554
+ Equity held 7.200% (2024: 7.200%)
+
+ Investment company
+ MCB Investment Management Limited 10 5,462,000 5,462,000 149,789 149,789 1,205,081 365,408
+ Equity held 7.59% (2024: 7.59%%)
+
+ 10,508,545 10,508,545 25,901,235 20,160,404
+
+
+ adamjeeinsurance.com
+----
+270 2025
+ ANNUAL REPORT
+
+
+ Notes to the Unconsolidated Financial Statements
+ For the year ended 31 December 2025
+ 9.4 Others - listed shares
+
+ Face value No. of shares Cost Market value
+ (Rupees) 2025 2024 2025 2024 2025 2024
+-------------------------------------------------------------------------------------------------------------------------------- Rupees in thousand -----------------------------
+ Company's name
+
+ Automobile assembler
+ Millat Tractors Limited 10 3,103,397 2,816,397 763,659 591,172 1,629,873 1,749,799
+
+ Cable & electrical goods
+ Siemens (Pakistan) Engineering 10 148,131 148,131 116,770 116,770 225,513 223,694
+ Company Limited
+
+ Cement
+ Fecto Cement Limited 10 - 645,100 - 77,534 - 74,167
+
+ Close end mutual fund
+ HBL Investment Fund 'A' 10 4,113,500 4,113,500 27,235 27,235 26,038 17,236
+
+ Commercial banks
+ Allied Bank Limited 10 6,277,500 6,277,500 641,638 641,638 1,147,339 865,479
+ Habib Bank Limited 10 - 680,300 - 128,018 - 118,685
+ National Bank of Pakistan 10 - 4,935,440 - 302,243 - 330,280
+
+ Fertilizer
+ Engro Fertilizers Limited 10 12,707 12,707 909 909 2,876 2,595
+ Fauji Fertilizer Company Limited (Note 9.4.1) 10 9,998,900 9,998,900 1,050,979 1,050,979 5,906,450 3,662,797
+
+ Food & personal care products
+ Nestle Pakistan Limited 10 5,740 5,740 59,278 59,278 45,648 42,763
+ Rafhan Maize Products Limited 10 70,304 70,304 223,250 223,250 707,144 632,735
+
+ Insurance
+ Pakistan Reinsurance Company Limited 10 860,529 860,529 6,326 6,326 17,718 13,519
+
+ Investment companies
+ Engro Holdings Limited (Formerly Dawood 10 2,220,100 2,220,100 324,933 324,933 526,763 576,804
+ Hercules Corp. Ltd.)
+ DH Partners Limited 10 2,220,100 - - - 75,461 -
+
+ Oil & gas exploration companies
+ Oil & Gas Development Company Limited 10 1,524,300 1,524,300 245,134 245,134 428,465 346,412
+ Sui Northern Gas Pipelines Limited 10 1,076,935 3,876,935 58,473 210,502 128,715 433,984
+
+ Paper & board
+ Packages Limited 10 6,190 11,750 3,237 6,144 4,735 6,998
+
+ Pharmaceuticals
+ Abbott Laboratories Pakistan Limited 10 - 369,400 - 320,902 - 457,265
+
+ Power generation & distribution
+ Kot Addu Power Company Limited 10 5,731,000 5,731,000 491,086 491,086 215,027 215,486
+ Nishat Power Limited 10 923,500 923,500 42,001 42,001 61,561 32,655
+ Saif Power Limited 10 4,935,882 4,935,882 163,072 163,072 55,036 68,016
+
+ 4,217,980 5,029,126 11,204,362 9,871,369
+
+
+
+ 9.4.1 1,400,000 (2024 : 5,200,000) shares of Fauji Fertilizer Company Limited have been pledged against SBLC (Standby
+ Letter of Credit) issued in favour of Meezan Bank Limited on behalf of Hyundai Nishat Motor (Private) Limited, a
+ related party of the Company.
+
+
+
+ adamjeeinsurance.com
+----
+286 2025
+ ANNUAL REPORT
+
+
+ Notes to the Unconsolidated Financial Statements
+ For the year ended 31 December 2025
+ 26 CONTINGENCIES AND COMMITMENTS
+
+ Contingencies
+
+ Income tax
+
+ The Company has filed appeals in respect of certain assessment years mainly on account of the following:
+
+ 26.1 The Tax Authorities have passed an order in the tax years 2005 and 2006 under section 221 of the Income Tax Ordinance,
+ 2001 (the Ordinance) levying minimum tax liability aggregating to Rupees 38.360 million. An appeal was filed before the CIR -
+ Appeals who upheld the order of the Taxation Officer. The Company has filed an appeal before the Additional Tribunal Inland
+ Revenue (ATIR) which is yet to be heard.
+
+ 26.2 The Company had filed an appeal before Commissioner Appeal (SRB) against order in-original no 147 dated 02 July 2020
+ passed by the assistant commissioner SRB, Karachi, on account of inadmissible input tax adjustment etc., whereby,
+ demand amounting to Rupees 56.259 million and penalty amounting to Rupees 2.798 million along with default surcharge
+ has been established.
+
+ 26.3 Sindh Revenue Board has passed orders under section 23(1) of the Sindh Sales Tax On Services Act 2011 creating a
+ demand of Rupees 469.020 million and Rupees 1,800.219 million for the period from July 2011 to December 2011 and for
+ the period January 2014 to December 2015 respectively. The impugned demand has been created on account of non levy of
+ sales tax on reinsurance services acquired from foreign reinsurance companies. The company has challenged the order
+ before Commissioner (Appeals) Sindh Revenue Board. However, the same has not been fixed for hearing till now. The
+ Company, based on reasonable grounds, expects that the ultimate outcome of the case will be in the favour of the Company.
+
+ Pending resolution of the above-mentioned appeals filed by the Company, no provision has been made in these
+ unconsolidated financial statements for the aggregate amount of Rupees 2,366.656 million (2024: Rupees 2,366.656 million)
+ as the management is confident that the eventual outcome of the above matters will be in favor of the Company.
+
+ Others
+
+ 26.4 The Company has provided a guarantee to Meezan Bank Limited (MBL) against the loan provided by MBL to Hyundai Nishat
+ Motor (Private) Limited, a related party, amounting to Rupees 1,015.614 million (2024: Rupees 1,104.757 million).
+
+ 26.5 The Company has issued letter of guarantees amounting to AED 215.269 million amounting to Rupees 16,419.837 million
+ (2024: AED 115.050 million amounting to Rupees 8,724.955 million) relating to UAE branches for the purpose of carrying on
+ business in United Arab Emirates.
+ 2025 2024
+------------------------------------------------------------------------------------------------------------------------------------
+ 27 NET INSURANCE PREMIUM Rupees in thousand --------------------------
+
+ Written gross premium 63,143,780 54,265,777
+ Unearned premium reserve - opening 24,971,654 19,343,851
+ Unearned premium reserve - closing (30,898,217) (24,971,654)
+ Currency translation effect 49,713 (100,136)
+
+ Premium earned 57,266,930 48,537,838
+
+ Reinsurance premium ceded (14,806,099) (21,637,359)
+ Prepaid reinsurance premium - opening (8,370,324) (8,298,195)
+ Prepaid reinsurance premium - closing 5,465,280 8,370,324
+ Currency translation effect (1,381) 10,157
+
+ Reinsurance expense (17,712,524) (21,555,073)
+ 39,554,406 26,982,765
+
+
+
+ adamjeeinsurance.com
+----
+322 2025
+ ANNUAL REPORT
+
+
+ Notes to the Consolidated
+ Consolidated Statement ofFinancial
+ FinancialStatements
+ Position
+ Forat
+ As the
+ 31year
+ December
+ ended 31
+ 2025
+ December 2025
+ 2025 2024 2023
+ Note
+------------------------------------------------------------------------------------------------------------------------------------------------- Rupees in thousand -----------------------------------
+ ASSETS (Restated) (Restated)
+ Property and equipment 5 6,057,557 5,734,813 5,385,484
+ Intangible assets 6 221,638 170,102 141,880
+ Investment properties 7 2,826,158 2,489,210 2,154,672
+ Investments
+ Equity securities 8 68,998,726 59,506,210 38,403,345
+ Debt securities 9 106,684,928 87,648,997 66,769,062
+ Term deposits 10 19,489,155 11,281,778 7,078,102
+ Loan secured against life insurance policies 5,977 8,389 35,975
+ Loans and other receivables 11 2,634,735 3,309,457 2,406,313
+ Insurance / reinsurance receivables 12 7,558,502 8,070,102 7,649,565
+ Reinsurance recoveries against outstanding claims 15,595,938 15,361,295 20,601,648
+ Salvage recoveries accrued 592,776 400,039 300,921
+ Deferred commission expense / acquisition cost 30 4,709,982 3,116,714 2,133,671
+ Taxation - payment less provisions 178,169 207,238 376,524
+ Prepayments 13 5,901,984 8,647,219 8,507,372
+ Bank deposits subject to encumbrances 14 4,746,983 3,040,688 3,129,193
+ Cash and bank 15 12,301,207 10,228,477 6,050,179
+ 258,504,415 219,220,728 171,123,906
+ Total assets of Window Takaful Operations - Operator's Fund and
+ Participants' Takaful Fund 16 6,203,138 5,453,830 3,964,778
+
+ TOTAL ASSETS 264,707,553 224,674,558 175,088,684
+
+ EQUITY AND LIABILITIES
+
+ Capital and reserves attributable to the Parent Company's equity holders
+ Ordinary share capital 17 3,500,000 3,500,000 3,500,000
+ Reserves 18 19,339,357 14,933,612 7,963,020
+ Unappropriated proﬁts 27,981,060 23,595,589 19,849,188
+ 50,820,417 42,029,201 31,312,208
+
+ Non-controlling interest 19 994,145 543,268 441,756
+ Total equity 51,814,562 42,572,469 31,753,964
+
+ Surplus on revaluation of ﬁxed assets 30,566 30,390 30,754
+
+ LIABILITIES
+ Insurance liabilities 20 124,171,257 106,246,825 79,470,020
+ Underwriting provisions:
+ Outstanding claims including IBNR 29 27,477,462 24,345,048 26,395,403
+ Unearned premium reserves 28 30,898,217 24,971,654 19,343,851
+ Unearned reinsurance commission 30 396,196 439,530 507,332
+ Retirement beneﬁts obligations 21 330,101 264,197 175,627
+ Deferred taxation 22 13,175,275 9,819,967 4,349,859
+ Premium received in advance 1,621,499 2,478,126 1,031,565
+ Insurance / reinsurance payables 23 4,690,695 3,903,885 4,054,711
+ Lease liabilities 24 355,341 400,214 115,940
+ Other creditors and accruals 25 4,681,519 4,621,382 4,391,678
+ Deposits against cash margin 26 438,864 436,620 462,374
+ 84,065,169 71,680,623 60,828,340
+ Total liabilities of Window Takaful Operations - Operator's Fund and
+ Participants' Takaful Fund 16 4,625,999 4,144,251 3,005,606
+
+ TOTAL EQUITY AND LIABILITIES 264,707,553 224,674,558 175,088,684
+ CONTINGENCIES AND COMMITMENTS 27
+ The annexed notes 1 to 50 form an integral part of these consolidated ﬁnancial statements.
+
+
+
+
+ Umer Mansha Shaikh Muhammad Jawed Imran Maqbool Muhammad Asim Nagi Muhammad Ali Zeb
+ Chairman Director Director Chief Financial Officer Managing Director &
+ Chief Executive Officer
+
+ adamjeeinsurance.com
+----
+ANNUAL REPORT
+ 2025 359
+ Notes to the Consolidated Financial Statements
+ For the year ended 31 December 2025
+ 2025 2024
+
+ Impairment / Impairment /
+ Cost provision Carrying value Cost provision Carrying value
+
+---------------------------------------------------------------------------------------------------- Rupees in thousand ---------------------------------------------------------
+ 8.1 Available-for-sale
+
+
+ Related parties
+
+
+ Listed shares (Note 8.1.1) 10,743,641 (32,988) 10,710,653 10,743,641 (32,988) 10,710,653
+
+ Unlisted shares (Note 8.1.2) 2,882,316 - 2,882,316 2,882,316 - 2,882,316
+
+ 13,625,957 (32,988) 13,592,969 13,625,957 (32,988) 13,592,969
+
+ Unrealized gain 18,467,345 12,818,623
+
+ 32,060,314 26,411,592
+
+ Others
+
+
+ Listed shares (Note 8.1.3) 4,217,980 (1,102,894) 3,115,086 5,029,126 (1,673,103) 3,356,023
+
+ Mutual Funds (Note 8.1.4) 48,860 (16,366) 32,494 769,926 (16,366) 753,560
+
+ NIT Units (Note 8.1.5) 161 - 161 161 - 161
+
+ 4,267,001 (1,119,260) 3,147,741 5,799,213 (1,689,469) 4,109,744
+
+ Unrealized gain 8,154,143 6,572,269
+
+ 11,301,884 10,682,013
+
+
+ 17,892,958 (1,152,248) 43,362,198 19,425,170 (1,722,457) 37,093,605
+
+
+ 2025 2024
+------------------------------------------------------------------------------------------------------------------------------------ Rupees in thousand --------------------------
+ Movement of impairment / provision
+ Opening balance 1,722,457 1,988,261
+ Movement during the year (570,209) (265,804)
+
+ Closing balance 1,152,248 1,722,457
+
+
+
+
+ adamjeeinsurance.com
+----
+ANNUAL REPORT
+ 2025 363
+ Notes to the Consolidated Financial Statements
+ For the year ended 31 December 2025
+ 8.1.3.1 1,400,000 (2024: 5,200,000) shares of Fauji Fertilizer Company Limited have been pledged against SBLC (Standby
+ Letter of Credit) issued in favour of Meezan Bank Limited on behalf of Hyundai Nishat Motor (Private) Limited, a
+ related party of the Group.
+
+ 8.1.4 Others - mutual funds
+
+ No. of units Face value Carrying value
+ Fund's name
+ 2025 2024 (Rupees) 2025 2024
+-------------------------------------------------------------------------------------------------------------------------------------- Rupees in thousand -----------------------
+ - 60,341 100 Alfalah GHP Money Market Fund - 6,504
+ 36,068 31,575 100 HBL Cash Fund 3,914 3,544
+ 4,534,282 4,469,715 10 HBL Investment Fund - Class B 91,504 71,574
+ - 968,240 100 Alfalah Islamic Money Market Fund - 105,323
+ - 2,318,613 100 Alhamra Government Securities Plan-1 - 258,587
+ - 7,099,364 10 ABL Islamic Income Fund - 80,280
+ - 3,545,756 50 Meezan Sovereign Fund - 203,229
+ - 6,876,357 10 NBP Financial Sector Income Fund - 79,847
+
+ 95,418 808,888
+ 8.1.5 NIT units
+
+ No. of units Face value Carrying value
+ Fund's name
+ 2025 2024 (Rupees) 2025 2024
+-------------------------------------------------------------------------------------------------------------------------------------- Rupees in thousand -----------------------
+
+
+ 12,540 12,540 10 National Investment Trust 2,104 1,757
+
+
+ 8.2 Fair value through proﬁt or loss
+ 2025 2024
+ Impairment / Impairment /
+ Cost Carrying value Cost Carrying value
+ provision provision
+------------------------------------------------------------------------------------------------------
+ Related party Rupees in thousand --------------------------------------------------------
+
+
+ Listed shares (Note 8.2.1) 3,455,439 - 3,455,439 2,132,393 - 2,132,393
+ Mutual funds (Note 8.2.2) 4,280,428 - 4,280,428 3,081,754 - 3,081,754
+ 7,735,867 - 7,735,867 5,214,147 - 5,214,147
+ Unrealized gain 2,384,236 3,415,674
+ 10,120,103 8,629,821
+ Others
+
+
+ Listed shares (Note 8.2.3) 11,702,543 - 11,702,543 10,230,666 - 10,230,666
+ Mutual funds (Note 8.2.4) 2,307,102 - 2,307,102 1,623,758 - 1,623,758
+ 14,009,645 - 14,009,645 11,854,424 - 11,854,424
+ Unrealized gain 1,506,780 1,928,360
+ 15,516,425 13,782,784
+
+ 21,745,512 - 25,636,528 17,068,571 - 22,412,605
+
+
+ adamjeeinsurance.com
+----
+364 2025
+ ANNUAL REPORT
+
+
+ Notes to the Consolidated Financial Statements
+ For the year ended 31 December 2025
+ 8.2.1 Related parties- listed shares
+
+
+ Company's name Face value No. of shares Market value
+ Rupees 2025 2024 2025 2024
+----------------------------------------------------------------------------------------------------------------------------------------- Rupees in thousand --------------------
+ Commercial bank
+ MCB Bank Limited (Note 8.2.1.1) 10 10,000,044 10,155,286 3,793,817 2,856,680
+
+
+ Textile composite
+ Nishat Chunian Limited 10 11,601,740 9,675,664 533,564 339,519
+
+
+ Power generation & distribution
+ Nishat Chunian Power Limited 10 3,550,475 3,470,475 178,979 93,599
+ Lalpir Power Limited 10 110,000 - 2,672 -
+
+ 4,509,032 3,289,798
+
+
+ 8.2.1.1 This includes 1.2 million shares having market value of Rupees 455.26 million (2024: Rupees 337.56 million) pledged
+ with National Clearing Company of Pakistan Limited as a trading margin.
+
+ 8.2.2 Related parties - mutual funds
+ Open ended mutual funds
+
+ No. of units Face value Market value
+ Fund's name
+ 2025 2024 (Rupees) 2025 2024
+------------------------------------------------------------------------------------------------------------------------------------------- Rupees in thousand ------------------
+
+ 8,403,078 8,715,370 50 MCB Pakistan Stock Market Fund 3,052,220 1,985,548
+ 26,628,590 58,448,080 10 Alhamra Islamic Stock Fund 811,906 1,281,766
+ - 8,672,001 100 Alhamra Islamic Income Fund - 987,267
+ 2,640,092 2,415,312 50 Alhamra Islamic Asset Allocation Fund 580,239 375,885
+ 649,452 759,297 100 MCB Pakistan Dividend Yield Plan / Opportunity Fund 232,660 176,104
+ - 1,016,279 100 Pakistan Asset Allocation Fund - 175,013
+ 1,215,123 1,079,336 100 Alhamra Opportunity Fund-Dividend Strategy Plan 256,761 156,612
+ - 1,392,263 100 MCB Cash Management Optimizer - 154,996
+ 1,203,871 334,538 100 Alhamra Cash Management Optimizer 126,936 36,389
+ 85,127 172,630 50 MCB Pakistan Sovereign Fund 4,938 10,406
+ 2,725 2,328 50 Pakistan Income Fund 158 37
+ 1,982,238 - 50 MCB Pakistan Assets Allocation Fund 480,439 -
+ 180,923 - 100 MCB Pakistan Dividend Yield Plan 64,814 -
+
+ 5,611,071 5,340,023
+
+
+ adamjeeinsurance.com
+----
+384 2025
+ ANNUAL REPORT
+
+
+ Notes to the Consolidated Financial Statements
+ For the year ended 31 December 2025
+ 2025 2024
+------------------------------------------------------------------------------------------------------------------------------------ Rupees in thousand --------------------------
+ 21.3.2 Movement in fair value of plan assets
+ Fair value of plan assets as at 01 January 234,432 215,145
+ Contributions made 111,000 5,000
+ Interest income 29,999 35,158
+ Beneﬁts paid (123,931) (33,004)
+ Remeasurement gain on plan assets 1,267 12,133
+ Fair value of plan assets as at 31 December 252,767 234,432
+
+ 21.3.3 Expense recognized in consolidated proﬁt and loss account
+ Current service cost 57,851 40,856
+ Interest cost 43,681 37,033
+ Interest income (29,999) (35,158)
+ 71,533 42,731
+
+ 21.3.4 Expense recognized in consolidated statement of comprehensive income
+ Remeasurement loss on obligation 26,906 58,317
+ Remeasurement gain on fair value of plan assets (1,267) (12,133)
+ 25,639 46,184
+
+ 21.3.5 Net recognized liability / (asset)
+
+ Net liability / (asset) at 01 January 72,124 (11,791)
+ Expense recognized in consolidated proﬁt and loss account 71,533 42,731
+ Expense recognized in consolidated statement of comprehensive income 25,639 46,184
+ Contributions made to the fund during the year (111,000) (5,000)
+ Net liability at 31 December 58,296 72,124
+
+ 21.3.6 Expected cost to be recorded in the consolidated profit and loss account for the year ending 31 December 2026 is
+ Rupees 74.655 million.
+
+ 21.3.7 Plan assets comprise of following: 2025 2024 2025 2024
+-------------------------------------------------------------------------------------------------------------------------------------
+---------------------------------------------------------------------------------------------- Percentage -------------------------------------------------------------------------
+ Rupees in thousand ------------------------
+ Government securities 66.02 90.61 166,882 212,428
+ Bank balance 12.73 9.38 32,183 21,996
+ Mutual funds 21.25 - 53,702 8
+
+ Fair value of plan assets at end of the year 100.00 100.00 252,767 234,432
+
+ The assets are represented by cash in the Scheme's bank deposit account with Standard Chartered Bank (Pakistan)
+ Limited and MCB Bank Limited, a related party, directly held T-Bills and PIBs and funds invested with JS Cash Fund
+ managed by JS Funds.
+
+ 21.3.8 The principal assumptions used in the actuarial valuations carried out as of 31 December 2025, using the ‘Projected
+ Unit Credit Method', are as follows:
+ 2025 2024
+--------------------------------------------------------------------------------------------------------------------- Percentage ---------------------------------------------------
+ Discount rate per annum 11.00 12.25
+ Expected per annum rate of return on plan assets 11.00 12.25
+ Expected per annum rate of increase in salary level 3.00 - 11.00 3.00 - 11.00
+ Expected mortality rate LIC 94-96 Mortality table for males (rated LIC 94-96 Mortality table for males (rated
+ down by 3 years for females) down by 3 years for females)
+ Expected withdrawal rate 60 60
+ adamjeeinsurance.com

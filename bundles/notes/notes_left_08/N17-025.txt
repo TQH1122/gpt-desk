@@ -1,0 +1,817 @@
+Label: N17-025
+Company: Gammon Pakistan Limited
+Report year (YEAR): 2025
+
+DIRECTOR’S REPORT
+
+The Directors of your Company have pleasure in presenting their report, together with Annual
+Audited Financial Statements for the period ended June 30, 2025.
+
+PERFORMANCE REVIEW
+
+The principal activity of the Company is all types of Construction specially Bridges and
+Buildings. The highlights of the Company's financial results as compared to the preceding year
+are as follows:
+
+ Particulars 2025 2024
+ (Rupees) (Rupees)
+ Contract Income - -
+
+ Contract Expenditure (706,759) (920,927)
+
+ Net contract (Loss) (706,759) (920,927)
+
+ Profit before taxation (43,375,648) 2,453,177
+
+ Taxation (20,429,322) 40,180,043
+
+ Profit (63,804,970) 42,633,220
+
+
+During the financial year 2024–25, the overall business environment remained difficult for
+the construction sector. The Company could not record any contract revenue during the
+period, as no new project was obtained and no contractual work was in progress. The
+continued slowdown in the national construction industry, tight liquidity conditions, and
+general market uncertainty made it difficult to secure new projects. Persistent political and
+economic instability also had a negative impact on business confidence and project financing
+across the country.
+
+During the year, the Company successfully sold its Hyderabad plots for a total consideration
+of PKR 155 million. The sale proceeds were primarily utilized for the settlement of certain
+outstanding liabilities, while a major portion was extended as an interest-bearing loan to
+Gammon Pakistan Precast (Private) Limited for the construction of its warehouse shed. Part
+of the funds was also used for the renovation and value addition of the Gammon House
+building, aimed at improving its commercial utility and long-term rental potential.
+
+The Auditors’ Report highlighted certain areas requiring management attention, and the
+Company remains focused on addressing these matters in a timely and appropriate manner.
+Issues relating to contract assets are pending final settlement of bills with clients and will be
+adjusted once reconciliation is completed. Some closed projects extended beyond their
+planned timelines, resulting in additional losses, which will be accounted for progressively as
+
+ Page 1|8
+
+
+
+ 10
+----
+GAMMON PAKISTAN LIMITED
+STATEMENT OF FINANCIAL POSITION
+AS AT JUNE 30, 2025
+ASSETS 2025 2024
+ NON CURRENT ASSETS NOTE Rupees
+ Property, plant and equipment
+ Operating fixed assets 5 126,881,653 264,259,416
+ Investment property 6 365,339,500 357,646,440
+ Long term investments 7 189,340,000 189,340,000
+ Long term security deposits 8 1,350,600 3,750,600
+ Deferred taxation 20 - 10,866,023
+ 682,911,753 825,862,479
+ CURRENT ASSETS
+ Stores, spares and loose tools 9 12,354,604 12,333,504
+ Contract receivables 10 44,457,835 45,065,957
+ Contract asset 11 65,049,779 65,049,779
+ Loans and advances 12 84,637,299 19,982,207
+ Other receivables 13 2,597,489 909,156
+ Tax refunds due from Government 14 94,600,838 90,496,383
+ Taxation - net 15 8,304,681 4,104,455
+ Cash and bank balances 16 1,946,260 3,101,414
+ 313,948,785 241,042,855
+TOTAL ASSETS 996,860,538 1,066,905,334
+
+EQUITY AND LIABILITIES
+ SHARE CAPITAL AND RESERVES
+ Share capital 17 282,662,310 282,662,310
+ Capital reserves
+ Share premium reserve 15,380,330 15,380,330
+ Revaluation surplus on property, plant and equipment 18 111,066,181 382,426,284
+ 126,446,511 397,806,614
+ Revenue reserve
+ Accumulated profit 376,040,628 167,280,714
+ TOTAL EQUITY 785,149,449 847,749,638
+
+ NON-CURRENT LIABILITIES
+ Deferred liability 19 4,642,963 6,402,590
+ Deferred taxation 20 9,599,887 -
+ 14,242,850 6,402,590
+ CURRENT LIABILITIES
+ Trade and other payables 21 165,966,468 181,251,334
+ Unclaimed dividends 22 1,442,230 1,442,230
+ Joint venture partner's advances 23 30,059,542 30,059,542
+ 197,468,240 212,753,106
+TOTAL EQUITY AND LIABILITIES 996,860,538 1,066,905,334
+
+CONTINGENCIES AND COMMITMENTS 24 - -
+
+
+The annexed notes from 1 to 46 form an integral part of these financial statements.
+
+
+
+
+CHIEF EXECUTIVE CHIEF FINANCIAL OFFICER DIRECTOR
+
+ 38
+----
+GAMMON PAKISTAN LIMITED
+12 LOANS AND ADVANCES
+
+ Unsecured - considered good
+ To employees / project managers for expenses 667,908 1,038,873
+ To Gammon Pakistan Precast (Private) Limited 12.1 72,850,322 8,292,626
+ To suppliers 8,163,348 7,694,988
+ To sub - contractors 2,955,720 2,955,720
+ 84,637,299 19,982,207
+ Doubtful advances 26,387,232 26,387,232
+ 111,024,531 46,369,439
+ Provision for expected credit loss 12.2 (26,387,232) (26,387,232)
+ 84,637,299 19,982,207
+
+12.1 This represents the short term borrowing provided to Gammon Pakistan Precast (Private) Limited
+ under loan agreement dated April 1,2024 which was modified with effect from July 1,2024.The
+ terms of loan carries interest at per day KIBOR plus 0.25% and is repayable in accordance with the
+ mutually agreed terms and conditions. The maximum aggregate balance calculated with regards to
+ the month-end balance is Rs. 71,104,098.
+
+12.2 Management, in the previous years, carried out an exercise to identify long outstanding receivable
+ balances comprising of advances to staff and suppliers, which are not likely to be received due to
+ various reasons. Similarly during the year, management carried out the assessment and identified
+ provision for expected credit losses as follows:
+
+ 2025 2024
+ NOTE Rupees
+
+ Opening balance 26,387,233 26,387,233
+ (Reversed)/charge during the year - -
+ 26,387,233 26,387,233
+13 OTHER RECEIVABLES
+ Unsecured:
+ - Considered good
+ Other receivables 13.1 2,597,489 909,156
+
+13.1 This amount includes rental income receivable from related parties as follows:
+
+ 2025 2024
+ NOTE Rupees
+
+ Janana De Malucho Textile Limited 146,410 146,410
+ Bannu Woolen Mills Limited 109,508 163,468
+ Ghandhara Industry 563,680 -
+ Kisa Khani kabab (Pvt) Limited 1,200,000 -
+ 2,019,598 309,878
+
+
+
+
+ 59
+----
+GAMMON PAKISTAN LIMITED
+13.2 Aging of receivable from related parties:
+
+ 1-90 days 2,019,598 309,878
+ 90-180 days - -
+ Over 180 days - -
+ 2,019,598 309,878
+
+13.3 Maximum balance due from related party at end of any month during the year is Rs. 1,270,532
+ (2024: Rs. 2,030,117).
+ 2025 2024
+ NOTE Rupees
+14 TAX REFUNDS DUE FROM GOVERNMENT
+ Considered good
+ Balance as at July 01, 90,496,383 85,272,052
+ Advance income tax adjusted 15 4,104,455 5,224,331
+ 94,600,838 90,496,383
+15 TAXATION - NET
+ Balance as at July 01, 4,104,455 5,224,331
+ Transferred to tax refunds due from Government 14 (4,104,455) (5,224,331)
+ - -
+ Provision for taxation 31 - (502,458)
+ Advance income tax 8,304,681 4,606,913
+ 8,304,681 4,104,455
+
+16 CASH AND BANK BALANCES
+
+ Cash in hand 1,020,385 418,266
+ Cash at bank: local currency
+ - Current accounts 16.1 25,927 1,783,200
+ - Savings accounts 16.2 10,505 10,505
+ - Deposit accounts 16.3 889,443 889,443
+ 925,875 2,683,148
+ 1,946,260 3,101,414
+16.1 It include Rupees 7,995/- (2024: RS. 7,995/-) attached under the instructions of Sindh Revenue
+ Board in prior years against the order no 72 in 2018 for the departmental recovery of Rupees
+ 51.696 million. On December 23, 2020 the Commissioner Appeals order in favour of the company
+ and the company is under process to detach these bank accounts.
+16.2 The PLS accounts remained dormant during the year. Consequently, no profit was accrued or
+ credited to these accounts, and their balances remained unchanged from those reported in the
+ previous year (2024: profit rates ranged from 19.5% to 21%).
+16.3 The entire balance as at June 30, 2025 and June 30, 2024 is under a bank's lien against
+ guarantees issued by the bank.
+
+
+
+
+ 60
+----
+GAMMON PAKISTAN LIMITED
+17 SHARE CAPITAL
+ Issued, subscribed and paid up capital
+
+ Number of ordinary 2025 2024
+ shares of Rs.10/- each NOTE Rupees
+ 2025 2024
+
+ 22,627,320 22,627,320 Fully paid in cash 226,273,200 226,273,200
+
+ 2,562,845 2,562,845 Issued as fully paid 25,628,450 25,628,450
+ bonus shares
+
+ 3,076,066 3,076,066 Issued against 30,760,660 30,760,660
+ conversion of loans
+ 28,266,231 28,266,231 282,662,310 282,662,310
+
+17.1 This includes shares held by related parties as
+ Bibojee Services (Private) Limited - Parent Company
+ 20,369,056 (2024: 20,369,056) ordinary shares 17.2 203,690,560 203,690,560
+ of Rs 10 each
+ Directors and their spouses / minor children
+ 95,855 (2024: 95,855) ordinary shares of Rs 10 each 958,550 958,550
+ 204,649,110 204,649,110
+
+17.2 The parent company Bibojee Services (Private) Limited held 72.06% shares (2024: 72.06%
+ shares) in Gammon Pakistan Limited as at June 30, 2025.
+17.3 All ordinary shareholders have same rights regarding voting, board selection, right of first refusal
+ and block voting.
+17.4 Authorized share capital:
+ This represents 30,000,000 (2024: 30,000,000) ordinary shares of Rs. 10/- each amounting to Rs.
+ 300,000,000 (2024: Rs. 300,000,000).
+
+18 SURPLUS ON REVALUATION OF PROPERTY, PLANT AND EQUIPMENT
+ The revaluation surplus on property, plant and equipment is restated and now presented as a
+ separate capital reserve in the financial statements.
+ 2025 2024
+ NOTE Rupees
+ Balance brought forward 388,444,139 436,777,683
+ Add: Revaluations during the year 1,499,765 589,256
+ Less:
+ Transferred to equity in respect of incremental
+ depreciation charged during the year - net of 1,884,181 1,441,959
+ deferred tax
+
+ Revaluation adjustment due to transfer of asset 270,939,099 45,547,870
+
+ Related deferred tax liability during the year
+ 941,830 1,932,971
+ transferred to profit and loss account
+ 273,765,110 48,922,800
+ 116,178,794 388,444,139
+
+
+
+
+ 61
+----
+GAMMON PAKISTAN LIMITED
+ 2025 2024
+ NOTE Rupees
+21 TRADE AND OTHER PAYABLES
+ Directors current accounts 21.1 26,577,114 26,577,114
+ Sundry creditors 37,248,580 33,390,422
+ Advance rent 2,539,864 2,362,577
+ Due to sub-contractors 16,999,998 24,543,700
+ Accrued expenses 36,190,143 46,752,906
+ Due to employees and others 21.2 6,444,973 9,009,261
+ Taxes payable 3,222,579 1,727,895
+ Joint venture partners' share of profit 1,620,715 1,620,715
+ Workers welfare fund payable 1.00 144,244
+ Other provisions 21.3 35,122,500 35,122,500
+ 165,966,468 181,251,334
+21.1 This includes advances paid by directors in order to meet day to day expenses from Chairman
+ Gen.(Rtd) Mr. Ali kuli khan and Director Khalid Kuli Khan amounting to Rs. 22,553,800/- (2024:
+ Rs.22,553,800) and Rs. 4,023,314/- ( 2024: Rs. 4,023,314) respectively which are interest free and
+ reimbursable on demand.
+
+
+21.2 This balance includes amounts aggregating Rs. 1.563 million (2024: Rs. 1.563 million) payable in
+ respect of the loans obtained from the Company's Employees' Provident Fund (the Fund) during the
+ period from 1995 to 1999. The SECP, during May 2008, had issued show-cause notices to some of
+ the existing directors as well as ex-directors under various sections of the repealed Companies
+ Ordinance, 1984 (the Ordinance). The SECP, vide its three orders dated 25 June, 2009, had
+ imposed penalties aggregating Rs. 1.005 million under various sections of the Ordinance on some
+ of the existing directors and ex-directors in their personal capacity.
+
+ The SECP has also directed the Company's Chief Executive to distribute the amount of Rs. 9.153
+ million to members of the provident fund trust including the employees / directors / ex-directors of
+ the Company at the time of closure of provident fund trust in the year 1987 as per their entitlement
+ and to submit an Auditors' certificate confirming that all outstanding money of the fund has been
+ paid to the members in accordance with the provisions of section 227 of the repealed Ordinance.
+ The Company opened a separate bank account and transferred the entire amount into it.
+ Furthermore, an amount of Rs. 7.589 million were paid to members up to December 31, 2019.
+
+
+21.3 These represent provisions made for the potential liability, in respect of borrowings of Saudi Riyals
+ 2.50 million and Saudi Riyals 5 million during the year 1986 for the Saudi Operations of the
+ Company, that the Company may have to incur as a result of settlement of overseas dues of
+ National Bank of Pakistan in accordance with the Incentive Scheme under the State Bank of
+ Pakistan's Circular No.19 of 05 June,1997 (For further detail please refer note 24.2(a) of these
+ financial statements).
+ 2025 2024
+ NOTE Rupees
+
+22 UNCLAIMED DIVIDENDS
+
+ Unclaimed dividend 1,442,230 1,442,230
+
+
+
+
+ 65
+----
+GAMMON PAKISTAN LIMITED
+
+33 EARING PER SHARE - BASIC AND DILUTED
+
+ There is no dilutive effect on the basic earnings per share of the Company, which is based on:
+
+ 2025 2024
+ (Loss)/ Profit after tax RUPEES (63,804,970) 42,633,220
+
+ Weighted average number of ordinary shares at
+ NUMBERS
+ the end of the year 28,266,231 28,266,231
+
+ Basic and diluted (loss)/ earning per share RUPEES (2.26) 1.51
+
+
+33.1 Earning per share comprises as follows: 2025 2024
+
+ Distributable profit (2.53) 1.39
+ Undistributable - unrealized fair value gains 0.27 0.12
+ (2.26) 1.51
+
+33.2 Under the provisions of Companies Act, 2017 unrealized gain on fair value of investment property is
+ not distributable as dividend.
+
+
+34 RELATED PARTY TRANSACTIONS
+
+ Related parties comprise of the holding company, subsidiaries, associated companies, directors
+ and executives. The Company in the normal course of business carries out transactions with
+ various related parties. Amounts due from and to related parties are shown under relevant notes.
+ Remuneration of directors and executives are disclosed in note 36 whereas other significant
+ transactions with related parties are disclosed here.
+
+
+ 2025 2024
+ Name of the Related Relationshi Transaction during
+ Party p the year Rupees
+
+a) Subsidiary
+ Gammon Pakistan Shares acquired - 188,840,000
+ Precast (Private) Shareholder Loan Provided 72,850,322 8,252,815
+ Limited Repayment((through 44,581,494 9,501,678
+ renovation of Parent
+ company’s building)
+
+
+
+
+ 69
+----
+GAMMON PAKISTAN LIMITED
+b) Associated Companies
+ Ghandhara Common Rental income 5,032,851 4,538,712
+ Automobiles Limited Directorship Rental received (5,032,851) (4,538,712)
+
+ Ghandhara Industries Common
+ Rental income 4,992,588 4,502,109
+ Limited Directorship
+ Rental received (4,428,908) (4,568,659)
+
+ Janana De Malucho Common
+ Rental income - 73,205
+ Textile Mills Limited Directorship
+ Rental received - -
+
+ Bannu Woollen Mills Common Rental income 6,978,524 6,344,113
+ Limited Directorship Rental received (6,978,524) (6,541,302)
+
+ Kissa Khani (pvt) Common Rental income 1,200,000 -
+ Limited Directorship Rental received - -
+
+34.1 The status of outstanding balances of related parties as at June 30, 2025 are included in other
+ receivable (note 13.1) and trade and other payables (note 21).
+
+ 2025 2024
+ NOTE Rupees
+35 PROFIT BEFORE WORKING CAPITAL CHANGES
+ (Loss)/ Profit before taxation (43,375,648) 2,955,635
+ Adjustment for:
+ Depreciation 5 1,461,822 1,615,444
+ Staff retirement benefits - gratuity 26 142,158 219,415
+ Fair value gain on investment property 30 (7,693,060) (3,441,280)
+ Loss on sale of operating fixed assets 27 37,914,000 -
+ Gain on disposal of fixed assets 28 (8,000) (66,125)
+ Markup on advances to associated undertaking 28 (2,854,864) (460,508)
+ Finance cost 29 5,684 3,828
+ 28,967,739 (2,129,226)
+ (14,407,909) 826,409
+
+
+
+
+ 70
+----
+GAMMON PAKISTAN LIMITED
+36 REMUNERATION OF CHIEF EXECUTIVE, DIRECTORS AND EXECUTIVES
+
+a) The aggregate amount charged in the financial statements for remuneration, including all benefits to Chief Executive, Directors and Executives of
+ the Company is as follows:
+
+ 2025 2024
+ Chief Chief
+ Directors Executives Total Directors Executives Total
+ Executive Executive
+ -------------------------- Rupees -------------------------- -------------------------- Rupees --------------------------
+
+
+ Managerial remuneration - - 3,773,847 3,773,847 - - 4,944,972 4,944,972
+
+ House rent - - 754,775 754,775 - - 863,004 863,004
+
+ Medical - - 754,764 754,764 - - 863,004 863,004
+
+ Utilities - - 754,764 754,764 - - 863,004 863,004
+
+ Others allowances - - 1,509,528 1,509,528 - - 1,916,736 1,916,736
+
+ Total - - 7,547,678 7,547,678 - - 9,450,720 9,450,720
+
+ Number of persons 1 7 2 10 1 7 3 11
+
+
+
+b) No remuneration was paid to the chief executive during the year and to the directors during the current year and preceding financial years.
+
+c) The Chief Executive and certain executives are also provided with cars for business and personal use in accordance with the Company car
+ scheme.
+
+
+
+
+ 71
+----
+GAMMON PAKISTAN LIMITED
+37 FINANCIAL ASSETS AND LIABILITIES
+
+ The Company's exposure to interest rate risk on its financial assets and liabilities are summarized as follows:
+ 2025
+ Interest/mark up bearing Non interest /
+ Maturity Maturity
+ Total upto one after one mark up
+ Sub-total
+ year year bearing
+ Rupees
+ Financial assets
+ Financial assets carried at amortized cost
+ Long term investments 189,340,000 - - - 189,340,000
+ Long term security deposits 1,350,600 - - - 1,350,600
+ Contract receivables 44,457,835 - - - 44,457,835
+ Other receivables 2,597,489 - - - 2,597,489
+ Contract asset 65,049,779 - - - 65,049,779
+ Cash and bank balances 1,946,260 899,948 - 899,948 1,046,312
+ 304,741,963 899,948 - 899,948 303,842,015
+ Financial liabilities
+ Financial liabilities carried at amortized cost
+ Trade and other payables 165,966,468 - - - 165,966,468
+ Unclaimed dividends 1,442,230 - - - 1,442,230
+ Deferred liability 4,642,963 - - - 4,642,963
+ Joint venture partner's advances 30,059,542 - - - 30,059,542
+ 202,111,203 - - - 202,111,203
+ On balance sheet gap 102,630,760 899,948 - 899,948 101,730,812
+ Off Balance sheet Items
+ Financial contingencies and
+ commitments (136,794,238) - - - (136,794,238)
+ Total Gap (34,163,478) 899,948 - 899,948 (35,063,426)
+
+ 2024
+ Interest/mark up bearing Non interest /
+ Maturity Maturity
+ Total upto one after one mark up
+ Sub-total
+ year year bearing
+ Rupees
+ Financial assets
+ Financial assets carried at amortized cost
+ Long term investments 189,340,000 - - - 189,340,000
+ Long term security deposits 3,750,600 - - - 3,750,600
+ Contract receivables 45,065,957 - - - 45,065,957
+ Other receivables 909,156 - - - 909,156
+ Contract asset 65,049,779 - - - 65,049,779
+ Cash and bank balances 3,101,414 899,948 - 899,948 2,201,466
+ 307,216,906 899,948 - 899,948 306,316,958
+ Financial liabilities
+ Financial liabilities carried at amortized cost
+ Trade and other payables 181,251,334 - - - 181,251,334
+ Unclaimed dividends 1,442,230 - - - 1,442,230
+ Deferred liability 6,402,590 - - - 6,402,590
+ Joint venture partner's advances 30,059,542 - - - 30,059,542
+ 219,155,696 - - - 219,155,696
+ On balance sheet gap 88,061,210 899,948 - 899,948 87,161,262
+ Off Balance sheet Items
+ Financial contingencies and commitments(136,794,238) - - - (136,794,238)
+ Total Gap (48,733,028) 899,948 - 899,948 (49,632,976)
+
+
+37.1 Effective interest rates are mentioned in the respective notes to the financial statements.
+
+
+ 72
+----
+GAMMON PAKISTAN LIMITED
+38.4 Market risk
+ Market risk is the risk that changes in market price, such as foreign exchange rates, interest rates and equity
+ prices will effect the Company's income or the value of its holdings of financial instruments.
+a) Currency risk
+ Currency risk is the risk that the fair value or future cash flows of a financial instrument will fluctuate because
+ of changes in foreign exchange rates. Currency risk arise in financial instruments that are denominated in
+ foreign currencies i.e. in a currency other then the functional currency in which they are measured.
+
+
+ Presently the Company is not exposed to foreign currency risk except contingencies as disclosed in note
+ 24.2 to these financial statements.
+b) Interest rate risk
+ Interest rate risk is the risk that the fair value or future cash flows of a financial instrument will fluctuate
+ because of changes in market interest rates. Majority of the interest rate exposure arises from long term
+ loans and short borrowings. The Company believes that it is not exposed to any significant interest rate risk.
+
+
+ The Company is not exposed to any material interest rate risk, except fixed rate financial instrument (long
+ term investment- note 7 ) which has a fixed rate of interest, therefore, no sensitivity analysis has been
+ presented.
+
+c) Other price risk
+ Price risk is the risk that the fair value or future cash flows of a financial instrument will fluctuate because of
+ changes in market prices (other than those arising from interest rate risk or currency risk), whether those
+ changes are caused by factors specific to the individual financial instrument or its issuer, or factors affecting
+ all similar financial instruments traded in the market.
+ At the year end the Company is not exposed to price risk since there are no financial instruments whose fair
+ value or future cash flows will fluctuate because of changes in market prices.
+39 FAIR VALUE MEASUREMENT
+ Fair value is the amount for which an asset could be exchanged, or a liability settled, between knowledgeable
+ willing parties in arms length transactions.
+ The carrying values of all financial assets and liabilities reflected in the financial statements approximate their
+ fair values. Fair value is determined on the basis of objective evidence at each reporting date.
+ The financial instruments that are not traded in active market are carried at cost and are tested for
+ impairment according to IFRS 9. The carrying amount of trade receivables and payables are assumed to
+ approximate their fair values.
+ The fair value of financial liabilities for disclosure purposes is estimated by discounting the future contractual
+ cash flows at the current market interest rate that is available to the Company for similar financial
+ instruments, if relevant.
+
+ June 30,2025 June 30,2024
+ Carrying Carrying Amount Fair Value
+ Fair value
+ Amount
+ Rupees
+ Assets Carried at Amortized Cost
+ Contract receivables 44,457,835 44,457,835 45,065,957 45,065,957
+ Contract asset 65,049,779 65,049,779 65,049,779 65,049,779
+ Loans and advances 84,637,299 84,637,299 19,982,207 19,982,207
+ Other receivables 2,597,489 2,597,489 909,156 909,156
+ Cash and bank balances 1,946,260 1,946,260 3,101,414 3,101,414
+ 198,688,662 198,688,662 134,108,513 134,108,513
+
+
+
+
+ 75
+----
+GAMMON PAKISTAN LIMITED
+CONSOLIDATED STATEMENT OF FINANCIAL POSITION
+AS AT JUNE 30, 2025
+ASSETS 2025 2024
+ NON CURRENT ASSETS NOTE Rupees
+ Property, plant and equipment
+ Operating fixed assets 6 378,655,705 516,333,754
+ Investment property 7 365,339,500 357,646,440
+ Precommencement expenditure 8 5,831,832 6,196,321
+ Work in Progress 18,281,809 3,366,911
+ Long term security deposits 9 1,350,600 3,750,600
+ Deferred taxation 22 - 10,866,023
+ 769,459,445 898,160,049
+ CURRENT ASSETS
+ Stores, spares and loose tools 10 23,962,629 21,537,189
+ Contract receivables 11 44,457,835 45,065,957
+ Contract asset 12 65,049,779 65,049,779
+ Loans and advances 13 19,103,298 18,145,255
+ Other receivables 14 16,139,017 4,015,220
+ Tax refunds due from Government 15 94,713,993 90,514,225
+ Advance Tax - net 16 8,602,131 4,199,768
+ Cash and bank balances 17 45,731,931 3,314,907
+ 317,760,613 251,842,300
+TOTAL ASSETS 1,087,220,058 1,150,002,349
+EQUITY AND LIABILITIES
+ SHARE CAPITAL AND RESERVES
+ Share capital 18 282,662,310 282,662,310
+ Capital reserves
+ Share premium reserve 15,380,330 15,380,330
+ Revaluation surplus on property, plant and equipment 20 118,249,581 383,585,284
+ 133,629,911 398,965,614
+ Revenue reserve-Accumulated profit 351,419,912 145,523,982
+ Equity attributable to owners of the holding company 767,712,133 827,151,906
+ Non-controlling interest 20 78,090,767 78,094,677
+ 845,802,900 905,246,583
+ NON-CURRENT LIABILITIES
+ Deferred liability 21 4,642,963 6,402,590
+ Deferred taxation 9,599,887 -
+ 14,242,850 6,402,590
+ CURRENT LIABILITIES
+ Trade and other payables 23 193,153,061 203,472,646
+ Unclaimed dividends 24 1,442,230 1,442,230
+ Taxation 2,519,475 3,378,758
+ Joint venture partner's advances 25 30,059,542 30,059,542
+ 227,174,308 238,353,176
+TOTAL EQUITY AND LIABILITIES 1,087,220,058 1,150,002,349
+CONTINGENCIES AND COMMITMENTS 27 - -
+The annexed notes from 1 to 49 form an integral part of these financial statements.
+
+
+
+CHIEF EXECUTIVE CHIEF FINANCIAL OFFICER DIRECTOR
+
+
+
+
+ 85
+----
+GAMMON PAKISTAN LIMITED
+
+
+14 OTHER RECEIVABLES
+ Unsecured:
+ - Considered good
+ Other receivables 14.1 16,139,017 4,015,220
+
+14.1 This amount includes rental income receivable from related parties as follows:
+
+ 2025 2024
+ Rupees
+
+
+ Janana De Malucho Textile Limited 146,410 146,410
+ Ghandhara Industry Limited 563,680 -
+ Bannu Woolen Mills Limited 109,508 163,468
+ Kisa Khani kabab (Pvt) Limited 1,200,000 -
+ 2,019,598 309,878
+14.2 Aging of receivable from related parties:
+ 1-90 days 2,019,598 309,878
+ 90-180 days - -
+ Over 180 days - -
+ 2,019,598 309,878
+
+14.3 Maximum balance due from related party at end of any month during the year is Rs. 1,270,532
+ (2024: Rs. 2,030,117).
+
+15 TAX REFUNDS DUE FROM GOVERNMENT
+ Balance as at July 01, 90,514,225 85,272,052
+ Advance income tax 16 4,199,768 5,242,173
+ 94,713,993 90,514,225
+16 TAXATION - NET
+ Balance as at July 01, 4,199,768 5,242,173
+ Transferred to tax refunds due from Government (4,199,768) (5,242,173)
+ - -
+ Provision for taxation - (502,458)
+ Advance income tax 8,602,131 4,702,226
+ 8,602,131 4,199,768
+ 2025 2024
+ NOTE Rupees
+17 CASH AND BANK BALANCES
+
+ Cash in hand 2,184,334 611,725
+ Cash at bank: local currency
+ - Current accounts 17.1 42,647,649 1,803,234
+ - Savings accounts 17.2 10,505 10,505
+ - Deposit accounts 17.3 889,443 889,443
+ 43,547,597 2,703,182
+ 45,731,931 3,314,907
+
+17.1 It include Rupees 7,995/- (2024: RS. 7,995/-) attached under the instructions of Sindh Revenue
+ Board in prior years against the order no 72 in 2018 for the departmental recovery of Rupees 51.696
+ million. On December 23, 2020 the Commissioner Appeals order in favour of the company and the
+ company is under process to detach these bank accounts.
+
+17.2 The PLS accounts remained dormant during the year. Consequently, no profit was accrued or
+ credited to these accounts, and their balances remained unchanged from those reported in the
+ previous year (2024: profit rates ranged from 19.5% to 21%).
+
+
+
+ 109
+----
+GAMMON PAKISTAN LIMITED
+
+
+
+39 REMUNERATION OF CHIEF EXECUTIVE, DIRECTORS AND EXECUTIVES
+
+a) The aggregate amount charged in the consolidated financial statements for remuneration, including all benefits to Chief Executive,
+ Directors and Executives of the Holding Company is as follows:
+
+ 2025 2024
+ Chief Chief
+ Directors Executives Total Directors Executives Total
+ Executive Executive
+ -------------------------- Rupees -------------------------- -------------------------- Rupees --------------------------
+
+
+ Managerial remuneration - - 4,973,847 4,973,847 - - 5,344,972 5,344,972
+
+ House rent - - 754,775 754,775 - - 863,004 863,004
+
+ Medical - - 754,764 754,764 - - 863,004 863,004
+
+ Utilities - - 754,764 754,764 - - 863,004 863,004
+
+ Others - - 1,509,528 1,509,528 - - 1,916,736 1,916,736
+
+ Total - - 8,747,678 8,747,678 - - 9,850,720 9,850,720
+
+ Number of persons 1 7 3 11 1 7 4 12
+
+b) No remuneration was paid to the chief executive during the year during the current year and preceding financial years.
+
+c) The Chief Executive and certain executives are also provided with cars for business and personal use in accordance with the Holding
+ Company's car scheme.
+
+
+
+
+ 120
+----
+GAMMON PAKISTAN LIMITED
+
+
+40 FINANCIAL ASSETS AND LIABILITIES
+ The Group's exposure to interest rate risk on its financial assets and liabilities are summarized as follows:
+ 2025
+ Interest/mark up bearing Not interest /
+ Maturity Maturity
+ Total upto one after one mark up
+ Sub-total
+ year year bearing
+ Rupees
+ Financial assets
+ Financial assets carried at amortized cost
+ Long term security deposits 1,350,600 - - - 1,350,600
+ Contract receivables 44,457,835 - - - 44,457,835
+ Other receivables 16,139,017 - - - 16,139,017
+ Contract asset 65,049,779 - - - 65,049,779
+ Cash and bank balances 45,731,931 899,948 - 899,948 44,831,983
+ 172,729,162 899,948 - 899,948 171,829,213
+ Financial liabilities
+ Financial liabilities carried at amortized cost
+ Trade and other payables 193,153,061 - - - 193,153,061
+ Unclaimed dividends 1,442,230 - - - 1,442,230
+ Deferred liability 4,642,963 - - - 4,642,963
+ Joint venture partner's advances 30,059,542 - - - 30,059,542
+ 229,297,796 - - - 229,297,796
+ On balance sheet gap (56,568,634) 899,948 - 899,948 (57,468,583)
+ Off Balance sheet Items
+ Financial contingencies and commitments
+ (136,794,238) - - - (136,794,238)
+ Total Gap (193,362,872) 899,948 - 899,948 (194,262,821)
+ 2024
+ Interest/mark up bearing Not interest /
+ Maturity Maturity
+ Total upto one after one mark up
+ Sub-total
+ year year bearing
+ Rupees
+ Financial assets
+ Financial assets carried at amortized cost
+ Long term security deposits 3,750,600 - - - 3,750,600
+ Contract receivables 45,065,957 - - - 45,065,957
+ Other receivables 4,015,220 - - - 4,015,220
+ Contract asset 65,049,779 - - - 65,049,779
+ Cash and bank balances 3,314,907 899,948 - 899,948 2,414,959
+ 121,196,463 899,948 - 899,948 120,296,515
+ Financial liabilities
+ Financial liabilities carried at amortized cost
+ Trade and other payables 203,472,646 - - - 203,472,646
+ Unclaimed dividends 1,442,230 - - - 1,442,230
+ Deferred liability 6,402,590 - - - 6,402,590
+ Joint venture partner's advances 30,059,542 - - - 30,059,542
+ 241,377,008 - - - 241,377,008
+ On balance sheet gap (120,180,545) 899,948 - 899,948 (121,080,493)
+ Off Balance sheet Items
+ Financial contingencies and commitments
+ (136,794,238) - - - (136,794,238)
+ Total Gap (256,974,783) 899,948 - 899,948 (257,874,731)
+40.1 Effective interest rates are mentioned in the respective notes to the financial statements.
+
+
+
+
+ 121

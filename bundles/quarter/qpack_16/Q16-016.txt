@@ -1,0 +1,27 @@
+Label: Q16-016
+
+FILE r.pdf pages=109 ocr=False consolidated_statements=True
+===== PLC page 68 =====
+CONSOLIDATED STATEMENT OF PROFIT OR LOSS
+FOR THE YEAR ENDED JUNE 30, 2026
+   2026   2025
+   Note - - - - - - - Rupees - - - - - - -
+Income from vehicle plying for hire   18   -   10,489,989
+Cost of sales   19   (313,848)   -
+Gross (loss) / profit   (313,848)   10,489,989
+Administrative and operating expenses   20   (13,621,133)   (10,680,534)
+Financial charges   21   (25,231)   (1,725)
+   (13,646,364)   (10,682,259)
+Other income   22   14,894,139   15,400,272
+Profit before income tax and levy (final & minimum tax)   933,927   15,208,002
+Final taxes   23.1   -   -
+Minimum tax differential   23.2   -   -
+Profit before income tax   933,927   15,208,002
+Income tax
+   Current   23.3   (5,168,634)   (4,734,034)
+(Loss) / Profit after income tax   (4,234,707)   10,473,968
+(Loss) / Earnings per share   24   (0.39)   0.97
+The annexed notes 1 to 34 form an integral part of these consolidated financial statements.
+   Director
+   Annual Report 2026 / 66
+

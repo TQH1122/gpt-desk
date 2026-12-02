@@ -1,0 +1,802 @@
+Label: N19-001
+Company: Dawood Equities Limited
+Report year (YEAR): 2024
+
+DAWOOD EQUITIES LIMITED
+ETHICS AND BUSINESS PRACTICES
+
+As per the Corporate Governance guidelines, the Company has circulated a "Code of Ethics" for compliance. It
+has been signed by all directors and employees of the Company acknowledging their understanding and acceptance
+of the Code.
+
+PATTERN OF SHAREHOLDING
+
+The detailed pattern of the shareholding and categories of shareholders of the Company as at June 30, 2024, as
+required under the listing regulations, have been appended to this Annual Report.
+
+POST BALANCE SHEET DATE EVENT / DIVIDEND
+
+The directors recommended no cash dividend, whether interim or final, for the financial year ended June 30, 2024.
+No circumstances have arisen since the Balance Sheet date, which require adjustment to disclosure in the Financial
+Statements
+
+RELATED PARTY TRANSACTION
+
+In order to comply with the requirements of listing regulations, the Company has presented all related party
+transactions before the Audit Committee and Board for their review and approval. The details of all related party
+transactions have been provided in note 31 of the annexed audited financial statements. All transactions between
+your company and connected person/related parties are carried at an arm's length basis except for those transactions
+whose justification has been recorded.
+
+AUDITORS
+
+The retiring auditors M.Yusuf Adil & Company Chartered Accountants have completed their assignment and
+offered themselves for reappointment. The Board recommends their reappointment and a resolution proposing
+the appointment of M.Yusuf Adil & Company Chartered Accountants as auditors of the Company for the financial
+year 2024-25 will be submitted at the forthcoming Annual General Meeting for approval.
+
+SUSTAINABILITY RISK DISCLOSURE - SUSTAINABILITY MANAGEMENT (ESG)
+
+During the year, the Securities and Exchange Commission of Pakistan issued certain amendments (in relation to
+Regulation 10) of the Listed Companies (Code of Corporate Governance) Regulations, 2019 through its notification
+dated June 12, 2024. Currently, the Board is assessing these amendments and compliance thereof, as applicable,
+will be performed through a new or existing Committee in due course of time.
+
+FUTURE OUTLOOK
+
+The future prospects of your Company are exceedingly promising on account of the Management's efforts towards
+increasing the Company's market share and through wider participation in all its business segments. The year 2025
+is expected to be another growth year for PSX and the Company. The Company is striving to yield better volumes
+from its existing clientele as well as prospective financial institution, by expanding and growing relationships with
+them through the Company's premium suite of services. This includes offering novel products and services through
+augmenting the Company's high quality Research.
+
+
+
+
+Junaid Dada Abdul Aziz Habib
+Chairman Chief Executive Officer
+
+Karachi: September 27, 2024
+
+
+ 15
+----
+DAWOOD EQUITIES LIMITED
+
+ Pattern Of Shareholding As On June 30, 2024
+
+Shareholder's Detail Shareholders Shares Held %
+
+Directors and their Spouse(s) and Minor Children 7 1,981,419 7.21
+Mr. Areeb Shujaat 98 0.00
+Mr. Aziz Habib 1 0.00
+Mr. Junaid Zakaria Dada 1,980,001 7.20
+Mr. Khalid Yousuf 658 0.00
+Mr. Muhammad Abbas 550 0.00
+Mrs. Sobia Saif 110 0.00
+Mr. Saifullah 1 0.00
+
+Associated Companies, Undertaking And Related Parties. - - -
+
+Executives - - -
+
+Public Sector Companies and Corporations - - -
+
+Banks, Development Finance Institutions, Non-Banking Finance
+Companies, Insurance Companies, Takaful, Modarabas and Pension 18 9,270,561 33.71
+Funds
+
+EQUITY INTERNATIONAL (PVT) LTD 4,145,489
+B. R. R. INVESTMENT (PRIVATE) LIMITED 2,767,210
+VORSON (PRIVATE) LIMITED 676,000
+ICON CONSULTANTS (PRIVATE) LIMITED 536,350
+TAG CONSULTING (PVT.) LIMITED 330,250
+DAWOOD EQUITIES LIMITED - MF 300,500
+EVALUATION GRID (PRIVATE) LIMITED 247,350
+RS PUBLISHERS (PRIVATE) LIMITED 110,000
+MRA SECURITIES LIMITED - MF 75,000
+TRUSTEE-FIRST DAWOOD INV. BANK LTD. &
+ OTHER EMPOLYEES P.FUND 36,000
+SALIM SOZER SECURITIES (PRIVATE) LIMITED 30,000
+IMPERIAL INVESTMENT (PVT) LTD. 7,150
+SHAFFI SECURITIES (PVT) LIMITED 3,000
+NCC - PRE SETTLEMENT DELIVERY ACCOUNT 2,379
+SARFRAZ MAHMOOD (PRIVATE) LTD 1,650
+PRUDENTIAL SECURITIES LIMITED 1,133
+CAPITAL VISION SECURITIES (PVT) LTD. 550
+ESCORTS INVESTMENT BANK LIMITED 550
+
+General Public 2,673 16,248,020 59.08
+Total 2,698 27,500,000 100.00
+Shareholders holding 5% or more
+
+ Name Shares held Percentage
+Mr. Ayaz Dawood 5,309,344 19.31
+Equity International (Pvt.) Ltd. 4,145,489 15.07
+B. R. R. INVESTMENT (PRIVATE) LIMITED 2,767,210 10.06
+Mr. Junaid Zakaria Dada 1,980,001 7.20
+
+
+ 22
+----
+DAWOOD EQUITIES LIMITED
+
+ STATEMENT OF FINANCIAL POSITION
+ As At June 30, 2024
+
+ June 30, 2024 June 30, 2023
+ Note --------------- (Rupees) ---------------
+ASSETS
+Non-current assets
+Property and equipment 6 8,931,031 10,561,203
+Investment property 7 4,434,122 4,790,998
+Intangible assets 8 6,000,000 6,000,000
+Long term deposits 9 2,150,000 2,150,000
+Deferred tax asset 10 24,767,589 29,767,589
+ 46,282,742 53,269,790
+Current assets
+Short term investments 11 75,409,140 55,231,309
+Trade debts 12 201,676,331 175,231,732
+Receivable against margin finance 11,767,141 10,450,883
+Advances deposits and prepayments 13 95,033,216 23,292,377
+Other receivables 14 23,729,339 16,054,491
+Taxation - net 3,146,145 11,114,374
+Bank balances 15 18,523,967 9,098,148
+ 429,285,279 300,473,314
+Total assets 475,568,021 353,743,104
+EQUITY AND LIABILITIES
+Capital and reserves
+Share capital 16 275,000,000 274,965,000
+Reserves 16,175,376 (24,745,000)
+ 291,175,376 250,220,000
+Non current liabilities
+
+Rental deposits 25,000 25,000
+Lease liability 17 694,229 1,335,017
+ 719,229 1,360,017
+Current liabilities
+Trade and other payables 18 138,228,865 37,407,250
+Unclaimed dividend 230,336 230,336
+Short term running finance facility 19 44,573,427 63,934,041
+Current portion of lease liability 17 640,788 591,460
+ 183,673,416 102,163,087
+Total equity and liabilities 475,568,021 353,743,104
+Contingencies and commitments 20
+The annexed notes from 1 to 41 form an integral part of these financial statements
+
+
+
+
+ Chief Executive Director Chief Financial Officer
+
+
+ 32
+----
+DAWOOD EQUITIES LIMITED
+ - Provisions of and directives issued under the Act;
+
+ - Securities Brokers (Licensing and Operations) Regulations, 2016;
+
+ - Futures Brokers (Licensing and Operations) Regulations Act;
+
+ - Central Depository Company of Pakistan Limited (CDC) Regulations; and
+
+ - Futures Brokers (Licensing and Operations) Regulations, 2018.
+
+ Where provisions of and directives issued under the Act and the regulations differ from the IFRS Standards,
+ the provisions of and directives issued under the Act and the regulations have been followed.
+
+2.2 Basis of Measurement
+
+ These financial statements have been prepared under the historical cost convention, except:
+
+ - Listed securities, other than related party are stated at fair value;
+ - Unlisted securities, related party, are accounted for at embedded value; and
+ - Lease liability at present value.
+
+2.3 Functional and presentation currency
+
+ These financial statements are presented in Pakistani Rupees which is the functional and presentation currency
+ of the Company.
+
+2.4 Use of estimates and judgments
+
+ The preparation of these financial statements in conformity with approved accounting standards requires
+ management to make estimates, assumptions and use judgements that affect the application of policies and
+ reported amounts of assets and liabilities and income and expenses. Estimates, assumptions and judgements
+ are continually evaluated and are based on historical experience and other factors, including reasonable
+ expectations of future events. Actual results may differ from these estimates. Revisions to accounting estimates
+ are recognised in the period in which the estimate is revised if the revision affects only that period, or in the
+ period of the revision and in future periods, if the revision affects both current and future periods.
+
+ Critical judgements
+
+ The areas where various assumptions and estimates are significant to the Company's financial statements or
+ where judgement was exercised in application of accounting policies are as follows:
+
+ Note
+
+ a) determining the residual values and useful lives of the property and equipment 5.1
+
+ b) impairment of financial assets and provisions - for expected credit loss allowance 5.6.3
+
+ c) impairment of non financial assets 5.5
+
+ d) provision for taxation including deferred tax 5.4
+
+ e) provision against liability and contingencies 5.16
+
+ f) lease liabilities 5.9.1
+
+
+ 39
+----
+DAWOOD EQUITIES LIMITED
+ June 30, 2024 June 30, 2023
+12. TRADE DEBTS Note --------------- (Rupees) ---------------
+ - Secured 12.1 189,450,738 141,596,201
+ - Unsecured 185,008,348 202,499,205
+ 374,459,086 344,095,406
+ Allowance for expected credit losses 12.6 (172,782,755) (168,863,675)
+ 201,676,331 175,231,731
+12.1 Trade debts are secured against property and shares.
+
+12.2 The amount receivable from related parties and the maximum aggregate amount with reference to month end
+ balance during the year are as follows:
+ June 30, 2024 June 30, 2023
+ Maximum Maximum
+ Name of related party Outstanding Outstanding
+ aggregate aggregate
+ balance balance
+ amount amount
+ ------------------------------ (Rupees) ---------------------------
+ Equity International (Private) Limited 612,431 6,358,552 2,568,793 2,966,150
+ B. R. R. Investment (Private) Limited 284,968 55,305,788 4,175 29,187,074
+ FDIBL and Employee Provident Fund 137,432 16,660,113 3,358 17,884,684
+ Muhammad Abbas Rizvi 5,449 5,449 - -
+ Abdul Aziz Habib 1,212 1,212 - -
+ Junaid Dada 4,003 4,003 - -
+ Muhammad Khalid 77,994 77,993 - -
+ Rafique Dawood - - 445 2,445,787
+ Areeb Shujaat 58,150 675,309 350,259 822,975
+ Ayaz Dawood - 15,232,387 2,010,029 22,873,430
+ Sobia Saif 2,378,470 2,722,191 364,393 950,442
+ Saifullah 1,471,929 1,823,323 369,821 1,065,557
+ Salman Yaqoob 4,351,798 6,343,810 2,738,362 3,607,734
+ Nabeel Arif 7,836,854 11,405,846 7,547,155 8,490,044
+ 17,220,690 116,615,977 15,973,214 99,448,281
+
+12.3 Ageing analysis of trade receivables
+ June 30, 2024 June 30, 2023
+ Due from Other Due from Other
+ Total Total
+ Related Parties Parties Related Parties Parties
+ ------------------------------ (Rupees) ---------------------------
+ Not Overdue: - - - - - -
+ Past Due (Less than 30 days) 13,720,465 70,630,611 84,351,076 4,874,951 23,523,374 28,398,325
+ Past Due (Less than 60 days) 2,037,150 30,749,492 32,786,642 883,637 16,288,159 17,171,796
+ Past Due (Less than 90 days) 1,374,917 17,256,707 18,631,624 440,464 3,213,190 3,653,654
+ Past Due (Less than 365 days) 1,906 50,862,126 50,864,032 9,774,161 79,536,835 89,310,996
+ Past Due (Over 365 days) 86,252 187,739,460 187,825,712 - 205,560,635 205,560,635
+ Total trade receivables 17,220,690 357,238,396 374,459,086 15,973,213 328,122,193 344,095,406
+ Impairment provision for trade
+ - (172,782,755) (172,782,755) - (168,863,675) (168,863,675)
+ receivable
+ 17,220,690 184,455,641 201,676,331 15,973,214 159,258,518 175,231,731
+
+
+ 55
+----
+DAWOOD EQUITIES LIMITED
+12.4 Ageing analysis of trade receivables
+ June 30, 2024
+
+ Impairment
+ Past Due Past Due Past Due Past Due Past Due
+ Not provision for Net trade
+ Name of Related Party (Less than (Less than (Less than (Less than (Over 365
+ Overdue trade receivable
+ 30 days) 60 days) 90 days) 365 days) days)
+ receivable
+
+ ------------------------------------------------------------------------ (Rupees) ------------------------------------------------------------------------
+ Equity International (Private) Limited - 612,431 - - - - - 612,431
+
+ B. R. R. Investment (Private) Limited - 284,968 - - - - - 284,968
+ FDIBL and Employee Provident Fund - 137,432 - - - - - 137,432
+
+ Muhammad Abbas Rizvi - - - - 700 4,749 - 5,449
+ Abdul Aziz Habib - - - - 500 712 - 1,212
+ Junaid Dada - - 500 - 3,503 - 4,003
+
+ Muhammad Khalid - - - - 706 77,288 - 77,994
+ Areeb Shujaat - 18 58,133 - - - - 58,151
+ Ayaz Dawood - - - - - - - -
+ Sobia Saif - 1,364,196 680,682 333,591 - - - 2,378,469
+
+ Saifullah - 1,471,929 - - - - - 1,471,929
+ Salman Yaqoob - 2,740,811 569,661 1,041,326 - - - 4,351,798
+
+ Nabeel Arif - 7,108,680 728,174 - - - - 7,836,854
+
+ Total - 13,720,465 2,037,150 1,374,917 1,906 86,252 - 17,220,690
+
+
+
+ June 30, 2023
+
+ Impairment
+ Past Due Past Due Past Due Past Due Past Due
+ Not provision for Net trade
+ Name of Related Party (Less than (Less than (Less than (Less than (Over 365
+ Overdue trade receivable
+ 30 days) 60 days) 90 days) 365 days) days)
+ receivable
+
+ ------------------------------------------------------------------------ (Rupees) ------------------------------------------------------------------------
+ Equity International (Private) Limited - 2,065,920 502,873 - - - - 2,568,793
+ B. R. R. Investment (Private) Limited - 4,175 - - - - - 4,175
+ FDIBL and Employee Provident Fund - 3,358 - - - - - 3,358
+ Rafique Dawood - 445 - - - - - 445
+ Areeb Shujaat - 20,386 13 435 329,425 - - 350,259
+ Ayaz Dawood - 2,010,029 - - - - - 2,010,029
+ Sobia Saif - 105,323 142,365 12,961 103,744 - - 364,393
+ Saifullah - 369,821 - - - - - 369,821
+ Salman Yaqoob - 20,080 23,210 19,336 2,675,735 - - 2,738,361
+ Nabeel Arif - 258,989 215,178 407,732 6,665,257 - - 7,547,156
+ 4,874,950 883,639 440,464 9,774,161 - - 15,973,214
+
+
+ 56
+----
+DAWOOD EQUITIES LIMITED
+12.5 The age analysis of the trade debts required under the Securities Brokers (Licensing and Operations) Regulations,
+ 2016 is as under:
+
+
+
+ June 30, 2024 June 30, 2023
+ Due from Other Due from Other
+ Total Total
+ related parties parties related parties parties
+ ------------------------------------------------------------ (Rupees) ------------------------------------------------------------
+ Upto five days 2,210,792 31,425,294 33,636,087 2,754,450 10,176,364 12,930,814
+ More than five days 15,009,898 325,813,102 340,822,999 13,218,763 317,945,829 331,164,592
+ 17,220,690 357,238,396 374,459,086 15,973,213 328,122,193 344,095,406
+
+
+
+ June 30, 2024 June 30, 2023
+12.6 Allowance for expected credit loss Note --------------- (Rupees) ---------------
+
+ Opening balance 168,863,675 159,852,198
+ Provision made during the year 3,919,080 9,011,477
+ Closing balance 172,782,755 168,863,675
+
+
+
+12.7 The Company holds securities having value of Rs. 4,240 million (June 30, 2023: Rs. 2,950 million) in its sub-
+ accounts for its clients within the Central Depository System of the Central Depository Company of Pakistan
+ Limited. Securities beneficially held by the Company's clients pledged with the PSX Limited are Rs. 195.35
+ million (June 30, 2023: Rs. 101.6 million).
+
+
+13. ADVANCES DEPOSITS AND PREPAYMENTS
+
+ Trade deposits 13.1 94,569,907 22,076,493
+ Advance to employees - secured 213,309 537,884
+ Prepayments 250,000 678,000
+ 95,033,216 23,292,377
+
+
+
+13.1 This represents deposits maintained with National Clearing Company of Pakistan Limited (NCCPL) in respect
+ of future, ready and margin trading transactions. These deposits carry profit at variable rates.
+
+
+14. OTHER RECEIVABLES
+
+ Un-secured
+ Receivable from NCCPL 14,909,763 14,271,749
+ Receivable from PMEX 559,461 738,297
+ Other receivables 8,260,115 1,044,445
+ 23,729,339 16,054,491
+
+
+ 57
+----
+DAWOOD EQUITIES LIMITED
+ June 30, 2024 June 30, 2023
+15. BANK BALANCES Note --------------- (Rupees) ---------------
+
+ Cash at bank
+ - in current accounts 11,688,888 6,767,771
+ - in savings accounts 15.1 6,835,079 2,330,377
+ 18,523,967 9,098,148
+
+ Balance in cash at bank pertaining to:
+
+ - clients 15,925,912 2,772,520
+ - brokerage house 2,598,055 6,325,628
+ 18,523,967 9,098,148
+
+15.1 These carry markup at the rate of 9% to 15% (June 30, 2023: 8% to 14%) per annum.
+
+16. SHARE CAPITAL
+
+ June 30, 2024 June 30, 2023 June 30, 2024 June 30, 2023
+ --------- (Number of Shares) --------- --------------- (Rupees) ---------------
+ Authorised share capital
+ 30,000,000 30,000,000 Ordinary shares of Rs.10/- each 300,000,000 300,000,000
+
+ Issued, subscribed and paid up
+ 25,000,000 24,996,500 Ordinary shares of Rs.10 each fully paid in cash 250,000,000 249,965,000
+ Ordinary shares of Rs. 10 each issued as fully paid
+ 2,500,000 2,500,000 bonus shares 25,000,000 25,000,000
+ 27,500,000 27,496,500 275,000,000 274,965,000
+
+16.1 The Company has one class of ordinary shares which carry no right to fixed income. The holders of shares
+ are entitled to receive dividends and are entitled to one vote per share at meetings of the Company. All shares
+ rank equally with regard to the Company's residual assets.
+
+16.2 PATTERN OF SHAREHOLDINGS
+
+ Following are the shareholders having more than 5% holding.
+
+ June 30, 2024 June 30, 2023
+ Name of shareholder Shares Held Percentage Shares Held Percentage
+ (Number) (%) (Number) (%)
+
+
+ Ayaz Dawood 5,309,344 19.31% 5,304,344 19.29%
+ Equity International (Private) Limited 4,145,489 15.07% 3,113,989 11.33%
+ Junaid Zakaria Dada 1,980,001 7.20% 1,980,001 7.20%
+ B. R. R. Investment (Private) Limited 2,767,210 10.06% - -
+ 14,202,044 51.64% 10,398,334 37.82%
+
+
+ 58
+----
+DAWOOD EQUITIES LIMITED
+20.6 Commitment against unrecorded transactions executed before year end having settlement date subsequent
+ to year end:
+
+ June 30, 2024 June 30, 2023
+ Note --------------- (Rupees) ---------------
+ For purchase of shares 245,230,165 170,373,266
+ For sale of shares 222,966,330 192,040,314
+
+21. REVENUE FROM CONTRACT WITH CUSTOMERS
+
+ - brokerage commission - net 21.1 100,508,176 50,449,397
+ - underwriting commission - net 21,904,401 5,685,173
+ 21.2 122,412,577 56,134,570
+
+ - custody / laga / National clearing and settlement fees 7,236,546 4,901,861
+ - brokerage commission on subscription 1,177,597 684
+ - income from margin finance 2,531,535 777,026
+ - dividend income 794,513 525,650
+ 134,152,768 62,339,791
+
+
+21.1 Brokerage commission pertains to
+
+ Institutional clients 20,133,987 10,321,386
+ Retail customers / Individual 80,374,189 40,128,011
+ 100,508,176 50,449,397
+
+
+21.2 Brokerage commission and underwriting commission:
+
+ Brokerage commission 111,343,505 57,007,819
+ Underwriting commission 24,371,494 6,077,495
+ Gross commission 135,714,999 63,085,314
+ Sales tax (13,302,422) (6,950,744)
+ 122,412,577 56,134,570
+
+
+22. CAPITAL GAIN / (LOSS) ON DISPOSAL OF
+ INVESTMENTS - NET
+ Capital gain / (loss) in ready and future market - net 18,523,411 (729,488)
+
+23. NET UNREALISED GAIN ON RE-MEASUREMENT OF
+ INVESTMENTS CLASSIFIED AS FINANCIAL ASSETS
+ AT FAIR VALUE THROUGH PROFIT OR LOSS
+
+ Net unrealised gain on re-measurement of investments 2,692,197 3,714,377
+ Net unrealised loss on re-measurement of investments (358,857) (2,275,407)
+ 2,333,340 1,438,970
+
+
+ 61
+----
+DAWOOD EQUITIES LIMITED
+Credit quality of bank balances can be assessed with reference to external credit ratings as follows:
+
+
+ Long term Short term
+ Bank Agency Date June 30, 2024 June 30, 2023
+ rating rating
+ --------------- (Rupees) ---------------
+
+Bank Al-Habib Limited PACRA June 30, 2024 AAA A-1+ 5,679,385 444,370
+Habib Metropolitan Bank Limited PACRA June 30, 2024 AA+ A-1+ 3,585,604 5,255,932
+MCB Bank Limited PACRA June 30, 2024 AAA A-1+ 2,251,172 290,061
+Albaraka Bank (Pakistan) Limited JCR-VIS June 30, 2024 A+ A-1 610,697 1,475,351
+Bank Al-Falah Limited PACRA June 30, 2024 AAA A-1+ 5,069,290 627,736
+The Bank of Khyber JCR-VIS June 30, 2024 A+ A-1 71,272 71,272
+United Bank Limited JCR-VIS June 30, 2024 AAA A-1+ 33,981 25,246
+Bank Islami Pakistan Limited PACRA June 30, 2024 AA- A-1 724,854 69,440
+Dubai Islamic Bank Pakistan
+ JCR-VIS June 30, 2024 AA A-1+ 57,509 60,345
+Limited
+Meezan Bank Limited JCR-VIS June 30, 2024 AAA A-1+ 440,203 778,395
+ 18,523,967 9,098,148
+
+
+Concentration of credit risk exists when changes in economic or industry factors similarly affect groups of
+counterparties whose aggregate credit exposure is significant in relation to the Companys total credit exposure.
+The Company's portfolio of financial instruments is broadly diversified and transactions are entered into with
+diverse credit-worthy counterparties thereby mitigating any significant concentrations of credit risk.
+
+b) Liquidity risk
+
+ Liquidity risk is the risk that the Company will encounter difficulty in meeting its financial obligations
+ as they fall due. Liquidity risk arises because of the possibility that the Company could be required to
+ pay its liabilities earlier than expected or face difficulty in raising funds to meet commitments associated
+ with financial liabilities as they fall due. Prudent liquidity risk management implies maintaining sufficient
+ cash and marketable securities, the availability of funding to an adequate amount of committed credit
+ facilities and the ability to close out market positions due to the dynamic nature of the business. The
+ Company's treasury aims at maintaining flexibility in funding by keeping committed credit lines available.
+
+ The following are the contractual maturities of financial liabilities, including estimated interest payments
+ in case of lease liability:
+
+
+ June 30, 2024
+ Carrying Contractual Less than one More than one
+ Amount Cash flows year year
+ ------------------------------------ (Rupees) ------------------------------------
+Financial liabilities
+
+Trade and other payables 137,717,851 137,717,851 137,717,851 -
+Lease liability 1,335,017 1,335,017 640,788 694,229
+Unclaimed dividend 230,336 230,336 230,336 -
+Rental deposits 25,000 25,000 - 25,000
+Short term running finance facility 44,573,427 44,573,427 44,573,427 -
+
+ 66
+----
+DAWOOD EQUITIES LIMITED
+
+ Carrying
+ Level 1 Level 2 Level 3 Total
+ value
+ Financial liabilities - measured at amortised cost -------------------------- (Rupees) ------------------------
+
+ Trade and other payables 37,407,250 - - - 37,407,250
+ Unclaimed dividend 230,336 - - - 230,336
+ Bank overdraft 63,934,041 - - - 63,934,041
+ Lease liability 1,926,477 - - - 1,926,477
+ Rental deposits 25,000 - - - 25,000
+ 103,523,104 - - - 103,523,104
+
+33. PROVIDENT FUND
+
+34. RELATED PARTY TRANSACTIONS
+
+ Related parties comprises member companies, directors, key management personnel of member companies
+ and various other related parties that has an interest in the Company and has significant influence over the
+ Company. Details of transactions with related parties during the year, other than those which have been
+ disclosed elsewhere in these financial statements, are as follows:
+
+ June 30, 2024 June 30, 2023
+34.1 Nature of relationship Nature of transaction Note --------------- (Rupees) ---------------
+
+ Sponsors / Major shareholders
+
+ Rafique Dawood Commission earned from brokerage transactions - 2,643
+
+ Ayaz Dawood Commission earned from brokerage transactions 517,685 287,405
+
+ Equity International (Pvt) Limited Commission earned from brokerage transactions 87,126 26,295
+
+ B. R. R. Investment (Private) Limited Commission earned from brokerage transactions 1,454,485 451,091
+
+ Directors
+
+ Areeb Shujaat Commission earned from brokerage transactions 1,351 1,650
+
+ Sobia Saif Commission earned from brokerage transactions 104,338 60,506
+
+ Saifullah Commission earned from brokerage transactions 375,196 143,433
+
+ Key Management Personal
+
+ Salman Yaqoob Commission earned from brokerage transactions 80,432 30,927
+
+ Provident fund employer's contribution 34.2 149,800 126,163
+
+ Nabeel Arif Commission earned from brokerage transactions 220,300 47,038
+
+ Provident fund employer's contribution 34.2 123,491 105,213
+
+ 70
+----
+DAWOOD EQUITIES LIMITED
+34.2 The Company is part of group's provident fund as a whole according to trust deed.
+
+34.3 Following are the related parties with whom the Company had entered into transactions during the year:
+
+
+ Aggregate percentage
+ Number of shares held
+ Related party Basis of relationship shareholding in the
+ in the company
+ Company
+
+ Ayaz Dawood Sponsor / Major shareholder 5,309,344 19.31%
+ Equity International (Private)
+ Sponsor / Major shareholder 4,145,489 15.07%
+ Limited
+ Mr. Areeb Shujaat Directors 98 0.00%
+ Mr. Junaid Zakaria Dada Directors 1,980,001 7.20%
+ Mrs. Sobia Saif Directors 110 0.00%
+ Mr. Khalid Yousuf Directors 658 0.00%
+ Mr. Muhammad Abbas Directors 550 0.00%
+ Mr. Saifullah Directors 1 0.00%
+ Directors / Key management
+ Mr. Aziz Habib 1 0.00%
+ personal
+ B.R.R. Investment (Private) Limited Sponsor / Major shareholder 2,767,210 10.06%
+ Salman Yaqoob Key management personal Nil Nil
+ Nabeel Arif Key management personal Nil Nil
+
+
+
+35. REMUNERATION OF DIRECTORS AND EXECUTIVES
+ Chief Executive Directors Executives
+ June 30, June 30, June 30, June 30, June 30, June 30,
+ 2024 2023 2024 2023 2024 2023
+ ----------------------------------------------- (Rupees) ----------------------------------------------
+ Managerial remuneration 1,210,000 1,160,004 - - 2,618,933 2,104,663
+ Directors' fees - - - - - -
+ Rent and house maintenance 484,000 464,004 - - 1,047,573 841,863
+ Reimbursable expenses - - - - - -
+ Utilities 121,000 116,004 - - 261,893 210,463
+ Medical - - - - - -
+ Conveyance - - - - - -
+ 1,815,000 1,740,012 - - 3,928,399 3,156,989
+
+ ------------------------------------------ (Numbers)-------------------------------------------------
+ Person(s) 1 1 7 7 2 2
+
+
+ 71
+----
+DAWOOD EQUITIES LIMITED
+37. COMPUTATION OF LIQUID CAPITAL BALANCE
+
+ The below statement has been prepared in accordance with regulation 6(3) and schedule III of the Securities
+ Broker (Licensing and Operations) Regulations, 2016.
+
+
+ Value in Hair Cut / Net Adjusted
+ S. No. Head of account Note
+ Rupees Adjustments Value
+ 1. Assets
+ 1.1 Property & Equipment, Right of use asset and Investment property 5&6 13,365,153 100% -
+
+ 1.2 Intangible Assets 8 6,000,000 100% -
+
+ 1.3 Investment in Govt. Securities - - -
+
+ 1.4 Investment in Debt. Securities
+ If listed than:
+ i. 5% of the balance sheet value in the case of tenure upto 1 year. - 5% -
+ ii. 7.5% of the balance sheet value, in the case of tenure from 1-3 years. - 7.5% -
+ iii. 10% of the balance sheet value, in the case of tenure of more than 3 years.
+ - 10% -
+ If unlisted than:
+ i. 10% of the balance sheet value in the case of tenure upto 1 year. - 10% -
+ ii. 12.5% of the balance sheet value, in the case of tenure from 1-3 years. - 12.5% -
+ iii. 15% of the balance sheet value, in the case of tenure of more than 3 years.
+ - 15% -
+
+ 1.5 Investment in Equity Securities
+ i. If listed 15% or VaR of each securities on the cutoff date as computed by 11.1 &
+ 53,618,807 9,666,270 43,952,537
+ the Securities Exchange for respective securities whichever is higher. 11.3
+ ii. If unlisted, 100% of carrying value. 21,790,333 100% -
+
+ 1.6 Investment in subsidiaries 100% -
+
+ 1.7 Investment in associated companies/undertaking
+ i. If listed 20% or VaR of each securities as computed by the Securities
+ Exchange for respective securities whichever is higher. - - -
+
+ ii. If unlisted, 100% of net value. 11.2 - 100% -
+ 1.8 Statutory or regulatory deposits/basic deposits with the exchanges, clearing
+ house or central depository or any other entity. 9 2,150,000 100% -
+
+ 1.9 Margin deposits with exchange and clearing house. 100,003,898 - 100,003,898
+
+ 1.10 Deposit with authorized intermediary against borrowed securities under SLB. - - -
+
+
+ 1.11 Other deposits and prepayments 13 250,000 100% -
+
+ 1.12 Accrued interest, profit or mark-up on amounts placed with financial
+ - - -
+ institutions or debt securities etc.(Nil)
+ 100% in respect of markup accrued on loans to directors, subsidiaries and
+ other related parties - 100% -
+
+ 1.13 Dividends receivables. - - -
+
+
+ 74
+----
+DAWOOD EQUITIES LIMITED
+
+ Value in Hair Cut / Net Adjusted
+S. No. Head of account Note
+ Rupees Adjustments Value
+
+1.14 Amounts receivable against Repo financing.
+ Amount paid as purchaser under the REPO agreement. (Securities
+ purchased under repo arrangement shall not be included in the - - -
+ investments.)
+
+1.15 i. Short Term Loan To Employees: Loans are Secured and Due for repayment 13
+ 213,309 - 213,309
+ within 12 months
+ ii. Advance tax net of provision - - -
+ iii. Receivables other than trade receivables 14 19,159,872 100% -
+
+1.16 Receivables from clearing house or securities exchange(s)
+ 100% value of claims other than those on account of entitlements against
+ trading of securities in all markets including MtM gains. 19,639,778 - 19,639,778
+
+1.17 Receivables from customers
+ i. In case receivables are against margin financing, the aggregate if (i) value of
+ securities held in the blocked account after applying VAR based Haircut, (ii)
+ cash deposited as collateral by the financee (iii) market value of any securities
+ deposited as collateral after applying VaR based haircut.
+ i. Lower of net balance sheet value or value determined through 11,767,141 - 11,767,141
+ adjustments.
+
+
+
+ ii. Incase receivables are against margin trading, 5% of the net balance sheet
+ value. - 5% -
+ ii. Net amount after deducting haircut
+ iii. Incase receivables are against securities borrowings under SLB, the amount
+ paid to NCCPL as collateral upon entering into contract, - - -
+ iii. Net amount after deducting haircut
+ iv. Incase of other trade receivables not more than 5 days overdue, 0% of the
+ net balance sheet value. 19,658,153 - 19,658,153
+ iv. Balance sheet value
+ v. Incase of other trade receivables are overdue, or 5 days or more, the
+ aggregate of (i) the market value of securities purchased for customers and
+ held in sub-accounts after applying VAR based haircuts, (ii) cash deposited as
+ collateral by the respective customer and (iii) the market value of securities 325,309,807 270,429,874 54,879,933
+ held as collateral after applying VaR based haircuts.
+ v. Lower of net balance sheet value or value determined through
+ adjustments
+ vi. 100% haircut in the case of amount receivable form related parties.
+ 16,994,600 13,133,475 3,861,125
+1.18 Cash and Bank balances
+ I. Bank Balance-proprietary accounts 15 2,598,055 - 2,598,055
+ ii. Bank balance-customer accounts 15 15,925,912 - 15,925,912
+ iii. Cash in hand 15 - - -
+
+1.19 Subscription money against investment in IPO/ offer for sale (asset) - - -
+
+1.2 Total assets 628,444,817 272,499,841
+
+
+
+
+ 75
