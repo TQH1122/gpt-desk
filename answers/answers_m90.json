@@ -1,0 +1,788 @@
+{
+  "M90-001": {
+    "said": [
+      {
+        "kind": "guidance",
+        "what": "Amgen expects non-GAAP EPS of $21.70 to $23.10 and a non-GAAP tax rate of 15.0% to 16.5%.",
+        "quote": "On a non-GAAP basis, EPS in the range of $21.70 to $23.10, and a tax rate in the range of 15.0% to 16.5%."
+      },
+      {
+        "kind": "risk",
+        "what": "Amgen expects denosumab sales to erode faster in 2026 as biosimilars launch globally.",
+        "quote": "For 2026, we continue to expect accelerated sales erosion driven by increased competition, as multiple biosimilars have launched globally."
+      },
+      {
+        "kind": "risk",
+        "what": "The FDA’s drug evaluation center proposed withdrawing TAVNEOS approval, citing effectiveness evidence and statements in the application.",
+        "quote": "On April 27, 2026, FDA’s Center for Drug Evaluation and Research (CDER) issued a proposal to withdraw approval of TAVNEOS, asserting that there is new information indicating lack of substantial evidence of effectiveness for the drug and that ChemoCentryx’s application that resulted in FDA approval contained untrue statements of material facts."
+      },
+      {
+        "kind": "driver",
+        "what": "Product sales grew 4% on 9% volume growth, partly offset by lower net prices and inventory levels.",
+        "quote": "Produ ct sales grew 4% , driven by 9% volume growth, partially offset by 2% lower net selling price and 2% from lower inventory levels."
+      },
+      {
+        "kind": "promise",
+        "what": "Amgen plans to start three Phase 3 MariTide studies in people with type 2 diabetes in 2026.",
+        "quote": "Three Phase 3 studies of MariTide in people living with T2D will be initiated in 2026."
+      },
+      {
+        "kind": "capital",
+        "what": "Amgen paid a $2.52 per share first-quarter dividend, up 6% from the same period in 2025.",
+        "quote": "The Company declared a first quarter 2026 dividend on December 9, 2025 of $2.52 per share that was paid on March 6, 2026 to all stockholders of record as of February 13, 2026, representing a 6% increase from the same period in 2025."
+      }
+    ]
+  },
+  "M90-002": {
+    "said": [
+      {
+        "kind": "capital",
+        "what": "Thermo Fisher committed $13 billion to acquisitions as part of its 2025 capital deployment.",
+        "quote": "This included $13 billion committed to M&A."
+      },
+      {
+        "kind": "outlook",
+        "what": "Thermo Fisher agreed to buy Clario to add clinical trial endpoint data capabilities and expand its digital clinical research offering.",
+        "quote": "Then in the fourth quarter, we announced a definitive agreement to acquire Clario, a leading provider of endpoint data solutions for clinical trials, adding high-growth capabilities to enhance clinical insights for our pharma and biotech customers and further accelerate the digital transformation of clinical research."
+      },
+      {
+        "kind": "capital",
+        "what": "Thermo Fisher returned $3.6 billion through buybacks and dividends during 2025.",
+        "quote": "Additionally, during the year we returned $3.6 billion of capital to shareholders through stock buybacks and dividends."
+      },
+      {
+        "kind": "outlook",
+        "what": "Management expects continued market share gains and sees its operating system supporting performance.",
+        "quote": "Our growth strategy is resonating with customers, positioning us for continued share gain, and our PPI Business System provides a strong foundation to continue our excellent operational performance."
+      }
+    ]
+  },
+  "M90-003": {
+    "said": [
+      {
+        "kind": "capital",
+        "what": "Toyota repurchased 35,554,800 shares for JPY 108,506,196,300 in September 2026.",
+        "quote": "Total number of shares repurchased 35,554,800 shares 3. Total purchase price for repurchase of shares JPY 108,506,196,300 4. Period of repurchase From September 1, 2026 to September 30, 2026"
+      },
+      {
+        "kind": "capital",
+        "what": "Toyota’s board authorized repurchases of up to 500 million shares for up to JPY 1,000 billion through August 4, 2027.",
+        "quote": "Total number of shares to be repurchased 500 million shares (maximum) (3) Total purchase price for repurchase of shares JPY 1,000 billion (maximum) (4) Period of repurchase From August 5, 2026 to August 4, 2027"
+      }
+    ]
+  },
+  "M90-004": {
+    "said": [
+      {
+        "kind": "guidance",
+        "what": "Netflix forecasts 2026 revenue of $50.7B-$51.7B at 1/1/2026 exchange rates.",
+        "quote": "For 2026, based on F/X rates as of 1/1/2026, we forecast revenue of $50.7B-$51.7B."
+      },
+      {
+        "kind": "guidance",
+        "what": "Netflix targets a 31.5% operating margin for 2026, including approximately $275M of acquisition-related expenses.",
+        "quote": "We’re targeting a 2026 operating margin of 31.5% (based on 1/1/26 F/X rates), up from 29.5% in 2025, which includes approximately $275M of acquisition-related expenses."
+      },
+      {
+        "kind": "capital",
+        "what": "Netflix increased aggregate bridge commitments to $42.2B to support the switch to an all-cash Warner Bros. transaction.",
+        "quote": "On January 19, 2026, we obtained an increase to our bridge facility commitments of $8.2B to support our change to an all-cash transaction, increasing our aggregate bridge facility commitments to $42.2B."
+      },
+      {
+        "kind": "guidance",
+        "what": "Netflix expects roughly $11B in 2026 free cash flow, assuming stable exchange rates and a cash content spending to amortization ratio of ~1.1x.",
+        "quote": "For 2026, assuming no material swings in F/X, we expect to generate free cash flow of roughly $11B, which assumes a cash content spend to content amortization ratio of ~1.1x."
+      },
+      {
+        "kind": "driver",
+        "what": "Membership growth, higher prices and advertising drove an 18% year-over-year increase in fourth-quarter revenue.",
+        "quote": "Q4 revenue grew 18% year over year (+17% on a foreign exchange (F/X) neutral basis), driven primarily by membership growth, higher pricing, and increased ad revenue."
+      },
+      {
+        "kind": "capital",
+        "what": "Netflix repurchased 18.9M shares for $2.1B, leaving $8.0B under its authorization.",
+        "quote": "During the quarter we repurchased 18.9M shares for $2.1B, leaving $8.0B remaining under our existing share repurchase authorization."
+      }
+    ]
+  },
+  "M90-005": {
+    "said": [
+      {
+        "kind": "driver",
+        "what": "Arista exceeded its AI networking and campus expansion goals and delivered $9 billion in revenue.",
+        "quote": "We exceeded both our AI networking and campus expansion goals, delivering profitable growth and revenue of $9 billion."
+      },
+      {
+        "kind": "driver",
+        "what": "Management credited 29% revenue growth and a 47.5% operating margin for quarterly net income above $1 billion.",
+        "quote": "By pairing 29% revenue growth with a disciplined 47.5% operating margin, Arista achieved a historic milestone: surpassing $1 billion in quarterly net income."
+      },
+      {
+        "kind": "outlook",
+        "what": "Arista acquired Broadcom’s VeloCloud portfolio to extend its offering for connecting data centers and distributed offices.",
+        "quote": "Arista Networks Acquired the VeloCloud® SD-WAN Portfolio from Broadcom VeloCloud enables customers to securely and efficiently interconnect data centers and distributed campus/branch offices while complementing Arista's existing portfolio."
+      }
+    ]
+  },
+  "M90-006": {
+    "said": [
+      {
+        "kind": "driver",
+        "what": "Apple Card loan markdowns and contract termination obligations cut Platform Solutions revenue by $2.26 billion, with a larger offset from credit reserves.",
+        "quote": "The decrease compared with the fourth quarter of 2024 reflected a reduction in net revenues of $2.26 billion from markdowns on the outstanding credit card portfolio related to the transfer of the Apple Card loans to held for sale and contract termination obligations in connection with the agreement to transition the program to another issuer, which was more than offset by a related reserve reduction in provision for credit losses."
+      },
+      {
+        "kind": "driver",
+        "what": "Higher completed merger and acquisition volumes lifted annual investment banking fees by 21%.",
+        "quote": "Investment banking fees were $ 9.34 billion, 21% higher than 2024, primarily due to significantly higher net revenues in Advisory, reflecting a significant increase in completed mergers and acquisitions volumes."
+      },
+      {
+        "kind": "capital",
+        "what": "Goldman returned $ 16.78 billion to common shareholders in 2025 through buybacks and dividends.",
+        "quote": "During the year, the firm returned $ 16.78 billion of capital to common shareholders, including $ 12.36 billion of common share repurchases ( 18.9 million shares at an average cost of $ 654.45 ) and $ 4.42 billion of common stock dividends."
+      },
+      {
+        "kind": "capital",
+        "what": "Goldman raised its quarterly common dividend to $ 4.50 per share from $4.00.",
+        "quote": "increased the quarterly dividend to $ 4.50 per common share from $4.00 per common share."
+      }
+    ]
+  },
+  "M90-007": {
+    "said": [
+      {
+        "kind": "guidance",
+        "what": "Wells Fargo set a new medium-term return on tangible common equity target of 17-18% after reaching its prior 15% target.",
+        "quote": "We achieved our prior ROTCE 5 target of 15% and have set a new medium-term target of 17-18%."
+      },
+      {
+        "kind": "outlook",
+        "what": "Management says it can devote more resources to growth now that it can expand the balance sheet.",
+        "quote": "We are excited to now compete on a level playing field and are able to dedicate even more resources to growth with the ability to grow our balance sheet."
+      },
+      {
+        "kind": "capital",
+        "what": "Wells Fargo returned $23 billion to shareholders, including $18 billion in common stock buybacks, and raised the common dividend per share by 13% in 2025.",
+        "quote": "We continued to operate with significant excess capital while returning $23 billion to shareholders through $18 billion in common stock repurchases and increasing our dividend per common share by 13% in 2025."
+      },
+      {
+        "kind": "risk",
+        "what": "The commercial net loan charge-off rate rose to 0.22% from 0.18% as office-related commercial real estate and commercial and industrial charge-offs increased.",
+        "quote": "Commercial net loan charge-offs as a percentage of average loans were 0.22% (annualized), up from 0.18% , driven by higher commercial real estate net loan charge-offs, predominantly in the office portfolio, and higher commercial and industrial net loan charge-offs."
+      }
+    ]
+  },
+  "M90-008": {
+    "said": [
+      {
+        "kind": "guidance",
+        "what": "Linde expects 2026 adjusted diluted EPS of $17.40 to $17.90, up 5% to 8% excluding estimated currency benefits.",
+        "quote": "For the full year 2026, the company expects adjusted diluted earnings per share to be in the range of $17.40 to $17.90, up 6% to 9% versus prior year or 5% to 8% when excluding estimated currency tailwinds."
+      },
+      {
+        "kind": "guidance",
+        "what": "Linde expects capital expenditures of $5.0 billion to $5.5 billion to support growth and its contracted gas backlog.",
+        "quote": "Full-year capital expenditures are expected to be in the range of $5.0 billion to $5.5 billion to support operating growth requirements, including the contractual sale of gas backlog."
+      },
+      {
+        "kind": "driver",
+        "what": "Fourth-quarter underlying sales rose 3%, with 2% from pricing and 1% from volumes, mainly from projects starting up.",
+        "quote": "Compared to prior year, underlying sales increased 3% from 2% price attainment and 1% volumes, primarily from project startups."
+      },
+      {
+        "kind": "capital",
+        "what": "Linde invested $5.3 billion in capital expenditures and returned $7.4 billion through dividends and buybacks net of issuances.",
+        "quote": "The company invested $5.3 billion in capital expenditures and returned $7.4 billion to shareholders in the form of dividends and share buybacks, net of issuances."
+      }
+    ]
+  },
+  "M90-009": {
+    "said": [
+      {
+        "kind": "guidance",
+        "what": "CrowdStrike raised its full-year net new ARR growth guidance to 27.7% at the midpoint, an acceleration over the prior fiscal year.",
+        "quote": "We are raising our full-year net new ARR growth expectations to 27.7%, at the midpoint, now an acceleration over the prior fiscal year."
+      },
+      {
+        "kind": "outlook",
+        "what": "A record second-quarter pipeline, strong retention, Falcon Flex momentum and AI adoption underpin management’s growth expectations.",
+        "quote": "Our record Q2 pipeline, continued strong retention, Falcon Flex momentum, and the AI technology wave are each tailwinds giving us conviction in CrowdStrike's growth trajectory."
+      },
+      {
+        "kind": "capital",
+        "what": "CrowdStrike expected split-adjusted trading to begin July 2, 2026, after distributing three additional shares for every share held on June 25, 2026.",
+        "quote": "Each stockholder of record at the close of business on June 25, 2026 (the “record date”) will receive, after the close of business on July 1, 2026, three additional shares for every share held on the record date, and trading is expected to begin on a split-adjusted basis on July 2, 2026."
+      },
+      {
+        "kind": "driver",
+        "what": "ARR rose 24% year-over-year to $5.51 billion with $255.8 million of net new ARR in the quarter.",
+        "quote": "Annual Recurring Revenue (ARR) grew 24% year-over-year to $5.51 billion as of April 30, 2026, of which $255.8 million was net new ARR added in the quarter."
+      }
+    ]
+  },
+  "M90-010": {
+    "said": [
+      {
+        "kind": "guidance",
+        "what": "SAP expects cloud and software revenue of €36.3 – 36.8 billion at constant currencies, up 12% to 13%.",
+        "quote": "€36.3 – 36.8 billion cloud and software revenue at constant currencies (2025: €32.54 billion), up 12% to 13% at constant currencies."
+      },
+      {
+        "kind": "outlook",
+        "what": "SAP expects cloud revenue growth to slow in the second quarter after first-quarter benefits specific to that period.",
+        "quote": "Cloud revenue growth was positively impacted by several quarter-specific effects, contributing to an expected deceleration of cloud revenue growth in the second quarter."
+      },
+      {
+        "kind": "capital",
+        "what": "SAP announced a buyback program of up to €10 billion running through December 31, 2027.",
+        "quote": "In January 2026, SAP announced a new share repurchase program with an aggregate volume of up to €10 billion and a term until December 31, 2027."
+      },
+      {
+        "kind": "risk",
+        "what": "SAP warned that a prolonged or worsening Middle East conflict could materially hurt the business.",
+        "quote": "Other impacts due to the evolving situation in the Middle East are currently unknown and could potentially subject our business to materially adverse consequences should the situation continue or even further escalate beyond its current scope."
+      },
+      {
+        "kind": "driver",
+        "what": "The €408 million Teradata settlement payment affected operating and free cash flow.",
+        "quote": "Operating cash flow and free cash flow were impacted by a payout of €408 million related to the settlement of the Teradata litigation case."
+      }
+    ]
+  },
+  "M90-011": {
+    "said": [
+      {
+        "kind": "guidance",
+        "what": "Dell expects FY27 revenue of $140 billion at the midpoint and EPS growth of 25%.",
+        "quote": "We have the portfolio, operating model and growing customer base to exceed our long-term growth targets in FY27, with expected revenue of $140 billion at the midpoint of our range and EPS growth of 25%."
+      },
+      {
+        "kind": "capital",
+        "what": "Dell announced a 20% dividend increase and a $10 billion increase in its repurchase authorization.",
+        "quote": "Announcing a cash dividend increase of 20% and $10 billion increase in share repurchase authorization"
+      },
+      {
+        "kind": "driver",
+        "what": "Quarterly AI-optimized server revenue rose 342% year over year to a record $9.0 billion.",
+        "quote": "Record quarterly AI-Optimized Servers revenue: $9.0 billion, up 342% year over year"
+      },
+      {
+        "kind": "capital",
+        "what": "Dell returned a record $7.5 billion to shareholders and generated annual operating cash flow of more than $11 billion.",
+        "quote": "Our strong execution drove record annual cash flow of more than $11 billion and record capital returned to shareholders of $7.5 billion."
+      }
+    ]
+  },
+  "M90-012": {
+    "said": [
+      {
+        "kind": "guidance",
+        "what": "Disney expects fiscal 2026 adjusted EPS to grow approximately 12% excluding the extra week.",
+        "quote": "We expect fiscal 2026 adjusted EPS growth of approximately 12%, excluding the impact of the 53 rd week."
+      },
+      {
+        "kind": "guidance",
+        "what": "Disney expects fiscal 2026 adjusted EPS to grow approximately 16% including the extra week.",
+        "quote": "We expect fiscal 2026 adjusted EPS growth of approximately 16%, including the impact of the 53 rd week."
+      },
+      {
+        "kind": "guidance",
+        "what": "Disney remains on track for a fiscal 2026 Entertainment streaming operating margin of at least 10%.",
+        "quote": "Importantly, we delivered our first double-digit Entertainment SVOD operating margin in Q2 and remain on track to deliver at least 10% for the full fiscal year 2026."
+      },
+      {
+        "kind": "guidance",
+        "what": "Disney expects third-quarter Sports operating income to fall approximately 14% as programming costs rise, including the timing of new rights agreements.",
+        "quote": "For Q3, we expect Sports segment operating income to decline by approximately 14% when compared to the prior-year quarter, driven by a double-digit percentage increase in programming expenses, including the timing of new rights agreements."
+      },
+      {
+        "kind": "outlook",
+        "what": "Disney expects year-over-year domestic parks attendance to improve in Q3 despite macroeconomic uncertainty for consumers.",
+        "quote": "While we acknowledge the potential impact of heightened global macro uncertainty on consumers, we are encouraged by current demand and expect year-over-year attendance at our domestic parks in Q3 to show improvement compared to Q2 results."
+      },
+      {
+        "kind": "driver",
+        "what": "Stronger-than-expected revenue growth was the main reason segment operating income exceeded second-quarter guidance.",
+        "quote": "Stronger-than-expected revenue growth was the primary driver of the outperformance."
+      }
+    ]
+  },
+  "M90-013": {
+    "said": [
+      {
+        "kind": "guidance",
+        "what": "Gilead expects the Arcellx acquisition to lower 2026 GAAP and non-GAAP diluted EPS by approximately $5.57 - $5.67.",
+        "quote": "This transaction is expected to be accounted for as an asset acquisition and reduce Gilead’s GAAP and non-GAAP 2026 diluted EPS by approximately $5.57 - $5.67."
+      },
+      {
+        "kind": "capital",
+        "what": "Gilead paid $115 per share in cash plus a $5 per share contingent value right, for an implied equity value of approximately $7.8 billion at closing.",
+        "quote": "Under the terms of the transaction, Gilead acquired Arcellx for $115 per share in cash, plus one non-transferable contingent value right (CVR) of $5 per share, representing a total implied equity value of approximately $7.8 billion at the time of closing."
+      },
+      {
+        "kind": "outlook",
+        "what": "Excluding acquired in-process R&D, Gilead expects the deal to lower EPS modestly in 2026 and 2027 and lift it from 2028, subject to FDA approval.",
+        "quote": "Excluding the impact of acquired in-process research and development expenses, Gilead expects the transaction to be modestly dilutive to earnings per share in 2026 and 2027, and accretive in 2028 and thereafter, subject to FDA approval of anito-cel."
+      },
+      {
+        "kind": "capital",
+        "what": "The contingent payment requires anito-cel to reach at least $6.0 billion in cumulative global net sales by the end of 2029.",
+        "quote": "The CVR is payable upon achievement of cumulative global net sales of anito-cel of at least $6.0 billion from launch through the end of 2029."
+      }
+    ]
+  },
+  "M90-014": {
+    "said": [
+      {
+        "kind": "guidance",
+        "what": "GE Vernova raised its 2026 revenue outlook to $44-$45 billion and expects an adjusted EBITDA margin of 11%-13%.",
+        "quote": "For 2026, GE Vernova now expects revenue of $44-$45 billion, up from $41-$42 billion, adjusted EBITDA margin* of 11%-13%, and free cash flow* of $5.0 -$5.5 billion, up from $4.5-$5.0 billion."
+      },
+      {
+        "kind": "guidance",
+        "what": "GE Vernova now expects $56 billion in revenue and a 20% adjusted EBITDA margin by 2028.",
+        "quote": "For GE Vernova’s outlook by 2028, the company now expects revenue of $56 billion, up from $52 billion, with low-teens 2 organic growth, adjusted EBITDA margin* of 20%, and cumulative free cash flow* of at least $24 billion, up from at least $22 billion."
+      },
+      {
+        "kind": "capital",
+        "what": "GE Vernova expects to close its $5.275 billion purchase of the remaining Prolec GE stake on February 2, 2026.",
+        "quote": "Announced that it will acquire the remaining fifty percent stake of Prolec GE, its joint venture with Xignux, for $5.275 billion, which is now expected to close on February 2, 2026 ."
+      },
+      {
+        "kind": "capital",
+        "what": "GE Vernova increased its share repurchase authorization from $6 billion to $10 billion.",
+        "quote": "Increased share repurchase authorization to $10 billion, from $6 billion."
+      },
+      {
+        "kind": "guidance",
+        "what": "GE Vernova expects approximately $400 million in Wind segment EBITDA losses and a low-double-digit organic revenue decline.",
+        "quote": "Wind : Organic revenue* down low-double digits and approximately $400 million of segment EBITDA losses, versus prior guidance of similar segment EBITDA losses to 2025."
+      }
+    ]
+  },
+  "M90-015": {
+    "said": [
+      {
+        "kind": "risk",
+        "what": "On deconsolidating Banamex, Citi will recognize a translation loss that affects EPS and return on tangible common equity before the cumulative regulatory capital impact becomes neutral.",
+        "quote": "During the quarter of deconsolidation, the CTA loss will be recognized through earnings, impacting EPS and RoTCE, and reversing the temporary capital benefit from prior sales; the cumulative impact of CTA will ultimately be regulatory capital neutral."
+      },
+      {
+        "kind": "driver",
+        "what": "Citi moved Retail Banking to Wealth and formed a U.S. Consumer Cards segment from the remaining U.S. Personal Banking businesses.",
+        "quote": "Citi transferred its Retail Banking business from U.S. Personal Banking (USPB) to Wealth and integrated the remaining USPB businesses into a new U.S. Consumer Cards segment."
+      },
+      {
+        "kind": "driver",
+        "what": "Citi’s new allocation method raised Services and Markets revenue and allocated tangible common equity and lowered both for Banking.",
+        "quote": "The updated methodology increased the allocated TCE of Services and Markets, decreased the allocated TCE of Banking, increased the revenues of Services and Markets and decreased the revenues of Banking."
+      }
+    ]
+  },
+  "M90-016": {
+    "said": [
+      {
+        "kind": "promise",
+        "what": "Amphenol’s CEO R. Adam Norwitt will also become board chair at the annual meeting, expected in May 2026.",
+        "quote": "APH) today announced that the Board of Directors has appointed R. Adam Norwitt, currently serving as President and Chief Executive Officer, to the additional role of Chairman of the Board, effective on the date of the Company’s 2026 Annual Meeting of Stockholders, which is expected to be in May 2026."
+      },
+      {
+        "kind": "promise",
+        "what": "David P. Falck will remain lead independent director during the leadership transition.",
+        "quote": "As part of this leadership transition, David P. Falck, who has served as a Director since 2013 and Presiding Director since 2016, will continue to serve as Lead Independent Director."
+      }
+    ]
+  },
+  "M90-017": {
+    "said": [
+      {
+        "kind": "capital",
+        "what": "TD issued 2028 floating-rate notes and fixed-rate Series F notes due in 2028, 2031 and 2036.",
+        "quote": "relating to the issuance by the Bank of (i) US$1,000,000,000 of 5.198% Senior Medium-Term Notes, Series F, due 2028 (the “2028 Fixed Rate Notes”), (ii) US$400,000,000 of Floating Rate Senior Medium-Term Notes, Series F, due 2028 (the “2028 Floating Rate Notes”), (iii) US$1,100,000,000 of 5.473% Senior Medium-Term Notes, Series F, due 2031 (the “2031 Fixed Rate Notes”) and (iv) US$1,250,000,000 of 5.801% Senior Medium-Term Notes, Series F, due 2036"
+      }
+    ]
+  },
+  "M90-018": {
+    "said": [
+      {
+        "kind": "guidance",
+        "what": "PepsiCo’s fiscal 2026 outlook implies net revenue growth of 4 to 6 percent and core EPS growth of approximately 5 to 7 percent.",
+        "quote": "The assumptions and the guidance above imply net revenue growth within a range of 4 to 6 percent and core EPS growth of approximately 5 to 7 percent in fiscal 2026, or approximately 7 to 9 percent excluding the impact of global minimum tax regulations."
+      },
+      {
+        "kind": "capital",
+        "what": "PepsiCo raised its annualized dividend 4 percent to $5.92 per share starting with the expected June 2026 payment.",
+        "quote": "The Company today announced a 4 percent increase in its annualized dividend to $5.92 per share from $5.69 per share, effective with the dividend expected to be paid in June 2026."
+      },
+      {
+        "kind": "capital",
+        "what": "PepsiCo authorized repurchases of up to $10 billion through February 28, 2030.",
+        "quote": "The Company also announced a new share repurchase program providing for the repurchase of up to $10 billion of PepsiCo common stock through February 28, 2030."
+      },
+      {
+        "kind": "driver",
+        "what": "Faster revenue growth and productivity savings drove fourth-quarter margin expansion and double-digit EPS growth.",
+        "quote": "Accelerated net revenue growth and strong productivity savings led to strong operating margin expansion and double-digit EPS growth in the fourth quarter,"
+      }
+    ]
+  },
+  "M90-019": {
+    "said": [
+      {
+        "kind": "promise",
+        "what": "TotalEnergies and Oil India will extend methane monitoring to more Oil India sites in a second one-month-long campaign.",
+        "quote": "A second one-month-long campaign will extend the use of AUSEA to additional OIL-operated sites, further strengthening the cooperation between the two companies on methane emissions reduction."
+      },
+      {
+        "kind": "outlook",
+        "what": "TotalEnergies signed an agreement with SONANGOL to strengthen cooperation on methane reduction and decarbonization in Angola.",
+        "quote": "TotalEnergies signed a Memorandum of Understanding with SONANGOL to strengthen technical cooperation on methane emissions reduction and decarbonization solutions in Angola."
+      },
+      {
+        "kind": "outlook",
+        "what": "TotalEnergies agreed to help develop a Southeast Asian center for methane measurement and monitoring technology.",
+        "quote": "TotalEnergies signed a collaboration agreement with PETRONAS, the Japan Organization for Metals and Energy Security (JOGMEC) and JGC Corporation to contribute to the development of SEA METEC (Southeast Asia Methane Emissions Technology Evaluation Center)."
+      }
+    ]
+  },
+  "M90-020": {
+    "said": [
+      {
+        "kind": "driver",
+        "what": "Larger customer checks and favorable product mix supported U.S. comparable sales, while comparable guest counts fell.",
+        "quote": "U.S.: Comparable sales results were driven by positive check growth, including favorable product mix, partly offset by negative comparable guest counts."
+      },
+      {
+        "kind": "outlook",
+        "what": "McDonald’s expects restructuring charges to continue through anticipated completion of its operating and technology overhaul during 2027.",
+        "quote": "As the Company furthers its operating model and technology transformation, primarily through its Global Business Services strategy, under Accelerating the Organization, it will continue to incur various restructuring charges through its anticipated completion during 2027."
+      },
+      {
+        "kind": "capital",
+        "what": "McDonald’s paid a $1.86 per share quarterly dividend, totaling $1.3 billion.",
+        "quote": "During the quarter, the Company paid a dividend of $1.86 per share, or $1.3 billion, resulting in total dividends paid for the six months of $2.6 billion."
+      },
+      {
+        "kind": "capital",
+        "what": "McDonald’s repurchased 3.0 million shares for $858 million in the quarter.",
+        "quote": "Additionally, during the quarter, the Company repurchased 3.0 million shares of stock for $858 million, resulting in total purchases for the six months of 4.2 million shares, or $1.3 billion."
+      }
+    ]
+  },
+  "M90-021": {
+    "said": [
+      {
+        "kind": "risk",
+        "what": "Qualcomm’s second-quarter guidance reflects memory shortages and pricing effects on demand from several handset customers.",
+        "quote": "Our guidance for the second quarter of fiscal 2026 includes the estimated impact of memory supply constraints and related pricing on demand from several handset customers."
+      },
+      {
+        "kind": "outlook",
+        "what": "Despite near-term memory constraints, Qualcomm sees encouraging premium and high-tier smartphone demand and remains on track for fiscal 2029 revenue goals.",
+        "quote": "While our near-term handsets outlook is impacted by industry-wide memory supply constraints, we are encouraged by end-consumer demand for premium and high tier smartphones, and remain on track to achieve our fiscal 2029 revenue goals."
+      },
+      {
+        "kind": "capital",
+        "what": "Qualcomm returned $3.6 billion in the first quarter of fiscal 2026, including $949 million in dividends and $2.6 billion in repurchases.",
+        "quote": "During the first quarter of fiscal 2026, we returned $3.6 billion to stockholders, including $949 million, or $0.89 per share, of cash dividends paid and $2.6 billion through repurchases of 15 million shares of common stock."
+      }
+    ]
+  },
+  "M90-022": {
+    "said": [
+      {
+        "kind": "guidance",
+        "what": "Abbott expects 2026 adjusted diluted EPS of $5.38 to $5.58, including $0.20 of dilution from Exact Sciences.",
+        "quote": "Abbott projects full-year 2026 adjusted diluted earnings per share of $5.38 to $5.58, which includes $0.20 of dilution related to the acquisition of Exact Sciences."
+      },
+      {
+        "kind": "guidance",
+        "what": "Abbott expects second-quarter adjusted diluted EPS of $1.25 to $1.31.",
+        "quote": "Abbott projects second-quarter 2026 adjusted diluted earnings per share of $1.25 to $1.31."
+      },
+      {
+        "kind": "driver",
+        "what": "Double-digit growth in Electrophysiology, Heart Failure and Rhythm Management led Medical Devices sales growth.",
+        "quote": "Sales growth in the quarter was led by double-digit growth in Electrophysiology, Heart Failure and Rhythm Management."
+      },
+      {
+        "kind": "outlook",
+        "what": "Abbott expects recent Nutrition pricing actions and new launches to improve volume growth over the year.",
+        "quote": "These pricing actions, together with the launch of several new products, are expected to contribute to improved volume growth over the course of the year."
+      },
+      {
+        "kind": "capital",
+        "what": "Abbott declared a quarterly dividend of $0.63 per share.",
+        "quote": "On Feb. 20, 2026, the board of directors of Abbott declared the company's quarterly dividend of $0.63 per share."
+      }
+    ]
+  },
+  "M90-023": {
+    "said": [
+      {
+        "kind": "driver",
+        "what": "Shopify merchants recorded $18.1 billion in Black Friday and Cyber Monday sales, up 24% from last year.",
+        "quote": "Shopify Inc. announced today that Shopify merchants achieved $18.1 billion in sales* this Black Friday Cyber Monday (BFCM), up 24% from last year (25% on a constant currency basis)."
+      },
+      {
+        "kind": "driver",
+        "what": "Shop Pay sales grew 44% year over year and accounted for 46% of orders under Shopify’s updated method.",
+        "quote": "Shop Pay** sales grew 44% year over year and was used for 46% of orders"
+      },
+      {
+        "kind": "driver",
+        "what": "AI-driven traffic to Shopify merchant storefronts rose 5.8x.",
+        "quote": "AI-driven traffic to Shopify merchant storefronts was up 5.8x"
+      }
+    ]
+  },
+  "M90-024": {
+    "said": [
+      {
+        "kind": "promise",
+        "what": "BlackRock is targeting $400 billion in private markets fundraising by 2030.",
+        "quote": "We’re seeing excellent fundraising activity as we work toward our goal of $400 billion in private markets fundraising by 2030."
+      },
+      {
+        "kind": "driver",
+        "what": "BlackRock attributed 9% organic base fee growth to $698 billion of new client assets in 2025.",
+        "quote": "Clients entrusted us with $698 billion of new assets in 2025, powering 9% organic base fee growth."
+      },
+      {
+        "kind": "capital",
+        "what": "BlackRock raised its dividend per share by 10% and increased planned buybacks based on its growth and margin outlook.",
+        "quote": "Our belief in our increasing growth and margin trajectory led us to raise our dividend per share by 10% and our level of planned share repurchases."
+      },
+      {
+        "kind": "driver",
+        "what": "Sustained Aladdin demand and the Preqin acquisition lifted technology services and subscription revenue by $103 million year over year.",
+        "quote": "Technology services and subscription revenue increased $103 million from the fourth quarter of 2024 and $16 million from the third quarter of 2025, reflecting the sustained demand for Aladdin® technology offerings and revenue from the acquisition of Preqin Holding Limited (\"Preqin\") in March 2025 (the \"Preqin Transaction\")."
+      }
+    ]
+  },
+  "M90-025": {
+    "said": [
+      {
+        "kind": "promise",
+        "what": "Chris Sambar will join T-Mobile as Chief Enterprise Officer no later than October 14, 2026.",
+        "quote": "T-Mobile (NASDAQ: TMUS) today announced that wireless industry veteran Chris Sambar will join the company as Chief Enterprise Officer, effective no later than October 14, 2026."
+      },
+      {
+        "kind": "outlook",
+        "what": "Sambar will lead enterprise and government, expand the business customer base and help grow T-Ads and Physical AI.",
+        "quote": "Leading T-Mobile’s enterprise and government businesses, Mr. Sambar will focus on expanding the company’s SMB and business customer portfolio and will help scale emerging growth opportunities such as T-Ads and Physical AI."
+      },
+      {
+        "kind": "outlook",
+        "what": "T-Mobile will combine network, technology, product engineering and cybersecurity under CTO John Saw to support its AI and 6G plans.",
+        "quote": "T-Mobile’s network, technology, product engineering and cyber will be integrated under the leadership of Dr. John Saw, Chief Technology Officer, positioning the company to advance seamless connected experiences for consumers and build the next generation of AI and 6G experiences."
+      }
+    ]
+  },
+  "M90-026": {
+    "said": [
+      {
+        "kind": "guidance",
+        "what": "Union Pacific expects mid-single-digit reported EPS growth, consistent with its high-single to low-double-digit compound growth target through 2027.",
+        "quote": "Reported earnings per share growth of mid-single digit; consistent with attaining 3-year CAGR target of high-single to low-double digit through 2027."
+      },
+      {
+        "kind": "driver",
+        "what": "Pricing, fuel surcharges and business mix lifted operating revenue 3% to $6.2 billion despite 1% fewer carloads and lower other revenue.",
+        "quote": "Operating revenue of $6.2 billion grew 3% driven by core pricing gains, fuel surcharge revenue, and business mix partially offset by 1% fewer carloads and lower other revenue."
+      },
+      {
+        "kind": "driver",
+        "what": "Quarterly earnings included merger costs of $36 million, or $0.06 per diluted share.",
+        "quote": "Results include merger costs of $36 million, or $0.06 per diluted share."
+      }
+    ]
+  },
+  "M90-027": {
+    "said": [
+      {
+        "kind": "capital",
+        "what": "Dominion shareholders will receive 0.8138 NextEra shares per Dominion share at closing.",
+        "quote": "Dominion Energy shareholders will receive a fixed exchange ratio of 0.8138 shares of NextEra Energy for each share of Dominion Energy they own at the close of the transaction."
+      },
+      {
+        "kind": "outlook",
+        "what": "The companies expect the merger to close in 12 to 18 months, subject to shareholder votes and regulatory approvals.",
+        "quote": "The transaction is expected to close in 12 to 18 months, subject to customary closing conditions and approvals by the shareholders of NextEra Energy and Dominion Energy, the expiration or termination of the waiting period under the Hart-Scott-Rodino Antitrust Improvements Act, approval by the Federal Energy Regulatory Commission under Section 203 of the Federal Power Act and approval by the Nuclear Regulatory Commission."
+      },
+      {
+        "kind": "promise",
+        "what": "The combined utility proposes $2.25 billion in bill credits for Dominion customers in Virginia and the Carolinas over two years after closing.",
+        "quote": "Additionally, the combined company is proposing $2.25 billion in bill credits for Dominion Energy’s customers in Virginia, North Carolina and South Carolina spread over two years post-close."
+      }
+    ]
+  },
+  "M90-028": {
+    "said": [
+      {
+        "kind": "guidance",
+        "what": "Analog Devices forecasts third-quarter fiscal 2026 revenue of $3.9 billion, +/- $100 million.",
+        "quote": "For the third quarter of fiscal 2026, we are forecasting revenue of $3.9 billion, +/- $100 million."
+      },
+      {
+        "kind": "guidance",
+        "what": "ADI expects reported EPS of $2.60, +/-$0.15, and adjusted EPS of $3.30, +/-$0.15.",
+        "quote": "We are planning for reported EPS to be $2.60, +/-$0.15, and adjusted EPS to be $3.30, +/-$0.15."
+      },
+      {
+        "kind": "outlook",
+        "what": "Record industrial, automotive and communications bookings supported management’s expectation of continued strong third-quarter growth.",
+        "quote": "These positive demand signals are reflected in our outlook for continued strong growth in the third quarter."
+      },
+      {
+        "kind": "capital",
+        "what": "ADI declared a quarterly cash dividend of $1.10 per common share.",
+        "quote": "The ADI Board of Directors has declared a quarterly cash dividend of $1.10 per outstanding share of common stock."
+      }
+    ]
+  },
+  "M90-029": {
+    "said": [
+      {
+        "kind": "guidance",
+        "what": "Welltower raised full-year normalized FFO guidance to $6.21 to $6.35 per diluted share from $6.09 to $6.25.",
+        "quote": "We also increased the guidance range of full year normalized FFO attributable to common stockholders to a range of $6.21 to $6.35 per diluted share from the previous range of $6.09 to $6.25."
+      },
+      {
+        "kind": "driver",
+        "what": "Seniors housing same-store revenue rose 9.5% on 370 basis points of occupancy improvement and 5.0% growth in revenue per occupied room.",
+        "quote": "SHO portfolio organic same store revenue growth increased 9.5% year-over-year in the first quarter, resulting from 370 basis points (\"bps\") of average occupancy growth and 5.0% growth in Revenue Per Occupied Room (\"RevPOR\")"
+      },
+      {
+        "kind": "capital",
+        "what": "Welltower completed its acquisition of 38 Canadian seniors housing communities at a pro rata purchase price of C$4.1 billion.",
+        "quote": "On April 1, 2026, we completed the previously announced acquisition of a Canadian portfolio of 38 seniors housing communities for a pro rata purchase price of C$4.1 billion, including cash of C$3.5 billion and the assumption of C$617 million of secured debt, representing our proportionate share, with an average interest rate of 3.6%."
+      },
+      {
+        "kind": "capital",
+        "what": "Welltower amended its $6.25 billion unsecured revolving credit line and improved pricing by 15 bps.",
+        "quote": "In March, we closed on an amended $6.25 billion senior unsecured revolving credit line, which enhances flexibility and achieves a 15 bps improvement in pricing."
+      }
+    ]
+  },
+  "M90-030": {
+    "said": [
+      {
+        "kind": "guidance",
+        "what": "Deere expects fiscal 2026 net income of $4.5 billion to $5.0 billion.",
+        "quote": "Net income attributable to Deere & Company for fiscal 2026 is forecasted to be in a range of $4.5 billion to $5.0 billion."
+      },
+      {
+        "kind": "driver",
+        "what": "Deere recorded a $272 million recovery for tariff refund claims accepted by U.S. Customs and Border Protection.",
+        "quote": "The company recorded a recovery of $272 million for refund claims related to IEEPA tariffs which have been filed and accepted by the U.S. Customs and Border Protection."
+      },
+      {
+        "kind": "driver",
+        "what": "Lower shipments and higher production costs reduced Production & Precision Agriculture operating profit, with favorable currency partly offsetting the decline.",
+        "quote": "Operating profit decreased primarily due to lower shipment volumes and higher production costs, partially offset by the favorable effects of foreign currency exchange."
+      },
+      {
+        "kind": "capital",
+        "what": "Deere targets a 25-35% dividend payout ratio on mid-cycle earnings.",
+        "quote": "Consistently and moderately raise dividend targeting a 25-35% payout ratio of mid-cycle earnings"
+      }
+    ]
+  },
+  "M90-031": {
+    "said": [
+      {
+        "kind": "guidance",
+        "what": "ConocoPhillips expects 2026 production of 2.33 to 2.36 million barrels of oil equivalent per day.",
+        "quote": "The company’s 2026 production guidance is 2.33 to 2.36 million barrels of oil equivalent per day (MMBOED)."
+      },
+      {
+        "kind": "guidance",
+        "what": "ConocoPhillips expects roughly $12 billion in 2026 capital spending and $10.2 billion in adjusted operating costs.",
+        "quote": "Guidance for 2026 includes capital expenditures of approximately $12 billion and adjusted operating costs of $10.2 billion, consistent with preliminary guidance issued last quarter."
+      },
+      {
+        "kind": "capital",
+        "what": "ConocoPhillips plans to return 45% of cash from operations to shareholders in 2026.",
+        "quote": "Consistent with its long-term track record, ConocoPhillips expects to return 45% of CFO to shareholders in 2026."
+      },
+      {
+        "kind": "driver",
+        "what": "Lower prices were the main reason fourth-quarter earnings fell year over year, with higher volumes partly offsetting the decline.",
+        "quote": "Earnings and adjusted earnings decreased from the fourth quarter of 2024 primarily due to the impact of lower prices, partially offset by higher volumes."
+      },
+      {
+        "kind": "promise",
+        "what": "ConocoPhillips says it is on track for more than $1 billion in annualized incremental cost reductions and margin improvements by year-end 2026.",
+        "quote": "On track to achieve incremental cost reductions and margin enhancements of more than $1 billion on a run-rate basis by year-end 2026."
+      }
+    ]
+  },
+  "M90-032": {
+    "said": [
+      {
+        "kind": "capital",
+        "what": "Schwab paid Forge shareholders $45 cash per outstanding common share.",
+        "quote": "As announced in November , under the terms of the agreement, Forge’s shareholders received $45 cash per outstanding common share."
+      },
+      {
+        "kind": "outlook",
+        "what": "Schwab plans to offer Forge’s private-market products to more individual investors and registered investment advisors over time.",
+        "quote": "Schwab will introduce Forge’s products and capabilities to more individual investors and RIAs over time, and Wurster added, “We are honored to welcome Forge’s clients and talented team to Schwab and look forward to sharing more details on the integration and combined offer in the months ahead.”"
+      },
+      {
+        "kind": "risk",
+        "what": "Private securities are highly illiquid and a market for them may never develop.",
+        "quote": "Private markets (e.g., private company securities) are highly illiquid and there is no guarantee that a market will develop for such securities."
+      }
+    ]
+  },
+  "M90-033": {
+    "said": [
+      {
+        "kind": "outlook",
+        "what": "Salesforce expects organic revenue growth to accelerate in the second half of FY27, led by Sales, Service, Slack, Agentforce and Data 360.",
+        "quote": "“We remain confident in delivering organic revenue acceleration in the second half of FY27, driven by growth in Sales, Service, Slack, Agentforce, and Data 360,” said Robin Washington, President and Chief Financial and Operating Officer, Salesforce."
+      },
+      {
+        "kind": "capital",
+        "what": "Salesforce returned $27.5 billion to shareholders, with $27.1 billion in buybacks and $365 million in dividends.",
+        "quote": "Returned $27.5 billion to shareholders, including $27.1 billion in share repurchases and $365 million in dividends"
+      },
+      {
+        "kind": "driver",
+        "what": "First-quarter revenue rose 13% to $11.1 billion, including a $444 million contribution from Informatica.",
+        "quote": "First quarter revenue of $11.1 billion, up 13% Y/Y and 12% in CC, including $444 million Informatica contribution"
+      },
+      {
+        "kind": "risk",
+        "what": "Future gains or losses from Salesforce’s strategic investments could materially affect results.",
+        "quote": "The impact of future gains or losses from the Company’s strategic investment portfolio could be material."
+      }
+    ]
+  },
+  "M90-034": {
+    "said": [
+      {
+        "kind": "guidance",
+        "what": "Danaher raised the upper end of full-year adjusted EPS guidance to $8.55, with a range of $8.35 to $8.55.",
+        "quote": "The Company is also increasing its full year adjusted diluted net earnings per common share guidance to a range of $8.35 to $8.55 versus previous guidance of $8.35 to $8.50."
+      },
+      {
+        "kind": "guidance",
+        "what": "Danaher continues to expect 3% to 6% growth in 2026 core revenue.",
+        "quote": "For full year 2026, the Company continues to expect that non-GAAP core revenue will increase in the 3% to 6% range year-over-year."
+      },
+      {
+        "kind": "driver",
+        "what": "Bioprocessing strength and better-than-expected Life Sciences results largely offset a lighter respiratory season at Cepheid.",
+        "quote": "On the top line, we continued on a steady recovery path with strength in Bioprocessing and better-than-expected performance in Life Sciences largely offsetting the impact of a lighter-than-typical Q1 respiratory season at Cepheid."
+      },
+      {
+        "kind": "outlook",
+        "what": "Danaher intends to acquire Masimo, which supplies pulse oximetry and monitoring products for acute care.",
+        "quote": "We were also pleased to announce our intention to acquire Masimo Corporation, a leading provider of mission-critical pulse oximetry and patient monitoring solutions in acute care settings."
+      }
+    ]
+  }
+}
