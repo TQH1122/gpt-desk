@@ -1,0 +1,999 @@
+{
+  "M89-001": {
+    "said": [
+      {
+        "kind": "driver",
+        "what": "Unprecedented iPhone demand drove record results across every geographic segment, while Services revenue set a record and rose 14 percent.",
+        "quote": "iPhone had its best-ever quarter driven by unprecedented demand, with all-time records across every geographic segment, and Services also achieved an all-time revenue record, up 14 percent from a year ago."
+      },
+      {
+        "kind": "driver",
+        "what": "Strong margins and record business performance helped lift earnings per share by 19 percent.",
+        "quote": "During the December quarter, our record business performance and strong margins led to EPS growth of 19 percent, setting a new all-time EPS record,"
+      },
+      {
+        "kind": "capital",
+        "what": "Apple generated nearly $54 billion in operating cash flow and returned almost $32 billion to shareholders.",
+        "quote": "These exceptionally strong results generated nearly $54 billion in operating cash flow, allowing us to return almost $32 billion to shareholders."
+      },
+      {
+        "kind": "capital",
+        "what": "Apple’s board declared a cash dividend of $0.26 per common share.",
+        "quote": "Apple’s board of directors has declared a cash dividend of $0.26 per share of the Company’s common stock."
+      }
+    ]
+  },
+  "M89-002": {
+    "said": [
+      {
+        "kind": "guidance",
+        "what": "NVIDIA expects second-quarter revenue of $91.0 billion, plus or minus 2%.",
+        "quote": "Revenue is expected to be $91.0 billion, plus or minus 2%."
+      },
+      {
+        "kind": "outlook",
+        "what": "The outlook excludes Data Center compute revenue from China.",
+        "quote": "We are not assuming any Data Center compute revenue from China in our outlook."
+      },
+      {
+        "kind": "driver",
+        "what": "The Blackwell 300 ramp and networking demand lifted Data Center revenue to $75.2 billion, up 92% year over year.",
+        "quote": "Data Center revenue for the first quarter was a record $75.2 billion, up 92% from a year ago and up 21% sequentially, driven by the ramp of our Blackwell 300 products and demand for our InfiniBand, Spectrum-X™ Ethernet, and NVLink™ solutions."
+      },
+      {
+        "kind": "capital",
+        "what": "The board raised the quarterly dividend from $0.01 per share to $0.25 per share and authorized an additional $80.0 billion in buybacks with no expiration.",
+        "quote": "On May 18, 2026, our Board of Directors approved an increase to our quarterly dividend from $0.01 per share to $0.25 per share and an additional $80.0 billion to our share repurchase authorization, without expiration."
+      },
+      {
+        "kind": "guidance",
+        "what": "NVIDIA projects GAAP and non-GAAP gross margins of 74.9% and 75.0%, respectively, plus or minus 50 basis points.",
+        "quote": "GAAP and non-GAAP gross margins are expected to be 74.9% and 75.0%, respectively, plus or minus 50 basis points."
+      },
+      {
+        "kind": "risk",
+        "what": "Inventory rose sequentially to $25.8 billion, and supply-related commitments stood at $119.0 billion.",
+        "quote": "Inventory was $25.8 billion, up from $21.4 billion sequentially, and total supply-related commitments were $119.0 billion."
+      },
+      {
+        "kind": "driver",
+        "what": "Lower inventory provisions improved gross margins year over year, when NVIDIA recorded a $4.5 billion H20 charge.",
+        "quote": "GAAP and non-GAAP gross margins for the first quarter increased from a year ago on lower inventory provisions, primarily due to the prior year’s $4.5 billion charge associated with H20 excess inventory and purchase obligations."
+      },
+      {
+        "kind": "outlook",
+        "what": "NVIDIA expects cash taxes to rise substantially in the second quarter due to estimated federal and state payments.",
+        "quote": "We expect a substantial increase in cash taxes in the second quarter related to estimated federal and state cash tax payments."
+      }
+    ]
+  },
+  "M89-003": {
+    "said": [
+      {
+        "kind": "driver",
+        "what": "Growth across enterprise AI solutions, AI infrastructure and core Google Cloud Platform services lifted Google Cloud revenue 63% to $20.0 billion.",
+        "quote": "Google Cloud saw a meaningful acceleration in growth as revenues increased 63% to $20.0 billion, led by an increase in Google Cloud Platform (GCP) across enterprise AI Solutions and enterprise AI Infrastructure, as well as core GCP services."
+      },
+      {
+        "kind": "driver",
+        "what": "Google Cloud’s backlog nearly doubled from the prior quarter to over $460 billion.",
+        "quote": "Google Cloud revenues grew 63% with backlog nearly doubling quarter on quarter to over $460 billion."
+      },
+      {
+        "kind": "driver",
+        "what": "AI features drove Search usage to a query record, and Search revenue grew 19%.",
+        "quote": "Search had a strong quarter with AI experiences driving usage, queries at an all time high, and 19% revenue growth."
+      },
+      {
+        "kind": "capital",
+        "what": "Alphabet issued senior unsecured notes for $31.1 billion in net proceeds for general corporate purposes.",
+        "quote": "In the first quarter of 2026, we issued senior unsecured notes for net proceeds of $31.1 billion, to be used for general corporate purposes."
+      },
+      {
+        "kind": "driver",
+        "what": "Other income reflected a $37.7 billion net gain driven mainly by unrealized gains on non-marketable equity securities.",
+        "quote": "Other income reflected a net gain of $37.7 billion, primarily the result of net unrealized gains on our non-marketable equity securities."
+      },
+      {
+        "kind": "capital",
+        "what": "Alphabet increased its quarterly cash dividend by 5% to $0.22 per share.",
+        "quote": "On April 27, 2026, Alphabet’s Board of Directors declared a quarterly cash dividend of $0.22 per share, representing a 5% increase from the previous quarterly dividend of $0.21 per share."
+      },
+      {
+        "kind": "risk",
+        "what": "Changes in investment values could make other income and expense significantly more volatile in future periods.",
+        "quote": "Fluctuations in the value of our investments may be affected by market dynamics and other factors and could significantly contribute to the volatility of OI&E in future periods."
+      }
+    ]
+  },
+  "M89-004": {
+    "said": [
+      {
+        "kind": "driver",
+        "what": "Growing demand for Microsoft Cloud and strong execution helped revenue, operating income and earnings per share exceed expectations.",
+        "quote": "“We delivered results that exceeded expectations across revenue, operating income, and earnings per share, reflecting strong execution and growing demand for the Microsoft Cloud,” said Amy Hood, executive vice president and chief financial officer of Microsoft."
+      },
+      {
+        "kind": "driver",
+        "what": "Microsoft Cloud revenue rose 29% to $54.5 billion, and commercial remaining performance obligation rose 99% to $627 billion.",
+        "quote": "Microsoft Cloud revenue was $54.5 billion and increased 29% (up 25% in constant currency), and commercial remaining performance obligation increased 99% to $627 billion."
+      },
+      {
+        "kind": "driver",
+        "what": "Microsoft’s AI business exceeded a $37 billion annual revenue run rate, up 123% year-over-year.",
+        "quote": "Our AI business surpassed an annual revenue run rate of $37 billion, up 123% year-over-year."
+      },
+      {
+        "kind": "capital",
+        "what": "Microsoft returned $10.2 billion through dividends and share repurchases in the third quarter of fiscal year 2026.",
+        "quote": "Microsoft returned $10.2 billion to shareholders in the form of dividends and share repurchases in the third quarter of fiscal year 2026."
+      },
+      {
+        "kind": "driver",
+        "what": "OpenAI investment losses reduced quarterly net income by $14 million and had minimal impact on earnings per share.",
+        "quote": "In the third quarter of fiscal year 2026, net losses from investments in OpenAI resulted in a decrease in net income of $14 million and had minimal impact on earnings per share."
+      }
+    ]
+  },
+  "M89-005": {
+    "said": [
+      {
+        "kind": "outlook",
+        "what": "Amazon expects to close the Globalstar acquisition in 2027, subject to regulatory approvals and satellite replacement milestones.",
+        "quote": "The transaction is expected to close in 2027, subject to the satisfaction of certain closing conditions, including receipt of regulatory approvals and the achievement by Globalstar of certain HIBLEO-4 replacement satellite milestones."
+      },
+      {
+        "kind": "capital",
+        "what": "Globalstar shareholders can elect $90.00 in cash or 0.3210 Amazon shares capped at $90.00 per Globalstar share.",
+        "quote": "Under the terms of the merger agreement, prior to closing, Globalstar stockholders will elect to receive for each share of Globalstar common stock they own either (i) $90.00 in cash or (ii) 0.3210 shares of Amazon common stock with a value capped at $90.00 per share."
+      },
+      {
+        "kind": "promise",
+        "what": "Amazon Leo plans to start deploying its direct-to-device satellite system in 2028 for voice, data and messaging.",
+        "quote": "Beginning in 2028, Amazon Leo will deploy its own next-generation D2D satellite system, allowing Amazon to deliver more advanced voice, data, and messaging services to mobile phones and other cellular devices."
+      },
+      {
+        "kind": "outlook",
+        "what": "Amazon and Apple agreed to provide satellite connectivity for current and future iPhone and Apple Watch features.",
+        "quote": "Amazon and Apple signed an agreement to provide satellite connectivity for current and future iPhone and Apple Watch features."
+      },
+      {
+        "kind": "risk",
+        "what": "Missing operational milestones could reduce the Globalstar purchase consideration by up to $110 million.",
+        "quote": "The total transaction consideration is also subject to a downward adjustment of a maximum $110 million in the event Globalstar does not achieve certain operational milestones."
+      }
+    ]
+  },
+  "M89-006": {
+    "said": [
+      {
+        "kind": "guidance",
+        "what": "Meta forecasts $115-135 billion in 2026 capital spending, including finance lease principal, as it invests more in Meta Superintelligence Labs and its core business.",
+        "quote": "We anticipate 2026 capital expenditures, including principal payments on finance leases, to be in the range of $115-135 billion, with year-over-year growth driven by increased investment to support our Meta Superintelligence Labs efforts and core business."
+      },
+      {
+        "kind": "outlook",
+        "what": "Meta expects 2026 operating income to exceed 2025 operating income despite higher infrastructure investment.",
+        "quote": "Despite the meaningful step up in infrastructure investment, in 2026 we expect to deliver operating income that is above 2025 operating income."
+      },
+      {
+        "kind": "guidance",
+        "what": "Meta expects first-quarter 2026 revenue of $53.5-56.5 billion.",
+        "quote": "We expect first quarter 2026 total revenue to be in the range of $53.5-56.5 billion."
+      },
+      {
+        "kind": "risk",
+        "what": "Meta warned that scheduled U.S. trials and scrutiny over youth-related issues could result in a material loss.",
+        "quote": "For example, we continue to see scrutiny on youth-related issues and have a number of trials scheduled for this year in the U.S., which may ultimately result in a material loss."
+      },
+      {
+        "kind": "outlook",
+        "what": "Third-party cloud spending, depreciation and infrastructure operating expenses will account for most expense growth.",
+        "quote": "The majority of expense growth will be driven by infrastructure costs, which includes third-party cloud spend, higher depreciation, and higher infrastructure operating expenses."
+      },
+      {
+        "kind": "capital",
+        "what": "Meta repurchased $26.26 billion of Class A stock and made $5.32 billion in dividend and dividend equivalent payments in 2025.",
+        "quote": "Share repurchases of our Class A common stock were nil and $26.26 billion, and total dividend and dividend equivalent payments were $1.34 billion and $5.32 billion for the fourth quarter and full year 2025, respectively."
+      },
+      {
+        "kind": "driver",
+        "what": "Ad impressions increased 18% in the fourth quarter and 12% for the full year.",
+        "quote": "Ad impressions delivered across our Family of Apps increased by 18% and 12% year-over-year for the fourth quarter and full year 2025, respectively."
+      },
+      {
+        "kind": "driver",
+        "what": "Average ad prices rose 6% in the fourth quarter and 9% for the full year.",
+        "quote": "Average price per ad increased by 6% and 9% year-over-year for the fourth quarter and full year 2025, respectively."
+      }
+    ]
+  },
+  "M89-007": {
+    "said": [
+      {
+        "kind": "guidance",
+        "what": "Broadcom forecasts Q1’26 revenue of $19.1 billion and adjusted EBITDA of 67%.",
+        "quote": "We forecast Q1’26 total revenue of $19.1 billion and adjusted EBITDA of 67%."
+      },
+      {
+        "kind": "guidance",
+        "what": "Broadcom expects first-quarter AI semiconductor revenue to double year over year to $8.2 billion, led by custom accelerators and Ethernet AI switches.",
+        "quote": "We see the momentum continuing in Q1 and expect AI semiconductor revenue to double year-over-year to $8.2 billion, driven by custom AI accelerators and Ethernet AI switches."
+      },
+      {
+        "kind": "driver",
+        "what": "AI semiconductor revenue growth of 74% drove most of Broadcom’s 28% year-over-year fourth-quarter revenue growth.",
+        "quote": "“In Q4, record revenue of $18.0 billion grew 28% year-over-year, driven primarily by AI semiconductor revenue increasing 74% year-over-year,” said Hock Tan, President and CEO of Broadcom Inc."
+      },
+      {
+        "kind": "capital",
+        "what": "Higher cash flows supported a 10% increase in Broadcom’s quarterly dividend to $0.65 per share for fiscal year 2026.",
+        "quote": "Based on increased cash flows in fiscal year 2025, we are increasing our quarterly common stock dividend by 10% to $0.65 per share for fiscal year 2026."
+      },
+      {
+        "kind": "capital",
+        "what": "Broadcom is targeting a record $2.60 per share in dividends for fiscal year 2026.",
+        "quote": "The target fiscal year 2026 annual common stock dividend of $2.60 per share is a record, and the fifteenth consecutive increase in annual dividends since we initiated dividends in fiscal 2011."
+      }
+    ]
+  },
+  "M89-008": {
+    "said": [
+      {
+        "kind": "guidance",
+        "what": "Lilly expects 2026 revenue of $80 billion to $83 billion and non-GAAP EPS of $33.50 to $35.00.",
+        "quote": "2026 guidance issued with revenue in the range of $80 billion to $83 billion and non-GAAP EPS in the range of $33.50 to $35.00."
+      },
+      {
+        "kind": "driver",
+        "what": "Fourth-quarter revenue rose 43% to $19.3 billion as a 46% increase in volume outweighed a 5% decline from lower realized prices.",
+        "quote": "In Q4 2025, worldwide revenue was $19.3 billion, an increase of 43% compared with Q4 2024, driven by a 46% increase in volume, partially offset by a 5% decrease due to lower realized prices."
+      },
+      {
+        "kind": "outlook",
+        "what": "Lilly reported regulatory submissions for orforglipron and U.S. approvals for tirzepatide Kwikpen and an expanded Jaypirca indication.",
+        "quote": "Regulatory progress included FDA approval of Kwikpen for tirzepatide and an expanded indication for Jaypirca, and submissions for orforglipron for obesity to regulatory authorities in the U.S. and Japan and for obesity and type 2 diabetes in the EU."
+      },
+      {
+        "kind": "outlook",
+        "what": "Lilly announced a U.S. government agreement to expand access to its obesity medicines.",
+        "quote": "Announced an agreement with the U.S. government to expand access to obesity medicines for millions of Americans."
+      },
+      {
+        "kind": "driver",
+        "what": "Demand helped lift U.S. Zepbound revenue by 122% to $4.2 billion, with lower realized prices offsetting some of the gain.",
+        "quote": "For Q4 2025, U.S. Zepbound revenue increased 122% to $4.2 billion, compared with $1.9 billion in Q4 2024, primarily driven by increased demand, partially offset by lower realized prices."
+      }
+    ]
+  },
+  "M89-009": {
+    "said": [
+      {
+        "kind": "driver",
+        "what": "Changes in unrealized equity gains contributed $9.6 billion to fourth-quarter investment gains and $12.9 billion to full-year investment gains in 2025.",
+        "quote": "In the table above, investment gains (losses) in 2025 include gains of $9.6 billion in the fourth quarter and $12.9 billion in the full year and in 2024 include gains of $2.1 billion in the fourth quarter and losses of $38.1 billion in the full year due to changes during the fourth quarter and the full year in the unrealized gains that existed in our equity security investment holdings."
+      },
+      {
+        "kind": "driver",
+        "what": "After-tax realized gains from investment sales fell to $17.8 billion for full-year 2025 from $79.6 billion for full-year 2024.",
+        "quote": "Investment gains (losses) in 2025 also include after-tax realized gains on sales of investments of $3.9 billion in the fourth quarter and $17.8 billion in the full year and in 2024 include gains of $3.1 billion in the fourth quarter and $79.6 billion in the full year."
+      },
+      {
+        "kind": "capital",
+        "what": "Insurance float grew by $5 billion from year-end 2024 to approximately $176 billion at year-end 2025.",
+        "quote": "At December 31, 2025, insurance float (the net liabilities we assume under insurance contracts) was approximately $176 billion, an increase of $5 billion since yearend 2024."
+      }
+    ]
+  },
+  "M89-010": {
+    "said": [
+      {
+        "kind": "guidance",
+        "what": "Walmart expects adjusted operating income to rise 6.0% to 8.0% in constant currency in FY27.",
+        "quote": "Looking ahead, the Company issues guidance for FY27 with net sales expected to grow 3. 5% to 4.5% an d adjusted operating income to grow 6.0% to 8.0%, both in constant currency (“cc”) 1 ."
+      },
+      {
+        "kind": "guidance",
+        "what": "Walmart expects adjusted EPS of $2.75 to $2.85 for FY27.",
+        "quote": "Adjusted EPS 1 is expected to be $2.75 to $2.85."
+      },
+      {
+        "kind": "capital",
+        "what": "Walmart replaced the remaining capacity under its prior buyback program with a new $30 billion authorization in February 2026.",
+        "quote": "In February 2026, the Company announced a new $30 billion repurchase authorization, which replaced the remaining capacity under the prior authorization."
+      },
+      {
+        "kind": "driver",
+        "what": "Store-fulfilled pickup and delivery and marketplace sales drove 24% growth in global eCommerce.",
+        "quote": "Global eCommerce sales grew 24%, led by store-fulfilled pickup & delivery and marketplace"
+      },
+      {
+        "kind": "driver",
+        "what": "Walmart U.S. operating income rose 6.6% as gross margins, expense leverage and eCommerce economics improved.",
+        "quote": "Operating income grew faster than sales, up 6.6%, reflecting higher gross margins with strong inventory management, expense leverage, and improved eCommerce economics, aided by ongoing improvement in business mix"
+      },
+      {
+        "kind": "capital",
+        "what": "Walmart raised its annual dividend to $0.99 per share.",
+        "quote": "Increased annual dividend to $0.99 per share"
+      }
+    ]
+  },
+  "M89-011": {
+    "said": [
+      {
+        "kind": "outlook",
+        "what": "Micron expects records in second-quarter revenue, gross margin, EPS and free cash flow, with continued improvement through fiscal 2026.",
+        "quote": "Our Q2 outlook reflects substantial records across revenue, gross margin, EPS and free cash flow, and we anticipate our business performance to continue strengthening through fiscal 2026."
+      },
+      {
+        "kind": "capital",
+        "what": "Micron declared a $0.115 per share cash dividend payable on January 14, 2026.",
+        "quote": "On December 17, 2025, Micron’s Board of Directors declared a quarterly dividend of $0.115 per share, payable in cash on January 14, 2026, to shareholders of record as of the close of business on December 29, 2025."
+      },
+      {
+        "kind": "capital",
+        "what": "Micron made $4.5 billion in net capital expenditures and generated $3.9 billion in adjusted free cash flow in the first quarter of 2026.",
+        "quote": "For the first quarter of 2026, investments in capital expenditures, net (2) were $4.5 billion and adjusted free cash flow (2) was $3.9 billion."
+      }
+    ]
+  },
+  "M89-012": {
+    "said": [
+      {
+        "kind": "driver",
+        "what": "Growth in payment volume, cross-border volume and processed transactions drove net revenue up 17% to $11.2 billion.",
+        "quote": "Net revenue in the fiscal second quarter was $11.2 billion, an increase of 17%, driven by the year-over-year growth in payments volume, cross-border volume and processed transactions."
+      },
+      {
+        "kind": "capital",
+        "what": "Visa authorized a new $20.0 billion multi-year repurchase program for Class A common stock.",
+        "quote": "In April 2026, the board of directors authorized a new $20.0 billion multi-year class A common stock share repurchase program."
+      },
+      {
+        "kind": "capital",
+        "what": "Visa issued $3.0 billion in fixed-rate senior notes with interest rates from 3.8% to 4.7%.",
+        "quote": "On February 12, 2026, Visa issued fixed-rate senior notes in an aggregate principal amount of $3.0 billion with maturities ranging between 3 and 10 years, and interest rates from 3.8% to 4.7%."
+      },
+      {
+        "kind": "risk",
+        "what": "Visa took a $311 million provision for the interchange multidistrict litigation and other legal matters.",
+        "quote": "Current year's results included a special item of $311 million for a litigation provision associated with the interchange multidistrict litigation (\"MDL\") case and other legal matters."
+      },
+      {
+        "kind": "driver",
+        "what": "Personnel and marketing drove most of the 17% increase in non-GAAP operating expenses.",
+        "quote": "Excluding these items, non-GAAP operating expenses increased 17% over the prior year, primarily driven by increases in personnel and marketing expenses."
+      },
+      {
+        "kind": "capital",
+        "what": "Visa spent $7.9 billion repurchasing approximately 25 million Class A shares in the quarter ended March 31, 2026.",
+        "quote": "During the three months ended March 31, 2026, Visa repurchased approximately 25 million shares of class A common stock at an average cost of $320.66 per share for $7.9 billion."
+      }
+    ]
+  },
+  "M89-013": {
+    "said": [
+      {
+        "kind": "promise",
+        "what": "AMD scheduled shipments for Meta’s first gigawatt deployment to begin in the second half of 2026.",
+        "quote": "Shipments supporting the first gigawatt deployment are scheduled to begin in the second half of 2026 powered by the custom AMD Instinct MI450-based GPU and 6 th Gen AMD EPYC™ CPUs, codenamed “Venice,” running ROCm™ software and built on the AMD Helios rack-scale architecture."
+      },
+      {
+        "kind": "capital",
+        "what": "AMD issued Meta a warrant for up to 160 million common shares that vests as GPU shipment milestones are met.",
+        "quote": "As part of the agreement, to further align strategic interests, AMD has issued Meta a performance-based warrant for up to 160 million shares of AMD common stock, structured to vest as specific milestones associated with Instinct GPU shipments are achieved."
+      },
+      {
+        "kind": "outlook",
+        "what": "AMD expects the Meta partnership to drive substantial multi-year revenue growth and lift non-GAAP earnings per share.",
+        "quote": "“We expect this partnership to drive substantial multi-year revenue growth and be accretive to our non-GAAP earnings per share, marking another significant step forward in delivering on our ambitious long-term financial model,” said Jean Hu, EVP, CFO and treasurer, AMD."
+      }
+    ]
+  },
+  "M89-014": {
+    "said": [
+      {
+        "kind": "risk",
+        "what": "Middle East disruptions affected production and crude deliveries to global manufacturing operations.",
+        "quote": "Volume related disruptions from Middle East events include impacts from production disruptions, shutdowns, and lower availability of crude deliveries impacting global manufacturing operations."
+      },
+      {
+        "kind": "risk",
+        "what": "Regional conflict raised expenses and caused hedge losses when supply disruptions prevented the corresponding physical shipments.",
+        "quote": "Other Middle East impacts include incremental expenses directly attributable to regional conflicts, as well as losses on settled financial hedges that were not offset by the associated physical shipments due to supply disruptions in the Middle East."
+      },
+      {
+        "kind": "driver",
+        "what": "Crude and products trading in Energy Products accounted for most second-quarter timing effects.",
+        "quote": "Crude and products trading activity, which accounted for the majority of timing impacts in the second quarter, is included in the Energy Products segment."
+      }
+    ]
+  },
+  "M89-015": {
+    "said": [
+      {
+        "kind": "guidance",
+        "what": "BeOne expects 2026 revenue of $6.3 billion to $6.5 billion, driven by BRUKINSA’s U.S. position and continued international expansion.",
+        "quote": "BeOne’s total revenue guidance for full year 2026 of $6.3 billion to $6.5 billion includes expectations for strong revenue growth driven by BRUKINSA’s leadership position in the U.S. and continued global expansion in both Europe and other important rest of world markets."
+      },
+      {
+        "kind": "guidance",
+        "what": "BeOne expects gross margin in the high-80% range, including the benefits of sales mix and a full year of productivity improvements.",
+        "quote": "Gross margin percentage is expected to be in the high-80% range and includes the impact of product mix and a full year of 2026 productivity improvements."
+      },
+      {
+        "kind": "driver",
+        "what": "Revenue growth and better operating leverage lifted first-quarter GAAP net income by $226 million to $227 million.",
+        "quote": "GAAP net income for the first quarter of 2026 was $227 million, an increase of $226 million over the prior-year period, primarily attributable to revenue growth and improved operating leverage."
+      },
+      {
+        "kind": "driver",
+        "what": "A higher share of BRUKINSA sales improved gross margin.",
+        "quote": "The gross margin percentage increased due to a proportionally higher sales mix of global BRUKINSA compared to other products in our portfolio."
+      }
+    ]
+  },
+  "M89-016": {
+    "said": [
+      {
+        "kind": "outlook",
+        "what": "Mastercard sees a supportive economy and healthy consumer and business spending.",
+        "quote": "The overall macroeconomic environment is supportive and we continue to see healthy consumer and business spending."
+      },
+      {
+        "kind": "driver",
+        "what": "Value-added services and solutions revenue rose 23% for the year, or 21% on a currency-neutral basis.",
+        "quote": "Value-added services and solutions net revenue increased 23%, or 21% on a currency-neutral basis."
+      },
+      {
+        "kind": "capital",
+        "what": "In the fourth quarter of 2025, Mastercard bought back 6.4 million shares for $3.6 billion and paid $684 million in dividends.",
+        "quote": "During the fourth quarter of 2025, Mastercard re purchased 6.4 million shares at a cost of $3.6 billion and paid $684 million in dividends."
+      },
+      {
+        "kind": "risk",
+        "what": "Mastercard recorded $504 million in full-year 2025 pre-tax charges tied primarily to merchant claims, liability-shift litigation and ATM surcharge complaints.",
+        "quote": "Represents Full Year 2025 pre-tax charges of $504 million primarily as a result of a change in estimate related to the claims of merchants who opted out of the U.S. merchant class litigation, a legal provision associated with the U.S. liability shift litigation and a legal provision associated with the ATM non-discrimination rule surcharge complaints."
+      }
+    ]
+  },
+  "M89-017": {
+    "said": [
+      {
+        "kind": "guidance",
+        "what": "ASML now expects 2026 net sales of €36 billion to €40 billion and a gross margin between 51% and 53%.",
+        "quote": "Given the demand dynamics discussed above, we now expect total net sales for 2026 to be between €36 billion and €40 billion, with a gross margin between 51% and 53%."
+      },
+      {
+        "kind": "guidance",
+        "what": "ASML expects second-quarter 2026 net sales between €8.4 billion and €9.0 billion and gross margin between 51% and 52%.",
+        "quote": "We expect second-quarter 2026 total net sales between €8.4 billion and €9.0 billion, with a gross margin between 51% and 52%."
+      },
+      {
+        "kind": "risk",
+        "what": "ASML says the range in its 2026 guidance allows for potential outcomes of export-control discussions.",
+        "quote": "We expect that the bandwidth in our 2026 guidance accommodates potential outcomes of ongoing discussions around export controls,"
+      },
+      {
+        "kind": "outlook",
+        "what": "Customers are accelerating capacity expansion for 2026 and beyond, backed by long-term agreements with their own customers.",
+        "quote": "In response, our customers are accelerating their capacity expansion plans for 2026 and beyond, supported by long-term agreements with their customers."
+      },
+      {
+        "kind": "capital",
+        "what": "ASML intends to declare a 2025 dividend of €7.50 per ordinary share, up 17% from 2024.",
+        "quote": "ASML intends to declare a total dividend for the year 2025 of €7.50 per ordinary share, which is a 17% increase compared to 2024."
+      },
+      {
+        "kind": "capital",
+        "what": "ASML bought around €1.1 billion of shares in the first quarter under its 2026–2028 program.",
+        "quote": "In the first quarter, we purchased around €1.1 billion worth of shares under the 2026–2028 share buyback program."
+      }
+    ]
+  },
+  "M89-018": {
+    "said": [
+      {
+        "kind": "guidance",
+        "what": "AbbVie lowered its full-year 2026 adjusted diluted EPS guidance to $13.87 - $14.07 from $13.91 - $14.11.",
+        "quote": "As a result, AbbVie is updating its adjusted diluted EPS guidance range for the full year 2026 from $13.91 - $14.11 to $13.87 - $14.07, reflecting a change of $0.04 at the midpoint."
+      },
+      {
+        "kind": "capital",
+        "what": "The proposed Apogee acquisition values the company’s equity at approximately $10.9 billion.",
+        "quote": "The transaction values Apogee at a total equity value of approximately $10.9 billion."
+      },
+      {
+        "kind": "guidance",
+        "what": "AbbVie expects the proposed Apogee acquisition to reduce 2026 adjusted diluted EPS by $0.14, assuming a third-quarter close.",
+        "quote": "AbbVie is updating its adjusted diluted EPS guidance to include the impact of the proposed Apogee Therapeutics acquisition, which is expected to be $0.14 dilutive in 2026, based upon an anticipated close in the third quarter of this year."
+      },
+      {
+        "kind": "driver",
+        "what": "Skyrizi global net revenue rose 24.4 percent on a reported basis to $5.505 billion.",
+        "quote": "Global Skyrizi net revenues were $5.505 billion, an increase of 24.4 percent on a reported basis, or 24.0 percent on an operational basis."
+      },
+      {
+        "kind": "driver",
+        "what": "Humira global net revenue fell 35.9 percent on a reported basis to $756 million.",
+        "quote": "Global Humira net revenues were $756 million, a decrease of 35.9 percent on a reported basis, or 36.1 percent on an operational basis."
+      }
+    ]
+  },
+  "M89-019": {
+    "said": [
+      {
+        "kind": "driver",
+        "what": "Quarterly results included a $72 million stock-compensation tax benefit, or $0.16 per diluted share.",
+        "quote": "This year’s results included a tax benefit of $72 million, $0.16 per diluted share, related to stock-based compensation, which last year was $100 million, $0.22 per diluted share."
+      },
+      {
+        "kind": "driver",
+        "what": "First-quarter comparable traffic rose +3.1% and digitally enabled comparable sales rose +20.5%.",
+        "quote": "+3.1% Comparable Traffic +20.5% Digitally-Enabled Comparable Sales"
+      }
+    ]
+  },
+  "M89-020": {
+    "said": [
+      {
+        "kind": "guidance",
+        "what": "Palantir expects 2026 revenue to grow 61% year-over-year.",
+        "quote": "We are also announcing a 2026 revenue growth guide of 61% year-over-year."
+      },
+      {
+        "kind": "guidance",
+        "what": "Palantir expects U.S. commercial revenue above $3.144 billion, up at least 115%.",
+        "quote": "U.S. commercial revenue in excess of $3.144 billion, representing a growth rate of at least 115%."
+      },
+      {
+        "kind": "driver",
+        "what": "Quarterly U.S. revenue grew 93% year-over-year, with U.S. commercial revenue growing 137%.",
+        "quote": "Last quarter, our U.S. revenue grew 93% year-over-year and U.S. commercial revenue grew 137% year-over-year."
+      },
+      {
+        "kind": "risk",
+        "what": "Most Palantir contracts have termination provisions, and customers may decline to exercise contract options.",
+        "quote": "However, the majority of our contracts are subject to termination provisions, including for convenience, and there can be no guarantee that contracts are not terminated or that contract options will be exercised."
+      }
+    ]
+  },
+  "M89-021": {
+    "said": [
+      {
+        "kind": "driver",
+        "what": "Unfavorable timing effects of approximately $2.9 billion were the primary reason reported earnings fell from first quarter 2025.",
+        "quote": "Reported earnings decreased compared to first quarter 2025 primarily due to unfavorable timing effects of approximately $2.9 billion."
+      },
+      {
+        "kind": "driver",
+        "what": "Hess and production growth in the Gulf of America and Permian Basin lifted output, with downtime at Tengizchevroil and Middle East curtailments limiting the increase.",
+        "quote": "Production in the first quarter of 2026 was higher than first quarter last year largely due to the acquisition of Hess Corporation (Hess) and growth in the Gulf of America and the Permian Basin, partly offset by downtime at the company’s 50 percent owned affiliate Tengizchevroil (TCO) and curtailments in the Middle East (Israel and the Partitioned Zone between Saudi Arabia and Kuwait)."
+      },
+      {
+        "kind": "capital",
+        "what": "Chevron returned $6.0 billion in the quarter through $2.5 billion of buybacks and $3.5 billion of dividends.",
+        "quote": "The company returned $6.0 billion of cash to shareholders during the quarter, including share repurchases of $2.5 billion and dividends of $3.5 billion."
+      },
+      {
+        "kind": "driver",
+        "what": "Operating cash flow fell mainly because the March 2026 commodity-price surge increased working capital outflows.",
+        "quote": "Cash flow from operations in the first quarter of 2026 was lower than a year ago primarily due to higher working capital outflows largely resulting from the sharp increase in commodity prices in March 2026."
+      },
+      {
+        "kind": "outlook",
+        "what": "The Tamar and Leviathan expansions started up, adding production capacity in Israel.",
+        "quote": "Expansions at Tamar and Leviathan in Israel have achieved start-up, adding production capacity to support growing demand and regional energy security."
+      }
+    ]
+  },
+  "M89-022": {
+    "said": [
+      {
+        "kind": "guidance",
+        "what": "Coca-Cola expects comparable EPS growth of 7% to 8% versus $3.00 in 2025 and currency-neutral comparable EPS growth of 5% to 6% excluding acquisitions and divestitures.",
+        "quote": "The company expects to deliver comparable currency neutral EPS excluding acquisitions and divestitures (non-GAAP) growth of 5% to 6% and comparable EPS (non-GAAP) growth of 7% to 8% versus $3.00 in 2025."
+      },
+      {
+        "kind": "driver",
+        "what": "Full-year organic revenue grew 5%, with price and mix up 4% and concentrate sales up 1%.",
+        "quote": "For the full year, net revenues grew 2% to $47.9 billion, and organic revenues (non-GAAP) grew 5%, driven by 4% growth in price/mix and a 1% increase in concentrate sales."
+      },
+      {
+        "kind": "driver",
+        "what": "Quarterly operating margin reflected currency headwinds and a $960 million noncash impairment of the BODYARMOR trademark.",
+        "quote": "For the quarter, operating margin performance included items impacting comparability, including a non-cash impairment charge of $960 million related to the BODYARMOR trademark, as well as currency headwinds."
+      },
+      {
+        "kind": "outlook",
+        "what": "The outlook assumes the pending sale of Coca-Cola Beverages Africa closes in the second half of 2026, subject to regulatory approvals.",
+        "quote": "This assumes the pending sale of Coca-Cola Beverages Africa (\"CCBA\") closes during the second half of 2026, subject to regulatory approvals."
+      },
+      {
+        "kind": "capital",
+        "what": "Coca-Cola paid $8.8 billion in dividends in 2025.",
+        "quote": "The company paid $8.8 billion in dividends during 2025."
+      }
+    ]
+  },
+  "M89-023": {
+    "said": [
+      {
+        "kind": "guidance",
+        "what": "Cisco expects GAAP EPS of $0.73 to $0.77 in the third quarter of fiscal 2026.",
+        "quote": "Cisco estimates that GAAP EPS will be $0.73 to $0.77 for the third quarter of fiscal 2026."
+      },
+      {
+        "kind": "driver",
+        "what": "Cisco took $2.1 billion in AI infrastructure orders from hyperscalers as growth accelerated.",
+        "quote": "AI Infrastructure orders taken from hyperscalers totaled $2.1 billion, reflecting a significant acceleration in growth"
+      },
+      {
+        "kind": "driver",
+        "what": "Networking revenue rose 21% and Collaboration revenue rose 6%, supporting product revenue performance.",
+        "quote": "Product revenue performance reflected growth in Networking, up 21%, and Collaboration, up 6%."
+      },
+      {
+        "kind": "capital",
+        "what": "Cisco raised its quarterly dividend to $0.42 per common share, payable April 22, 2026.",
+        "quote": "Cisco has declared a quarterly dividend of $0.42 per common share, a 1-cent increase or up 2% over the previous quarter's dividend, to be paid on April 22, 2026, to all stockholders of record as of the close of business on April 2, 2026."
+      },
+      {
+        "kind": "risk",
+        "what": "Cisco included estimated tariffs under current trade policy in its margin and EPS guidance.",
+        "quote": "Margin and EPS guidance includes the estimated impact of tariffs based on current trade policy."
+      }
+    ]
+  },
+  "M89-024": {
+    "said": [
+      {
+        "kind": "driver",
+        "what": "Organic volume was flat and pricing rose +1% in fiscal 2026.",
+        "quote": "Volume in-line, Pricing +1%."
+      },
+      {
+        "kind": "driver",
+        "what": "Fiscal 2026 core EPS rose +1% to $6.89 but was flat on a currency-neutral basis.",
+        "quote": "Core earnings per share were $6.89, +1% vs the prior year. On a currency-neutral basis, core EPS was $6.80, in line with the prior year."
+      },
+      {
+        "kind": "risk",
+        "what": "P&G’s global aggregate value share slipped slightly from the prior year.",
+        "quote": "Global aggregate value share was slightly down vs the prior year."
+      }
+    ]
+  },
+  "M89-025": {
+    "said": [
+      {
+        "kind": "outlook",
+        "what": "Home Depot expects CEO Ted Decker to return from temporary medical leave within the next few months.",
+        "quote": "The company expects Decker to return within the next few months."
+      },
+      {
+        "kind": "promise",
+        "what": "During Decker’s leave, Ann-Marie Campbell will oversee day-to-day operations and Richard McPhail will oversee financial management and the Pro subsidiaries.",
+        "quote": "Ann-Marie Campbell, senior EVP, will provide oversight of Home Depot’s day-to-day operations, while Richard McPhail, EVP and CFO, will provide oversight of the company’s financial management and Pro subsidiaries."
+      }
+    ]
+  },
+  "M89-026": {
+    "said": [
+      {
+        "kind": "outlook",
+        "what": "GE Aerospace maintained full-year guidance and is tracking toward the high end after a strong start despite geopolitical uncertainty.",
+        "quote": "With the dynamic geopolitical landscape, we're holding our full-year guidance across the board and are trending toward the high-end of the range given our strong start to the year."
+      },
+      {
+        "kind": "guidance",
+        "what": "GE expects Commercial Engines & Services operating profit of $9.6-$9.9 billion.",
+        "quote": "Operating profit continues to be expected in the range of $9.6-$9.9 billion."
+      },
+      {
+        "kind": "guidance",
+        "what": "Defense & Propulsion Technologies expects mid- to high-single-digit revenue growth and operating profit of $1.55-$1.65 billion in 2026.",
+        "quote": "In 2026, DPT continues to expect revenue growth of mid- to high-single-digit, and operating profit of $1.55-$1.65 billion."
+      },
+      {
+        "kind": "capital",
+        "what": "GE plans to invest $1 billion in U.S. manufacturing and suppliers for a second consecutive year to boost engine and parts output.",
+        "quote": "Shared plans to invest $1 billion in U.S. manufacturing sites and supplier base for the second consecutive year to help accelerate engine deliveries, ramp parts that extend time-on-wing, and strengthen the defense industrial base."
+      },
+      {
+        "kind": "driver",
+        "what": "Higher material input from priority suppliers helped drive 39% growth in Commercial Engines & Services service revenue.",
+        "quote": "Increased material input from priority suppliers by double-digits sequentially, contributing to Commercial Engines & Services (CES) services revenue up 39%."
+      }
+    ]
+  },
+  "M89-027": {
+    "said": [
+      {
+        "kind": "driver",
+        "what": "Keytruda and WELIREG sales and higher alliance revenue helped drive pharmaceutical sales growth.",
+        "quote": "Sales growth was primarily driven by higher sales in oncology, particularly KEYTRUDA and WELIREG, as well as increased alliance revenue from Koselugo (resulting from the amendment to the collaboration agreement noted above), Reblozyl and Lynparza."
+      },
+      {
+        "kind": "driver",
+        "what": "Lower demand in China and lower sales in Japan after its catch-up vaccination program drove the decline in GARDASIL sales.",
+        "quote": "Decline primarily due to lower demand in China, as well as lower sales in Japan following the national catch-up immunization program, partially offset by higher sales in the U.S. and timing in certain international markets."
+      },
+      {
+        "kind": "driver",
+        "what": "The WINREVAIR launch and OHTUVAYRE sales following the Verona acquisition supported cardiometabolic and respiratory growth.",
+        "quote": "Also contributing to sales growth were higher sales in the cardiometabolic and respiratory franchise largely attributable to the ongoing launch of WINREVAIR, as well as the inclusion of OHTUVAYRE sales resulting from the acquisition of Verona Pharma, which closed on Oct. 7, 2025."
+      },
+      {
+        "kind": "driver",
+        "what": "Higher restructuring expense, inventory write-offs, amortization and the Verona inventory step-up reduced gross margin.",
+        "quote": "The gross margin decline in both periods was primarily due to the unfavorable impacts of higher restructuring costs (primarily related to the accelerated depreciation of manufacturing lines at two sites under the 2025 Restructuring Program), inventory write-offs and amortization of intangible assets, as well as the recognition of inventory fair value step-up related to the Verona Pharma acquisition, partially offset by the favorable impact of product mix."
+      }
+    ]
+  },
+  "M89-028": {
+    "said": [
+      {
+        "kind": "driver",
+        "what": "Bank of America changed its accounting for certain tax-related equity investments, moving tax credits and benefits against investment expense.",
+        "quote": "The primary impact of the accounting changes is a reclassification between income statement line items that nets income tax credits and benefits against the investment expense."
+      },
+      {
+        "kind": "capital",
+        "what": "The standardized total capital ratio was the bank’s binding regulatory capital ratio in every period presented.",
+        "quote": "The Corporation’s binding ratio was the Total capital ratio under the Standardized approach for all periods presented."
+      }
+    ]
+  },
+  "M89-029": {
+    "said": [
+      {
+        "kind": "guidance",
+        "what": "Intel expects second-quarter 2026 revenue of $13.8 billion to $14.8 billion, GAAP EPS of $0.08 and non-GAAP EPS of $0.20.",
+        "quote": "Forecasting second-quarter 2026 revenue of $13.8 billion to $14.8 billion; expecting second-quarter EPS attributable to Intel o f $0.08 and non-GAAP EPS attributable to Intel of $0.20."
+      },
+      {
+        "kind": "risk",
+        "what": "Intel may pause or discontinue Intel 14A and other leading-edge process work if it cannot secure sufficient committed demand.",
+        "quote": "a potential pause or discontinuation of our pursuit of Intel 14A and other next-generation leading-edge process technologies if we are unable to secure sufficient committed demand for Intel 14A through product design wins with potential significant external customers and our Intel products roadmap;"
+      },
+      {
+        "kind": "outlook",
+        "what": "Intel sees the shift toward inference and agentic AI increasing demand for CPUs, wafers and advanced packaging.",
+        "quote": "This shift is significantly increasing the need for Intel’s CPUs and wafer and advanced packaging offerings,"
+      },
+      {
+        "kind": "capital",
+        "what": "Intel bought back the 49% minority equity interest linked to Fab 34 in Ireland.",
+        "quote": "Intel repurchased the 49% minority equity interest in the joint investment entity related to Fab 34 in Ireland."
+      },
+      {
+        "kind": "driver",
+        "what": "Intel’s first-quarter 2026 restructuring and other charges mainly reflected Mobileye goodwill impairment.",
+        "quote": "Q1 2026 primarily includes charges associated with the impairment of goodwill at our Mobileye reporting unit."
+      }
+    ]
+  },
+  "M89-030": {
+    "said": [
+      {
+        "kind": "promise",
+        "what": "Oracle’s directors will next stand for election at the November 2026 annual meeting.",
+        "quote": "Members of Oracle’s Board of Directors serve one-year terms and will next stand for election at the company’s annual meeting of stockholders in November 2026."
+      },
+      {
+        "kind": "outlook",
+        "what": "Oracle’s co-CEO expects the new director’s healthcare experience to inform its work with healthcare customers.",
+        "quote": "Tom’s perspective will be invaluable as Oracle continues to help healthcare organizations use technology to improve outcomes for patients and providers."
+      }
+    ]
+  },
+  "M89-031": {
+    "said": [
+      {
+        "kind": "guidance",
+        "what": "Palo Alto Networks forecasts revenue of $11.28 billion to $11.31 billion, representing 22% to 23% year-over-year growth.",
+        "quote": "Total revenue in the range of $11.28 billion to $11.31 billion, representing year-over-year growth of 22% to 23%."
+      },
+      {
+        "kind": "guidance",
+        "what": "The company forecasts next-generation security ARR of $8.52 billion to $8.62 billion, up between 53% and 54% year over year.",
+        "quote": "Next-Generation Security ARR of $8.52 billion to $8.62 billion, representing year-over-year growth of between 53% and 54%."
+      },
+      {
+        "kind": "guidance",
+        "what": "Palo Alto Networks forecasts diluted non-GAAP EPS of $3.65 to $3.70.",
+        "quote": "Diluted non-GAAP net income per share in the range of $3.65 to $3.70, using 768 million to 773 million shares outstanding."
+      },
+      {
+        "kind": "outlook",
+        "what": "Management expects strong adoption of AI security to continue over the long term.",
+        "quote": "We also saw steady and strong adoption of AI security, which we expect will be a long term trend,"
+      }
+    ]
+  },
+  "M89-032": {
+    "said": [
+      {
+        "kind": "guidance",
+        "what": "Applied Materials now expects its semiconductor equipment business to grow more than 30 percent in calendar 2026.",
+        "quote": "“Applied Materials delivered record quarterly performance, and we now expect our semiconductor equipment business to grow more than 30 percent in calendar 2026,” said Gary Dickerson, President and CEO."
+      },
+      {
+        "kind": "outlook",
+        "what": "Applied increased production plans, inventory and logistics capacity to meet customer growth.",
+        "quote": "We have increased our build plan, inventory positions and logistics capacity, and we are driving higher operating profit and productivity across the company."
+      },
+      {
+        "kind": "capital",
+        "what": "Applied distributed $765 million through $400 million in buybacks and $365 million in dividends.",
+        "quote": "The company generated $845 million in cash from operations and distributed $765 million to shareholders through $400 million in share repurchases and $365 million in dividends."
+      },
+      {
+        "kind": "capital",
+        "what": "Applied raised the quarterly dividend 15 percent from $0.46 to $0.53 per share.",
+        "quote": "Increased the quarterly cash dividend by 15 percent, from $0.46 to $0.53 per share, marking nine consecutive years of dividend increases."
+      },
+      {
+        "kind": "risk",
+        "what": "Applied recorded a $253 million settlement charge to resolve an export-controls compliance matter.",
+        "quote": "Charge of $253 million for settlement with the U.S. Commerce Department Bureau of Industry and Security to resolve a previously disclosed export controls compliance matter."
+      }
+    ]
+  },
+  "M89-033": {
+    "said": [
+      {
+        "kind": "driver",
+        "what": "Institutional Securities reached $33.1 billion in annual net revenue on record Equity results and higher Investment Banking activity.",
+        "quote": "Institutional Securities reported net revenues of $33.1 billion reflecting record results in Equity, strong Investment Banking revenues on higher client activity, and solid results in Fixed Income."
+      },
+      {
+        "kind": "driver",
+        "what": "Higher markets and strong fee-based flows lifted Wealth Management asset management revenue.",
+        "quote": "Asset management revenues increased from a year ago on elevated assets driven by higher markets and the cumulative impact of strong fee-based flows."
+      },
+      {
+        "kind": "capital",
+        "what": "Morgan Stanley repurchased $1.5 billion in common stock in the quarter and $4.6 billion for the year.",
+        "quote": "The Firm repurchased $1.5 billion of its outstanding common stock during the quarter and $4.6 billion during the year as part of its Share Repurchase Program."
+      },
+      {
+        "kind": "capital",
+        "what": "Morgan Stanley declared a $1.00 quarterly common dividend payable February 13, 2026.",
+        "quote": "The Board of Directors declared a $1.00 quarterly dividend per share payable on February 13, 2026 to common shareholders of record on January 30, 2026."
+      },
+      {
+        "kind": "risk",
+        "what": "Quarterly charge-offs were $87 million, primarily from a single commercial real estate loan largely provisioned for in earlier quarters.",
+        "quote": "The quarter included charge-offs of $87 million primarily related to a single commercial real estate loan which had been largely provisioned for in prior quarters."
+      }
+    ]
+  },
+  "M89-034": {
+    "said": [
+      {
+        "kind": "outlook",
+        "what": "RTX is investing in capabilities, expanding capacity and working through its backlog to meet customer demand.",
+        "quote": "We remain focused on investing in new capabilities, expanding production capacity, and executing on our backlog to meet the growing needs of our customers."
+      },
+      {
+        "kind": "driver",
+        "what": "Pratt & Whitney sales growth reflected gains of 28 percent in commercial original equipment, 21 percent in commercial aftermarket and 30 percent in military sales.",
+        "quote": "The sales growth was driven by a 28 percent increase in commercial OE, a 21 percent increase in commercial aftermarket, and a 30 percent increase in military."
+      },
+      {
+        "kind": "driver",
+        "what": "All three segments contributed to adjusted operating profit growth, raising adjusted net income 2 percent to $2.1 billion despite higher corporate expenses and taxes.",
+        "quote": "Adjusted net income* of $2.1 billion was up 2 percent versus the prior year driven by adjusted segment operating profit growth* across all three segments, partially offset by higher corporate expenses and taxes."
+      },
+      {
+        "kind": "risk",
+        "what": "Divestitures and higher tariffs offset part of the Collins Aerospace profit benefit from higher commercial volume.",
+        "quote": "Drop through on higher commercial aftermarket and commercial OE volume was partially offset by the impact of divestitures completed during the year and higher tariffs across the business."
+      }
+    ]
+  },
+  "M89-035": {
+    "said": [
+      {
+        "kind": "driver",
+        "what": "Higher sales volume of $2.3 billion and favorable pricing of $426 million were the main drivers of sales growth.",
+        "quote": "The increase was primarily due to higher sales volume of $2.3 billion and favorable price realization of $426 million."
+      },
+      {
+        "kind": "driver",
+        "what": "Dealer inventory changes and higher end-user equipment sales drove the increase in volume.",
+        "quote": "Higher sales volume was mainly driven by the impact from changes in dealer inventories and higher sales of equipment to end users."
+      },
+      {
+        "kind": "capital",
+        "what": "Caterpillar used $5.0 billion for common stock buybacks and $0.7 billion for dividends in the quarter.",
+        "quote": "In the quarter, the company deployed $5.0 billion of cash for repurchases of Caterpillar common stock and $0.7 billion of cash for dividends."
+      },
+      {
+        "kind": "risk",
+        "what": "Higher tariffs were the main source of unfavorable manufacturing costs.",
+        "quote": "Unfavorable manufacturing costs largely reflected the impact of higher tariff costs."
+      },
+      {
+        "kind": "outlook",
+        "what": "Management sees the record backlog supporting continued growth.",
+        "quote": "A record backlog provides a strong foundation for continued positive momentum."
+      }
+    ]
+  },
+  "M89-036": {
+    "said": [
+      {
+        "kind": "guidance",
+        "what": "TI expects second-quarter revenue of $5.00 billion to $5.40 billion and EPS of $1.77 to $2.05.",
+        "quote": "TI's second quarter outlook is for revenue in the range of $5.00 billion to $5.40 billion and earnings per share between $1.77 and $2.05."
+      },
+      {
+        "kind": "driver",
+        "what": "Industrial and data center led revenue growth of 9% sequentially and 19% year over year.",
+        "quote": "Revenue increased 9% sequentially and 19% from the same quarter a year ago with growth led by industrial and data center."
+      },
+      {
+        "kind": "capital",
+        "what": "Over the past 12 months, TI spent $4.1 billion on capital expenditures and returned $6.0 billion to shareholders.",
+        "quote": "Over the past 12 months we invested $3.9 billion in R&D and SG&A, invested $4.1 billion in capital expenditures and returned $6.0 billion to owners."
+      },
+      {
+        "kind": "driver",
+        "what": "TI credited its business model, product portfolio and 300mm production for $7.8 billion in trailing 12-month operating cash flow.",
+        "quote": "Our cash flow from operations of $7.8 billion for the trailing 12 months again underscored the strength of our business model, the quality of our product portfolio and the benefit of 300mm production."
+      }
+    ]
+  },
+  "M89-037": {
+    "said": [
+      {
+        "kind": "guidance",
+        "what": "Lam Research guided to revenue of $5.70 Billion +/- $300 Million.",
+        "quote": "Revenue $5.70 Billion +/- $300 Million — $5.70 Billion +/- $300 Million"
+      },
+      {
+        "kind": "guidance",
+        "what": "Lam Research guided to GAAP and non-GAAP diluted EPS of $1.35 +/- $0.10.",
+        "quote": "Net income per diluted share $1.35 +/- $0.10 $ 3.5 Million $1.35 +/- $0.10"
+      },
+      {
+        "kind": "driver",
+        "what": "Deferred revenue fell to $2.25 billion in December from $2.77 billion in September.",
+        "quote": "Deferred revenue at the end of the December 2025 quarter decreased to $2.25 billion compared to $2.77 billion as of the end of the September 2025 quarter."
+      },
+      {
+        "kind": "capital",
+        "what": "Cash fell mainly because of shareholder returns and capital expenditures, partly offset by operating cash flow.",
+        "quote": "The decrease was primarily the result of cash deployed for capital return activities and capital expenditures, partially offset by cash generated from operating activities during the quarter."
+      }
+    ]
+  },
+  "M89-038": {
+    "said": [
+      {
+        "kind": "guidance",
+        "what": "RBC expects an adjusting gain at closing of approximately $475 million after tax and $560 million before tax.",
+        "quote": "RBC expects to record a gain on closing of approximately $475 million after-tax ($560 million pre-tax) which will be treated as an adjusting item."
+      },
+      {
+        "kind": "outlook",
+        "what": "RBC expects the Moneris sale to close by the end of the first quarter of fiscal year 2027, subject to required regulatory approvals and customary conditions.",
+        "quote": "The transaction is expected to close by the end of the first quarter of fiscal year 2027, subject to customary closing conditions, including receipt of required regulatory approvals."
+      },
+      {
+        "kind": "outlook",
+        "what": "RBC expects a small improvement in its CET1 ratio at closing and little impact on future run-rate earnings.",
+        "quote": "The transaction is also expected to have a marginally positive impact to RBC’s common equity Tier 1 (“CET1”) ratio 1 upon close and is not expected to have a significant impact on the bank's future run rate earnings."
+      },
+      {
+        "kind": "promise",
+        "what": "RBC and BMO will enter into exclusive long-term customer referral agreements with Moneris when the sale closes.",
+        "quote": "Concurrent with the closing of the transaction, RBC and BMO will enter into new exclusive, long-term customer referral arrangements with Moneris."
+      }
+    ]
+  }
+}
