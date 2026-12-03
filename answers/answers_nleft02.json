@@ -1,0 +1,2679 @@
+{
+  "N03-001": {
+    "expansion": {
+      "answer": null,
+      "quote": ""
+    },
+    "rp_sales": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "contingent": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "audit": {
+      "answer": null,
+      "quote": ""
+    },
+    "going_concern": {
+      "answer": null,
+      "quote": ""
+    },
+    "capacity": {
+      "capacity": null,
+      "production": null,
+      "unit": "",
+      "quote": ""
+    },
+    "util": {
+      "value": null,
+      "quote": ""
+    },
+    "inv_gain": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "kmp": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "funds": {
+      "value": 0.05,
+      "quote": "Modarabas and Mutual Funds 3 ( 1,021,842) ( 0.05 )"
+    },
+    "segments": {
+      "unit": "thousands",
+      "list": []
+    }
+  },
+  "N03-002": {
+    "expansion": {
+      "answer": "yes",
+      "quote": "Major capital outlay during the current year comprised the new\n medicine plant in the Animal Health Business and efficiency\n projects in Soda Ash and Polyester Businesses of the Company."
+    },
+    "rp_sales": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "contingent": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "audit": {
+      "answer": null,
+      "quote": ""
+    },
+    "going_concern": {
+      "answer": "no",
+      "quote": "Underlying the definition of fair value is the presumption that the Company is a going concern without any intention or\n requirement to curtail materially the scale of its operations or to undertake a transaction on adverse terms."
+    },
+    "capacity": {
+      "capacity": 560000,
+      "production": 420415,
+      "unit": "Metric tonnes",
+      "quote": "Soda Ash 43.1 560,000 420,415 560,000 462,088"
+    },
+    "util": {
+      "value": null,
+      "quote": ""
+    },
+    "inv_gain": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "kmp": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "funds": {
+      "value": null,
+      "quote": ""
+    },
+    "segments": {
+      "unit": "thousands",
+      "list": []
+    }
+  },
+  "N03-003": {
+    "expansion": {
+      "answer": "yes",
+      "quote": "A substantial 2023 Cashflow from financing activities 9,369 11,938\n portion of this investment was dedicated to expanding the Cash and cash equivalent of Service Shoes Lanka (Private) Limited (3) -"
+    },
+    "rp_sales": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "contingent": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "audit": {
+      "answer": null,
+      "quote": ""
+    },
+    "going_concern": {
+      "answer": null,
+      "quote": ""
+    },
+    "capacity": {
+      "capacity": 4017000,
+      "production": 2351081,
+      "unit": "Number of pairs",
+      "quote": "Number of pairs 4,017,000 4,266,600 2,351,081 2,244,351"
+    },
+    "util": {
+      "value": null,
+      "quote": ""
+    },
+    "inv_gain": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "kmp": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "funds": {
+      "value": null,
+      "quote": ""
+    },
+    "segments": {
+      "unit": "millions",
+      "list": []
+    }
+  },
+  "N03-004": {
+    "expansion": {
+      "answer": null,
+      "quote": ""
+    },
+    "rp_sales": {
+      "value": null,
+      "unit": "rupees",
+      "quote": ""
+    },
+    "contingent": {
+      "value": null,
+      "unit": "rupees",
+      "quote": ""
+    },
+    "audit": {
+      "answer": null,
+      "quote": ""
+    },
+    "going_concern": {
+      "answer": null,
+      "quote": ""
+    },
+    "capacity": {
+      "capacity": null,
+      "production": null,
+      "unit": "",
+      "quote": ""
+    },
+    "util": {
+      "value": null,
+      "quote": ""
+    },
+    "inv_gain": {
+      "value": null,
+      "unit": "rupees",
+      "quote": ""
+    },
+    "kmp": {
+      "value": null,
+      "unit": "rupees",
+      "quote": ""
+    },
+    "funds": {
+      "value": null,
+      "quote": ""
+    },
+    "segments": {
+      "unit": "rupees",
+      "list": []
+    }
+  },
+  "N03-005": {
+    "expansion": {
+      "answer": null,
+      "quote": ""
+    },
+    "rp_sales": {
+      "value": 2738130,
+      "unit": "thousands",
+      "quote": "Subsidiary Company: Sale of goods 2,738,130 4,167,497"
+    },
+    "contingent": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "audit": {
+      "answer": null,
+      "quote": ""
+    },
+    "going_concern": {
+      "answer": null,
+      "quote": ""
+    },
+    "capacity": {
+      "capacity": null,
+      "production": 111350,
+      "unit": "Metric tons",
+      "quote": "Actual production of plants 111,350 92,285"
+    },
+    "util": {
+      "value": null,
+      "quote": ""
+    },
+    "inv_gain": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "kmp": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "funds": {
+      "value": null,
+      "quote": ""
+    },
+    "segments": {
+      "unit": "thousands",
+      "list": [
+        {
+          "name": "single reporting segment",
+          "revenue": null,
+          "profit": null
+        }
+      ]
+    }
+  },
+  "N03-006": {
+    "expansion": {
+      "answer": null,
+      "quote": ""
+    },
+    "rp_sales": {
+      "value": null,
+      "unit": "rupees",
+      "quote": ""
+    },
+    "contingent": {
+      "value": null,
+      "unit": "millions",
+      "quote": ""
+    },
+    "audit": {
+      "answer": null,
+      "quote": ""
+    },
+    "going_concern": {
+      "answer": null,
+      "quote": ""
+    },
+    "capacity": {
+      "capacity": null,
+      "production": null,
+      "unit": "",
+      "quote": ""
+    },
+    "util": {
+      "value": null,
+      "quote": ""
+    },
+    "inv_gain": {
+      "value": null,
+      "unit": "rupees",
+      "quote": ""
+    },
+    "kmp": {
+      "value": null,
+      "unit": "rupees",
+      "quote": ""
+    },
+    "funds": {
+      "value": null,
+      "quote": ""
+    },
+    "segments": {
+      "unit": "rupees",
+      "list": []
+    }
+  },
+  "N03-007": {
+    "expansion": {
+      "answer": null,
+      "quote": ""
+    },
+    "rp_sales": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "contingent": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "audit": {
+      "answer": null,
+      "quote": ""
+    },
+    "going_concern": {
+      "answer": null,
+      "quote": ""
+    },
+    "capacity": {
+      "capacity": null,
+      "production": null,
+      "unit": "",
+      "quote": ""
+    },
+    "util": {
+      "value": null,
+      "quote": ""
+    },
+    "inv_gain": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "kmp": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "funds": {
+      "value": 2.93,
+      "quote": "6 Modarabas and Mutual Funds 23 3,643,772 2.93"
+    },
+    "segments": {
+      "unit": "thousands",
+      "list": []
+    }
+  },
+  "N03-008": {
+    "expansion": {
+      "answer": "yes",
+      "quote": "Commission the 28.265 MW solar power project\n to reduce energy costs and enhance operational\n efficiency."
+    },
+    "rp_sales": {
+      "value": 22330,
+      "unit": "thousands",
+      "quote": "Haleeb Foods Limited Common Directorship Rental income 22,330 34,596"
+    },
+    "contingent": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "audit": {
+      "answer": null,
+      "quote": ""
+    },
+    "going_concern": {
+      "answer": null,
+      "quote": ""
+    },
+    "capacity": {
+      "capacity": 5194500,
+      "production": 2447500,
+      "unit": "Metric tons",
+      "quote": "Rated capacity - cement 5,194,500 5,194,500\n\n Actual production - cement 2,447,500 2,086,945"
+    },
+    "util": {
+      "value": 47.12,
+      "quote": "Cement Capacity Utilization (based on\ninstalled capacity) 47.12 40.18 44.57 52.78 64.93 65.61"
+    },
+    "inv_gain": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "kmp": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "funds": {
+      "value": null,
+      "quote": ""
+    },
+    "segments": {
+      "unit": "thousands",
+      "list": []
+    }
+  },
+  "N03-009": {
+    "expansion": {
+      "answer": null,
+      "quote": ""
+    },
+    "rp_sales": {
+      "value": 44212818,
+      "unit": "thousands",
+      "quote": "Sales - net 44,212,818 -"
+    },
+    "contingent": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "audit": {
+      "answer": null,
+      "quote": ""
+    },
+    "going_concern": {
+      "answer": null,
+      "quote": ""
+    },
+    "capacity": {
+      "capacity": 56.940,
+      "production": 15.89,
+      "unit": "million barrels",
+      "quote": "Against the designed annual capacity (based on 365 days) of 56.940 million barrels (June 30, 2025: 56.940 million\n barrels), the actual throughput during the year was 15.89 million barrels (June 30, 2025: 13.03 million barrels)."
+    },
+    "util": {
+      "value": null,
+      "quote": ""
+    },
+    "inv_gain": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "kmp": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "funds": {
+      "value": null,
+      "quote": ""
+    },
+    "segments": {
+      "unit": "thousands",
+      "list": []
+    }
+  },
+  "N03-010": {
+    "expansion": {
+      "answer": null,
+      "quote": ""
+    },
+    "rp_sales": {
+      "value": 47121543,
+      "unit": "rupees",
+      "quote": "Lone Akhar Beverages Commion Sile of Tup Ges 47,121,543 34,100,961"
+    },
+    "contingent": {
+      "value": null,
+      "unit": "rupees",
+      "quote": ""
+    },
+    "audit": {
+      "answer": null,
+      "quote": ""
+    },
+    "going_concern": {
+      "answer": null,
+      "quote": ""
+    },
+    "capacity": {
+      "capacity": null,
+      "production": 238644,
+      "unit": "Metric tons",
+      "quote": "Sugar produced (Metric tons) 65,829 72,908 99,908 238,644"
+    },
+    "util": {
+      "value": null,
+      "quote": ""
+    },
+    "inv_gain": {
+      "value": null,
+      "unit": "rupees",
+      "quote": ""
+    },
+    "kmp": {
+      "value": null,
+      "unit": "rupees",
+      "quote": ""
+    },
+    "funds": {
+      "value": null,
+      "quote": ""
+    },
+    "segments": {
+      "unit": "rupees",
+      "list": [
+        {
+          "name": "Sugar",
+          "revenue": 33089950264,
+          "profit": 687117466
+        },
+        {
+          "name": "Ethanol",
+          "revenue": 7179752713,
+          "profit": 383496706
+        },
+        {
+          "name": "Top Gas & Others",
+          "revenue": 210372549,
+          "profit": -75124218
+        }
+      ]
+    }
+  },
+  "N03-011": {
+    "expansion": {
+      "answer": null,
+      "quote": ""
+    },
+    "rp_sales": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "contingent": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "audit": {
+      "answer": null,
+      "quote": ""
+    },
+    "going_concern": {
+      "answer": null,
+      "quote": ""
+    },
+    "capacity": {
+      "capacity": null,
+      "production": null,
+      "unit": "",
+      "quote": ""
+    },
+    "util": {
+      "value": null,
+      "quote": ""
+    },
+    "inv_gain": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "kmp": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "funds": {
+      "value": null,
+      "quote": ""
+    },
+    "segments": {
+      "unit": "thousands",
+      "list": []
+    }
+  },
+  "N03-012": {
+    "expansion": {
+      "answer": "yes",
+      "quote": "During the year, the installation of back-process facilities at the\n Company’s Gujar Khan site was successfully completed and the facility has commenced operations."
+    },
+    "rp_sales": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "contingent": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "audit": {
+      "answer": null,
+      "quote": ""
+    },
+    "going_concern": {
+      "answer": null,
+      "quote": ""
+    },
+    "capacity": {
+      "capacity": null,
+      "production": 102876,
+      "unit": "Kgs “000”",
+      "quote": "102,876 104,273 103,157 96,830 88,711 84,309"
+    },
+    "util": {
+      "value": null,
+      "quote": ""
+    },
+    "inv_gain": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "kmp": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "funds": {
+      "value": 5.7513,
+      "quote": "2.3.6 Modarabas and Mutual Funds 77,440,762 5.7513"
+    },
+    "segments": {
+      "unit": "thousands",
+      "list": []
+    }
+  },
+  "N03-013": {
+    "expansion": {
+      "answer": null,
+      "quote": ""
+    },
+    "rp_sales": {
+      "value": null,
+      "unit": "rupees",
+      "quote": ""
+    },
+    "contingent": {
+      "value": null,
+      "unit": "rupees",
+      "quote": ""
+    },
+    "audit": {
+      "answer": null,
+      "quote": ""
+    },
+    "going_concern": {
+      "answer": null,
+      "quote": ""
+    },
+    "capacity": {
+      "capacity": null,
+      "production": null,
+      "unit": "",
+      "quote": ""
+    },
+    "util": {
+      "value": null,
+      "quote": ""
+    },
+    "inv_gain": {
+      "value": null,
+      "unit": "rupees",
+      "quote": ""
+    },
+    "kmp": {
+      "value": null,
+      "unit": "rupees",
+      "quote": ""
+    },
+    "funds": {
+      "value": 0.06,
+      "quote": "Modarabas and Mutual Funds 4 2,327,000 0.06"
+    },
+    "segments": {
+      "unit": "rupees",
+      "list": []
+    }
+  },
+  "N03-014": {
+    "expansion": {
+      "answer": "yes",
+      "quote": "30 new CP Stations were constructed and 125 existing ones renovated."
+    },
+    "rp_sales": {
+      "value": 458842485,
+      "unit": "thousands",
+      "quote": "458,842,485 563,519,006"
+    },
+    "contingent": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "audit": {
+      "answer": null,
+      "quote": ""
+    },
+    "going_concern": {
+      "answer": null,
+      "quote": ""
+    },
+    "capacity": {
+      "capacity": 2540,
+      "production": 1886,
+      "unit": "MMCFD",
+      "quote": "The average daily gas transmitted during the year was 1,886 MMCFD (2025: 1,894 MMCFD) against the designed capacity of\n 2,540 MMCFD (2025: 2,540 MMCFD)."
+    },
+    "util": {
+      "value": null,
+      "quote": ""
+    },
+    "inv_gain": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "kmp": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "funds": {
+      "value": 13.24,
+      "quote": "Modarabas and Mutual Funds 80 83,958,167 13.24"
+    },
+    "segments": {
+      "unit": "thousands",
+      "list": []
+    }
+  },
+  "N03-015": {
+    "expansion": {
+      "answer": "yes",
+      "quote": "The Company is expanding its renewable energy capacity through an additional 5 MW solar power project\n and the installation of a 25 MW Battery Energy Storage System (BESS)."
+    },
+    "rp_sales": {
+      "value": 2381,
+      "unit": "thousands",
+      "quote": "Cherat Packaging Limited Sale of Goods 2,381"
+    },
+    "contingent": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "audit": {
+      "answer": null,
+      "quote": ""
+    },
+    "going_concern": {
+      "answer": null,
+      "quote": ""
+    },
+    "capacity": {
+      "capacity": 4536000,
+      "production": 2363784,
+      "unit": "Tons",
+      "quote": "Annual installed capacity – Cement 4,536,000 4,536,000\n Disclosures in relation to the Statement of Comprehensive\n Actual production – Clinker 2,127,888 2,134,893 Income:\n Actual production – Cement 2,363,784 2,386,193"
+    },
+    "util": {
+      "value": null,
+      "quote": ""
+    },
+    "inv_gain": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "kmp": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "funds": {
+      "value": 14.98,
+      "quote": "Modarabas and Mutual Funds 71 29,102,495 14.98"
+    },
+    "segments": {
+      "unit": "thousands",
+      "list": [
+        {
+          "name": "cement",
+          "revenue": null,
+          "profit": null
+        }
+      ]
+    }
+  },
+  "N03-016": {
+    "expansion": {
+      "answer": null,
+      "quote": ""
+    },
+    "rp_sales": {
+      "value": 735318,
+      "unit": "thousands",
+      "quote": "Rental income 735,318 647,773"
+    },
+    "contingent": {
+      "value": 13,
+      "unit": "millions",
+      "quote": "Claims against the Company by ex-employees not acknowledged as liabilities amounting to Rs 13 Buildings on freehold land 43,946 76,532 120,478 8,705 4,207 12,912 107,566\n million (2024: Rs 13 million)."
+    },
+    "audit": {
+      "answer": null,
+      "quote": ""
+    },
+    "going_concern": {
+      "answer": null,
+      "quote": ""
+    },
+    "capacity": {
+      "capacity": null,
+      "production": null,
+      "unit": "",
+      "quote": ""
+    },
+    "util": {
+      "value": null,
+      "quote": ""
+    },
+    "inv_gain": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "kmp": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "funds": {
+      "value": null,
+      "quote": ""
+    },
+    "segments": {
+      "unit": "thousands",
+      "list": []
+    }
+  },
+  "N03-017": {
+    "expansion": {
+      "answer": "yes",
+      "quote": "The project started trial production from 12 July 2025 and commercial production began on 01 August\n 2025."
+    },
+    "rp_sales": {
+      "value": null,
+      "unit": "rupees",
+      "quote": ""
+    },
+    "contingent": {
+      "value": null,
+      "unit": "rupees",
+      "quote": ""
+    },
+    "audit": {
+      "answer": null,
+      "quote": ""
+    },
+    "going_concern": {
+      "answer": null,
+      "quote": ""
+    },
+    "capacity": {
+      "capacity": null,
+      "production": 679991,
+      "unit": "M.Tons",
+      "quote": "Sugar production M.Tons 679,991 743,798 694,973 781,634 556,142 548,219"
+    },
+    "util": {
+      "value": null,
+      "quote": ""
+    },
+    "inv_gain": {
+      "value": null,
+      "unit": "rupees",
+      "quote": ""
+    },
+    "kmp": {
+      "value": null,
+      "unit": "rupees",
+      "quote": ""
+    },
+    "funds": {
+      "value": 0.0159,
+      "quote": "2.3.6 Modarabas and Mutual Funds 9,181 0.0159%"
+    },
+    "segments": {
+      "unit": "rupees",
+      "list": []
+    }
+  },
+  "N03-018": {
+    "expansion": {
+      "answer": null,
+      "quote": ""
+    },
+    "rp_sales": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "contingent": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "audit": {
+      "answer": null,
+      "quote": ""
+    },
+    "going_concern": {
+      "answer": null,
+      "quote": ""
+    },
+    "capacity": {
+      "capacity": null,
+      "production": null,
+      "unit": "",
+      "quote": ""
+    },
+    "util": {
+      "value": null,
+      "quote": ""
+    },
+    "inv_gain": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "kmp": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "funds": {
+      "value": 1.18,
+      "quote": "Modarabas and Mutual Funds 8 4,490,027 1.18"
+    },
+    "segments": {
+      "unit": "thousands",
+      "list": []
+    }
+  },
+  "N03-019": {
+    "expansion": {
+      "answer": "yes",
+      "quote": "The Group plans to strengthen power\nresilience through the installation of additional generator capacity of 1,275 kVA through\nan investment amounting to Rs. 130,000,000 and expansion of grid load capacity by\napproximately 1,500 kW by 2026, enabling backup systems to more closely match full\noperational power requirements during outages."
+    },
+    "rp_sales": {
+      "value": null,
+      "unit": "rupees",
+      "quote": ""
+    },
+    "contingent": {
+      "value": null,
+      "unit": "rupees",
+      "quote": ""
+    },
+    "audit": {
+      "answer": null,
+      "quote": ""
+    },
+    "going_concern": {
+      "answer": null,
+      "quote": ""
+    },
+    "capacity": {
+      "capacity": null,
+      "production": null,
+      "unit": "",
+      "quote": ""
+    },
+    "util": {
+      "value": null,
+      "quote": ""
+    },
+    "inv_gain": {
+      "value": null,
+      "unit": "rupees",
+      "quote": ""
+    },
+    "kmp": {
+      "value": null,
+      "unit": "rupees",
+      "quote": ""
+    },
+    "funds": {
+      "value": 5.3441,
+      "quote": "Modarabas and Mutual Funds 2,831,459 5.3441%"
+    },
+    "segments": {
+      "unit": "rupees",
+      "list": []
+    }
+  },
+  "N03-020": {
+    "expansion": {
+      "answer": "yes",
+      "quote": "To support progressive localization, GIL is setting up a new, dedicated bus manufacturing line."
+    },
+    "rp_sales": {
+      "value": 568,
+      "unit": "thousands",
+      "quote": "Sales of parts and\n services 568 1,280"
+    },
+    "contingent": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "audit": {
+      "answer": null,
+      "quote": ""
+    },
+    "going_concern": {
+      "answer": null,
+      "quote": ""
+    },
+    "capacity": {
+      "capacity": null,
+      "production": null,
+      "unit": "",
+      "quote": ""
+    },
+    "util": {
+      "value": null,
+      "quote": ""
+    },
+    "inv_gain": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "kmp": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "funds": {
+      "value": 5.14,
+      "quote": "Modarabas and Mutual Funds 37 2,188,900 5.14"
+    },
+    "segments": {
+      "unit": "thousands",
+      "list": []
+    }
+  },
+  "N03-021": {
+    "expansion": {
+      "answer": "yes",
+      "quote": "ii. Expansion of crude oil processing capacity from 50,000 to 100,000 barrels per day; and"
+    },
+    "rp_sales": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "contingent": {
+      "value": 8.07,
+      "unit": "billions",
+      "quote": "Claims against the Company not acknowledged as debt amount to Rs. 8.07 billion (2025: Rs. 7.38 billion),\n which includes Rs. 7.88 billion (2025: Rs. 7.20 billion) on account of late payment surcharge on purchase of\n crude oil."
+    },
+    "audit": {
+      "answer": null,
+      "quote": ""
+    },
+    "going_concern": {
+      "answer": null,
+      "quote": ""
+    },
+    "capacity": {
+      "capacity": null,
+      "production": null,
+      "unit": "",
+      "quote": ""
+    },
+    "util": {
+      "value": 80.7,
+      "quote": "- Capacity utilisation % 80.7 80.0 69.5 62.9 62.7 61.0"
+    },
+    "inv_gain": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "kmp": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "funds": {
+      "value": 6.01,
+      "quote": "6 Modarabas and Mutual Funds 28 37,843,889 6.01"
+    },
+    "segments": {
+      "unit": "thousands",
+      "list": []
+    }
+  },
+  "N03-022": {
+    "expansion": {
+      "answer": null,
+      "quote": ""
+    },
+    "rp_sales": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "contingent": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "audit": {
+      "answer": null,
+      "quote": ""
+    },
+    "going_concern": {
+      "answer": null,
+      "quote": ""
+    },
+    "capacity": {
+      "capacity": null,
+      "production": null,
+      "unit": "",
+      "quote": ""
+    },
+    "util": {
+      "value": null,
+      "quote": ""
+    },
+    "inv_gain": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "kmp": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "funds": {
+      "value": 3.13,
+      "quote": "6 Modarabas and Mutual Funds 61 18,408,676 3.13"
+    },
+    "segments": {
+      "unit": "thousands",
+      "list": []
+    }
+  },
+  "N03-023": {
+    "expansion": {
+      "answer": null,
+      "quote": ""
+    },
+    "rp_sales": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "contingent": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "audit": {
+      "answer": null,
+      "quote": ""
+    },
+    "going_concern": {
+      "answer": null,
+      "quote": ""
+    },
+    "capacity": {
+      "capacity": 101007,
+      "production": 89938,
+      "unit": "Kgs. in thousand",
+      "quote": "100% plant capacity converted to 20s count based\n on 3 shifts per day for 1,095 shifts (2025: 1,095 shifts) (Kgs.) 101,007 108,045\n\n Actual production converted to 20s count based\n on 3 shifts per day for 1,095 shifts (2025: 1,095 shifts) (Kgs.) 89,938 93,273"
+    },
+    "util": {
+      "value": null,
+      "quote": ""
+    },
+    "inv_gain": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "kmp": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "funds": {
+      "value": null,
+      "quote": ""
+    },
+    "segments": {
+      "unit": "thousands",
+      "list": []
+    }
+  },
+  "N03-024": {
+    "expansion": {
+      "answer": "yes",
+      "quote": "The upward trend also corresponds\n7.1 CLIMATE-RELATED METRICS with capacity expansion initiatives and the commissioning of new facilities, along with associated HVAC\n7.1.1 Energy Consumption and Energy Mix systems, which are essential to maintaining quality and compliance standards."
+    },
+    "rp_sales": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "contingent": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "audit": {
+      "answer": null,
+      "quote": ""
+    },
+    "going_concern": {
+      "answer": null,
+      "quote": ""
+    },
+    "capacity": {
+      "capacity": 110,
+      "production": 92,
+      "unit": "Number of packs in millions",
+      "quote": "Available capacity 110 110\n\n Actual Production 92 87"
+    },
+    "util": {
+      "value": null,
+      "quote": ""
+    },
+    "inv_gain": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "kmp": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "funds": {
+      "value": null,
+      "quote": ""
+    },
+    "segments": {
+      "unit": "thousands",
+      "list": []
+    }
+  },
+  "N03-025": {
+    "expansion": {
+      "answer": null,
+      "quote": ""
+    },
+    "rp_sales": {
+      "value": null,
+      "unit": "rupees",
+      "quote": ""
+    },
+    "contingent": {
+      "value": null,
+      "unit": "rupees",
+      "quote": ""
+    },
+    "audit": {
+      "answer": null,
+      "quote": ""
+    },
+    "going_concern": {
+      "answer": null,
+      "quote": ""
+    },
+    "capacity": {
+      "capacity": 1200000,
+      "production": 855705,
+      "unit": "Number of handsets",
+      "quote": "- Maximum capacity 1,200,000 1,200,000\n - Actual production 855,705 785,039"
+    },
+    "util": {
+      "value": null,
+      "quote": ""
+    },
+    "inv_gain": {
+      "value": null,
+      "unit": "rupees",
+      "quote": ""
+    },
+    "kmp": {
+      "value": null,
+      "unit": "rupees",
+      "quote": ""
+    },
+    "funds": {
+      "value": 2.34,
+      "quote": "Modarabas and Mutual Funds 35 9,254,819 2.34"
+    },
+    "segments": {
+      "unit": "rupees",
+      "list": [
+        {
+          "name": "Distribution and Retail",
+          "revenue": 45042474497,
+          "profit": 647403299
+        },
+        {
+          "name": "Assembly",
+          "revenue": 15041019072,
+          "profit": 3043130944
+        }
+      ]
+    }
+  },
+  "N04-001": {
+    "expansion": {
+      "answer": null,
+      "quote": ""
+    },
+    "rp_sales": {
+      "value": 32400,
+      "unit": "thousands",
+      "quote": "Service income 37.2 32,400 32,400"
+    },
+    "contingent": {
+      "value": 593.466,
+      "unit": "millions",
+      "quote": "The original assessments of the Company for the tax years 2008 to 2010 were amended under Section\n 122(5A) of the Ordinance by the tax authorities by disallowing Group Relief claimed by the Company under\n Section 59B of the Ordinance aggregating to Rs. 593.466 million."
+    },
+    "audit": {
+      "answer": null,
+      "quote": ""
+    },
+    "going_concern": {
+      "answer": null,
+      "quote": ""
+    },
+    "capacity": {
+      "capacity": 90000,
+      "production": 47310,
+      "unit": "units",
+      "quote": "Auto air conditioners (units) 90,000 90,000\n Paper bags (nos. 000s) 356,000 356,000\n Woven polypropylene bags (nos. 000s) 90,000 90,000\n Alternator (units) 90,000 90,000\n Starter (units) 90,000 90,000\n Actual Production\n Jute (metric tons) 8,093 12,311\n Auto air conditioners (units) 47,310 34,305"
+    },
+    "util": {
+      "value": null,
+      "quote": ""
+    },
+    "inv_gain": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "kmp": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "funds": {
+      "value": 5.50,
+      "quote": "6 Modarabas and Mutual Funds 4,460,741 5.50%"
+    },
+    "segments": {
+      "unit": "thousands",
+      "list": []
+    }
+  },
+  "N04-002": {
+    "expansion": {
+      "answer": null,
+      "quote": ""
+    },
+    "rp_sales": {
+      "value": null,
+      "unit": "rupees",
+      "quote": ""
+    },
+    "contingent": {
+      "value": null,
+      "unit": "rupees",
+      "quote": ""
+    },
+    "audit": {
+      "answer": null,
+      "quote": ""
+    },
+    "going_concern": {
+      "answer": null,
+      "quote": ""
+    },
+    "capacity": {
+      "capacity": 390418,
+      "production": 331698,
+      "unit": "Tons",
+      "quote": "Glass products 390,418 372,748 331,698 313,198"
+    },
+    "util": {
+      "value": 84.96,
+      "quote": "The actual production is 84.96% ( 2025: 84.02% ) of the plant capacity."
+    },
+    "inv_gain": {
+      "value": null,
+      "unit": "rupees",
+      "quote": ""
+    },
+    "kmp": {
+      "value": null,
+      "unit": "rupees",
+      "quote": ""
+    },
+    "funds": {
+      "value": 2.0382,
+      "quote": "Modarabas and Mutual Funds 20,376,014 2.0382%"
+    },
+    "segments": {
+      "unit": "rupees",
+      "list": []
+    }
+  },
+  "N04-003": {
+    "expansion": {
+      "answer": null,
+      "quote": ""
+    },
+    "rp_sales": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "contingent": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "audit": {
+      "answer": null,
+      "quote": ""
+    },
+    "going_concern": {
+      "answer": null,
+      "quote": ""
+    },
+    "capacity": {
+      "capacity": null,
+      "production": null,
+      "unit": "",
+      "quote": ""
+    },
+    "util": {
+      "value": null,
+      "quote": ""
+    },
+    "inv_gain": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "kmp": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "funds": {
+      "value": null,
+      "quote": ""
+    },
+    "segments": {
+      "unit": "thousands",
+      "list": []
+    }
+  },
+  "N04-004": {
+    "expansion": {
+      "answer": "no",
+      "quote": "The Company continued to make investments in its Revenue 80,907 109,299\nproduction facility, aimed at sustaining continuous reliable Gross profit 3,076 5,186\noperations and to improve plant efficiencies."
+    },
+    "rp_sales": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "contingent": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "audit": {
+      "answer": null,
+      "quote": ""
+    },
+    "going_concern": {
+      "answer": null,
+      "quote": ""
+    },
+    "capacity": {
+      "capacity": 506750,
+      "production": 386157,
+      "unit": "metnic tonnes",
+      "quote": "Pure Terephthalic Acid - in metnic tonnes 47.1 506,750 506,750 386,157 424,771"
+    },
+    "util": {
+      "value": 76,
+      "quote": "The actual production capacity utilization is 76% of available plant capacity, which is as per the requirements / demand\n of the Company's product."
+    },
+    "inv_gain": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "kmp": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "funds": {
+      "value": 0.35,
+      "quote": "6 Modarabas and Mutual Funds 12 5,320,961 0.35"
+    },
+    "segments": {
+      "unit": "thousands",
+      "list": []
+    }
+  },
+  "N04-005": {
+    "expansion": {
+      "answer": "yes",
+      "quote": "the Company has also successfully completed and commissioned on April 3, 2025, ahead of schedule, wind\npower generation project with a capacity of 4.8 MW."
+    },
+    "rp_sales": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "contingent": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "audit": {
+      "answer": null,
+      "quote": ""
+    },
+    "going_concern": {
+      "answer": "no",
+      "quote": "The Company is a going concern and there is no doubt at all about the Company’s ability to continue as a\ngoing concern."
+    },
+    "capacity": {
+      "capacity": null,
+      "production": 415850,
+      "unit": "tons",
+      "quote": "During the year, the Company achieved an overall clinker production capacity utilization of 63%, producing 415,850 tons of\nclinker—slightly lower than the previous year’s utilization rate of 64.16%."
+    },
+    "util": {
+      "value": 63,
+      "quote": "During the year, the Company achieved an overall clinker production capacity utilization of 63%, producing 415,850 tons of\nclinker—slightly lower than the previous year’s utilization rate of 64.16%."
+    },
+    "inv_gain": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "kmp": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "funds": {
+      "value": null,
+      "quote": ""
+    },
+    "segments": {
+      "unit": "thousands",
+      "list": []
+    }
+  },
+  "N04-007": {
+    "expansion": {
+      "answer": null,
+      "quote": ""
+    },
+    "rp_sales": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "contingent": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "audit": {
+      "answer": null,
+      "quote": ""
+    },
+    "going_concern": {
+      "answer": null,
+      "quote": ""
+    },
+    "capacity": {
+      "capacity": 23.10,
+      "production": null,
+      "unit": "million barrels per annum",
+      "quote": "According to capacity analysis, NRL is currently the\nexternal audits, workplace inspections, hazard\nidentification and risk assessments, emergency third largest refinery of Pakistan with production\npreparedness programs, safety awareness initiatives, capacity of 23.10 million barrels per annum."
+    },
+    "util": {
+      "value": 70,
+      "quote": "Overall, the refinery operated at approximately 70%\nincrease in oil prices and disruption to regional throughput during the year, compared to 56% last\nshipping routes also created significant challenges for year, reflecting improved operational stability,\nthe company in securing timely crude oil supplies to despite a challenging market environment."
+    },
+    "inv_gain": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "kmp": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "funds": {
+      "value": 1.19,
+      "quote": "Modarabas and Mutual Funds 1.19 % 18 952,298"
+    },
+    "segments": {
+      "unit": "thousands",
+      "list": []
+    }
+  },
+  "N04-008": {
+    "expansion": {
+      "answer": null,
+      "quote": ""
+    },
+    "rp_sales": {
+      "value": null,
+      "unit": "rupees",
+      "quote": ""
+    },
+    "contingent": {
+      "value": null,
+      "unit": "rupees",
+      "quote": ""
+    },
+    "audit": {
+      "answer": null,
+      "quote": ""
+    },
+    "going_concern": {
+      "answer": "no",
+      "quote": "Underlying the definition of fair value is the presumption that the Company is a going\n concern without any intention or requirement to curtail materially the scale of its operations or to undertake a transaction\n on adverse terms."
+    },
+    "capacity": {
+      "capacity": 1300,
+      "production": 973.074,
+      "unit": "million cans",
+      "quote": "During the year, 973.074 million (2024: Rs 972.114 million) cans were produced including both good cans and spoilage\n at an average of 3,000 cpm (2024: 2,100 cpm)."
+    },
+    "util": {
+      "value": null,
+      "quote": ""
+    },
+    "inv_gain": {
+      "value": -1.169,
+      "unit": "billions",
+      "quote": "Gross profit margin declined to 32.65% from\n36.55%, while post-tax profit margin also decreased to 21.74% from 26.46%, reflecting the impact of PKR 1.169 billion a conservative\napproach regarding an impairment allowance recognized for slow moving stocks pertaining to Afghan and Central Asian customers."
+    },
+    "kmp": {
+      "value": null,
+      "unit": "rupees",
+      "quote": ""
+    },
+    "funds": {
+      "value": null,
+      "quote": ""
+    },
+    "segments": {
+      "unit": "rupees",
+      "list": [
+        {
+          "name": "single reportable segment",
+          "revenue": null,
+          "profit": null
+        }
+      ]
+    }
+  },
+  "N04-010": {
+    "expansion": {
+      "answer": null,
+      "quote": ""
+    },
+    "rp_sales": {
+      "value": null,
+      "unit": "rupees",
+      "quote": ""
+    },
+    "contingent": {
+      "value": null,
+      "unit": "rupees",
+      "quote": ""
+    },
+    "audit": {
+      "answer": null,
+      "quote": ""
+    },
+    "going_concern": {
+      "answer": null,
+      "quote": ""
+    },
+    "capacity": {
+      "capacity": 221312000,
+      "production": 69124666,
+      "unit": "liters",
+      "quote": "Liquid products – liters 221,312,000 221,312,000 69,124,666 67,224,579"
+    },
+    "util": {
+      "value": null,
+      "quote": ""
+    },
+    "inv_gain": {
+      "value": null,
+      "unit": "rupees",
+      "quote": ""
+    },
+    "kmp": {
+      "value": null,
+      "unit": "rupees",
+      "quote": ""
+    },
+    "funds": {
+      "value": null,
+      "quote": ""
+    },
+    "segments": {
+      "unit": "rupees",
+      "list": []
+    }
+  },
+  "N04-011": {
+    "expansion": {
+      "answer": null,
+      "quote": ""
+    },
+    "rp_sales": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "contingent": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "audit": {
+      "answer": null,
+      "quote": ""
+    },
+    "going_concern": {
+      "answer": null,
+      "quote": ""
+    },
+    "capacity": {
+      "capacity": 1000000,
+      "production": 200192,
+      "unit": "Metric Tons",
+      "quote": "Cold rolled steel coil 1,000,000 1,000,000\n Cold rolled annealed 454,000 454,000\n Cold rolled full hard 46,000 46,000\n Galvanising 462,000 462,000\n Colour coated 84,000 84,000\n\n\n The actual production for the year was:\n Cold rolled 200,192 108,045"
+    },
+    "util": {
+      "value": null,
+      "quote": ""
+    },
+    "inv_gain": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "kmp": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "funds": {
+      "value": null,
+      "quote": ""
+    },
+    "segments": {
+      "unit": "thousands",
+      "list": []
+    }
+  },
+  "N04-012": {
+    "expansion": {
+      "answer": null,
+      "quote": ""
+    },
+    "rp_sales": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "contingent": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "audit": {
+      "answer": null,
+      "quote": ""
+    },
+    "going_concern": {
+      "answer": null,
+      "quote": ""
+    },
+    "capacity": {
+      "capacity": 4302150,
+      "production": 1490703,
+      "unit": "Metric tons",
+      "quote": "- Cement 4,302,150 4,302,150\n\n Actual production\n - Clinker 3,313,278 2,801,955\n\n - Cement 1,490,703 1,328,297"
+    },
+    "util": {
+      "value": null,
+      "quote": ""
+    },
+    "inv_gain": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "kmp": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "funds": {
+      "value": null,
+      "quote": ""
+    },
+    "segments": {
+      "unit": "thousands",
+      "list": []
+    }
+  },
+  "N04-013": {
+    "expansion": {
+      "answer": null,
+      "quote": ""
+    },
+    "rp_sales": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "contingent": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "audit": {
+      "answer": null,
+      "quote": ""
+    },
+    "going_concern": {
+      "answer": null,
+      "quote": ""
+    },
+    "capacity": {
+      "capacity": null,
+      "production": null,
+      "unit": "",
+      "quote": ""
+    },
+    "util": {
+      "value": null,
+      "quote": ""
+    },
+    "inv_gain": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "kmp": {
+      "value": 865529,
+      "unit": "thousands",
+      "quote": "81,338 15,250 768,941 865,529"
+    },
+    "funds": {
+      "value": 2.63,
+      "quote": "Modarabas and Mutual Funds 13 21,049,140 2.63%"
+    },
+    "segments": {
+      "unit": "thousands",
+      "list": []
+    }
+  },
+  "N04-014": {
+    "expansion": {
+      "answer": null,
+      "quote": ""
+    },
+    "rp_sales": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "contingent": {
+      "value": 3856600,
+      "unit": "thousands",
+      "quote": "25.1.4 Claims not acknowledged as debt 3,856,600 4,458,476"
+    },
+    "audit": {
+      "answer": null,
+      "quote": ""
+    },
+    "going_concern": {
+      "answer": null,
+      "quote": ""
+    },
+    "capacity": {
+      "capacity": 94870,
+      "production": 56343,
+      "unit": "",
+      "quote": "Available capacity 94,870 94,870\n\n Actual production 56,343 51,947"
+    },
+    "util": {
+      "value": null,
+      "quote": ""
+    },
+    "inv_gain": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "kmp": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "funds": {
+      "value": null,
+      "quote": ""
+    },
+    "segments": {
+      "unit": "thousands",
+      "list": []
+    }
+  },
+  "N04-015": {
+    "expansion": {
+      "answer": null,
+      "quote": ""
+    },
+    "rp_sales": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "contingent": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "audit": {
+      "answer": null,
+      "quote": ""
+    },
+    "going_concern": {
+      "answer": null,
+      "quote": ""
+    },
+    "capacity": {
+      "capacity": 28000,
+      "production": 20793,
+      "unit": "Metric tons",
+      "quote": "Capacity available - PET resin Metric tons 28,000 28,000\n Actual production - PET resin Metric tons 20,793 22,599"
+    },
+    "util": {
+      "value": null,
+      "quote": ""
+    },
+    "inv_gain": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "kmp": {
+      "value": 41488,
+      "unit": "thousands",
+      "quote": "6,000 6,000 4,800 4,800 30,688 55,942 41,488 66,742"
+    },
+    "funds": {
+      "value": 0.00,
+      "quote": "8 MUTUAL FUND 1 825 0.00%"
+    },
+    "segments": {
+      "unit": "thousands",
+      "list": []
+    }
+  },
+  "N04-016": {
+    "expansion": {
+      "answer": "yes",
+      "quote": "This represents the advance paid for purchase of land for construction and expansion of existing factory."
+    },
+    "rp_sales": {
+      "value": null,
+      "unit": "rupees",
+      "quote": ""
+    },
+    "contingent": {
+      "value": null,
+      "unit": "rupees",
+      "quote": ""
+    },
+    "audit": {
+      "answer": null,
+      "quote": ""
+    },
+    "going_concern": {
+      "answer": null,
+      "quote": ""
+    },
+    "capacity": {
+      "capacity": 139957363,
+      "production": 135328875,
+      "unit": "Lbs.",
+      "quote": "Installed capacity after conversion\n into 20’s count Lbs. 139,957,363 141,120,505\n Actual production after conversion\n into 20’s count Lbs. 135,328,875 137,997,348"
+    },
+    "util": {
+      "value": null,
+      "quote": ""
+    },
+    "inv_gain": {
+      "value": null,
+      "unit": "rupees",
+      "quote": ""
+    },
+    "kmp": {
+      "value": null,
+      "unit": "rupees",
+      "quote": ""
+    },
+    "funds": {
+      "value": null,
+      "quote": ""
+    },
+    "segments": {
+      "unit": "rupees",
+      "list": []
+    }
+  },
+  "N04-017": {
+    "expansion": {
+      "answer": null,
+      "quote": ""
+    },
+    "rp_sales": {
+      "value": 2205950,
+      "unit": "thousands",
+      "quote": "Dividend income 2,205,950 1,625,000 - - - -"
+    },
+    "contingent": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "audit": {
+      "answer": null,
+      "quote": ""
+    },
+    "going_concern": {
+      "answer": null,
+      "quote": ""
+    },
+    "capacity": {
+      "capacity": null,
+      "production": null,
+      "unit": "",
+      "quote": ""
+    },
+    "util": {
+      "value": null,
+      "quote": ""
+    },
+    "inv_gain": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "kmp": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "funds": {
+      "value": 0.52,
+      "quote": "6 Modarabas and Mutual Funds 6 747,269 0.52"
+    },
+    "segments": {
+      "unit": "thousands",
+      "list": []
+    }
+  },
+  "N04-018": {
+    "expansion": {
+      "answer": "yes",
+      "quote": "Approximately 10.41 acres of land has been\n earmarked and allocated to the Company for the establishment of a proposed manufacturing facility\n for value added glass and allied products."
+    },
+    "rp_sales": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "contingent": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "audit": {
+      "answer": null,
+      "quote": ""
+    },
+    "going_concern": {
+      "answer": "no",
+      "quote": "There are no significant doubts about the Company’s ability to continue as a going concern."
+    },
+    "capacity": {
+      "capacity": null,
+      "production": 196674,
+      "unit": "M. Tons",
+      "quote": "Pack production 196,674 182,867"
+    },
+    "util": {
+      "value": null,
+      "quote": ""
+    },
+    "inv_gain": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "kmp": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "funds": {
+      "value": 11.3682,
+      "quote": "2.3.6 Modarbas and Mutual Funds 19,572,325 11.3682%"
+    },
+    "segments": {
+      "unit": "thousands",
+      "list": []
+    }
+  },
+  "N04-019": {
+    "expansion": {
+      "answer": null,
+      "quote": ""
+    },
+    "rp_sales": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "contingent": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "audit": {
+      "answer": null,
+      "quote": ""
+    },
+    "going_concern": {
+      "answer": null,
+      "quote": ""
+    },
+    "capacity": {
+      "capacity": 7950000,
+      "production": 3743518,
+      "unit": "Cfts.",
+      "quote": "Refrigerators/Deep freezers Cfts. 7,950,000 3,743,518 7,950,000 2,606,048"
+    },
+    "util": {
+      "value": null,
+      "quote": ""
+    },
+    "inv_gain": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "kmp": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "funds": {
+      "value": 4.8338,
+      "quote": "44,646,957 4.8338"
+    },
+    "segments": {
+      "unit": "thousands",
+      "list": [
+        {
+          "name": "Power division",
+          "revenue": 29680914,
+          "profit": null
+        },
+        {
+          "name": "Appliances division",
+          "revenue": 53849089,
+          "profit": null
+        }
+      ]
+    }
+  },
+  "N04-020": {
+    "expansion": {
+      "answer": "yes",
+      "quote": "Implementation of our BMR policy to meet\n customer demand, including the addition of 6,000\n rotors now in production."
+    },
+    "rp_sales": {
+      "value": 2640,
+      "unit": "thousands",
+      "quote": "JKTPL Rental income 2,640 2,400"
+    },
+    "contingent": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "audit": {
+      "answer": null,
+      "quote": ""
+    },
+    "going_concern": {
+      "answer": null,
+      "quote": ""
+    },
+    "capacity": {
+      "capacity": 64042,
+      "production": 47612,
+      "unit": "Kgs.",
+      "quote": "100 % plant capacity converted to 20s count based on\n 3 shifts per day for 1,095 shifts (2024: 1,098 shifts) (Kgs.) 64,042 64,442\n\n Actual production converted to 20s count based on\n 3 shifts per day for 1,094 shifts (2024: 1,094 shifts) (Kgs.) 47,612 47,910"
+    },
+    "util": {
+      "value": null,
+      "quote": ""
+    },
+    "inv_gain": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "kmp": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "funds": {
+      "value": null,
+      "quote": ""
+    },
+    "segments": {
+      "unit": "thousands",
+      "list": []
+    }
+  },
+  "N04-021": {
+    "expansion": {
+      "answer": null,
+      "quote": ""
+    },
+    "rp_sales": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "contingent": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "audit": {
+      "answer": null,
+      "quote": ""
+    },
+    "going_concern": {
+      "answer": null,
+      "quote": ""
+    },
+    "capacity": {
+      "capacity": null,
+      "production": null,
+      "unit": "",
+      "quote": ""
+    },
+    "util": {
+      "value": null,
+      "quote": ""
+    },
+    "inv_gain": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "kmp": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "funds": {
+      "value": null,
+      "quote": ""
+    },
+    "segments": {
+      "unit": "thousands",
+      "list": []
+    }
+  },
+  "N04-022": {
+    "expansion": {
+      "answer": null,
+      "quote": ""
+    },
+    "rp_sales": {
+      "value": null,
+      "unit": "rupees",
+      "quote": ""
+    },
+    "contingent": {
+      "value": null,
+      "unit": "rupees",
+      "quote": ""
+    },
+    "audit": {
+      "answer": null,
+      "quote": ""
+    },
+    "going_concern": {
+      "answer": null,
+      "quote": ""
+    },
+    "capacity": {
+      "capacity": 140000,
+      "production": 83228,
+      "unit": "Metric ton",
+      "quote": "1. Oleo Chemicals (Metric ton) 140,000 83,228 140,000 87,829"
+    },
+    "util": {
+      "value": null,
+      "quote": ""
+    },
+    "inv_gain": {
+      "value": null,
+      "unit": "rupees",
+      "quote": ""
+    },
+    "kmp": {
+      "value": null,
+      "unit": "rupees",
+      "quote": ""
+    },
+    "funds": {
+      "value": 2.9006,
+      "quote": "2.3.6 Modarabas and Mutual Funds 3,207,782 2.9006%"
+    },
+    "segments": {
+      "unit": "rupees",
+      "list": []
+    }
+  },
+  "N04-023": {
+    "expansion": {
+      "answer": "yes",
+      "quote": "In April 2025, the Company announced to invest ~PKR 1.3 billion to establish a state-of-the-art Hydrogen production facility\nat Port Qasim."
+    },
+    "rp_sales": {
+      "value": 15852,
+      "unit": "thousands",
+      "quote": "Associated companies by virtue of Sale of goods 15,852 12,274"
+    },
+    "contingent": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "audit": {
+      "answer": null,
+      "quote": ""
+    },
+    "going_concern": {
+      "answer": null,
+      "quote": ""
+    },
+    "capacity": {
+      "capacity": 147901320,
+      "production": 63533190,
+      "unit": "Cubic meters",
+      "quote": "Oxygen / Nitrogen Cubic meters Triple shift 147,901,320 147,901,320 63,533,190 58,971,076"
+    },
+    "util": {
+      "value": null,
+      "quote": ""
+    },
+    "inv_gain": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "kmp": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "funds": {
+      "value": 0.78,
+      "quote": "Modarabas and Mutual Funds 1 682,544 0.78"
+    },
+    "segments": {
+      "unit": "thousands",
+      "list": []
+    }
+  },
+  "N04-024": {
+    "expansion": {
+      "answer": "yes",
+      "quote": "As part of the expansion, the Company will also be installing a Robotics Top Coat Line to improve paint quality, enhance\nproductivity, and achieve greater cost efficiency in operations."
+    },
+    "rp_sales": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "contingent": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "audit": {
+      "answer": null,
+      "quote": ""
+    },
+    "going_concern": {
+      "answer": null,
+      "quote": ""
+    },
+    "capacity": {
+      "capacity": 11000,
+      "production": 11673,
+      "unit": "vehicles",
+      "quote": "Against the designed annual production capacity of 11,000 vehicles (2025: 10,800) at the assembly plants on a\n single-shift basis, during the year the Company assembled 11,673 vehicles (2025: 7,799), comprising JAC, DongFeng,\n and ISUZU trucks, buses, and pickups, through single-shift operations along with overtime."
+    },
+    "util": {
+      "value": null,
+      "quote": ""
+    },
+    "inv_gain": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "kmp": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "funds": {
+      "value": 3.53,
+      "quote": "6 Modarabas & Mutual Funds 6 2,011,230 3.53"
+    },
+    "segments": {
+      "unit": "thousands",
+      "list": []
+    }
+  },
+  "N04-025": {
+    "expansion": {
+      "answer": null,
+      "quote": ""
+    },
+    "rp_sales": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "contingent": {
+      "value": 44153665,
+      "unit": "thousands",
+      "quote": "- Guarantees 24.1 44,153,665 39,768,236"
+    },
+    "audit": {
+      "answer": null,
+      "quote": ""
+    },
+    "going_concern": {
+      "answer": null,
+      "quote": ""
+    },
+    "capacity": {
+      "capacity": null,
+      "production": null,
+      "unit": "",
+      "quote": ""
+    },
+    "util": {
+      "value": null,
+      "quote": ""
+    },
+    "inv_gain": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "kmp": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "funds": {
+      "value": null,
+      "quote": ""
+    },
+    "segments": {
+      "unit": "thousands",
+      "list": [
+        {
+          "name": "Corporate Finance",
+          "revenue": 1942011,
+          "profit": 957403
+        },
+        {
+          "name": "Trading and Sales",
+          "revenue": 18914366,
+          "profit": 9361173
+        },
+        {
+          "name": "Retail Banking",
+          "revenue": 1056747,
+          "profit": 674761
+        },
+        {
+          "name": "Commercial Banking",
+          "revenue": 1213044,
+          "profit": 1288670
+        }
+      ]
+    }
+  },
+  "N05-001": {
+    "expansion": {
+      "answer": "yes",
+      "quote": "During the period, the Company successfully commissioned its Hydrogen Peroxide plant in February 2025 sector performance, which recorded export growth despite rising energy costs. The increase in captive gas\n and focused on promoting the product, strengthening market positioning, discouraging imports, and prices and higher energy costs continued to weigh on caustic margins, although overall domestic demand\n building partnerships with key stakeholders."
+    },
+    "rp_sales": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "contingent": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "audit": {
+      "answer": null,
+      "quote": ""
+    },
+    "going_concern": {
+      "answer": null,
+      "quote": ""
+    },
+    "capacity": {
+      "capacity": 295,
+      "production": 230,
+      "unit": "Kilo tons",
+      "quote": "PVC 295 295 230 212 Production planned"
+    },
+    "util": {
+      "value": null,
+      "quote": ""
+    },
+    "inv_gain": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "kmp": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "funds": {
+      "value": 0.58,
+      "quote": "6 Modarabas and Mutual Funds 8 5,245,241 0.58"
+    },
+    "segments": {
+      "unit": "thousands",
+      "list": []
+    }
+  },
+  "N05-002": {
+    "expansion": {
+      "answer": null,
+      "quote": ""
+    },
+    "rp_sales": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "contingent": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "audit": {
+      "answer": null,
+      "quote": ""
+    },
+    "going_concern": {
+      "answer": "no",
+      "quote": "There are no significant doubts upon the Company’s ability to continue as a going concern;"
+    },
+    "capacity": {
+      "capacity": null,
+      "production": null,
+      "unit": "",
+      "quote": ""
+    },
+    "util": {
+      "value": null,
+      "quote": ""
+    },
+    "inv_gain": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "kmp": {
+      "value": null,
+      "unit": "thousands",
+      "quote": ""
+    },
+    "funds": {
+      "value": 0.2937,
+      "quote": "MODARABAS AND MUTUAL FUNDS 5 1,601,669 0.2937"
+    },
+    "segments": {
+      "unit": "thousands",
+      "list": []
+    }
+  }
+}
